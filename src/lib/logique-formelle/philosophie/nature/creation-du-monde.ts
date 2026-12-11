@@ -1,0 +1,1671 @@
+import type { Chapitre } from "../../contenu/types";
+
+/** Une option de QCM : texte, explication, et si elle est la bonne. */
+const o = (t: string, pourquoi: string, juste?: boolean) => ({ t, pourquoi, ...(juste ? { juste: true } : {}) });
+
+export const creationDuMonde: Chapitre = {
+  id: "creation-du-monde",
+  titre: "Création du monde : ḥudūth et qidam",
+  resume:
+    "Le monde a-t-il commencé ? L'éternité du monde chez les falāsifa, sa nouveauté chez les mutakallimūn, les preuves (accidents, série infinie, mouvement et repos de Rāzī) reconstruites en prémisses et conclusion, les objections (Avicenne, Averroès, Kant, cosmologie contemporaine) et les réponses, la tolérance de Rāzī.",
+  notions: [
+    { id: "vocabulaire", nom: "Qidam, ḥudūth, azal, abad ; ḥudūth zamānī, dhātī et dahrī" },
+    { id: "positions", nom: "Les positions : Aristote, Platon, Ibn Sīnā, le kalām, Ibn Rushd, Maïmonide, Thomas d'Aquin, Ibn Taymiyya" },
+    { id: "eternalistes", nom: "Les arguments des falāsifa pour un monde sans commencement" },
+    { id: "kalam-preuves", nom: "Les preuves du kalām : par les accidents et par l'impossibilité d'une série infinie passée" },
+    { id: "structure", nom: "La preuve de Rāzī : disjonction, trois prémisses, forme logique" },
+    { id: "mouvement", nom: "Les six preuves contre un mouvement éternel" },
+    { id: "infini", nom: "Comparer, appliquer, traverser l'infini : forces et limites des preuves par la série infinie" },
+    { id: "repos", nom: "L'argument du repos : un repos éternel et positif ne cesserait pas" },
+    { id: "agent", nom: "Agent libre (mukhtār) et cause nécessitante (mūjib)" },
+    { id: "lieu", nom: "Lieu, espace et désignation : la première objection et la réponse de Rāzī" },
+    { id: "objections", nom: "Les sept objections et les réponses de Rāzī" },
+    { id: "atomes", nom: "Atomisme et hylémorphisme dans la preuve" },
+    { id: "kca", nom: "L'argument cosmologique du kalām : prémisses, soutien, objections" },
+    { id: "kant", nom: "La première antinomie de Kant" },
+    { id: "cosmologie", nom: "Cosmologie contemporaine et commencement du monde" },
+    { id: "tolerance", nom: "Éternité du monde et excuse de l'erreur : Ghazālī, Rāzī, Ibn Rushd" },
+    { id: "cosmogonie", nom: "Cosmogonie, création et transformation ; temps relationnel" },
+  ],
+  sections: [
+    {
+      id: "question",
+      titre: "Ḥudūth zamānī et dahrī : la question et ses mots",
+      blocs: [
+        {
+          b: "p",
+          t: "Le monde a-t-il toujours existé, ou a-t-il commencé d'exister ? Pour un croyant, la question touche à la création ; pour un philosophe, au temps, à l'infini et à la causalité. Dans la tradition islamique, elle sépare deux grandes familles : les **mutakallimūn** (théologiens du kalām), qui soutiennent que le monde a eu un commencement, et les **falāsifa** (philosophes de l'école d'Ibn Sīnā, ou Avicenne), pour qui le monde n'a pas de commencement mais dépend éternellement de Dieu.",
+        },
+        {
+          b: "p",
+          t: "Ce chapitre expose les deux camps sous leur forme la plus forte. Il reconstruit ensuite, prémisse par prémisse, les preuves du commencement, surtout celle que Fakhr al-Dīn al-Rāzī (1149-1210) tire du mouvement et du repos, avec les sept objections qu'il se pose et ses réponses. Il passe enfin à Kant, à la cosmologie contemporaine et à la question de la tolérance entre les deux camps.",
+        },
+        {
+          b: "rem",
+          titre: "Ce que ce chapitre ne refait pas",
+          t: "La preuve de l'existence de Dieu par la contingence, la régression des causes et l'impossibilité d'une chaîne infinie de causes sont traitées dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » (domaine « Métaphysique ») : ici, la question n'est pas « le monde a-t-il besoin d'une cause ? », mais « a-t-il commencé ? ». Le temps a ses chapitres (voir « Le compte platonicien du temps chez Rāzī ») et l'infini aussi (voir « Lexique de la nature, du continu et de l'infini »).",
+        },
+        { b: "h", t: "Les mots de la question" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Qidam", t: "L'éternité, au sens de ce qui n'est précédé par rien. L'adjectif est *qadīm* : éternel, sans commencement. C'est le mot que les théologiens opposent au ḥudūth." },
+            { titre: "Azal et abad", t: "**Azal** : l'éternité tournée vers le passé (ce qui n'a pas de commencement). **Abad** : l'éternité tournée vers l'avenir (ce qui n'a pas de fin). Les adjectifs *azalī* et *abadī* sont expliqués dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire »." },
+            { titre: "Ḥudūth", t: "Le fait de venir à l'existence après n'avoir pas existé. Ce qui vient ainsi à l'être est dit **ḥādith** ou **muḥdath** (originé). Le mot français « origination » est le plus fidèle ; « création dans le temps » en est la version théologique." },
+            { titre: "ʿAdam", t: "La non-existence. Tout le débat porte sur la place de la non-existence par rapport au monde : avant lui dans le temps, avant lui seulement par le rang, ou nulle part." },
+            { titre: "Mumkin et wājib", t: "Le possible (qui n'exige ni l'existence ni la non-existence) et le nécessaire (qui exige l'existence). Leur logique est étudiée dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » ; on s'en sert ici sans la refaire." },
+          ],
+        },
+        {
+          b: "def",
+          titre: "ḥudūth zamānī (commencement temporel)",
+          t: "Une chose est **ḥādith zamānī** quand son existence est précédée d'une non-existence **dans le temps** : il y a eu un moment où elle n'était pas, puis un moment où elle est. C'est la thèse des théologiens sur le monde : *Dieu existait, et le monde n'existait pas ; puis le monde a existé.*",
+        },
+        {
+          b: "def",
+          titre: "ḥudūth dhātī (commencement essentiel)",
+          t: "Une chose est **ḥādith dhātī** quand, par elle-même, elle n'exige pas l'existence et la reçoit d'un autre. Son existence est seconde par rapport à sa cause, mais seconde par le **rang** (en vertu de l'essence), non par le temps : la dépendance peut être éternelle. C'est la thèse des falāsifa : le monde est *possible par soi, nécessaire par un autre*, et pourtant sans commencement.",
+        },
+        {
+          b: "ex",
+          titre: "la main et la bague",
+          t: "Quand une main se meut, la bague qu'elle porte se meut en même temps. Le mouvement de la main est cause du mouvement de la bague : il la précède **par le rang**, non par le temps. Les falāsifa disent qu'il en va de même de Dieu et du monde : Dieu précède le monde comme la cause précède l'effet, sans qu'il y ait un temps où Dieu aurait été sans le monde. On donne aussi l'exemple de la lumière du soleil, qui dépend du soleil sans le suivre dans le temps.",
+        },
+        {
+          b: "def",
+          titre: "ḥudūth dahrī (commencement dahrī)",
+          t: [
+            "Formule de Mīr Dāmād (mort en 1631), maître de l'école d'Ispahan : le monde est précédé de sa non-existence, mais cette antériorité n'est ni temporelle (zamān) ni seulement essentielle : elle se joue dans le **dahr**, une durée de rang supérieur à celle des choses qui changent. Le monde est donc originé sans qu'on ait à supposer un temps vide où Dieu existerait seul.",
+            "Cette voie moyenne s'appuie sur la hiérarchie temps (zamān), dahr, sarmad (l'éternité divine). Le sens de ces trois mots chez Rāzī est étudié dans « Le compte platonicien du temps chez Rāzī ». Que le ḥudūth dahrī soit une vraie origination ou une façon de garder l'éternité sous un autre nom reste discuté.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« Créé » n'a pas le même sens des deux côtés",
+          t: "Les falāsifa disent eux aussi que le monde est « créé » : il vient d'un autre, il est possible par soi. Ce qu'ils refusent, c'est que cette création ait eu lieu à un moment précis, après un temps où le monde n'était pas. Les théologiens entendent au contraire par « créé » **commencé**. Une part du désaccord tient donc à ce que le mot *ḥādith* désigne deux choses différentes (le dépendant ; le commencé). Quand on lit « éternel mais créé », il faut savoir de quel ḥudūth on parle.",
+        },
+        { b: "h", t: "Qui défend quoi" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Aristote (384-322 av. J.-C.)", t: "Le monde n'a ni commencement ni fin ; le mouvement et le temps sont éternels (*Physique*, VIII ; *Du ciel*, I, 10-12). Son Dieu, moteur immobile et cause finale, n'est pas un créateur." },
+            { titre: "Platon (v. 428-348 av. J.-C.)", t: "Dans le *Timée*, un artisan divin (démiurge) façonne le monde en regardant des modèles intelligibles, et le temps naît avec le ciel. Les anciens se disputent : récit littéral (Plutarque) ou présentation pédagogique d'une dépendance éternelle (Xénocrate) ?" },
+            { titre: "Proclus (412-485)", t: "Néoplatonicien, il défend l'éternité du monde par dix-huit arguments, que nous connaissons surtout par la réfutation de Philopon." },
+            { titre: "Jean Philopon (v. 490-570)", t: "Commentateur chrétien d'Alexandrie, il attaque Proclus (*De aeternitate mundi contra Proclum*, 529) puis Aristote : un infini en acte ne peut exister, donc le passé est fini. Il inspire les théologiens de l'islam." },
+            { titre: "Al-Kindī (v. 801-873)", t: "Premier philosophe de langue arabe, il reprend contre l'éternité l'argument de l'impossibilité d'un infini en acte et affirme un monde créé de rien." },
+            { titre: "Ibn Sīnā (980-1037)", t: "Le monde est éternel, mais dépend de Dieu à chaque instant : Dieu le produit nécessairement, par émanation. Le monde est ḥādith dhātī, non zamānī." },
+            { titre: "Les mutakallimūn", t: "Muʿtazilites, ashʿarites, māturīdites : le monde a commencé, Dieu est un agent libre qui a voulu qu'il existe à tel moment. Principaux arguments : Ghazālī (1058-1111), Rāzī, al-Ījī (m. 1355)." },
+            { titre: "Ibn Rushd (1126-1198)", t: "Averroès défend, contre Ghazālī, un monde éternel par son espèce et dépendant de Dieu, et critique les preuves ashʿarites (voir plus bas)." },
+            { titre: "Maïmonide (1138-1204)", t: "Dans le *Guide des égarés* (II, 13-25), il juge que ni Aristote ni les mutakallimūn ne démontrent leur thèse, mais retient la création comme la position la plus plausible, et conforme à la Loi." },
+            { titre: "Thomas d'Aquin (1225-1274)", t: "La nouveauté du monde est une vérité de foi qu'on ne peut démontrer (*Somme théologique*, I, q. 46, a. 2) ; un monde créé pourrait n'avoir pas de commencement sans contradiction (*De aeternitate mundi*). Bonaventure (v. 1217-1274) soutient au contraire que l'infini passé est impossible." },
+            { titre: "Ibn Taymiyya (1263-1328)", t: "Troisième voie : Dieu est éternellement agissant, donc les événements créés n'ont pas de premier terme, mais aucune créature précise n'est éternelle. Il critique à la fois Ibn Sīnā et la preuve kalāmique par les accidents." },
+            { titre: "Les matérialistes (dahriyya)", t: "Les « tenants du dahr » nient la création : le temps seul fait vivre et mourir. Le Coran rapporte leur propos (45:24, voir plus bas)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Le Coran mentionne ces matérialistes d'avant l'islam, qui rapportaient à la seule durée la mort des êtres :",
+        },
+        {
+          b: "p",
+          t: "وَقَالُوا۟ مَا هِىَ إِلَّا حَيَاتُنَا ٱلدُّنْيَا نَمُوتُ وَنَحْيَا وَمَا يُهْلِكُنَآ إِلَّا ٱلدَّهْرُ وَمَا لَهُم بِذَٰلِكَ مِنْ عِلْمٍ إِنْ هُمْ إِلَّا يَظُنُّونَ (45:24) : « Ils disent : “Il n'y a que notre vie d'ici-bas : nous mourons et nous vivons, et seul le temps (dahr) nous anéantit.” Mais ils n'ont là-dessus aucune science : ils ne font que conjecturer. »",
+        },
+        {
+          b: "rem",
+          titre: "Dahr, dahriyya, « dahréité »",
+          t: "Le mot **dahr** a donc d'abord le sens de « temps qui passe, durée du monde », puis, dans la philosophie, celui de durée de rang supérieur (voir plus haut). Les **dahriyya** sont ces matérialistes qui nient le Créateur. Dans son vocabulaire de métaphysique, Jean Alphonse (2004) range « cosmos » sous « univers » et « dahréité » sous « temps » ; « dahréité » est un néologisme de cet auteur, qu'on ne retrouve pas dans la tradition.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Qidam : ce qui n'est précédé par rien ; ḥudūth : venue à l'existence après la non-existence.",
+            "Ḥudūth zamānī : commencement dans le temps (thèse du kalām). Ḥudūth dhātī : dépendance par l'essence, compatible avec l'éternité (thèse d'Ibn Sīnā). Ḥudūth dahrī : voie moyenne de Mīr Dāmād.",
+            "Les falāsifa ne sont pas athées : leur monde éternel dépend de Dieu. Le désaccord porte sur le **commencement**, non sur le **besoin d'une cause**.",
+            "Le dossier ne se réduit pas à deux camps : Philopon, Maïmonide, Thomas d'Aquin, Ibn Rushd, Ibn Taymiyya occupent des positions intermédiaires.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "falasifa",
+      titre: "Les falāsifa : pourquoi un monde sans commencement",
+      blocs: [
+        {
+          b: "p",
+          t: "Avant de juger les preuves du commencement, il faut comprendre pourquoi des penseurs sérieux tenaient le monde pour éternel. Leurs arguments ne sont pas des échappatoires : ce sont des objections à l'idée qu'un Dieu parfait fasse commencer quoi que ce soit.",
+        },
+        { b: "h", t: "Aristote : tout changement suppose un changement antérieur" },
+        {
+          b: "p",
+          t: "Dans la *Physique* (VIII, 1), Aristote soutient que le mouvement n'a pas pu commencer. Si un premier mouvement avait eu lieu, ce qui change et ce qui fait changer auraient dû d'abord être là ; or avant le premier mouvement, ils n'étaient pas encore en rapport. Pour qu'ils le deviennent, il aurait fallu un changement. Il y a donc eu un changement avant le « premier ». Le temps, mesure du mouvement, est lui aussi éternel : tout instant est la fin d'un passé et le début d'un futur.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → ¬p"],
+          conclusion: "¬p",
+          legende: "L'argument d'Aristote sur le mouvement. $p$ : « il y a eu un premier mouvement » ; $q$ : « ce premier mouvement a été précédé d'un changement (celui qui a mis en rapport le moteur et le mobile) ». Premièrement, si $p$ alors $q$ ; deuxièmement, si $q$ alors le mouvement n'était pas le premier, donc $¬p$. De $p → q$ et $q → ¬p$ on tire $p → ¬p$, donc $¬p$ : il n'y a pas de premier mouvement.",
+        },
+        { b: "h", t: "Ibn Sīnā : la cause complète et l'effet éternel" },
+        {
+          b: "p",
+          t: "L'argument central d'Ibn Sīnā porte sur Dieu. Si le monde a commencé à un moment précis, quelque chose a distingué ce moment de tous ceux qui l'ont précédé : un nouveau vouloir, un nouvel instrument, une nouvelle condition. Mais ce « quelque chose de nouveau » serait un changement dans l'agent ou dans son entourage, et l'Être nécessaire ne change pas. Donc Dieu, cause complète de toute éternité, a pour effet un monde éternel.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → r", "¬r"],
+          conclusion: "¬p",
+          legende: "L'argument d'Ibn Sīnā contre le commencement. $p$ : « le monde a commencé à un moment précis » ; $q$ : « quelque chose de nouveau est survenu chez le Créateur ou dans ses conditions, qui distingue ce moment de tous les autres » ; $r$ : « le Créateur change » ; $¬r$ : « l'Être nécessaire ne change pas ». La forme est un modus tollens à deux étapes. Le kalām répond en niant $p → q$ : la volonté libre suffit à distinguer un moment d'un autre (voir « Le prépondérant (murajjiḥ) et le principe de raison », dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »).",
+        },
+        { b: "h", t: "Trois autres arguments" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La possibilité préalable", t: "Avant que le monde existe, son existence était possible ; or la possibilité est une qualité qui a besoin d'un support (un sujet qui peut recevoir). Il y avait donc quelque chose avant le monde : la matière. Le « monde » commencé suppose ainsi une matière sans commencement. (Ibn Sīnā ; Aristote, pour le devenir.)" },
+            { titre: "L'« avant » est un temps", t: "Dire que Dieu existait avant le monde, c'est dire qu'il y avait un « avant ». Mais un « avant » est une partie du temps, et le temps est la mesure du mouvement. Il y aurait donc eu temps et mouvement avant le monde. Réponse du kalām : cet « avant » est une représentation de l'imagination (wahm), comme le « au-delà du monde » ; il n'y avait ni temps ni espace réels." },
+            { titre: "La générosité divine (jūd)", t: "Un Dieu parfaitement généreux n'attend pas : pourquoi aurait-il différé de faire exister le monde ? Retarder, c'est priver pour un temps. Réponse du kalām : la générosité n'oblige pas à créer sans commencement ; la sagesse de Dieu choisit le moment." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ibn Sīnā tire de ces arguments une doctrine précise. Le monde est **ḥādith dhātī** : il n'a pas de commencement temporel, mais tout ce qu'il est lui vient de Dieu à chaque instant. Cette position garde l'unicité et la toute-puissance de Dieu, comme la preuve par la contingence (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Ce qu'elle ne garde pas, aux yeux des théologiens, c'est la liberté de Dieu : un agent dont l'acte suit nécessairement de son essence est un **mūjib**, non un **mukhtār** (voir plus bas).",
+        },
+        {
+          b: "rem",
+          titre: "L'infini passé n'est pas, pour eux, un scandale",
+          t: "Les falāsifa admettent une suite infinie d'événements successifs dans le passé et font de Dieu une cause nécessaire du monde, non un agent libre. Le kalām les prend pour adversaires : al-Ghazālī (*Tahāfut al-falāsifa*, vers 1095, première discussion sur l'éternité du monde) soutient qu'un infini actuel successif est impossible et que Dieu est un agent volontaire. Pour Ibn Sīnā, une suite d'événements dont chacun naît du précédent n'est pas une régression vicieuse : aucun membre ne dépend de tous les autres pour exister (voir « La régression infinie (tasalsul) est-elle impossible ? »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Aristote : tout mouvement suppose un mouvement antérieur ; le temps n'a pas de premier instant.",
+            "Ibn Sīnā : si Dieu est complet et immuable, son effet ne peut pas être retardé ; le monde est éternel et dépend de lui.",
+            "Autres arguments : la possibilité préalable (matière), l'« avant » comme temps, la générosité divine.",
+            "Le kalām répond que la volonté libre choisit un moment, que l'« avant » est imaginaire, et que l'infini passé est impossible.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "kalam",
+      titre: "Le kalām : les grandes preuves du commencement",
+      blocs: [
+        {
+          b: "p",
+          t: "Pour les mutakallimūn, prouver le ḥudūth du monde est la première étape de la preuve de Dieu : si le monde a commencé, il a un producteur. Chez al-Ījī (voir « La preuve d'al-Ījī : par le ḥudūth », dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »), on divise tout ce qui existe hors de Dieu en **jawhar** (substance, pour le kalām : l'atome) et **ʿaraḍ** (accident), puis on montre que l'un et l'autre sont originés. Les preuves de cette dernière étape se rangent en trois familles. Contrairement à celle d'Ibn Sīnā, la preuve par le ḥudūth n'est pas un argument modal : elle ne part pas de la possibilité du monde, mais de son commencement (pour la forme modale, voir « Les arguments modaux » dans la logique modale).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Par les accidents", t: "Les corps ne se séparent pas des accidents (mouvement, repos, composition, séparation), et les accidents sont originés ; donc les corps le sont aussi. Preuve classique des muʿtazilites, reprise par les ashʿarites." },
+            { titre: "2. Par l'impossibilité d'une série infinie passée", t: "Si le monde n'avait pas de commencement, il y aurait eu une infinité d'événements successifs. Or un infini en acte successif ne peut exister. Preuve de Philopon, al-Kindī, al-Ghazālī, Bonaventure, Kant (thèse), Craig." },
+            { titre: "3. Par le mouvement et le repos", t: "Un corps éternel serait en mouvement ou en repos ; or ni l'un ni l'autre ne peut être éternel. Preuve de Rāzī (*Arbaʿīn*, *Nihāyat al-ʿuqūl*), étudiée dans les sections suivantes." },
+          ],
+        },
+        { b: "h", t: "La preuve par les accidents (dalīl al-aʿrāḍ)" },
+        {
+          b: "p",
+          t: "C'est la plus ancienne et la plus répandue. Elle part de ce que chacun voit : les corps changent. Un corps est tantôt au repos, tantôt en mouvement ; tantôt joint à d'autres, tantôt séparé ; tantôt chaud, tantôt froid. Ces états sont des accidents. Elle conclut que le corps n'a pas pu exister sans eux avant d'avoir commencé.",
+        },
+        {
+          b: "argument",
+          premisses: ["p", "q", "(p ∧ q) → r", "r → s"],
+          conclusion: "s",
+          legende: "La preuve par les accidents. $p$ : « les corps ne sont jamais libres d'accidents » ; $q$ : « les accidents sont tous originés (ils apparaissent et disparaissent) » ; $r$ : « les corps ne précèdent aucun originé » ; $s$ : « les corps sont originés ». La troisième prémisse dit : un corps qui ne se sépare jamais d'originés ne les précède pas ; la quatrième : ce qui ne précède aucun originé est originé.",
+        },
+        {
+          b: "p",
+          t: "Chaque prémisse demande un appui. **Les corps ne se séparent pas des accidents** : un corps est en un lieu, donc au repos ou en mouvement ; il a une dimension, donc une composition. **Les accidents sont originés** : on les voit naître et cesser, et l'accident ne subsiste pas de lui-même. La dernière prémisse est la plus délicate : pour que « ne précède aucun originé » entraîne « est originé », il faut écarter l'idée d'une **suite infinie** d'originés dont aucun ne serait premier (c'est ce que supposerait un corps éternel qui porterait, de toute éternité, une suite sans début d'accidents successifs). La preuve par les accidents présuppose donc l'impossibilité de la série infinie ; elle ne la remplace pas.",
+        },
+        {
+          b: "piege",
+          titre: "Une preuve qui avance un pas de plus à chaque fois",
+          t: "Les falāsifa acceptent les deux premières prémisses. Ils nient la dernière : un corps éternel, la sphère céleste par exemple, porte un mouvement toujours renouvelé, dont chaque phase est originée mais dont la suite n'a pas de début. Pour sortir de là, le kalām doit faire une preuve de plus : celle de l'impossibilité d'une suite infinie, ou celle de Rāzī (mouvement et repos). Ibn Rushd (*Manāhij al-adilla*) juge ces preuves ni démonstratives ni accessibles au grand nombre ; Ibn Taymiyya les tient pour un détour que le Coran ne prend pas.",
+        },
+        { b: "h", t: "La preuve par l'impossibilité d'une série infinie passée" },
+        {
+          b: "p",
+          t: "Son principe est simple : un passé sans commencement serait une suite infinie d'événements déjà accomplis, et un infini en acte ne peut pas exister (ou ne peut pas être « traversé »). Le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » en donne les formes générales (formation par addition, application ou taṭbīq, paradoxes de l'infini en acte, argument par la dépendance) et les réponses de Cantor. Ici, on les voit à l'œuvre sur le **passé du monde**, et non sur la chaîne des causes. Trois variantes sont classiques.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La traversée", t: "Pour que le présent arrive, il faut que tous les instants passés se soient écoulés. Une suite sans début ne peut s'écouler en entier, donc le présent n'arriverait jamais. Philopon, Ghazālī, Rāzī (sixième preuve du mouvement), Kant (thèse de la première antinomie)." },
+            { titre: "L'inégalité des infinis", t: "Saturne tourne une fois pendant que le Soleil tourne environ trente fois ; si les deux suites étaient infinies, l'une serait plus grande que l'autre, ce qu'un infini ne permet pas. Ghazālī, Rāzī (quatrième preuve)." },
+            { titre: "Le pair et l'impair", t: "Le nombre des révolutions passées serait pair ou impair, ou ni l'un ni l'autre, ou les deux : toutes ces options semblent absurdes pour un infini. Ghazālī, *Tahāfut*. Réponse : parité et imparité sont des propriétés des nombres finis ; elles n'ont pas de sens pour un cardinal infini." },
+            { titre: "L'application (taṭbīq)", t: "On aligne une suite et la même suite privée de ses derniers termes, et on les compare terme à terme (Rāzī, cinquième preuve ; voir « Preuves par le mouvement »)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "L'ensemble de ces preuves pose la même question : **peut-il exister une suite infinie d'événements déjà accomplis ?** Si la réponse est non, le monde a commencé, quelle que soit sa nature. Si la réponse est oui, les preuves par la série infinie tombent, et il ne reste que celles qui ne l'utilisent pas. Les preuves 2, 4, 5 et 6 de Rāzī sur le mouvement reposent sur cette impossibilité ; la preuve 1, la preuve 3 et l'argument du repos tentent de s'en passer.",
+        },
+        {
+          b: "rem",
+          titre: "Une longue filiation",
+          t: "L'argument de l'infini passé n'est pas né dans le kalām : Philopon l'avait forgé à Alexandrie, al-Kindī l'a transmis en arabe, Ghazālī et Rāzī l'ont repris, Maïmonide l'a discuté (*Guide des égarés*, I, 74 et II, 13-25) et la scolastique latine (Bonaventure) l'a repris. Kant en fait la thèse de sa première antinomie (voir « Kant : la première antinomie »). William Lane Craig l'a remis à la mode en 1979 (voir « L'argument cosmologique du kalām »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le kalām prouve d'abord que le monde est ḥādith, puis qu'un ḥādith a un producteur.",
+            "Preuve par les accidents : les corps ne se séparent pas d'accidents originés ; sa dernière prémisse suppose l'impossibilité d'une série infinie.",
+            "Preuve par la série infinie : traversée, inégalité des infinis, pair et impair, application. Leur point faible commun : elles traitent un infini comme un grand nombre.",
+            "Preuve de Rāzī par le mouvement et le repos : celle des sections suivantes.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "structure",
+      titre: "Structure de la preuve de Rāzī",
+      blocs: [
+        {
+          b: "p",
+          t: "La preuve qu'on étudie maintenant est un exemple achevé de raisonnement théologique. Elle est présentée par Shiraz Husain Agha dans un article de 2017 (revue *Kom*, Faculté de philosophie de l'université Al-Muṣṭafā, à Qom), qui la suit surtout dans l'*Arbaʿīn* et la *Nihāyat al-ʿuqūl* de Rāzī. Sa thèse : **un corps physique éternel ne pourrait être ni en mouvement ni en repos ; or il faut qu'il soit l'un ou l'autre ; donc il n'est pas éternel.**",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Fakhr al-Dīn al-Rāzī (1149-1210)", t: "Ses discussions sur l'éternité du monde se trouvent dans plusieurs livres : *al-Masāʾil al-khamsūn* (« Les Cinquante Questions »), *al-Arbaʿīn fī uṣūl al-dīn* (« Les Quarante Questions sur les fondements de la religion »), *al-Maṭālib al-ʿāliya* (« Les hautes questions »), *al-Mabāḥith al-mashriqiyya* (« Les recherches orientales »), *Nihāyat al-ʿuqūl fī dirāyat al-uṣūl* (« Le sommet des intellects »)." },
+            { titre: "Al-Ḥillī (mort en 1325)", t: "Théologien imamite. Ses *Nihāyat al-marām fī ʿilm al-kalām* et *Kashf al-murād* sont cités à plusieurs reprises par l'article pour les objections et les réponses." },
+            { titre: "Mullā Ṣadrā et Ṭabāṭabāʾī", t: "Mullā Ṣadrā (XVIIe siècle), dans *al-Ḥikma al-mutaʿāliya fī l-asfār al-ʿaqliyya al-arbaʿa* (les *Asfār*), puis Ṭabāṭabāʾī (mort en 1981), dans la *Nihāyat al-ḥikma*, continuent la discussion dans l'école ṣadrienne ; ce sont des sources modernes pour ce débat médiéval." },
+            { titre: "Al-Suyūrī (XVe siècle)", t: "Auteur d'un traité de théologie imamite, *al-Lawāmiʿ al-ilāhiyya*, cité par l'article pour la structure de la preuve." },
+          ],
+        },
+        { b: "h", t: "La forme" },
+        {
+          b: "argument",
+          premisses: ["p → (q ∨ r)", "¬q", "¬r"],
+          conclusion: "¬p",
+          legende: "La preuve centrale de Rāzī (*dalīl al-ḥaraka wa-l-sukūn*). $p$ : « les corps physiques sont éternels » ; $q$ : « un corps éternel serait en mouvement » ; $r$ : « un corps éternel serait en repos ». Première prémisse : si les corps sont éternels, ils sont en mouvement ou en repos (pas de troisième cas). Deuxième : le mouvement éternel est impossible. Troisième : le repos éternel est impossible. Conclusion : les corps ne sont pas éternels.",
+        },
+        {
+          b: "p",
+          t: "La forme est **valide**. De $¬q$ et $¬r$ on tire $¬(q ∨ r)$ ; avec $p → (q ∨ r)$, le modus tollens donne $¬p$. Dans le vocabulaire du manṭiq, c'est un syllogisme **istithnāʾī** (conditionnel exceptif) dont le conséquent est une disjonction (voir le chapitre « Le syllogisme » de la logique « La logique arabe classique (manṭiq) », et « Arguments valides et sophismes formels » de la logique propositionnelle). Les traductions parlent de « syllogisme exclusif » ; il suffit ici que la disjonction soit exhaustive, non qu'elle soit exclusive, même si mouvement et repos s'excluent (ils sont contraires).",
+        },
+        {
+          b: "piege",
+          titre: "La validité ne dit rien de la vérité des prémisses",
+          t: "La forme est irréprochable ; tout le travail est de montrer les trois prémisses. Une objection qui reconnaît la validité mais conteste une prémisse n'attaque pas la logique de Rāzī : elle attaque ce qu'il doit prouver. Les sept objections de la section suivante visent chacune une prémisse (ou un lemme) précis.",
+        },
+        { b: "h", t: "Les termes de la preuve" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ḥaraka (mouvement)", t: "Le passage d'un état à un autre ; dans la preuve : être en un lieu après avoir été dans un autre." },
+            { titre: "Sukūn (repos)", t: "Le fait de rester dans le même lieu ; dans la preuve : être en un lieu après y avoir été." },
+            { titre: "Ḥayyiz et makān", t: "**Ḥayyiz** : l'espace qu'un corps occupe (mot des théologiens). **Makān** : le lieu (mot des philosophes, souvent la surface qui entoure le corps). La preuve emploie les deux sans les distinguer, ce que la première objection exploite." },
+            { titre: "Jism (corps)", t: "Ce qui occupe de l'espace et peut être désigné (« ici », « là »). Pour le kalām, un corps est un composé d'atomes (jawhar fard) ; pour les falāsifa, un composé de matière et de forme (voir « Atomisme et hylémorphisme »)." },
+            { titre: "Mūjib et mukhtār", t: "La cause qui agit par nécessité de sa nature, et l'agent qui agit par choix. Défini plus bas (« L'argument du repos »)." },
+            { titre: "Baqāʾ (subsistance)", t: "Le fait de durer. Un corps qui existe sans avoir de premier instant est un corps qui subsiste : c'est ce qu'invoque Rāzī dans sa réponse à la deuxième objection." },
+          ],
+        },
+        { b: "h", t: "Première prémisse : pas de troisième cas" },
+        {
+          b: "p",
+          t: "Pourquoi un corps éternel serait-il en mouvement ou en repos ? Rāzī pose que tout corps occupe un lieu précis et peut être désigné (« dans tel endroit »). Dans l'éternité, ou bien il reste au même endroit, ou bien il passe d'un endroit à un autre. Le premier cas est le repos, le second le mouvement. Un troisième cas supposerait un corps ni stable ni changeant de lieu, ce que la définition exclut. L'argument est un tiers exclu appuyé sur deux définitions. Sa fragilité est dans les mots « lieu » et « endroit » : s'il n'y a pas de lieu, ou si l'on ne sait pas ce qu'est un lieu, que veut dire « rester au même endroit » ? C'est la première objection (voir « Lieu et espace dans la preuve »).",
+        },
+        {
+          b: "p",
+          t: "On peut résumer l'ensemble de la preuve par le plan de ce qu'elle doit établir, et que les sections suivantes détaillent.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Prémisse 1", t: "Pas de troisième cas : tout corps éternel serait en mouvement ou en repos. Prouvée par la désignation du corps ; attaquée par les objections 1 (le lieu) et 2 (l'existence préalable)." },
+            { titre: "Prémisse 2", t: "Le mouvement éternel est impossible. Prouvée par six preuves (voir « Preuves par le mouvement ») ; attaquée par l'objection 3." },
+            { titre: "Prémisse 3", t: "Le repos éternel est impossible. Prouvée en trois étapes : le repos est un existant positif ; ce qui est éternel et positif ne cesse pas ; or tout repos peut cesser. Attaquée par les objections 4, 5, 6 (le repos est-il positif ? un éternel positif peut-il cesser ?) et 7 (tout repos peut-il cesser ?)." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "Que veut dire « éternel » ?",
+          t: "Trois sens se mêlent. (a) « N'est précédé par rien » : fort, il vaut pour la chose prise comme un tout. (b) « N'a pas de premier instant » : la suite ne commence pas. (c) « Est toujours déjà là » : à chaque instant passé, elle existe. Un monde éternel au sens des falāsifa est éternel selon (b) et (c) : chaque mouvement est précédé d'un autre, mais la suite entière n'est précédée par rien. Une preuve qui joue sur (a) pour un mouvement singulier (preuve 1) ne touche pas cette position ; une preuve qui vise la suite entière (preuves 2 à 6) doit passer par l'impossibilité d'un infini en acte. C'est ce qui rend la première prémisse sensible au choix du sens.",
+        },
+        {
+          b: "rem",
+          titre: "Ce que la preuve établit et ce qu'elle n'établit pas",
+          t: "Elle établit qu'aucun **corps** n'est éternel ; de là, le commencement du monde corporel, c'est-à-dire du monde des sphères célestes et de ce qui en dépend (pour la cosmologie de Rāzī, le monde sublunaire). Elle ne dit rien de ce qui n'est pas un corps. Que Dieu, lui, n'a pas de commencement, vient d'ailleurs (« Nécessaire, possible, cause et Dieu comme Être nécessaire »). Elle n'établit pas non plus que le commencement soit l'œuvre de Dieu : cette seconde étape passe par le principe de causalité.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "La preuve est un modus tollens à conséquent disjonctif : si éternel, alors mouvement ou repos ; ni l'un ni l'autre ; donc pas éternel.",
+            "Trois prémisses à établir : pas de troisième cas ; mouvement éternel impossible ; repos éternel impossible.",
+            "Mouvement : passer d'un lieu à un autre. Repos : rester dans le même lieu.",
+            "Le mot « éternel » a plusieurs sens ; la solidité de la preuve en dépend.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "mouvement",
+      titre: "Preuves par le mouvement",
+      blocs: [
+        {
+          b: "p",
+          t: "Pour établir la deuxième prémisse (aucun corps ne peut être éternellement en mouvement), Rāzī donne six preuves. Les voici, chacune reconstruite en prémisses et conclusion, avec ses forces et ses faiblesses. Les falāsifa raisonnent sur les sphères célestes, dont le mouvement circulaire est, pour eux, éternel : les preuves parlent donc surtout des **révolutions** des sphères.",
+        },
+        { b: "h", t: "Preuve 1 : l'éternité exclut tout antécédent, le mouvement en suppose un" },
+        {
+          b: "argument",
+          premisses: ["p → ¬q", "q"],
+          conclusion: "¬p",
+          legende: "Première preuve. $p$ : « le mouvement d'un corps est éternel » ; $q$ : « ce mouvement est précédé par autre chose ». Première prémisse : être éternel, c'est n'être précédé par rien ($p → ¬q$). Deuxième : le mouvement est le passage d'un état à un autre, donc il y a un état qui le précède ($q$). Conclusion : $¬p$. C'est une réduction à l'absurde : un mouvement éternel serait à la fois précédé par rien et par quelque chose.",
+        },
+        {
+          b: "p",
+          t: "La preuve est brève et élégante. Sa faiblesse est visible : un adversaire dira que ce qui précède un mouvement éternel est un autre mouvement du même genre, sans premier état. Rāzī répond par les preuves suivantes, qui attaquent la suite sans début.",
+        },
+        { b: "h", t: "Preuve 2 : les non-existences infinies" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si le monde est éternel, chaque révolution des sphères est précédée d'une autre, à l'infini.",
+            "Donc chaque révolution est précédée de sa propre non-existence, et ces non-existences sont, dans l'éternité, en nombre infini.",
+            "Entre des non-existences, il n'y a pas de suite au sens propre : une suite n'existe qu'entre des existants. Cette remarque écarte l'objection « l'infini est impossible », car les preuves contre l'infini demandent un véritable ordre.",
+            "Question : dans l'éternité, une révolution existe-t-elle avec la totalité de ces non-existences ? Si oui, elle existerait et n'existerait pas (sa propre non-existence en fait partie) : contradiction.",
+            "Donc, dans l'éternité, aucune révolution n'existe. Or le mouvement est nécessaire aux sphères, et le monde sublunaire dépend d'elles.",
+            "Conclusion : dans l'éternité, le monde n'existerait pas : contre l'hypothèse.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est la preuve la plus difficile, parce qu'elle manie la notion de « totalité des non-existences antérieures », qui suppose un tout infini en acte. Une lecture logique éclaire sa faiblesse possible. Dire que *chaque* révolution est précédée de sa non-existence, c'est dire : pour toute révolution, il y a un temps où elle n'est pas encore. Dire que *dans l'éternité aucune* n'existe, c'est passer de « pour toute révolution, il y a un temps où elle n'existe pas » à « il y a un temps (ou un point d'éternité) où aucune n'existe ». Le premier énoncé ne donne pas le second : ce serait confondre « pour tout x, il existe un t » et « il existe un t, pour tout x ». Un adversaire dira que, pour tout instant du passé, il y a une révolution qui existe, même si chaque révolution a commencé. Pour que la preuve marche, il faut que « l'éternité » soit un tout où l'on peut se placer et regarder toutes les non-existences à la fois ; c'est précisément ce que les falāsifa refusent.",
+        },
+        { b: "h", t: "Preuve 3 : le dilemme sur les mouvements dans l'éternité" },
+        {
+          b: "argument",
+          premisses: ["¬a → ¬e", "(a ∧ ¬b) → ¬e", "(a ∧ b) → ¬e"],
+          conclusion: "¬e",
+          legende: "Troisième preuve. $e$ : « le mouvement est éternel » ; $a$ : « il y a des mouvements dans l'éternité » ; $b$ : « le mouvement qui existe dans l'éternité est précédé par autre chose ». Cas 1 ($¬a$) : aucun mouvement dans l'éternité, donc l'ensemble des mouvements a un début. Cas 2 ($a ∧ ¬b$) : ce mouvement n'est précédé de rien, c'est le premier. Cas 3 ($a ∧ b$) : l'éternité serait précédée d'autre chose, impossible. Les trois cas épuisent les possibilités ; tous mènent à $¬e$.",
+        },
+        {
+          b: "p",
+          t: "Le dilemme est formellement parfait : les trois cas couvrent tout. Sa faiblesse est dans le cas 3. Il suppose qu'un mouvement dans l'éternité est précédé d'un autre mouvement **dans l'éternité** et que « l'éternité elle-même » est donc précédée. Un adversaire répondra que chaque mouvement est précédé d'un autre, sans qu'il y ait un « moment avant l'éternité » : le cas 3 est alors possible, et la preuve s'effondre. Rāzī doit donc établir que la suite sans début est impossible ; la preuve 3 est plutôt un ordre de questions qu'un argument autonome.",
+        },
+        { b: "h", t: "Preuve 4 : Saturne et le Soleil" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Dans la cosmologie géocentrique, une révolution de Saturne autour de la Terre vaut environ trente révolutions du Soleil.",
+            "Donc les révolutions de Saturne sont moins nombreuses que celles du Soleil.",
+            "Tout ce qui est moindre qu'une autre chose est limité (fini).",
+            "Donc les révolutions de Saturne sont en nombre fini : elles ont un début.",
+            "Les révolutions des autres sphères ne dépassent celles de Saturne que d'une quantité finie, et ce qui dépasse un fini d'une quantité finie est fini : toutes sont finies.",
+            "Conclusion : le monde sublunaire, qui en dépend, a un début.",
+          ],
+        },
+        {
+          b: "p",
+          t: "L'inférence est valide ; la prémisse 3 est fausse pour les infinis. Galilée (*Discours concernant deux sciences nouvelles*, 1638) avait remarqué qu'on peut apparier chaque nombre entier à son carré : les carrés sont pourtant une partie des entiers. Bolzano (1851) puis Cantor (années 1870-1890) en ont fait la marque de l'infini : un ensemble infini est équipotent à certaines de ses parties propres (voir « Rappels de théorie des ensembles »). Les révolutions de Saturne et celles du Soleil, si elles étaient infinies, auraient le même cardinal dénombrable ; « moindre au sens du rapport de un à trente » n'entraîne pas « fini ». L'argument suppose qu'un infini ne peut en dépasser un autre, ce que Cantor a réfuté.",
+        },
+        {
+          b: "ex",
+          titre: "Les entiers et leurs carrés",
+          t: "Écris 1, 2, 3, 4… et en face 1, 4, 9, 16… (les carrés). À chaque entier correspond un carré, et à chaque carré un entier : aucun n'est laissé de côté. Pourtant, il y a des entiers (2, 3, 5…) qui ne sont pas des carrés. Les révolutions de Saturne et du Soleil se comportent de même : on peut les mettre en correspondance un à un, malgré le rapport de un à trente.",
+        },
+        { b: "h", t: "Preuve 5 : l'application (burhān al-taṭbīq)" },
+        {
+          b: "p",
+          t: "Rāzī (*Mulakhkhaṣ*, *Maṭālib*) reprend ici une preuve que les philosophes eux-mêmes employaient contre la régression infinie des causes (voir « L'argument de l'application (taṭbīq) » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Il la tourne contre la suite des **événements** successifs du monde.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Prends la suite des événements qui vont du présent jusqu'à l'éternité passée (suite A), et celle qui va du Déluge jusqu'à l'éternité passée (suite B).",
+            "Fais coïncider leurs extrémités proches du présent (on décale B pour que son premier terme, le Déluge, soit en face du premier terme de A) et compare-les terme à terme.",
+            "B est-elle égale à A ? Si oui, ce qui est privé de quelque chose (B n'a pas les événements entre le Déluge et aujourd'hui) serait égal à ce qui l'a : le tout égal à la partie, impossible.",
+            "Sinon, B est plus courte. Elle ne peut l'être du côté du présent (alignement) : elle est donc limitée du côté de l'éternité, elle a un commencement.",
+            "A excède B d'un nombre fini d'événements ; or ce qui excède un fini d'une quantité finie est fini. Donc A a aussi un commencement.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La réponse de Dedekind et de Cantor, qui retourne l'argument, est donnée dans le chapitre de métaphysique déjà cité : une partie propre d'un ensemble infini peut avoir autant d'éléments que lui. On ajoute seulement ici un diagnostic de forme. La prémisse « B est égale à A, ou B est plus courte » est une fausse alternative pour les suites sans début : B est une partie propre de A, et elle est pourtant en correspondance un à un avec A. Pour qu'elle soit « plus courte » au sens de « limitée du côté de l'éternité », il faudrait que B ait un premier terme, ce qui est exactement ce que l'argument veut prouver.",
+        },
+        { b: "h", t: "Preuve 6 : l'infini ne s'achève pas, et le présent est là" },
+        {
+          b: "argument",
+          premisses: ["p → i", "i → x", "¬x"],
+          conclusion: "¬p",
+          legende: "Sixième preuve, sous la forme d'un syllogisme exceptif. $p$ : « les rotations passées des sphères sont infinies » ; $i$ : « l'occurrence du présent dépend de l'achèvement d'un infini » ; $x$ : « le présent est impossible » (car un infini ne peut s'achever, et ce qui dépend d'un impossible est impossible) ; $¬x$ : le présent a lieu, donc il n'est pas impossible. Conclusion : $¬p$.",
+        },
+        {
+          b: "p",
+          t: "C'est la forme la plus claire de la preuve par la série infinie, et c'est celle que Kant place dans la thèse de sa première antinomie (voir « Kant : la première antinomie »). Le point contesté est $i → x$ : un passé sans début ne se « traverse » pas comme un chemin qui part d'un point ; chaque événement est atteint en un nombre fini d'étapes depuis n'importe quel événement antérieur. La réponse est donnée dans le chapitre de métaphysique à propos de la formation par addition ; Craig maintient pour sa part que le passé, déjà écoulé, serait un infini en acte formé par addition successive, ce qui est impossible ; la discussion se poursuit dans la section « L'argument cosmologique du kalām ».",
+        },
+        {
+          b: "rem",
+          titre: "Quelles preuves survivent à Cantor ?",
+          t: "Les preuves 2, 4, 5 et 6 reposent sur l'idée qu'un infini ne se comporte pas comme un nombre fini (plus grand, plus petit, achevé). Cantor a montré que l'infini mathématique a ses propres règles, dans lesquelles ces inférences échouent. Il reste deux questions : une suite infinie d'événements réels peut-elle exister (question physique et métaphysique, non mathématique) ? et l'adversaire n'a-t-il pas droit à la cohérence mathématique de la suite ? Les preuves 1 et 3 n'utilisent pas ces comparaisons, mais elles dépendent de la définition d'« éternel » (voir plus haut).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Six preuves contre le mouvement éternel : (1) éternité et antécédent s'excluent ; (2) les non-existences infinies ; (3) dilemme sur les mouvements dans l'éternité ; (4) Saturne et le Soleil ; (5) l'application ; (6) l'infini ne s'achève pas.",
+            "Les preuves 4, 5 et 6 tombent si l'on admet les propriétés des infinis de Cantor ; la preuve 2 peut cacher un échange de quantificateurs.",
+            "Les preuves 1 et 3 sont logiquement valides, mais dépendent du sens donné à « éternel ».",
+            "Chaque preuve est valide (forme) ; leur vérité dépend de prémisses sur l'infini ou sur l'éternité.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "repos",
+      titre: "L'argument du repos",
+      blocs: [
+        {
+          b: "p",
+          t: "La troisième prémisse est la plus délicate : un corps éternel ne peut pas non plus être en repos. Rāzī la prouve par une idée simple : si le repos était éternel, il ne cesserait jamais ; mais il cesse, puisque des corps se meuvent. Cette idée demande deux préalables (le repos est un **existant**; ce qui est éternel et existant ne cesse pas) et un lemme (le repos peut cesser).",
+        },
+        {
+          b: "argument",
+          premisses: ["r → n", "¬n"],
+          conclusion: "¬r",
+          legende: "L'argument du repos, forme exceptive. $r$ : « un corps est au repos de toute éternité » ; $n$ : « ce repos ne peut jamais prendre fin ». Première prémisse : si le repos est éternel, il ne peut cesser. Deuxième : il n'est pas impossible qu'il cesse (il y a des corps en mouvement). Conclusion : $¬r$. Deux lemmes à prouver : (L1) le lien $r → n$ ; (L2) la négation du conséquent $¬n$.",
+        },
+        { b: "h", t: "Le principe : l'éternel positif ne cesse pas" },
+        {
+          b: "p",
+          t: "Le lien $r → n$ repose sur un principe : ce qui est éternel *et* existant (positif) ne peut cesser d'exister. Le principe ne vaut pas pour ce qui est éternel *et* privatif. Les théologiens eux-mêmes admettent qu'une non-existence éternelle peut cesser : celle du monde avant la création. Si l'on disait que tout éternel subsiste, existant ou non, on se prendrait à son propre piège, comme le montre la parade que voici.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → ¬c", "c"],
+          conclusion: "¬p",
+          legende: "L'objection qu'on pourrait faire au créationnisme si le principe valait pour tout éternel. $p$ : « le monde a été créé dans le temps » ; $q$ : « sa non-existence est éternelle (avant la création) » ; $c$ : « cette non-existence a cessé (le monde existe) ». Si tout éternel subsistait, $q → ¬c$ ; or $c$ ; donc $¬q$, donc $¬p$ : pas de création. Rāzī répond en niant la deuxième prémisse : seule une chose **existante** et éternelle ne cesse pas.",
+        },
+        {
+          b: "p",
+          t: "D'où la nécessité de prouver que le repos est un existant. Si le repos n'était que la non-existence du mouvement chez un corps apte à se mouvoir, il pourrait, comme la non-existence du monde, cesser même s'il était éternel.",
+        },
+        { b: "h", t: "Le repos est-il un existant ?" },
+        {
+          b: "p",
+          t: "Pour les falāsifa, le repos est une **privation** (ʿadam) : l'absence de mouvement chez ce qui peut se mouvoir ; Aristote le traite ainsi (*Physique*, VIII, 1). Pour Rāzī et les théologiens, c'est un état **positif** (wujūdī). L'enjeu logique est clair : seule une chose positive éternelle ne peut cesser.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Un corps passe du mouvement au repos, et du repos au mouvement.",
+            "Ces deux états sont différents.",
+            "Deux non-existences ne diffèrent jamais l'une de l'autre.",
+            "Donc l'un au moins des deux états est un existant.",
+            "Le mouvement est être dans un lieu après avoir été dans un autre ; le repos est être dans un lieu après y avoir été. Les deux sont donc de même nature (« être en un lieu »).",
+            "Ce qui les distingue (être précédé d'un autre état, ou non) est accidentel : cela ne change pas l'essence, comme Zayd et Bakr, hommes de teints différents, restent des hommes.",
+            "Conclusion : si l'un est existant, l'autre l'est aussi : le repos est un existant.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Deux points sont discutables. La troisième prémisse (« deux non-existences ne diffèrent pas ») est contestée : l'absence de vue et l'absence d'ouïe sont deux privations, que l'on distingue par ce dont elles sont privation. Et la définition du repos comme « être dans un lieu après y avoir été » est stipulative : elle est ce qu'on veut démontrer pour le repos. Les objections 4 à 6 s'attaquent précisément à cette étape.",
+        },
+        { b: "h", t: "Le lien : un repos éternel ne pourrait finir (lemme L1)" },
+        {
+          b: "def",
+          titre: "mukhtār (agent libre) et mūjib (cause nécessitante)",
+          t: [
+            "Le **mukhtār** est l'agent dont l'acte dépend de son choix : il peut faire ou ne pas faire. Modèle : la création du monde selon les ashʿarites.",
+            "Le **mūjib** (ou *muḍṭarr*, « contraint ») est la cause dont l'effet suit nécessairement quand ses conditions sont réunies. Modèle : l'émanation d'Ibn Sīnā. Principe : **une cause totale nécessitante produit nécessairement son effet**, donc éternel si la cause l'est.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Soit un repos éternel. Rāzī raisonne par une division en arbre.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Ce repos est nécessaire (wājib) ou possible (mumkin).",
+            "S'il est nécessaire, il ne peut finir : le nécessaire est éternel.",
+            "S'il est possible, il a une cause ; l'agent de cette cause est libre (mukhtār) ou nécessitant (mūjib).",
+            "Agent libre : impossible. Celui qui agit par choix oriente sa volonté vers ce qui n'existait pas auparavant ; ce qu'il produit est donc muḥdath (originé). Or le repos éternel n'a pas de commencement.",
+            "Agent nécessitant : il est lui-même nécessaire ou possible. S'il était possible, il aurait une cause, et la régression de causes possibles serait infinie, ce qui est impossible. Il est donc nécessaire.",
+            "Son agir dépend-il d'une condition ? Si non, sa nécessité entraîne celle de l'effet : le repos ne peut finir. Si oui, la cause de cette condition est elle aussi nécessaire (même raisonnement) ; la cause totale (agent et condition) est nécessaire, donc l'effet aussi.",
+            "Dans tous les cas, un repos éternel ne peut pas finir.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Un point que la source brouille",
+          t: "L'article écrit, à l'étape de l'agent nécessitant, que cet agent « serait nécessaire » et entraînerait une régression. C'est l'inverse : s'il était **possible**, il aurait lui-même une cause, et l'on tomberait dans la régression d'agents possibles ; c'est pourquoi il est nécessaire. La reconstruction ci-dessus rétablit l'ordre.",
+        },
+        {
+          b: "p",
+          t: "Cette preuve est au cœur de la querelle avec Ibn Sīnā. Elle s'appuie sur une thèse que les deux camps partagent (une cause complète nécessitante a un effet nécessaire) et sur une thèse que les falāsifa contestent : un agent libre ne produit que du commencé. Ibn Sīnā refuse d'être rangé parmi les agents « par nature » : il parle d'une action qui découle de la providence (ʿināya), où la volonté se confond avec la science du bien. Pour Rāzī et les mutakallimūn, un agent dont l'acte suit nécessairement de son essence est un mūjib ; la discussion porte donc sur ce que « vouloir » veut dire (voir « Dieu, pouvoir et volonté chez al-Ījī »).",
+        },
+        { b: "h", t: "La négation du conséquent : le repos peut cesser (lemme L2)" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Tout ce qui occupe de l'espace peut le quitter.",
+            "Quitter l'espace qu'on occupe, c'est mettre fin au repos.",
+            "Donc le repos peut cesser.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La première prémisse est prouvée de deux manières. **La première preuve** est démonstrative et utilise l'atome : un corps composé est composé de parties simples (sinon, régression infinie de parties). Une partie simple a une dimension et deux côtés de même nature ; chacun fait face à une direction que l'autre ne fait pas. Ce qui est possible pour un côté l'est pour l'autre : chaque côté peut faire face à la direction de l'autre. Cela n'est possible que par un mouvement. Donc la partie peut se mouvoir, et la possibilité du tout suit celle des parties. Cette preuve suppose l'atomisme du kalām (jawhar fard) et l'inférence « même nature, mêmes possibles », qui n'a rien d'évident.",
+        },
+        {
+          b: "p",
+          t: "**La seconde preuve** s'adresse aux philosophes : pour eux, les corps sont célestes (en mouvement toujours, nécessairement) ou élémentaires (leurs parties peuvent se mouvoir) ; donc tous les corps peuvent se mouvoir. Cet argument tire la conclusion des thèses de l'adversaire : c'est une preuve **dialectique** (jadalī), que le texte rapproche de la rhétorique, et non une démonstration (burhān) ; voir « Les cinq arts » dans la logique « La logique arabe classique (manṭiq) ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le repos éternel ne cesserait pas ; or il cesse ; donc il n'est pas éternel.",
+            "Principe : ce qui est éternel et existant ne cesse pas ; une non-existence éternelle peut cesser (celle du monde avant la création).",
+            "Donc le repos doit être un existant : preuve par la différence de deux états et par leur même nature.",
+            "Lien L1 : arbre nécessaire/possible, agent libre/nécessitant. Négation du conséquent L2 : tout corps peut bouger (atomes ; ou arguments ad hominem aux falāsifa).",
+            "Récapitulation : pas de troisième cas, mouvement éternel impossible (six preuves), repos éternel impossible (positif, et pouvant cesser) ; donc le corps n'est pas éternel.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "lieu",
+      titre: "Lieu et espace dans la preuve",
+      blocs: [
+        {
+          b: "p",
+          t: "La première prémisse (« tout corps éternel serait en mouvement ou en repos ») repose sur les mots « lieu » et « endroit ». La première objection prétend que ces mots n'ont pas de sens. Le débat sur la nature du lieu a ses propres chapitres, dans le même domaine : « Le lieu selon Rāzī : les théories et leur défense » et « Le lieu selon Rāzī : l'attaque de la théorie de la surface ». On n'en retient ici que ce que la preuve de la création y emprunte.",
+        },
+        { b: "h", t: "L'objection : « être dans un lieu » ne veut rien dire" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Le lieu (makān, ḥayyiz) est un non-existant ou un existant.",
+            "Un non-existant : dire qu'un corps y est, c'est dire qu'il existe dans le non-être, ce qui est absurde.",
+            "Un existant : il est désignable ou non. Non désignable : un corps, qui est désignable, ne peut être dans ce qui ne l'est pas (il serait à la fois désignable et non désignable).",
+            "Désignable : il l'est par soi ou par autre chose.",
+            "Par soi : le lieu est alors un corps, et être dans un lieu, c'est être dans un corps. Ce serait par inhérence (impossible) ou par contact : chaque corps serait touché par un corps qui l'enveloppe, et ainsi à l'infini, ce qui est impossible puisqu'une dimension linéaire infinie l'est.",
+            "Par autre chose : le lieu est un accident. Alors il y a un cercle (l'accident est dans le corps, le corps est dans l'accident) ; et un corps qui change de lieu passerait d'un accident à un autre, or un accident ne se transfère pas et n'existe pas sans corps.",
+            "Conclusion : « être dans un lieu » est dépourvu de sens ; donc la division « repos ou mouvement » aussi.",
+          ],
+        },
+        {
+          b: "p",
+          t: "La forme est celle de la **division et du dénombrement** (*sabr wa-taqsīm*) : on énumère tous les cas possibles et on les élimine un à un. Un argument de ce type vaut ce que vaut la complétude de son énumération (voir « Réfuter et répondre aux objections », dans la logique « Argumentation formelle »).",
+        },
+        { b: "h", t: "La réponse en deux sens du mot « espace »" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sens 1 : pure supposition de l'esprit", t: "La majorité des théologiens : l'espace n'existe pas ; c'est ce que l'esprit suppose, et le corps est « dans » l'espace au sens abstrait (*Maṭālib*, V, 65)." },
+            { titre: "Sens 2 : dimension immatérielle", t: "Les philosophes anciens : l'espace est une dimension (longueur, largeur, profondeur) immatérielle (*buʿd mujarrad*) qui existe réellement, et dans laquelle le corps entre. Le corps, lui, est une dimension qui existe dans la matière." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour le second sens, trois preuves sont données. Elles viennent des défenseurs de l'espace-dimension, opposés à la définition d'Aristote (le lieu est la surface intérieure du contenant ; *Physique*, IV, 4).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Le récipient d'eau", t: "Entre les parois d'un récipient plein d'eau, il y a une dimension. Au moment où l'eau sort et avant que l'air entre, il doit encore y avoir une dimension, sinon rien n'y pourrait entrer. Cette dimension est vide de corps et sans matière (sinon, elle aurait une forme physique). Le lieu est donc une dimension immatérielle où les corps entrent et sortent." },
+            { titre: "Le rocher dans le courant", t: "Un rocher suspendu dans une rivière rapide reste à sa place, mais l'eau qui le touche change sans cesse. Le lieu n'est donc pas la surface contenante : c'est la dimension immatérielle que le rocher occupe, et qui demeure stable (exemple cité par Mullā Ṣadrā, *Asfār*, IV, 43). Aristote connaît déjà l'exemple du bateau dans un courant (*Physique*, IV, 4, 212a) et répond en prenant pour lieu l'ensemble immobile de la rivière." },
+            { titre: "L'impossibilité de la pénétration", t: "Si la dimension qui est le lieu avait de la matière et une forme physique, un autre corps ne pourrait y entrer (deux corps ne se pénètrent pas). Or les corps entrent dans les récipients, donc le mouvement est possible : la dimension est immatérielle." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Cette dispute (lieu comme surface contre lieu comme extension) est celle du chapitre « Le lieu selon Rāzī : les théories et leur défense » ; on la voit ici sous l'angle de la création : on ne peut défendre « repos et mouvement » sans dire de quel lieu on parle.",
+        },
+        { b: "h", t: "L'objecteur rejette les deux sens" },
+        {
+          b: "p",
+          t: "Contre le premier sens, l'objecteur reprend son dilemme : si l'espace n'existe pas, le corps est dans le non-être ; s'il existe, on retombe dans la division précédente. Contre le second, il avance trois objections.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Le mouvement de la dimension", t: "Une dimension peut-elle se mouvoir ? Si oui, l'espace (qui est dimension) se mouvrait, donc aurait un lieu, donc un autre espace, et ainsi à l'infini. Si non, la dimension du corps physique ne se mouvrait pas non plus, ce qui est faux. Réplique : seule la dimension **dans la matière** se meut. Contre-réplique : la matière a-t-elle essentiellement une dimension ? Si oui, elle ne peut la « recevoir » de la forme (on ne reçoit que ce qu'on n'a pas) ; si non, elle ne peut se mouvoir. Donc avoir une dimension suffit à pouvoir se mouvoir, et l'espace aussi : régression d'espaces." },
+            { titre: "2. Le besoin de matière", t: "Une dimension a-t-elle besoin de matière ? Si non, la forme physique (dimension) ne pourrait être inhérente à la matière, car ce qui inhère a besoin de son substrat. Si oui, l'espace ne peut être une dimension immatérielle : comment aurait-elle besoin de matière et existerait-elle sans elle ?" },
+            { titre: "3. L'interpénétration", t: "Si l'espace était une dimension immatérielle, deux dimensions coïncideraient (celle de l'espace et celle du corps) ; or deux semblables ne s'unissent pas, et un mètre cube d'espace plus un mètre cube d'eau donneraient deux mètres cubes dans un récipient qui n'en contient qu'un. Forme : modus tollens. L'objecteur conclut que l'espace n'est ni une dimension ni un pur concept abstrait." },
+          ],
+        },
+        { b: "h", t: "La réponse de Rāzī : se passer de la notion d'espace" },
+        {
+          b: "p",
+          t: "Rāzī ne tranche pas ce débat. Il n'a **pas besoin** de la notion d'« espace », répond-il : chacun sait désigner un corps sensiblement en disant « ici » ou « là ». L'argument se reformule sans le mot contesté.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Tout corps est désignable par un démonstratif (« ici », « là ») : fait évident et indéniable.",
+            "Ou bien le corps demeure à cette désignation, ou bien il n'y demeure pas.",
+            "Donc il est en repos ou en mouvement, sans troisième cas.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est un bon exemple de **reformulation** : on rend l'argument indépendant d'une notion contestée. La réponse a un prix. « Demeurer là » se dit par rapport à un repère : d'autres corps, une position repérable. Pour le monde pris tout entier, il n'y a rien dehors par rapport à quoi se repérer ; Aristote lui-même admet que la sphère extrême tourne sans changer de lieu, puisqu'aucun contenant ne l'entoure : seules ses parties changent de lieu. La question du « hors-cosmos » est traitée dans « Le lieu selon Rāzī : l'attaque de la théorie de la surface ». La preuve de Rāzī vise des **corps**, dont chacun a des voisins : cela suffit pour sa conclusion, mais pas pour tout ce qu'on voudrait en tirer.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Première objection : si le lieu n'existe pas, le corps est dans le non-être ; s'il existe, c'est un corps (contact infini) ou un accident (cercle, non-transfert) ; donc « être dans un lieu » n'a pas de sens.",
+            "Deux sens de « espace » : supposition de l'esprit (théologiens) ou dimension immatérielle (philosophes anciens), défendue par l'eau du récipient, le rocher dans le courant et la pénétration.",
+            "Réponse de Rāzī : il suffit de désigner un corps (« ici », « là ») et de demander s'il y demeure.",
+            "Le désaccord sur la définition du lieu (surface ou extension) reste ouvert : voir les chapitres sur le lieu.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "objections",
+      titre: "Les sept objections",
+      blocs: [
+        {
+          b: "p",
+          t: "Rāzī ne se contente pas de ses preuves : il se pose les objections des philosophes et y répond. L'article d'Agha en recense sept. La première (le lieu) a été vue plus haut. On suit ici les six autres, chacune avec la prémisse qu'elle vise, la réponse de Rāzī et ce qu'il faut en penser.",
+        },
+        {
+          b: "rem",
+          titre: "Comment on compte",
+          t: "L'article numérote « quatrième » deux fois : une première pour l'objection que le repos n'est pas un existant, une seconde pour la reprise sur la nature différente du mouvement et du repos. On les compte ici comme les deux volets d'une même quatrième objection ; la suite (condition négative, éternels positifs qui cessent, universalité) donne les cinquième, sixième et septième, soit sept objections au total.",
+        },
+        { b: "h", t: "Objection 2 : mouvement et repos supposent une existence antérieure" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'objection", t: "Être en mouvement, c'est être en un lieu après avoir été en un autre ; être en repos, c'est être en un lieu après y avoir été. Les deux exigent une existence antérieure. À sa première création, un corps n'est ni en mouvement ni en repos ; un corps éternel n'a pas d'avant. Donc aucun des deux prédicats ne s'applique à lui : la disjonction « mouvement ou repos » n'est pas exhaustive." },
+            { titre: "La réponse de Rāzī", t: "Il accorde que le corps, à l'instant de son commencement, n'est ni en mouvement ni en repos. Mais on parle ici d'un corps censé exister de toute éternité, sans premier instant : il est dans l'état de **subsistance** (baqāʾ), donc en mouvement ou en repos. L'objecteur ne peut invoquer le cas du premier instant, qui est justement celui de la création." },
+            { titre: "Ce qu'il faut en penser", t: "La forme de l'objection est un **échec de présupposition** : le prédicat présuppose une existence antérieure, et la disjonction n'est exhaustive que sur les corps qui ont déjà existé. La réponse est correcte si « exister de toute éternité » veut dire « subsister à tout moment ». Elle reconnaît au créationniste son point de départ : un monde créé a un premier instant, où il n'est ni en repos ni en mouvement, ce qui rappelle le problème des instants limites du changement chez Aristote (*Physique*, VI, 5)." },
+          ],
+        },
+        { b: "h", t: "Objection 3 : le mouvement est possible dans l'éternité" },
+        {
+          b: "p",
+          t: "Cette objection vise la deuxième prémisse (le mouvement éternel est impossible). L'objecteur demande de quelle sorte d'impossibilité on parle, et épuise les cas.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Le mouvement est-il impossible pour le corps par essence ? Non : on voit des corps en mouvement, et l'essence ne varie pas.",
+            "Est-il impossible par accident, à cause d'un obstacle ? Si l'obstacle est nécessaire par soi, il existe toujours, donc aucun mouvement jamais : faux. S'il est possible par soi et nécessaire par un autre, il a une cause, donc régression infinie de causes : impossible.",
+            "Donc le mouvement n'est impossible ni par essence ni par accident dans l'éternité ; les six preuves tombent.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les partisans du ḥudūth objectent : c'est l'**éternité** elle-même qui rend le mouvement impossible (le mouvement est précédé d'un autre état, l'éternité n'est précédée de rien). L'objecteur réplique par un dilemme sur l'éternité : est-elle nécessaire par soi ? Si oui, elle ne cesserait jamais, donc aucun mouvement jamais. Sinon, elle a une cause, et la chaîne s'achève par un nécessaire par soi, qui ne peut mettre fin à ses effets : l'éternité (un effet) ne finirait jamais, donc l'impossibilité du mouvement non plus ; faux. Donc l'éternité n'est pas un obstacle au mouvement.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La réponse de Rāzī", t: "Deux choses ne doivent pas être confondues. Le mouvement est possible **à la condition** d'être précédé de sa propre non-existence. Cette possibilité n'a pas de commencement : à tout instant passé, il est possible que ce mouvement existe sous cette condition. Mais cela n'implique pas qu'il soit réellement possible dans l'éternité, car la condition n'y est pas réalisée." },
+            { titre: "La distinction", t: "**Possibilité essentielle** : le mouvement est possible par soi. **Possibilité conditionnelle** : il est possible *s'il est précédé de sa non-existence*. Dans l'éternité, la condition est impossible (« éternel » signifie « non précédé »), donc le mouvement éternel est impossible tout en restant possible par soi. Il est possible qu'un mouvement existe précédé de sa non-existence ; il n'est pas possible qu'un mouvement existe à la fois précédé et non précédé. Voir « Nécessaire, possible, contingent » dans la logique modale." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La réponse est logiquement fine : elle sépare deux portées de la possibilité. Elle laisse cependant ouverte l'équivoque sur « éternel » signalée plus haut : si « éternel » dit « sans premier terme » pour une suite, la condition « précédé de sa non-existence » est remplie par chaque mouvement de la suite. Tout dépend de la question de savoir si la preuve parle d'un mouvement ou d'une suite.",
+        },
+        { b: "h", t: "Objection 4 : le repos n'est pas un existant positif" },
+        {
+          b: "p",
+          t: "Cette objection vise la troisième prémisse, par son maillon le plus fragile. L'objecteur admet que le repos éternel ne cesserait pas **s'il était positif**, mais il nie qu'il le soit : s'il est une pure absence de mouvement, il pourrait cesser, comme cesse la non-existence éternelle du monde chez les créationnistes. Pour soutenir que le passage d'un état à un autre n'impose pas qu'un des états soit positif, il donne trois instances.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Instance 1 : impossibilité et possibilité", t: "Pour le créationniste, l'existence de corps éternels est impossible, puis devient possible. Or possibilité et impossibilité sont toutes deux négatives. La possibilité est la négation de la nécessité d'exister et de celle de ne pas exister ; l'impossibilité ne peut être positive, sinon son sujet (l'impossible, qui n'existe pas) n'existerait pas alors que son attribut existerait, ce qui ferait de l'attribut un être supérieur à son sujet. Donc deux états négatifs peuvent se remplacer." },
+            { titre: "Instance 2 : la science de Dieu", t: "Avant la création, Dieu n'avait pas connaissance de l'existence du monde (sinon il aurait cru à tort qu'il existait) ; après, il l'a. Ces deux états ne peuvent être positifs : sinon, l'essence de Dieu changerait, ce qui est impossible selon les philosophes. Donc ils sont négatifs." },
+            { titre: "Instance 3 : le lieu de la chaleur", t: "Un corps froid devient chaud : avant, il n'était pas le lieu (le support) de la chaleur ; ensuite, il l'est. Si « être le support de la chaleur » était un attribut positif, il faudrait un autre attribut pour que ce support en soit un, et ainsi à l'infini. Réplique : être le support de la chaleur et avoir la chaleur en soi sont la même chose. Contre-réplique : on peut connaître un accident sans savoir s'il est dans tel corps ; ce sont donc deux choses distinctes, et la régression revient." },
+          ],
+        },
+        {
+          b: "p",
+          t: "**Réponse de Rāzī.** Si l'un des deux états est positif, c'est ce que l'on voulait prouver ; sinon, l'autre état, qui nie le premier (non-existant et négatif), serait positif, car ce qui nie une chose non existante est existant. Donc l'un des deux au moins est positif. Quant aux trois instances, ce sont des objections à une évidence (*ḍarūrī*) : elles sont à rejeter.",
+        },
+        {
+          b: "piege",
+          titre: "L'évidence n'est pas une réfutation",
+          t: "Dire qu'une objection porte sur une évidence est une manière de refuser de discuter. Pour que cela soit un argument, il faudrait montrer pourquoi la proposition est évidente, et pourquoi l'objecteur la nie à tort. Rāzī applique la même méthode à la septième objection (voir plus bas) ; on comprend mieux sa position en la comparant à sa propre défense de la connaissance nécessaire (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » dans le domaine « Théorie de la connaissance »).",
+        },
+        {
+          b: "p",
+          t: "**Seconde forme.** L'objecteur reconnaît qu'un des deux états est positif mais conteste que les deux le soient : le mouvement et le repos n'ont pas la même nature. Deux preuves : (1) quand le corps atteint le second lieu, son mouvement se termine, et la fin d'une chose n'est pas la chose ; donc être dans le second lieu n'est pas du mouvement ; (2) le mouvement est l'acte de passer du premier au second lieu, qui précède l'être-dans-le-second-lieu ; ce n'est donc pas la même chose. Si l'un est positif, rien ne dit que l'autre l'est.",
+        },
+        {
+          b: "p",
+          t: "**Réponse de Rāzī (instant et continuité).** L'existence du corps au premier lieu s'achève en un instant, puis le temps continue : deux périodes séparées par un instant. À cet instant, le corps est-il au second lieu ? Si non, il serait sans lieu, ce qui est impossible. Il n'y a donc pas d'instant où le corps ne soit ni ici ni là, et l'on ne peut dire que le mouvement est un intervalle entre l'existence au premier lieu et au second. L'argument s'inspire de l'analyse aristotélicienne de l'instant du changement (*Physique*, VI, 5-6) ; il suppose que l'instant intermédiaire appartient à l'une des deux périodes. Voir « Le temps en logique » dans les logiques temporelles, qui traite des instants et des intervalles.",
+        },
+        { b: "h", t: "Objection 5 : un existant positif éternel peut cesser" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'objection", t: "Même si le repos est positif, une chose positive éternelle peut cesser. L'efficacité d'une cause peut dépendre d'une **condition négative**, non existante et éternelle. Les créationnistes admettent que la non-existence éternelle du monde cesse, et que l'efficacité d'une cause peut dépendre d'une condition négative éternelle (par exemple l'absence d'un empêchement). L'Être nécessaire pourrait donc être la cause d'un repos éternel dont l'efficacité dépend d'une condition négative éternelle ; quand la condition cesse, le repos cesse." },
+            { titre: "La réponse de Rāzī", t: "L'efficacité d'une cause ne peut dépendre d'une condition non existante : un non-existant accorderait alors l'existence à quelque chose (l'efficacité). Principe : le non-être n'a pas de pouvoir causal." },
+            { titre: "Ce qu'il faut en penser", t: "La réponse suppose qu'une condition négative est un « donneur d'existence ». Or l'objecteur n'en fait qu'une condition d'**absence d'empêchement** (ʿadam al-māniʿ). La distinction entre cause (ʿilla) et condition (sharṭ), étudiée dans « Causalité métaphysique : causes, conditions, préparation » (« Nécessaire, possible, cause et Dieu comme Être nécessaire »), est ici décisive : une condition n'est pas une cause." },
+          ],
+        },
+        { b: "h", t: "Objection 6 : des éternels positifs qui ont cessé" },
+        {
+          b: "p",
+          t: "L'objecteur cite des cas d'éternels positifs qui ont cessé. Si un seul est possible, le repos éternel pourrait cesser, et le principe « l'éternel positif ne cesse pas » n'est pas établi. Trois instances.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La science éternelle d'un futur", t: "De toute éternité, Dieu sait que le monde sera créé ; après la création, il sait que le monde existe, non plus qu'il existera. Une connaissance éternelle a cessé. L'objection touche le problème de la science divine des futurs : voir « Le temps en logique » (futurs contingents)." },
+            { titre: "La possibilité d'initier le monde", t: "Éternellement, Dieu a le pouvoir de créer le monde plus tard. Une fois le monde créé, il ne peut plus l'initier (on ne peut initier ce qui existe déjà). Une possibilité éternelle (positive) a cessé." },
+            { titre: "L'abrogation d'une loi", t: "L'abrogation (naskh) est la suppression d'une loi après qu'elle a existé. La loi abrogée était éternelle ou créée dans le temps. Elle ne peut être créée dans le temps, car Dieu viendrait alors à apprendre cette loi, ce qui supposerait un changement en lui. Elle était donc éternelle, puis a cessé." },
+          ],
+        },
+        {
+          b: "p",
+          t: "**Réponse de Rāzī.** Dans tous ces cas, ce qui paraissait exister n'existait pas vraiment : ce sont des **relations** (*iḍāfāt wa-nisab*), et les relations n'ont pas d'existence réelle dans le monde extérieur. La science de Dieu *que* le monde sera créé n'est pas une chose de plus en Dieu : c'est un rapport entre la science divine, qui ne change pas, et un événement futur. Cette réponse est cohérente avec la doctrine que les rapports sont des êtres de raison ; elle touche à la question de savoir comment la science divine, sans changer, atteint des événements qui changent. On la rencontre aussi dans la discussion des attributs (voir « Dieu, pouvoir et volonté chez al-Ījī »).",
+        },
+        { b: "h", t: "Objection 7 : tout repos peut-il cesser ?" },
+        {
+          b: "p",
+          t: "Elle vise le lemme L2 (voir « L'argument du repos ») : pour que la preuve soit valide, il faut que la majeure soit universelle (tout repos peut cesser). Or il pourrait y avoir des corps qui ne peuvent quitter leur lieu. La preuve théologique de L2 (les côtés d'un corps sont de même quiddité, donc ce qui est possible à l'un l'est à l'autre) suppose que tout corps a des côtés, donc est divisible ; mais les théologiens admettent la **partie indivisible**. Contradiction interne du kalām : soit la preuve échoue, soit la partie indivisible n'existe pas.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La réponse de Rāzī", t: "C'est une objection à une évidence : chacun sait que tout ce qui occupe de l'espace a deux côtés qui font face à des directions différentes." },
+            { titre: "Une distinction pour sauver la réponse", t: "On peut distinguer **avoir deux faces opposées** (orientation, ce que l'évidence assure) et **être divisible en deux parties** (ce que nie la partie indivisible). Un atome peut présenter deux directions sans avoir deux parties. La discussion a lieu dans la tradition : l'évidence ne tranche pas par elle-même la compatibilité entre côtés et indivisibilité." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Objection 2 : un corps éternel n'a pas d'avant ; Rāzī : il subsiste, donc il est en mouvement ou en repos.",
+            "Objection 3 : le mouvement n'est impossible ni par essence ni par accident ; Rāzī : possible sous condition d'être précédé de sa non-existence, donc impossible comme éternel.",
+            "Objection 4 : le repos est négatif ; Rāzī : au moins un des deux états est positif, et ils ont même nature (analyse de l'instant).",
+            "Objection 5 : une condition négative peut conditionner l'efficacité ; Rāzī : le non-être n'a pas de pouvoir causal.",
+            "Objection 6 : trois éternels qui cessent (science de Dieu, pouvoir d'initier, loi abrogée) ; Rāzī : ce sont des relations sans existence réelle.",
+            "Objection 7 : l'atome contredit la preuve par les côtés ; Rāzī : évidence ; distinction orientation et partie.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "atomes",
+      titre: "Atomisme et hylémorphisme",
+      blocs: [
+        {
+          b: "p",
+          t: "Deux théories de la composition des corps travaillent la preuve de Rāzī sans que celui-ci les nomme à chaque fois. L'une est celle du kalām, l'autre celle des falāsifa. Rāzī les a successivement soutenues et mises en doute ; sa propre évolution éclaire l'argument.",
+        },
+        {
+          b: "def",
+          titre: "jawhar fard (atome, partie indivisible)",
+          t: "Dans le kalām, le **jawhar fard** (ou *juzʾ lā yatajazzaʾ*) est la partie la plus petite d'un corps, qui n'a pas de parties et ne se divise pas, même par la pensée selon les ashʿarites. Les corps sont composés d'atomes ; les qualités (couleur, mouvement, repos) sont des accidents qui s'y attachent. Cette théorie s'oppose à celle d'Aristote, pour qui le continu est divisible à l'infini (*Physique*, VI, 1 : un continu n'est pas composé d'indivisibles).",
+        },
+        {
+          b: "def",
+          titre: "hylémorphisme (matière et forme)",
+          t: "La théorie des falāsifa, héritée d'Aristote : tout corps est un composé de **matière** (hylè), le substrat indéterminé, et de **forme** (morphè), ce qui le détermine. Pour Ibn Sīnā, la matière reçoit d'abord une forme corporelle, qui lui donne les dimensions, puis d'autres formes. Le corps est un continu, divisible à l'infini en puissance.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Atomisme : arguments", t: "Un corps composé doit l'être de parties simples, sinon on aurait une régression infinie de parties (c'est l'argument du lemme L2 chez Rāzī). La théorie rend aussi compte du changement (assemblage et séparation d'atomes) et prépare l'occasionnalisme : voir « Causalité naturelle et divine, occasionnalisme »." },
+            { titre: "Hylémorphisme : arguments", t: "Un corps a des côtés et des dimensions ; ce qui a des côtés a des parties. Une partie indivisible serait sans dimension ou, si elle en a, divisible. L'atomisme se heurte à des difficultés géométriques classiques (le contact d'une sphère et d'un plan, la diagonale d'un carré qu'on voudrait faire d'atomes)." },
+            { titre: "En méréologie", t: "La question réapparaît dans la logique moderne sous le nom d'atomisme ou de « gunk » (matière sans atomes) : voir « Atomes et divisibilité sans fin » dans la logique « Méréologie »." },
+          ],
+        },
+        { b: "h", t: "L'évolution de Rāzī" },
+        {
+          b: "p",
+          t: "Selon l'étude de Shihadeh, Rāzī soutient d'abord l'hylémorphisme et réfute l'atomisme dans les *Mabāḥith* ; il semble ensuite suspendre son jugement (*Mulakhkhaṣ*) ; il adopte enfin la physique atomiste et réfute l'hylémorphisme (*Muḥaṣṣal* ; *Arbaʿīn*), apparemment en dédiant un traité à l'existence de la partie indivisible (*Risālat ithbāt al-jawhar al-fard*, mentionné dans l'*Arbaʿīn*). La chronologie exacte de ces œuvres est discutée ; on ne retient que l'ordre des positions rapporté par cette étude.",
+        },
+        {
+          b: "p",
+          t: "Dans le *Dhamm al-ladhdhāt* (« Blâme des plaisirs de ce monde »), Rāzī cite cette controverse comme l'une de celles où la raison ne conclut pas : pour chacune des deux positions, les arguments paraissent très convaincants et reposent sur des prémisses réputées évidentes, mais accepter deux positions incompatibles serait irrationnel. Il range dans le même ensemble d'obscurités le temps, l'espace (makān, zamān) et la matière. Ce passage éclaire sa **tolérance** envers les falāsifa (voir « Éternité et tolérance théologique »).",
+        },
+        { b: "h", t: "Ce que la preuve doit à l'atome" },
+        {
+          b: "p",
+          t: "Le lemme L2 (tout repos peut cesser) est démontré par l'atome ; la septième objection retourne cette théorie contre la preuve. Si les corps sont composés de matière et de forme, la première preuve de L2 devient plus simple : un corps étendu a des côtés par définition, et ce qui est possible pour un côté l'est pour l'autre. La preuve de Rāzī n'est donc pas liée à l'atomisme : sous l'hylémorphisme, la première preuve de L2 fonctionne sans partie indivisible. La seconde, dialectique, s'adresse aux falāsifa dans leurs propres termes. La difficulté est surtout une difficulté interne à l'atomiste : peut-il dire qu'un atome a deux côtés ? On voit pourquoi la réponse « orientation, non partie » compte.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Atomisme (kalām) : les corps sont composés de parties indivisibles. Hylémorphisme (falāsifa) : les corps sont des composés de matière et de forme, divisibles à l'infini.",
+            "Rāzī : hylémorphisme dans les *Mabāḥith*, suspension dans le *Mulakhkhaṣ*, atomisme dans le *Muḥaṣṣal* et l'*Arbaʿīn* ; le *Dhamm al-ladhdhāt* cite la controverse comme impasse.",
+            "La preuve du repos n'est pas liée à l'atomisme : une seconde preuve du lemme L2 s'en passe.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "cosmologique",
+      titre: "L'argument cosmologique du kalām",
+      blocs: [
+        {
+          b: "p",
+          t: "Les preuves qu'on vient d'étudier servent une idée simple, qu'al-Ghazālī formule dans *al-Iqtiṣād fī l-iʿtiqād* et que William Lane Craig a présentée à la philosophie contemporaine dans *The Kalām Cosmological Argument* (1979) : tout ce qui commence a une cause ; le monde a commencé ; donc il a une cause. On l'appelle **argument cosmologique du kalām**, pour le distinguer de l'argument cosmologique d'Ibn Sīnā, fondé sur la contingence (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire »).",
+        },
+        {
+          b: "argument",
+          l: "po",
+          premisses: ["∀x(C(x) → A(x))", "C(monde)"],
+          conclusion: "A(monde)",
+          legende: "La forme de l'argument cosmologique du kalām. $C(x)$ : « x commence d'exister » ; $A(x)$ : « x a une cause » ; $monde$ : le monde (l'univers). Première prémisse : tout ce qui commence d'exister a une cause. Deuxième : le monde a commencé d'exister. Conclusion : le monde a une cause. La forme est une instanciation de l'universelle suivie d'un modus ponens ; elle est valide.",
+        },
+        {
+          b: "p",
+          t: "Le travail est dans les deux prémisses. La première est un principe de causalité ; la seconde est le résultat des preuves du chapitre. Chacune a ses adversaires, qui ne sont pas les mêmes.",
+        },
+        { b: "h", t: "Le soutien de la seconde prémisse" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Philosophique", t: "Un infini en acte ne peut exister (Philopon, al-Kindī, Ghazālī) ; une suite formée par addition successive ne peut être infinie (Craig) ; le présent ne peut pas être atteint depuis une suite sans début (Rāzī, preuve 6 ; Kant, thèse)." },
+            { titre: "Par le mouvement et le repos", t: "Rāzī évite les preuves de l'infini dans sa preuve 1 et son argument du repos : un corps éternel serait en mouvement ou en repos, et ni l'un ni l'autre ne peut être éternel." },
+            { titre: "Scientifique", t: "L'expansion de l'univers, l'extrapolation vers un état initial très dense (le Big Bang), les théorèmes de singularité et le théorème de Borde, Guth et Vilenkin (voir « La cosmologie contemporaine »). Craig y voit une confirmation ; les physiciens sont plus prudents." },
+          ],
+        },
+        { b: "h", t: "Les objections et les réponses" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Avicenne : le commencement n'est pas ce qui demande une cause", t: "Pour Ibn Sīnā, ce qui rend un être dépendant, c'est sa contingence, non son commencement. Un monde sans commencement aurait besoin d'une cause tout autant. L'argument du kalām prouve donc moins que celui d'Ibn Sīnā en un sens (il ne vise que le commencé), et plus en un autre (il exige un agent libre). Réponse du kalām : le commencement est la marque la plus visible de la contingence, et la preuve par l'imkān a ses propres difficultés (voir « Causalité métaphysique : causes, conditions, préparation » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »)." },
+            { titre: "Avicenne et Averroès : la volonté et le changement", t: "Un agent libre qui fait commencer le monde à un moment précis change : il n'agissait pas, puis il agit. Ibn Rushd (*Tahāfut al-tahāfut*) soutient que la volonté éternelle ne peut avoir un effet différé sans devenir une volonté qui change. Le kalām répond que la volonté éternelle peut viser un effet à un moment déterminé, comme la décision de quelqu'un de faire demain ce qu'il a décidé aujourd'hui ; voir « Le prépondérant (murajjiḥ) et le principe de raison »." },
+            { titre: "Averroès : des preuves qui ne démontrent pas", t: "Dans les *Manāhij al-adilla*, Ibn Rushd juge les preuves ashʿarites (accidents, atomes) ni démonstratives ni à la portée du grand nombre. La voie coranique, dit-il, est celle de la providence (ʿināya) et de l'invention (ikhtirāʿ) : l'ordre du monde montre qu'il est voulu et fait, sans qu'il faille trancher la question du commencement." },
+            { titre: "Hume et Anscombe : la première prémisse n'est pas évidente", t: "Hume (*Traité de la nature humaine*, I, III, 3, 1739-1740) nie que « tout ce qui commence a une cause » soit certain par intuition ou démonstration. Elizabeth Anscombe (1974) a montré que son argument ne prouve pas que l'on puisse concevoir un commencement sans cause, sans pour autant démontrer le principe. Craig tient le principe pour une vérité métaphysique appuyée sur l'expérience. Voir la discussion de Hume dans la section « Les objections et leurs réponses » du chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire »." },
+            { titre: "La physique quantique : des événements sans cause ?", t: "Certains phénomènes quantiques (la désintégration d'un noyau) paraissent indéterminés ; le vide quantique « produit » des particules. Craig répond que ce n'est pas un commencement à partir de rien : le vide quantique est un état physique, avec ses lois. On confond souvent « pas de cause déterminante » et « pas de cause du tout »." },
+            { titre: "Cantor : l'infini n'est pas contradictoire", t: "Les mathématiques admettent des infinis en acte sans contradiction. Craig répond que c'est un monde d'idées, non de choses : ce qui est possible en théorie des ensembles ne l'est pas pour des événements réels. Les critiques (Graham Oppy, Wes Morriston) tiennent cette distinction pour non établie." },
+            { titre: "Le temps : tensé ou non tensé", t: "L'argument de Craig sur la formation par addition suppose que le temps passe (théorie dite tensée : seul le présent est réel et le passé a été « formé » en s'écoulant). Si le passé et l'avenir existent au même titre que le présent (théorie non tensée, ou « bloc »), l'idée de « traverser » un infini perd son sens. L'argument dépend donc d'une philosophie du temps." },
+            { titre: "Une cause hors du temps ?", t: "Si le temps commence avec le monde, la cause du monde n'est pas dans le temps. Comment une cause hors du temps produit-elle un effet commencé ? Le kalām répond par la liberté : un agent voulant choisit de faire exister. L'objection reste la même que celle d'Ibn Sīnā : qu'est-ce qui fait que cette volonté s'exerce « maintenant » ? Le chapitre « Le compte platonicien du temps chez Rāzī » étudie la création du temps." },
+            { titre: "De la cause à Dieu", t: "L'argument conclut à une cause, non à un Dieu personnel. Pour aller plus loin, on ajoute que la cause est sans commencement (sinon régression), libre (sinon l'effet serait éternel), puissante, sans corps. C'est ce travail que fait al-Ījī (voir « Dieu, pouvoir et volonté chez al-Ījī »)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Ce que ce débat apporte à la théologie islamique",
+          t: "Il montre d'abord que la thèse du ḥudūth n'est pas une évidence mais une conclusion qui demande des prémisses, dont plusieurs sont discutables. Il montre ensuite qu'on peut établir l'existence de Dieu **sans** passer par le commencement du monde : c'est la voie d'Ibn Sīnā par l'imkān, que Rāzī adopte dans plusieurs œuvres (voir la section « Les preuves d'Avicenne, d'al-Ījī et de Rāzī » du chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Il montre enfin ce que le kalām a de propre : une théorie de l'agent libre (mukhtār), qui rend compte d'un monde commencé alors que Dieu est éternel. Le débat ne dépend pas de la foi pour être mené : il se mène par des arguments, et ses adversaires, Avicenne et Averroès en tête, ne sont pas des athées.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Argument cosmologique du kalām : tout ce qui commence a une cause ; le monde a commencé ; donc il a une cause (Ghazālī, puis Craig, 1979).",
+            "Prémisse 2 soutenue par l'infini (Philopon, Ghazālī, Rāzī, Craig), par le mouvement et le repos (Rāzī), par la cosmologie.",
+            "Objections : Avicenne (la contingence suffit), Averroès (volonté et changement ; preuves non démonstratives), Hume et Anscombe (principe), quantique, Cantor, théorie du temps.",
+            "L'argument conclut à une cause ; l'identification à Dieu demande un travail de plus.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "kant",
+      titre: "Kant : la première antinomie",
+      blocs: [
+        {
+          b: "p",
+          t: "Dans la *Critique de la raison pure* (1781, 2e édition 1787), « Dialectique transcendantale », Kant (1724-1804) montre que la raison, quand elle veut penser le monde comme un tout, produit des **antinomies** : deux thèses contraires, chacune démontrée. La première porte sur le commencement. Elle oppose, au nom de la raison pure, deux affirmations.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Thèse", t: "Le monde a un commencement dans le temps, et il est aussi limité dans l'espace." },
+            { titre: "Antithèse", t: "Le monde n'a ni commencement ni limites dans l'espace ; il est infini aussi bien par rapport au temps que par rapport à l'espace." },
+          ],
+        },
+        { b: "h", t: "La preuve de la thèse" },
+        {
+          b: "argument",
+          premisses: ["p → q", "q → ¬r", "r"],
+          conclusion: "¬p",
+          legende: "La thèse de Kant (temps). $p$ : « le monde n'a pas de commencement » ; $q$ : « une série infinie d'états du monde s'est écoulée, donc est achevée » ; $r$ : « une série infinie ne peut jamais être achevée par une synthèse successive ». Si le monde n'a pas de commencement, une suite infinie d'états s'est écoulée ; or une suite infinie ne peut jamais être achevée ; donc ce n'est pas le cas.",
+        },
+        {
+          b: "p",
+          t: "Jean Alphonse résume la thèse kalāmique dans la même ligne : le monde a un commencement dans le temps et une limite dans l'espace, alors que sa source n'a ni commencement ni limite. C'est, à peu près mot pour mot, la sixième preuve de Rāzī (« l'infini ne s'achève pas ») et la preuve de Philopon et d'al-Ghazālī. Kant la tient pour démonstrative, au sein de la raison pure.",
+        },
+        { b: "h", t: "La preuve de l'antithèse" },
+        {
+          b: "argument",
+          premisses: ["b → v", "v → w", "w → ¬b"],
+          conclusion: "¬b",
+          legende: "L'antithèse de Kant (temps). $b$ : « le monde a un commencement » ; $v$ : « un temps vide précède le monde » ; $w$ : « rien ne peut naître dans un temps vide, car aucune partie de ce temps ne distingue l'existence de la non-existence » ; $¬b$ : si rien ne peut naître dans le temps vide, le monde n'a pas pu y commencer. Donc le monde n'a pas de commencement.",
+        },
+        {
+          b: "p",
+          t: "C'est, sous une autre forme, l'argument d'Ibn Sīnā : le monde, s'il commence, commence à un moment que rien ne distingue des autres. La réponse du kalām (al-Ghazālī) est que la volonté choisit, et que le temps vide est une représentation de l'imagination. Kant, lui, cherche cette condition dans le temps lui-même, et ne la trouve pas.",
+        },
+        { b: "h", t: "La solution de Kant" },
+        {
+          b: "p",
+          t: "Kant ne tranche pas entre les deux. Il soutient que les deux preuves reposent sur une fausse hypothèse : le monde comme **totalité donnée**. Le monde n'est pas un objet d'expérience possible ; il est une idée de la raison. Nous n'avons que des phénomènes, que nous relions en une régression qui ne finit pas : cette régression est **indéfinie**, non infinie en acte. Les deux thèses sont donc fausses (pour les antinomies dites mathématiques), ou plutôt mal posées. Voir « Introduction à la métaphysique et son histoire » pour la place des antinomies dans la critique kantienne de la métaphysique.",
+        },
+        {
+          b: "p",
+          t: "La thèse parle aussi de l'espace : le monde serait limité. L'analogie avec la finitude du cosmos aristotélicien est claire. Les cosmologies modernes distinguent « fini » et « sans bord » : une sphère a une surface finie et pas de frontière ; ce que l'on dit de l'espace n'oblige donc pas à poser un « hors-monde » (comparer avec la question du hors-cosmos chez Rāzī, « Le lieu selon Rāzī : l'attaque de la théorie de la surface »).",
+        },
+        {
+          b: "piege",
+          titre: "Kant ne prouve pas que le monde est éternel",
+          t: "L'antinomie ne dit pas que le monde est éternel, ni qu'il a commencé : elle dit que la raison seule ne peut décider. Utiliser Kant contre le ḥudūth (« même Kant a montré qu'on peut prouver l'inverse ») est aussi faux que l'invoquer en sa faveur. En revanche, l'antinomie montre qu'une preuve par la seule raison du commencement du monde a un adversaire de même force. C'est l'aveu que fait, à sa manière, la tolérance de Rāzī.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Première antinomie : thèse (le monde a un commencement et une limite) et antithèse (il n'a ni l'un ni l'autre).",
+            "Thèse : l'infini écoulé est impossible (Rāzī, preuve 6) ; antithèse : rien ne naît dans un temps vide (Ibn Sīnā).",
+            "Solution : le monde n'est pas un tout donné ; les deux thèses sont fausses ou mal posées.",
+            "Les deux arguments sont valides ; leurs prémisses sont discutables (Cantor contre la thèse ; la volonté contre l'antithèse).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "cosmologie",
+      titre: "La cosmologie contemporaine",
+      blocs: [
+        {
+          b: "p",
+          t: "La physique du XXe siècle a rendu la question du commencement du monde en partie empirique. Elle n'a pas pour autant tranché la question philosophique que posent le kalām et les falāsifa, car les mots « commencement » et « rien » n'ont pas, en physique, le sens qu'ils ont en métaphysique.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'expansion et le Big Bang", t: "Georges Lemaître (1927) montre que les équations d'Einstein décrivent un univers en expansion ; Edwin Hubble (1929) observe que les galaxies s'éloignent. En remontant le temps, l'univers est plus dense et plus chaud : Lemaître propose en 1931 l'« atome primitif ». En 1949, Fred Hoyle, partisan d'un univers stationnaire, forge, à la radio de la BBC, le mot « Big Bang ». Le rayonnement fossile (Penzias et Wilson, 1965) départage les deux modèles. L'âge de l'univers est d'environ 13,8 milliards d'années." },
+            { titre: "Les théorèmes de singularité", t: "Penrose (1965) puis Hawking et Penrose (1970) montrent que, dans la relativité générale, un univers en expansion remonte à une singularité : un point où les équations cessent de valoir. La plupart des physiciens y lisent la limite de la théorie, non un commencement réel : une théorie quantique de la gravitation devrait dire ce qui se passe à de telles échelles." },
+            { titre: "Le théorème de Borde, Guth et Vilenkin (2003)", t: "Tout univers qui se dilate en moyenne ne peut être éternel dans le passé : il est incomplet dans le passé le long de trajectoires, et il faut autre chose qu'une expansion continue pour le prolonger. Alexander Vilenkin y voit une difficulté sérieuse pour les modèles sans commencement. Le théorème ne s'applique pas aux modèles qui n'étaient pas en expansion avant, ni à ceux où la gravité quantique intervient." },
+            { titre: "Des modèles sans commencement", t: "Univers cyclique ou à rebonds (Steinhardt et Turok, 2002 ; gravité quantique à boucles), univers « émergent » (Ellis et Maartens), fluctuation d'un état éternel (Carroll et Chen, 2004), cosmologie conforme cyclique (Penrose). Aucun n'est confirmé. Leur existence montre que le Big Bang, tel que la théorie le décrit, n'impose pas un commencement absolu." },
+            { titre: "Le « rien » de la physique", t: "James Hartle et Stephen Hawking (1983) proposent un univers sans bord : le temps y devient comme une dimension d'espace près de l'origine, de sorte qu'il n'y a pas de premier instant. Vilenkin (1982) parle d'un univers surgissant d'un « rien », qui est un état quantique sans espace-temps mais régi par des lois. Le philosophe David Albert (2012) fait remarquer, à propos de Krauss, que ce « rien » n'est pas le néant : il contient des lois, des champs, des possibilités." },
+            { titre: "L'entropie", t: "Un argument ancien (Thomson, Clausius, XIXe siècle) tient qu'un univers éternel aurait déjà atteint l'équilibre thermique, qu'il n'a pas atteint. Réponses : l'expansion et la gravité changent la donne ; un univers cyclique pourrait remettre à zéro l'entropie. Le débat n'est pas clos." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "Le Big Bang n'est pas une création ex nihilo",
+          t: "Le Big Bang est la phase chaude et dense d'un modèle de l'univers ; il n'est pas un événement du temps qui se serait produit « à partir de rien ». Le pape Pie XII, en 1951, s'est appuyé sur lui pour parler de création ; Lemaître lui-même a pris ses distances avec ce rapprochement, jugeant que la science physique et la création relevaient de deux ordres. Les théologiens de l'islam ont raison de se méfier d'un concordisme qui lit les équations dans les textes ; ils ont aussi raison de remarquer qu'un commencement physique, s'il existe, appelle la question de sa cause.",
+        },
+        {
+          b: "p",
+          t: "Pour le kalām, le commencement est **absolu** : avant lui, il n'y a pas de monde. La physique parle d'un **commencement du modèle** : la description par l'espace-temps ne se poursuit pas au-delà d'une certaine limite. Entre les deux, il faut une thèse philosophique sur la nature du temps. Si le temps commence avec le monde, « avant le Big Bang » n'a pas de sens, comme le disent Augustin et Hawking ; si le temps est une durée qui précède le monde, la physique n'en parle pas. Cette question est celle du chapitre « Le compte platonicien du temps chez Rāzī ».",
+        },
+        {
+          b: "rem",
+          titre: "Ce que la cosmologie ne peut pas faire",
+          t: "Elle ne peut pas montrer qu'un infini actuel est impossible : ce serait une thèse de métaphysique ou de mathématiques. Elle ne peut pas non plus dire pourquoi il y a quelque chose plutôt que rien : la question de la raison du monde (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire ») reste posée, que le monde ait commencé ou non. Un monde sans commencement n'échappe pas à la question « pourquoi ? » ; un monde commencé n'y répond pas à lui seul.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le Big Bang, l'expansion, le rayonnement fossile : le modèle remonte à un état très dense, il y a environ 13,8 milliards d'années.",
+            "Théorèmes de singularité et théorème de Borde, Guth et Vilenkin : indices d'un commencement du modèle ; ils ne s'appliquent pas à tous les modèles.",
+            "Modèles sans commencement : cycliques, émergents, sans bord ; aucun n'est confirmé.",
+            "Le « rien » des physiciens est un état quantique, non le néant ; le Big Bang n'est pas la création ex nihilo.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "tolerance",
+      titre: "Éternité et tolérance théologique",
+      blocs: [
+        {
+          b: "p",
+          t: "Ce chapitre a présenté des preuves que Rāzī juge solides. Pourtant, dans d'autres textes, Rāzī est beaucoup plus réservé : devant la question de l'éternité du monde (la « pré-éternité »), il écrit que toutes les preuves rationnelles et révélées sont non concluantes. Cette tension n'est pas une contradiction : elle montre comment il hiérarchise ses certitudes.",
+        },
+        {
+          b: "histoire",
+          titre: "Le texte de Rāzī",
+          t: "Dans les *Maṭālib* (IV, 426) et le *Tafsīr* (II, 52-53), après avoir résumé les positions et leurs aspects louables et blâmables, Rāzī dit que les « gens de la perplexité » diront : ces preuves ne sont pas assez claires pour dissiper le doute et exclure les excuses ; celui qui est miséricordieux et magnanime doit excuser celui qui se trompe. L'étude de Shihadeh souligne le contraste avec al-Ghazālī, qui, sorti de sa brève période de doute avec des certitudes fermes, déclare les falāsifa incroyants pour avoir soutenu que le monde est pré-éternel.",
+        },
+        {
+          b: "p",
+          t: "L'enjeu n'est pas seulement intellectuel. Dans le *Tahāfut al-falāsifa*, al-Ghazālī a conclu en déclarant incroyants (takfīr) les falāsifa sur trois thèses : l'éternité du monde, la science divine limitée aux universaux (Dieu ignorerait les particuliers), le refus de la résurrection des corps (seules les âmes ressusciteraient). Le *Fayṣal al-tafriqa* revient sur la question. Pour lui, ces thèses contredisent ce que la révélation enseigne et ce que les musulmans tiennent d'un commun accord (ijmāʿ), et placent leurs tenants hors de la communauté.",
+        },
+        {
+          b: "argument",
+          premisses: ["p", "p → q", "q → r"],
+          conclusion: "r",
+          legende: "L'argument de l'excuse de l'erreur chez Rāzī. $p$ : « les preuves sur l'éternité du monde ne sont pas décisives » ; $q$ : « une erreur sur ce qui n'est pas établi de façon décisive est excusable » ; $r$ : « on ne doit pas déclarer incroyant celui qui s'y trompe ». La chaîne est un double modus ponens. La force de l'argument est dans $q$, un principe de droit (fiqh) que le kalām ancien n'appliquait pas aux questions de croyance.",
+        },
+        {
+          b: "p",
+          t: "Rāzī ne renonce pas à sa conviction : il tient le monde pour originé et le prouve. Ce qu'il distingue, c'est la **conviction** et le **statut de la preuve**. Une conviction peut être juste sans que ses preuves aient la force d'une démonstration ; et l'on ne peut exclure de la communauté quelqu'un qui n'a pas été dépassé par une démonstration. Cette tolérance fondée sur le doute était courante dans le fiqh ; elle était étrangère au kalām plus ancien.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ghazālī (1058-1111)", t: "Déclare incroyants les falāsifa sur trois thèses, dont l'éternité du monde. Il juge ses propres preuves, sur ce point, concluantes (*Tahāfut*, première discussion)." },
+            { titre: "Rāzī (1149-1210)", t: "Tient le monde pour originé et en donne des preuves, mais admet qu'aucune preuve, rationnelle ou révélée, n'est décisive sur la pré-éternité ; il juge qu'on doit excuser celui qui se trompe." },
+            { titre: "Ibn Rushd (1126-1198)", t: "Dans le *Faṣl al-maqāl*, il soutient que le désaccord entre théologiens et philosophes sur ce point est moins profond qu'on ne le dit, que le monde est pour tous ceux-là l'œuvre de Dieu, et qu'un consensus qui permettrait le takfīr n'existe pas sur des questions théoriques de ce genre." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Ce que cela apporte à la théologie",
+          t: "Cet épisode montre qu'on peut défendre la création dans le temps avec des preuves, sans faire dépendre la foi de ces preuves. La foi en Dieu créateur, et la responsabilité devant lui, ne sont pas mises en jeu par l'issue de ce débat ; c'est une des raisons pour lesquelles Rāzī peut dire ce qu'il dit. Il serait faux d'y voir un relativisme : Rāzī exclut l'athéisme comme la position « la plus éloignée de la raison » (voir « Cosmogonie »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Rāzī prouve le ḥudūth, mais juge qu'aucune preuve sur la pré-éternité n'est décisive : on doit excuser celui qui se trompe.",
+            "Ghazālī déclare incroyants les falāsifa sur l'éternité du monde, la science des particuliers et la résurrection.",
+            "Ibn Rushd conteste le consensus qui autoriserait le takfīr.",
+            "L'argument de l'excuse : preuves non décisives, erreur excusable, donc pas de takfīr.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "cosmogonie",
+      titre: "Cosmogonie",
+      blocs: [
+        {
+          b: "p",
+          t: "On distingue deux disciplines. La **cosmogonie** est le récit ou la théorie de l'*origine* du monde (la *Théogonie* d'Hésiode, la Genèse, les versets coraniques sur la création) ; la **cosmologie** est la science de la structure et de l'évolution de l'univers (Big Bang, relativité générale). Jean Alphonse écrit que la cosmogonie « n'est pas fondée sur la science mais sur l'existence première de l'être » : elle relie les connaissances physiques de l'expérience et les connaissances métaphysiques de l'existence. On peut donc la lire comme une réponse à deux questions différentes : *comment le monde évolue-t-il ?* et *pourquoi y a-t-il quelque chose ?*",
+        },
+        { b: "h", t: "La création dans le Coran" },
+        {
+          b: "p",
+          t: "Le Coran parle du commencement du monde en termes d'images et de gestes plutôt que de théorie. Quelques versets sont au cœur des commentaires des théologiens et des philosophes.",
+        },
+        {
+          b: "p",
+          t: "أَوَلَمْ يَرَ ٱلَّذِينَ كَفَرُوٓا۟ أَنَّ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ كَانَتَا رَتْقًا فَفَتَقْنَٰهُمَا وَجَعَلْنَا مِنَ ٱلْمَآءِ كُلَّ شَىْءٍ حَىٍّ أَفَلَا يُؤْمِنُونَ (21:30) : « Ceux qui ont mécru n'ont-ils pas vu que les cieux et la terre formaient une masse compacte, que Nous avons séparée, et que Nous avons fait de l'eau toute chose vivante ? Ne croiront-ils donc pas ? »",
+        },
+        {
+          b: "p",
+          t: "ثُمَّ ٱسْتَوَىٰٓ إِلَى ٱلسَّمَآءِ وَهِىَ دُخَانٌ فَقَالَ لَهَا وَلِلْأَرْضِ ٱئْتِيَا طَوْعًا أَوْ كَرْهًا قَالَتَآ أَتَيْنَا طَآئِعِينَ (41:11) : « Puis Il se tourna vers le ciel, qui était fumée, et Il lui dit, ainsi qu'à la terre : “Venez, de gré ou de force.” Elles dirent : “Nous venons, obéissantes.” »",
+        },
+        {
+          b: "p",
+          t: "وَهُوَ ٱلَّذِى خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ فِى سِتَّةِ أَيَّامٍ وَكَانَ عَرْشُهُۥ عَلَى ٱلْمَآءِ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا وَلَئِن قُلْتَ إِنَّكُم مَّبْعُوثُونَ مِنۢ بَعْدِ ٱلْمَوْتِ لَيَقُولَنَّ ٱلَّذِينَ كَفَرُوٓا۟ إِنْ هَٰذَآ إِلَّا سِحْرٌ مُّبِينٌ (11:7) : « C'est Lui qui a créé les cieux et la terre en six jours — alors que Son Trône était sur l'eau — afin de vous éprouver, [pour voir] qui de vous est le meilleur en œuvres. Et si tu dis : “Vous serez ressuscités après la mort”, ceux qui ont mécru diront : “Ce n'est là que magie évidente.” »",
+        },
+        {
+          b: "p",
+          t: "قُلْ سِيرُوا۟ فِى ٱلْأَرْضِ فَٱنظُرُوا۟ كَيْفَ بَدَأَ ٱلْخَلْقَ ثُمَّ ٱللَّهُ يُنشِئُ ٱلنَّشْأَةَ ٱلْءَاخِرَةَ إِنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ (29:20) : « Dis : “Parcourez la terre et regardez comment Il a commencé la création ; puis Dieu fera naître la création dernière. Dieu est capable de toute chose.” »",
+        },
+        {
+          b: "p",
+          t: "Les falāsifa et les théologiens ne les lisent pas de la même manière. Ibn Rushd (*Faṣl al-maqāl*) s'appuie sur des versets comme 11:7 et 41:11 : ils mentionnent l'eau, le Trône, la fumée comme des réalités déjà là quand les cieux et la terre sont faits, ce qui indique, dit-il, que le texte n'affirme pas que rien d'autre que Dieu ne précédait ce monde. Les théologiens y lisent plutôt les étapes d'une création qui suit la non-existence. Un hadith rapporté par al-Bukhārī (n° 3191) dit que Dieu était, qu'il n'y avait rien avant Lui (les versions varient : « rien d'autre que Lui », « rien avec Lui »), et que Son Trône était sur l'eau ; Ibn Taymiyya s'en autorise pour soutenir que la création, comme **acte** de Dieu, n'a pas de premier terme, alors que les théologiens y lisent l'affirmation que Dieu seul existait avant le monde. Le texte ne tranche pas par sa seule lettre.",
+        },
+        {
+          b: "piege",
+          titre: "Lire la physique dans les versets ?",
+          t: "Il est tentant de lire dans 21:30 le Big Bang (la « masse compacte » séparée) et dans 41:11 le gaz primordial (la « fumée »). Cette lecture, le concordisme, a deux défauts : elle suit la science d'aujourd'hui, qui peut changer ; elle ne dit pas ce que les commentateurs anciens y lisaient. L'exégèse ancienne, rapportée à Ibn ʿAbbās, voit dans 21:30 la séparation d'un ciel qui ne faisait pas pleuvoir et d'une terre qui ne produisait rien, que la pluie et les plantes ont rendus fertiles ; d'autres y lisent une séparation originelle des éléments du monde. Les versets appellent à regarder la création pour croire (29:20), non à reconstituer un calendrier.",
+        },
+        { b: "h", t: "Changement ou création : le principe de transformation" },
+        {
+          b: "p",
+          t: "Jean Alphonse oppose un **principe de transformation** (un donné qui se transforme) à un **principe de génération** (l'existence même). Le premier est celui de la physique ancienne : *rien ne naît de rien et rien ne retourne au néant* (Parménide, Mélissos, Lucrèce). Plotin, dans le traité sur la matière (*Ennéades*, II, 4), soutient que le substrat des formes ne peut ni disparaître ni venir du néant. Il ne faut pas lui prêter une « conservation » au sens moderne.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Changement", t: "La transformation d'un substrat qui subsiste : le bronze devient statue. Pour l'expliquer, on suppose un donné préexistant." },
+            { titre: "Création", t: "La production d'un substrat lui-même. La doctrine de la création *ex nihilo* (*khalq min ʿadam*) vise ce second sens : Dieu ne façonne pas une matière préexistante, il fait exister." },
+            { titre: "Les Grecs", t: "Pour Aristote, le monde et la matière sont incréés ; chez Platon, le démiurge travaille un matériau préexistant. La création *ex nihilo* est une thèse neuve que les religions révélées opposent à cette éternité de la matière." },
+            { titre: "Les falāsifa", t: "Pour Ibn Sīnā, même la matière dépend de Dieu, par la médiation des intelligences : il n'y a aucun substrat incréé, mais la dépendance est éternelle." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "« De rien » : le non-existant est-il une chose ?",
+          t: "Pour les muʿtazilites de Basra (Abū Hāshim al-Jubbāʾī), le possible non existant a déjà un statut déterminé : il est une « chose » avec une essence, que Dieu fait exister. Pour les ashʿarites, ce statut n'existe pas : le non-existant n'est rien. Selon la première position, la création donne l'existence à une essence déjà fixée ; selon la seconde, elle est « de rien » au sens plein. Le débat est parallèle à celui sur la nature du repos (privation ou état positif) étudié dans « L'argument du repos ».",
+        },
+        {
+          b: "p",
+          t: "Jean Alphonse tire de cette distinction un argument : *tout ce qui commence a une naissance et une fin ; les choses ne peuvent venir du néant ; donc elles dépendent d'une existence sans commencement ni fin*. Il faut en voir le point faible.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Ce qui est dans le temps a un moment antérieur où il n'était pas.",
+            "Ce qui vient à être ne vient pas du néant.",
+            "Donc ce qui commence provient de quelque chose d'antérieur.",
+            "Pour conclure qu'il existe un **fond éternel**, il faut ajouter : la chaîne des provenances ne remonte pas à l'infini (ni ne tourne en rond).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les trois premières lignes sont acceptables pour tout le monde ; la quatrième est la question même du chapitre. Sans elle, l'argument reste compatible avec une remontée infinie de provenances. Avec elle, il conclut à un fond éternel, pas à un Dieu personnel : ce fond peut être un monde éternel, une matière première, ou un Créateur. L'argument ne choisit pas entre ces trois options.",
+        },
+        { b: "h", t: "Le temps et l'espace ne précèdent pas les choses" },
+        {
+          b: "p",
+          t: "Jean Alphonse affirme que l'espace et la temporalité ne précèdent pas la première chose : ce sont des déterminations **relationnelles** (durées, distances entre choses). C'est la théorie relationnelle de l'espace et du temps de Leibniz, dans sa correspondance avec Samuel Clarke (1715-1716), contre l'espace absolu de Newton : sans choses, il n'y aurait ni espace ni temps. Augustin l'avait dit avant lui : Dieu a créé le temps (*Confessions*, XI, 13-14), et le monde a été fait « non dans le temps, mais avec le temps » (*Cité de Dieu*, XI, 6). La physique relativiste lui donne un écho : le Big Bang est l'origine de l'espace-temps, non un événement dans un espace-temps déjà là.",
+        },
+        {
+          b: "p",
+          t: "Cette thèse répond à deux objections de ce chapitre : l'« avant » des falāsifa (qui suppose du temps avant le monde) et le « temps vide » de l'antithèse de Kant. Si le temps naît avec les choses, il n'y a pas de temps vide où Dieu aurait attendu. Elle n'est pas neutre : pour Rāzī, le temps est une durée réelle (sa « durée autosubsistante »), non une simple relation entre choses ; voir « Le compte platonicien du temps chez Rāzī » (sections « La durée autosubsistante » et « Création du temps »). Le cadre classique du débat sur l'espace est donné dans « Du cosmos médiéval à Newton et Leibniz ».",
+        },
+        { b: "h", t: "La raison du monde hors de l'espace-temps" },
+        {
+          b: "p",
+          t: "Dans le même esprit, Jean Alphonse soutient que la raison d'être du monde ne peut pas se trouver dans son propre continuum spatio-temporel : il faut une transcendance de la nature. Éternité et infinité sont, pour lui, des « plénitudes » qui rendent possibles le temps et l'espace, lesquels portent la marque de limites. Le vocabulaire est celui de l'auteur ; l'idée est celle de l'argument de la contingence.",
+        },
+        {
+          b: "argument",
+          premisses: ["p", "p → q"],
+          conclusion: "q",
+          legende: "L'argument de la contingence, en forme réduite. $p$ : « le monde spatio-temporel est conditionné (limité, dépendant) » ; $q$ : « il existe un inconditionné, hors de l'espace-temps, qui est sa raison ». La deuxième prémisse est le principe que le conditionné suppose l'inconditionné, c'est-à-dire un principe de raison suffisante. La forme est un modus ponens ; toute la charge est dans $p → q$. Voir « Les arguments modaux » dans la logique modale et « Nécessaire, possible, cause et Dieu comme Être nécessaire ».",
+        },
+        {
+          b: "p",
+          t: "Kant objecte que le principe n'est pas une loi des choses mais un besoin de la raison (voir la quatrième antinomie et les objections du chapitre de métaphysique). Le lecteur retient qu'on peut tenir que le monde a besoin d'une raison hors de lui **sans** dire qu'il a commencé.",
+        },
+        { b: "h", t: "La carte de Rāzī : qui explique l'existence du monde, et comment" },
+        {
+          b: "p",
+          t: "Dans le *Dhamm al-ladhdhāt* (37-39), Rāzī dresse la carte des positions sur l'origine du monde et du mal, pour montrer combien les grandes questions sont disputées. Les voici, rendues en cartes.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Les athées", t: "Rien ne produit le monde. (a) Les corps sont nécessaires en eux-mêmes ; (b) leur existence l'emporte sur leur non-existence ; (c) ils sont originés dans le temps, sans cause." },
+            { titre: "2. Une Première Cause nécessaire par essence", t: "(a) Elle ne produit qu'un seul effet (la plupart des falāsifa) ; (b) elle peut en produire plusieurs." },
+            { titre: "3. Un Créateur doté de choix, soucieux du bien de l'homme", t: "(a) Les dualistes : deux dieux, un bon et un mauvais. (b) Abū Bakr al-Rāzī : le monde naît quand l'âme, par ignorance, s'est liée à la matière. (c) Les muʿtazilites : la souffrance n'est pas un mal, car Dieu la compense. (d) Le monde est surtout bon et le meilleur possible : ne pas le créer eût été un grand mal (optimisme que l'étude propose, avec réserve, d'attribuer à al-Ghazālī)." },
+            { titre: "4. Un Créateur agent volontaire, sans égard au bien humain", t: "Il accorde parfois des bienfaits, parfois des maux. (a) Certains nient la prophétie, l'au-delà et l'obligation religieuse ; (b) d'autres affirment la prophétie et l'obligation : c'est la position de Rāzī." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Rāzī réfute **les athées** : leur position est, dit-il, la plus éloignée de la raison et du bon sens (*Dhamm*, 40). Le besoin des existants d'un producteur se prouve par la contingence des corps. Pour les trois autres positions, il ne conclut pas : il renvoie aux *Maṭālib* (III, 77-100 ; IV, 373-397) et reconnaît que même la position qu'il adopte a ses obscurités. Le schéma de la preuve par la contingence, tel qu'il le donne, tient en trois lignes.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Les corps sont contingents (possibles).",
+            "Ce qui est contingent a besoin d'un producteur (murajjiḥ).",
+            "Donc les corps ont un producteur.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans les pages voisines, Rāzī observe que le mal ne pose problème qu'à qui tient deux thèses à la fois : que Dieu est un agent volontaire, et que le bien et le mal sont des valeurs objectives (réalisme moral). Ibn Sīnā n'en tient aucune : sa Première Cause est une cause nécessitante, non un agent volontaire, et il n'est pas réaliste moral. Pourquoi, dès lors, tente-t-il une théodicée ? Le problème est celui des muʿtazilites, qui tiennent les deux thèses. La distinction entre mūjib et mukhtār sert donc aussi à situer qui doit rendre compte du mal.",
+        },
+        {
+          b: "p",
+          t: "Le développement est dans les *Maṭālib* (I, 74-90) et dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire ». Les quatre positions du *Dhamm* se prolongent dans « Finalité, ordre du monde et théodicée » (domaine « Philosophie de la nature »), qui traite du mal et du meilleur des mondes. Ce qu'il faut retenir ici : Rāzī ne met pas en doute que le monde ait une cause ; il montre qu'on peut mettre en doute presque tout le reste.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Cosmogonie : récit ou théorie de l'origine ; cosmologie : science de la structure et de l'évolution de l'univers.",
+            "Changement (transformation d'un substrat) ≠ création (production du substrat) ; la création ex nihilo est la thèse propre aux religions révélées.",
+            "Le temps et l'espace comme relations : une réponse à l'« avant » et au « temps vide », mais incompatible avec la durée autosubsistante de Rāzī.",
+            "Rāzī réfute l'athéisme par la contingence et tient les autres positions pour obscures ; il adopte celle d'un Créateur volontaire qui envoie des prophètes.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    {
+      id: "e01",
+      niveau: 1,
+      notions: ["vocabulaire"],
+      type: "qcm",
+      question: "Que désigne le mot qidam dans ce chapitre ?",
+      options: [
+        o("Ce qui n'est précédé par rien", "Le qidam est l'éternité au sens de ce qui n'a pas de commencement : rien ne le précède.", true),
+        o("Ce qui n'a pas de fin", "C'est l'abad, l'éternité tournée vers l'avenir. Le qidam parle du passé : ce qui n'a pas de commencement."),
+        o("Ce qui a été créé dans le temps", "C'est le ḥudūth (le commencement) : le contraire du qidam."),
+        o("Ce qui existe par un autre", "C'est le mumkin devenu nécessaire par un autre : un statut modal, qui n'est ni éternel ni commencé par lui-même."),
+      ],
+    },
+    {
+      id: "e02",
+      niveau: 1,
+      notions: ["vocabulaire", "positions"],
+      type: "vraifaux",
+      affirmation: "Pour Ibn Sīnā, dire que le monde est ḥādith dhātī, c'est dire qu'il a commencé dans le temps.",
+      juste: false,
+      pourquoi: "Le ḥudūth dhātī est un commencement par le rang, non par le temps : le monde dépend de Dieu par son essence (possible par soi, nécessaire par un autre), et cette dépendance est éternelle. C'est le ḥudūth zamānī qui dit que le monde a commencé dans le temps.",
+    },
+    {
+      id: "e03",
+      niveau: 1,
+      notions: ["positions", "vocabulaire"],
+      type: "qcm",
+      question: "Qui soutient que le monde a eu un commencement dans le temps (ḥudūth zamānī) ?",
+      options: [
+        o("Les mutakallimūn, comme al-Ghazālī et Rāzī", "Les théologiens du kalām tiennent que Dieu existait seul puis a fait exister le monde par un choix libre.", true),
+        o("Ibn Sīnā", "Ibn Sīnā tient le monde pour éternel et dépendant de Dieu (ḥudūth dhātī)."),
+        o("Aristote", "Aristote tient le mouvement, le temps et le monde pour sans commencement."),
+        o("Les matérialistes (dahriyya)", "Ils disent que le monde est éternel et que seul le temps détruit les êtres : ils ne parlent pas de commencement."),
+      ],
+    },
+    {
+      id: "e04",
+      niveau: 1,
+      notions: ["eternalistes", "positions"],
+      type: "vraifaux",
+      affirmation: "Les falāsifa qui soutiennent un monde éternel nient que ce monde ait besoin d'une cause.",
+      juste: false,
+      pourquoi: "Pour Ibn Sīnā, le monde est possible par soi et reçoit son existence de Dieu à chaque instant. Il est éternel *et* causé. C'est le commencement qu'il nie, non la dépendance.",
+    },
+    {
+      id: "e05",
+      niveau: 1,
+      notions: ["structure"],
+      type: "qcm",
+      question: "Quelle est la forme logique de la preuve centrale de Rāzī (mouvement et repos) ?",
+      options: [
+        o("Un modus tollens dont le conséquent est une disjonction : si éternel alors mouvement ou repos ; ni l'un ni l'autre ; donc pas éternel", "La première prémisse est un conditionnel dont le conséquent est « mouvement ou repos » ; les deux autres nient chaque membre ; on conclut à la négation de l'antécédent.", true),
+        o("Un modus ponens simple", "Un modus ponens affirme l'antécédent pour conclure au conséquent ; ici on nie le conséquent pour conclure à la négation de l'antécédent."),
+        o("Une affirmation du conséquent", "Ce serait un sophisme : de « si p alors q » et q, on ne peut tirer p. Rāzī nie, il n'affirme pas."),
+        o("Un syllogisme catégorique en Barbara", "Les prémisses ne sont pas des propositions catégoriques universelles liant trois termes : ce sont un conditionnel et deux négations."),
+      ],
+    },
+    {
+      id: "e06",
+      niveau: 1,
+      notions: ["mouvement"],
+      type: "nombre",
+      question: "Combien de preuves de l'impossibilité d'un mouvement éternel Rāzī donne-t-il dans l'article étudié ?",
+      reponse: 6,
+      pourquoi: "Six : l'éternité et l'antécédent, les non-existences infinies, le dilemme sur les mouvements dans l'éternité, Saturne et le Soleil, l'application (taṭbīq) et l'infini qui ne s'achève pas.",
+    },
+    {
+      id: "e07",
+      niveau: 1,
+      notions: ["mouvement", "infini"],
+      type: "qcm",
+      question: "La sixième preuve de Rāzī (si le passé était infini, le présent ne pourrait arriver ; or il arrive) est…",
+      options: [
+        o("un modus tollens", "On part d'un conditionnel (si passé infini, alors présent impossible), on nie le conséquent (le présent a lieu), on conclut à la négation de l'antécédent.", true),
+        o("un modus ponens", "Un modus ponens affirmerait l'antécédent (le passé est infini) pour conclure au conséquent ; Rāzī fait le contraire."),
+        o("un syllogisme catégorique", "Ses prémisses sont des conditionnels et des négations, non des propositions A, E, I, O reliées par un moyen terme."),
+        o("une induction", "Aucune généralisation à partir de cas : c'est une déduction."),
+      ],
+    },
+    {
+      id: "e08",
+      niveau: 1,
+      notions: ["repos", "agent"],
+      type: "vraifaux",
+      affirmation: "Pour que son argument du repos tienne, Rāzī admet que tout ce qui est éternel subsiste, qu'il soit existant ou non existant.",
+      juste: false,
+      pourquoi: "Il doit au contraire limiter le principe à ce qui est éternel et **existant** : les théologiens admettent que la non-existence éternelle du monde a cessé. Si le principe valait pour toute chose éternelle, la création serait impossible.",
+    },
+    {
+      id: "e09",
+      niveau: 1,
+      notions: ["agent"],
+      type: "qcm",
+      question: "Qui produit nécessairement son effet dès que ses conditions sont réunies ?",
+      options: [
+        o("Le mūjib (la cause nécessitante)", "Le mūjib est la cause dont l'effet suit nécessairement ; modèle : l'émanation d'Ibn Sīnā. Si la cause est éternelle, l'effet l'est.", true),
+        o("Le mukhtār (l'agent libre)", "Le mukhtār peut faire ou ne pas faire : son acte dépend de son choix."),
+        o("Le murajjiḥ (le prépondérant)", "Le prépondérant est ce qui fait pencher un possible vers l'existence ; ce n'est ni un agent ni une cause nécessitante au sens de ce chapitre."),
+        o("Le ʿaraḍ (l'accident)", "Un accident n'est pas un agent : c'est une qualité qui s'attache à un corps."),
+      ],
+    },
+    {
+      id: "e10",
+      niveau: 2,
+      notions: ["mouvement"],
+      type: "validite",
+      consigne: "Première preuve de Rāzī. p : « le mouvement du corps est éternel » ; q : « ce mouvement est précédé par autre chose ». Le raisonnement est-il valide ?",
+      premisses: ["p → ¬q", "q"],
+      conclusion: "¬p",
+      explication: "C'est un modus tollens : si éternel alors non précédé ; or il est précédé ; donc il n'est pas éternel. La validité ne dit pas que les prémisses sont vraies : la seconde est précisément contestée par ceux qui parlent d'une suite sans premier terme.",
+    },
+    {
+      id: "e11",
+      niveau: 2,
+      notions: ["structure"],
+      type: "validite",
+      consigne: "p : « les corps sont éternels » ; q : « un corps éternel serait en mouvement » ; r : « un corps éternel serait en repos ». Un lecteur écarte seulement le mouvement. Peut-il conclure que les corps ne sont pas éternels ?",
+      premisses: ["p → (q ∨ r)", "¬q"],
+      conclusion: "¬p",
+      explication: "Non : il reste le repos. Avec p vrai, q faux et r vrai, les deux prémisses sont vraies et la conclusion fausse. C'est pourquoi Rāzī doit prouver aussi que le repos éternel est impossible.",
+    },
+    {
+      id: "e12",
+      niveau: 2,
+      notions: ["structure"],
+      type: "formaliser",
+      phrase: "Si le corps est éternel, alors il est en mouvement ou en repos.",
+      dictionnaire: { p: "le corps est éternel", q: "le corps est en mouvement", r: "le corps est en repos" },
+      attendue: "p → (q ∨ r)",
+      explication: "Le « ou » est une disjonction (mouvement et repos s'excluent, mais l'argument n'en a pas besoin), et « si… alors » est l'implication, avec la disjonction pour conséquent.",
+    },
+    {
+      id: "e13",
+      niveau: 2,
+      notions: ["kalam-preuves"],
+      type: "qcm",
+      question: "Quelle hypothèse la dernière prémisse de la preuve par les accidents (« ce qui ne précède aucun originé est originé ») présuppose-t-elle ?",
+      options: [
+        o("L'impossibilité d'une suite infinie d'originés sans premier terme", "Sans elle, un corps éternel pourrait porter, de toute éternité, une suite sans début d'accidents originés, et la preuve ne conclurait pas.", true),
+        o("L'existence des atomes", "Les atomes servent d'autres étapes du kalām, mais cette prémisse ne les invoque pas."),
+        o("L'éternité de la matière", "C'est une thèse que la preuve veut réfuter, non une hypothèse qu'elle suppose."),
+        o("Que Dieu est un agent par nécessité", "C'est la thèse des falāsifa ; la preuve par les accidents ne la mobilise pas."),
+      ],
+    },
+    {
+      id: "e14",
+      niveau: 2,
+      notions: ["infini"],
+      type: "qcm",
+      question: "Pourquoi la quatrième preuve (Saturne et le Soleil) est-elle fragile après Cantor ?",
+      options: [
+        o("Parce qu'un ensemble infini peut être en correspondance un à un avec une de ses parties : « moins nombreux » n'entraîne pas « fini »", "Les entiers et leurs carrés en donnent l'exemple (Galilée). Si les révolutions des deux planètes étaient infinies, elles auraient le même cardinal malgré le rapport de un à trente.", true),
+        o("Parce que Saturne ne tourne pas autour de la Terre", "C'est la cosmologie de l'époque, géocentrique ; la preuve en dépend, mais l'objection de fond n'est pas là."),
+        o("Parce qu'un fini plus un fini n'est pas fini", "C'est faux : la somme de deux nombres finis est finie, et la preuve l'utilise à bon droit."),
+        o("Parce que Cantor a prouvé que le monde est éternel", "Cantor n'a rien prouvé de tel : il a montré que l'infini mathématique est cohérent, ce qui prive les preuves de leur prémisse."),
+      ],
+    },
+    {
+      id: "e15",
+      niveau: 2,
+      notions: ["lieu"],
+      type: "qcm",
+      question: "Que répond Rāzī à la première objection, qui dit que « être dans un lieu » n'a pas de sens ?",
+      options: [
+        o("Il se passe de la notion d'espace : on désigne un corps par « ici » ou « là », et il y demeure ou non", "La reformulation rend l'argument indépendant de la théorie du lieu : repos ou mouvement, sans troisième cas.", true),
+        o("Il prouve que le lieu est une surface", "C'est la thèse d'Aristote, défendue par d'autres ; Rāzī ne la prend pas ici."),
+        o("Il admet que la preuve est sans valeur", "Il maintient la preuve en la reformulant."),
+        o("Il montre que le lieu est un accident du corps", "L'objecteur écarte cette hypothèse (cercle et non-transfert) ; Rāzī n'en fait pas sa réponse."),
+      ],
+    },
+    {
+      id: "e16",
+      niveau: 3,
+      notions: ["agent", "eternalistes"],
+      type: "qcm",
+      question: "Pourquoi Rāzī s'étonne-t-il qu'Ibn Sīnā ait cherché à faire une théodicée ?",
+      options: [
+        o("Parce que, pour Ibn Sīnā, Dieu est une cause nécessitante et non un agent volontaire, et qu'il n'est pas réaliste moral : Dieu n'a pas à être justifié de ses actes", "Le problème du mal ne se pose qu'à qui tient à la fois un Dieu agent volontaire et des valeurs morales objectives, comme les muʿtazilites. Rāzī juge donc la démarche d'Ibn Sīnā superflue.", true),
+        o("Parce que le mal n'existe pas", "Rāzī affirme au contraire la réalité de la douleur comme perception première."),
+        o("Parce que la douleur est irréelle", "C'est la tendance d'Ibn Sīnā à traiter le mal comme une imperfection ; Rāzī lui oppose la réalité de la douleur."),
+        o("Parce que Dieu fait toujours le meilleur", "C'est une thèse d'optimisme (Leibniz, certains muʿtazilites) ; elle ne répond pas à la question posée sur Ibn Sīnā."),
+      ],
+    },
+    {
+      id: "e17",
+      niveau: 3,
+      notions: ["mouvement", "infini"],
+      type: "validite",
+      consigne: "Sixième preuve. p : « les rotations passées sont infinies » ; i : « le présent dépend de l'achèvement d'un infini » ; x : « le présent est impossible ». Le raisonnement est-il valide ?",
+      premisses: ["p → i", "i → x", "¬x"],
+      conclusion: "¬p",
+      explication: "Deux conditionnels enchaînés et une négation du dernier conséquent : un modus tollens à deux étapes. Il est valide ; la prémisse contestée est « i → x » (un infini sans début se « traverse »-t-il ?).",
+    },
+    {
+      id: "e18",
+      niveau: 3,
+      notions: ["mouvement"],
+      type: "validite",
+      consigne: "Un lecteur reformule la première preuve. p : « le mouvement est éternel » ; q : « il est précédé par autre chose ». Prémisses : si le mouvement est éternel, il n'est pas précédé ; or il n'est pas précédé. Conclusion : il est éternel. Est-ce valide ?",
+      premisses: ["p → ¬q", "¬q"],
+      conclusion: "p",
+      explication: "Non : c'est une affirmation du conséquent. Que le mouvement ne soit pas précédé n'en fait pas un mouvement éternel (un premier mouvement n'est pas précédé non plus, et il n'est pas éternel). Avec p faux et q faux, les prémisses sont vraies et la conclusion fausse.",
+    },
+    {
+      id: "e19",
+      niveau: 3,
+      notions: ["objections"],
+      type: "qcm",
+      question: "Quelle prémisse de la preuve de Rāzī la troisième objection (« le mouvement est possible dans l'éternité ») attaque-t-elle ?",
+      options: [
+        o("La deuxième : le mouvement éternel est impossible", "L'objecteur soutient qu'aucun obstacle, essentiel ou accidentel, n'empêche le mouvement dans l'éternité.", true),
+        o("La première : pas de troisième cas", "Ce sont les objections 1 (le lieu) et 2 (l'existence préalable)."),
+        o("La troisième : le repos éternel est impossible", "Ce sont les objections 4 à 7 qui visent le repos."),
+        o("La validité de la forme logique", "Aucune objection n'attaque la forme ; toutes visent les prémisses."),
+      ],
+    },
+    {
+      id: "e20",
+      niveau: 3,
+      notions: ["objections"],
+      type: "qcm",
+      question: "Que répond Rāzī à la sixième objection (la science éternelle de Dieu, le pouvoir d'initier, la loi abrogée : des éternels qui cessent) ?",
+      options: [
+        o("Ce sont des relations (iḍāfāt, nisab), sans existence réelle dans le monde extérieur", "Elles ne sont donc pas des « existants éternels » qui cessent : le principe « l'éternel positif ne cesse pas » n'est pas touché.", true),
+        o("Il admet que des éternels positifs peuvent cesser", "Ce serait ruiner son argument du repos."),
+        o("Il nie que Dieu sache le monde avant sa création", "La réponse porte sur la nature de ces « choses » (des relations), non sur la science divine elle-même."),
+        o("Il dit que ce sont des évidences et refuse de répondre", "Il utilise ce recours pour d'autres objections ; ici il fait une réponse de fond."),
+      ],
+    },
+    {
+      id: "e21",
+      niveau: 3,
+      notions: ["objections"],
+      type: "vraifaux",
+      affirmation: "Face à la deuxième objection, Rāzī soutient que le corps, à l'instant même de sa création, serait en mouvement ou en repos.",
+      juste: false,
+      pourquoi: "Il accorde le contraire : à l'instant de son commencement, un corps n'est ni en mouvement ni en repos. Mais il parle d'un corps supposé éternel, sans premier instant : celui-là subsiste, donc il est en mouvement ou en repos.",
+    },
+    {
+      id: "e22",
+      niveau: 3,
+      notions: ["atomes", "objections"],
+      type: "qcm",
+      question: "En quoi la septième objection retourne-t-elle une thèse des théologiens contre eux ?",
+      options: [
+        o("La preuve que tout corps peut se mouvoir suppose que tout corps a deux côtés, donc est divisible ; or ils admettent la partie indivisible", "Si la preuve est bonne, l'atome n'existe pas ; si l'atome existe, la preuve ne vaut pas. Rāzī répond qu'avoir deux faces opposées est évident.", true),
+        o("Elle montre que les atomes se meuvent sans cause", "L'objection ne traite pas de la cause du mouvement des atomes."),
+        o("Elle montre que le vide n'existe pas", "Le vide n'est pas en question ici."),
+        o("Elle prouve que Rāzī est hylémorphiste", "Rāzī est atomiste dans l'*Arbaʿīn* ; l'objection l'oblige à distinguer l'orientation et la division."),
+      ],
+    },
+    {
+      id: "e23",
+      niveau: 3,
+      notions: ["atomes"],
+      type: "qcm",
+      question: "Selon l'étude de Shihadeh, quelle est la succession des positions de Rāzī sur la composition des corps ?",
+      options: [
+        o("Hylémorphisme (*Mabāḥith*), suspension du jugement (*Mulakhkhaṣ*), atomisme (*Muḥaṣṣal*, *Arbaʿīn*)", "C'est l'ordre des positions rapporté par l'étude ; la chronologie exacte des œuvres est discutée.", true),
+        o("Atomisme, puis hylémorphisme, puis suspension", "L'ordre est inversé : il commence par l'hylémorphisme."),
+        o("Atomisme toute sa vie", "Il a changé de position."),
+        o("Hylémorphisme toute sa vie", "Il a adopté l'atomisme et écrit en sa faveur."),
+      ],
+    },
+    {
+      id: "e24",
+      niveau: 3,
+      notions: ["lieu"],
+      type: "qcm",
+      question: "Dans la première objection, si le lieu est un existant désignable **par soi**, que devient-il ?",
+      options: [
+        o("Un corps : être dans un lieu serait être dans un corps (par inhérence, impossible, ou par contact, ce qui mène à une suite infinie de corps enveloppants)", "L'objecteur élimine ensuite le cas du lieu désignable par autre chose (accident : cercle, non-transfert).", true),
+        o("Un accident du corps", "C'est le cas du lieu désignable *par autre chose*."),
+        o("Une pure supposition de l'esprit", "C'est le premier sens de « espace » pour les théologiens, non un cas du dilemme."),
+        o("Une dimension immatérielle", "C'est le second sens de « espace », défendu contre l'objecteur."),
+      ],
+    },
+    {
+      id: "e25",
+      niveau: 3,
+      notions: ["kca"],
+      type: "qcm",
+      question: "Un athée qui tient que l'univers n'a pas de commencement attaque, dans l'argument cosmologique du kalām…",
+      options: [
+        o("la seconde prémisse : le monde a commencé d'exister", "L'argument est valide ; un adversaire doit nier une prémisse. Celui qui soutient un univers sans commencement nie que le monde ait commencé.", true),
+        o("la première prémisse : tout ce qui commence a une cause", "C'est la ligne d'un sceptique de la causalité (Hume), non de celui qui nie le commencement."),
+        o("la conclusion seulement", "On ne peut refuser la conclusion d'un argument valide sans nier une prémisse."),
+        o("la validité de la forme", "La forme (instanciation puis modus ponens) est correcte."),
+      ],
+    },
+    {
+      id: "e26",
+      niveau: 3,
+      notions: ["kca"],
+      type: "qcm",
+      question: "Un lecteur de Hume, qui refuse que « tout ce qui commence a une cause » soit établi, attaque…",
+      options: [
+        o("la première prémisse", "Hume nie que le principe de causalité soit certain par intuition ou démonstration (*Traité*, I, III, 3).", true),
+        o("la seconde prémisse", "La seconde prémisse affirme le commencement du monde : c'est celle qui oppose les falāsifa au kalām."),
+        o("les deux à la fois", "Hume ne dit rien sur le commencement du monde dans cette objection."),
+        o("aucune, car l'argument est une tautologie", "L'argument est valide mais non tautologique : ses prémisses sont des thèses substantielles."),
+      ],
+    },
+    {
+      id: "e27",
+      niveau: 3,
+      notions: ["kca"],
+      type: "validite",
+      l: "po",
+      consigne: "C(x) : « x commence d'exister » ; A(x) : « x a une cause » ; monde : le monde. L'argument cosmologique du kalām est-il valide ?",
+      premisses: ["∀x(C(x) → A(x))", "C(monde)"],
+      conclusion: "A(monde)",
+      explication: "Oui : on instancie la première prémisse au monde (C(monde) → A(monde)) puis on applique le modus ponens. La validité ne dit rien de la vérité des prémisses.",
+    },
+    {
+      id: "e28",
+      niveau: 4,
+      notions: ["kant"],
+      type: "nombre",
+      question: "En quelle année paraît la première édition de la *Critique de la raison pure*, où figure la première antinomie ?",
+      reponse: 1781,
+      pourquoi: "La première édition date de 1781 ; la seconde, remaniée, de 1787.",
+    },
+    {
+      id: "e29",
+      niveau: 4,
+      notions: ["kant", "mouvement"],
+      type: "qcm",
+      question: "Quelle preuve de Rāzī est, pour le fond, la preuve de la thèse de la première antinomie de Kant ?",
+      options: [
+        o("La sixième : un infini ne s'achève pas, donc le présent n'arriverait jamais", "Kant dit qu'une suite infinie d'états écoulés est une suite infinie achevée, ce qui est impossible par synthèse successive.", true),
+        o("La quatrième : Saturne et le Soleil", "Elle compare deux suites ; Kant ne le fait pas."),
+        o("La première : l'éternité et l'antécédent", "Elle joue sur la définition d'« éternel », non sur l'infini achevé."),
+        o("L'argument du repos", "Il repose sur la nature du repos, que Kant ne considère pas."),
+      ],
+    },
+    {
+      id: "e30",
+      niveau: 4,
+      notions: ["kant"],
+      type: "validite",
+      consigne: "Antithèse de Kant. b : « le monde a un commencement » ; v : « un temps vide précède le monde » ; w : « rien ne peut naître dans un temps vide ». Un lecteur ne retient que les deux premières prémisses et conclut que rien ne peut naître dans le temps vide. Est-ce valide ?",
+      premisses: ["b → v", "v → w"],
+      conclusion: "w",
+      explication: "Non : de « si b alors v » et « si v alors w », on tire « si b alors w », pas w. Si le monde n'a pas de commencement (b faux), les deux prémisses sont vraies et w peut être faux. Il faut la troisième prémisse (w → ¬b) pour conclure ¬b, et non w.",
+    },
+    {
+      id: "e31",
+      niveau: 4,
+      notions: ["cosmologie"],
+      type: "qcm",
+      question: "Que dit, en gros, le théorème de Borde, Guth et Vilenkin (2003) ?",
+      options: [
+        o("Un espace-temps dont le taux d'expansion moyen reste positif ne peut pas être complet vers le passé : il faut autre chose qu'une expansion continue pour le prolonger", "Il ne conclut pas à un commencement absolu : il s'applique aux modèles en expansion et laisse ouverts des modèles où la gravité quantique ou une phase de contraction intervient.", true),
+        o("L'univers a été créé de rien", "La physique ne dit pas cela : le théorème parle de complétude des trajectoires, non de création."),
+        o("L'univers est éternel", "Au contraire : le théorème est invoqué contre les univers éternels en expansion."),
+        o("Le Big Bang est un événement dans le temps", "Dans le modèle standard, le Big Bang est la limite du modèle, non un événement dans un temps déjà donné."),
+      ],
+    },
+    {
+      id: "e32",
+      niveau: 4,
+      notions: ["cosmologie"],
+      type: "vraifaux",
+      affirmation: "Le « rien » dont un univers peut surgir selon certains physiciens quantiques est le néant absolu, sans lois ni états.",
+      juste: false,
+      pourquoi: "Ce « rien » est un état quantique sans espace-temps habituel, mais régi par des lois et des possibilités. C'est ce que fait remarquer le philosophe David Albert à propos de Krauss : ce n'est pas le néant des métaphysiciens, ni la création *ex nihilo* des théologiens.",
+    },
+    {
+      id: "e33",
+      niveau: 4,
+      notions: ["tolerance"],
+      type: "qcm",
+      question: "Quel principe porte l'argument de Rāzī contre le takfīr à propos de l'éternité du monde ?",
+      options: [
+        o("Une erreur sur ce qui n'est pas établi de façon décisive est excusable", "Les preuves sur la pré-éternité n'étant pas décisives, on ne doit pas déclarer incroyant celui qui s'y trompe. Ce principe vient du fiqh.", true),
+        o("Le monde est éternel", "Rāzī tient au contraire le monde pour originé."),
+        o("Tout désaccord est égal en valeur", "Rāzī distingue le probable du certain ; il juge le ḥudūth plus plausible, non équivalent à la thèse contraire."),
+        o("Seul le Coran compte, la raison ne compte pas", "Il juge aussi que les preuves révélées sont non concluantes sur ce point."),
+      ],
+    },
+    {
+      id: "e34",
+      niveau: 4,
+      notions: ["tolerance"],
+      type: "vraifaux",
+      affirmation: "En jugeant les preuves de la pré-éternité non concluantes, Rāzī renonce à sa thèse du ḥudūth du monde.",
+      juste: false,
+      pourquoi: "Il continue de tenir le monde pour originé et d'en donner des preuves. Il distingue sa conviction du statut de ses preuves, et en déduit qu'on doit excuser celui qui ne les trouve pas décisives.",
+    },
+    {
+      id: "e35",
+      niveau: 4,
+      notions: ["cosmogonie"],
+      type: "qcm",
+      question: "Que sépare la distinction entre transformation et création (génération) ?",
+      options: [
+        o("Le changement d'un substrat qui subsiste, et la production du substrat lui-même", "La création *ex nihilo* vise le second sens ; les Grecs, qui tenaient la matière pour incréée, ne connaissaient que le premier.", true),
+        o("Le changement rapide et le changement lent", "La distinction n'est pas de vitesse."),
+        o("Le mouvement et le repos", "Ce sont des états d'un corps, non deux sens de « venir à l'être »."),
+        o("L'espace et le temps", "Ce sont deux cadres, non les termes de cette distinction."),
+      ],
+    },
+    {
+      id: "e36",
+      niveau: 5,
+      notions: ["cosmogonie", "kalam-preuves"],
+      type: "vraifaux",
+      affirmation: "De « ce qui vient à être ne vient pas du néant », on peut conclure sans autre prémisse qu'il existe un fond d'existence éternel.",
+      juste: false,
+      pourquoi: "On peut seulement conclure que ce qui commence provient de quelque chose d'antérieur. Pour conclure à un fond éternel, il faut exclure la remontée infinie (ou circulaire) des provenances, ce qui est précisément la question du chapitre. Et le fond peut être un monde éternel, non un Créateur.",
+    },
+    {
+      id: "e37",
+      niveau: 5,
+      notions: ["kalam-preuves"],
+      type: "vraifaux",
+      affirmation: "La preuve par les accidents n'a besoin d'aucune hypothèse sur l'infini : elle suffit à établir le commencement des corps.",
+      juste: false,
+      pourquoi: "Sa dernière prémisse (ce qui ne précède aucun originé est originé) exclut implicitement une suite infinie d'originés. Si une telle suite était possible, un corps éternel pourrait porter des accidents successifs sans début. La preuve présuppose donc l'impossibilité de la série infinie.",
+    },
+    {
+      id: "e38",
+      niveau: 5,
+      notions: ["eternalistes", "kca", "positions"],
+      type: "qcm",
+      question: "Pourquoi Ibn Sīnā jugerait-il l'argument cosmologique du kalām insuffisant ?",
+      options: [
+        o("Parce que ce n'est pas le commencement, mais la contingence, qui rend un être dépendant : un monde éternel aurait aussi besoin d'une cause", "Le kalām ne prouve ainsi la dépendance du monde qu'à partir de son commencement, alors que la dépendance tient à l'essence, commencement ou non.", true),
+        o("Parce qu'Ibn Sīnā nie qu'il existe un Créateur", "Il en admet un, nécessaire et éternel."),
+        o("Parce qu'il juge l'infini actuel impossible", "C'est la thèse du kalām ; Ibn Sīnā admet la suite infinie d'événements successifs."),
+        o("Parce que le monde est incréé", "Pour lui, le monde est causé par Dieu, mais sans commencement dans le temps."),
+      ],
+    },
+    {
+      id: "e39",
+      niveau: 5,
+      notions: ["mouvement", "infini"],
+      type: "qcm",
+      question: "Quelle faiblesse logique possible la lecture de la deuxième preuve (les non-existences infinies) met-elle en évidence ?",
+      options: [
+        o("Passer de « chaque révolution a été précédée de sa non-existence » à « il y a un moment où aucune n'existe » : un échange de quantificateurs", "« Pour toute révolution, il y a un temps où elle n'existe pas » n'entraîne pas « il y a un temps où aucune n'existe ». À chaque instant du passé, une révolution peut exister, même si chacune a commencé.", true),
+        o("Une affirmation du conséquent", "La forme n'est pas celle-là."),
+        o("L'usage de la double négation", "La preuve ne repose pas sur une élimination de double négation."),
+        o("Une pétition de principe sur l'existence de Dieu", "La preuve ne parle pas de Dieu : elle porte sur les sphères."),
+      ],
+    },
+    {
+      id: "e40",
+      niveau: 5,
+      notions: ["repos", "agent"],
+      type: "qcm",
+      question: "Pourquoi Rāzī doit-il prouver que le repos est un existant, et non la simple absence de mouvement ?",
+      options: [
+        o("Parce que seule une chose existante et éternelle ne peut cesser : une absence éternelle peut cesser, comme la non-existence du monde avant la création", "Si le repos était une privation, la prémisse « un repos éternel ne cesserait pas » tomberait, et avec elle l'argument du repos.", true),
+        o("Parce que le repos est la cause du mouvement", "Il n'est pas question de causalité entre les deux."),
+        o("Parce que les falāsifa nient le mouvement", "Les falāsifa le défendent : le mouvement des sphères est éternel pour eux."),
+        o("Parce que le repos est nécessaire par soi", "La preuve de L1 examine précisément le cas où il le serait ; elle ne le suppose pas."),
+      ],
+    },
+  ],
+};

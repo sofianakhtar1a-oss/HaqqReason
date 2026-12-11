@@ -410,7 +410,7 @@ export const langage: Chapitre = {
         {
           b: "ex",
           titre: "lecture de $Rab$",
-          t: "$Rab$ se lit « $a$ est en relation $R$ avec $b$ », dans cet ordre. $Rba$ en est la **réciproque** : si $R$ est « aime », $Rab$ dit « $a$ aime $b$ » et $Rba$ « $b$ aime $a$ ». Dans $R(a, b)$, l'ordre des arguments compte toujours ; il n'y a que les prédicats symétriques (comme « est le frère ou la sœur de ») pour lesquels $Rab$ et $Rba$ disent la même chose.",
+          t: "$Rab$ se lit « $a$ est en relation $R$ avec $b$ », dans cet ordre. $Rba$ en est la **réciproque** : si $R$ est « aime », $Rab$ dit « $a$ aime $b$ » et $Rba$ « $b$ aime $a$ ». Dans $R(a, b)$, l'ordre des arguments compte toujours ; il n'y a que les prédicats symétriques (comme « est le frère ou la sœur de ») pour lesquels $Rab$ et $Rba$ disent la même chose. Cette symétrie vient du **sens** du prédicat, non de la forme : de « Pierre est frère de Paul » on conclut « Paul est frère de Pierre », mais de « Pierre est inconnu de Paul » on ne conclut rien sur Paul. Voir la section « Réflexivité, symétrie, transitivité » du chapitre « Les propriétés des relations ».",
         },
         {
           b: "rem",

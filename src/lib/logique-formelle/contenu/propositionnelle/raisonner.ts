@@ -478,7 +478,7 @@ export const raisonner: Chapitre = {
           items: [
             { titre: "Déduction", t: "La conclusion découle nécessairement des prémisses. « Tout carré a quatre côtés ; ceci est un carré ; donc ceci a quatre côtés. »" },
             { titre: "Induction", t: "On généralise à partir de cas observés. « Tous les cygnes que j'ai vus sont blancs, donc tous les cygnes sont blancs. » La conclusion peut être fausse alors que les prémisses sont vraies (il existe des cygnes noirs)." },
-            { titre: "Prédiction", t: "On projette une régularité du passé vers le futur. « Le soleil s'est levé chaque jour jusqu'ici ; donc il se lèvera demain. » C'est un cas d'induction, du passé au futur." },
+            { titre: "Prédiction", t: "On projette une régularité du passé vers le futur. « Le soleil s'est levé chaque jour jusqu'ici ; donc il se lèvera demain. » C'est un raisonnement voisin de l'induction, mais distinct : une induction conclut à une loi générale et implique donc des prédictions, alors qu'une prédiction n'implique aucune loi (« ces cygnes-ci resteront blancs demain » peut être vrai alors que « tous les cygnes sont blancs » est faux). Voir, dans la logique de l'argumentation, la section « Les raisonnements risqués : induction, projection, abduction » du chapitre « Évaluer un argument »." },
             { titre: "Abduction", t: "On remonte à l'explication la plus plausible. « Le sol est mouillé ; s'il avait plu, il serait mouillé ; donc il a sans doute plu. » Utile, mais non valide." },
           ],
         },
@@ -494,6 +494,10 @@ export const raisonner: Chapitre = {
         {
           b: "rem",
           t: "On attribue le nom d'abduction à Charles Sanders Peirce (fin du XIXᵉ siècle). L'induction et l'abduction ne sont pas des fautes : la science et l'enquête en vivent. Mais elles ne **garantissent** pas la conclusion. Seule la déduction valide transmet la vérité à coup sûr.",
+        },
+        {
+          b: "rem",
+          t: "L'abduction n'est pas qu'une inférence de sens commun : c'est aussi un mode de **création** en sciences et même en mathématiques. Elle fait former des hypothèses et des cadres nouveaux : on choisit un axiome ou une définition parce qu'ils rendraient compte de ce qu'on veut établir. La justification vient ensuite et elle est, elle, déductive (une démonstration) ou expérimentale. L'image d'une mathématique « purement déductive » confond la découverte et la preuve.",
         },
       ],
     },
@@ -1074,7 +1078,7 @@ export const raisonner: Chapitre = {
       type: "qcm",
       question: "« Le soleil s'est levé chaque jour jusqu'ici ; donc il se lèvera demain. » De quel raisonnement s'agit-il ?",
       options: [
-        { t: "Une prédiction, cas d'induction : un raisonnement risqué, du passé au futur.", juste: true, pourquoi: "On projette une régularité du passé sur l'avenir ; la conclusion n'est qu'en partie contenue dans les prémisses." },
+        { t: "Une prédiction : un raisonnement risqué, du passé au futur.", juste: true, pourquoi: "On projette une régularité du passé sur l'avenir ; la conclusion n'est qu'en partie contenue dans les prémisses." },
         { t: "Une déduction.", pourquoi: "La conclusion ne découle pas nécessairement des prémisses : un contre-exemple reste concevable." },
         { t: "Une abduction.", pourquoi: "On ne cherche pas la cause d'un fait observé ; on projette une régularité." },
       ],

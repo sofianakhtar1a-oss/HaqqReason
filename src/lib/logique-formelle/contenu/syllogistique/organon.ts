@@ -296,7 +296,7 @@ export const organon: Chapitre = {
         },
         {
           b: "p",
-          t: "Aristote distingue quatre sortes de discours (*Réfutations sophistiques*, chap. 2) : le **didactique** (qui part des principes propres de chaque science), le **dialectique** (qui part d'opinions admises), le **peirastique** (qui met à l'épreuve un interlocuteur sur ce qu'il croit savoir) et l'**éristique** (le chicanier, qui part d'opinions seulement apparemment admises et cherche à gagner). Le sophiste est celui qui fait paraître sage.",
+          t: "Aristote distingue quatre sortes de discours (*Réfutations sophistiques*, chap. 2) : le **didactique** (qui part des principes propres de chaque science), le **dialectique** (qui part d'opinions admises), le **peirastique** (qui met à l'épreuve un interlocuteur sur ce qu'il croit savoir) et l'**éristique** (le chicanier, qui part d'opinions seulement apparemment admises et cherche à gagner). Le sophiste est celui qui fait paraître sage. Ces quatre discours se placent dans une carte plus large, qui croise ce que savent et veulent les deux partenaires : voir la section « La carte des situations de dialogue » du chapitre « Le jeu dialectique : questionneur et répondant ».",
         },
         {
           b: "p",

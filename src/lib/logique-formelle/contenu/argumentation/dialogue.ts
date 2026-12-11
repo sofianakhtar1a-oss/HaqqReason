@@ -38,7 +38,6 @@ export const dialogue: Chapitre = {
     { id: "democratique", nom: "Régime démocratique de vérité : qui parle n'est pas qui juge" },
     { id: "arbre-dialogue", nom: "Arbre de dialogue et marquage U/D (Amgoud et Cayrol)" },
     { id: "panis-probleme", nom: "Position, concurrence, objection, problème, réplique, résolution (Panis)" },
-    { id: "panis-critere", nom: "Le critère de préférence de Panis et ses quatre essais" },
     { id: "panis-demonstration", nom: "La démonstration dialectique : statut, rapport à la déduction" },
     { id: "apagogique", nom: "Preuve indirecte, preuve apagogique et démonstration dialectique" },
     { id: "indecidable", nom: "Équivalence et indécidabilité de deux positions (Panis, Quine)" },
@@ -726,7 +725,7 @@ export const dialogue: Chapitre = {
         {
           b: "rem",
           titre: "une autre dialectique : Panis",
-          t: "Sylvain Panis (thèse, 2007) propose une « démonstration dialectique » qui compare des **positions** rivales plutôt qu'elle ne déduit : B est préférable à A quand B résout au moins un problème de A (A rencontre un problème que B résout) et que A ne résout aucun problème de B. La relation est asymétrique, mais rien n'assure sa transitivité, et elle laisse des positions incomparables ou « indécidables ». On peut y voir un cousin de la défense de Dung : une position doit répondre aux problèmes que ses rivales soulèvent.",
+          t: "Sylvain Panis (thèse, 2007) propose une « démonstration dialectique » qui compare des **positions** rivales plutôt qu'elle ne déduit : B est préférable à A selon un critère de préférence (voir « Justifier une thèse : de la preuve à la démonstration dialectique » pour son énoncé et ses propriétés), qui laisse aussi des positions incomparables ou « indécidables ». On peut y voir un cousin de la défense de Dung : une position doit répondre aux problèmes que ses rivales soulèvent.",
         },
         {
           b: "h",
@@ -800,42 +799,8 @@ export const dialogue: Chapitre = {
           ],
         },
         {
-          b: "h",
-          t: "Quel critère de préférence ? Une généalogie en quatre essais",
-        },
-        {
           b: "p",
-          t: "Panis ne pose pas son critère d'emblée : il y parvient en abandonnant, une à une, les prétentions qu'une assertion ne peut plus afficher en situation de finitude. L'assertion ne peut prétendre à la vérité absolue, ni à l'acceptabilité par tout être rationnel possible, ni à l'absence d'objection, ni à la vraisemblance. Il reste le **comparatif** : être meilleure que les positions concurrentes connues. La comparaison est ainsi le mode propre de la prétention à la validité, et sa formule est « meilleur » plutôt que « vrai », ou « moins mauvais ».",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Critère 1 : l'absence de problème", t: "B est supérieure à A si A rencontre un problème et B aucun. Rejeté : (1) presque aucune position n'y satisfait (Lakatos : en règle générale, deux théories rivales sont en même temps infectées d'anomalies), d'autant que l'on compte aussi la cohérence externe, la justification, etc. ; (2) ce critère mène à rejeter presque toutes les théories et à les rendre toutes équivalentes (la physique quantique vaudrait les paroles d'un fou), ce qui est absurde." },
-            { titre: "Critère 2 : le moins de problèmes", t: "Rejeté : (1) les problèmes n'ont pas le même poids, et le nombre de propositions touchées n'est ni nécessaire ni suffisant à mesurer leur portée (holisme : on ne sait pas quels énoncés sont vraiment touchés) ; (2) une position peut avoir plus de problèmes, et de plus importants, et être pourtant meilleure : la gravitation d'Einstein en rencontre plus que celle de Newton, et de plus grands, mais elle lui est supérieure ; plus la connaissance progresse, plus elle se heurte à des problèmes importants. La parade « dans l'état actuel des connaissances, A rencontre plus de problèmes que B » est compatible avec la finitude, mais ne répare pas ces deux défauts." },
-            { titre: "Critère 3 : résoudre les problèmes de la rivale", t: "B est meilleure que A si elle résout tout ou partie des problèmes de A. Il tient compte de ce que toutes les positions rencontrent des problèmes et que la meilleure peut en avoir plus. Kuhn l'appuie : l'argument le plus lourd des partisans d'un nouveau paradigme est qu'il résout les problèmes qui ont mis l'ancien en crise ; il s'y ajoute la prédiction de phénomènes inaperçus. Si A ne rencontre pas les problèmes de B parce qu'elle ignore les entités en cause, cela ne veut pas dire qu'elle les résout." },
-            { titre: "Défaut du critère 3 : la réciprocité", t: "A peut elle aussi résoudre un problème de B : la formule favorise alors les deux positions à la fois, même si B ne souffrait que d'un problème et que A n'en satisfaisait aucune autre prétention. Il faut une condition **asymétrique**." },
-          ],
-        },
-        {
-          b: "def",
-          titre: "le critère de préférence (critère 4)",
-          t: [
-            "B est **meilleure** que A si et seulement si B résout au moins un problème de A, et A ne résout aucun problème de B. En termes développés : B résout tous les problèmes de A, ou une partie d'entre eux, sans que A puisse résoudre un seul des problèmes de B. On peut le symboliser : en notant P(X) l'ensemble des problèmes que X rencontre et R(X) l'ensemble des problèmes d'autres positions que X résout, *B est meilleure que A ssi P(A) ∩ R(B) ≠ ∅ et P(B) ∩ R(A) = ∅*.",
-            "Exemple : la relativité générale est meilleure que la gravitation de Newton, car elle résout au moins un de ses problèmes (la précession du périhélie de Mercure) ; Newton ne résout aucun de ceux d'Einstein, qui se posent à l'échelle quantique. De même l'état de droit est meilleur que l'état de nature : il résout la guerre de chacun contre chacun, et l'état de nature n'a aucun moyen de répondre aux problèmes propres à l'état de droit (l'abus du pouvoir, par exemple).",
-          ],
-        },
-        {
-          b: "p",
-          t: "**Argument** (l'autoapplication du critère) :",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Est rationnellement acceptable ce qui est meilleur que les positions concurrentes connues.",
-            "Le critère 4 résout des problèmes des critères 1 à 3, sans que ceux-ci résolvent aucun des siens.",
-            "**Donc** : Le critère 4 est meilleur que ses concurrents : il est donc rationnellement acceptable, et la thèse s'applique à elle-même.",
-          ],
+          t: "Le **critère de préférence** de Panis (B est meilleure que A quand B résout au moins un problème de A et que A n'en résout aucun de B), la généalogie de ses quatre formules, ses propriétés (asymétrie, absence de transitivité, cycles) et son autoapplication sont exposés dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique », section « Comparer les positions : objection, réplique, problème, critère de préférence ».",
         },
         {
           b: "h",
@@ -1177,23 +1142,6 @@ export const dialogue: Chapitre = {
       o("Elles sont identiques.", "Ce serait le cas où les deux répliquent."),
       o("Seule l'une des deux rencontre un problème.", "Cela correspond aux cas où une seule réplique."),
     ]),
-    qcm("w21", 3, ["panis-critere"], "Quel est le critère final de préférence de Panis ?", [
-      o("B est meilleure que A si B résout au moins un problème de A et que A ne résout aucun problème de B.", "La condition asymétrique corrige le critère 3, où A pouvait aussi résoudre un problème de B.", true),
-      o("B est meilleure que A si B a moins de problèmes que A.", "C'est le critère 2, rejeté : on ne sait pas mesurer l'importance des problèmes."),
-      o("B est meilleure que A si B ne rencontre aucun problème.", "C'est le critère 1, rejeté : presque aucune position n'y satisfait."),
-      o("B est meilleure que A si B résout un problème de A, quoi que résolve A.", "C'est le critère 3 : il favorise les deux positions quand elles se résolvent mutuellement des problèmes."),
-    ]),
-    qcm("w22", 4, ["panis-critere"], "Pourquoi Panis rejette-t-il le critère « avoir le moins de problèmes » ?", [
-      o("Une position peut avoir plus de problèmes, et de plus importants, et pourtant résoudre tous ceux de sa rivale (Einstein et Newton) ; on ne sait pas non plus mesurer la valeur qualitative des problèmes.", "Les problèmes n'ont pas le même poids ; le nombre d'énoncés touchés n'est ni nécessaire ni suffisant.", true),
-      o("Parce qu'aucune position ne rencontre jamais de problème.", "Au contraire, presque toutes en rencontrent, et c'est pourquoi on compare."),
-      o("Parce qu'il favorise toujours la position la plus ancienne.", "Aucun lien avec l'ancienneté."),
-    ]),
-    qcm("w23", 4, ["panis-critere"], "Quel défaut Panis reproche-t-il au critère 3 (B est meilleure si elle résout tout ou partie des problèmes de A) ?", [
-      o("La réciprocité : A peut aussi résoudre un problème de B, et la formule favorise alors les deux positions.", "D'où la condition supplémentaire du critère 4 : A ne résout aucun problème de B.", true),
-      o("Il suppose que B n'a aucun problème.", "Le critère 3 tient justement compte de ce que toutes les positions en ont."),
-      o("Il oblige à compter les problèmes.", "C'est le défaut du critère 2."),
-    ]),
-    nb("w24", 5, ["panis-critere"], "Soit trois positions : P(A) = {1, 2}, P(B) = {3}, P(C) = {4} (leurs problèmes) ; R(A) = {3}, R(B) = {1}, R(C) = {1, 2, 3} (les problèmes d'autres positions qu'elles résolvent). X est meilleure que Y si et seulement si P(Y) ∩ R(X) n'est pas vide et P(X) ∩ R(Y) est vide. Combien de couples (X, Y) satisfont « X est meilleure que Y » ?", 2, "C est meilleure que A (P(A) ∩ R(C) = {1, 2}, et P(C) ∩ R(A) = ∅) et meilleure que B (P(B) ∩ R(C) = {3}, et P(C) ∩ R(B) = ∅). A et B se résolvent mutuellement un problème (A résout 3, B résout 1) : aucune des deux n'est meilleure, elles sont équivalentes. Aucune ne l'emporte sur C, puisque P(C) = {4} n'est résolu par personne. Deux couples."),
     vf("w25", 3, ["panis-demonstration"], "Pour Panis, la démonstration dialectique établit que la position défendue est vraie.", false, "Elle n'établit que « X est meilleure que les rivales connues », et provisoirement : un nouveau fait ou une nouvelle position peut inverser l'ordre. Elle évite ainsi l'absolutisme comme le relativisme."),
     qcm("w26", 4, ["panis-demonstration"], "Quelle relation Panis retient-il entre la déduction et la démonstration dialectique ?", [
       o("Une complémentarité subordonnée : la déduction organise et assure la cohérence interne de chaque position, mais la dialectique décide de l'acceptabilité.", "La déduction est nécessaire mais non décisive ; elle ne peut ni remplacer la dialectique ni lui être préférée.", true),

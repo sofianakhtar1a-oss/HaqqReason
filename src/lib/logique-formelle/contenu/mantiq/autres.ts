@@ -16,6 +16,8 @@ export const autres: Chapitre = {
     { id: "murakkab", nom: "Le syllogisme composé (murakkab)" },
     { id: "mawsul-mafsul", nom: "Conclusions enchaînées (mawṣūl) et séparées (mafṣūl)" },
     { id: "hadhf", nom: "L'ellipse (ḥadhf) et l'enthymème" },
+    { id: "ghaib-shahid", nom: "L'analogie du visible à l'invisible (shāhid / ghāʾib)" },
+    { id: "division-4", nom: "Une division exhaustive à quatre branches (taqsīm)" },
     { id: "faux-khalf", nom: "Les faux khalf : conditionnelles à antécédent impossible, négation de l'antécédent" },
   ],
   sections: [
@@ -122,6 +124,11 @@ export const autres: Chapitre = {
           t: "« Le monde est composé ; donc il est originé (ḥādith, précédé du non-être), comme une maison est composée et originée. » L'aṣl est la maison, déjà jugée originée ; le farʿ est le monde ; la ʿilla est la composition (tarkīb) ; le ḥukm est l'être originé. Tout dépend de la preuve que c'est bien la composition, et non une autre qualité commune, qui est la cause : voir le sabr wa taqsīm ci-dessous.",
         },
         {
+          b: "rem",
+          titre: "l'analogie du visible à l'invisible (shāhid / ghāʾib)",
+          t: "Les théologiens appellent **shāhid** (« ce qui est constaté ») le domaine de ce qu'on observe, et **ghāʾib** (« l'absent ») ce qu'on ne constate pas directement. Leur analogie fait passer un ḥukm de l'aṣl, pris dans le shāhid (la maison, dont on sait qu'elle est originée), au farʿ, situé dans le ghāʾib (le monde considéré dans son ensemble). Elle suit donc les quatre piliers ordinaires, et sa validité tient à la même condition : une ʿilla **commune** aux deux cas. Le débat porte sur l'identité de cette ʿilla : l'adversaire soutient que la qualité commune n'est pas la cause (la maison est originée parce qu'elle a été construite, non parce qu'elle est composée), ou que le cas invisible diffère du cas visible par une propriété qui bloque le transfert. Une simple ressemblance ne prouve donc rien, et c'est le sabr wa taqsīm ci-dessous qui doit établir que la composition est bien la cause.",
+        },
+        {
           b: "p",
           t: "Si l'on **explicite** le raisonnement, on voit apparaître un syllogisme. La règle « tout ce qui a la ʿilla a le ḥukm » est posée ; le farʿ est montré comme ayant la ʿilla ; la conclusion suit. La difficulté du tamthīl est justement dans la majeure, qui demande la preuve que **cette** qualité commune est bien la cause.",
         },
@@ -162,6 +169,14 @@ export const autres: Chapitre = {
             "Pour établir que la composition est la cause pour laquelle la maison est originée, on dresse la liste de ses qualités qui pourraient la causer : être possible, exister, être substance, être corps, être composée.",
             "Puis on élimine, du point de vue des philosophes. Si « être possible » suffisait, tout possible serait originé, or certains possibles (les êtres abstraits, les corps célestes) sont tenus pour éternels. Si « exister » suffisait, tout ce qui existe serait originé, y compris l'Être nécessaire. De même pour « substance » et « corps ». Il reste la composition : le monde est composé, donc il est originé.",
             "Le raisonnement vaut ce que vaut l'énumération, ce que rappelle la remarque précédente sur la liste complète.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une division à quatre branches",
+          t: [
+            "Un exemple philosophique de taqsīm, où chaque nœud est une dichotomie : un être est ou bien une substance, ou bien un accident. Une substance est ou bien incorporelle, ou bien corporelle. Un accident est ou bien un mouvement, ou bien un autre accident. On obtient quatre branches : substance incorporelle, substance corporelle, mouvement, autre accident.",
+            "Chaque nœud est une **dichotomie** (voir la définition de ce mot dans le chapitre « La définition »), d'où l'exhaustivité et l'exclusion mutuelle des quatre branches. C'est l'application des règles de la division logique (voir la remarque « les règles d'une bonne division » du chapitre « La définition ») : pour que le sabr wa taqsīm soit sûr, la liste initiale doit être produite de cette façon, par dichotomies successives.",
           ],
         },
         {
@@ -689,6 +704,28 @@ export const autres: Chapitre = {
       ],
     },
     {
+      id: "a43",
+      niveau: 3,
+      notions: ["ghaib-shahid", "tamthil"],
+      type: "qcm",
+      question: "Dans « le monde est composé, comme la maison ; la maison est originée ; donc le monde l'est », la maison est :",
+      options: [
+        { t: "L'aṣl, pris dans le shāhid.", juste: true, pourquoi: "C'est le cas constaté dont le ḥukm (être originé) est connu ; le monde, lui, est le farʿ, auquel on le transfère." },
+        { t: "Le farʿ, situé dans le ghāʾib.", pourquoi: "Le farʿ est le cas nouveau : ici le monde." },
+        { t: "La ʿilla.", pourquoi: "La ʿilla est la qualité commune, la composition." },
+        { t: "Le ḥukm.", pourquoi: "Le ḥukm est le jugement transféré : être originé." },
+      ],
+    },
+    {
+      id: "a44",
+      niveau: 3,
+      notions: ["ghaib-shahid", "illa"],
+      type: "vraifaux",
+      affirmation: "Pour qu'un passage du shāhid au ghāʾib soit valide, il suffit que les deux cas se ressemblent.",
+      juste: false,
+      pourquoi: "Il faut une ʿilla commune, c'est-à-dire que la qualité partagée soit bien la cause du ḥukm. La ressemblance seule ne prouve rien : le débat porte précisément sur l'identité de la ʿilla.",
+    },
+    {
       id: "a18",
       niveau: 4,
       notions: ["tamthil", "arkan"],
@@ -816,6 +853,28 @@ export const autres: Chapitre = {
         { t: "Sur des conditionnelles qui reposent sur une supposition impossible (que rien ne soit vrai)", juste: true, pourquoi: "La majeure porte sur des suppositions réelles : la subsomption échoue." },
         { t: "Sur la forme grammaticale de « Zayd est debout »", pourquoi: "La grammaire n'est pas en cause." },
         { t: "Sur le fait que Zayd n'existe pas", pourquoi: "L'existence de Zayd n'est pas en jeu." },
+      ],
+    },
+    {
+      id: "a45",
+      niveau: 4,
+      notions: ["division-4"],
+      type: "nombre",
+      question: "Une division procède par dichotomies successives et aboutit à quatre branches : combien de dichotomies (de nœuds qui se scindent en deux) contient-elle ?",
+      reponse: 3,
+      pourquoi: "Chaque dichotomie ajoute une branche : on part d'une seule (le genre), il en faut trois divisions pour atteindre quatre branches (substance / accident, puis la substance, puis l'accident).",
+    },
+    {
+      id: "a46",
+      niveau: 4,
+      notions: ["division-4", "illa"],
+      type: "qcm",
+      question: "Pourquoi la division substance / accident, incorporelle / corporelle, mouvement / autre accident est-elle exhaustive ?",
+      options: [
+        { t: "Parce que chaque nœud oppose un terme à son contradictoire.", juste: true, pourquoi: "A / non-A ne laisse aucun troisième cas, et rien n'est à la fois A et non-A : les quatre branches couvrent tout, sans se recouper." },
+        { t: "Parce qu'elle contient beaucoup de branches.", pourquoi: "Le nombre de branches ne prouve rien ; c'est la forme contradictoire de chaque coupure qui garantit l'exhaustivité." },
+        { t: "Parce que les philosophes l'admettent tous.", pourquoi: "L'accord d'une école n'est pas un critère logique." },
+        { t: "Parce que chaque nœud énumère trois termes.", pourquoi: "Chaque nœud n'a que deux termes." },
       ],
     },
     {

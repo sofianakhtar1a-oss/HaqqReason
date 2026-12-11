@@ -861,11 +861,11 @@ export const connecteurs: Chapitre = {
           items: [
             {
               titre: "Négation $¬p$",
-              t: "~p (Peano, Russell), p̄ (barre au-dessus, algèbre de Boole et manuels français des années 1970), p' (algèbre de Boole), !p (programmation), Np (notation polonaise). La barre est commode pour une lettre seule, mais illisible sur une longue formule, alors que $¬$ se place devant et se précise par des parenthèses."
+              t: "~p (Peano, Russell), p̄ (barre au-dessus, algèbre de Boole et manuels français des années 1970), p' (algèbre de Boole), !p (programmation), Np (notation polonaise). Le trait −p se rencontre chez des logiciens anciens. La barre est commode pour une lettre seule, mais illisible sur une longue formule, alors que $¬$ se place devant et se précise par des parenthèses. Une barre tracée au-dessus de toute une formule nie la formule entière : elle tient lieu de parenthèses (la barre sur « p ∧ q » vaut $¬(p ∧ q)$, alors qu'une barre sur p et une autre sur q ne notent pas la même chose). Attention : dans certains systèmes avancés, deux négations coexistent (par exemple une négation classique et une négation « forte », notées ¬ et ∼) ; le même signe a alors deux sens, et il faut lire la définition de l'ouvrage."
             },
             {
               titre: "Conjonction $p ∧ q$",
-              t: "p & q, p . q ou pq (juxtaposition), p · q, p && q (programmation), Kpq (polonaise)."
+              t: "p & q, p . q ou pq (juxtaposition), p · q, p && q (programmation), Kpq (polonaise). L'esperluette « & » est une ligature de la conjonction latine *et* ; beaucoup de logiciens l'ont abandonnée parce qu'elle sert aussi dans l'écriture courante (« Dupont & Fils »), ce qui brouille la frontière entre le langage de la logique et le langage qui en parle. Le point ressemble au signe de la multiplication, et la juxtaposition se perd dans une longue formule : $∧$ évite ces deux ambiguïtés."
             },
             {
               titre: "Disjonction $p ∨ q$",
@@ -881,13 +881,21 @@ export const connecteurs: Chapitre = {
             },
             {
               titre: "Ou exclusif $p ⊕ q$",
-              t: "p ⊻ q, p ≠ q, p ^ q (programmation : ou exclusif bit à bit), p + q modulo 2. Chez Gardies, « p ∨ q » est la disjonction non exclusive et « ou bien p, ou bien q » la disjonction exclusive, avec un symbole propre."
+              t: "p ⊻ q, p ≠ q, p ^ q (programmation : ou exclusif bit à bit), p + q modulo 2. Chez Gardies, « p ∨ q » est la disjonction non exclusive et « ou bien p, ou bien q » la disjonction exclusive, qu'il écrit avec la lettre w (p w q)."
             },
             {
               titre: "Non-et et non-ou",
-              t: "$p ↑ q$ : p | q (barre de Sheffer dans l'usage moderne, NAND). $p ↓ q$ : NOR, et le signe de Peirce. Chez Sheffer, la barre signifiait d'abord « ni… ni », c'est-à-dire notre $↓$."
+              t: "$p ↑ q$ : p | q (barre de Sheffer dans l'usage moderne, NAND). $p ↓ q$ : NOR, et le signe de Peirce. Chez Sheffer, la barre signifiait d'abord « ni… ni », c'est-à-dire notre $↓$. Gardies note p | q l'incompatibilité (« si p, alors non q », c'est-à-dire « pas les deux ») : c'est notre $p ↑ q$."
             },
           ]
+        },
+        {
+          b: "p",
+          t: "Pour traduire d'un système à l'autre, on remplace signe pour signe. La formule $¬(p ∧ q) → r$ s'écrit ∼(p & q) ⊃ r dans un manuel ancien, et ¬(p · q) → r avec le point. Les quantificateurs ont aussi leurs variantes, qui relèvent de la logique des prédicats : *(x)(Fx ⊃ Gx)* est notre *∀x(Fx → Gx)* (voir la section sur les notations des quantificateurs du chapitre « Le langage du premier ordre » de la logique des prédicats).",
+        },
+        {
+          b: "rem",
+          t: "La diversité de ces signes ne tient pas toujours à des raisons de principe : les logiciens ont souvent dû employer les caractères que leur imprimeur savait composer (une idée courante, donnée ici avec prudence). Savoir reconnaître les écritures concurrentes permet de lire un article ou un manuel d'une autre tradition.",
         },
         {
           b: "cartes",

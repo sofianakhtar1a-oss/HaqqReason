@@ -19,6 +19,7 @@ export const definition: Chapitre = {
     { id: "limites", nom: "Les limites de la définition et les critiques" },
     { id: "stipulative", nom: "Définition de nom et de chose ; la définition par convention (stipulative)" },
     { id: "division", nom: "La division logique et ses règles" },
+    { id: "dichotomie", nom: "Dichotomie : division en un terme et son contradictoire" },
   ],
   sections: [
     {
@@ -150,6 +151,11 @@ export const definition: Chapitre = {
           b: "rem",
           titre: "les règles d'une bonne division",
           t: "Une division logique est correcte quand elle obéit à trois règles : elle suit un **seul principe** (on ne mélange pas des critères) ; ses membres s'**excluent** mutuellement ; ses membres épuisent le tout (**exhaustivité**). « Les entiers sont pairs, impairs ou premiers » les viole : 2 est à la fois pair et premier. Un individu peut appartenir à plusieurs classes quand elles sont emboîtées (le cheval est animal et mammifère), mais non à deux classes disjointes d'un même niveau. En mathématiques, une telle division est une partition.",
+        },
+        {
+          b: "def",
+          titre: "dichotomie",
+          t: "La **dichotomie** est la division d'un genre en deux membres dont le second est la négation du premier : A et non-A (« un entier est pair ou n'est pas pair »). Elle satisfait automatiquement l'exhaustivité (tiers exclu : tout objet du genre est A ou non-A) et l'exclusion mutuelle (non-contradiction : aucun n'est les deux). Une division en plusieurs membres se ramène à des dichotomies emboîtées, ce qui en garantit la complétude. Ne la confonds ni avec l'argument de Zénon dit « de la Dichotomie » (pour parcourir une distance, un mobile doit d'abord en franchir la moitié, puis la moitié du reste, etc.), ni avec l'idée de vide : « non-A » n'est pas « rien », c'est tout ce qui, dans le genre, n'est pas A.",
         },
         {
           b: "h",
@@ -578,6 +584,27 @@ export const definition: Chapitre = {
         { t: "Pour gagner la dispute", pourquoi: "Définir n'a pas pour but de vaincre." },
         { t: "Pour prouver que la chose existe", pourquoi: "Définir ne prouve pas l'existence." },
       ],
+    },
+    {
+      id: "d38b",
+      niveau: 2,
+      notions: ["dichotomie", "division"],
+      type: "qcm",
+      question: "Laquelle de ces divisions est une dichotomie ?",
+      options: [
+        { t: "Les entiers sont pairs ou non pairs.", juste: true, pourquoi: "Le second membre est la négation du premier : A / non-A, donc exhaustif et sans recoupement." },
+        { t: "Le mot est un nom, un verbe ou une particule.", pourquoi: "Il y a trois membres, aucun n'est la négation d'un autre." },
+        { t: "Les entiers sont pairs ou premiers.", pourquoi: "Les deux membres ne sont pas contradictoires : 2 est pair et premier ; 9 n'est ni l'un ni l'autre." },
+      ],
+    },
+    {
+      id: "d38c",
+      niveau: 2,
+      notions: ["dichotomie"],
+      type: "vraifaux",
+      affirmation: "Dans une dichotomie, le membre « non-A » désigne le vide, c'est-à-dire ce qui n'existe pas.",
+      juste: false,
+      pourquoi: "« Non-A » désigne tout ce qui, dans le genre divisé, n'est pas A (les entiers impairs, quand A est « pair ») ; ce n'est ni le vide ni le néant.",
     },
     {
       id: "d17",

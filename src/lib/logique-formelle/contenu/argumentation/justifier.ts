@@ -644,9 +644,9 @@ export const justifier: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "1. L'absence de problème", t: "Est meilleure la position sans problème. Mais presque toutes les positions en ont : le critère classerait presque rien." },
-            { titre: "2. Le moins de problèmes", t: "On compte. Mais on ne sait pas mesurer les problèmes, et une position peut en avoir plus ou de plus graves et être meilleure : la relativité générale, qui a des problèmes non résolus, l'emporte sur ses rivales." },
-            { titre: "3. Résoudre des problèmes des rivales", t: "*B* est meilleure que *A* si elle résout tout ou partie de leurs problèmes. Cette fois on tient compte du fait que toutes ont des problèmes. Mais la formule peut jouer en faveur des **deux** positions à la fois, si *A* résout aussi des problèmes de *B* : réciprocité." },
+            { titre: "1. L'absence de problème", t: "Est meilleure la position sans problème. Mais presque toutes les positions en ont (Lakatos : deux théories rivales sont en règle générale infectées d'anomalies en même temps), d'autant qu'on compte aussi la cohérence externe, la justification, etc. Le critère classerait presque rien, et rendrait presque toutes les théories équivalentes (la physique quantique vaudrait les paroles d'un fou), ce qui est absurde." },
+            { titre: "2. Le moins de problèmes", t: "On compte. Mais les problèmes n'ont pas le même poids, et le nombre de propositions touchées n'est ni nécessaire ni suffisant pour mesurer leur portée (holisme : on ne sait pas quels énoncés sont vraiment touchés). Une position peut en avoir plus, et de plus graves, et être meilleure : la relativité générale, qui a des problèmes non résolus, l'emporte sur ses rivales ; plus la connaissance progresse, plus elle se heurte à des problèmes importants. La parade « dans l'état actuel des connaissances, *A* rencontre plus de problèmes que *B* » est compatible avec la finitude, mais ne répare pas ces deux défauts." },
+            { titre: "3. Résoudre des problèmes des rivales", t: "*B* est meilleure que *A* si elle résout tout ou partie de leurs problèmes. Cette fois on tient compte du fait que toutes ont des problèmes et que la meilleure peut en avoir plus. Kuhn l'appuie : l'argument le plus lourd des partisans d'un nouveau paradigme est qu'il résout les problèmes qui ont mis l'ancien en crise, auxquels s'ajoute la prédiction de phénomènes inaperçus. Mais la formule peut jouer en faveur des **deux** positions à la fois, si *A* résout aussi des problèmes de *B* : réciprocité." },
             { titre: "4. Le critère retenu", t: "On exige que les problèmes de *B* soient tous restés sans solution chez *A* : la réciprocité tombe." },
           ],
         },
@@ -654,6 +654,15 @@ export const justifier: Chapitre = {
           b: "def",
           titre: "critère de préférence",
           t: "Une position *B* est **meilleure** qu'une position concurrente *A* quand **au moins un problème de *A* est résolu par *B*, et qu'aucun problème de *B* n'est résolu par *A*.** Autrement dit : *B* comble tout ou partie des insuffisances de *A* sans que *A* puisse en combler aucune des siennes. Dans un contexte de finitude, prétendre à la validité revient à prétendre que ce critère est satisfait.",
+        },
+        {
+          b: "rem",
+          titre: "le critère en notation d'ensembles",
+          t: "En notant *P*(*X*) l'ensemble des problèmes que rencontre *X* et *R*(*X*) l'ensemble des problèmes d'autres positions que *X* résout, *B* est meilleure que *A* si et seulement si *P*(*A*) ∩ *R*(*B*) ≠ ∅ et *P*(*B*) ∩ *R*(*A*) = ∅.",
+        },
+        {
+          b: "p",
+          t: "**Le critère s'applique à lui-même.** Est rationnellement acceptable ce qui est meilleur que les positions concurrentes connues. Or le critère de préférence résout des problèmes des trois premières formules (absence de problème, moindre nombre, résolution sans condition) sans que celles-ci résolvent aucun des siens. Il est donc meilleur que ses concurrents, donc rationnellement acceptable : la thèse vaut pour elle-même.",
         },
         {
           b: "ex",
@@ -1290,6 +1299,16 @@ export const justifier: Chapitre = {
       o("On a obtenu une **autre** position *A'* ; *A*, elle, n'a pas répliqué. Le critère de préférence peut comparer *A'* à *A* et à ses rivales.", "Modifier une position à cause d'une objection, même peu, c'est admettre qu'elle était au moins en partie fondée : seule la position modifiée répond.", true),
       o("*A* a répliqué à l'objection.", "Une réplique établit que l'objection est non fondée, sans modifier la position."),
       o("L'objection n'était pas un problème.", "C'en était un pour *A* : elle n'a pu y répliquer."),
+    ]),
+    qcm("j41", 4, ["preference"], "Pourquoi Panis rejette-t-il le critère « avoir le moins de problèmes » ?", [
+      o("Une position peut avoir plus de problèmes, et de plus importants, et pourtant résoudre tous ceux de sa rivale (Einstein et Newton) ; on ne sait pas non plus mesurer la valeur qualitative des problèmes.", "Les problèmes n'ont pas le même poids ; le nombre d'énoncés touchés n'est ni nécessaire ni suffisant.", true),
+      o("Parce qu'aucune position ne rencontre jamais de problème.", "Au contraire, presque toutes en rencontrent, et c'est pourquoi on compare."),
+      o("Parce qu'il favorise toujours la position la plus ancienne.", "Aucun lien avec l'ancienneté."),
+    ]),
+    qcm("j42", 4, ["preference"], "Quel défaut Panis reproche-t-il à la troisième formule (*B* est meilleure si elle résout tout ou partie des problèmes de *A*) ?", [
+      o("La réciprocité : *A* peut aussi résoudre un problème de *B*, et la formule favorise alors les deux positions.", "D'où la condition supplémentaire du critère retenu : *A* ne résout aucun problème de *B*.", true),
+      o("Elle suppose que *B* n'a aucun problème.", "La troisième formule tient justement compte de ce que toutes les positions en ont."),
+      o("Elle oblige à compter les problèmes.", "C'est le défaut de la deuxième formule."),
     ]),
     qcm("j37", 5, ["ecueils", "reflexive"], "On objecte à Panis : « toute procédure peut se justifier elle-même, ton auto-validation ne prouve donc rien ». Quelle réponse est la plus juste ?", [
       o("La réflexivité y est un test de consistance, non une preuve de correction : la procédure est aussi soumise à la comparaison avec des rivales et à la discussion rationnelle. Le débat reste ouvert.", "L'auto-validation est une thèse de l'auteur ; ce qui lui donne du poids est qu'un critère qui se contenterait de se déclarer valide échouerait à la comparaison.", true),

@@ -201,6 +201,11 @@ export const langage: Chapitre = {
           preuve: "On met d'abord la formule en forme normale négative, de sorte que $□$ et $◇$ portent sur des formules elles aussi normalisées. On traite les formules de bas en haut. À chaque niveau, on distribue $∧$ sur $∨$ au niveau zéro, ce qui donne une disjonction de conjonctions de littéraux. Un $◇$ devant une disjonction de termes se remplace par une disjonction de $◇$ devant chacun d'eux ; un $□$ porte sur une conjonction de clauses (la forme normale conjonctive de son contenu), ce qui se découpe en conjonction de $□C$, par la distribution de $□$ sur $∧$.",
         },
         {
+          b: "rem",
+          titre: "la référence de Bienvenu",
+          t: "La FND modale ci-dessus est celle de Bienvenu, qui s'en sert dans « Prime implicates and prime implicants: from propositional to modal logic » (*Journal of Artificial Intelligence Research*, 36, 2009) pour étudier les **impliqués premiers** modaux, c'est-à-dire des plus petites conséquences d'une formule de K, que l'on calcule à partir de cette forme normale.",
+        },
+        {
           b: "h",
           t: "Ce que □ et ◇ distribuent",
         },

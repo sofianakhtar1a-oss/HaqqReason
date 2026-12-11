@@ -157,6 +157,11 @@ export const identite: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "objet et sujet chez Panis",
+          t: "Panis ajoute une distinction à l'intérieur même de la référence : l'**objet** est la chose elle-même (Vénus), le **sujet** est cette chose prise sous un certain aspect (Vénus vue depuis la Terre, au crépuscule ou à l'aube). Deux propositions peuvent ainsi porter sur le même objet sans se contredire, parce qu'elles le prennent sous des aspects différents. Ce n'est pas la distinction de Frege : le sens fregéen est un mode de présentation attaché à un nom, alors que le sujet est un aspect de la chose désignée ; la logique du premier ordre, elle, ne voit que l'objet, puisque $=$ identifie les individus.",
+        },
+        {
           b: "structure",
           titre: "Deux noms, un individu",
           structure: noms,
