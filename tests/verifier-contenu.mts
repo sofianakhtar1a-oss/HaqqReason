@@ -81,12 +81,6 @@ const avertir = (ou: string, m: string) => {
   console.warn(`! ${ou} : ${m}`);
 };
 
-const MOTIF = /\$((?:\\\$|[^$])+)\$/g;
-
-function formulesDuTexte(t: string): string[] {
-  return [...t.matchAll(MOTIF)].map((m) => m[1].replace(/\\\$/g, "$"));
-}
-
 function lit(ou: string, source: string, l: LangageId) {
   const r = analyser(source, l);
   if (!r.ok) erreur(ou, `formule illisible « ${source} » (${l}) : ${r.erreur.message}`);

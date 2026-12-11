@@ -1043,6 +1043,10 @@ button.lf-tableau-formule:focus-visible {
 .lf-enonce .lf-f {
   display: inline;
 }
+/* Dans un long énoncé, on peut aller à la ligne après une virgule ou un symbole du métalangage. */
+.lf-f-longue .lf-meta {
+  white-space: pre-wrap;
+}
 .lf-exo-notions {
   display: -webkit-box;
   -webkit-box-orient: vertical;
