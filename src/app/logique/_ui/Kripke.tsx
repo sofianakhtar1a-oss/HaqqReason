@@ -77,7 +77,7 @@ export function KripkeVue({ modele, choisi, vraieEn, marques, onChoisir, titre }
   const presents = new Set(cles.flatMap((c) => modele.relations[c].map(([a, b]) => `${c}|${a}|${b}`)));
   return (
     <figure className="lf-kripke">
-      {titre && <figcaption className="lf-structure-titre">{titre}</figcaption>}
+      {titre && <figcaption className="lf-structure-titre"><TexteSur t={titre} l="modale" /></figcaption>}
       <svg viewBox={`0 0 ${L} ${H}`} width="100%" style={{ maxWidth: L }} role="img" aria-label={`Un modèle à ${mondes.length} monde${mondes.length > 1 ? "s" : ""}`}>
         <defs>
           {cles.map((c, k) => (

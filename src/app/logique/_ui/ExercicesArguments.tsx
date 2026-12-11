@@ -43,6 +43,7 @@ import { bilanAcceptation, etiquetageDepuisExtension, extensions, extensionDeBas
 import { decrireModele, ecrireConcept, ecrireDefinition, extensionConcept, satisfiable, subsume } from "@/lib/logique-formelle/semantique/description";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
 import { BoutonVerifier, Boutons } from "./Commandes";
+import { TexteSur } from "./Texte";
 
 /*
  * L'argumentation abstraite (Dung) et la logique de description ALC à l'écran : un graphe orienté (arguments et
@@ -236,7 +237,7 @@ export function CadreVue({ cadre, etiquettes, marques, fautifs, onToucher, titre
   const resume = resumeCadre(cadre, etiquettes);
   return (
     <figure className="lf-kripke lf-arg-figure">
-      {titre && <figcaption className="lf-structure-titre">{titre}</figcaption>}
+      {titre && <figcaption className="lf-structure-titre"><TexteSur t={titre} /></figcaption>}
       <Graphe
         noeuds={noeuds}
         aretes={aretes}
@@ -287,7 +288,7 @@ export function ModeleALCVue({ modele, vraieEn, choisi, marques, fautifs, onChoi
   const resume = resumeModele(modele);
   return (
     <figure className="lf-kripke lf-arg-figure">
-      {titre && <figcaption className="lf-structure-titre">{titre}</figcaption>}
+      {titre && <figcaption className="lf-structure-titre"><TexteSur t={titre} /></figcaption>}
       <Graphe
         noeuds={noeuds}
         aretes={aretes}
@@ -928,7 +929,7 @@ export function ExplorateurDung({ cadre, semantiques, titre, legende }: { cadre:
           <p className="lf-legende">Choisis une sémantique pour voir ses extensions se colorer.</p>
         )}
       </div>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} /></p>}
     </div>
   );
 }
@@ -965,7 +966,7 @@ export function ExplorateurALC({ modele, concepts, titre, legende }: { modele: M
           {individu ? <Pourquoi lignes={expliquerAppartenance(c, modele, individu)} /> : <p className="lf-legende">Touche un individu pour savoir pourquoi il est, ou n&apos;est pas, dans le concept.</p>}
         </div>
       )}
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} /></p>}
     </div>
   );
 }

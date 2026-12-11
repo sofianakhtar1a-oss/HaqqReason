@@ -93,10 +93,26 @@ function lit(ou: string, source: string, l: LangageId) {
   return r.ok ? r.valeur : null;
 }
 
+/** Le découpage même du rendu (Texte.tsx) : formules, gras, italique ; un $ resté dans le texte simple s'afficherait tel quel. */
+const MOTIF_RENDU = /(\$(?:\\\$|[^$])+\$|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g;
+function analyseRendu(t: string, formules: string[], isoles: string[]) {
+  for (const m of t.split(MOTIF_RENDU)) {
+    if (!m) continue;
+    if (m.startsWith("$") && m.endsWith("$") && m.length > 2) formules.push(m.slice(1, -1).replace(/\\\$/g, "$"));
+    else if (m.startsWith("**") && m.endsWith("**")) analyseRendu(m.slice(2, -2), formules, isoles);
+    else if (m.startsWith("*") && m.endsWith("*") && m.length > 2) analyseRendu(m.slice(1, -1), formules, isoles);
+    else if (/(^|[^\\])\$/.test(m)) isoles.push(m);
+  }
+}
+
 function texte(ou: string, t: string | string[] | undefined, l: LangageId) {
   if (t === undefined) return;
   for (const x of Array.isArray(t) ? t : [t]) {
-    for (const f of formulesDuTexte(x)) if (!analyserMeta(f, l)) lit(ou, f, l);
+    const formules: string[] = [];
+    const isoles: string[] = [];
+    analyseRendu(x, formules, isoles);
+    for (const f of formules) if (!analyserMeta(f, l)) lit(ou, f, l);
+    for (const m of isoles) erreur(ou, `un $ s'afficherait tel quel (formule mal fermée, ou une * prise pour de l'italique) : « ${m.trim().slice(0, 70)} »`);
     if ((x.match(/\*\*/g) ?? []).length % 2 !== 0) erreur(ou, `gras mal fermé dans « ${x.slice(0, 60)}… »`);
     if (/ :[^ ]|[^ ]: /.test(x.replace(/https?:\/\/\S+/g, "").replace(/\$[^$]*\$/g, "")) && /[a-zé]:[a-zé]/.test(x)) avertir(ou, `deux-points sans espace : « ${x.slice(0, 60)}… »`);
   }
@@ -324,6 +340,7 @@ function exercice(ou: string, e: Exercice, l0: LangageId, notions: Set<string>) 
     case "formaliser": {
       const a = lit(ou, e.attendue, l);
       if (!e.phrase.trim()) erreur(ou, "phrase vide");
+      texte(ou, e.phrase, l);
       if (a) {
         const dico = new Set(Object.keys(e.dictionnaire));
         if (l === "prop") {

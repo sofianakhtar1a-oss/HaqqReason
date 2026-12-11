@@ -614,7 +614,7 @@ function ReponseFormaliser({ e, l, onVerdict, verrouille }: { e: Extract<Exercic
   const verifier = () => texte.trim() && onVerdict(corrigerFormaliser(e, texte));
   return (
     <>
-      <p className="lf-phrase">« {e.phrase} »</p>
+      <p className="lf-phrase">« <TexteSur t={e.phrase} l={l} /> »</p>
       <Dictionnaire d={e.dictionnaire} />
       <ChampFormule valeur={texte} onChange={setTexte} l={l} lettres={lettres} etiquette="Ta formule" onValider={verifier} desactive={verrouille} />
       {!verrouille && <BoutonVerifier onClick={verifier} desactive={!texte.trim()} />}

@@ -104,8 +104,10 @@ export const Formule = memo(function Formule({ f, l = "prop", className = "", on
     return (liste ?? []).map((m) => (m.role === "terme" && m.famille === "variable" ? k++ : -1));
   }, [liste]);
   if (!liste) return <span className={`lf-f ${className}`}>{typeof f === "string" ? f : ""}</span>;
+  // Une longue formule peut aller à la ligne à ses espaces (autour des connecteurs) plutôt que déborder sur un téléphone.
+  const longue = liste.reduce((n, m) => n + m.texte.length, 0) > LONGUE;
   return (
-    <span className={`lf-f ${onChoisir || onVariable ? "est-interactive" : ""} ${className}`}>
+    <span className={`lf-f ${longue ? "lf-f-longue" : ""} ${onChoisir || onVariable ? "est-interactive" : ""} ${className}`}>
       {liste.map((m, i) => {
         const rang = rangs[i];
         if (rang >= 0 && (onVariable || classeVariable)) {
@@ -129,6 +131,9 @@ export const Formule = memo(function Formule({ f, l = "prop", className = "", on
   );
 });
 
+/** Au-delà de ce nombre de caractères, une formule peut se couper à ses espaces. */
+const LONGUE = 26;
+
 /** Les symboles du métalangage qu'on entoure d'espaces. */
 const META_ESPACES = new Set([":=", "≝", "≡", "≢", "⊨", "⊭", "⊢", "⊬", "∴", "⊩", "⊆", "⊂", "∈", "∉", "∪", "∩"]);
 
@@ -143,7 +148,7 @@ export const FormuleOuEnonce = memo(function FormuleOuEnonce({ f, l = "prop" }: 
   if (pieces.length === 1 && pieces[0].t === "symbole") return <Symbole texte={pieces[0].texte} />;
   if (pieces.length === 1 && pieces[0].t === "terme") return <Terme texte={pieces[0].texte} />;
   return (
-    <span className="lf-f lf-enonce">
+    <span className={`lf-f lf-enonce ${f.length > LONGUE ? "lf-f-longue" : ""}`}>
       {pieces.map((m, i) =>
         m.t === "formule" ? (
           <Formule key={i} f={m.f} l={l} />

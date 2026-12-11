@@ -219,6 +219,11 @@
   white-space: nowrap;
   letter-spacing: 0.01em;
 }
+/* Une longue formule (ou un énoncé) peut se couper à ses espaces plutôt que de déborder sur un petit écran. */
+.lf-f.lf-f-longue,
+.lf-f.lf-f-longue .lf-f {
+  white-space: normal;
+}
 .lf-f .lf-op {
   font-weight: 500;
 }
@@ -581,6 +586,7 @@ ol.lf-liste {
 /* ---------- Tables de vérité ---------- */
 
 .lf-table-cadre {
+  position: relative;
   max-width: 100%;
   overflow-x: auto;
   margin: 1rem 0 1.3rem;
@@ -1845,6 +1851,8 @@ button.lf-element {
   margin: 0.75rem 0;
 }
 .lf-choix-formule {
+  max-width: 100%;
+  text-align: start;
   padding: 0.45rem 0.8rem;
   min-height: 2.6rem;
   border-radius: 0.8rem;

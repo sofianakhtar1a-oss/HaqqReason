@@ -57,6 +57,7 @@ import {
 } from "@/lib/logique-formelle/semantique/syllogistique";
 import type { LangageId } from "@/lib/logique-formelle/syntaxe/langages";
 import { BoutonVerifier } from "./Commandes";
+import { TexteSur } from "./Texte";
 
 /*
  * La syllogistique à l'écran : les réponses aux exercices (proposition catégorique, carré, inférence, syllogisme,
@@ -810,7 +811,7 @@ export function VennVue({ syllogisme, pointDeVue = "booleen", titre, legende }: 
   const termes: Termes3 = { S: ev.analyse.mineur, P: ev.analyse.majeur, M: ev.analyse.moyen };
   return (
     <section className="lf-ter-bloc" aria-label={titre ?? "Un diagramme de Venn, tracé pas à pas"}>
-      {titre && <p className="lf-structure-titre">{titre}</p>}
+      {titre && <p className="lf-structure-titre"><TexteSur t={titre} l="po" /></p>}
       <SyllogismeColonne syllogisme={syllogisme} />
       <VennDessin termes={termes} regions={etape.regions} croix={etape.croix} cibles={new Set(etape.touchees)} titre={`Diagramme de Venn : S « ${termes.S} », P « ${termes.P} », M « ${termes.M} ». Étape ${pas + 1} sur ${dernier + 1}.`} />
       <div className="lf-pas lf-ter-pas">
@@ -829,7 +830,7 @@ export function VennVue({ syllogisme, pointDeVue = "booleen", titre, legende }: 
         {etape.libelle}
       </p>
       <p className="lf-legende">Les hachures marquent une région vide, la croix une région habitée ; des pointillés relient les régions d&apos;une croix posée sur une ligne (l&apos;une ou l&apos;autre). {enLecture ? "Les régions de la conclusion sont entourées en pointillés." : "Les régions touchées par cette étape sont entourées en pointillés."}</p>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l="po" /></p>}
     </section>
   );
 }
@@ -878,7 +879,7 @@ export function ExplorateurCarre({ sujet = "S", predicat = "P", pointDeVue = "tr
   };
   return (
     <section className="lf-ter-bloc" aria-label={titre ?? "Le carré logique des oppositions"}>
-      {titre && <p className="lf-structure-titre">{titre}</p>}
+      {titre && <p className="lf-structure-titre"><TexteSur t={titre} l="po" /></p>}
       <div className="lf-ter-segments" role="radiogroup" aria-label="Point de vue">
         {(["traditionnel", "booleen"] as PointDeVue[]).map((p) => (
           <button key={p} type="button" role="radio" aria-checked={pdv === p} className="lf-choix-formule lf-ter-option" onClick={() => setPdv(p)}>
@@ -983,7 +984,7 @@ export function ExplorateurCarre({ sujet = "S", predicat = "P", pointDeVue = "tr
           </li>
         ))}
       </ul>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l="po" /></p>}
     </section>
   );
 }
@@ -994,7 +995,7 @@ export function SyllogismeVue({ syllogisme, pointDeVue = "booleen", titre, legen
   const a = ev.analyse;
   return (
     <section className="lf-ter-bloc" aria-label={titre ?? "Un syllogisme analysé"}>
-      {titre && <p className="lf-structure-titre">{titre}</p>}
+      {titre && <p className="lf-structure-titre"><TexteSur t={titre} l="po" /></p>}
       <SyllogismeColonne syllogisme={syllogisme} signaler />
       <ul className="lf-ter-cartes" aria-label="L'analyse du syllogisme">
         <li className="lf-ter-carte" data-role="majeur">
@@ -1020,7 +1021,7 @@ export function SyllogismeVue({ syllogisme, pointDeVue = "booleen", titre, legen
           </span>
         </li>
       </ul>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l="po" /></p>}
     </section>
   );
 }

@@ -102,7 +102,7 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | D1 | Tests automatisés (moteur et toutes les clés) | 3 | 3 |
 | D2 | Revue indépendante (sous-agent) et corrections | 3 | 3 |
 | D3 | Liste de couverture notion → exercices, sans trou | 2 | 2 |
-| D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 0,5 |
+| D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 2 |
 
 ## Journal
 
@@ -164,3 +164,8 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 - **13:22** — Les 22 logiques de la carte passent le vérificateur : 162 chapitres, 5848 exercices, 1904 notions, aucune
   erreur, aucune notion sans au moins deux exercices. Contrôle final fait partout (clés écrites à la main refaites une à
   une), dernières répétitions entre logiques voisines supprimées. Mise en ligne de tout ce qui restait.
+- **14:04** — Balayage automatique des 186 pages (téléphone sombre avec tous les exercices ouverts, grand écran clair) :
+  formules affichées avec leurs « $ » dans les légendes de plusieurs composants et dans la phrase des formalisations,
+  débordements horizontaux (longues formules insécables, boutons de choix, cadre des tables) — corrigés ; le
+  vérificateur découpe désormais le texte comme la page et refuse tout « $ » qui resterait affiché. Après correction :
+  aucune page en défaut.

@@ -40,6 +40,7 @@ import { atomes, comparerNoms } from "@/lib/logique-formelle/syntaxe/outils";
 import { BoutonVerifier, Boutons } from "./Commandes";
 import { Formule } from "./Formule";
 import { KripkeVue } from "./Kripke";
+import { TexteSur } from "./Texte";
 
 /*
  * Les réponses aux exercices des logiques à plusieurs valeurs, floue et intuitionniste, et les blocs de cours de la
@@ -151,7 +152,7 @@ export function TableNVue({ matrice, f, l = "prop", colonnes = "toutes", legende
         </table>
       </div>
       <LegendeMatrice M={M} />
-      {legende && <figcaption className="lf-legende">{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende"><TexteSur t={legende} l={l} /></figcaption>}
     </figure>
   );
 }
@@ -225,7 +226,7 @@ export function MatriceVue({ matrice, operateurs = ["et", "ou", "imp", "eq"], le
         Négation : {M.valeurs.map((a) => `¬${a} = ${M.non(a)}`).join(" ; ")}.
       </p>
       <LegendeMatrice M={M} />
-      {legende && <figcaption className="lf-legende">{legende}</figcaption>}
+      {legende && <figcaption className="lf-legende"><TexteSur t={legende} l="prop" /></figcaption>}
     </figure>
   );
 }
@@ -288,7 +289,7 @@ export function FloueVue({ formule, variables: depart, l = "floue", legende }: O
         <p className="lf-legende">Le calcul dans la logique de {NOMS_TNORMES[t]} :</p>
         <Lignes lignes={etapes} />
       </div>
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l={l} /></p>}
     </div>
   );
 }
@@ -343,7 +344,7 @@ export function KripkeIntVue({ modele, formules, l = "prop", titre, legende }: O
           {monde ? <Lignes lignes={pourquoi} /> : <p className="lf-legende">Touche un monde pour savoir pourquoi la formule y est forcée ou non.</p>}
         </div>
       )}
-      {legende && <p className="lf-legende">{legende}</p>}
+      {legende && <p className="lf-legende"><TexteSur t={legende} l={l} /></p>}
     </div>
   );
 }

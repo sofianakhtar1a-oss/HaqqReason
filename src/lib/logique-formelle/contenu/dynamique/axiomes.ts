@@ -97,7 +97,7 @@ export const axiomes: Chapitre = {
           t: "Tout théorème de PDL est valide.",
           preuve: [
             "Les tautologies, (K), (S), (C), (T), (F) ont été vérifiées sémantiquement. Modus ponens et généralisation conservent la validité (pour la seconde : si φ est valide, elle est vraie aux issues de α).",
-            "Reste (I). Soit s tel que $s ⊨ φ$ et $s ⊨ [α*](φ → [α]φ)$. On montre par récurrence sur n que tout t tel que *(s, t) ∈ R(α)^n* vérifie φ. Pour n = 0, *t = s*. Pour n + 1, il y a u avec *(s, u) ∈ R(α)^n* et *(u, t) ∈ R(α)* ; par hypothèse de récurrence $u ⊨ φ$, et comme u est atteint par α*, $u ⊨ φ → [α]φ$, donc $u ⊨ [α]φ$, donc $t ⊨ φ$. Ainsi $s ⊨ [α*]φ$.",
+            "Reste (I). Soit s tel que $s ⊨ φ$ et $s ⊨ [α*](φ → [α]φ)$. On montre par récurrence sur n que tout t tel que *(s, t) ∈ R(α)^n* vérifie φ. Pour n = 0, *t = s*. Pour n + 1, il y a u avec *(s, u) ∈ R(α)^n* et *(u, t) ∈ R(α)* ; par hypothèse de récurrence $u ⊨ φ$, et comme u est atteint par α∗, $u ⊨ φ → [α]φ$, donc $u ⊨ [α]φ$, donc $t ⊨ φ$. Ainsi $s ⊨ [α*]φ$.",
           ],
         },
         {

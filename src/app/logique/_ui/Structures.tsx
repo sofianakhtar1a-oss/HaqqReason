@@ -88,7 +88,7 @@ export function StructureVue({ structure, titre, legende }: { structure: Structu
   const fonctions = Object.entries(M.fonctions);
   return (
     <figure className="lf-structure">
-      {titre && <figcaption className="lf-structure-titre">{titre}</figcaption>}
+      {titre && <figcaption className="lf-structure-titre"><TexteSur t={titre} l="po" /></figcaption>}
       <div className="lf-structure-ligne">
         <span className="lf-structure-nom">Domaine</span>
         <span className="lf-elements">
