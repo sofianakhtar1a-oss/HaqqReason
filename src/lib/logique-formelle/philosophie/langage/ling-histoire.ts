@@ -66,7 +66,7 @@ export const lingHistoire: Chapitre = {
         {
           b: "rem",
           titre: "« Sémantique » : un mot, plusieurs sens",
-          t: "Chez Dauzat, la **sémantique** est celle que Michel Bréal a baptisée et développée (voir la section « Résistances ») : l'étude des sens, de leurs changements et des rapports grammaticaux, vue sous l'angle de l'histoire et de la psychologie. Elle ne coïncide pas avec la sémantique logique de Tarski ou de Montague, qui construit des théories de la vérité et de la référence : pour celle-là, voir le chapitre « Sens, référence, vérité et signification ».",
+          t: "Chez Dauzat, la **sémantique** est celle que Michel Bréal a baptisée et développée (voir la section « Objections et écoles ») : l'étude des sens, de leurs changements et des rapports grammaticaux, vue sous l'angle de l'histoire et de la psychologie. Elle ne coïncide pas avec la sémantique logique de Tarski ou de Montague, qui construit des théories de la vérité et de la référence : pour celle-là, voir le chapitre « Sens, référence, vérité et signification ».",
         },
         {
           b: "rem",
@@ -198,7 +198,7 @@ export const lingHistoire: Chapitre = {
         {
           b: "rem",
           titre: "Philosophes et linguistes",
-          t: "Les philosophes reprochent aux linguistes de ne pas être assez venus chez eux ; Dauzat répond que l'ignorance est réciproque, et que les philosophes ont ignoré les linguistes aussi longtemps que les linguistes les ont ignorés. Les « antinomies » dont parle Victor Henry (voir la section « Résistances ») lui paraissent résolubles par un travail commun. Ce chapitre et son domaine tentent ce travail.",
+          t: "Les philosophes reprochent aux linguistes de ne pas être assez venus chez eux ; Dauzat répond que l'ignorance est réciproque, et que les philosophes ont ignoré les linguistes aussi longtemps que les linguistes les ont ignorés. Les « antinomies » dont parle Victor Henry (voir la section « Objections et écoles ») lui paraissent résolubles par un travail commun. Ce chapitre et son domaine tentent ce travail.",
         },
       ],
     },
@@ -333,7 +333,7 @@ export const lingHistoire: Chapitre = {
         { b: "h", t: "Müller et Renan : l'instinct" },
         {
           b: "p",
-          t: "Max Müller et Ernest Renan (*De l'origine du langage*, 1848) refusent la révélation et invoquent un **instinct primitif** : à l'aube de l'humanité, chaque objet ou chaque idée aurait suggéré le même mot à tous les membres du groupe, puis cet instinct se serait atrophié faute d'usage. L'idée s'appuie sur la racine (Müller y voyait des « types phonétiques » : on a surnommé sa théorie, par moquerie, « ding-dong »), sur l'onomatopée, sur l'harmonie imitative et sur le langage enfantin.",
+          t: "Max Müller et Ernest Renan (*De l'origine du langage*, 1848) refusent la révélation et invoquent un **instinct primitif** : à l'aube de l'humanité, chaque objet ou chaque idée aurait suggéré le même mot à tous les membres du groupe, puis cet instinct se serait atrophié faute d'usage. L'idée s'appuie sur la racine (Müller y voyait des « types phonétiques » : on a surnommé sa théorie « ding-dong »), sur l'onomatopée, sur l'harmonie imitative et sur le langage enfantin.",
         },
         {
           b: "cartes",
@@ -519,7 +519,7 @@ export const lingHistoire: Chapitre = {
           b: "def",
           titre: "école de Bréal",
           t: [
-            "Michel Bréal (1832-1915), professeur au Collège de France, concède aux néo-grammairiens la phonétique et se retire dans la **sémantique**, dont il invente le nom (*Essai de sémantique*, 1897 ; la source indique 1896, ce qui est inexact). Auparavant, il avait publié un *Essai sur la formation des mots nouveaux* (1877).",
+            "Michel Bréal (1832-1915), professeur au Collège de France, concède aux néo-grammairiens la phonétique et se retire dans la **sémantique**, dont il invente le nom (*Essai de sémantique*, 1897 ; la source indique 1896, ce qui est inexact). ",
             "Il défend la **perfectibilité** des langues et le rôle d'une **volonté** obscure dans les changements de sens : les locuteurs, sans projet clair, tendent à un « mieux ». Aux lois aveugles, il substitue des **tendances**, comme la répartition des sens entre mots voisins ou la spécialisation d'un sens général. La différence avec l'inconscience des néo-grammairiens est, dit Dauzat, de degré plus que de nature.",
           ],
         },

@@ -148,7 +148,7 @@ export const tempsSceptiquesEvidence: Chapitre = {
         {
           b: "def",
           titre: "wahm (faculté estimative)",
-          t: "Dans la psychologie d'Avicenne, le **wahm** est la faculté qui saisit dans le sensible des significations non sensibles (l'hostilité du loup pour le mouton, par exemple) et qui produit des croyances que l'on ne peut s'empêcher d'avoir, même quand elles sont fausses. Pour les facultés de l'âme, voir « Âme et volonté dans la tradition islamique » (domaine « Philosophie de l'esprit »). Dans la discussion du temps, « n'exister que par le wahm » veut dire : n'être qu'une illusion tenace de l'esprit.",
+          t: "Le **wahm** est la faculté d'estimation de la psychologie d'Avicenne, expliquée dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » (domaine « Théorie de la connaissance »). Dans la discussion du temps, « n'exister que par le wahm » veut dire : n'être qu'une illusion tenace de l'esprit.",
         },
         {
           b: "p",
@@ -383,7 +383,7 @@ export const tempsSceptiquesEvidence: Chapitre = {
           b: "def",
           titre: "badīhī, ḍarūrī et naẓarī",
           t: [
-            "Une connaissance **badīhī** (immédiate) ou **ḍarūrī** (nécessaire) s'impose à l'esprit sans preuve. Une connaissance **naẓarī** (réflexive) ou **istidlālī** (par inférence) s'acquiert par raisonnement. La distinction générale est faite dans « Concept et jugement » (logique « La logique arabe classique (manṭiq) »).",
+            "Les connaissances **badīhī** (immédiate) ou **ḍarūrī** (nécessaire), par opposition à **naẓarī** (réflexive) ou **istidlālī** (par inférence), sont définies dans « Concept et jugement » (logique « La logique arabe classique (manṭiq) »).",
             "Ce que Rāzī ajoute ici, c'est l'**application** de la distinction à l'existence du temps. Il distingue deux groupes (p. 21) : ceux qui tiennent la connaissance de l'existence de la durée (**mudda**) pour immédiate et nécessaire, dont Muḥammad ibn Zakariyyāʾ al-Rāzī, c'est-à-dire Abū Bakr ; et ceux qui la tiennent pour établie par une preuve.",
           ],
         },
@@ -413,7 +413,7 @@ export const tempsSceptiquesEvidence: Chapitre = {
         {
           b: "def",
           titre: "tanbīh et burhān",
-          t: "Un **burhān** est une preuve : elle fait passer de prémisses connues à une conclusion qu'on ignorait. Un **tanbīh** est un rappel, une « admonition » : il attire l'attention sur une connaissance déjà là sans l'établir. Les vingt et un arguments du faṣl 2 ne prétendent pas prouver l'existence du temps, mais « attirer l'attention » sur son évidence. Le parallèle est exact avec les admonitions sur le lieu, étudiées dans « Le lieu selon Rāzī : les théories et leur défense ».",
+          t: "Un **burhān** est une preuve : elle fait passer de prémisses connues à une conclusion qu'on ignorait. Un **tanbīh** est un rappel, une « admonition » (voir « Le lieu selon Rāzī : les théories et leur défense »). Les vingt et un arguments du faṣl 2 ne prétendent pas prouver l'existence du temps, mais « attirer l'attention » sur son évidence. Le parallèle avec les admonitions sur le lieu est exact.",
         },
         {
           b: "piege",

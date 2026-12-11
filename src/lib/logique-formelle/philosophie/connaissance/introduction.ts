@@ -30,7 +30,7 @@ export const introduction: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Tu sais que Paris est en France, que l'eau bout à cent degrés au niveau de la mer, que deux et deux font quatre. Tu crois aussi des choses que tu ne sais pas : que demain sera ensoleillé, que tel candidat l'emportera. Entre les deux, quelque chose change, et la **théorie de la connaissance** veut dire quoi. Elle ne cherche pas à savoir *quoi* penser du monde (c'est l'affaire des sciences et des autres branches de la philosophie), mais *ce que c'est que savoir*, d'où vient ce savoir, ce qui le justifie et jusqu'où il va.",
+          t: "Tu sais que Paris est en France, que l'eau bout à cent degrés au niveau de la mer, que deux et deux font quatre. Tu crois aussi des choses que tu ne sais pas : que demain sera ensoleillé, que tel candidat l'emportera. Entre les deux, quelque chose change, et c'est là que commence la **théorie de la connaissance**. Elle ne cherche pas à savoir *quoi* penser du monde (c'est l'affaire des sciences et des autres branches de la philosophie), mais *ce que c'est que savoir*, d'où vient ce savoir, ce qui le justifie et jusqu'où il va.",
         },
         {
           b: "def",
@@ -72,7 +72,7 @@ export const introduction: Chapitre = {
         },
         {
           b: "rem",
-          t: "L'opposition de l'*epistèmè* et de la *doxa* est dite « classique » parce qu'elle structure toute la tradition : le certain et le fondé d'un côté, le douteux et le non fondé de l'autre. Tu la retrouveras, avec ses nuances, dans le chapitre « Savoir, croyance, vérité : définir la connaissance » (l'échelle des degrés du connaître) et, dans la tradition islamique, dans les couples *ʿilm* (savoir) et *ẓann* (opinion probable) du manṭiq : voir, dans la logique « Manṭiq », le chapitre « Concept et jugement ».",
+          t: "L'opposition de l'*epistèmè* et de la *doxa* est dite « classique » parce qu'elle structure toute la tradition : le certain et le fondé d'un côté, le douteux et le non fondé de l'autre. Tu la retrouveras, avec ses nuances, dans le chapitre « Savoir, croyance, vérité : définir la connaissance » (l'échelle des degrés du connaître) et, dans la tradition islamique, dans les couples *ʿilm* (savoir) et *ẓann* (opinion probable) du manṭiq : voir, dans la logique « La logique arabe classique (manṭiq) », le chapitre « Concept et jugement ».",
         },
         {
           b: "histoire",
@@ -146,8 +146,8 @@ export const introduction: Chapitre = {
           b: "def",
           titre: "division du travail entre sciences et philosophie",
           t: [
-            "Quand les sciences se sont émancipées de la philosophie, elles ont gardé les **savoirs positifs** (ce que sont les atomes, la lumière, les espèces). À une discipline plus générale est revenue la **réflexion sur leurs conditions, leurs possibilités et leurs limites** : c'est la **théorie de la connaissance**, à laquelle s'ajoute l'**épistémologie**, toutes deux constituées au XIXe siècle.",
-            "On distingue alors l'épistémologie (étude critique des sciences : méthodes, principes, résultats) de la théorie de la connaissance, ou gnoséologie (possibilité, sources et limites du savoir en général).",
+            "Quand les sciences se sont émancipées de la philosophie, elles ont gardé les **savoirs positifs** (ce que sont les atomes, la lumière, les espèces). À une discipline plus générale est revenue la **réflexion sur leurs conditions, leurs possibilités et leurs limites** : c'est la **théorie de la connaissance**, à laquelle s'ajoute l'**épistémologie**, constituées entre le XIXe siècle et le début du XXe.",
+            "Pour la répartition des mots (théorie de la connaissance, gnoséologie, épistémologie), voir la section précédente « Gnoséologie, épistémologie, herméneutique ».",
           ],
         },
         {
@@ -172,7 +172,7 @@ export const introduction: Chapitre = {
           items: [
             { titre: "L'épistémologie génétique de Piaget", t: "Jean Piaget (1896-1980) étudie comment les connaissances se construisent chez l'enfant et dans l'histoire des sciences : la psychologie génétique prend à son compte une question de la théorie de la connaissance. Voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »." },
             { titre: "Sociologie et histoire des sciences", t: "Karl Mannheim (*Idéologie et utopie*, 1929) et Robert K. Merton ouvrent la sociologie de la connaissance et de la science ; l'histoire des sciences montre que les concepts, les critères et les méthodes changent." },
-            { titre: "La naturalisation de Quine", t: "Willard Van Orman Quine (« Épistémologie naturalisée », 1969) soutient que la connaissance doit être étudiée comme un phénomène naturel, par les sciences cognitives, et non par une philosophie première. Les avancées de la physique, de la biologie et de la chimie remettent aussi en cause la théorie de la connaissance et l'ontologie héritées. Voir « Les grands courants »." },
+            { titre: "La naturalisation de Quine", t: "Willard Van Orman Quine (« Épistémologie naturalisée », 1969) soutient que la connaissance doit être étudiée comme un phénomène naturel, par les sciences cognitives, et non par une philosophie première. Les avancées de la physique, de la biologie et de la chimie remettent aussi en cause la théorie de la connaissance et l'ontologie héritées. Voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »." },
           ],
         },
         { b: "h", t: "Second récit : la genèse de la théorie du savoir chez Gellner" },
@@ -232,7 +232,7 @@ export const introduction: Chapitre = {
         { b: "h", t: "Faust et Oakeshott" },
         {
           b: "histoire",
-          titre: "Du Faust de Goethe au populisme d'Oakeshott",
+          titre: "Du Faust de Goethe à Oakeshott",
           t: [
             "Au début du *Faust* de Goethe, le savant désespère des livres : il a tout étudié, et son savoir de lettré ne lui apprend rien d'essentiel. Michael Oakeshott (*Rationalism in Politics*, 1962) en tire une doctrine : le vrai savoir est **pratique**, il se conserve par l'exercice d'une technique, se transmet par une tradition vivante et n'est jamais complètement écrit. L'illusion que le texte abstrait aurait une autorité autonome est ce qu'il appelle, de façon péjorative, le « **rationalisme** ».",
           ],
@@ -256,7 +256,7 @@ export const introduction: Chapitre = {
           b: "def",
           titre: "savoir tacite",
           t: [
-            "Le **savoir tacite** (ou savoir personnel) est un savoir qu'on possède et qu'on ne peut pas dire entièrement. Michael Polanyi (*Personal Knowledge*, 1958) le résume ainsi : nous savons plus que nous ne pouvons dire.",
+            "Le **savoir tacite** (ou savoir personnel) est un savoir qu'on possède et qu'on ne peut pas dire entièrement. Michael Polanyi (*Personal Knowledge*, 1958) en fait le cœur de la connaissance scientifique, et *La dimension tacite* (1966) le résume ainsi : nous savons plus que nous ne pouvons dire.",
             "La perception et l'évaluation d'un problème scientifique demandent un art, un flair (le mot allemand *Fingerspitzengefühl*, « sens du bout des doigts »), qu'on n'acquiert qu'en apprenant auprès d'un maître.",
           ],
         },
@@ -476,14 +476,14 @@ export const introduction: Chapitre = {
           titre: "catégories",
           t: [
             "Pour Kant, les **catégories** sont les douze concepts purs de l'entendement, qui ordonnent les phénomènes. Elles se répartissent en quatre groupes de trois : la **quantité** (unité, pluralité, totalité), la **qualité** (réalité, négation, limitation), la **relation** (substance, causalité, communauté) et la **modalité** (possibilité, existence, nécessité).",
-            "Elles sont **a priori**, non « empiriques ». Une source qui parle de « règles empiriques ordonnant l'entendement » commet ici une erreur de description de la doctrine kantienne. Pour Aristote, les « catégories » sont plutôt des genres d'être et de prédication (voir « Les cinq universaux » dans la logique « Manṭiq »).",
+            "Elles sont **a priori**, non « empiriques ». Une source qui parle de « règles empiriques ordonnant l'entendement » commet ici une erreur de description de la doctrine kantienne. Pour Aristote, les « catégories » sont plutôt des genres d'être et de prédication (voir « Les cinq universaux » dans la logique « La logique arabe classique (manṭiq) »).",
           ],
         },
         {
           b: "cartes",
           items: [
             { titre: "Abstraire", t: "Du latin *abstrahere*, tirer de : isoler un élément qui n'est pas donné séparément du tout dont il fait partie. L'abstraction est l'opération qui forme le concept en retranchant ce qui varie (la couleur d'un cheval, sa taille) pour garder le commun." },
-            { titre: "Concept", t: "Représentation générale d'une classe d'objets. Voir la notion de *taṣawwur* dans la logique « Manṭiq », chapitre « Concept et jugement », et celle d'universel dans « Les cinq universaux »." },
+            { titre: "Concept", t: "Représentation générale d'une classe d'objets. Voir la notion de *taṣawwur* dans la logique « La logique arabe classique (manṭiq) », chapitre « Concept et jugement », et celle d'universel dans « Les cinq universaux »." },
             { titre: "Aperception", t: "Mot à sens multiples. Leibniz : perception qui a conscience d'elle-même. Kant : l'unité du « je pense » qui doit pouvoir accompagner toutes mes représentations (*Critique de la raison pure*, § 16). Herbart (1776-1841) : assimilation d'une représentation par la masse des représentations déjà acquises. Maine de Biran (1766-1824) : le moi se connaît dans l'effort." },
           ],
         },
@@ -498,7 +498,7 @@ export const introduction: Chapitre = {
           titre: "species impresse et species expresse",
           t: [
             "Dans la théorie scolastique de la connaissance (Thomas d'Aquin, *Somme théologique*, Ia, q. 79 et 85), la connaissance intellectuelle passe par une **species** (forme intelligible). La species **impresse** est reçue du sensible, après abstraction par l'intellect agent ; elle actualise l'**intellect possible** (ou patient). La species **expresse** est le concept que l'intellect forme en retour : le « verbe mental » (*verbum mentis*). Les mots « impresse » et « expresse » sont surtout le fait de scolastiques postérieurs à Thomas.",
-            "La tradition islamique de la falsafa connaît la même articulation : al-Fārābī et Ibn Sīnā parlent d'**intellect agent** (*al-ʿaql al-faʿʿāl*), un intellect séparé qui fournit les formes intelligibles, là où Thomas fait de l'intellect agent une puissance de l'âme de chacun. Voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » et, dans la logique « Manṭiq », le chapitre « Concept et jugement ».",
+            "La tradition islamique de la falsafa connaît la même articulation : al-Fārābī et Ibn Sīnā parlent d'**intellect agent** (*al-ʿaql al-faʿʿāl*), un intellect séparé qui fournit les formes intelligibles, là où Thomas fait de l'intellect agent une puissance de l'âme de chacun. Voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » et, dans la logique « La logique arabe classique (manṭiq) », le chapitre « Concept et jugement ».",
           ],
         },
         {
@@ -520,7 +520,7 @@ export const introduction: Chapitre = {
           titre: "analyse et synthèse",
           t: [
             "**Analyser** est considérer les éléments composants d'un tout ; **synthétiser** est assembler des informations en un ensemble cohérent. La **synopsie** (du grec *syn*, avec, et *opsis*, vue) est la vue panoramique d'un ensemble.",
-            "Kant en tire une distinction de jugements : un jugement est **analytique** quand le prédicat est déjà contenu dans le sujet (« tout célibataire est non marié ») et **synthétique** quand il ajoute une information (« cette table pèse dix kilos »). La question de savoir si cette distinction tient est traitée dans le chapitre « Les sources du savoir : perception, raison, a priori et innéité ».",
+            "Kant en tire le couple de jugements **analytique** (le prédicat est déjà contenu dans le sujet) et **synthétique** (il ajoute une information). Ce couple est exposé dans la section « Kant et la révolution critique » du chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie » (avec la case du synthétique a priori), puis discuté dans la section « Analytique et synthétique » du chapitre « Les sources du savoir : perception, raison, a priori et innéité » (critères de Frege et de Carnap, critique de Quine).",
           ],
         },
         {
@@ -535,7 +535,7 @@ export const introduction: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Sursumer", t: "L'auteur le définit comme penser l'individué comme fondé sur un composé plus ou moins complexe, à l'inverse de subsumer. Ne le confonds pas avec le **sursumer** de traducteurs de Hegel, qui rend l'*aufheben* (supprimer en conservant, dépasser) et que d'autres traduisent « relever »." },
-            { titre: "Instanciation", t: "Dans le lexique de l'auteur, rapport à l'instance (et, en psychologie, recul). En logique, **instancier** est tout autre chose : le fait qu'un individu soit un cas d'un universel ou d'un prédicat, et, par extension, la règle qui tire d'une généralisation universelle un cas particulier (de « tout homme est mortel », on tire « Socrate est mortel »). Voir « La déduction naturelle du premier ordre » dans la logique « Logique du premier ordre »." },
+            { titre: "Instanciation", t: "Dans le lexique de l'auteur, rapport à l'instance (et, en psychologie, recul). En logique, **instancier** est tout autre chose : le fait qu'un individu soit un cas d'un universel ou d'un prédicat, et, par extension, la règle qui tire d'une généralisation universelle un cas particulier (de « tout homme est mortel », on tire « Socrate est mortel »). Voir « La déduction naturelle du premier ordre » dans la logique « Logique des prédicats »." },
             { titre: "Asciente, scient, inscient", t: "Termes de l'auteur : le **scient** est la plénitude du savoir ; l'**ascient** est son aspect privatif (l'absence de savoir) ; tout état intermédiaire est un mixte inscient-scient. Du latin *scire*, savoir." },
             { titre: "Théorétie, théorie, théorétique", t: "La théorie porte sur le monde ; la **théorétie** (mot de l'auteur) porte sur la théorisation elle-même, à un niveau multi-ordinal supérieur ; son discours commence avec l'épistémologie et finit avec l'éthique. Du grec *theôria*, contemplation : Aristote fait de la vie théorétique (*bios theôrètikos*) la vie contemplative la plus haute (*Éthique à Nicomaque*, X, 7)." },
           ],
@@ -632,7 +632,7 @@ export const introduction: Chapitre = {
         {
           b: "def",
           titre: "hypostasier",
-          t: "**Hypostasier**, c'est attribuer une existence autonome à une abstraction. L'auteur donne l'art pensé sans artistes ou la science pensée comme existant en soi sans scientifiques. Whitehead a nommé « **concrétion mal placée** » (*fallacy of misplaced concreteness*, dans *La science et le monde moderne*, 1925) l'erreur de prendre l'abstrait pour le concret. En logique, un risque voisin est la réification des classes. « La Nature a décidé de… » est un exemple d'hypostase.",
+          t: "**Hypostasier**, c'est attribuer une existence autonome à une abstraction : l'art pensé sans artistes, la science pensée comme existant en soi sans scientifiques, « La Nature a décidé de… ». Whitehead nomme « concrétion mal placée » l'erreur de prendre l'abstrait pour le concret ; voir, pour l'analyse et la réponse de ceux qui défendent la démarche, le chapitre « Substance, accident, matière et forme » du domaine « Métaphysique ».",
         },
         {
           b: "retenir",
@@ -640,7 +640,7 @@ export const introduction: Chapitre = {
             "La maïeutique fait accoucher l'interlocuteur de ses idées ; elle ne lui transmet pas un savoir.",
             "La scolastique est un enseignement médiéval organisé en *quaestio* ; le sens péjoratif est polémique.",
             "La zététique est une recherche (*zètètikos*) ; l'agnosticisme, forgé par Huxley en 1869, tient que la question de Dieu n'est pas décidable.",
-            "Hypostasier, c'est faire d'une abstraction un être ; Whitehead parle de concrétion mal placée.",
+            "Hypostasier, c'est faire d'une abstraction un être ; Whitehead parle de concrétion mal placée (voir le domaine « Métaphysique »).",
           ],
         },
       ],
@@ -693,7 +693,7 @@ export const introduction: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Validité et solidité", t: "Un argument est **valide** quand sa conclusion suit des prémisses par la seule forme ; il est **solide** quand il est de plus valide *et* a des prémisses vraies. Voir « Raisonner, argumenter, valider » dans la logique « Logique propositionnelle »." },
-            { titre: "Découverte et justification", t: "Hans Reichenbach (*Experience and Prediction*, 1938) sépare le **contexte de découverte** (comment une idée vient : circonstances psychologiques, historiques) et le **contexte de justification** (si elle est fondée). Les conditions psychiques du raisonnement relèvent du premier ; leur validité, du second." },
+            { titre: "Découverte et justification", t: "Hans Reichenbach (*Experience and Prediction*, 1938) sépare le **contexte de découverte** (comment une idée vient) et le **contexte de justification** (si elle est fondée) ; la distinction est développée dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve »." },
           ],
         },
         {
@@ -717,7 +717,7 @@ export const introduction: Chapitre = {
         { b: "h", t: "L'avant-propos d'un vocabulaire : idées, aventure, découverte" },
         {
           b: "p",
-          t: "L'avant-propos du « Vocabulaire de métaphysique moderne » (Jean Alphonse, 2004) contient quatre remarques qui valent comme repères de lecture. Le penseur est limité par ce qu'il exclut : tout système se définit autant par ce qu'il écarte que par ce qu'il affirme (voir, dans ce domaine, « Épistémologie et philosophie » pour la multiplicité des philosophies). Les idées « suggèrent plus qu'elles ne s'imposent » : ce sont le butin des explorateurs de l'entendement. Le nouveau est difficile à intégrer par l'imaginaire avant qu'il n'émerge.",
+          t: "L'avant-propos du « Vocabulaire de métaphysique moderne » (Jean Alphonse, 2004) contient quatre remarques qui valent comme repères de lecture. Le penseur est limité par ce qu'il exclut : tout système se définit autant par ce qu'il écarte que par ce qu'il affirme (voir, dans ce domaine, « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies » pour la multiplicité des philosophies). Les idées « suggèrent plus qu'elles ne s'imposent » : ce sont le butin des explorateurs de l'entendement. Le nouveau est difficile à intégrer par l'imaginaire avant qu'il n'émerge.",
         },
         {
           b: "histoire",
@@ -792,7 +792,7 @@ export const introduction: Chapitre = {
       type: "qcm",
       question: "Qui défend l'idée qu'il existe un savoir personnel impossible à formaliser entièrement ?",
       options: [
-        o("Michael Polanyi", "*Personal Knowledge* (1958) soutient que nous savons plus que nous ne pouvons dire.", true),
+        o("Michael Polanyi", "*Personal Knowledge* (1958), puis *La dimension tacite* (1966), soutiennent que nous savons plus que nous ne pouvons dire.", true),
         o("Willard Van Orman Quine", "Quine défend l'épistémologie naturalisée, non le savoir tacite."),
         o("Hans Reichenbach", "Il distingue contexte de découverte et contexte de justification."),
         o("Thomas Huxley", "Il forge le mot « agnosticisme »."),
@@ -851,7 +851,7 @@ export const introduction: Chapitre = {
       niveau: 2,
       notions: ["histoire"],
       type: "qcm",
-      question: "Quelle discipline Jean Piaget fait-il dominer sur les questions de la théorie de la connaissance ?",
+      question: "À quelle discipline Jean Piaget confie-t-il l'étude de la manière dont les connaissances se construisent ?",
       options: [
         o("La psychologie génétique (épistémologie génétique)", "Il étudie comment les connaissances se construisent chez l'enfant et dans l'histoire.", true),
         o("L'astronomie", "Piaget ne part pas des astres."),

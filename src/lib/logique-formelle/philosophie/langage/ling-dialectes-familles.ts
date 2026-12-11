@@ -244,11 +244,11 @@ export const lingDialectesFamilles: Chapitre = {
         {
           b: "rem",
           titre: "Un latin plus conservateur dans les provinces",
-          t: "Dauzat rapporte l'idée, qu'il rattache à l'école (et à Georges Mohl), que le latin de la Gaule serait plus pur, plus conservateur, que celui de l'Italie : les provinciaux l'ont appris à l'école et dans les villes, d'où des archaïsmes. Elle est à lire avec la section « Chronologie » : la périphérie d'un domaine linguistique conserve souvent plus de traits anciens que son centre, qui innove.",
+          t: "Dauzat rapporte l'idée, qu'il rattache à l'école (et à F. G. Mohl), que le latin de la Gaule serait plus pur, plus conservateur, que celui de l'Italie : les provinciaux l'ont appris à l'école et dans les villes, d'où des archaïsmes. Elle est à lire avec la section « Chronologie » : la périphérie d'un domaine linguistique conserve souvent plus de traits anciens que son centre, qui innove.",
         },
         {
           b: "p",
-          t: "Dauzat range encore parmi les phénomènes qu'on a voulu attribuer à l'ethnie la **mutation consonantique** des langues germaniques (*Lautverschiebung*) : voir « Sons, lois phonétiques et écriture (linguistique) », section « Lautverschiebung », qui en donne les lois et traite les cycles de Dauzat ; on n'y revient pas. Des hypothèses de substrat ont été avancées pour la première mutation ; aucune n'est établie.",
+          t: "Dauzat range encore parmi les phénomènes qu'on a voulu attribuer à l'ethnie la **mutation consonantique** des langues germaniques (*Lautverschiebung*) : voir « Sons, lois phonétiques et écriture (linguistique) », section « Lautverschiebung : la loi de Grimm », qui en donne les lois et traite les cycles de Dauzat ; on n'y revient pas. Des hypothèses de substrat ont été avancées pour la première mutation ; aucune n'est établie.",
         },
         {
           b: "retenir",
@@ -314,7 +314,7 @@ export const lingDialectesFamilles: Chapitre = {
             { titre: "Le projet", t: "L'**Atlas linguistique de la France** (1902-1910) est dû à Jules Gilliéron (1854-1926) et à Edmond Edmont : une carte par notion, pour environ 640 localités (Dauzat dit 638 communes)." },
             { titre: "Le questionnaire", t: "Un questionnaire de près de deux mille mots et phrases usuels (la source de Dauzat dit une centaine : c'est une erreur manifeste). Il est le même partout, pour que les réponses soient comparables." },
             { titre: "L'enquêteur", t: "Edmont n'est pas linguiste. Gilliéron l'a choisi pour son oreille et sa neutralité : sans théorie, il joue le rôle d'un « phonographe enregistreur ». Il note, d'août 1897 à 1901, quatre ans et demi d'enquête de terrain, avec l'alphabet phonétique mis au point par Rousselot et Gilliéron." },
-            { titre: "Les limites", t: "Un seul informateur par point, le plus souvent âgé, rural, peu mobile ; un enquêteur qui traduit du français, ce qui influence les réponses ; Dauzat juge l'enquête directe supérieure au questionnaire écrit employé en Suisse romande." },
+            { titre: "Les limites", t: "Un seul informateur par point, le plus souvent âgé, rural, peu mobile ; un enquêteur qui traduit du français, ce qui influence les réponses ; Dauzat juge l'enquête directe supérieure au questionnaire écrit employé en Suisse romande. Ces défauts de l'observateur passif pèsent moins ici que dans une étude locale : l'Atlas visait une vue d'ensemble de la France, non l'étude approfondie d'une région. La méthode doit s'adapter au but de l'enquête." },
           ],
         },
         { b: "h", t: "L'enquêteur sans théorie : l'objection phonétique" },
@@ -742,7 +742,7 @@ export const lingDialectesFamilles: Chapitre = {
         { b: "h", t: "Le latin vulgaire et la chronologie de la romanisation" },
         {
           b: "p",
-          t: "Gustav Gröber pose que la base de la chronologie des langues romanes est la **date de la colonisation romaine de chaque province** : plus une province est romanisée tôt, plus son latin garde des formes anciennes. Georges Mohl (*Introduction à la chronologie du latin vulgaire*) précise que les Gaulois ont appris le latin des **grands centres** (Narbonne, Aix, Lyon), non celui de Rome ; la langue provinciale se renouvelle lentement et garde un **noyau d'archaïsmes**, d'autant plus accentués que la province est plus anciennement colonisée et plus isolée.",
+          t: "Gustav Gröber pose que la base de la chronologie des langues romanes est la **date de la colonisation romaine de chaque province** : plus une province est romanisée tôt, plus son latin garde des formes anciennes. F. G. Mohl (*Introduction à la chronologie du latin vulgaire*) précise que les Gaulois ont appris le latin des **grands centres** (Narbonne, Aix, Lyon), non celui de Rome ; la langue provinciale se renouvelle lentement et garde un **noyau d'archaïsmes**, d'autant plus accentués que la province est plus anciennement colonisée et plus isolée.",
         },
         {
           b: "liste",
@@ -845,7 +845,7 @@ export const lingDialectesFamilles: Chapitre = {
         {
           b: "piege",
           titre: "L'étymologie ne donne pas le sens actuel",
-          t: "Savoir d'où vient un mot ne dit pas ce qu'il veut dire aujourd'hui (voir « Définir, nommer, employer les mots »). L'anglais *nice* vient du latin *nescius*, « ignorant » ; *arriver* vient d'un latin populaire signifiant « toucher la rive » ; *sinistre* du latin *sinister*, « gauche ». Conclure du sens d'origine au sens présent est la **faute d'étymologisme**.",
+          t: "Savoir d'où vient un mot ne dit pas ce qu'il veut dire aujourd'hui (voir « Définir, nommer, employer les mots »). L'anglais *nice* vient du latin *nescius*, « ignorant » ; *sinistre* du latin *sinister*, « gauche ». Conclure du sens d'origine au sens présent est la **faute d'étymologisme**.",
         },
         { b: "h", t: "Une part d'imagination, et une limite" },
         {
@@ -879,7 +879,7 @@ export const lingDialectesFamilles: Chapitre = {
         },
         {
           b: "p",
-          t: "La difficulté croît avec l'**ancienneté** de l'emprunt : plus il est ancien, plus il a eu le temps de se déguiser. L'italien est plus difficile à trier que le français, parce qu'il est plus proche du latin : un mot savant s'y distingue moins d'un mot populaire. Les mots savants, importés en grand nombre par le clergé vers le IXe siècle, n'ont plus subi les changements antérieurs ; on dispose donc d'un **test** (voir « Analogie, formation des mots et emprunts (linguistique) », section « Mots savants » pour les doublets).",
+          t: "La difficulté croît avec l'**ancienneté** de l'emprunt : plus il est ancien, plus il a eu le temps de se déguiser. L'italien est plus difficile à trier que le français, parce qu'il est plus proche du latin : un mot savant s'y distingue moins d'un mot populaire. Les mots savants, importés en grand nombre par le clergé vers le IXe siècle, n'ont plus subi les changements antérieurs ; on dispose donc d'un **test** (voir « Analogie, formation des mots et emprunts (linguistique) », section « Mots savants, calques et assimilation » pour les doublets).",
         },
         {
           b: "ex",

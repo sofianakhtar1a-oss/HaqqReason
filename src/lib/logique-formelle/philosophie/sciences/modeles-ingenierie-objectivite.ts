@@ -552,11 +552,8 @@ export const modelesIngenierieObjectivite: Chapitre = {
           t: "La seconde querelle porte sur le **raisonnement par récurrence** (induction complète) : de « la propriété vaut pour 0 » et « si elle vaut pour n, elle vaut pour n + 1 », conclure qu'elle vaut pour tout entier. Voir son usage comme technique de preuve dans « Raisonnements mathématiques » (logique « Logique des prédicats »).",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Poincaré : jugement synthétique a priori", t: "La récurrence est un jugement synthétique *a priori* au sens de Kant, qui exprime le pouvoir de l'esprit de concevoir la répétition indéfinie d'un même acte. Elle permet de franchir d'un seul geste une infinité de cas : c'est ce qui sépare les mathématiques de la logique pure (*La Science et l'hypothèse*, 1902, chap. I). Le raisonnement mathématique ne se réduit pas à la déduction logique." },
-            { titre: "Russell (et Couturat) : définition du nombre fini", t: "La récurrence n'est qu'une définition : est **fini** (nombre naturel) ce qui possède toutes les propriétés héréditaires de 0. Elle est donc analytique, et l'arithmétique se ramène à la logique (logicisme). On préfère les définitions nominales aux définitions par postulats, notamment pour définir le nombre naturel." },
-          ],
+          b: "p",
+          t: "Pour Poincaré, la récurrence est un jugement synthétique *a priori* au sens de Kant ; pour Russell et Couturat, elle n'est qu'une définition du nombre fini (est fini ce qui possède toutes les propriétés héréditaires de 0), donc analytique, d'où le logicisme. L'argument de Poincaré et son objection aux logicistes sont exposés dans « Les sources du savoir : perception, raison, a priori et innéité » (domaine « Théorie de la connaissance »). On y ajoute ici le point de vue de Schmid : Russell préfère constamment les définitions nominales aux définitions par postulats, notamment pour le nombre naturel.",
         },
         {
           b: "p",
@@ -565,7 +562,7 @@ export const modelesIngenierieObjectivite: Chapitre = {
         {
           b: "rem",
           titre: "Le cercle vicieux et l'impredicativité",
-          t: "Dès 1905-1906, Poincaré identifie la source des paradoxes dans les définitions qui font appel à une totalité dont l'objet défini fait partie (les définitions dites plus tard **imprédicatives**) : un cercle vicieux. Russell adopte le « principe du cercle vicieux » (tout ce qui concerne la totalité d'une collection ne peut en faire partie) comme guide de sa théorie des types ; il en fait explicitement état en 1908. Sur le fond, la leçon de Poincaré a été retenue, même si sa conception de la récurrence a été rejetée par les logicistes.",
+          t: "Le cercle vicieux que Poincaré dénonce en 1905-1906 dans les définitions imprédicatives (voir le chapitre cité plus haut) est repris par Russell comme « principe du cercle vicieux » (tout ce qui concerne la totalité d'une collection ne peut en faire partie), guide de sa théorie des types, dont il fait explicitement état en 1908. Sur le fond, la leçon de Poincaré a été retenue, même si sa conception de la récurrence a été rejetée par les logicistes.",
         },
         {
           b: "rem",
@@ -580,7 +577,7 @@ export const modelesIngenierieObjectivite: Chapitre = {
         { b: "h", t: "Poincaré n'a jamais été un conventionnaliste pur" },
         {
           b: "p",
-          t: "Le conventionnalisme de Poincaré a des limites qu'il a lui-même tracées. Édouard Le Roy (1870-1954), philosophe et mathématicien, soutient en 1899-1901 un « conventionnalisme radical » : la science tout entière, y compris les faits scientifiques, serait un ensemble de conventions commodes. Poincaré lui répond dans *La Valeur de la science* (1905) : ce qu'on choisit par convention, c'est le **langage** dans lequel on énonce les faits, non le fait brut ; un fait scientifique est la traduction d'un fait brut dans un langage conventionnel. Il se bat donc aussi contre ce relativisme, parce qu'il croit à l'esprit et à l'expérience. Cette réserve (le choix de la géométrie est libre, le choix du résultat d'une mesure ne l'est pas) évite de confondre son conventionnalisme avec un relativisme.",
+          t: "Le conventionnalisme de Poincaré a des limites qu'il a lui-même tracées : face au « conventionnalisme radical » d'Édouard Le Roy, il maintient qu'on convient du **langage** des faits, non du fait brut (la réponse de 1905 est exposée dans « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie »). Cette réserve (le choix de la géométrie est libre, le choix du résultat d'une mesure ne l'est pas) évite de confondre son conventionnalisme avec un relativisme.",
         },
         { b: "h", t: "Russell devant les faits" },
         {
@@ -700,12 +697,12 @@ export const modelesIngenierieObjectivite: Chapitre = {
           b: "def",
           titre: "sens commun épistémologique",
           t: [
-            "Le **sens commun épistémologique** est l'ensemble de caractérisations partagées qui permet de passer de la science à la philosophie sans médiation. Il se présente souvent comme généralisation d'un fragment de savoir (une théorie physique étendue à toute la science, voire à l'univers). L'épistémologie en est l'équivalent d'un nouveau sens commun, qui permet la mise en relation continue de la philosophie et des sciences.",
+            "Le **sens commun épistémologique** est l'ensemble de caractérisations partagées qui permet de passer de la science à la philosophie sans médiation. Il se présente souvent comme généralisation d'un fragment de savoir (une théorie physique étendue à toute la science, voire à l'univers). L'épistémologie en est l'équivalent d'un « nouveau sens commun » (la notion, et son lien avec l'exemple, sont définis dans « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie »).",
           ],
         },
         {
           b: "p",
-          t: "Poincaré en offre le contre-exemple. Henri Poincaré (1854-1912), mathématicien, physicien et philosophe des sciences (*La Science et l'hypothèse*, 1902 ; *La Valeur de la science*, 1905 ; *Science et méthode*, 1908), fait de la philosophie un moyen, non un but. Il connaissait Leibniz (il a annoté l'édition de la *Monadologie* procurée par Émile Boutroux) et Kant (son cours de cosmologie examine l'hypothèse kantienne de 1755, *Histoire générale de la nature et théorie du ciel*, sur la formation du système solaire), et il reconnaissait des concepts kantiens dans la matière scientifique elle-même. Pour lui, deux disciplines (science et philosophie) sont distinctes, coextensives et relativement transparentes l'une à l'autre ; surtout, toute généralisation d'un concept ou d'un principe particulier lui paraissait arbitraire hors d'un tableau d'ensemble de l'état des sciences.",
+          t: "Poincaré en offre le contre-exemple. Henri Poincaré (1854-1912), mathématicien, physicien et philosophe des sciences (*La Science et l'hypothèse*, 1902 ; *La Valeur de la science*, 1905 ; *Science et méthode*, 1908), fait de la philosophie un moyen, non un but. Il connaissait Leibniz et Kant (son cours de cosmologie examine l'hypothèse kantienne de 1755, *Histoire générale de la nature et théorie du ciel*, sur la formation du système solaire), et il reconnaissait des concepts kantiens dans la matière scientifique elle-même. Pour lui, deux disciplines (science et philosophie) sont distinctes, coextensives et relativement transparentes l'une à l'autre ; surtout, toute généralisation d'un concept ou d'un principe particulier lui paraissait arbitraire hors d'un tableau d'ensemble de l'état des sciences.",
         },
         {
           b: "p",

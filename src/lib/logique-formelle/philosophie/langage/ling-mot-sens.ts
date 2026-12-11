@@ -543,9 +543,9 @@ export const lingMotSens: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "L'approche logique : Darmesteter", t: "Arsène Darmesteter, *La Vie des mots étudiée dans leurs significations* (1887), classe les changements de sens selon la logique : métaphore, figures de grammaire, variations d'extension et de compréhension. Dauzat juge la méthode simpliste." },
+            { titre: "L'approche logique : Darmesteter", t: "Arsène Darmesteter (*La Vie des mots*, présenté dans « Linguistique : naissance et courants (Dauzat) ») classe les changements de sens selon la logique : métaphore, figures de grammaire, variations d'extension et de compréhension. Dauzat juge la méthode simpliste." },
             { titre: "L'approche psychologique : Wundt", t: "Wilhelm Wundt, dans *Die Sprache* (1900), s'en tient au terrain psychique, précise la valeur des métaphores et le jeu des associations et des aperceptions." },
-            { titre: "L'approche sociale : Bréal, Meillet", t: "Michel Bréal (1832-1915), qui a créé le mot *sémantique* en 1883 et l'a mis en titre d'un *Essai* (1897), dégage les causes psychologiques et sociales négligées avant lui. Meillet les prolonge dans « Comment les mots changent de sens » (*L'Année sociologique*, 1904-1905)." },
+            { titre: "L'approche sociale : Bréal, Meillet", t: "Michel Bréal (voir « Linguistique : naissance et courants (Dauzat) », section « Objections et écoles »), dégage les causes psychologiques et sociales négligées avant lui. Meillet les prolonge dans « Comment les mots changent de sens » (*L'Année sociologique*, 1904-1905)." },
           ],
         },
         {
@@ -625,7 +625,7 @@ export const lingMotSens: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Extension", t: "Un sens étroit devient large : *arriver* (toucher la rive) s'applique à tout lieu atteint." },
+            { titre: "Extension", t: "Un sens étroit devient large : *arriver* (voir plus haut) s'applique à tout lieu atteint." },
             { titre: "Restriction", t: "Un sens large devient étroit : *viande* a désigné toute nourriture, avant de désigner la chair des animaux." },
             { titre: "Amélioration", t: "Un mot gagne en valeur : *chevalier* est passé du cavalier au noble." },
             { titre: "Dégradation", t: "Un mot perd en valeur : *vilain* (habitant d'une villa, paysan) est passé au sens de laid et de méchant." },
@@ -775,7 +775,7 @@ export const lingMotSens: Chapitre = {
           items: [
             { titre: "Laudanum → eau d'ânon", t: "L'ouvrier à qui l'on a dit *laudanum* a répété « de l'eau d'ânon » : la première syllabe a éveillé l'idée de l'eau." },
             { titre: "Hebdomadaire → hebdromadaire", t: "Lors des discussions sur la loi du repos hebdomadaire, le mot est devenu *hebdromadaire* dans la bouche du peuple, d'après *dromadaire*, en dépit du sens (on a même plaisanté sur le « repos des dromadaires »)." },
-            { titre: "Vipère masculin", t: "Dans de nombreux patois, *vipère* est devenu masculin sous l'influence de *père*. Le suffixe seul peut aussi suffire : *carbonate*, popularisé pour le nettoyage, est devenu *carbonade*, comme *salade*, *panade*, *limonade*." },
+            { titre: "Vipère masculin", t: "Dans de nombreux patois, *vipère* est devenu masculin sous l'influence de *père*." },
             { titre: "Ouvrir, greve, Ghelfo", t: "*Ouvrir* résulte du croisement, en latin vulgaire, de *aperire* et de *cooperire* ; l'italien *greve* (lourd) d'un croisement entre *grave* et *lieve* ; *Ghelfo* doit son initiale à *Ghibellino*. Les contraires s'attirent comme les semblables : une idée évoque aussi bien l'idée contraire que l'idée voisine." },
           ],
         },
@@ -885,7 +885,7 @@ export const lingMotSens: Chapitre = {
         {
           b: "histoire",
           titre: "Les deux ordres dans la lexicographie arabe",
-          t: "La tradition arabe a pratiqué les deux classements. Le *Kitāb al-ʿAyn* d'al-Khalīl b. Aḥmad (mort vers 170/786) range les mots selon le point d'articulation des lettres de leur racine ; le *Lisān al-ʿArab* d'Ibn Manẓūr (mort en 711/1311) les range par racines, c'est-à-dire par familles formelles. À côté, des ouvrages par sujets, comme *al-Mukhaṣṣaṣ* d'Ibn Sīda (mort en 458/1066), regroupent les mots par domaines de sens : le ciel, les animaux, les armes. C'est la distinction de Dauzat, entre la forme et le sens, appliquée à une langue à racines.",
+          t: "La tradition arabe a pratiqué les deux classements. Le *Kitāb al-ʿAyn* d'al-Khalīl b. Aḥmad (VIIIe siècle) range les mots selon le point d'articulation des lettres de leur racine ; le *Lisān al-ʿArab* d'Ibn Manẓūr (mort en 711/1311) les range par racines, c'est-à-dire par familles formelles. À côté, des ouvrages par sujets, comme *al-Mukhaṣṣaṣ* d'Ibn Sīda (mort en 458/1066), regroupent les mots par domaines de sens : le ciel, les animaux, les armes. C'est la distinction de Dauzat, entre la forme et le sens, appliquée à une langue à racines.",
         },
         {
           b: "retenir",

@@ -36,7 +36,7 @@ export const actesImplicature: Chapitre = {
         {
           b: "histoire",
           titre: "John L. Austin (1911-1960)",
-          t: "John Langshaw Austin, professeur de philosophie morale à Oxford, a presque tout dit de vive voix. Il présente l'idée du performatif dans une conférence radiophonique de la BBC (1956, « Performative Utterances ») et la développe dans les conférences William James qu'il donne à Harvard en 1955. Le livre *How to Do Things with Words* paraît après sa mort (1962), établi par J. O. Urmson d'après ses notes ; sa traduction française, par Gilles Lane, s'intitule *Quand dire, c'est faire* (1970). Dès 1946, dans « Autrui » (*Other Minds*), il avait remarqué que dire « je sais » ou « je promets » n'est pas décrire un état intérieur : le cas de « je sais » est traité dans le chapitre « Sens, référence, vérité et signification » et dans le domaine « Théorie de la connaissance » ; ici, on part de « je promets ».",
+          t: "John Langshaw Austin, professeur de philosophie morale à Oxford, a presque tout dit de vive voix. Il développe l'idée du performatif dans les conférences William James qu'il donne à Harvard en 1955, et la présente au grand public dans une conférence radiophonique de la BBC (1956, « Performative Utterances »). Le livre *How to Do Things with Words* paraît après sa mort (1962), établi par J. O. Urmson d'après ses notes ; sa traduction française, par Gilles Lane, s'intitule *Quand dire, c'est faire* (1970). Dès 1946, dans « Autrui » (*Other Minds*), il avait remarqué que dire « je sais » ou « je promets » n'est pas décrire un état intérieur : le cas de « je sais » est traité dans le chapitre « Sens, référence, vérité et signification » et dans le domaine « Théorie de la connaissance » ; ici, on part de « je promets ».",
         },
         {
           b: "def",
@@ -540,7 +540,7 @@ export const actesImplicature: Chapitre = {
         { b: "h", t: "Comprendre est-il possible ?" },
         {
           b: "p",
-          t: "Morris Zapp, personnage du roman de David Lodge *Changement de décor* (1975), professeur déconstructionniste, soutient que tout décodage est un nouvel encodage, qu'on ne peut jamais être sûr de se comprendre, et que la conversation est un tennis joué avec une balle de pâte à modeler. Ce n'est pas une autorité philosophique, mais l'image résume une thèse sérieuse, voisine de l'indétermination de la traduction de Quine (voir le chapitre « Langage, pensée, cognition et traduction »).",
+          t: "Morris Zapp, personnage du roman de David Lodge *Changement de décor* (1975), professeur déconstructionniste, soutient que tout décodage est un nouvel encodage et qu'on ne peut jamais être sûr de se comprendre. Ce n'est pas une autorité philosophique, mais l'image résume une thèse sérieuse, voisine de l'indétermination de la traduction de Quine (voir le chapitre « Langage, pensée, cognition et traduction »).",
         },
         {
           b: "liste",

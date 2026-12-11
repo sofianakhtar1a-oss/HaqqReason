@@ -202,7 +202,7 @@ export const definitionUsage: Chapitre = {
         {
           b: "rem",
           titre: "un écho dans la lexicographie arabe",
-          t: "La tradition arabe a pratiqué ces deux gestes. Ibn Fāris (m. 395/1004) cherche, dans ses *Maqāyīs al-lugha*, le **sens de base** que partagent les mots d'une même racine, ce qui est très proche de l'« emploi cardinal » d'Austin. Al-Rāghib al-Iṣfahānī (début du VIᵉ/XIIᵉ siècle), dans ses *Mufradāt*, explique les mots du Coran en recensant leurs emplois dans la langue arabe et dans le Livre. Dans les deux cas, l'inventaire des emplois précède la théorie, et la question de l'unité du sens se pose aussitôt.",
+          t: "La tradition arabe a pratiqué ces deux gestes. Ibn Fāris (m. 395/1004) cherche, dans ses *Maqāyīs al-lugha*, le **sens de base** que partagent les mots d'une même racine, ce qui est très proche de l'« emploi cardinal » d'Austin. Al-Rāghib al-Iṣfahānī (m. vers 502/1108 ; la date est discutée), dans ses *Mufradāt*, explique les mots du Coran en recensant leurs emplois dans la langue arabe et dans le Livre. Dans les deux cas, l'inventaire des emplois précède la théorie, et la question de l'unité du sens se pose aussitôt.",
         },
         {
           b: "retenir",
@@ -520,7 +520,7 @@ export const definitionUsage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Une autre façon de répondre à « que veut dire ce mot ? » consiste à demander : « qu'est-ce que cela change ? ». C'est la maxime de Peirce. Le chapitre « Sens, référence, vérité et signification » (section « Vérité, « vrai » et acceptabilité ») en a énoncé la formule et rappelé l'usage qu'en fait Panis. Ici, on la considère comme **méthode de clarification** des idées.",
+          t: "Une autre façon de répondre à « que veut dire ce mot ? » consiste à demander : « qu'est-ce que cela change ? ». C'est la maxime de Peirce. Le chapitre « Sens, référence, vérité et signification » (section « Vérité, « vrai » et acceptabilité ») la mentionne à propos de la théorie pragmatiste de la vérité. Ici, on la considère comme **méthode de clarification** des idées, et on la rapporte à l'usage qu'en fait Panis.",
         },
         {
           b: "histoire",

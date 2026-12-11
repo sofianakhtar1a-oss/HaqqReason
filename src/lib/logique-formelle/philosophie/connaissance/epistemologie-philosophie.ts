@@ -117,13 +117,13 @@ export const epistemologiePhilosophie: Chapitre = {
           num: true,
           items: [
             "Il y a des raisonnements corrects, et un monde extérieur que nos énoncés décrivent (les deux certitudes).",
-            "La philosophie ne peut pas ôter aux faits de la science et de la vie leur diversité sans les déformer.",
-            "Reste à la philosophie la tâche de distinguer le vrai du faux et de respecter la diversité des faits.",
+            "Une philosophie qui ne distinguerait pas le vrai du faux, ou qui ôterait aux faits de la science et de la vie leur diversité, déformerait ces faits.",
+            "Or le doute philosophique n'atteint pas les deux certitudes : une philosophie qui les contredit se met en contradiction avec ce qui ne peut être mis en doute.",
           ],
         },
         {
           b: "p",
-          t: "**Conclusion.** " + "Une philosophie qui échoue sur l'un de ces deux points est mauvaise ou erronée." + " (" + "Le critère de Russell, reconstruit d'après la lecture de Schmid (raisonnement en phrases, non formalisé)." + ")",
+          t: "**Conclusion.** " + "Une philosophie qui ne distingue pas le vrai du faux ou qui ne respecte pas la diversité des faits est mauvaise ou erronée." + " (" + "Le critère de Russell, reconstruit d'après la lecture de Schmid (raisonnement en phrases, non formalisé)." + ")",
         },
         {
           b: "rem",
@@ -138,7 +138,7 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "def",
           titre: "croyance générale, croyance universelle",
-          t: "Les croyances de la vie quotidienne sont **générales** : vraies de la plupart des cas observés (« le pain nourrit »). Celles de la science visent l'**universel** : vraies de tous les cas possibles, et sans dépendre des faits particuliers qui ont pu en donner l'occasion. Poincaré comme Russell font cette remarque, même à propos des sciences d'application.",
+          t: "Les croyances de la vie quotidienne sont **générales** : vraies de la plupart des cas observés (« le pain nourrit »). Celles de la science visent l'**universel** : vraies de tous les cas possibles, et sans dépendre des faits particuliers qui ont pu en donner l'occasion. Selon Schmid, Poincaré comme Russell font cette remarque.",
         },
         {
           b: "p",
@@ -176,7 +176,7 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "rem",
           titre: "Les phénomènes « rabattus » sur l'expérience",
-          t: "Chez Poincaré, les phénomènes ne sont pas opposés à des choses en soi ; ils sont « rabattus » sur la notion d'expérience, et n'ont d'idéalité que dans la mesure où elle est travaillée par les disciplines qui concourent à la physique expérimentale. Les problèmes kantiens (qu'est-ce qu'un phénomène ? quelles sont les conditions de l'expérience ?) se retrouvent donc transcrits dans un texte de savant, sans le vocabulaire de Kant.",
+          t: "Selon Schmid, chez Poincaré, les phénomènes ne sont pas opposés à des choses en soi ; ils sont « rabattus » sur la notion d'expérience, et n'ont d'idéalité que dans la mesure où elle est travaillée par les disciplines qui concourent à la physique expérimentale. Les problèmes kantiens (qu'est-ce qu'un phénomène ? quelles sont les conditions de l'expérience ?) se retrouvent donc transcrits dans un texte de savant, sans le vocabulaire de Kant.",
         },
         { b: "h", t: "Les antinomies de la raison pure" },
         {
@@ -198,7 +198,7 @@ export const epistemologiePhilosophie: Chapitre = {
         },
         {
           b: "p",
-          t: "C'est à cette antinomie (A 434-435 / B 462-463) que correspond la citation de Kant sur laquelle s'appuie la lecture de Schmid : aucun phénomène simple ni aucune composition infinie ne sauraient jamais s'offrir à nous, et l'on n'explique pas mieux en admettant des parties simples qu'en admettant une division à l'infini. Les deux preuves sont des raisonnements par l'absurde :",
+          t: "C'est à cette antinomie (thèse et antithèse, A 434-435 / B 462-463) que se rattache la lecture de Schmid : ni un simple absolu ni une composition infinie ne peuvent jamais être donnés dans l'expérience. Les deux preuves sont des raisonnements par l'absurde :",
         },
         {
           b: "liste",
@@ -233,12 +233,12 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "piege",
           titre: "Deux solutions, Kant et Poincaré",
-          t: "Chez Poincaré, la solution des antinomies ne se trouve pas dans l'analyse de ce que peuvent la raison et l'entendement, ni dans la distinction du phénomène et de la chose en soi, mais dans la façon de faire jouer entre elles les disciplines scientifiques. Face à l'antinomie de l'atome et du composé, il la contourne : les deux options deviennent des hypothèses mathématiques indifférentes, qu'on choisit pour leur commodité sans qu'elles décident de la nature ultime de la matière. La première réponse est transcendantale, la seconde est de savant ; Schmid les rapproche sans les identifier.",
+          t: "Selon Schmid, chez Poincaré, la solution des antinomies ne se trouve pas dans l'analyse de ce que peuvent la raison et l'entendement, ni dans la distinction du phénomène et de la chose en soi, mais dans la façon de faire jouer entre elles les disciplines scientifiques. Face à l'antinomie de l'atome et du composé, il la contourne : les deux options deviennent des hypothèses mathématiques indifférentes, qu'on choisit pour leur commodité sans qu'elles décident de la nature ultime de la matière (c'est la position de *La Science et l'hypothèse*, 1902 ; Poincaré reconnaîtra plus tard une base physique à l'atomisme : voir « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie »). La première réponse est transcendantale, la seconde est de savant ; Schmid les rapproche sans les identifier.",
         },
         {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
-          t: "Le même problème traverse le kalām. Les théologiens ashʿarites soutiennent l'atomisme (le *juzʾ lā yatajazzaʾ*, la partie qui ne se divise pas) ; les falāsifa, après Aristote, la divisibilité indéfinie du corps ; le muʿtazilite al-Naẓẓām niait les atomes ; Fakhr al-Dīn al-Rāzī discute longuement les arguments des deux camps (voir « Identité, individuation, universaux, parties et touts »). L'antinomie kantienne ne tranche pas entre eux, mais elle avertit les deux côtés : une raison pure qui prouve sans peine la thèse et l'antithèse montre que l'argument, pris seul, ne suffit pas. Le kalām a lui-même mesuré ce danger en cherchant ses prémisses dans l'observation et le témoignage autant que dans l'analyse (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). Un théologien qui accepte la méthode de Kant garde donc une question ouverte : la divisibilité n'est-elle qu'une règle de l'expérience ?",
+          t: "Le même problème traverse le kalām. Les ashʿarites soutiennent l'atomisme (*al-juzʾ alladhī lā yatajazzaʾ*, la partie qui ne se divise pas), les falāsifa la divisibilité indéfinie du corps, et Fakhr al-Dīn al-Rāzī discute les arguments des deux camps (voir « Identité, individuation, universaux, parties et touts » ; le détail de cette opposition et ce que la physique moderne en dit sont dans « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie »). L'antinomie kantienne ne tranche pas entre eux, mais elle avertit les deux côtés : une raison pure qui prouve sans peine la thèse et l'antithèse montre que l'argument, pris seul, ne suffit pas (sur la certitude et le scepticisme chez Rāzī, voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). Un théologien qui accepte la méthode de Kant garde donc une question ouverte : la divisibilité n'est-elle qu'une règle de l'expérience ?",
         },
         {
           b: "retenir",
@@ -261,7 +261,7 @@ export const epistemologiePhilosophie: Chapitre = {
         { b: "h", t: "Kant : les exemples, béquilles du jugement" },
         {
           b: "p",
-          t: "Kant écrit que le jugement est un talent particulier, qui ne s'enseigne pas mais ne peut qu'être exercé (*Critique de la raison pure*, A 133 / B 172). Des règles ne suffisent pas à bien juger : il faudrait des règles pour appliquer les règles. Les **exemples** sont alors les « béquilles » du jugement (A 134 / B 173 ; l'allemand dit *Gängelwagen*, le chariot à roulettes des petits enfants, que d'autres traductions rendent par « roulettes » ou « lisières »). Ils aident ceux dont le jugement est lent, mais Kant avertit qu'ils nuisent à l'exercice du jugement quand on en abuse.",
+          t: "Kant écrit que le jugement est un talent particulier, qui ne s'enseigne pas mais ne peut qu'être exercé (*Critique de la raison pure*, A 133 / B 172). Des règles ne suffisent pas à bien juger : il faudrait des règles pour appliquer les règles. Les **exemples** sont alors les « béquilles » du jugement (A 134 / B 173 ; l'allemand dit *Gängelwagen*, le chariot à roulettes des petits enfants, que d'autres traductions rendent par « roulettes » ou « lisières »). Ils sont indispensables à qui manque de ce talent naturel, mais Kant avertit qu'ils nuisent à l'exercice du jugement quand on en abuse.",
         },
         {
           b: "histoire",
@@ -289,7 +289,7 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "piege",
           titre: "Un contre-exemple réfute-t-il une thèse philosophique ?",
-          t: "Il faut distinguer. Si la thèse est une généralisation (« tout savoir est une croyance vraie justifiée »), un contre-exemple bien construit la met en difficulté : c'est son usage logique. Si la thèse est une condition de possibilité (« sans telle forme a priori, aucune expérience »), un cas particulier ne la réfute pas, il faut montrer que la condition n'est pas requise. Les positions d'une philosophie, ajoute Schmid, ne dépendent pas exclusivement des exemples qu'elle examine ; même l'empirisme moderne le plus strict admettrait que la philosophie n'est pas une *tabula rasa* (le mot est de Locke, *Essai sur l'entendement humain*, 1689 ; voir la mise en garde du chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »).",
+          t: "Il faut distinguer. Si la thèse est une généralisation (« tout savoir est une croyance vraie justifiée »), un contre-exemple bien construit la met en difficulté : c'est son usage logique. Si la thèse est une condition de possibilité (« sans telle forme a priori, aucune expérience »), un cas particulier ne la réfute pas, il faut montrer que la condition n'est pas requise. Les positions d'une philosophie, ajoute Schmid, ne dépendent pas exclusivement des exemples qu'elle examine ; même l'empirisme moderne le plus strict admettrait que la philosophie n'est pas une *tabula rasa* (l'image de la « table rase », ou de la feuille blanche chez Locke, *Essai sur l'entendement humain*, 1689-1690 ; voir la mise en garde du chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »).",
         },
         {
           b: "liste",
@@ -315,14 +315,14 @@ export const epistemologiePhilosophie: Chapitre = {
         },
         {
           b: "p",
-          t: "Cette notion permet de poser autrement le problème de l'objectivité en philosophie : elle ne peut plus être séparée de la façon de traiter l'altérité, c'est-à-dire le rapport d'une philosophie aux autres. La rhétorique transcendantale décrit ces conditions indirectement, par des concepts qui tiennent compte de ce rapport (la philosophie comme « structure invariante des identités et des différences possibles »). Schmid reconnaît qu'elle relève plutôt d'une démarche continentale : sans elle, elle n'aurait pas pu éviter de traiter la multiplicité des philosophies comme une donnée simplement empirique.",
+          t: "Cette notion permet de poser autrement le problème de l'objectivité en philosophie : elle ne peut plus être séparée de la façon de traiter l'altérité, c'est-à-dire le rapport d'une philosophie aux autres. La rhétorique transcendantale décrit ces conditions indirectement, par des concepts qui tiennent compte de ce rapport (la philosophie comme « structure invariante des identités et des différences possibles »). Schmid reconnaît qu'elle relève plutôt d'une démarche continentale ; mais sans cette notion, on traiterait la multiplicité des philosophies comme une donnée simplement empirique.",
         },
         { b: "h", t: "Anglo-saxons et Français devant l'exemple" },
         {
           b: "cartes",
           items: [
             { titre: "Côté analytique", t: "L'exemple est un instrument précis : une sorte de réduction qui permet de saisir l'étendue d'une notion et de repérer ses limites. On traite positivement chaque contraire (réalisme et idéalisme, théorie et expérience), en les comparant." },
-            { titre: "Côté « philosophies de la différence »", t: "On montre que l'exemple n'existe pas à proprement parler (Derrida : « si quelque chose de tel existe »), qu'il fonctionne comme symbole d'un autre ordre. Les contraires sont l'effet empirique d'une synthèse ; vouloir les traiter isolément paraît unilatéral, voire illusoire. L'épistémologie est déjà philosophique." },
+            { titre: "Côté « philosophies de la différence »", t: "On montre que l'exemple n'existe pas à proprement parler (Derrida), qu'il fonctionne comme symbole d'un autre ordre. Les contraires sont l'effet empirique d'une synthèse ; vouloir les traiter isolément paraît unilatéral, voire illusoire. L'épistémologie est déjà philosophique." },
           ],
         },
         {
@@ -427,7 +427,7 @@ export const epistemologiePhilosophie: Chapitre = {
           t: [
             "Transcendantal (conditions a priori de la connaissance) ≠ transcendant (au-delà de l'expérience).",
             "Foucault : l'homme est un doublet empirico-transcendantal (objet de savoir et condition du savoir) ; Schmid généralise le doublet à toute philosophie.",
-            "L'amphibologie, sophisme de langage chez Aristote, désigne chez Kant la confusion de l'usage empirique et de l'usage transcendantal d'un concept.",
+            "L'amphibologie est un sophisme de langage chez Aristote ; chez Kant, l'amphibolie des concepts de la réflexion est la confusion de l'usage empirique et de l'usage transcendantal d'un concept.",
           ],
         },
       ],
@@ -493,7 +493,7 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "piege",
           titre: "Une opposition de méthode, non une description",
-          t: "L'opposition sépare mal les philosophes réels. Schmid la présente comme un outil, et avertit qu'elle n'est pas une description empirique. Elle note même que des analytiques (comme Putnam, qui parle des continentaux non sans sympathie) et des continentaux dialoguent : voir H. Putnam, « Philosophie analytique et philosophie continentale », entretien avec J. Proust, *Philosophie* 35 (1992) ; H. Staten, *Wittgenstein and Derrida* (1984) ; J. Llewelyn, *Derrida, on the threshold of sense* (1986).",
+          t: "L'opposition sépare mal les philosophes réels. Schmid la présente comme un outil, et avertit qu'elle n'est pas une description empirique. Elle note même que des analytiques (comme Putnam, qui parle des continentaux non sans sympathie) et des continentaux dialoguent : voir H. Putnam, « Philosophie analytique et philosophie continentale » (entretien avec J. Proust) ; H. Staten, *Wittgenstein and Derrida* (1984) ; J. Llewelyn, *Derrida, on the threshold of sense* (1986).",
         },
         {
           b: "p",
@@ -539,7 +539,7 @@ export const epistemologiePhilosophie: Chapitre = {
           items: [
             { titre: "Relativisme", t: "La vérité (ou la valeur) dépend d'un point de vue, d'une culture, d'un cadre. Ses arguments et sa réfutation par l'autoréférence sont étudiés dans « Scepticisme, doute et relativisme » ; la forme logique de l'autoréférence est dans « Le Menteur et ses variantes » (logique « Paradoxes et vérité »)." },
             { titre: "Historicisme", t: "Les idées ne valent que dans leur époque et ne peuvent être jugées que par elle." },
-            { titre: "Nihilisme", t: "Rien n'a de valeur ni de vérité. La source assimile le mot anglais « nihilism » à « scepticisme » : approximation, car le sceptique suspend son jugement, il ne nie pas toute vérité." },
+            { titre: "Nihilisme", t: "Rien n'a de valeur ni de vérité. À ne pas confondre avec le scepticisme : le sceptique suspend son jugement, il ne nie pas toute vérité." },
           ],
         },
         { b: "h", t: "Rorty : la littéralisation des métaphores" },
@@ -559,7 +559,7 @@ export const epistemologiePhilosophie: Chapitre = {
         { b: "h", t: "Rorty et Poincaré : un parallèle prudent" },
         {
           b: "p",
-          t: "Poincaré avait presque les mêmes mots pour dire que le monde ne fournit aucun critère pour choisir entre plusieurs géométries, et se battait en cela contre Russell, qui voyait un élément empirique dans la géométrie d'Euclide (voir « Modèles, technologie, sciences de l'ingénieur et objectivité »). Dans les deux cas, on nie un fait extra-linguistique ou extra-théorique qui trancherait.",
+          t: "Poincaré avait presque les mêmes mots pour dire que le monde ne fournit aucun critère pour choisir entre plusieurs géométries, et se battait en cela contre le Russell de 1897, qui gardait un ancrage partiellement empirique pour l'espace euclidien (voir « Modèles, technologie, sciences de l'ingénieur et objectivité »). Dans les deux cas, on nie un fait extra-linguistique ou extra-théorique qui trancherait.",
         },
         {
           b: "cartes",
@@ -639,7 +639,7 @@ export const epistemologiePhilosophie: Chapitre = {
         {
           b: "piege",
           titre: "Ne pas faire de la « détresse » un thème",
-          t: "L'impression qu'on vit une « époque » où il devient difficile de philosopher, ou que tel auteur nous empêche de penser, est refusée par Schmid comme thème : elle fonctionnerait comme une nouvelle illusion transcendantale. (Elle discute ce point dans sa réponse à Gérard Granel, « Barbarie et détresse », *Cahiers du Collège international de philosophie* 5, avril 1988.) Elle note aussi que tout thème ne s'intègre pas aisément à une syntaxe philosophique : certains y font résistance.",
+          t: "L'impression qu'on vit une « époque » où il devient difficile de philosopher, ou que tel auteur nous empêche de penser, est refusée par Schmid comme thème : elle fonctionnerait comme une nouvelle illusion transcendantale. (Elle discute ce point à propos de « Barbarie et détresse », de Gérard Granel.) Elle note aussi que tout thème ne s'intègre pas aisément à une syntaxe philosophique : certains y font résistance.",
         },
         { b: "h", t: "Hypothèse et an-hypothétique" },
         {
@@ -780,7 +780,7 @@ export const epistemologiePhilosophie: Chapitre = {
     },
     {
       id: "e14", niveau: 3, notions: ["kant", "poincare"], type: "vraifaux",
-      affirmation: "Chez Poincaré, comme chez Kant, la solution des antinomies passe par la distinction du phénomène et de la chose en soi.",
+      affirmation: "Selon la lecture de Schmid étudiée ici, la solution des antinomies passe chez Poincaré, comme chez Kant, par la distinction du phénomène et de la chose en soi.",
       juste: false,
       pourquoi: "Chez Poincaré, la solution passe par le jeu entre disciplines scientifiques, et par la transformation des deux options en hypothèses indifférentes ; la distinction est kantienne.",
     },
@@ -817,7 +817,7 @@ export const epistemologiePhilosophie: Chapitre = {
         o("La confusion de l'usage empirique et de l'usage transcendantal d'un concept", "Kant la reproche à Leibniz.", true),
         o("Une phrase ambiguë par sa construction", "C'est l'amphibologie du sophisme de langage chez Aristote."),
         o("L'antinomie de la causalité", "Elle appartient à la dialectique, pas à l'amphibolie."),
-        o("Un jugement analytique a posteriori", "Cette case est vide dans le tableau kantien."),
+        o("Un jugement analytique a posteriori", "Kant tient les jugements analytiques pour a priori : l'expression n'a pas de sens chez lui."),
       ],
     },
     {
@@ -870,9 +870,9 @@ export const epistemologiePhilosophie: Chapitre = {
     },
     {
       id: "e25", niveau: 4, notions: ["relat"], type: "vraifaux",
-      affirmation: "Le nihilisme et le scepticisme sont la même position, puisque l'anglais rend l'un par l'autre.",
+      affirmation: "Le nihilisme et le scepticisme sont une seule et même position.",
       juste: false,
-      pourquoi: "Le sceptique suspend son jugement ou doute ; le nihiliste nie toute valeur ou vérité. L'assimilation de la source est une approximation.",
+      pourquoi: "Le sceptique suspend son jugement ou doute ; le nihiliste nie toute valeur ou vérité. Les confondre est une approximation.",
     },
     {
       id: "e26", niveau: 4, notions: ["relat"], type: "qcm",
@@ -886,11 +886,11 @@ export const epistemologiePhilosophie: Chapitre = {
     },
     {
       id: "e27", niveau: 5, notions: ["hypo"], type: "qcm",
-      question: "Quel est le point de départ de la distinction platonicienne entre les mathématiciens et le dialecticien dans la *République* (VI) ?",
+      question: "Comment la *République* (VI) distingue-t-elle la démarche des mathématiciens de celle du dialecticien ?",
       options: [
         o("Les premiers tiennent leurs hypothèses pour des principes ; le second les prend pour des hypothèses et remonte vers l'an-hypothétique", "L'an-hypothétique est un principe qui n'est plus hypothèse (510b-511b).", true),
         o("Les premiers remontent aux principes, le second reste aux hypothèses", "C'est l'inverse."),
-        o("Les deux partent de l'expérience sensible", "Platon les distingue précisément de la sensation."),
+        o("Les deux tirent leurs principes de l'expérience sensible", "Ni l'un ni l'autre ne tire ses principes de la sensation : le mathématicien part d'hypothèses, le dialecticien remonte au-delà."),
         o("Les deux refusent toute hypothèse", "Les deux en usent."),
       ],
     },
@@ -901,8 +901,8 @@ export const epistemologiePhilosophie: Chapitre = {
       pourquoi: "Elle s'écarte ainsi de Platon : les principes philosophiques déchus de leur principialité font voir des aspects du réel niés ou cachés.",
     },
     {
-      id: "e29", niveau: 5, notions: ["hypo", "suffisance"], type: "nombre",
-      question: "Combien de « régions » d'application la source nomme-t-elle (épistémologie, éthique, esthétique, technologie, politologie, rhétorique) ?",
+      id: "e29", niveau: 5, notions: ["hypo"], type: "nombre",
+      question: "Combien de « régions » d'application le cours cite-t-il en exemple (épistémologie, éthique, esthétique, technologie, politologie, rhétorique) ?",
       reponse: 6,
       pourquoi: "Six : épistémologie, éthique, esthétique, technologie, politologie, rhétorique.",
     },
@@ -917,8 +917,8 @@ export const epistemologiePhilosophie: Chapitre = {
       ],
     },
     {
-      id: "e31", niveau: 5, notions: ["doublet", "hypo"], type: "vraifaux",
-      affirmation: "Pour Schmid, le transcendantal d'une philosophie ne se détermine que sous une forme empirique, si bien que le transcendantal des autres philosophies peut toujours apparaître comme empirique.",
+      id: "e31", niveau: 5, notions: ["doublet", "multi"], type: "vraifaux",
+      affirmation: "Pour Schmid, le transcendantal d'une philosophie ne se détermine que sous une forme empirique, si bien qu'il peut toujours apparaître comme empirique du point de vue d'une autre philosophie.",
       juste: true,
       pourquoi: "C'est son argument de la mobilité de la frontière, présenté comme thèse spéculative et discutable (un kantien contesterait la première prémisse).",
     },
@@ -928,7 +928,7 @@ export const epistemologiePhilosophie: Chapitre = {
       options: [
         o("Construire le concept dans l'intuition et lire dans la figure la somme des angles", "C'est l'usage intuitif de la raison (A 716 / B 744).", true),
         o("Mesurer l'angle avec un instrument", "Ce serait un usage empirique, non constructif a priori."),
-        o("Donner un exemple de triangle", "Un exemple ne suffit pas."),
+        o("Donner un exemple de triangle", "Le philosophe aussi peut donner un exemple : la différence est ailleurs, dans la construction."),
         o("Définir le triangle", "Le philosophe peut définir : il ne peut pas en tirer la somme des angles par analyse."),
       ],
     },

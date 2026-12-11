@@ -441,7 +441,7 @@ export const experienceReductionnisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Les objections majeures sont au nombre de trois. (1) **Le changement de sens** : Kuhn et Feyerabend soutiennent qu'une théorie plus ancienne et sa réductrice n'emploient pas les mêmes termes avec le même sens (la « masse » newtonienne n'est pas la masse relativiste), de sorte que la dérivation est illusoire (voir « Paradigmes, incommensurabilité et choix des théories »). (2) **La réalisabilité multiple** : Hilary Putnam et Jerry Fodor (« Special Sciences », 1974) font valoir qu'un même état de haut niveau (une monnaie, un état mental, un gène « pour » un trait) peut être réalisé par des états physiques très divers : il n'existe donc pas de loi-pont simple reliant les prédicats des deux niveaux, et les sciences spéciales gardent une autonomie (voir « Identité, fonctionnalisme et causalité mentale »). (3) **Le caractère des ponts** : s'ils sont des identités, il faut les établir indépendamment ; s'ils sont de simples corrélations, la réduction n'explique rien.",
+          t: "Les objections majeures sont au nombre de trois. (1) **Le changement de sens** : Kuhn et Feyerabend soutiennent qu'une théorie plus ancienne et sa réductrice n'emploient pas les mêmes termes avec le même sens (la « masse » newtonienne n'est pas la masse relativiste), de sorte que la dérivation est illusoire (voir « Paradigmes, incommensurabilité et choix des théories »). (2) **La réalisabilité multiple** : Hilary Putnam (« Psychological Predicates », 1967) puis Jerry Fodor (« Special Sciences », 1974) font valoir qu'un même état de haut niveau (une monnaie, un état mental, un gène « pour » un trait) peut être réalisé par des états physiques très divers : il n'existe donc pas de loi-pont simple reliant les prédicats des deux niveaux, et les sciences spéciales gardent une autonomie (voir « Identité, fonctionnalisme et causalité mentale »). (3) **Le caractère des ponts** : s'ils sont des identités, il faut les établir indépendamment ; s'ils sont de simples corrélations, la réduction n'explique rien.",
         },
         {
           b: "p",
@@ -563,56 +563,31 @@ export const experienceReductionnisme: Chapitre = {
           t: "Chaque fonction a un siège précis dans le cerveau. Le **localisme** est une thèse sur la **répartition spatiale** des fonctions. On peut être modulariste sans être localiste (des modules répartis sur tout le cortex) ; on ne peut guère être localiste sans une certaine modularité.",
         },
         {
-          b: "histoire",
-          titre: "De la phrénologie à l'imagerie",
-          t: [
-            "Franz Joseph Gall (1758-1828) soutient que les facultés (bienveillance, mémoire des mots, etc.) siègent dans des zones du cerveau dont la taille se lirait sur le crâne : c'est la **phrénologie**, discréditée au XIXe siècle. Pierre Flourens (1824), par des ablations chez l'animal, réfute un siège précis pour les fonctions supérieures. Mais les cas cliniques de Paul Broca (1861, le patient surnommé « Tan », lésion de la région frontale gauche) et de Carl Wernicke (1874) redonnent crédit à une localisation du langage. Karl Lashley (1929, puis « À la recherche de l'engramme », 1950) en tire l'idée opposée, de l'« équipotentialité » et de l'« action de masse » : la mémoire ne siège pas en un lieu.",
-            "L'imagerie fonctionnelle (caméra à positons, puis IRM fonctionnelle) rouvre la question à partir des années 1980-1990. William Uttal (*The New Phrenology*, 2001) soutient que le localisme moderne est un avatar de la phrénologie, d'où son titre.",
-          ],
+          b: "p",
+          t: "Le débat historique sur le siège des fonctions (Gall et la phrénologie, Flourens, Broca et Wernicke, Lashley, puis l'imagerie fonctionnelle et la « nouvelle phrénologie » d'Uttal, 2001) est exposé dans le chapitre « Neurosciences cognitives et alternatives au cognitivisme » (domaine « Philosophie de l'esprit »), ainsi que l'inférence inverse (Poldrack, 2006). On ne retient ici que la leçon de méthode : une technologie de mesure (l'imagerie) oriente la théorie, et le raisonnement « la zone est active pendant la tâche, donc elle contient la fonction » est un glissement logique.",
         },
         {
           b: "piege",
           titre: "« La zone s'allume, donc elle contient la fonction »",
-          t: "Dans le langage quotidien des chercheurs en IRMf, « allumer » remplace volontiers « activer », ce qui trahit une conception implicite d'un circuit électrique à interrupteurs. Mais une zone activée pendant une tâche n'est pas la seule zone qui contribue à la tâche, et l'activation d'une zone n'établit pas qu'elle soit nécessaire. Ce raisonnement a une forme logique : *la zone est active pendant la tâche, donc la tâche passe par cette zone* ; on le complète d'une **inférence inverse** (*la zone est active, donc le processus P est en cours*), dont Russell Poldrack (2006) a montré la faiblesse quand la zone intervient dans beaucoup de tâches différentes.",
+          t: "Une zone activée pendant une tâche n'est pas la seule à y contribuer, et son activation n'établit pas qu'elle soit nécessaire. Forme logique : *si la fonction passe par la zone, la zone est active ; la zone est active ; donc la fonction passe par elle*, une affirmation du conséquent.",
         },
         { b: "h", t: "Les critiques du « localisme modulaire »" },
         {
           b: "p",
-          t: "Vion-Dury énumère une série de critiques. Les voici avec, pour chacune, ce qu'un défenseur pourrait répondre (équité).",
+          t: "Les six critiques de Vion-Dury (retour de Fodor contre la modularité massive, seuil de détection de l'IRMf, cortex multimodaux, réseaux à grande échelle, contradiction avec le connexionnisme, inférence des déficits) sont exposées dans « Neurosciences cognitives et alternatives au cognitivisme » (domaine « Philosophie de l'esprit »). Pour l'équité, voici ce qu'un défenseur du localisme prudent peut répondre aux trois critiques les plus discutables.",
         },
         {
           b: "cartes",
           items: [
-            {
-              titre: "1. Fodor contre la modularité massive",
-              t: "Si l'esprit n'est pas massivement modulaire (Fodor), le transfert de la modularité à l'organe cérébral n'a plus de raison d'être. Dans les tâches « écologiques » (naturelles, complexes), de très vastes zones sont activées. *Réponse :* Fodor (1983) n'a jamais soutenu la modularité massive : ses modules sont des systèmes périphériques (perception, langage), les systèmes centraux ne l'étant pas ; le localisme prudent est donc compatible avec lui.",
-            },
-            {
-              titre: "2. Les limites de l'IRMf",
-              t: "(a) **Seuil de détection** : l'IRMf « ne voit que les sommets des montagnes », ni les collines ni les plaines, et conclut à tort que les plaines n'existent pas ; (b) les processus **inhibiteurs** ne sont pas détectés ; (c) le lien entre **débit sanguin** et activité neuronale est incertain, notamment dans sa dynamique. *Réponse :* les méthodes plus récentes (analyse multivariée de motifs, Haxby, 2001) n'utilisent pas un seuil binaire.",
-            },
-            {
-              titre: "3. Des cortex multimodaux",
-              t: "Tous les cortex sensoriels sont en fait multimodaux (Ghazanfar et Schroeder, 2006) ; les opérations corticales sont multisensorielles ; il faut abandonner l'idée de modules visuels indépendants de l'audition ou de l'action motrice. De même, le cortex moteur est sensori-moteur.",
-            },
-            {
-              titre: "4. Des réseaux à grande échelle",
-              t: "Les méta-analyses d'IRMf sur le langage (Vigneau et al., 2006) montrent des réseaux à large échelle, non des modules, ce qui va contre la modularité du langage de Chomsky. *Réponse :* des réseaux étendus peuvent être composés de sous-régions spécialisées ; la spécialisation locale (par exemple pour les visages, Kanwisher, 1997) reste débattue.",
-            },
-            {
-              titre: "5. Contradiction interne",
-              t: "Le localisme affirme des fonctions précisément localisées, alors que le paradigme cognitif décrit des réseaux massivement parallèles, très connectés, voire diffus (connexionnisme).",
-            },
-            {
-              titre: "6. Les dissociations",
-              t: "L'inférence qui va des déficits pathologiques aux structures psychologiques sous-jacentes (méthode anatomoclinique) n'est valide que si la modularité l'est. Présenter les troubles seulement comme des déficits fait aussi ignorer les compensations (Goldstein, voir la section suivante).",
-            },
+            { titre: "Contre la critique de Fodor", t: "Fodor (1983) n'a jamais soutenu la modularité massive : ses modules sont des systèmes périphériques (perception, langage), les systèmes centraux ne l'étant pas ; un localisme prudent est donc compatible avec lui." },
+            { titre: "Contre la critique du seuil", t: "Les méthodes plus récentes (analyse multivariée de motifs, Haxby, 2001) n'utilisent pas un seuil binaire : elles lisent des motifs d'activité distribués, y compris sous le seuil classique." },
+            { titre: "Contre la critique des réseaux", t: "Les méta-analyses de l'IRMf sur le langage (Vigneau et al., 2006) montrent des réseaux étendus ; mais des réseaux étendus peuvent être composés de sous-régions spécialisées, et la spécialisation locale (par exemple pour les visages, Kanwisher, 1997) reste débattue." },
           ],
         },
         {
           b: "rem",
           titre: "Une critique datée de 2007",
-          t: "Depuis, la connectomique (cartographie des connexions) et l'étude de l'activité du cerveau « au repos » ont fait des réseaux un thème central, et les critiques 2 et 4 sont devenues des évidences en partie intégrées. Les critiques restent utiles comme exercice de méthode : elles montrent comment une technologie (l'imagerie) peut orienter la théorie.",
+          t: "Depuis, la connectomique (cartographie des connexions) et l'étude de l'activité du cerveau « au repos » ont fait des réseaux un thème central, et les critiques sur le seuil de l'IRMf et sur les réseaux sont devenues des évidences en partie intégrées. Les critiques restent utiles comme exercice de méthode : elles montrent comment une technologie (l'imagerie) peut orienter la théorie.",
         },
         {
           b: "p",
@@ -721,12 +696,12 @@ export const experienceReductionnisme: Chapitre = {
         },
         {
           b: "p",
-          t: "L'auteur de la réflexion sur les neurosciences cognitives (Vion-Dury) soutient que la position à la troisième personne est « intenable » : la variabilité des résultats en comportement ou en IRMf s'explique souvent par la manière dont le sujet a vécu l'expérience. Francisco Varela en tire la **neurophénoménologie** (1996) : relier systématiquement des données objectives de neurosciences et des comptes rendus à la première personne rigoureusement recueillis (*The View from Within*, Varela et Shear, 1999).",
+          t: "L'auteur de la réflexion sur les neurosciences cognitives (Vion-Dury) soutient que la position à la troisième personne est « intenable » : la variabilité des résultats en comportement ou en IRMf s'explique souvent par la manière dont le sujet a vécu l'expérience. Francisco Varela en tire la neurophénoménologie, présentée dans « Conscience, qualia et phénoménologie » (domaine « Philosophie de l'esprit »).",
         },
         {
           b: "rem",
           titre: "L'objection et la meilleure réponse",
-          t: "*Objection :* la variabilité peut s'expliquer à la troisième personne, par un état attentionnel mesurable (diamètre pupillaire, rythmes cérébraux), sans faire appel au vécu. *Réponse possible :* même mesuré, l'état attentionnel est choisi par l'expérimentateur parce qu'il importe pour le sujet ; et le compte rendu verbal reste la mesure la plus directe de l'expérience. Daniel Dennett propose une voie moyenne, l'**hétérophénoménologie** (*Consciousness Explained*, 1991) : traiter les comptes rendus du sujet comme des données *sur* ce qu'il croit vivre, sans leur accorder d'autorité sur la nature de son expérience. Ni première personne ni troisième seule : une troisième personne qui prend la première au sérieux comme document.",
+          t: "*Objection :* la variabilité peut s'expliquer à la troisième personne, par un état attentionnel mesurable (diamètre pupillaire, rythmes cérébraux), sans faire appel au vécu. *Réponse possible :* même mesuré, l'état attentionnel est choisi par l'expérimentateur parce qu'il importe pour le sujet ; et le compte rendu verbal reste la mesure la plus directe de l'expérience. Dennett propose une voie moyenne, l'hétérophénoménologie, étudiée dans le même chapitre : une troisième personne qui prend la première au sérieux comme document.",
         },
         {
           b: "ex",
@@ -736,7 +711,7 @@ export const experienceReductionnisme: Chapitre = {
         { b: "h", t: "Goldstein : l'organisme réagit comme un tout" },
         {
           b: "p",
-          t: "Kurt Goldstein (1878-1965), neurologue, publie *La structure de l'organisme* (*Der Aufbau des Organismus*, 1934 ; traduit en anglais sous le titre *The Organism*, 1939). Sa thèse : l'organisme réagit à une lésion en se **réorganisant comme un tout** ; un symptôme exprime cette réorganisation, non seulement un déficit. Étudiant avec Adhémar Gelb le patient Schneider (blessé de guerre), il montre que le malade a perdu certaines capacités abstraites et en a développé d'autres pour compenser. Conséquence méthodologique : l'analyse de fonctions isolées néglige les compensations du système nerveux.",
+          t: "Kurt Goldstein (1878-1965) et sa conception holiste de l'organisme (*La structure de l'organisme*, 1934) sont présentés dans « Neurosciences cognitives et alternatives au cognitivisme » (domaine « Philosophie de l'esprit »). Retiens l'enseignement méthodologique : l'analyse de fonctions isolées néglige les compensations du système nerveux, et un symptôme exprime une réorganisation de l'organisme, non seulement un déficit.",
         },
         {
           b: "p",
@@ -745,7 +720,7 @@ export const experienceReductionnisme: Chapitre = {
         {
           b: "def",
           titre: "les quatre plans (Ploton, 2008) et le délestage",
-          t: "Pour comprendre les patients atteints de maladie d'Alzheimer, dont les capacités fluctuent (des modules qui semblaient altérés refonctionnent par moments, comme le langage retrouvé avant la mort), Louis Ploton propose de distinguer quatre plans de l'appareil psychique, sans hiérarchie entre eux : le plan **cognitif** (opérations logiques, neuropsychologie), le plan **subjectif** (associations, fantasmes, estime de soi, psychodynamique), le plan **affectif** (attachement, plaisir, motivation, étude éthologique), le plan **psychobiologique** (grands équilibres biologiques, psychosomatique). Il parle de **délestage** quand l'appareil cognitif est altéré (provisoirement ou non) et qu'un autre plan, par exemple l'affectif, prend en charge des fonctions vitales. Goldstein décrivait déjà cette compensation et la **réaction de catastrophe** : l'effondrement du patient devant une tâche qu'il ne peut accomplir.",
+          t: "Pour les patients atteints de maladie d'Alzheimer, Louis Ploton distingue quatre plans de l'appareil psychique (cognitif, subjectif, affectif, psychobiologique) et décrit le **délestage** : quand le plan cognitif est altéré, un autre plan prend en charge des fonctions vitales. Le détail est dans « Neurosciences cognitives et alternatives au cognitivisme ».",
         },
         {
           b: "piege",

@@ -46,7 +46,7 @@ export const penseeLangageTraduction: Chapitre = {
         {
           b: "rem",
           titre: "Ce que ce chapitre laisse à ses voisins",
-          t: "L'expérience de la parole intérieure (se parler « dans sa tête »), les travaux d'Egger, de Vygotski et de Laplane sur la pensée et l'aphasie, sont étudiés dans le chapitre « Intentionnalité, croyance et contenu mental » du domaine « Philosophie de l'esprit » ; l'hypothèse de Fodor d'un langage de la pensée, dans « Cognitivisme, calcul et langage de la pensée ». On s'en tient ici aux grandes thèses sur le rapport du langage à la pensée, et à la tradition islamique de la parole intérieure (section « La parole intérieure »).",
+          t: "L'expérience de la parole intérieure (se parler « dans sa tête »), les travaux d'Egger, de Vygotski et de Laplane sur la pensée et l'aphasie, sont étudiés dans le chapitre « Intentionnalité, croyance et contenu mental » du domaine « Philosophie de l'esprit » ; l'hypothèse de Fodor d'un langage de la pensée, dans « Cognitivisme, calcul et langage de la pensée ». On s'en tient ici aux grandes thèses sur le rapport du langage à la pensée, et à la tradition islamique de la parole intérieure (section « La parole intérieure : du logos des Stoïciens au kalām nafsī »).",
         },
         { b: "h", t: "Aristote : le vivant qui possède le logos" },
         {
@@ -391,7 +391,7 @@ export const penseeLangageTraduction: Chapitre = {
         },
         {
           b: "p",
-          t: "Shihadeh en conclut que la plupart des énoncés sur la nature divine deviennent, dans cette perspective, effectivement dépourvus de sens précis, sauf s'ils sont pris au sens général. Il reste des jugements **généraux**, formés par négation (Dieu n'est pas un corps, n'a pas de semblable) ou par relation (Il est la cause du monde) : on dit « parfait » en purifiant ce qu'on conçoit de ce qui est de la créature. C'est le fond de la théologie du **tanzīh**, la purification de Dieu de toute ressemblance avec le créé, que le Coran exprime : « فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًا يَذْرَؤُكُمْ فِيهِ لَيْسَ كَمِثْلِهِۦ شَىْءٌ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ » (Coran 42:11). Traduction : « Créateur des cieux et de la terre. Il vous a donné des épouses issues de vous-mêmes, et aussi des couples parmi le bétail ; Il vous multiplie ainsi. Rien n'est semblable à Lui ; et Il est Celui qui entend et qui voit. »",
+          t: "Shihadeh en conclut que la plupart des énoncés sur la nature divine deviennent, dans cette perspective, effectivement dépourvus de sens précis, sauf s'ils sont pris au sens général. Il reste des jugements **généraux**, formés par négation (Dieu n'est pas un corps, n'a pas de semblable) ou par relation (Il est la cause du monde) : on dit « parfait » en purifiant ce qu'on conçoit de ce qui est de la créature. C'est le fond de la théologie du **tanzīh**, la purification de Dieu de toute ressemblance avec le créé, que le Coran exprime : « Rien n'est semblable à Lui » (42:11, cité en arabe dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » du domaine « Métaphysique »).",
         },
         {
           b: "rem",

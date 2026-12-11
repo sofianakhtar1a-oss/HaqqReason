@@ -155,7 +155,7 @@ export const validitePredication: Chapitre = {
         },
         {
           b: "p",
-          t: "Austin (« Un plaidoyer pour les excuses », 1956) note qu'un mot ne se débarrasse jamais tout à fait de son étymologie, et que l'histoire des mots conduit à des images simples de la manière dont les choses se font : « mobile » ou « impulsion » conservent le modèle mécanique d'une chose mise en mouvement ou poussée. Hans-Georg Gadamer (*Vérité et méthode*, 1960) a fait de cette dimension le centre de la philosophie herméneutique : on ne comprend un texte qu'à travers la tradition qui le porte. Pour la linguistique historique du sens, voir le chapitre « Linguistique : naissance et courants (Dauzat) » ; pour la reconstruction des textes, le chapitre « Langage, pensée, cognition et traduction ».",
+          t: "Austin (« Un plaidoyer pour les excuses », 1956-1957) note qu'un mot ne se débarrasse jamais tout à fait de son étymologie, et que l'histoire des mots conduit à des images simples de la manière dont les choses se font : « mobile » ou « impulsion » conservent le modèle mécanique d'une chose mise en mouvement ou poussée. Hans-Georg Gadamer (*Vérité et méthode*, 1960) a fait de cette dimension le centre de la philosophie herméneutique : on ne comprend un texte qu'à travers la tradition qui le porte. Pour la linguistique historique du sens, voir le chapitre « Linguistique : naissance et courants (Dauzat) » ; pour la reconstruction des textes, le chapitre « Langage, pensée, cognition et traduction ».",
         },
         { b: "h", t: "Quelles dimensions pour quelles prédications ?" },
         {
@@ -246,7 +246,7 @@ export const validitePredication: Chapitre = {
         {
           b: "rem",
           titre: "force et contenu chez Frege",
-          t: "Frege avait déjà séparé le **contenu** d'une phrase (la pensée) de sa **force** (le fait de l'affirmer), en introduisant un signe d'assertion dans l'*Idéographie* (1879). C'est la même intuition : une phrase affirmée ne se confond pas avec la même phrase simplement considérée. Panis en retient que la validité se rapporte à l'affirmation, non à la phrase seule. Pour la place de cette séparation dans la sémantique vériconditionnelle, voir « Sens, référence, vérité et signification ».",
+          t: "Frege avait déjà séparé le **contenu** d'une phrase de sa **force** (le fait de l'affirmer) : cette distinction et son signe d'assertion sont exposés dans la section « Assertion, affirmation, jugement » du chapitre « Vocabulaire sémantique et sémiotique », et sa place dans la sémantique vériconditionnelle dans « Sens, référence, vérité et signification ». Panis en retient que la validité se rapporte à l'affirmation, non à la phrase seule.",
         },
         { b: "h", t: "Deux termes qui ne se ressemblent pas" },
         {
@@ -333,7 +333,7 @@ export const validitePredication: Chapitre = {
             "**Les termes sont définis**, ou compris de façon identique par les interlocuteurs : si « liberté » désigne l'absence de contrainte pour l'un et l'autonomie morale pour l'autre, ils ne discutent pas de la même prédication (voir « Définir, nommer, employer les mots »).",
           ],
         },
-        { b: "h", t: "Le contexte et l'intention du locuteur" },
+        { b: "h", t: "Troisième condition : le contexte et l'intention du locuteur" },
         {
           b: "p",
           t: "Même une phrase claire, dite dans une langue connue, peut rester ambiguë : sa signification dépend du **contexte d'énonciation** et de l'**intention** de celui qui parle.",
@@ -341,7 +341,7 @@ export const validitePredication: Chapitre = {
         {
           b: "ex",
           titre: "« Je n'ai pas faim aujourd'hui »",
-          t: "Dite par quelqu'un qui mange d'ordinaire beaucoup, la phrase peut signifier « je n'ai pas le moral », « je suis fâché », « j'ai du travail » ou, simplement, « je n'ai pas d'appétit ». On ne juge pas l'énoncé de la même manière selon la lecture : si la personne n'a pas le moral, on ne demande pas si elle a ou non mangé. Désambiguïser est donc un préalable à l'évaluation. La pragmatique de la pertinence (Sperber et Wilson, *La pertinence*, 1986) en fait une théorie ; le chapitre « Actes de langage, implicature et communication » étudie l'implicature de Grice, qui explique que le sens voulu déborde le sens littéral.",
+          t: "Dite par quelqu'un qui mange d'ordinaire beaucoup, la phrase peut signifier « je n'ai pas le moral », « je suis fâché », « j'ai du travail » ou, simplement, « je n'ai pas d'appétit ». On ne juge pas l'énoncé de la même manière selon la lecture : si la personne n'a pas le moral, on ne demande pas si elle a ou non mangé. Désambiguïser est donc un préalable à l'évaluation. La pragmatique de la pertinence (Sperber et Wilson, *Relevance*, 1986) en fait une théorie ; le chapitre « Actes de langage, implicature et communication » étudie l'implicature de Grice, qui explique que le sens voulu déborde le sens littéral.",
         },
         { b: "h", t: "Quatrième condition : délimiter l'extension des termes" },
         {
@@ -499,7 +499,7 @@ export const validitePredication: Chapitre = {
         },
         {
           b: "p",
-          t: "Les deux thèses ne s'opposent pas tout à fait : l'une porte sur ce qui **fait** une proposition vraie, l'autre sur ce qui donne sens à l'**usage** de « vrai ». La distinction entre vérité (intemporelle) et justification (datée) est discutée dans « Sens, référence, vérité et signification » (section « Vérité, “vrai” et acceptabilité »). Le sort de la validité n'en dépend pas, puisque l'évaluation est toujours celle d'une prédication **proposée à un auditoire**.",
+          t: "Les deux thèses ne s'opposent pas tout à fait : l'une porte sur ce qui **fait** une proposition vraie, l'autre sur ce qui donne sens à l'**usage** de « vrai ». La distinction entre vérité (intemporelle) et justification (datée) est discutée dans « Sens, référence, vérité et signification » (section « Vérité, « vrai » et acceptabilité »). Le sort de la validité n'en dépend pas, puisque l'évaluation est toujours celle d'une prédication **proposée à un auditoire**.",
         },
         { b: "h", t: "Ce qui n'est pas une assertion" },
         {
@@ -547,7 +547,7 @@ export const validitePredication: Chapitre = {
           titre: "une hypothèse dans le Coran",
           t: [
             "Le Coran emploie le raisonnement par hypothèse comme argument : « لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ » (sourate al-Anbiyāʾ, 21:22).",
-            "Traduction : « S'il y avait, en eux (le ciel et la terre), d'autres divinités qu'Allah, tous deux seraient certes corrompus. Gloire à Allah, Seigneur du Trône, au-dessus de ce qu'ils décrivent. »",
+            "Traduction : « S'il y avait, en eux (le ciel et la terre), d'autres divinités que Dieu, tous deux seraient certes corrompus. Gloire à Dieu, Seigneur du Trône, au-dessus de ce qu'ils décrivent. »",
             "L'antécédent (« s'il y avait d'autres divinités ») n'est pas affirmé : il est **supposé** pour en tirer une conséquence, ce que marque la particule *law* (« si », qui énonce l'irréel). Ce qui est affirmé et évaluable, c'est le **lien** entre les deux. Voir le chapitre « Les propositions » (logique « La logique arabe classique (manṭiq) »), qui traite ce verset comme conditionnelle.",
           ],
         },
@@ -787,6 +787,11 @@ export const validitePredication: Chapitre = {
               t: "« Tous les hommes sont des vertébrés » prétend aussi à la cohérence interne avec l'anthropologie physique et à la cohérence externe avec les autres disciplines. Lire le contenu littéral ne suffit pas : il faut examiner les **jugements implicites** associés. Habermas repère lui-même des prétentions implicites : quatre prétentions émises simultanément.",
             },
           ],
+        },
+        {
+          b: "rem",
+          titre: "Les empiristes analytiques, ou la validité réduite à deux prétentions",
+          t: "Panis en tire une critique de la philosophie analytique empiriste (Russell, Carnap) : elle ne retient que la **cohérence interne** et la vérité comme adéquation aux faits. Or un énoncé banal comme « Voici un arbre » prétend aussi à la **reconnaissance intersubjective**, à la cohérence externe avec le reste de nos connaissances, et à valoir mieux que les énoncés concurrents. Si l'on s'en tient à deux prétentions, on n'explique donc pas les conditions de validité des énoncés les plus simples. La critique vaut comme objection de Panis, non comme exposé fidèle de Russell ou de Carnap, qui n'ont pas formulé leurs thèses en ces termes.",
         },
         {
           b: "rem",

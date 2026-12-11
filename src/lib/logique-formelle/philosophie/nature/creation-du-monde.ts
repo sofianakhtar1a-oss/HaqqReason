@@ -890,7 +890,7 @@ export const creationDuMonde: Chapitre = {
         {
           b: "rem",
           titre: "Ce que ce débat apporte à la théologie islamique",
-          t: "Il montre d'abord que la thèse du ḥudūth n'est pas une évidence mais une conclusion qui demande des prémisses, dont plusieurs sont discutables. Il montre ensuite qu'on peut établir l'existence de Dieu **sans** passer par le commencement du monde : c'est la voie d'Ibn Sīnā par l'imkān, que Rāzī adopte dans plusieurs œuvres (voir la section « Les preuves d'Avicenne, d'al-Ījī et de Rāzī » du chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Il montre enfin ce que le kalām a de propre : une théorie de l'agent libre (mukhtār), qui rend compte d'un monde commencé alors que Dieu est éternel. Le débat ne dépend pas de la foi pour être mené : il se mène par des arguments, et ses adversaires, Avicenne et Averroès en tête, ne sont pas des athées.",
+          t: "Le débat montre d'abord que la thèse du ḥudūth n'est pas une évidence mais une conclusion qui demande des prémisses, dont plusieurs sont discutables. Il montre ensuite qu'on peut établir l'existence de Dieu **sans** passer par le commencement du monde : c'est la voie d'Ibn Sīnā par l'imkān, que Rāzī adopte dans plusieurs œuvres (voir la section « Les preuves d'Avicenne, d'al-Ījī et de Rāzī » du chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Il montre enfin ce que le kalām a de propre : une théorie de l'agent libre (mukhtār), qui rend compte d'un monde commencé alors que Dieu est éternel. Le débat ne dépend pas de la foi pour être mené : il se mène par des arguments, et ses adversaires, Avicenne et Averroès en tête, ne sont pas des athées.",
         },
         {
           b: "retenir",
@@ -943,7 +943,7 @@ export const creationDuMonde: Chapitre = {
         { b: "h", t: "La solution de Kant" },
         {
           b: "p",
-          t: "Kant ne tranche pas entre les deux. Il soutient que les deux preuves reposent sur une fausse hypothèse : le monde comme **totalité donnée**. Le monde n'est pas un objet d'expérience possible ; il est une idée de la raison. Nous n'avons que des phénomènes, que nous relions en une régression qui ne finit pas : cette régression est **indéfinie**, non infinie en acte. Les deux thèses sont donc fausses (pour les antinomies dites mathématiques), ou plutôt mal posées. Voir « Introduction à la métaphysique et son histoire » pour la place des antinomies dans la critique kantienne de la métaphysique.",
+          t: "Kant ne tranche pas entre les deux : il juge que les deux preuves reposent sur une fausse hypothèse, le monde comme **totalité donnée**. Pour les antinomies dites mathématiques, thèse et antithèse sont donc fausses toutes les deux ; la régression des phénomènes est indéfinie, non infinie en acte (voir « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies » pour l'ensemble des antinomies et leur solution, et « Introduction à la métaphysique et son histoire » pour leur place dans la critique de la métaphysique).",
         },
         {
           b: "p",

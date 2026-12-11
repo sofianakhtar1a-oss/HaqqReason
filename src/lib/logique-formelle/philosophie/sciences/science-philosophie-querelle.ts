@@ -87,7 +87,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
           titre: "Le climat de l'après-guerre : une explication, non une démonstration",
           t: [
             "On date volontiers du milieu du XXe siècle une montée de la méfiance envers la philosophie dans les sciences. Après 1945, le centre de gravité scientifique se déplace vers les États-Unis (le MIT, Berkeley, Princeton), les projets militaires et technologiques dominent, le pragmatisme prévaut, et l'enseignement de la philosophie des sciences recule dans la formation des physiciens. Trois traits résument ce climat : l'orientation vers l'efficacité immédiate, l'idée que la philosophie est une perte de temps, le renouvellement des générations.",
-            "Cette explication sociologique est plausible, mais elle n'est pas démontrée : aucune statistique sur l'enseignement ne l'appuie. Elle contraste avec la génération précédente (Einstein, Bohr, Heisenberg, Schrödinger), dont la culture philosophique était marquée. Une formule illustre l'esprit du nouveau climat : « tais-toi et calcule » (*shut up and calculate*), souvent prêtée à Feynman à tort ; David Mermin, qui s'en dit l'auteur, l'a formulée à propos de l'interprétation de la mécanique quantique. Le chapitre « Crise scientifique, formation philosophique et enseignement des sciences » reprend la question de la formation.",
+            "Cette explication sociologique est plausible, mais elle n'est pas démontrée : aucune statistique sur l'enseignement ne l'appuie. Elle contraste avec la génération précédente (Einstein, Bohr, Heisenberg, Schrödinger), dont la culture philosophique était marquée. Une formule illustre l'esprit du nouveau climat : « tais-toi et calcule », dont l'origine est vérifiée dans le chapitre « Crise scientifique, formation philosophique et enseignement des sciences », qui reprend aussi la question de la formation.",
           ],
         },
         {
@@ -174,6 +174,10 @@ export const sciencePhilosophieQuerelle: Chapitre = {
           b: "def",
           titre: "Hawking et Mlodinow : « la philosophie est morte »",
           t: "Dans *The Grand Design* (2010), Stephen Hawking et Leonard Mlodinow ouvrent en déclarant la philosophie morte faute d'avoir suivi les développements de la physique moderne. Le livre développe ensuite une doctrine de l'objectivité des modèles (le *model-dependent realism*), c'est-à-dire de la philosophie. C'est un cas d'auto-application : la déclaration d'inutilité est suivie d'une prise de position philosophique.",
+        },
+        {
+          b: "p",
+          t: "Le même mépris se retrouve dans la vulgarisation : Neil deGrasse Tyson, astrophysicien et animateur, a jugé en 2014, dans un entretien de podcast, que la philosophie pouvait rendre les gens moins productifs en les enfermant dans des questions sans fin. C'est une remarque de ton, non un argument ; elle appelle la même réponse d'auto-application (juger de la productivité d'une pratique est une question de méthode et de valeur). Les mêmes propos, de Hawking à Krauss, motivent l'objectif de ce chapitre et du suivant : répondre au mépris par des cas précis.",
         },
         {
           b: "retenir",
@@ -325,7 +329,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Ce récit contient une part de vérité, mais il demande des nuances de fait. Le tableau suivant les donne discipline par discipline.",
+          t: "Ce récit contient une part de vérité, mais il demande des nuances de fait. Le tableau suivant les donne discipline par discipline. Une précision de chronologie évite d'abord des dates contradictoires : la source étudiée situe l'émancipation tantôt au XVIe siècle, tantôt au XVIIe, et la philosophie des sciences au XIXe et au XXe. On retiendra que la « révolution scientifique » se situe entre 1543 (le *De revolutionibus* de Copernic et l'anatomie de Vésale) et 1687 (les *Principia* de Newton) ; que l'autonomie des disciplines est un processus graduel, qui s'étale du XVIIe au XXe siècle selon les sciences ; et que la philosophie des sciences comme réflexion instituée vient après.",
         },
         {
           b: "cartes",
@@ -1080,6 +1084,12 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       ],
     },
     {
+      id: "e37", niveau: 2, notions: ["reponses", "inutilite"], type: "vraifaux",
+      affirmation: "Le billet « Physicists Should Stop Saying Silly Things about Philosophy » (2014) est de Lawrence Krauss.",
+      juste: false,
+      pourquoi: "Faux : il est de Sean Carroll, et il critique justement Krauss, Weinberg et Hawking. Comme pour la phrase prêtée à Feynman, une attribution se vérifie avant d'être reprise.",
+    },
+    {
       id: "e18", niveau: 3, notions: ["inutilite", "reponses"], type: "validite",
       premisses: ["p ∧ ¬q", "¬q → r"], conclusion: "r",
       consigne: "Krauss : la science progresse ($p$), la philosophie non ($¬q$) ; ce qui ne progresse pas est inutile ($¬q → r$). Donc la philosophie est inutile ($r$). L'argument est-il valide ?",
@@ -1148,6 +1158,26 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       question: "En quelle année Noam Chomsky publie-t-il sa critique du livre de Skinner sur le comportement verbal, souvent citée comme une étape vers le cognitivisme ?",
       reponse: 1959,
       pourquoi: "La recension de Chomsky date de 1959 (le livre de Skinner, *Verbal Behavior*, de 1957). Elle fait partie des révisions critiques qui ont ouvert la voie au cognitivisme.",
+    },
+    {
+      id: "e38", niveau: 3, notions: ["inutilite", "scientisme"], type: "qcm",
+      question: "Qui soutient que « le bien-être des êtres conscients dépend de faits que la science peut établir » ?",
+      options: [
+        o("Sam Harris (*The Moral Landscape*, 2010)", "Oui : il soutient que la science peut répondre à des questions morales, thèse que l'objection de Hume (de l'être au devoir-être) met en difficulté.", true),
+        o("Steven Weinberg", "Weinberg juge que la philosophie n'a pas aidé la physique d'après-guerre ; ce n'est pas sa thèse.", false),
+        o("Anastasios Brenner", "Brenner lie l'utilité de la philosophie aux crises des paradigmes, dans la ligne de Kuhn.", false),
+        o("Lawrence Krauss", "Krauss soutient que la science progresse et la philosophie non, et que les « pourquoi » ultimes n'ont pas de portée scientifique.", false),
+      ],
+    },
+    {
+      id: "e39", niveau: 3, notions: ["reactions"], type: "qcm",
+      question: "Un philosophe qui bâtit un système fermé, d'allure rigoureuse, pour résister aux sciences relève de quel rapport entre philosophie et science ?",
+      options: [
+        o("L'imitation (la forteresse)", "Oui : il copie la rigueur des sciences tout en se réfugiant dans des entités hors de portée de leur contrôle.", true),
+        o("Le surplomb", "Le surplomb fait de la philosophie la science des sciences, au-dessus des autres ; il ne cherche pas à leur résister par un système.", false),
+        o("L'apprentissage", "L'apprentissage consiste à s'instruire des sciences, ce que le système fermé évite.", false),
+        o("L'ignorance (le repli)", "Le repli évite les sciences en se tournant vers les valeurs ou la littérature, sans bâtir de système rigoureux.", false),
+      ],
     },
     {
       id: "e27", niveau: 4, notions: ["reponses", "inutilite"], type: "qcm",

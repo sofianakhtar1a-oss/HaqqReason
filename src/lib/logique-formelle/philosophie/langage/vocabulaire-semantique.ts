@@ -352,7 +352,7 @@ export const vocabulaireSemantique: Chapitre = {
             { titre: "Thèse et antithèse", t: "Le couple issu de la **fonction dualisatrice de la représentation mentale** : penser, c'est séparer ce qu'on pose de ce qu'on exclut. L'auteur y voit le « cursus précurseur » d'où surgissent les significations nouvelles." },
             { titre: "Ambothétie (ou ambothèse)", t: "Du latin *ambo*, « tous les deux ». Le sens **réunissant** la thèse et son antithèse : le signifié y surajoute, aux significations tenues séparément, celle d'une double nature fusionnée. Exemple : *ambisexué*, qui a l'un et l'autre sexe. Le glossaire renvoie à *aphanisémie* par le domaine ambosémantique (voir plus haut). Terme de l'auteur." },
             { titre: "Parathétie", t: "Du grec *para*, « à côté ». Est **parathétique** le sens qu'on « épingle » dans le voisinage synonymique d'une thèse. Si la thèse est « grand », sont parathétiques « vaste », « important », « considérable » : des sens qui ne coïncident pas avec elle et ne s'y opposent pas. Terme de l'auteur." },
-            { titre: "Sémasynthèse", t: "La synthèse qui, à partir des oppositions établies, produit un signifié nouveau qui les subsume. C'est la réponse à la sémanalyse, qui sépare (voir plus bas, section « Unités du sens »)." },
+            { titre: "Sémasynthèse", t: "La synthèse qui, à partir des oppositions établies, produit un signifié nouveau qui les subsume. C'est la réponse à la sémanalyse, qui sépare (voir plus bas, section « Unités du sens (sème, sémème, morphème) »)." },
           ],
         },
         {
@@ -553,7 +553,7 @@ export const vocabulaireSemantique: Chapitre = {
         {
           b: "def",
           titre: "ataxie",
-          t: "Du grec *ataxia*, « désordre » : le privatif (*a-*) de *taxis*, « ordre, arrangement ». Le glossaire note, comme exemples de dispositions ordonnées, la **taxie**, la **syntaxie** (ou syntaxe, l'ordre de la phrase), l'**eutaxie** (le bon ordre) et la **taxiarchie** (le commandement d'un corps de troupes : le *taxiarque* athénien conduisait les hoplites de sa tribu). En médecine, l'**ataxie** est le défaut de coordination des mouvements. Le mot *syntaxe* revient dans le domaine du langage (voir « Grammaire, logique et norme (linguistique) », section « Syntaxe »).",
+          t: "Du grec *ataxia*, « désordre » : le privatif (*a-*) de *taxis*, « ordre, arrangement ». Le glossaire note, comme exemples de dispositions ordonnées, la **taxie**, la **syntaxie** (ou syntaxe, l'ordre de la phrase), l'**eutaxie** (le bon ordre) et la **taxiarchie** (le commandement d'un corps de troupes : le *taxiarque* athénien conduisait les hoplites de sa tribu). En médecine, l'**ataxie** est le défaut de coordination des mouvements. Le mot *syntaxe* revient dans le domaine du langage (voir « Grammaire, logique et norme (linguistique) »).",
         },
         { b: "h", t: "Les « modalités existentielles » : ∃, ∀, la classe vide" },
         {

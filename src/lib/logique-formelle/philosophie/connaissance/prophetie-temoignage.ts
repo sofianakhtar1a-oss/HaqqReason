@@ -739,6 +739,26 @@ export const prophetieTemoignage: Chapitre = {
             { titre: "Perfectionner", t: "Le but essentiel est d'amener les gens à la perfection en les orientant vers les questions de religion (spiritualité, au-delà), avec quelques préoccupations mondaines." },
           ],
         },
+        { b: "h", t: "L'argument avicennien : la providence exige des prophètes" },
+        {
+          b: "p",
+          t: "Ibn Sīnā reprend, après Fārābī et les Ikhwān al-Ṣafāʾ, un argument qui fait de la prophétie une **nécessité** et non une simple possibilité (*Shifāʾ*, *Ilāhiyyāt* ; *Najāt* ; *Ishārāt*). Sa psychologie de la révélation montre seulement qu'un prophète est *possible*. Ce qui le rend nécessaire, c'est le besoin des hommes ordinaires : pour leur avancement spirituel d'abord, pour leur vie en société ensuite. Reconstruit en prémisses et conclusion :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "L'homme est un être social, et sa vie commune exige des lois qui organisent les échanges et assurent le bien-être (*ṣalāḥ*).",
+            "Seuls des prophètes sont capables d'instituer de telles lois.",
+            "La providence divine (*ʿināya*) pourvoit nécessairement à ce qui est bien.",
+            "Donc Dieu envoie nécessairement des prophètes.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Ce que l'argument suppose",
+          t: "La troisième prémisse est le point disputé. Elle est naturelle pour les falāsifa, pour qui le meilleur ordre découle de l'essence divine ; elle est inacceptable pour les ashʿarites, qui nient que Dieu soit tenu à quoi que ce soit, et c'est ce que lui opposera Rāzī (voir la section « Preuves internes et téléologiques de la prophétie » et « Rāzī perfectionniste : vertu, perfection et prophétie »). Les muʿtazilites, eux, en tirent une obligation divine par la grâce (voir la section « Les Barāhima et l'utilité de la prophétie »). La deuxième prémisse est elle aussi contestable : un législateur humain non prophète est concevable.",
+        },
         { b: "h", t: "Le contenu de l'appel (daʿwa) : trois dimensions" },
         {
           b: "p",

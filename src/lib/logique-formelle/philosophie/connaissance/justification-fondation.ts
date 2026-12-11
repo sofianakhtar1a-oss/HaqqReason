@@ -82,7 +82,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "rem",
           titre: "connaître, c'est connaître les raisons",
-          t: "Une formule d'inspiration kantienne, que Panis rapporte à la *Logique* de Kant (1800), veut qu'on ne connaisse véritablement que ce dont on connaît la ou les raisons. Panis y voit la distinction entre **concevoir** par ses raisons (*begreifen*) et **comprendre en gros** (*verstehen*), d'après la lecture qu'il en donne. Popper ajoute que les concepts se définissent toujours par rapport à des problèmes : on ne comprend un concept qu'en connaissant le problème qu'il résout. Cette idée prépare la notion de **problème**, centrale pour le critère de préférence (voir « Comparer les positions : objection, réplique, problème, critère de préférence » dans « Justifier une thèse… » et le chapitre « L'acceptabilité rationnelle : vraisemblance et critère de préférence »).",
+          t: "Une formule d'inspiration kantienne, que Panis rapporte à la *Logique* de Kant (1800), veut qu'on ne connaisse véritablement que ce dont on connaît la ou les raisons. Panis y voit la distinction entre **concevoir** par ses raisons (*begreifen*) et **comprendre en gros** (*verstehen*), d'après la lecture qu'il en donne. Popper ajoute que les concepts se définissent toujours par rapport à des problèmes : on ne comprend un concept qu'en connaissant le problème qu'il résout. Cette idée prépare la notion de **problème**, centrale pour le critère de préférence (voir « Comparer les positions : objection, réplique, problème, critère de préférence » dans « Justifier une thèse : de la preuve à la démonstration dialectique » et le chapitre « L'acceptabilité rationnelle : vraisemblance et critère de préférence »).",
         },
         { b: "h", t: "Une thèse : toute proposition valide est justifiable" },
         {
@@ -183,7 +183,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "histoire",
           titre: "Aristote : ni régression, ni cercle",
-          t: "Aristote pose le problème dans les *Seconds Analytiques* (I, 3). Certains, dit-il, croient que tout savoir exige démonstration, donc qu'il n'y en a pas, puisque la régression est sans fin ; d'autres acceptent la démonstration circulaire. Lui refuse les deux : il existe des **principes premiers**, indémontrables, mais connus mieux que ce qu'on en tire. Il les attribue à l'intellect (*noûs*) qui les saisit à partir de l'expérience (II, 19). Dans les *Topiques* (I, 2, 101a35-b4), il note qu'on ne peut raisonner sur les principes d'une science à partir de principes propres à cette science : ils en sont les éléments premiers. C'est la forme originelle du fondationnalisme.",
+          t: "Aristote pose le problème dans les *Seconds Analytiques* (I, 3). Certains, dit-il, croient que tout savoir exige démonstration, donc qu'il n'y en a pas, puisque la régression est sans fin ; d'autres acceptent la démonstration circulaire. Lui refuse les deux : il existe des **principes premiers**, indémontrables, mais connus mieux que ce qu'on en tire. Il les attribue à l'intellect (*noûs*) qui les saisit à partir de l'expérience (II, 19). Dans les *Topiques* (I, 2, 101a36-b4), il note qu'on ne peut raisonner sur les principes d'une science à partir de principes propres à cette science : ils en sont les éléments premiers. C'est la forme originelle du fondationnalisme.",
         },
         { b: "h", t: "Quatre manières de répondre" },
         {
@@ -197,7 +197,7 @@ export const justificationFondation: Chapitre = {
         },
         {
           b: "p",
-          t: "Il y a une cinquième voie, celle de Panis. Elle consiste à dire que la régression n'est inévitable que si *justifier* signifie *déduire d'une proposition antérieure*. Si l'on admet qu'une justification peut établir qu'aucune solution meilleure ni aucune objection pertinente n'est connue, ou qu'une procédure peut se fonder elle-même, le problème ne se pose plus de la même manière. Cette voie est développée dans « La preuve réflexive… » plus bas, et dans « Justifier une thèse… ».",
+          t: "Il y a une cinquième voie, celle de Panis. Elle consiste à dire que la régression n'est inévitable que si *justifier* signifie *déduire d'une proposition antérieure*. Si l'on admet qu'une justification peut établir qu'aucune solution meilleure ni aucune objection pertinente n'est connue, ou qu'une procédure peut se fonder elle-même, le problème ne se pose plus de la même manière. Cette voie est développée dans « La preuve réflexive… » plus bas, et dans « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         {
           b: "rem",
@@ -207,7 +207,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "histoire",
           titre: "des dix modes d'Énésidème aux cinq modes d'Agrippa",
-          t: "Dans les *Esquisses pyrrhoniennes* (livre I), Sextus Empiricus expose d'abord les **dix modes** attribués à Énésidème, qui mettent en cause la connaissance sensible (diversité des animaux, des hommes, des sens, des coutumes), puis les **cinq modes** d'Agrippa, dirigés contre toute démonstration : désaccord, régression à l'infini, relativité, hypothèse, diallèle. Les modes d'Énésidème visent ce que les sens livrent, ceux d'Agrippa ce que la raison peut établir : le problème de la régression relève des seconds. Panis note que l'image du baron qui se tire du marais par les cheveux apparaît déjà chez Schopenhauer (1813). Pour le détail de la généalogie (Agrippa, Fries, Albert), voir « Justifier une thèse… ».",
+          t: "Dans les *Esquisses pyrrhoniennes* (livre I), Sextus Empiricus expose d'abord les **dix modes** attribués à Énésidème, qui mettent en cause la connaissance sensible (diversité des animaux, des hommes, des sens, des coutumes), puis les **cinq modes** d'Agrippa, dirigés contre toute démonstration : désaccord, régression à l'infini, relativité, hypothèse, diallèle. Les modes d'Énésidème visent ce que les sens livrent, ceux d'Agrippa ce que la raison peut établir : le problème de la régression relève des seconds. Panis note que l'image du baron qui se tire du marais par les cheveux apparaît déjà chez Schopenhauer. Pour le détail de la généalogie (Agrippa, Fries, Albert), voir « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         {
           b: "piege",
@@ -237,7 +237,7 @@ export const justificationFondation: Chapitre = {
           b: "histoire",
           titre: "de l'image de Descartes à l'empirisme logique",
           t: [
-            "Descartes ouvre les *Méditations métaphysiques* (1641) en voulant « tout renverser » pour rebâtir dès les fondements une science stable : il cherche un point fixe, un *fundamentum inconcussum*, qu'il trouve dans le *cogito*. L'image de la construction est restée. Les empiristes ont placé les fondations ailleurs : dans les impressions des sens (Locke, Hume), dans la **connaissance par accointance** de Russell (*Problèmes de philosophie*, 1912), dans le « donné » de C. I. Lewis (*An Analysis of Knowledge and Valuation*, 1946), puis dans les **énoncés protocolaires** ou énoncés d'observation du positivisme logique (Carnap, *La construction logique du monde*, 1928).",
+            "Descartes ouvre les *Méditations métaphysiques* (1641) en voulant « tout renverser » pour rebâtir dès les fondements une science stable : il cherche, comme Archimède, un « point fixe et assuré » (Méditation seconde), qu'il trouve dans le *cogito*. L'image de la construction est restée. Les empiristes ont placé les fondations ailleurs : dans les impressions des sens (Locke, Hume), dans la **connaissance par accointance** de Russell (*Problèmes de philosophie*, 1912), dans le « donné » de C. I. Lewis (*An Analysis of Knowledge and Valuation*, 1946), puis dans les vécus élémentaires de Carnap (*La construction logique du monde*, 1928) et dans les **énoncés protocolaires**, ou énoncés d'observation, du positivisme logique (Carnap, Schlick), que Neurath conteste.",
             "Les fondations rationalistes (évidences de la raison, premiers principes) et les fondations empiristes (données des sens) ont donc la même forme : ce qui diffère, c'est la nature de la base.",
           ],
         },
@@ -266,7 +266,7 @@ export const justificationFondation: Chapitre = {
           items: [
             { titre: "La base est trop étroite", t: "Si seules comptent les croyances évidentes, incorrigibles ou indubitables, la base ne contient presque que le *cogito* et quelques états de conscience. De ces croyances infaillibles on ne peut tirer, par déduction, ni le monde extérieur, ni le passé, ni les autres esprits, ni les lois de la nature. Le fondationnalisme classique conduit alors au scepticisme (c'est l'impasse de Descartes, de Hume)." },
             { titre: "Le critère se réfute lui-même", t: "Alvin Plantinga (« Reason and Belief in God », 1983) remarque que le critère « n'est de base que ce qui est évident par soi, incorrigible ou évident aux sens » n'est lui-même ni évident par soi, ni incorrigible, ni évident aux sens. Il est donc, s'il est vrai, une croyance qu'il exclut." },
-            { titre: "L'évidence varie", t: "Ce qui paraît évident au sens commun n'est pas toujours vrai (voir l'exemple des jumeaux dans « Justifier une thèse… »). Une base d'évidences ne garantit rien tant qu'on n'a pas dit pourquoi l'évidence est signe de vérité." },
+            { titre: "L'évidence varie", t: "Ce qui paraît évident au sens commun n'est pas toujours vrai (voir l'exemple des jumeaux dans « Justifier une thèse : de la preuve à la démonstration dialectique »). Une base d'évidences ne garantit rien tant qu'on n'a pas dit pourquoi l'évidence est signe de vérité." },
             { titre: "Le dilemme du donné", t: "Si une expérience justifie une croyance, elle doit avoir un contenu ; mais alors elle a besoin d'être justifiée. Voir plus bas le mythe du donné." },
           ],
         },
@@ -299,21 +299,11 @@ export const justificationFondation: Chapitre = {
         {
           b: "def",
           titre: "le donné et son mythe",
-          t: "Le **donné** (*the given*) est ce que l'expérience fournirait de première main, avant toute conceptualisation : sensations pures, *sense-data*, apparences. Pour un fondationnaliste empiriste, c'est la base ultime. Wilfrid Sellars, dans « Empiricism and the Philosophy of Mind » (1956, repris dans *Science, Perception and Reality*, 1963), y voit un **mythe** : il n'y a pas de connaissance non inférentielle qui fonderait toutes les autres. Il propose de placer l'acte de connaître dans l'« espace logique des raisons » : connaître, c'est être en position de justifier ce qu'on dit.",
-        },
-        {
-          b: "argument",
-          premisses: ["p → q", "q → r"],
-          conclusion: "p → r",
-          legende: "Le dilemme du donné, en forme : $p$ « une expérience justifie une croyance », $q$ « elle a un contenu propositionnel (elle dit que les choses sont ainsi) », $r$ « elle a besoin d'être justifiée à son tour ». Pour qu'une expérience soit une raison, elle doit pouvoir figurer dans un argument, donc avoir un contenu ($p → q$) ; une chose qui dit quelque chose peut être vraie ou fausse, donc demande à être fondée ($q → r$). Le syllogisme hypothétique est valide ; reste à discuter les prémisses. McDowell (*L'esprit et le monde*, 1994) accepte la première et conteste que le contenu conceptuel de l'expérience la prive de tout contact avec le monde.",
+          t: "Le **donné** (*the given*) est ce que l'expérience fournirait de première main, avant toute conceptualisation ; pour un fondationnaliste empiriste, c'est la base ultime. Wilfrid Sellars (1956) y voit un **mythe** : causer n'est pas justifier. L'argument est développé dans « Les sources du savoir : perception, raison, a priori et innéité ».",
         },
         {
           b: "p",
-          t: "Davidson en a donné la version la plus ramassée (« A Coherence Theory of Truth and Knowledge », 1983) : rien ne peut compter comme une raison de tenir une croyance, sinon une autre croyance. Une sensation peut *causer* une croyance, non la *justifier*. Sellars ajoute, avec le mythe de Jones, que les « pensées » elles-mêmes sont, pour nous, des entités postulées par une théorie qui explique le comportement : cette idée est à l'origine de la « théorie-théorie » de la psychologie populaire, étudiée dans le domaine « Philosophie de l'esprit » (voir le chapitre « Identité, fonctionnalisme et causalité mentale »). La perception, les sensations et le jugement perceptif sont étudiés dans « Les sources du savoir : perception, raison, a priori et innéité ».",
-        },
-        {
-          b: "p",
-          t: "Laurence BonJour (« Can Empirical Knowledge Have a Foundation ? », 1978) a généralisé l'objection en dilemme contre toute croyance de base empirique. Ou bien sa justification vient d'une raison qui la rend probablement vraie, et il y a alors une inférence cachée : elle n'est pas de base. Ou bien elle n'a aucune raison de sa vérité, et alors la croire est arbitraire. Le fondationnaliste modéré réplique que la première branche confond la raison que le sujet *possède* avec celle qu'il *pourrait* citer ; mais c'est déjà quitter l'internalisme (voir « Infinitisme, internalisme et externalisme »).",
+          t: "Laurence BonJour (« Can Empirical Knowledge Have a Foundation ? », 1978) a généralisé l'objection en dilemme contre toute croyance de base empirique. Ou bien sa justification vient d'une raison qui la rend probablement vraie, et il y a alors une inférence cachée : elle n'est pas de base. Ou bien elle n'a aucune raison de sa vérité, et alors la croire est arbitraire. Le fondationnaliste modéré réplique que la première branche exige à tort que le sujet *possède* et puisse invoquer la raison de la vérité probable de sa croyance ; mais c'est déjà quitter l'internalisme (voir « Infinitisme, internalisme et externalisme »).",
         },
         {
           b: "retenir",
@@ -397,13 +387,13 @@ export const justificationFondation: Chapitre = {
             { titre: "L'objection de l'isolement", t: "Le système peut flotter sans contact avec l'expérience. John Pollock (*Contemporary Theories of Knowledge*, 1986) parle d'objection de l'isolement ; BonJour y répond par une « exigence d'observation » : des croyances spontanées de haute crédibilité doivent entrer dans le système. Mais, dit-on, le cohérentiste réintroduit alors une base." },
             { titre: "Cohérence et probabilité", t: "Klein et Warfield (« What Price Coherence ? », 1994) remarquent qu'ajouter des croyances qui expliquent les précédentes accroît la cohérence d'un ensemble mais ne peut pas en accroître la probabilité, puisque la probabilité d'une conjonction n'est jamais supérieure à celle de ses membres. Des résultats ultérieurs (Bovens et Hartmann, 2003 ; Olsson, 2005) ont renforcé cette difficulté : la cohérence ne semble pas, en général, conduire à la vérité." },
             { titre: "L'exigence de méta-croyance", t: "Si la justification d'une croyance dépend de sa place dans un système, le sujet doit croire que son système est cohérent. Cela paraît trop demander aux enfants et aux animaux, qui ont des croyances justifiées sans avoir la moindre idée de la cohérence." },
-            { titre: "Les systèmes rivaux", t: "Plusieurs systèmes peuvent être également cohérents. Le cohérentisme ne dit pas comment choisir. C'est ici que le critère de préférence de Panis prend sa place (voir « Comparer les positions… » dans « Justifier une thèse… »)." },
+            { titre: "Les systèmes rivaux", t: "Plusieurs systèmes peuvent être également cohérents. Le cohérentisme ne dit pas comment choisir. C'est ici que le critère de préférence de Panis prend sa place (voir « Comparer les positions : objection, réplique, problème, critère de préférence » dans « Justifier une thèse : de la preuve à la démonstration dialectique »)." },
           ],
         },
         { b: "h", t: "Le holisme de Quine" },
         {
           b: "p",
-          t: "Pour Quine, un énoncé n'est justifié que par son appartenance à l'ensemble de nos croyances scientifiques, et l'expérience ne met en jeu que l'ensemble. En cas de désaccord entre une observation et une composante du système, on **ajuste le système** : on peut sacrifier l'énoncé d'observation, une loi, voire un principe logique. C'est la thèse de Duhem et Quine, étudiée dans « Réfutabilité, démarcation et critique de la falsification » (domaine « Philosophie des sciences »). Le cohérentisme est majoritaire chez les physiciens, qui tiennent à l'unité des lois. Quine n'est pourtant pas un cohérentiste pur : l'expérience, à la périphérie, contraint le système.",
+          t: "Pour Quine, un énoncé n'est justifié que par son appartenance à l'ensemble de nos croyances scientifiques, et l'expérience ne met en jeu que l'ensemble. En cas de désaccord entre une observation et une composante du système, on **ajuste le système** : on peut sacrifier l'énoncé d'observation, une loi, voire un principe logique. C'est la thèse de Duhem et Quine, étudiée dans « Réfutabilité, démarcation et critique de la falsification » (domaine « Philosophie des sciences »). Quine n'est pourtant pas un cohérentiste pur : l'expérience, à la périphérie, contraint le système.",
         },
         {
           b: "retenir",
@@ -450,7 +440,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "rem",
           titre: "l'infinitisme et la démonstration dialectique",
-          t: "L'idée d'une justification qui se poursuit par degrés rappelle le **processus d'apprentissage** de Panis : la démonstration dialectique n'est jamais close, elle est révisée à mesure que de nouvelles objections et de nouvelles positions apparaissent. Mais Panis n'est pas infinitiste : sa justification s'arrête, provisoirement, quand aucune objection pertinente n'est connue. Voir « Justifier une thèse… ».",
+          t: "L'idée d'une justification qui se poursuit par degrés rappelle le **processus d'apprentissage** de Panis : la démonstration dialectique n'est jamais close, elle est révisée à mesure que de nouvelles objections et de nouvelles positions apparaissent. Mais Panis n'est pas infinitiste : sa justification s'arrête, provisoirement, quand aucune objection pertinente n'est connue. Voir « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         { b: "h", t: "Internalisme et externalisme" },
         {
@@ -462,13 +452,13 @@ export const justificationFondation: Chapitre = {
           items: [
             { titre: "Accessibilisme", t: "Ce qui justifie ma croyance doit m'être **accessible par réflexion** : je dois pouvoir, en y réfléchissant, trouver ce qui la justifie. Chisholm, BonJour." },
             { titre: "Mentalisme", t: "Ce qui justifie ma croyance est un fait de **mon état mental**, accessible ou non à la réflexion. Conee et Feldman (« Evidentialism », 1985, puis « Internalism Defended », 2001) : la justification survient sur l'évidence dont je dispose." },
-            { titre: "Déontologisme", t: "Être justifié, c'est avoir rempli ses devoirs épistémiques, ne pas avoir manqué à ses obligations en croyant. Alston (« The Deontological Conception of Epistemic Justification », 1988) objecte que la croyance n'est pas volontaire : on ne peut pas se la reprocher comme on se reproche un geste. Pour le versant éthique, voir « Croyance, opinion, acceptation » dans « Savoir, croyance, vérité… »." },
+            { titre: "Déontologisme", t: "Être justifié, c'est avoir rempli ses devoirs épistémiques, ne pas avoir manqué à ses obligations en croyant. Alston (« The Deontological Conception of Epistemic Justification », 1988) objecte que la croyance n'est pas volontaire : on ne peut pas se la reprocher comme on se reproche un geste. Pour le versant éthique, voir « Croyance, opinion, acceptation » dans « Savoir, croyance, vérité : définir la connaissance »." },
             { titre: "Externalisme", t: "La justification dépend de facteurs auxquels le sujet n'a pas nécessairement accès : fiabilité du processus (Goldman), lien causal, fonction propre (Plantinga). Le sujet n'a pas besoin de savoir *pourquoi* il est justifié." },
           ],
         },
         {
           b: "p",
-          t: "Ces positions ne se superposent pas aux théories de la régression. On trouve un **fondationnalisme internaliste** (Descartes, Chisholm) et un **fondationnalisme externaliste** (des croyances de base produites de manière fiable) ; un **cohérentisme internaliste** (BonJour, Lehrer) ; un **infinitisme** qui est lui aussi internaliste. L'externalisme est le seul à nier le principe de justification : la régression ne démarre pas, puisqu'une croyance peut être justifiée par un processus fiable sans reposer sur une raison que le sujet puisse citer. Le prix est celui de Norman le clairvoyant (voir « Fiabilisme et externalisme » dans « Savoir, croyance, vérité… ») : une croyance qui n'a aucune raison accessible ressemble à un pari heureux.",
+          t: "Ces positions ne se superposent pas aux théories de la régression. On trouve un **fondationnalisme internaliste** (Descartes, Chisholm) et un **fondationnalisme externaliste** (des croyances de base produites de manière fiable) ; un **cohérentisme internaliste** (BonJour, Lehrer) ; un **infinitisme** qui est lui aussi internaliste. L'externalisme est le seul à nier le principe de justification : la régression ne démarre pas, puisqu'une croyance peut être justifiée par un processus fiable sans reposer sur une raison que le sujet puisse citer. Le prix est celui de Norman le clairvoyant (voir « Fiabilisme et externalisme » dans « Savoir, croyance, vérité : définir la connaissance ») : une croyance qui n'a aucune raison accessible ressemble à un pari heureux.",
         },
         {
           b: "p",
@@ -477,12 +467,12 @@ export const justificationFondation: Chapitre = {
         { b: "h", t: "Le fiabilisme face à la régression" },
         {
           b: "p",
-          t: "Pour le fiabilisme (définition et objections dans « Savoir, croyance, vérité… »), la régression s'arrête **causalement** : la perception, la mémoire et la déduction sont des processus fiables, et ils justifient sans avoir à s'appuyer sur d'autres croyances. Deux problèmes se posent alors, qui ne sont pas ceux du chapitre voisin.",
+          t: "Pour le fiabilisme (définition et objections dans « Savoir, croyance, vérité : définir la connaissance »), la régression s'arrête **causalement** : la perception, la mémoire et la déduction sont des processus fiables, et ils justifient sans avoir à s'appuyer sur d'autres croyances. Deux problèmes se posent alors, qui ne sont pas ceux du chapitre voisin.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "La connaissance facile", t: "Jonathan Vogel (« Reliabilism Leveled », 2000) et Stewart Cohen (« Basic Knowledge and the Problem of Easy Knowledge », 2002) imaginent Roxanne, qui lit la jauge d'essence de sa voiture : « le réservoir est plein ». Si la jauge est fiable, Roxanne sait que le réservoir est plein. Elle peut alors raisonner : « la jauge dit plein, et il est plein, donc la jauge a eu raison cette fois-ci », et, en répétant, conclure que la jauge est fiable, sans jamais avoir vérifié autrement. L'absurdité du résultat est le **problème de l'amorçage** (*bootstrapping*)." },
+            { titre: "La connaissance facile", t: "Jonathan Vogel (« Reliabilism Leveled », 2000) et Stewart Cohen (« Basic Knowledge and the Problem of Easy Knowledge », 2002) discutent le cas d'une conductrice, Roxanne (le nom vient de Cohen), qui lit la jauge d'essence de sa voiture : « le réservoir est plein ». Si la jauge est fiable, Roxanne sait que le réservoir est plein. Elle peut alors raisonner : « la jauge dit plein, et il est plein, donc la jauge a eu raison cette fois-ci », et, en répétant, conclure que la jauge est fiable, sans jamais avoir vérifié autrement. L'absurdité du résultat est le **problème de l'amorçage** (*bootstrapping*)." },
             { titre: "La circularité épistémique", t: "Alston (« Epistemic Circularity », 1986) note qu'on ne peut établir la fiabilité de la perception, de la mémoire ou de la raison qu'en s'en servant : tout argument en faveur de la fiabilité de nos sources en suppose la fiabilité. Cette circularité n'est pas un syllogisme dont la conclusion serait une prémisse ; c'est une circularité de **pratique**. Alston soutient qu'elle ne détruit pas la justification : toutes nos pratiques de formation de croyances sont dans le même cas, et nul ne peut les juger de l'extérieur." },
           ],
         },
@@ -569,7 +559,7 @@ export const justificationFondation: Chapitre = {
         },
         {
           b: "p",
-          t: "La conclusion de programme est que la discussion est **nécessaire**, mais qu'il faut préciser les types d'argumentation qu'elle emploie : c'est l'objet de la démonstration dialectique (voir « La démonstration dialectique et la rationalité » et « Justifier une thèse… »). Pour l'éthique de la discussion de Habermas et d'Apel, voir « Justice, droits, responsabilité et éthique appliquée » (domaine « Morale et métaéthique »). Dans la tradition islamique, l'art de la controverse (*ādāb al-baḥth wa-l-munāẓara*) règle de la même façon la discussion savante (voir « Débattre : l'art de la controverse » dans la logique « Argumentation formelle » et « Les cinq arts » pour le *jadal*).",
+          t: "La conclusion de programme est que la discussion est **nécessaire**, mais qu'il faut préciser les types d'argumentation qu'elle emploie : c'est l'objet de la démonstration dialectique (voir « La démonstration dialectique et la rationalité » et « Justifier une thèse : de la preuve à la démonstration dialectique »). Pour l'éthique de la discussion de Habermas et d'Apel, voir « Justice, droits, responsabilité et éthique appliquée » (domaine « Morale et métaéthique »). Dans la tradition islamique, l'art de la controverse (*ādāb al-baḥth wa-l-munāẓara*) règle de la même façon la discussion savante (voir « Débattre : l'art de la controverse » dans la logique « Argumentation formelle » et « Les cinq arts » pour le *jadal*).",
         },
       ],
     },
@@ -579,7 +569,7 @@ export const justificationFondation: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Pourquoi la déduction ne fonde-t-elle pas absolument ? Les deux limites principales (elle ne voit que l'explicite, elle ne ferme pas la régression), la preuve indirecte, les contraires et les contradictoires sont exposés dans « Justifier une thèse… » (deuxième section). On n'y revient pas. On étudie ici ce que cette section laisse ouvert : ce qu'est au juste une règle d'inférence, la thèse rivale selon laquelle les principes de la déduction seraient incontestables, la justification de la déduction par elle-même, les corollaires et Gödel.",
+          t: "Pourquoi la déduction ne fonde-t-elle pas absolument ? Les deux limites principales (elle ne voit que l'explicite, elle ne ferme pas la régression), la preuve indirecte, les contraires et les contradictoires sont exposés dans « Justifier une thèse : de la preuve à la démonstration dialectique » (deuxième section). On n'y revient pas. On étudie ici ce que cette section laisse ouvert : ce qu'est au juste une règle d'inférence, la thèse rivale selon laquelle les principes de la déduction seraient incontestables, la justification de la déduction par elle-même, les corollaires et Gödel.",
         },
         { b: "h", t: "Règles d'inférence et principes" },
         {
@@ -598,12 +588,12 @@ export const justificationFondation: Chapitre = {
         {
           b: "histoire",
           titre: "la thèse rivale : les lois de la pensée",
-          t: "Pour une longue tradition, les principes de la déduction sont **fondamentaux et incontestables**, conditions nécessaires de toute pensée rationnelle. Leibniz en fait des principes de la raison (*Monadologie*, 1714, § 31-32) et l'exposé de la déduction dans le syllogisme (*Nouveaux essais*, IV, 17) ; Arnauld et Nicole, *La logique ou l'art de penser* (1662), font de la logique un art de penser ; Kant définit la logique comme la science des lois nécessaires de la pensée (*Logique*, 1800). C'est le **logicisme de la pensée**, auquel Panis oppose l'indémontrabilité.",
+          t: "Pour une longue tradition, les principes de la déduction sont **fondamentaux et incontestables**, conditions nécessaires de toute pensée rationnelle. Leibniz en fait des principes de la raison (*Monadologie*, 1714, § 31-32) et l'exposé de la déduction dans le syllogisme (*Nouveaux essais*, IV, 17) ; Arnauld et Nicole, *La logique ou l'art de penser* (1662), font de la logique un art de penser ; Kant définit la logique comme la science des lois nécessaires de la pensée (*Logique*, 1800). C'est la thèse des **lois de la pensée**, à laquelle Panis oppose l'indémontrabilité.",
         },
         { b: "h", t: "Les principes sont indémontrables par déduction" },
         {
           b: "p",
-          t: "Les principes de la déduction (identité, non-contradiction, tiers exclu) sont présupposés par toute déduction : en démontrer un par déduction, c'est le supposer d'avance. Aristote le dit pour les principes de toute science : on ne peut raisonner sur eux à partir de principes propres à la science, puisqu'ils en sont les éléments premiers (*Topiques*, I, 2, 101a35-b4 ; *Seconds Analytiques*, I, 3 et 9). Panis ajoute que du point de vue déductif ils sont donc des **indémontrables** et que la régression s'y arrête dogmatiquement. La précision déjà faite dans « Justifier une thèse… » vaut ici : un cercle logique n'autorise pas à démontrer n'importe quoi ($p ⊢ p$ reste valide) ; c'est le cercle *épistémique* (démontrer *p* par *p*) qui est sans valeur.",
+          t: "Les principes de la déduction (identité, non-contradiction, tiers exclu) sont présupposés par toute déduction : en démontrer un par déduction, c'est le supposer d'avance. Aristote le dit pour les principes de toute science : on ne peut raisonner sur eux à partir de principes propres à la science, puisqu'ils en sont les éléments premiers (*Topiques*, I, 2, 101a36-b4 ; *Seconds Analytiques*, I, 3 et 9). Panis ajoute que du point de vue déductif ils sont donc des **indémontrables** et que la régression s'y arrête dogmatiquement. La précision déjà faite dans « Justifier une thèse : de la preuve à la démonstration dialectique » vaut ici : un cercle logique n'autorise pas à démontrer n'importe quoi ($p ⊢ p$ reste valide) ; c'est le cercle *épistémique* (démontrer *p* par *p*) qui est sans valeur.",
         },
         { b: "h", t: "Justifier la déduction par la déduction" },
         {
@@ -617,7 +607,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "rem",
           titre: "persuader ou expliquer : Dummett",
-          t: "Michael Dummett (« The Justification of Deduction », 1973) et Susan Haack (« The Justification of Deduction », 1976) ont exploré la question. Dummett distingue une justification **suasive**, qui vise à convaincre un sceptique, et une justification **explicative**, qui montre pourquoi une règle est valide à qui l'admet déjà. Une justification circulaire de la déduction ne peut pas convaincre le sceptique ; elle peut néanmoins expliquer. C'est un cas de la distinction entre le cercle vicieux (pétition de principe) et le cercle de la **procédure fondamentale** : voir « Justifier une thèse… ».",
+          t: "Michael Dummett (« The Justification of Deduction », 1973) et Susan Haack (« The Justification of Deduction », 1976) ont exploré la question. Dummett distingue une justification **suasive**, qui vise à convaincre un sceptique, et une justification **explicative**, qui montre pourquoi une règle est valide à qui l'admet déjà. Une justification circulaire de la déduction ne peut pas convaincre le sceptique ; elle peut néanmoins expliquer. C'est un cas de la distinction entre le cercle vicieux (pétition de principe) et le cercle de la **procédure fondamentale** : voir « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         {
           b: "p",
@@ -721,7 +711,7 @@ export const justificationFondation: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les types d'autocontradiction, le critère de présupposition, la définition de la preuve réflexive, sa différence avec la pétition de principe, l'argument de Hösle sous sa forme logique et ses usages disciplinaires (Bitbol, Jonas, Apel) sont exposés dans la troisième section de « Justifier une thèse… ». On n'y revient pas. Cette section reprend ce qui y manque : le **débat** sur ce que la preuve réflexive peut établir, entre ses défenseurs allemands (Kuhlmann, Hösle, Wandschneider) et la critique de Panis, puis la structure de l'argument d'Aristote pour le principe de non-contradiction.",
+          t: "Les types d'autocontradiction, le critère de présupposition, la définition de la preuve réflexive, sa différence avec la pétition de principe, l'argument de Hösle sous sa forme logique et ses usages disciplinaires (Bitbol, Jonas, Apel) sont exposés dans la troisième section de « Justifier une thèse : de la preuve à la démonstration dialectique ». On n'y revient pas. Cette section reprend ce qui y manque : le **débat** sur ce que la preuve réflexive peut établir, entre ses défenseurs allemands (Kuhlmann, Hösle, Wandschneider) et la critique de Panis, puis la structure de l'argument d'Aristote pour le principe de non-contradiction.",
         },
         { b: "h", t: "Comment justifier les thèses qui servent à critiquer les fondations ?" },
         {
@@ -732,7 +722,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "histoire",
           titre: "du trilemme à la Letztbegründung",
-          t: "Le trilemme de Hans Albert (1968) visait toute fondation absolue, et en particulier celle qui voudrait faire reposer la rationalité sur un principe ultime. Karl-Otto Apel y répond (à partir de 1973) par un argument de **pragmatique transcendantale** : certaines présuppositions de l'argumentation ne peuvent être niées sans contradiction performative, donc elles sont ultimement fondées (*Letztbegründung*). Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985, d'après un article de 1981) précise l'argument ; Vittorio Hösle (*Die Krise der Gegenwart und die Verantwortung der Philosophie*, 1990) et Dieter Wandschneider (« Letztbegründung und Logik », 1994) en tirent une fondation des principes d'identité, de non-contradiction et du tiers exclu, donc de l'ensemble de la logique déductive. Hilary Putnam a défendu qu'il existe au moins une vérité a priori (« There Is at Least One A Priori Truth », 1978, repris dans *Realism and Reason*, 1983) : d'après la lecture de Panis, une thèse qui dirait que toute vérité est relative à une culture se contredit elle-même.",
+          t: "Le trilemme de Hans Albert (1968) visait toute fondation absolue, et en particulier celle qui voudrait faire reposer la rationalité sur un principe ultime. Karl-Otto Apel y répond (à partir de 1973) par un argument de **pragmatique transcendantale** : certaines présuppositions de l'argumentation ne peuvent être niées sans contradiction performative, donc elles sont ultimement fondées (*Letztbegründung*). Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985, d'après un article de 1981) précise l'argument ; Vittorio Hösle (*Die Krise der Gegenwart und die Verantwortung der Philosophie*, 1990) et Dieter Wandschneider en tirent une fondation des principes d'identité, de non-contradiction et du tiers exclu, donc de l'ensemble de la logique déductive. Hilary Putnam a défendu qu'il existe au moins une vérité a priori (« There Is at Least One A Priori Truth », 1978, repris dans *Realism and Reason*, 1983) : d'après la lecture de Panis, une thèse qui dirait que toute vérité est relative à une culture se contredit elle-même.",
         },
         { b: "h", t: "L'autofondation du principe de non-contradiction" },
         {
@@ -771,7 +761,7 @@ export const justificationFondation: Chapitre = {
           b: "argument",
           premisses: ["p → ¬p", "¬p → q"],
           conclusion: "q",
-          legende: "L'argument de Kuhlmann, en forme : $p$ « tout peut être critiqué », $q$ « il existe des propositions irréfutables ». Si $p$ entraîne sa propre négation, $p$ est fausse. La seconde prémisse fait passer de « tout ne peut pas être critiqué » à « il existe des propositions irréfutables ». La forme est valide : c'est la seconde prémisse que Panis conteste (voir plus bas).",
+          legende: "L'argument de Kuhlmann, en forme : $p$ « tout peut être critiqué », $q$ « il existe des propositions irréfutables ». Si $p$ entraîne sa propre négation, $p$ est fausse. La seconde prémisse fait passer de « tout ne peut pas être critiqué » à « il existe des propositions irréfutables ». La forme est valide : Panis conteste les prémisses, la première (critiquer n'est pas rejeter) comme la seconde (irréfutable n'est pas absolument irréfutable) : voir plus bas.",
         },
         { b: "h", t: "Les objections de Panis" },
         {
@@ -785,7 +775,7 @@ export const justificationFondation: Chapitre = {
         { b: "h", t: "Le dilemme de Panis contre Hösle" },
         {
           b: "p",
-          t: "L'argument de Hösle et sa disjonction « ou bien il existe des propositions universelles, ou bien toute proposition est hypothétique » sont déjà exposés dans « Justifier une thèse… » (voir « La fausse alternative »). Panis le prend dans un **dilemme** sur le mot « hypothétique ». S'il est entendu étroitement (hypothétique = équivalente à toute autre), la première prémisse est fausse : on peut refuser de dire que tout est équivalent sans admettre des propositions universelles. S'il est entendu largement (toute proposition non universelle), la seconde prémisse est fausse : la thèse « seules existent des propositions meilleures que d'autres » ne se contredit pas.",
+          t: "L'argument de Hösle et sa disjonction « ou bien il existe des propositions universelles, ou bien toute proposition est hypothétique » sont déjà exposés dans « Justifier une thèse : de la preuve à la démonstration dialectique » (voir « La fausse alternative »). Panis le prend dans un **dilemme** sur le mot « hypothétique ». S'il est entendu étroitement (hypothétique = équivalente à toute autre), la première prémisse est fausse : on peut refuser de dire que tout est équivalent sans admettre des propositions universelles. S'il est entendu largement (toute proposition non universelle), la seconde prémisse est fausse : la thèse « seules existent des propositions meilleures que d'autres » ne se contredit pas.",
         },
         {
           b: "argument",
@@ -816,7 +806,7 @@ export const justificationFondation: Chapitre = {
         {
           b: "rem",
           titre: "autres usages de l'autocontradiction pragmatique",
-          t: "Michel Bitbol (la structure de la mécanique quantique recouvre des anticipations inévitables dès qu'on pratique l'expérimentation), Hans Jonas (*Puissance ou impuissance de la subjectivité ?*, 1981 : une théorie physique strictement déterministe détruirait les conditions de sa propre vérité, puisqu'elle ferait de la pensée du physicien un effet de causes) et Karl-Otto Apel (l'éthique de la discussion repose sur ce que toute argumentation présuppose) sont présentés dans « Justifier une thèse… », section « Où l'emploie-t-on ? ». On n'y revient pas.",
+          t: "Michel Bitbol (la structure de la mécanique quantique recouvre des anticipations inévitables dès qu'on pratique l'expérimentation), Hans Jonas (*Puissance ou impuissance de la subjectivité ?*, 1981 : une théorie physique strictement déterministe détruirait les conditions de sa propre vérité, puisqu'elle ferait de la pensée du physicien un effet de causes) et Karl-Otto Apel (l'éthique de la discussion repose sur ce que toute argumentation présuppose) sont présentés dans « Justifier une thèse : de la preuve à la démonstration dialectique », section « Où l'emploie-t-on ? ». On n'y revient pas.",
         },
       ],
     },
@@ -831,7 +821,7 @@ export const justificationFondation: Chapitre = {
         { b: "h", t: "L'observation comme fondation et ses difficultés" },
         {
           b: "p",
-          t: "L'induction et la réfutation mettent des énoncés en rapport, mais chaque justification doit être justifiée : c'est la régression. La solution fondationnaliste consiste à dire qu'il existe des énoncés **fondamentaux** qui n'exigent pas de justification. L'induction et la réfutation de Popper sont ainsi, l'une et l'autre, des fondationnalismes, puisqu'elles reposent sur des énoncés d'observation. L'objection porte sur ces énoncés : l'observation est un **acte cognitif chargé de croyances** (la « charge théorique » de l'observation, Norwood Hanson, *Patterns of Discovery*, 1958). Le passage de Vénus devant le Soleil ne s'observe qu'en croyant à l'optique des télescopes, à leur mécanique et à la mécanique céleste. L'observation n'est donc pas « simple ». Pour l'induction, voir « Induction, abduction, confirmation et probabilité » ; pour la réfutation, « Réfutabilité, démarcation et critique de la falsification ».",
+          t: "L'induction et la réfutation mettent des énoncés en rapport, mais chaque justification doit être justifiée : c'est la régression. La solution fondationnaliste consiste à dire qu'il existe des énoncés **fondamentaux** qui n'exigent pas de justification. L'induction comme la réfutation popperienne reposent ainsi, l'une et l'autre, sur des énoncés d'observation tenus pour acquis. L'objection porte sur ces énoncés : l'observation est un **acte cognitif chargé de croyances** (la « charge théorique » de l'observation, Norwood Hanson, *Patterns of Discovery*, 1958). Le passage de Vénus devant le Soleil ne s'observe qu'en croyant à l'optique des télescopes, à leur mécanique et à la mécanique céleste. L'observation n'est donc pas « simple ». Pour l'induction, voir « Induction, abduction, confirmation et probabilité » ; pour la réfutation, « Réfutabilité, démarcation et critique de la falsification ».",
         },
         {
           b: "histoire",
@@ -972,7 +962,7 @@ export const justificationFondation: Chapitre = {
       type: "nombre",
       question: "En quelle année Gödel publie-t-il ses théorèmes d'incomplétude ?",
       reponse: 1931,
-      pourquoi: "Gödel les publie en 1931, dans « Sur les propositions formellement indécidables des Principia Mathematica et des systèmes apparentés ». Rosser a ramené en 1936 l'hypothèse de la première moitié à la simple cohérence.",
+      pourquoi: "Gödel les publie en 1931, dans « Sur les propositions formellement indécidables des Principia Mathematica et des systèmes apparentés ». Rosser a ramené en 1936 à la simple cohérence l'hypothèse nécessaire à la seconde moitié (la non-réfutabilité de G).",
     },
     {
       id: "e8",
@@ -994,7 +984,7 @@ export const justificationFondation: Chapitre = {
       type: "qcm",
       question: "Qui a dénoncé le « mythe du donné » en 1956 ?",
       options: [
-        o("Wilfrid Sellars", "Dans « Empiricism and the Philosophy of Mind » : il n'y a pas de connaissance non inférentielle qui fonderait toutes les autres.", true),
+        o("Wilfrid Sellars", "Dans « Empiricism and the Philosophy of Mind » : aucune connaissance ne peut à la fois fonder les autres et ne rien présupposer d'autre.", true),
         o("Bertrand Russell", "Il défendait au contraire la connaissance par accointance, une forme de donné."),
         o("Roderick Chisholm", "Il a défendu des croyances directement évidentes, donc une forme de fondation."),
         o("Alvin Plantinga", "Il critique le critère du fondationnalisme classique en 1983, non le donné en 1956."),
@@ -1028,7 +1018,7 @@ export const justificationFondation: Chapitre = {
       niveau: 2,
       notions: ["internalisme"],
       type: "vraifaux",
-      affirmation: "L'externalisme est la seule des grandes réponses à la régression qui nie qu'une croyance justifiée repose sur une raison que le sujet puisse citer.",
+      affirmation: "L'externalisme est la seule des grandes réponses à la régression qui nie qu'une croyance justifiée doive reposer sur une raison que le sujet puisse citer.",
       juste: true,
       pourquoi: "Fondationnalisme, cohérentisme et infinitisme veulent tous des raisons accessibles, même s'ils les disposent différemment ; l'externalisme se contente d'un processus fiable, et la régression ne démarre pas.",
     },
@@ -1039,7 +1029,7 @@ export const justificationFondation: Chapitre = {
       type: "vraifaux",
       affirmation: "Le raisonnement circulaire « p, donc p » est invalide.",
       juste: false,
-      pourquoi: "Il est valide : de p on ne peut jamais tirer que p est fausse. Ce qu'il perd, c'est toute valeur de justification, puisque la conclusion ne peut pas être sa propre raison. L'interdit est épistémique, non logique.",
+      pourquoi: "Il est valide : toute valuation qui rend p vraie rend la conclusion p vraie. Ce qu'il perd, c'est toute valeur de justification, puisque la conclusion ne peut pas être sa propre raison. L'interdit est épistémique, non logique.",
     },
     {
       id: "e14",
@@ -1088,7 +1078,7 @@ export const justificationFondation: Chapitre = {
       type: "validite",
       premisses: ["p → q", "q → r"],
       conclusion: "p → r",
-      explication: "Soit p « l'expérience justifie une croyance », q « elle a un contenu propositionnel », r « elle a besoin d'être justifiée ». Le syllogisme hypothétique est valide : si l'expérience justifie, elle a besoin d'être justifiée à son tour. Les prémisses restent à discuter (McDowell).",
+      explication: "Soit p « l'expérience justifie une croyance », q « elle a un contenu propositionnel », r « elle a besoin d'être justifiée ». Le syllogisme hypothétique est valide : si l'expérience justifie, elle a besoin d'être justifiée à son tour. Les prémisses restent à discuter.",
     },
     {
       id: "e19",
@@ -1107,8 +1097,8 @@ export const justificationFondation: Chapitre = {
       question: "Quelle objection Plantinga (1983) adresse-t-il au critère du fondationnalisme classique ?",
       options: [
         o("Le critère (n'est de base que l'évident, l'incorrigible ou ce qui est évident aux sens) n'est lui-même ni évident, ni incorrigible, ni évident aux sens", "C'est l'objection : le critère se réfute lui-même.", true),
-        o("Aucune croyance n'est évidente", "Plantinga admet au contraire qu'il en existe ; il conteste que le critère soit le seul."),
-        o("Les croyances de base sont toujours fausses", "Il ne dit rien de tel : il juge le critère trop étroit."),
+        o("Aucune croyance n'est évidente", "Plantinga admet qu'il existe des croyances de base : son objection vise le critère qui les sélectionne, non leur existence."),
+        o("Les croyances de base sont toujours fausses", "Il ne les juge pas fausses : son objection vise le critère qui les sélectionne."),
         o("La cohérence suffit à la justification", "C'est le cohérentisme, que Plantinga ne défend pas ici."),
       ],
     },
@@ -1204,7 +1194,7 @@ export const justificationFondation: Chapitre = {
       type: "validite",
       premisses: ["p → ¬p", "¬p → q"],
       conclusion: "q",
-      explication: "Soit p « tout peut être critiqué », q « il existe des propositions irréfutables ». De p → ¬p on tire ¬p ; avec ¬p → q, on obtient q. La forme est valide ; Panis conteste la seconde prémisse, qui passe d'un « tout ne peut pas être critiqué » à une irréfutabilité absolue.",
+      explication: "Soit p « tout peut être critiqué », q « il existe des propositions irréfutables ». De p → ¬p on tire ¬p ; avec ¬p → q, on obtient q. La forme est valide ; Panis conteste les prémisses : la première, parce que critiquer n'est pas rejeter en bloc, et la seconde, qui passe d'un « tout ne peut pas être critiqué » à une irréfutabilité absolue.",
     },
     {
       id: "e30",
@@ -1282,7 +1272,7 @@ export const justificationFondation: Chapitre = {
         o("Une justification suasive, qui vise à convaincre un sceptique, et une justification explicative, qui montre pourquoi une règle est valide à qui l'admet déjà", "Une justification circulaire ne peut pas convaincre un sceptique, mais elle peut expliquer.", true),
         o("Une justification inductive et une justification déductive", "Ce n'est pas la distinction de Dummett."),
         o("Une règle valide et une règle invalide", "C'est une distinction de logique, non de justification."),
-        o("Une preuve directe et une preuve indirecte", "C'est la distinction de Kant, étudiée dans « Justifier une thèse… »."),
+        o("Une preuve directe et une preuve indirecte", "Ce n'est pas la distinction de Dummett : elle oppose deux manières de prouver un énoncé, non deux buts de la justification."),
       ],
     },
     {

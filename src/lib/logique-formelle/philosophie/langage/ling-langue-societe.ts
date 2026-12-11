@@ -118,7 +118,7 @@ export const lingLangueSociete: Chapitre = {
         {
           b: "def",
           titre: "tabou linguistique",
-          t: "Un mot est **tabou** quand une société le frappe d'interdit : il ne doit pas être prononcé, ou seulement dans des circonstances fixées (rites solennels). Dauzat cite le latin *infandum* (« ce qui ne doit pas être dit ») et un nom secret de Rome que la religion défendait de prononcer ou d'écrire ; on a conjecturé *Quirites*, mais l'identité de ce nom reste incertaine. À l'inverse, certains mots ou formules ont un **pouvoir de conjuration ou d'exorcisme** : on croit qu'en les disant, on agit sur les choses.",
+          t: "Le **tabou** (défini avec l'euphémisme dans « Le mot, l'idée et le changement de sens (linguistique) », section « Causes et rythme du changement de sens ») est ici regardé comme un fait social : une société frappe un mot d'interdit, que l'on ne prononce qu'en des circonstances fixées (rites solennels). Dauzat cite le latin *infandum* (« ce qui ne doit pas être dit ») et un nom secret de Rome que la religion défendait de prononcer ou d'écrire ; on a conjecturé *Quirites*, mais l'identité de ce nom reste incertaine. À l'inverse, certains mots ou formules ont un **pouvoir de conjuration ou d'exorcisme** : on croit qu'en les disant, on agit sur les choses.",
         },
         {
           b: "ex",
@@ -130,7 +130,7 @@ export const lingLangueSociete: Chapitre = {
           titre: "Le tabou et les noms divins",
           t: [
             "Dans la perspective de la théologie, on rapproche volontiers les mots-tabous des **noms divins**. Les religions n'ont pas toutes la même attitude : certaines évitent de prononcer le nom de Dieu (la tradition juive lit *Adonaï* à la place du nom écrit, par respect), alors que l'islam en fait au contraire un objet d'invocation. Le Coran dit :",
-            "« وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا وَذَرُوا۟ ٱلَّذِينَ يُلْحِدُونَ فِىٓ أَسْمَٰٓئِهِۦ سَيُجْزَوْنَ مَا كَانُوا۟ يَعْمَلُونَ » (Coran 7:180). Traduction : « C'est à Allah qu'appartiennent les plus beaux noms : invoquez-Le par eux, et laissez ceux qui dévient au sujet de Ses noms ; ils seront rétribués pour ce qu'ils faisaient. »",
+            "Le Coran (7:180) appelle à invoquer Dieu par ses « plus beaux noms » (*al-asmāʾ al-ḥusnā*) et à laisser ceux qui dévient au sujet de ces noms ; le verset est cité en arabe dans « Sens, référence, vérité et signification ».",
             "Ce n'est donc pas un tabou, puisque le nom doit être prononcé (*duʿāʾ*, *dhikr*). L'interdit porte sur la **déviation** (*ilḥād*) : détourner les noms, les appliquer à autre chose que Dieu. Les exégètes y voient notamment l'emploi de noms dérivés de ceux de Dieu pour des idoles. Cette distinction entre usage réglé et usage détourné rejoint l'étude des formules rituelles comme actes de langage : voir « Actes de langage, implicature et communication » pour les performatifs, et « Sens, référence, vérité et signification » pour les noms divins. Une tradition prudente distingue aussi la récitation qui invoque Dieu seul de toute formule qui associerait à Lui une autre puissance (*shirk*).",
           ],
         },
@@ -261,7 +261,7 @@ export const lingLangueSociete: Chapitre = {
           titre: "Toute ressemblance n'est pas une parenté",
           t: [
             "Le hasard et l'emprunt produisent des ressemblances. Le grec moderne *mati* et le malais *mata* signifient « œil » sans aucune parenté ; l'anglais *much* et l'espagnol *mucho* se ressemblent et ont des origines différentes ; le mot *dog* existe en mbabaram, langue d'Australie, avec le sens de « chien », par pur hasard. Les **onomatopées** et les mots enfantins (*papa*, *maman*) se ressemblent dans le monde entier parce qu'ils imitent ou parce que le babil des enfants se ressemble.",
-            "La comparaison exige donc des **correspondances régulières** (le même son d'une langue répondant toujours au même son de l'autre) portant sur un vocabulaire de base et sur des formes grammaticales, que l'emprunt touche peu. C'est ce que montrent, à partir de Grimm, les lois de correspondance (voir « Sons, lois phonétiques et écriture (linguistique) », section « Lautverschiebung »). Enfin, la parenté de langues n'est pas la parenté de peuples : voir la carte « Race et langue » de « Linguistique : naissance et courants (Dauzat) ».",
+            "La comparaison exige donc des **correspondances régulières** (le même son d'une langue répondant toujours au même son de l'autre) portant sur un vocabulaire de base et sur des formes grammaticales, que l'emprunt touche peu. C'est ce que montrent, à partir de Grimm, les lois de correspondance (voir « Sons, lois phonétiques et écriture (linguistique) », section « Lautverschiebung : la loi de Grimm »). Enfin, la parenté de langues n'est pas la parenté de peuples : voir la carte « Race et langue » de « Linguistique : naissance et courants (Dauzat) ».",
           ],
         },
         {
@@ -328,7 +328,7 @@ export const lingLangueSociete: Chapitre = {
         {
           b: "piege",
           titre: "Une explication héréditaire à écarter",
-          t: "Cette explication est fausse, et nous ne la retenons pas. Un enfant né de parents français et adopté tout petit en Allemagne parle allemand sans accent, et inversement ; les organes de la parole sont les mêmes chez tous les humains, et c'est l'**apprentissage** dans l'enfance qui fixe le système de sons. La capacité d'acquérir un accent natif décroît avec l'âge de début de l'apprentissage, mais c'est une affaire d'âge, non d'ascendance. Nikolaï Troubetzkoy a montré comment le système de sons de la langue maternelle fonctionne comme un **crible phonologique** : on entend les sons d'une langue étrangère à travers lui, ce qui explique pourquoi un Français entend mal la différence entre deux sons anglais d'une seule lettre *th*. La différence est acquise, non innée. Voir aussi la carte « Race et langue » de « Linguistique : naissance et courants (Dauzat) ».",
+          t: "Cette explication est fausse, et nous ne la retenons pas. Un enfant né de parents français et adopté tout petit en Allemagne parle allemand sans accent, et inversement ; les organes de la parole sont les mêmes chez tous les humains, et c'est l'**apprentissage** dans l'enfance qui fixe le système de sons. La capacité d'acquérir un accent natif décroît avec l'âge de début de l'apprentissage, mais c'est une affaire d'âge, non d'ascendance. Le système de sons de la langue maternelle fonctionne comme un crible : on entend les sons d'une langue étrangère à travers lui (voir « Sons, lois phonétiques et écriture (linguistique) », section « Observer et noter les sons »), ce qui explique pourquoi un Français entend mal la différence entre deux sons anglais d'une seule lettre *th*. La différence est acquise, non innée. Voir aussi la carte « Race et langue » de « Linguistique : naissance et courants (Dauzat) ».",
         },
         { b: "h", t: "Une même langue, plusieurs prononciations : le latin de Cicéron" },
         {
@@ -616,7 +616,7 @@ export const lingLangueSociete: Chapitre = {
           items: [
             { titre: "Centralisation politique : France, Angleterre, Espagne", t: "Une langue commune se développe autour de la **capitale** : Paris, Londres, Tolède puis Madrid (la cour s'y fixe en 1561). Le parler de la cour et de la capitale devient le modèle, et se diffuse par l'administration et l'école." },
             { titre: "Prestige littéraire : l'Italie", t: "L'italien fut une langue **littéraire** avant d'être nationale : le toscan, langue de la littérature florentine (Dante, Pétrarque, Boccace), sert de modèle aux écrivains de toute la péninsule (querelle de la langue, Bembo, 1525). Lors de l'unité politique (1861), une petite minorité seulement parlait couramment cette langue." },
-            { titre: "Colonisation et bourgeoisie urbaine : l'Allemagne", t: "Selon Dauzat, qui s'appuie sur Gutjahr (1910), l'allemand commun s'est formé dans les villes de colonisation de l'Allemagne de l'Est, où se mêlaient des colons de dialectes différents. L'histoire de l'allemand standard (chancelleries, Bible de Luther, imprimerie) reste discutée ; on retient le principe : une langue commune naît d'un brassage, non d'un dialecte pur." },
+            { titre: "Colonisation et bourgeoisie urbaine : l'Allemagne", t: "Selon Dauzat, qui s'appuie sur Gutjahr, l'allemand commun s'est formé dans les villes de colonisation de l'Allemagne de l'Est, où se mêlaient des colons de dialectes différents. L'histoire de l'allemand standard (chancelleries, Bible de Luther, imprimerie) reste discutée ; on retient le principe : une langue commune naît d'un brassage, non d'un dialecte pur." },
           ],
         },
         { b: "h", t: "Une langue, une nation ?" },
@@ -682,7 +682,7 @@ export const lingLangueSociete: Chapitre = {
         { b: "h", t: "Les langues artificielles évoluent aussi" },
         {
           b: "p",
-          t: "Dauzat remarque que ces langues **divergent déjà**. La différence de prononciation est irréductible (le *Cicéron* des Français n'est pas celui des Italiens) : une langue internationale parlée par des peuples différents se prononcera de façons différentes, et la comprendre en sera moins facile. De plus, sur le vocabulaire et la grammaire, des germes de différenciation ont déjà produit un certain malaise.",
+          t: "Dauzat remarque que ces langues **divergent déjà**. La différence de prononciation est irréductible (le *Cicéron* des Français n'est pas celui des Italiens : voir plus haut la section « Forces d'unification et de divergence ») : une langue internationale parlée par des peuples différents se prononcera de façons différentes, et la comprendre en sera moins facile. De plus, sur le vocabulaire et la grammaire, des germes de différenciation ont déjà produit un certain malaise.",
         },
         {
           b: "histoire",

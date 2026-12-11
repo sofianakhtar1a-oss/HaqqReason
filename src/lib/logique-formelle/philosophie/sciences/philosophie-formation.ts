@@ -125,6 +125,11 @@ export const philosophieFormation: Chapitre = {
           t: "Le **remède** que propose l'auteur suit de la même logique : réactiver la composante philosophique, dans ses trois formes (socratique, aristotélicienne, kantienne), pour orienter la recherche vers la révision continue des traditions académiques et vers une vérité plus complète. La section suivante examine la prémisse de la stagnation, la section sur la formation des physiciens celle de l'origine philosophique des découvertes.",
         },
         {
+          b: "def",
+          titre: "disposition épistémique",
+          t: "Habitude intellectuelle (douter, questionner, chercher les présupposés d'une théorie) qui conditionne la qualité des hypothèses qu'on forme. L'auteur soutient que les ruptures paradigmatiques ne sont pas purement empiriques ou techniques : elles sont indissociables de telles dispositions, ce qui leur donnerait un caractère d'**inévitabilité** (sans elles, pas de rupture). Il en tire une responsabilité : la composante philosophique serait ce qui permet de franchir les limites du paradigme dominant et d'assurer sa régénération, en fournissant à la réflexion scientifique des outils conceptuels, critiques et méthodologiques qui la précèdent et l'enrichissent. Le terme d'« inévitabilité » est fort : tout ce que l'argument établit, c'est que ces dispositions aident, non qu'elles soient requises dans chaque cas (voir la section sur la formation des physiciens).",
+        },
+        {
           b: "rem",
           titre: "Les faiblesses visibles",
           t: "(a) P1 est une généralisation historique contestable : beaucoup de découvertes majeures viennent d'observations inattendues. Röntgen découvre les rayons X en 1895 en étudiant des tubes à décharge ; Becquerel, la radioactivité en 1896 ; Penzias et Wilson, le rayonnement fossile en 1964-1965 en cherchant l'origine d'un bruit parasite d'antenne. (b) La « stagnation » est affirmée sans mesure : la physique des particules (boson de Higgs, 2012), l'astronomie (première onde gravitationnelle détectée en 2015) et la biologie (outil CRISPR-Cas9, 2012) ont produit des découvertes récentes. (c) Il reste vrai que des découvertes expérimentales ne suffisent pas à elles seules à changer de cadre de pensée : l'argument tient mieux comme thèse sur l'**interprétation** des résultats que comme thèse sur leur obtention.",
@@ -292,7 +297,7 @@ export const philosophieFormation: Chapitre = {
         { b: "h", t: "La note sur le déclin de la philosophie au Maghreb" },
         {
           b: "p",
-          t: "Dans une note, l'auteur attribue la disparition de la philosophie des programmes du Sud (Afrique du Nord) à trois facteurs : l'ajustement structurel du FMI, la guerre idéologique contre l'URSS en Afghanistan avec la pensée wahhabite, et un marxisme dogmatique (« salafisme marxiste », formule qu'il rattache à Mohammed Abed al-Jabri, 1935-2010, philosophe marocain et auteur d'une *Critique de la raison arabe*, entreprise à partir de 1984). Il faut la lire comme **opinion historique** : aucune source n'est citée, et la causalité tirée de ces trois facteurs est très générale. L'histoire de l'enseignement de la philosophie diffère d'un pays à l'autre et demande des enquêtes précises ; seule est sûre la présence d'al-Jabri comme critique de l'héritage intellectuel arabe.",
+          t: "Dans une note, l'auteur attribue la disparition de la philosophie des programmes du Sud (Afrique du Nord) à trois facteurs : l'ajustement structurel du FMI, la guerre idéologique contre l'URSS en Afghanistan avec la pensée wahhabite, et un marxisme dogmatique (« salafisme marxiste », formule qu'il rattache à Mohammed Abed al-Jabri, 1935-2010, philosophe marocain et auteur d'une *Critique de la raison arabe*, entreprise à partir de 1984). Il faut la lire comme **opinion historique** : aucune source n'est citée, et la causalité tirée de ces trois facteurs est très générale. L'histoire de l'enseignement de la philosophie diffère d'un pays à l'autre et demande des enquêtes précises ; seule est sûre la présence d'al-Jabri comme critique de l'héritage intellectuel arabe. Il ajoute que certains États envisagent de retirer la philosophie des programmes et lie ce recul à la montée de la technoscience ; le texte ne le chiffre pas, c'est un constat d'auteur à vérifier pays par pays.",
         },
         { b: "h", t: "La thèse décoloniale" },
         {
@@ -719,7 +724,7 @@ export const philosophieFormation: Chapitre = {
         {
           b: "piege",
           titre: "Les « pourquoi » sont-ils des tortues jusqu'en bas ?",
-          t: "L'auteur répond à Lawrence Krauss (*A Universe from Nothing*, 2012), qui jugeait vaine la chaîne des « pourquoi » : il n'est pas vrai, dit-il, que les « pourquoi » soient des tortues jusqu'en bas. L'auteur ne développe pas l'argument ; on peut le compléter. Une régression d'explications peut s'arrêter à un **fait brut** (sans explication), à une explication **autosuffisante** (qui n'a pas besoin d'autre raison), ou se prolonger sans fin sans que ce soit un vice (régression « vertueuse », où chaque pas éclaire le précédent). Le choix entre ces options est au cœur du **principe de raison suffisante** et de l'argument cosmologique (voir « Création du monde : ḥudūth et qidam », dans le domaine « Philosophie de la nature »).",
+          t: "À Lawrence Krauss, qui jugeait vaine la chaîne des « pourquoi » (son argument est exposé dans « Science et philosophie : querelle, autonomisation, apports »), l'auteur répond qu'ils ne sont pas des tortues jusqu'en bas. Il ne développe pas l'argument ; on peut le compléter. Une régression d'explications peut s'arrêter à un **fait brut** (sans explication), à une explication **autosuffisante** (qui n'a pas besoin d'autre raison), ou se prolonger sans fin sans que ce soit un vice (régression « vertueuse », où chaque pas éclaire le précédent). Le choix entre ces options est au cœur du **principe de raison suffisante** et de l'argument cosmologique (voir « Création du monde : ḥudūth et qidam », dans le domaine « Philosophie de la nature »).",
         },
         {
           b: "retenir",
@@ -993,7 +998,7 @@ export const philosophieFormation: Chapitre = {
         { b: "h", t: "Falsifier la thèse de l'inutilité : ce que prouvent des exemples" },
         {
           b: "p",
-          t: "L'auteur dit avoir « falsifié » la thèse de l'inutilité de la philosophie par des exemples. L'image est juste en logique, à une condition qu'il faut dire. La thèse « aucune philosophie n'a jamais aidé aucune science » est une **universelle négative** : un seul contre-exemple la réfute. Mais la thèse inverse, « toute révolution scientifique suppose une formation philosophique », est une **universelle affirmative** : des exemples, même nombreux, ne l'établissent pas. En langage de formules : la proposition « il existe un cas où la philosophie a aidé » (existentielle) réfute « il n'y en a aucun » (universelle négative), mais n'établit pas « elle aide dans tous les cas ». Le quantificateur universel et ses pièges sont étudiés dans la logique des prédicats (voir « Les quantificateurs »).",
+          t: "L'auteur dit avoir « falsifié » la thèse de l'inutilité de la philosophie par des exemples. Un seul cas suffit en effet contre « aucune philosophie n'a jamais aidé aucune science » (universelle négative ; l'analyse, avec ses limites pour le travail quotidien du physicien, est dans « Science et philosophie : querelle, autonomisation, apports »). Mais la thèse inverse, « toute révolution scientifique suppose une formation philosophique », est une **universelle affirmative** : des exemples, même nombreux, ne l'établissent pas. En langage de formules : la proposition « il existe un cas où la philosophie a aidé » (existentielle) réfute « il n'y en a aucun » (universelle négative), mais n'établit pas « elle aide dans tous les cas ». Le quantificateur universel et ses pièges sont étudiés dans la logique des prédicats (voir « Les quantificateurs »).",
         },
         {
           b: "p",
@@ -1008,6 +1013,11 @@ export const philosophieFormation: Chapitre = {
           b: "rem",
           titre: "Une épistémologie heuristique, non une ontologie",
           t: "L'auteur précise que l'épistémologie qu'il propose est une **heuristique de travail** plutôt qu'une ontologie robuste. Une ontologie est une thèse sur ce qui est ; une heuristique est un outil pratique pour chercher. Cette position est séduisante par son pragmatisme, frustrante pour qui attend une position métaphysique tranchée : l'auteur reconnaît que sa thèse n'engage pas de position métaphysique ferme.",
+        },
+        {
+          b: "rem",
+          titre: "Questions ouvertes de politique éducative",
+          t: "L'auteur termine sur deux questions qu'il laisse ouvertes : comment sauver la philosophie de son recul dans les programmes, et comment amener les responsables politiques à prendre conscience de sa nécessité ? Elles se prêtent à une réflexion personnelle : quels arguments convaincraient un décideur qui juge la philosophie sans utilité immédiate (voir les réponses à la thèse de l'inutilité dans « Science et philosophie : querelle, autonomisation, apports »), et quels résultats pourrait-on mesurer pour juger d'une réforme ?",
         },
         { b: "h", t: "Le continuum" },
         {

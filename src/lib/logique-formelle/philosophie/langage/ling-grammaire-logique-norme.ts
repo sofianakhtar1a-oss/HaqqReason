@@ -120,7 +120,7 @@ export const lingGrammaireLogiqueNorme: Chapitre = {
         {
           b: "piege",
           titre: "Une caricature de Port-Royal",
-          t: "Dauzat résume la grammaire de Port-Royal par ses conséquences normatives. Or ses auteurs annoncent explicitement qu'ils étudient les **différences** entre langues, et ils font de l'usage le juge de ce qui se dit. Leur analyse est parfois fine : « Dieu invisible a créé le monde visible » est décomposée en trois propositions sous-jacentes (Dieu est invisible ; Dieu a créé le monde ; le monde est visible). Cette idée d'une structure cachée sous la phrase sera reprise (section « Ce que la linguistique a corrigé depuis »). La critique de Dauzat vise surtout les héritiers scolaires de Port-Royal.",
+          t: "Dauzat résume la grammaire de Port-Royal par ses conséquences normatives. Or ses auteurs annoncent explicitement qu'ils étudient les **différences** entre langues, et ils font de l'usage le juge de ce qui se dit. Leur analyse est parfois fine : « Dieu invisible a créé le monde visible » est décomposée en trois propositions sous-jacentes (Dieu est invisible ; Dieu a créé le monde ; le monde est visible). Cette idée d'une structure cachée sous la phrase sera reprise (section « Ce que la linguistique a corrigé depuis 1912 »). La critique de Dauzat vise surtout les héritiers scolaires de Port-Royal.",
         },
         {
           b: "retenir",
@@ -492,7 +492,7 @@ export const lingGrammaireLogiqueNorme: Chapitre = {
         {
           b: "def",
           titre: "purisme et descriptivisme",
-          t: "Les **puristes** voient dans l'évolution une corruption, une déformation de la langue, et la combattent ; ils soutiennent aussi que les changements nuisent à la pensée. Les **linguistes** (descriptivistes) se bornent à constater et à analyser, et répondent que les changements sont inévitables et ont toujours existé. Selon Lecomte, la philosophie du langage s'intéresse moins à ce débat qu'au rapport entre langage et pensée.",
+          t: "Les **puristes** voient dans l'évolution une corruption, une déformation de la langue, et la combattent ; ils soutiennent aussi que les changements nuisent à la pensée. Les **linguistes** (descriptivistes) se bornent à constater et à analyser, et répondent que les changements sont inévitables et ont toujours existé.",
         },
         {
           b: "p",
@@ -546,7 +546,7 @@ export const lingGrammaireLogiqueNorme: Chapitre = {
         },
         {
           b: "p",
-          t: "La polémique est actuelle : la sortie d'*Entre les murs* (2008) a donné lieu à des articles, dont celui d'Alain Finkielkraut intitulé « Palme d'or pour une syntaxe défunte », qui s'insurgeait contre l'emploi de tournures jugées incorrectes. Le débat sur la pureté de la langue est repris par les politiques, souvent en lien avec l'éducation, l'identité et l'intégration. La question posée est celle-ci : le « bon usage » est-il une norme **sociale** (le parler d'un groupe qui a le pouvoir) ou une norme **logique** ? Dauzat répond que ce n'est pas une norme logique ; la sociolinguistique (Bourdieu, *Ce que parler veut dire*, 1982) soutient que c'est une norme sociale, qui a un prix sur le « marché » des échanges.",
+          t: "La polémique est actuelle : la sortie d'*Entre les murs* (2008) a donné lieu à des articles, dont celui d'Alain Finkielkraut, qui s'insurgeait contre l'emploi de tournures jugées incorrectes. Le débat sur la pureté de la langue est repris par les politiques, souvent en lien avec l'éducation, l'identité et l'intégration. La question posée est celle-ci : le « bon usage » est-il une norme **sociale** (le parler d'un groupe qui a le pouvoir) ou une norme **logique** ? Dauzat répond que ce n'est pas une norme logique ; la sociolinguistique (Bourdieu, *Ce que parler veut dire*, 1982) soutient que c'est une norme sociale, qui a un prix sur le « marché » des échanges.",
         },
         {
           b: "retenir",
@@ -599,12 +599,12 @@ export const lingGrammaireLogiqueNorme: Chapitre = {
         {
           b: "rem",
           titre: "Les langues construites pour la logique",
-          t: "Quelques projets ont visé exactement cet objet : Peano a proposé en 1903 un *latino sine flexione* ; James Cooke Brown a imaginé le *Loglan* (1955), langue à grammaire fondée sur la logique des prédicats, dont est issu le *Lojban*. Ces langues ont des locuteurs, mais en petit nombre ; on y verrait volontiers une confirmation prudente de Dauzat : une langue construite peut être logique, mais ce n'est pas elle qui sert la vie sociale.",
+          t: "Quelques projets ont visé exactement cet objet : James Cooke Brown a imaginé le *Loglan* (1955), langue à grammaire fondée sur la logique des prédicats, dont est issu le *Lojban*. Ces langues ont des locuteurs, mais en petit nombre ; on y verrait volontiers une confirmation prudente de Dauzat : une langue construite peut être logique, mais ce n'est pas elle qui sert la vie sociale.",
         },
         { b: "h", t: "Convergence ou divergence : où prendre le commun ?" },
         {
           b: "p",
-          t: "Couturat soutient que la langue universelle existe déjà en puissance dans les langues européennes. Dauzat répond que les langues se rapprochent par le **vocabulaire** (emprunts réciproques, néologismes gréco-latins) mais divergent par la **grammaire** (le latin et le gothique avaient des flexions parallèles ; le français moderne a perdu la plupart de ses flexions nominales, l'allemand conserve ses cas) et par la **prononciation**. Retirer le commun des langues européennes ne livre donc qu'un vocabulaire, pas une grammaire. À l'échelle du monde, il note deux mouvements : l'unification (les langues prééminentes écrasent les patois voisins et refoulent les idiomes indigènes avec l'expansion coloniale) et, à l'inverse, la segmentation, qui menace les langues trop étendues. La disparition des langues est traitée dans « Dialectes, familles de langues et étymologie (linguistique) ».",
+          t: "À la thèse de Couturat, selon laquelle la langue universelle existe déjà en puissance dans les langues européennes (voir « La langue, fait social et historique (linguistique) », section « Langues internationales »), Dauzat répond que les langues se rapprochent par le **vocabulaire** (emprunts réciproques, néologismes gréco-latins) mais divergent par la **grammaire** (le latin et le gothique avaient des flexions parallèles ; le français moderne a perdu la plupart de ses flexions nominales, l'allemand conserve ses cas) et par la **prononciation**. Retirer le commun des langues européennes ne livre donc qu'un vocabulaire, pas une grammaire. À l'échelle du monde, il note deux mouvements : l'unification (les langues prééminentes écrasent les patois voisins et refoulent les idiomes indigènes avec l'expansion coloniale) et, à l'inverse, la segmentation, qui menace les langues trop étendues. La disparition des langues est traitée dans « Dialectes, familles de langues et étymologie (linguistique) ».",
         },
         { b: "h", t: "Une langue sans métropole" },
         {
@@ -619,7 +619,7 @@ export const lingGrammaireLogiqueNorme: Chapitre = {
         },
         {
           b: "p",
-          t: "Dauzat cite à l'appui Muselli (*Le Spectateur*, 1909 : une langue internationale perd en triomphant son caractère professionnel). Les sources de lecture écrivent « Meselli » : c'est une erreur, il s'agit de Vincent Muselli. Les espérantistes ont fini par admettre l'évolution à regret, les idistes plus franchement, en espérant la réglementer (réformes de l'espéranto en 1894 et 1907, scission de l'ido). L'histoire donne des réponses partielles : l'espéranto n'a pas éclaté en dialectes mutuellement inintelligibles, sans doute parce que sa communauté, dispersée, s'est donné des textes de référence (le *Fundamento*, 1905) et une académie. La prémisse 2 est donc trop forte : une capitale n'est qu'un moyen parmi d'autres. L'anglais mondial montre inversement une langue dont l'usage dépasse tout centre.",
+          t: "Dauzat cite à l'appui Muselli (*Le Spectateur*, 1909 : une langue internationale perd en triomphant son caractère professionnel). Les espérantistes ont fini par admettre l'évolution à regret, les idistes plus franchement, en espérant la réglementer (réformes de l'espéranto en 1894 et 1907, scission de l'ido). L'histoire donne des réponses partielles : l'espéranto n'a pas éclaté en dialectes mutuellement inintelligibles, sans doute parce que sa communauté, dispersée, s'est donné des textes de référence (le *Fundamento*, 1905) et une académie. La prémisse 2 est donc trop forte : une capitale n'est qu'un moyen parmi d'autres. L'anglais mondial montre inversement une langue dont l'usage dépasse tout centre.",
         },
         {
           b: "retenir",

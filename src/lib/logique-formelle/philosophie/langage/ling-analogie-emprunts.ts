@@ -172,11 +172,11 @@ export const lingAnalogieEmprunts: Chapitre = {
         { b: "h", t: "Régularité de l'analogie et résistances" },
         {
           b: "p",
-          t: "Dauzat compare le « moment psychologique » de l'analogie au moment physiologique de la phonétique, mais il note une différence capitale. Une loi phonétique, dans la conception de son temps, touche **tous** les mots à la fois (voir « Sons, lois phonétiques et écriture (linguistique) »). L'analogie gagne par **contagion** progressive : un mot, puis un autre, avec des **résidus**. Les flexions échappent donc au principe de constance. La recherche ultérieure a montré que des changements de sons eux-mêmes peuvent se propager mot à mot (**diffusion lexicale**, proposée par William Wang en 1969), ce qui rapproche les deux cas.",
+          t: "Dauzat compare le « moment psychologique » de l'analogie au moment physiologique de la phonétique, mais il note une différence capitale. Une loi phonétique, dans la conception de son temps, touche **tous** les mots à la fois (voir « Sons, lois phonétiques et écriture (linguistique) »). L'analogie gagne par **contagion** progressive : un mot, puis un autre, avec des **résidus**. Les flexions échappent donc au principe de constance. La recherche ultérieure a montré que des changements de sons eux-mêmes peuvent se propager mot à mot (**diffusion lexicale** : voir « Linguistique : naissance et courants (Dauzat) », section « Objections et écoles »), ce qui rapproche les deux cas.",
         },
         {
           b: "p",
-          t: "L'influence littéraire et scolaire enraye certaines analogies. Des formes comme *neufe* (féminin de *neuf*) ou *boivons* (pour *buvons*) restent cantonnées au langage enfantin ou populaire, parce que le modèle de l'écrit et de l'école les corrige. La correction a son revers, l'**hypercorrection** : par crainte de la faute, le locuteur applique une règle là où elle n'a pas lieu (voir « Grammaire, logique et norme (linguistique) »).",
+          t: "L'influence littéraire et scolaire enraye certaines analogies. Des formes comme *neufe* (féminin de *neuf*) ou *boivons* (pour *buvons*) restent cantonnées au langage enfantin ou populaire, parce que le modèle de l'écrit et de l'école les corrige. La correction a son revers, l'**hypercorrection** : par crainte de la faute, le locuteur applique une règle là où elle n'a pas lieu (voir « Sons, lois phonétiques et écriture (linguistique) », section « Écriture et orthographe »).",
         },
         { b: "h", t: "Les sorts d'une innovation" },
         {
@@ -197,7 +197,7 @@ export const lingAnalogieEmprunts: Chapitre = {
           b: "rem",
           titre: "Ce que la linguistique a corrigé",
           t: [
-            "Le schéma de Dauzat est un point de départ. Weinreich, Labov et Herzog (1968) ont posé le problème dans toute sa précision : comment un changement **commence** (*actuation*), par où il **passe** (*transition*), comment il s'insère dans le système (*embedding*) et comment la communauté l'évalue (*evaluation*). Ils ajoutent les **contraintes** qui pèsent sur lui. Leur apport majeur est de montrer que la **variation** est la condition du changement : un changement est une variante qui se généralise.",
+            "Le schéma de Dauzat est un point de départ. Weinreich, Labov et Herzog (1968), dont le problème de l'*actuation* est présenté dans « Sons, lois phonétiques et écriture (linguistique) », ont posé la question dans toute sa précision : comment un changement **commence** (*actuation*), par où il **passe** (*transition*), comment il s'insère dans le système (*embedding*) et comment la communauté l'évalue (*evaluation*). Ils ajoutent les **contraintes** qui pèsent sur lui. Leur apport majeur est de montrer que la **variation** est la condition du changement : un changement est une variante qui se généralise.",
             "Le rôle exclusif de l'enfant est lui aussi discuté. Une partie du changement vient des adolescents et des adultes, et des travaux comme ceux de James et Lesley Milroy (1985) montrent que des innovations se propagent par les **réseaux** de relations (les liens faibles entre groupes sont de bons vecteurs). L'idée de Dauzat, selon laquelle les enfants refont la langue de génération en génération, reste vraie mais partielle.",
           ],
         },
@@ -298,7 +298,7 @@ export const lingAnalogieEmprunts: Chapitre = {
         {
           b: "def",
           titre: "métathèse",
-          t: "La **métathèse** est l'échange de place de deux sons dans un mot. Spontanée, c'est un accident de prononciation (le latin *formaticum* a donné *fromage*, avec le *r* déplacé ; l'anglais *brid* est devenu *bird*). Conscient, c'est un procédé de formation d'argot. Les accidents phonétiques sont étudiés dans « Sons, lois phonétiques et écriture (linguistique) ».",
+          t: "La **métathèse** est l'échange de place de deux sons dans un mot. Spontanée, c'est un accident de prononciation, défini avec ses exemples dans « Sons, lois phonétiques et écriture (linguistique) », section « Lois phonétiques ». Conscient, c'est un procédé de formation d'argot.",
         },
         {
           b: "p",
@@ -353,7 +353,7 @@ export const lingAnalogieEmprunts: Chapitre = {
         {
           b: "rem",
           titre: "Le naḥt arabe et l'ishtiqāq",
-          t: "Les grammairiens arabes ont décrit deux procédés remarquables. Le **naḥt** (« taille », « sculpture ») forme un verbe à partir des initiales d'une formule : *basmala* (de *bismi llāhi l-raḥmāni l-raḥīm*), *ḥamdala* (de *al-ḥamdu li-llāh*), *ḥawqala* (de *lā ḥawla wa-lā quwwata illā bi-llāh*). C'est un mélange de composition et d'abréviation. L'**ishtiqāq** (dérivation) décrit les mots tirés d'une racine de trois consonnes selon des schémas : Ibn Jinnī y distingue plusieurs degrés, jusqu'à des rapprochements par permutation des consonnes radicales.",
+          t: "Les grammairiens arabes ont décrit deux procédés remarquables. Le **naḥt** (« taille », « sculpture ») forme un verbe à partir des initiales d'une formule : *basmala* (de *bismi llāhi l-raḥmāni l-raḥīm*), *ḥamdala* (de *al-ḥamdu li-llāh*), *ḥawqala* (de *lā ḥawla wa-lā quwwata illā bi-llāh*). C'est un mélange de composition et d'abréviation. L'**ishtiqāq** (dérivation) décrit les mots tirés d'une racine de trois consonnes selon des schémas : Ibn Jinnī y distingue plusieurs degrés (voir « Dialectes, familles de langues et étymologie (linguistique) », section « Étymologie »).",
         },
         {
           b: "def",
@@ -391,7 +391,7 @@ export const lingAnalogieEmprunts: Chapitre = {
         { b: "h", t: "Abréviation" },
         {
           b: "p",
-          t: "L'**abréviation** est un procédé récent. Dauzat la fait naître de l'**ellipse** : on supprime un mot dont le sens se retrouve dans le contexte (*piano-forte* → *piano* ; *dépêche télégraphique* → *dépêche*). La linguistique appelle **troncation** la coupure d'un mot : par la fin (**apocope** : *ciné*, *prof*, *métro*, *auto*, *apéro*) ou par le début (**aphérèse** : *(auto)bus* → *bus*, *(inter)net* → *net*).",
+          t: "L'**abréviation** est un procédé récent. Dauzat la fait naître de l'**ellipse** : on supprime un mot dont le sens se retrouve dans le contexte (*piano-forte* → *piano* ; voir aussi l'ellipse dans « Le mot, l'idée et le changement de sens (linguistique) », section « Usure, métaphore, métonymie »). La linguistique appelle **troncation** la coupure d'un mot : par la fin (**apocope** : *ciné*, *prof*, *métro*, *auto*, *apéro*) ou par le début (**aphérèse** : *(auto)bus* → *bus*, *(inter)net* → *net*).",
         },
         {
           b: "p",
@@ -763,7 +763,7 @@ export const lingAnalogieEmprunts: Chapitre = {
         },
         {
           b: "p",
-          t: "Dauzat range dans la même famille les déformations de forme par fausse perception (Bréal) : *l'agriotte* devient *la griotte*, *l'endemain* devient *le lendemain* (aphérèse analogique : on coupe à tort après l'article). Le mouvement inverse existe : en anglais, *a napron* est devenu *an apron*, *a noumpere* *an umpire*. On parle de **déglutination** (le début du mot est pris pour un article) et d'**agglutination** (l'article est collé au mot : *lierre* de *l'ierre*, *loriot* de *l'oriol*). La source donne aussi *coule-pointe* devenu *courtepointe*, *taie d'oreiller* devenu *tête d'oreiller*. L'exemple *carbonate* → *carbonade* n'est pas repris : il est douteux.",
+          t: "Dauzat range dans la même famille les déformations de forme par fausse perception (Bréal) : *l'agriotte* devient *la griotte* (on coupe à tort après l'article ; pour *lendemain* et *lierre*, voir « Le mot, l'idée et le changement de sens (linguistique) », section « Unité du mot »). Le mouvement inverse existe : en anglais, *a napron* est devenu *an apron*, *a noumpere* *an umpire*. On parle de **déglutination** (le début du mot est pris pour un article) et d'**agglutination** (l'article est collé au mot : *loriot* de *l'oriol*). La source donne aussi *coule-pointe* devenu *courtepointe*, *taie d'oreiller* devenu *tête d'oreiller*.",
         },
         {
           b: "p",
@@ -837,7 +837,7 @@ export const lingAnalogieEmprunts: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Métathèse systématique", t: "La *germanía* espagnole (fin XVIe siècle) : *pecho* → *chepo*, *pelar* → *lepar*, *plato* → *taplo*. L'argot des maçons savoyards : *plancher* → *chiplan*." },
+            { titre: "Métathèse systématique", t: "La *germanía* espagnole (exemples dans la section « Formations spontanées : onomatopée, redoublement, métathèse »). L'argot des maçons savoyards : *plancher* → *chiplan*." },
             { titre: "Inversion (le *verlan*)", t: "On retourne les syllabes : *l'envers* → *verlan*, *femme* → *meuf*, *pourri* → *ripou*, *louche* → *chelou*, *lourd* → *relou*, *café* → *féca*. Le *back slang* des revendeurs anglais retourne les lettres." },
             { titre: "Suffixation arbitraire : le *largonji* et le *loucherbem*", t: "On remplace la consonne initiale par *l*, qu'on rejette à la fin du mot avec une finale arbitraire : *jargon* → *largonji*, *boucher* → *loucherbem*, *quarante* → *larantequé*, *force* → *lorcefé*, *fou* → *louf* + *-oque* → *loufoque*." },
             { titre: "Abréviations systématiques", t: "L'argot de Polytechnique, de Saint-Cyr : des troncations érigées en marques de groupe." },
@@ -875,8 +875,8 @@ export const lingAnalogieEmprunts: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Chasse à courre et fauconnerie", t: "*Aux abois* : le cerf traqué qui fait face aux chiens ; le mot s'applique aujourd'hui aux débiteurs. *Acharner* : mettre le faucon en appétit de chair, puis s'obstiner. *Leurre* : l'appât de cuir du fauconnier. *Hagard* : un faucon adulte capturé, sauvage. *Niais* : un faucon pris au nid." },
-            { titre: "Marine", t: "*Aborder*, *s'affaler* (tomber le long de la côte, puis se laisser tomber), *arriver* (toucher la rive, du latin *ad ripam*, puis atteindre un lieu quelconque), *démarrer* (larguer les amarres, puis mettre une voiture en marche), *échouer*." },
+            { titre: "Chasse à courre et fauconnerie", t: "*Aux abois* : le cerf traqué qui fait face aux chiens ; le mot s'applique aujourd'hui aux débiteurs. *Acharner* : mettre le faucon en appétit de chair, puis s'obstiner. *Leurre* : l'appât de cuir du fauconnier. *Hagard* : un faucon adulte capturé, sauvage." },
+            { titre: "Marine", t: "*Aborder*, *s'affaler* (tomber le long de la côte, puis se laisser tomber), *arriver* (voir « Le mot, l'idée et le changement de sens (linguistique) »), *démarrer* (larguer les amarres, puis mettre une voiture en marche), *échouer*." },
             { titre: "La métaphore déjà présente dans la langue spéciale", t: "Selon Dauzat, *ahuri* serait le faucon aux plumes de la tête redressées ; l'étymologie la plus courante tire plutôt le mot de *hure* (tête hérissée). L'idée reste juste en général : l'image naît souvent dans le milieu avant de passer à tous." },
           ],
         },

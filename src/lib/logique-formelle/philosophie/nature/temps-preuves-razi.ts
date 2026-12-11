@@ -30,7 +30,7 @@ export const tempsPreuvesRazi: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Peux-tu *prouver* que le temps existe ? Pas le constater, ni le ressentir : le prouver, c'est-à-dire partir de choses que personne ne conteste et arriver, par un raisonnement, à l'existence d'un temps réel, indépendant de notre pensée. C'est le défi du troisième chapitre (*faṣl*) du traité de **Fakhr al-Dīn al-Rāzī** (Rayy 544/1149 - Hérat 606/1209) sur le temps, dans les *Maṭālib al-ʿāliya* (vol. 5, p. 33-49). Ce chapitre-ci suit l'étude de Peter Adamson sur ce passage. Les deux premiers *faṣl* ont donné la parole à ceux qui nient le temps et à ceux qui le tiennent pour évident : voir le chapitre « L'existence du temps selon Rāzī : sceptiques et évidence ». Le troisième examine ceux qui veulent le démontrer.",
+          t: "Peux-tu *prouver* que le temps existe ? Pas le constater, ni le ressentir : le prouver, c'est-à-dire partir de choses que personne ne conteste et arriver, par un raisonnement, à l'existence d'un temps réel, indépendant de notre pensée. C'est le défi du troisième chapitre (*faṣl*) du traité de **Fakhr al-Dīn al-Rāzī** (Rayy 544/1149 - Hérat 606/1210) sur le temps, dans les *Maṭālib al-ʿāliya* (vol. 5, p. 33-49). Ce chapitre-ci suit l'étude de Peter Adamson sur ce passage. Les deux premiers *faṣl* ont donné la parole à ceux qui nient le temps et à ceux qui le tiennent pour évident : voir le chapitre « L'existence du temps selon Rāzī : sceptiques et évidence ». Le troisième examine ceux qui veulent le démontrer.",
         },
         {
           b: "cartes",
@@ -485,19 +485,11 @@ export const tempsPreuvesRazi: Chapitre = {
         },
         {
           b: "p",
-          t: "Le Coran lui-même relie la mesure du temps aux astres, sans que ce soit l'argument de Rāzī :",
+          t: "Le Coran relie la mesure du temps aux astres (verset 10:5, cité dans « L'existence du temps selon Rāzī : sceptiques et évidence »), sans que ce soit l'argument de Rāzī.",
         },
         {
           b: "p",
-          t: "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءً وَٱلْقَمَرَ نُورًا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ يُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍ يَعْلَمُونَ",
-        },
-        {
-          b: "p",
-          t: "« C'est Lui qui a fait du soleil une clarté et de la lune une lumière, et en a fixé les phases, afin que vous sachiez le nombre des années et le calcul. Allah n'a créé cela qu'avec vérité. Il expose les signes pour des gens qui savent. » (Coran 10:5)",
-        },
-        {
-          b: "p",
-          t: "Le verset dit que les astres servent de repères au calcul ; il ne dit pas ce qu'est le moment qu'on stipule. La philosophie ajoute la question que le verset laisse ouverte : ce repère suffit-il, ou suppose-t-il un cadre qui l'excède ?",
+          t: "Ce verset dit que les astres servent de repères au calcul ; il ne dit pas ce qu'est le moment qu'on stipule. La philosophie ajoute la question que le verset laisse ouverte : ce repère suffit-il, ou suppose-t-il un cadre qui l'excède ?",
         },
         {
           b: "h",

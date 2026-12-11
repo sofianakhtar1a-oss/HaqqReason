@@ -485,13 +485,13 @@ export const sensReferenceVerite: Chapitre = {
             { titre: "Cohérence", t: "Est vrai ce qui s'accorde avec l'ensemble de nos énoncés (Bradley, Blanshard, *The Nature of Thought*, 1939 ; Neurath, pour qui aucun énoncé de protocole n'échappe à la révision). La difficulté : plusieurs systèmes cohérents peuvent s'opposer." },
             { titre: "Pragmatiste", t: "Est vrai ce qui est utile à croire (James, *Pragmatisme*, 1907) ou ce que l'enquête atteindrait à la fin (Peirce). Les deux dépendent de la maxime pragmatique : un concept se réduit à ses effets pratiques concevables (voir le chapitre « Définir, nommer, employer les mots »)." },
             { titre: "Consensus et acceptabilité idéale", t: "Habermas (« Wahrheitstheorien », 1973) : est vrai ce sur quoi s'accorderait une discussion idéale ; il a ensuite séparé la vérité de la justification. Putnam, Dummett : acceptabilité idéale ou assertabilité." },
-            { titre: "Déflationnisme", t: "« Vrai » n'a pas de nature profonde. Ramsey (1927) : « il est vrai que $φ$ » ne dit rien de plus que $φ$ ; Strawson (« Truth », 1949) : dire « c'est vrai » est un acte d'assentiment ; Quine : « vrai » est un prédicat de **désquotation** ; Horwich (*Truth*, 1990) : le schéma d'équivalence épuise la notion. Le chapitre « Débats et critiques » de la logique « Vérifacteurs » en traite les rapports avec les vérifacteurs." },
+            { titre: "Déflationnisme", t: "« Vrai » n'a pas de nature profonde. Ramsey (1927) : « il est vrai que $φ$ » ne dit rien de plus que $φ$ ; Strawson (« Truth », 1949) : dire « c'est vrai » est un acte d'assentiment ; Quine : « vrai » est un prédicat de **désquotation** ; Horwich (*Truth*, 1990) : le schéma d'équivalence épuise la notion. Le chapitre « Débats et critiques » de la logique « Vérifacteurs : ce qui rend vrai » en traite les rapports avec les vérifacteurs." },
           ],
         },
         {
           b: "rem",
           titre: "la maxime pragmatique (Peirce, 1878)",
-          t: "Dans « Comment rendre nos idées claires » (*Popular Science Monthly*, 1878), Peirce pose que concevoir un objet, c'est concevoir les effets pratiques qu'on peut en attendre. Pour qui l'adopte, un concept inutile ou inapplicable n'a pas de signification : il n'y a rien à comprendre sous le concept de X en dehors des usages du mot « X » (la formule est de Rorty), et toute différence conceptuelle doit se traduire en une différence dans la pratique. Panis s'en sert pour demander ce que le concept de « validité universelle » ajoute à l'usage. Le chapitre « Définir, nommer, employer les mots » traite la maxime comme méthode.",
+          t: "Peirce y pose que concevoir un objet, c'est concevoir les effets pratiques qu'on peut en attendre ; d'où la théorie pragmatiste de la vérité ci-dessus. La maxime elle-même (ses trois degrés de clarté, ses exemples, ses objections, l'usage qu'en fait Panis) est exposée dans la section « Maxime pragmatique » du chapitre « Définir, nommer, employer les mots ».",
         },
         { b: "h", t: "À quoi sert le prédicat « vrai » ?" },
         {
@@ -721,13 +721,12 @@ export const sensReferenceVerite: Chapitre = {
           t: [
             "وَلِلَّهِ ٱلْأَسْمَآءُ ٱلْحُسْنَىٰ فَٱدْعُوهُ بِهَا وَذَرُوا۟ ٱلَّذِينَ يُلْحِدُونَ فِىٓ أَسْمَٰٓئِهِۦ سَيُجْزَوْنَ مَا كَانُوا۟ يَعْمَلُونَ (sourate al-Aʿrāf, 7:180)",
             "Traduction : « À Dieu appartiennent les plus beaux noms : invoquez-Le par eux, et laissez ceux qui dévient au sujet de Ses noms. Ils seront rétribués pour ce qu'ils faisaient. »",
-            "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًا يَذْرَؤُكُمْ فِيهِ لَيْسَ كَمِثْلِهِۦ شَىْءٌ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ (sourate al-Shūrā, 42:11)",
-            "Traduction : « Créateur des cieux et de la terre, Il a établi pour vous, de vous-mêmes, des épouses, et des couples parmi le bétail, par lesquels Il vous multiplie. Rien n'est comme Lui, et Il est l'Audient, le Voyant. »",
+            "Le second verset, 42:11, est cité en arabe dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » du domaine « Métaphysique ». En voici le cœur : « Rien n'est comme Lui, et Il est l'Audient, le Voyant. »",
           ],
         },
         {
           b: "p",
-          t: "Le premier verset fait des noms un don, avec une obligation d'invoquer par eux ; le second pose que ces noms ne rendent pas Dieu semblable à ce qu'ils désignent chez les créatures (*tanzīh*), tout en Lui attribuant l'ouïe et la vue. Toute la discussion est dans la tension entre les deux.",
+          t: "Le premier verset fait des noms un don, avec une obligation d'invoquer par eux ; le second (42:11) pose que ces noms ne rendent pas Dieu semblable à ce qu'ils désignent chez les créatures (*tanzīh*), tout en Lui attribuant l'ouïe et la vue. Toute la discussion est dans la tension entre les deux.",
         },
         { b: "h", t: "Un problème ontologique et un problème sémantique" },
         {

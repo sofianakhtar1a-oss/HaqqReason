@@ -127,7 +127,7 @@ export const tempsPlatonicienRazi: Chapitre = {
           titre: "Alexandre d'Aphrodise et la plus petite unité",
           t: [
             "Alexandre d'Aphrodise (actif vers 200) a écrit un traité *Sur le temps*, perdu en grec et conservé en arabe et en latin médiéval (édition arabe de ʿAbd al-Raḥmān Badawī ; traduction anglaise de Robert Sharples, *Phronesis* 27, 1982). Il commence par rejeter l'identification du temps aux mouvements de la sphère, que son commentaire perdu de la *Physique* attribuait à Platon, d'après Simplicius.",
-            "Quand il expose sa propre vue, il définit le temps comme le nombre du mouvement de la sphère, parce qu'aucun mouvement n'est plus rapide. Son raisonnement : on mesure toujours par plus petit que ce qu'on mesure, une pluralité par l'unité ; le mouvement le plus rapide donne donc la plus petite unité de temps, et la meilleure mesure des autres mouvements. Alexandre connaît aussi l'objection des temps multiples : il y a plusieurs sphères, mais pas plusieurs temps simultanés. La théorie de la sphère extrême, abordée sous l'angle de la théorie rivale dans « L'existence du temps selon Rāzī : sceptiques et évidence », trouve ici sa source.",
+            "Quand il expose sa propre vue, il définit le temps comme le nombre du mouvement de la sphère, parce qu'aucun mouvement n'est plus rapide. Son raisonnement : on mesure toujours par plus petit que ce qu'on mesure, une pluralité par l'unité ; le mouvement le plus rapide donne donc la plus petite unité de temps, et la meilleure mesure des autres mouvements. La théorie de la sphère extrême, abordée sous l'angle de la théorie rivale dans « L'existence du temps selon Rāzī : sceptiques et évidence », trouve ici sa source.",
           ],
         },
         { b: "h", t: "La division de départ" },
@@ -589,7 +589,7 @@ export const tempsPlatonicienRazi: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans la variante B2, la durée est un existant nécessaire distinct de Dieu et inférieur à Lui : c'est la doctrine des cinq éternels de Muḥammad b. Zakariyyā al-Rāzī (le Créateur, l'âme universelle, la matière première, l'espace absolu, le temps absolu), exposée dans « L'existence du temps selon Rāzī : sceptiques et évidence ». Un argument du groupe B repose sur l'absurdité de l'abolition du temps :",
+          t: "Dans la variante B2, la durée est un existant nécessaire distinct de Dieu et inférieur à Lui : c'est la doctrine des cinq éternels de Muḥammad b. Zakariyyā al-Rāzī, exposée dans « L'existence du temps selon Rāzī : sceptiques et évidence ». Un argument du groupe B repose sur l'absurdité de l'abolition du temps :",
         },
         {
           b: "argument",
@@ -677,11 +677,7 @@ export const tempsPlatonicienRazi: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ (1:2) : « Louange à Dieu, Seigneur des mondes. »",
-        },
-        {
-          b: "p",
-          t: "Dans le *Mafātīḥ al-ghayb* (I, p. 187), l'appellation « Seigneur des mondes » indique l'exaltation de Dieu au-dessus de l'espace (le vide étendu) et du temps (la durée en raison de laquelle surviennent l'antériorité et la postériorité) : « Il est le Seigneur des lieux et du temps, leur Créateur et leur Initiateur », et l'existence du créateur est nécessairement antérieure à celle du créé. Voici le raisonnement :",
+          t: "Le verset est 1:2 (« Louange à Dieu, Seigneur des mondes »), cité dans « Le lieu selon Rāzī : les théories et leur défense ». Dans le *Mafātīḥ al-ghayb* (I, p. 187), l'appellation « Seigneur des mondes » indique l'exaltation de Dieu au-dessus de l'espace (le vide étendu) et du temps (la durée en raison de laquelle surviennent l'antériorité et la postériorité) : « Il est le Seigneur des lieux et du temps, leur Créateur et leur Initiateur », et l'existence du créateur est nécessairement antérieure à celle du créé. Voici le raisonnement :",
         },
         {
           b: "liste",
@@ -696,16 +692,12 @@ export const tempsPlatonicienRazi: Chapitre = {
         },
         {
           b: "p",
-          t: "Cela ne revient pas à rejeter la durée platonicienne : Rāzī la corrige. Elle reste une substance autosubsistante, mais contingente en soi, nécessaire par un autre, créée par Dieu. Autre verset cité dans le même esprit, sur les noms divins :",
-        },
-        {
-          b: "p",
-          t: "هُوَ ٱلْأَوَّلُ وَٱلْءَاخِرُ وَٱلظَّٰهِرُ وَٱلْبَاطِنُ وَهُوَ بِكُلِّ شَىْءٍ عَلِيمٌ (57:3) : « Il est le Premier et le Dernier, l'Apparent et le Caché, et Il connaît toute chose. »",
+          t: "Cela ne revient pas à rejeter la durée platonicienne : Rāzī la corrige. Elle reste une substance autosubsistante, mais contingente en soi, nécessaire par un autre, créée par Dieu.",
         },
         {
           b: "rem",
           titre: "Un rapprochement du cours",
-          t: "Ni Adamson et Lammer ni Rāzī ne tirent ce verset dans les passages étudiés. Il est donné ici comme repère : l'antériorité de Dieu sur toute chose, y compris sur la durée, est d'ordre causal et d'ordre d'existence, non d'un temps antérieur.",
+          t: "Ni Adamson et Lammer ni Rāzī ne tirent ici le verset 57:3 (« Il est le Premier et le Dernier »), étudié dans « Nécessaire, possible, cause et Dieu comme Être nécessaire ». Il est rappelé comme repère : l'antériorité de Dieu sur toute chose, y compris sur la durée, est d'ordre causal et d'ordre d'existence, non d'un temps antérieur.",
         },
         { b: "h", t: "Bilan : le temps ne dépend pas du mouvement" },
         {

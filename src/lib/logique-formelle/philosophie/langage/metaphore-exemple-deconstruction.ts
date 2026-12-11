@@ -187,16 +187,11 @@ export const metaphoreExempleDeconstruction: Chapitre = {
         { b: "h", t: "Une image dans la théologie : l'exemple du Coran" },
         {
           b: "p",
-          t: "Le problème devient aigu pour le langage sur Dieu. Le Coran affirme que rien n'est semblable à Dieu et il parle pourtant de Sa « main », de Son « visage », de Son établissement sur le Trône. Le verset suivant pose la limite :",
+          t: "Le problème devient aigu pour le langage sur Dieu. Le Coran affirme que rien n'est semblable à Dieu et il parle pourtant de Sa « main », de Son « visage », de Son établissement sur le Trône.",
         },
         {
-          b: "ex",
-          titre: "tanzīh dans le Coran",
-          t: [
-            "فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًا يَذْرَؤُكُمْ فِيهِ لَيْسَ كَمِثْلِهِۦ شَىْءٌ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ (sourate ash-Shūrā, 42:11)",
-            "Traduction : « Créateur des cieux et de la terre. Il vous a donné des épouses issues de vous-mêmes, et des couples parmi le bétail, par lesquels Il vous multiplie. Rien n'est semblable à Lui, et Il est l'Audient, le Clairvoyant. »",
-            "La tension entre ce verset (*tanzīh*, la transcendance) et les textes qui prêtent à Dieu des traits corporels est exposée dans le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » du domaine « Théorie de la connaissance ». Du point de vue de ce chapitre, la question est celle-ci : ces expressions sont-elles des **métaphores** ?",
-          ],
+          b: "p",
+          t: "Le verset est celui du *tanzīh* : « Rien n'est semblable à Lui » (Coran 42:11, cité en arabe dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » du domaine « Métaphysique »). La tension entre ce verset (la transcendance) et les textes qui prêtent à Dieu des traits corporels est exposée dans le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » du domaine « Théorie de la connaissance ». Du point de vue de ce chapitre, la question est celle-ci : ces expressions sont-elles des **métaphores** ?",
         },
         {
           b: "cartes",
@@ -382,7 +377,7 @@ export const metaphoreExempleDeconstruction: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Kant : les béquilles du jugement", t: "Dans la *Critique de la raison pure* (A 134 / B 174), Kant appelle les exemples le « chariot de marche » (*Gängelwagen*) de la faculté de juger : ils servent à ceux à qui manque le talent naturel de juger, et ne remplacent jamais la règle. Dans les *Fondements de la métaphysique des mœurs* (section II), il déconseille de tirer la moralité d'exemples : le saint lui-même doit être jugé d'après l'idée du bien avant d'être reconnu pour modèle." },
-            { titre: "Austin et Ryle : le cas ordinaire", t: "Les philosophes oxfordiens du langage ordinaire (Ryle, Austin) travaillent sur des cas : on se demande ce qu'on dirait en telle situation, et ce qu'on ne dirait pas. Austin (« A Plea for Excuses », 1956) distingue ce qu'on dit de ce qu'on fait par accident, par erreur, par inadvertance. L'exemple y fonctionne comme **cas limite** : il marque ce qu'on peut ou ne peut pas dire, plus qu'il ne prouve une thèse. Les objections à cette méthode sont dans « Définir, nommer, employer les mots »." },
+            { titre: "Austin et Ryle : le cas ordinaire", t: "Les philosophes oxfordiens du langage ordinaire (Ryle, Austin) travaillent sur des cas : on se demande ce qu'on dirait en telle situation, et ce qu'on ne dirait pas. Austin (« A Plea for Excuses », 1956-1957) distingue ce qu'on dit de ce qu'on fait par accident, par erreur, par inadvertance. L'exemple y fonctionne comme **cas limite** : il marque ce qu'on peut ou ne peut pas dire, plus qu'il ne prouve une thèse. Les objections à cette méthode sont dans « Définir, nommer, employer les mots »." },
             { titre: "Wittgenstein : montrer plutôt que définir", t: "Dans les *Recherches philosophiques* (§§ 208-210 notamment), on apprend un mot à quelqu'un en lui donnant des exemples et en l'exerçant ; ce n'est pas un pis-aller devant une définition qui manquerait. Le sens d'un mot se trouve dans l'usage, que les exemples montrent. Voir « Définir, nommer, employer les mots »." },
           ],
         },

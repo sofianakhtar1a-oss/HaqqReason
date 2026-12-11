@@ -38,7 +38,7 @@ export const savoirVraiCroyance: Chapitre = {
         },
         {
           b: "p",
-          t: "La **ligne divisée** (*République* VI, 509d-511e) précise l'échelle en quatre segments. Platon l'appelle lui-même, dans le passage, un ordre de clarté décroissante en descendant.",
+          t: "La **ligne divisée** (*République* VI, 509d-511e) précise l'échelle en quatre segments. Platon y range les segments selon leur degré de clarté, décroissant à mesure qu'on descend (511e).",
         },
         {
           b: "cartes",
@@ -64,7 +64,7 @@ export const savoirVraiCroyance: Chapitre = {
         },
         {
           b: "p",
-          t: "L'échelle d'Aristote ne remplace pas celle de Platon : elle la rend génétique (elle raconte comment on monte) alors que la ligne divisée la rend ontologique (elle range des objets). Dans les deux cas, le sommet est une saisie des principes, et ce sommet pose le problème de la fondation : voir le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ». La tradition islamique range de même les adhésions en degrés, de la certitude (*yaqīn*) à l'opinion (*ẓann*) et au doute : voir, dans la logique « Manṭiq », le chapitre « Concept et jugement », et, pour les hiérarchies de Rāzī, « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ».",
+          t: "L'échelle d'Aristote ne remplace pas celle de Platon : elle la rend génétique (elle raconte comment on monte) alors que la ligne divisée la rend ontologique (elle range des objets). Dans les deux cas, le sommet est une saisie des principes, et ce sommet pose le problème de la fondation : voir le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ». La tradition islamique range de même les adhésions en degrés, de la certitude (*yaqīn*) à l'opinion (*ẓann*) et au doute : voir, dans la logique « La logique arabe classique (manṭiq) », le chapitre « Concept et jugement », et, pour les hiérarchies de Rāzī, « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ».",
         },
         {
           b: "rem",
@@ -138,7 +138,7 @@ export const savoirVraiCroyance: Chapitre = {
         {
           b: "histoire",
           titre: "Peirce : la croyance n'a pas sa place dans la science pure",
-          t: "Peirce lie la croyance à l'action : croire une proposition, c'est être prêt à agir sur elle quand l'enjeu est vital. Dans ses conférences de 1898, reprises dans les *Collected Papers* (vol. 1), il estime que la science pure, qui ne cherche pas à agir, n'a pas à croire : elle se contente d'hypothèses provisoires, et les « vérités établies » sont celles auxquelles aucun homme compétent ne s'oppose aujourd'hui.",
+          t: "Peirce lie la croyance à l'action : croire une proposition, c'est être prêt à agir sur elle quand l'enjeu est vital. Dans ses conférences de 1898, reprises dans les *Collected Papers* (vol. 1), il estime que la science pure, qui ne cherche pas à agir, n'a pas à croire : elle se contente d'hypothèses provisoires,.",
         },
         {
           b: "liste",
@@ -152,7 +152,7 @@ export const savoirVraiCroyance: Chapitre = {
         },
         {
           b: "p",
-          t: "Cette thèse a des défenseurs : Claudine Tiercelin (*Le doute en question*, 2005) et Boyer, pour qui le rationalisme critique « dédramatise » le problème de l'induction en séparant croyance et connaissance. Elle a aussi un adversaire célèbre.",
+          t: "Cette thèse a des défenseurs : Claudine Tiercelin (*Le doute en question*, 2005) ; des commentateurs de Popper la reprennent pour dédramatiser le problème de l'induction en séparant croyance et connaissance. Elle a aussi un adversaire célèbre.",
         },
         {
           b: "cartes",
@@ -392,7 +392,7 @@ export const savoirVraiCroyance: Chapitre = {
         { b: "h", t: "Une objection : la justification n'est pas toujours nécessaire" },
         {
           b: "p",
-          t: "David Lewis (« Elusive Knowledge », 1996, repris dans *Papers in Metaphysics and Epistemology*, 1999) remarque que nous avons du savoir par la perception, la mémoire et le témoignage sans argument non circulaire : on a oublié ses raisons et l'on conserve le savoir. Austin distingue de même ce qu'on prouve (on dit « parce que ») de ce qu'on « sait sans pouvoir prouver » (on dit « à » ou « d'après »).",
+          t: "David Lewis (« Elusive Knowledge », 1996, repris dans *Papers in Metaphysics and Epistemology*, 1999) remarque que nous avons du savoir par la perception, la mémoire et le témoignage sans argument non circulaire : on a oublié ses raisons et l'on conserve le savoir.",
         },
         {
           b: "p",
@@ -402,7 +402,7 @@ export const savoirVraiCroyance: Chapitre = {
           b: "liste",
           num: true,
           items: [
-            "Justifier n'est pas expliquer comment on y est arrivé. On peut ignorer comment Einstein a trouvé sa théorie sans ignorer ses arguments ; j'ignore comment je connais mon nom, mais j'ai des papiers administratifs. C'est la distinction entre le contexte de découverte et le contexte de justification, appliquée à la connaissance : l'histoire du savoir n'en est pas la justification (voir « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance » pour cette distinction).",
+            "Justifier n'est pas expliquer comment on y est arrivé. On peut ignorer comment Einstein a trouvé sa théorie sans ignorer ses arguments ; j'ignore comment je connais mon nom, mais j'ai des papiers administratifs. C'est la distinction entre le contexte de découverte et le contexte de justification, appliquée à la connaissance : l'histoire du savoir n'en est pas la justification (voir « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » pour cette distinction).",
             "L'objection suppose une conception étroite de la justification, entendue comme inférence à partir de propositions antérieures. On peut justifier sans cela, par l'absence actuelle d'objections pertinentes, comme dans le cas du principe de non-contradiction et de la plupart des jugements de perception.",
           ],
         },
@@ -448,7 +448,7 @@ export const savoirVraiCroyance: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Sans fausse prémisse", t: "Exiger que le raisonnement ne passe par aucune fausseté (Clark, 1963). Objection : les cas de Gettier sans inférence. Dans le cas des fausses granges (Goldman, 1976, d'après une suggestion de Carl Ginet), un homme voit une vraie grange dans une campagne parsemée de façades de granges en carton, sans pouvoir les distinguer : il n'infère rien d'une fausseté, et pourtant il ne sait pas." },
+            { titre: "Sans fausse prémisse", t: "Exiger que le raisonnement ne passe par aucune fausseté (Clark, 1963). Objection : les cas de Gettier sans inférence. Dans le cas des fausses granges (Goldman, 1976, d'après une suggestion de Carl Ginet), Henry roule en voiture et voit une vraie grange dans une campagne parsemée de façades de granges en carton, sans pouvoir les distinguer : il n'infère rien d'une fausseté, et pourtant il ne sait pas." },
             { titre: "Défaisabilité", t: "Exiger que la justification ne soit pas défaite par un fait vrai ignoré du sujet (Lehrer et Paxson, 1969). Objection : il y a des défaiteurs qui ne devraient pas compter. Le cas de Tom Grabit (Lehrer et Paxson) : tu le vois voler un livre ; sa mère, déséquilibrée, déclare ensuite que le voleur était son jumeau ; tu ignores cette déclaration. Il existe donc un fait vrai (cette déclaration) qui, connu, ruinerait ta justification, mais on veut dire que tu sais. Il faut distinguer les défaiteurs authentiques et les défaiteurs trompeurs." },
             { titre: "Lien causal", t: "La croyance doit être causée par le fait (Goldman, 1967). Objection : le lien causal manque pour les vérités mathématiques et les vérités générales ou futures ; et il faut des chaînes causales « non déviantes ». Chez Goldman lui-même, le fiabilisme (section suivante) vient en partie de ces difficultés." },
             { titre: "Sensibilité", t: "Si P était fausse, le sujet n'y croirait pas (Nozick, *Philosophical Explanations*, 1981). Objection : la sensibilité viole la clôture du savoir (si je sais que j'ai des mains, et que cela entraîne que je ne suis pas un cerveau dans une cuve, alors je sais que je n'en suis pas un) ; Nozick accepte de renoncer à la clôture. Sosa et Williamson lui préfèrent la **sûreté** : dans les mondes proches où le sujet croit P, P est vraie." },
@@ -495,7 +495,7 @@ export const savoirVraiCroyance: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les « remplacer la justification » de la section précédente forment une famille : plutôt que de demander au sujet des raisons, on regarde **comment** sa croyance est produite. C'est le tournant externaliste.",
+          t: "Les réponses de la section précédente qui remplacent la justification (lien causal, sensibilité, sûreté) forment une famille : plutôt que de demander au sujet des raisons, on regarde **comment** sa croyance est produite. C'est le tournant externaliste.",
         },
         {
           b: "def",
@@ -523,7 +523,7 @@ export const savoirVraiCroyance: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Norman le clairvoyant", t: "BonJour (*The Structure of Empirical Knowledge*, 1985) : Norman a un pouvoir de clairvoyance parfaitement fiable, dont il ne sait rien ; un jour il croit que le président est à New York, sans aucune raison, et il a raison. Pour BonJour, il n'est pas justifié : une croyance fiable mais sans raisons accessibles est irresponsable." },
-            { titre: "Le malin génie nouveau", t: "Lehrer et Cohen (1983), puis S. Cohen (1984) : un sujet dont l'expérience est identique à la nôtre, mais produite par un malin génie, a des processus non fiables. Pourtant ses croyances paraissent aussi justifiées que les nôtres. Le fiabiliste doit dire que non, ou distinguer justification et fiabilité." },
+            { titre: "Le malin génie nouveau", t: "Lehrer et Stewart Cohen (1983), puis S. Cohen (1984) : un sujet dont l'expérience est identique à la nôtre, mais produite par un malin génie, a des processus non fiables. Pourtant ses croyances paraissent aussi justifiées que les nôtres. Le fiabiliste doit dire que non, ou distinguer justification et fiabilité." },
             { titre: "Le problème de la généralité", t: "Conee et Feldman (1998) : à quel **type** de processus rattacher une croyance particulière ? La perception de Karim est-elle un cas de « vision », de « vision de jour », de « vision d'un homme de quarante ans à travers un hublot » ? Selon le type retenu, la fiabilité varie." },
             { titre: "Les fausses granges", t: "Dans le pays des façades, la perception d'Henry est fiable en général, mais pas **ici**. Le fiabilisme doit relativiser la fiabilité à l'environnement ou à une zone locale." },
           ],
@@ -617,7 +617,7 @@ export const savoirVraiCroyance: Chapitre = {
           num: true,
           items: [
             "Wittgenstein réduit les causes du doute aux étourderies du mathématicien, alors que la finitude vient de l'absence de procédure de fondation absolue.",
-            "Même rigoureuse en preuve réflexive, l'invocation des formes de vie n'établirait pas une certitude absolue.",
+            "Même si l'on montrait que le doute suppose des formes de vie, cela n'établirait pas une certitude absolue.",
             "Les formes de vie qui naissent d'essais et d'erreurs ne peuvent pas être incontestables sans bloquer l'apprentissage.",
             "La certitude se comprend sans dogme : on peut montrer précisément qu'il n'existe pas de position meilleure.",
           ],
@@ -649,7 +649,7 @@ export const savoirVraiCroyance: Chapitre = {
         { b: "h", t: "Penser faux, est-ce penser ce qui n'est pas ?" },
         {
           b: "p",
-          t: "Si l'opinion fausse est l'opinion de ce qui n'est pas, elle est impossible : penser ce qui n'est pas, c'est ne penser rien, donc ne pas penser du tout. Socrate cherche alors une autre voie : l'erreur comme **allodoxia**, prendre une chose pour une autre (189b-190e).",
+          t: "Si l'opinion fausse est l'opinion de ce qui n'est pas, elle est impossible : penser ce qui n'est pas, c'est ne penser rien, donc ne pas penser du tout. Socrate cherche alors une autre voie : l'erreur comme **allodoxia**, prendre une chose pour une autre (189b-191a ; l'examen du savoir et de l'ignorance précède, 187e-188c).",
         },
         {
           b: "liste",
@@ -792,7 +792,7 @@ export const savoirVraiCroyance: Chapitre = {
       question: "Quel principe le verset 17:36 (« Ne poursuis pas ce dont tu n'as aucune connaissance ») permet-il d'illustrer ?",
       options: [
         o("Ne pas affirmer ni juger sans connaissance", "C'est le sens que les commentateurs retiennent d'abord : on rendra compte de ce qu'on affirme.", true),
-        o("L'interdiction de toute opinion probable", "La question est discutée : les juristes fondent des règles sur l'opinion dominante sans y voir une violation du verset."),
+        o("L'exigence d'une certitude absolue avant toute action", "Le verset interdit d'affirmer ou de juger sans connaissance ; les juristes fondent des règles sur l'opinion dominante sans y voir une violation du verset."),
         o("L'obligation de tout démontrer par la logique", "Le verset ne parle pas de logique, mais de responsabilité de l'ouïe, de la vue et du cœur."),
         o("La supériorité de l'autorité sur le jugement personnel", "Le verset fait porter la responsabilité sur celui qui juge : c'est plutôt l'inverse."),
       ],
@@ -924,7 +924,7 @@ export const savoirVraiCroyance: Chapitre = {
       options: [
         o("Parce que Kuhn n'est pas un constructiviste social pur : il retient des critères de choix entre théories", "Kuhn parle de précision, cohérence, portée, simplicité, fécondité : son analyse n'est pas un simple rapport de force.", true),
         o("Parce que Kuhn était un réaliste popperien", "Kuhn s'oppose précisément à Popper sur la progression de la science."),
-        o("Parce que Kuhn a écrit avant Foucault", "La chronologie n'est pas la raison."),
+        o("Parce que Kuhn niait l'existence des paradigmes", "Le paradigme est au contraire sa notion centrale."),
         o("Parce que Kuhn ne parlait pas de science", "Il parlait d'histoire des sciences."),
       ],
     },
@@ -979,7 +979,7 @@ export const savoirVraiCroyance: Chapitre = {
       type: "qcm",
       question: "Laquelle de ces objections est adressée par Panis à l'argument des formes de vie de Wittgenstein ?",
       options: [
-        o("Les formes de vie issues d'essais et d'erreurs ne peuvent être incontestables sans bloquer l'apprentissage", "C'est l'objection (c) : elles sont révisables.", true),
+        o("Les formes de vie issues d'essais et d'erreurs ne peuvent être incontestables sans bloquer l'apprentissage", "Elles sont révisables : les rendre incontestables bloquerait l'apprentissage.", true),
         o("Les mathématiciens se disputent constamment sur les résultats de calcul", "Panis ne soutient pas cela ; il reproche à Wittgenstein de réduire le doute aux étourderies."),
         o("Les formes de vie n'existent pas", "Panis ne les nie pas."),
         o("La certitude mathématique est un mythe sans raison d'être", "Il l'explique par l'absence de meilleure position, il ne la nie pas."),
@@ -997,7 +997,7 @@ export const savoirVraiCroyance: Chapitre = {
     {
       id: "e28",
       niveau: 4,
-      notions: ["modeste", "gettier"],
+      notions: ["gettier"],
       type: "formaliser",
       phrase: "Une croyance vraie n'est un savoir que si elle est justifiée et non due à la chance.",
       dictionnaire: { p: "la croyance vraie est un savoir", q: "elle est justifiée", r: "elle est vraie par chance" },

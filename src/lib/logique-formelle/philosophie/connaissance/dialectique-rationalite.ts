@@ -59,7 +59,7 @@ export const dialectiqueRationalite: Chapitre = {
         {
           b: "rem",
           titre: "démonstration, au sens large",
-          t: "Le titre de la thèse surprend un lecteur d'Aristote, pour qui la démonstration (*apodeixis*) et la dialectique s'opposent. Panis lève la contradiction en élargissant le mot : une démonstration est toute procédure discursive qui montre qu'une position satisfait ses prétentions à la validité, et sa thèse forte est que, dans l'état actuel des connaissances, aucune autre démonstration n'est possible que la comparaison de positions. Le chapitre « Justifier une thèse » (sections sur la démonstration dialectique et sur Aristote) en fait l'analyse ; on ne la répète pas. De même pour la question de savoir si la déduction est subordonnée à la dialectique, complémentaire ou rivale : la réponse (complémentarité subordonnée, la dialectique ayant la dernière instance) est dans la section sur la démonstration dialectique face à la déduction.",
+          t: "Le titre de la thèse surprend un lecteur d'Aristote, pour qui la démonstration (*apodeixis*) et la dialectique s'opposent. Panis lève la contradiction en élargissant le mot : une démonstration est toute procédure discursive qui montre qu'une position satisfait ses prétentions à la validité, et sa thèse forte est que, dans l'état actuel des connaissances, aucune autre démonstration n'est possible que la comparaison de positions. Le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » (sections sur la démonstration dialectique et sur Aristote) en fait l'analyse ; on ne la répète pas. De même pour la question de savoir si la déduction est subordonnée à la dialectique, complémentaire ou rivale : la réponse (complémentarité subordonnée, la dialectique ayant la dernière instance) est dans la section sur la démonstration dialectique face à la déduction.",
         },
         { b: "h", t: "Le plan de la thèse" },
         {
@@ -113,7 +113,7 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "Il prévoit l'objection : n'est-ce pas un cercle vicieux, un « diallèle », une pétition de principe, où la conclusion est déjà présupposée dans les prémisses ? Sa réponse tient dans la question retournée : que se passe-t-il si l'on renonce au cercle ? On se contredit (étapes 2 et 3). Le renoncement n'est donc pas une option neutre. Le chapitre de logique « Justifier une thèse » (section « L'auto-validation : un cercle consenti ») donne les limites de cet argument : il est une thèse de l'auteur, le cercle y est un test de consistance et non une preuve de correction, et la méthode se soumet en même temps à la comparaison avec ses rivales. Ni la définition de la démonstration comparative (autre nom de la démonstration dialectique), ni cette discussion ne sont reprises ici.",
+          t: "Il prévoit l'objection : n'est-ce pas un cercle vicieux, un « diallèle », une pétition de principe, où la conclusion est déjà présupposée dans les prémisses ? Sa réponse tient dans la question retournée : que se passe-t-il si l'on renonce au cercle ? On se contredit (étapes 2 et 3). Le renoncement n'est donc pas une option neutre. Le chapitre de logique « Justifier une thèse : de la preuve à la démonstration dialectique » (section « Limites, écueils et objections : justifier n'est pas choisir », intertitre « L'auto-validation : un cercle consenti ») donne les limites de cet argument : il est une thèse de l'auteur, le cercle y est un test de consistance et non une preuve de correction, et la méthode se soumet en même temps à la comparaison avec ses rivales. Ni la définition de la démonstration comparative (autre nom de la démonstration dialectique), ni cette discussion ne sont reprises ici.",
         },
         {
           b: "piege",
@@ -174,7 +174,7 @@ export const dialectiqueRationalite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Panis avance deux idées distinctes sur l'histoire de sa procédure, qu'il faut séparer pour les juger. La première est une thèse de **pratique** : des auteurs de toutes les disciplines justifient leur position en la plaçant au terme d'une confrontation ordonnée avec leurs rivales, sans le dire. La seconde est une thèse de **contexte** : ces mêmes auteurs introduisent la démarche pour répondre au problème qui est celui de la thèse, comment justifier en l'absence de fondement absolu. Leur *théorie* de cette démarche, dit-il, ne correspond pas toujours à leur pratique. Le chapitre de logique « Justifier une thèse » traite de la comparaison avec la théorie aristotélicienne (endoxa, lieux, jeu dialectique) ; on étudie ici la pratique et le contexte.",
+          t: "Panis avance deux idées distinctes sur l'histoire de sa procédure, qu'il faut séparer pour les juger. La première est une thèse de **pratique** : des auteurs de toutes les disciplines justifient leur position en la plaçant au terme d'une confrontation ordonnée avec leurs rivales, sans le dire. La seconde est une thèse de **contexte** : ces mêmes auteurs introduisent la démarche pour répondre au problème qui est celui de la thèse, comment justifier en l'absence de fondement absolu. Leur *théorie* de cette démarche, dit-il, ne correspond pas toujours à leur pratique. Le chapitre de logique « Justifier une thèse : de la preuve à la démonstration dialectique » traite de la comparaison avec la théorie aristotélicienne (endoxa, lieux, jeu dialectique) ; on étudie ici la pratique et le contexte.",
         },
         { b: "h", t: "Platon : le Ménon et l'ordre d'un apprentissage" },
         {
@@ -239,7 +239,7 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "Le **contexte** est lui aussi décrit par Aristote. Les principes de toute démonstration et les définitions ne peuvent être démontrés déductivement : ce sont des indémontrables, qu'on ne peut expliquer qu'au moyen des opinions probables sur chacun d'eux (*Topiques* I, 2). Comme la démonstration est pour Aristote le seul moyen de fonder une proposition de façon absolument nécessaire, la question devient : des propositions non absolument fondées peuvent-elles malgré tout être rationnelles ? La dialectique est introduite pour y répondre : une capacité de raisonner sur tout sujet proposé à partir de prémisses les plus probables possibles (*Réfutations sophistiques*, 34, 183a). Il faut toutefois relever un écart interne : dans les *Seconds analytiques* (II, 19), Aristote confie finalement l'appréhension des principes à l'intuition de l'intellect (*nous*), alors que, dans la pratique de la *Métaphysique* Γ, 4, c'est une confrontation de positions qui défend le principe de non-contradiction. Pratique et théorie ne coïncident pas toujours chez lui.",
+          t: "Le **contexte** est lui aussi décrit par Aristote. Les principes de toute démonstration et les définitions ne peuvent être démontrés déductivement : ce sont des indémontrables, qu'on ne peut expliquer qu'au moyen des opinions probables sur chacun d'eux, les **endoxa**, c'est-à-dire les opinions admises par tous, par la plupart ou par les sages (*Topiques* I, 1 et 2). Comme la démonstration est pour Aristote le seul moyen de fonder une proposition de façon absolument nécessaire, la question devient : des propositions non absolument fondées peuvent-elles malgré tout être rationnelles ? La dialectique est introduite pour y répondre : une capacité de raisonner sur tout sujet proposé à partir de prémisses les plus probables possibles (*Réfutations sophistiques*, 34, 183a). Il faut toutefois relever un écart interne : dans les *Seconds analytiques* (II, 19), Aristote confie finalement l'appréhension des principes à l'intuition de l'intellect (*nous*), alors que, dans la pratique de la *Métaphysique* Γ, 4, c'est une confrontation de positions qui défend le principe de non-contradiction. Pratique et théorie ne coïncident pas toujours chez lui.",
         },
         {
           b: "histoire",
@@ -331,7 +331,7 @@ export const dialectiqueRationalite: Chapitre = {
         { b: "h", t: "Hegel lu par Habermas : détranscendantaliser" },
         {
           b: "p",
-          t: "Dans *Vérité et justification* (ch. 4, « Manières de détranscendantaliser. De Kant à Hegel et retour »), Habermas décrit ainsi le problème qu'affronte Hegel dans la *Phénoménologie de l'esprit*. Le sujet perçoit, raisonne et agit à travers des concepts de l'entendement ; or ces concepts ne sont pas donnés d'avance dans la conscience, mais **acquis dans l'espace social et le temps historique** : ils ne sont donc pas absolument fondés, mais faillibles. La question devient : comment la conscience peut-elle prétendre à la validité, voire exiger un savoir incontestable et universel (un « savoir absolu »), quand elle est finie, singulière et contingente ? Habermas s'appuie sur un passage de la *Phénoménologie* où la conscience s'avoue « tout à fait contingente, singulière » ; il rapproche aussi la thèse de la genèse des structures de la connaissance de Jean Piaget, dont l'épistémologie génétique tient que la connaissance n'est prédéterminée ni dans les structures du sujet, qui résultent d'une construction continue, ni dans les caractères de l'objet, que seules ces structures permettent de connaître (voir « Constructivisme (Piaget, Vico, radical et trivial) » dans « Les grands courants »).",
+          t: "Dans *Vérité et justification* (ch. 4, « Manières de détranscendantaliser. De Kant à Hegel et retour »), Habermas décrit ainsi le problème qu'affronte Hegel dans la *Phénoménologie de l'esprit*. Le sujet perçoit, raisonne et agit à travers des concepts de l'entendement ; or ces concepts ne sont pas donnés d'avance dans la conscience, mais **acquis dans l'espace social et le temps historique** : ils ne sont donc pas absolument fondés, mais faillibles. La question devient : comment la conscience peut-elle prétendre à la validité, voire exiger un savoir incontestable et universel (un « savoir absolu »), quand elle est finie, singulière et contingente ? Habermas s'appuie sur un passage de la *Phénoménologie* où la conscience s'avoue « tout à fait contingente, singulière » ; il rapproche aussi la thèse de la genèse des structures de la connaissance de Jean Piaget, dont l'épistémologie génétique tient que la connaissance n'est prédéterminée ni dans les structures du sujet, qui résultent d'une construction continue, ni dans les caractères de l'objet, que seules ces structures permettent de connaître (voir « Constructivisme (Piaget, Vico, radical et trivial) » dans « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »).",
         },
         {
           b: "def",
@@ -345,7 +345,7 @@ export const dialectiqueRationalite: Chapitre = {
         {
           b: "histoire",
           titre: "La négation déterminée et la relève",
-          t: "Pour comprendre ce que Panis retient de Hegel et ce qu'il ne retient pas, il faut deux notions de la *Phénoménologie*. La **négation déterminée** désigne le fait qu'une figure de la conscience, quand elle échoue à son propre critère, ne débouche pas sur un néant mais sur une figure nouvelle, déterminée par ce qui a échoué. La **relève** (*Aufhebung*) a trois sens à la fois : supprimer, conserver, élever ; la figure suivante garde ce que la précédente avait de juste. L'exigence que Panis formule pour le critère de préférence (la position meilleure doit reprendre tout ce que la précédente expliquait et que rien n'a contesté) a la même allure que la relève. La différence est que, chez Hegel, le parcours s'achève dans le savoir absolu, tandis que, chez Panis, le terme est toujours provisoire. Rappel : la triade « thèse, antithèse, synthèse » n'est pas la formule de Hegel (voir le piège dans « Les grands courants »).",
+          t: "Pour comprendre ce que Panis retient de Hegel et ce qu'il ne retient pas, il faut deux notions de la *Phénoménologie*. La **négation déterminée** désigne le fait qu'une figure de la conscience, quand elle échoue à son propre critère, ne débouche pas sur un néant mais sur une figure nouvelle, déterminée par ce qui a échoué. La **relève** (*Aufhebung*) a trois sens à la fois : supprimer, conserver, élever ; la figure suivante garde ce que la précédente avait de juste. L'exigence que Panis formule pour le critère de préférence (la position meilleure doit reprendre tout ce que la précédente expliquait et que rien n'a contesté) a la même allure que la relève. La différence est que, chez Hegel, le parcours s'achève dans le savoir absolu, tandis que, chez Panis, le terme est toujours provisoire. Rappel : la triade « thèse, antithèse, synthèse » n'est pas la formule de Hegel (voir le piège dans « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »).",
         },
         { b: "h", t: "Les sciences reconstructrices" },
         {
@@ -390,7 +390,7 @@ export const dialectiqueRationalite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On peut objecter à la thèse que l'exposé successif de positions concurrentes ne joue pas nécessairement un rôle de preuve. Il existerait un « discours dialectique », qui compare des positions dans l'ordre d'un apprentissage, dont la démonstration ne serait qu'une application particulière ; les exemples de la section précédente ne seraient alors pas des démonstrations, et leur portée serait limitée. Panis passe en revue les interprétations possibles de ce discours : celles qu'il juge erronées, puis les fonctions qu'il juge légitimes. Le chapitre « Justifier une thèse » donne la définition du discours dialectique et de la démonstration (le premier est un genre plus large que la seconde) ; on étudie ici les usages.",
+          t: "On peut objecter à la thèse que l'exposé successif de positions concurrentes ne joue pas nécessairement un rôle de preuve. Il existerait un « discours dialectique », qui compare des positions dans l'ordre d'un apprentissage, dont la démonstration ne serait qu'une application particulière ; les exemples de la section précédente ne seraient alors pas des démonstrations, et leur portée serait limitée. Panis passe en revue les interprétations possibles de ce discours : celles qu'il juge erronées, puis les fonctions qu'il juge légitimes. Le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » donne la définition du discours dialectique et de la démonstration (le premier est un genre plus large que la seconde) ; on étudie ici les usages.",
         },
         { b: "h", t: "Histoire des idées ou démonstration ?" },
         {
@@ -461,7 +461,7 @@ export const dialectiqueRationalite: Chapitre = {
         { b: "h", t: "Les fonctions de l'exposé des opinions chez Aristote, d'après Mansion" },
         {
           b: "p",
-          t: "Panis cite, pour montrer la variété des interprétations possibles, les fonctions que Suzanne Mansion reconnaît à l'exposé et à la critique des philosophies antérieures dans l'œuvre d'Aristote (1961). Telles que Panis les rapporte, elles sont au nombre de six, la troisième étant double.",
+          t: "Panis cite, pour montrer la variété des interprétations possibles, les fonctions que Suzanne Mansion reconnaît à l'exposé et à la critique des philosophies antérieures dans l'œuvre d'Aristote (1961). Telles que Panis les rapporte, elles sont au nombre de six.",
         },
         {
           b: "liste",
@@ -611,7 +611,7 @@ export const dialectiqueRationalite: Chapitre = {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
           t: [
-            "Le Coran demande des raisons à ceux qui se réclament d'une autre communauté : وَقَالُوا۟ لَن يَدْخُلَ ٱلْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَٰرَىٰ تِلْكَ أَمَانِيُّهُمْ قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ إِن كُنتُمْ صَٰدِقِينَ (2:111), « Ils ont dit : “N'entrera au Paradis que celui qui est juif ou chrétien.” Telles sont leurs chimères. Dis : “Apportez votre preuve, si vous êtes véridiques.” » Le verset présuppose qu'il existe une preuve (*burhān*) que des interlocuteurs de communautés différentes peuvent reconnaître comme telle, donc une rationalité minimale commune : c'est l'inverse de « chacun sa logique ».",
+            "Le Coran demande des raisons à ceux qui se réclament d'une autre communauté (2:111, texte arabe dans « Débattre : l'art de la controverse ») : « Ils ont dit : “N'entrera au Paradis que celui qui est juif ou chrétien.” Telles sont leurs chimères. Dis : “Apportez votre preuve, si vous êtes véridiques.” » Le verset présuppose qu'il existe une preuve (*burhān*) que des interlocuteurs de communautés différentes peuvent reconnaître comme telle, donc une rationalité minimale commune : c'est l'inverse de « chacun sa logique ».",
             "La tradition n'est pourtant pas unanime sur l'universalité de la logique. Ghazālī ouvre son *Mustaṣfā* (traité de fondements du droit, début du XIIe siècle) par une introduction de logique, et affirme que qui ne la maîtrise pas ne peut avoir confiance dans ses connaissances ; Ibn Taymiyya (*Al-radd ʿalā al-manṭiqiyyīn*, la « Réfutation des logiciens », XIVe siècle) en critique les définitions et en conteste la nécessité. Voir « Le manṭiq : histoire et place » dans « La logique arabe classique (manṭiq) ».",
           ],
         },
@@ -643,7 +643,7 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "L'idée a une longue histoire. On la rattache à Hobbes, pour qui raisonner c'est calculer (*Léviathan*, ch. 5), et à Hume, pour qui la raison est l'esclave des passions et ne fixe pas les fins, seulement les moyens (*Traité de la nature humaine*, II, 3, 3) ; elle prend sa forme moderne dans la théorie de la décision (von Neumann et Morgenstern, 1944) et dans la sociologie de Max Weber. Dans *Économie et société*, Weber distingue quatre types d'action sociale : rationnelle **en finalité** (les moyens sont choisis pour atteindre un but), rationnelle **en valeur** (l'action est faite pour une valeur, sans égard aux conséquences), **affectuelle** et **traditionnelle**. L'action strictement rationnelle en finalité sert de **type idéal** : on comprend l'action réelle comme une déviation à l'égard de ce qu'un comportement purement rationnel aurait produit. Max Horkheimer (*Éclipse de la raison*, 1947) a nommé « raison instrumentale » le triomphe de cette conception dans la société moderne et l'a critiquée, thème que reprennent les épistémologies du point de vue situé (voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie », section sur Dewey et la critique de la rationalité instrumentale).",
+          t: "L'idée a une longue histoire. On la rattache à Hobbes, pour qui raisonner c'est calculer (*Léviathan*, ch. 5), et à Hume, pour qui la raison est l'esclave des passions et ne fixe pas les fins, seulement les moyens (*Traité de la nature humaine*, II, 3, 3) ; elle prend sa forme moderne dans la théorie de la décision (von Neumann et Morgenstern, 1944) et dans la sociologie de Max Weber. Dans *Économie et société*, Weber distingue quatre types d'action sociale : rationnelle **en finalité** (les moyens sont choisis pour atteindre un but), rationnelle **en valeur** (l'action est faite pour une valeur, sans égard aux conséquences), **affectuelle** et **traditionnelle**. L'action strictement rationnelle en finalité sert de **type idéal** : on comprend l'action réelle comme une déviation à l'égard de ce qu'un comportement purement rationnel aurait produit. Max Horkheimer (*Éclipse de la raison*, 1947) a nommé « raison instrumentale » le triomphe de cette conception dans la société moderne et l'a critiquée, thème que reprennent les épistémologies du point de vue situé (voir, dans « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie », la section « Pragmatisme et injustices épistémiques »).",
         },
         {
           b: "p",
@@ -674,7 +674,7 @@ export const dialectiqueRationalite: Chapitre = {
         { b: "h", t: "Solution 2 : la non-contradiction" },
         {
           b: "p",
-          t: "Seconde idée : définir la rationalité par le principe de non-contradiction. On a vu que la prétention à la non-contradiction interne est immanente à toute proposition et que sa satisfaction dépend de la logique déductive. Le contenu des bonnes raisons varierait d'une prétention à l'autre, mais toutes obéiraient en dernière instance aux principes de la logique déductive : **diversité des contenus, identité de l'articulation**.",
+          t: "Seconde idée : définir la rationalité par le principe de non-contradiction. Toute proposition prétend à la non-contradiction interne (voir « La prétention à la validité et à l'universalité »), et cette prétention se satisfait par la logique déductive. Le contenu des bonnes raisons varierait d'une prétention à l'autre, mais toutes obéiraient en dernière instance aux principes de la logique déductive : **diversité des contenus, identité de l'articulation**.",
         },
         {
           b: "cartes",
@@ -690,7 +690,7 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "Deuxième argument : la conclusion d'un raisonnement risqué ne contredit pas ses prémisses, mais on peut, des **mêmes prémisses**, tirer plusieurs conclusions contradictoires (c'est le cas des inductions concurrentes ; voir « Justifier une thèse » à la section sur les raisonnements risqués). Si l'on se contentait de ce concept minimal de rationalité, des individus vivant dans le même monde pourraient avoir des conceptions radicalement différentes et être tous tenus pour rationnels. On obtiendrait une **unification formelle** (au niveau des règles logiques) mais un **éclatement du contenu**. La cohérence est condition nécessaire, non suffisante, de la rationalité ; le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » (section « Cohérentisme et non-contradiction ») traite le même point pour la justification.",
+          t: "Deuxième argument : la conclusion d'un raisonnement risqué ne contredit pas ses prémisses, mais on peut, des **mêmes prémisses**, tirer plusieurs conclusions contradictoires (c'est le cas des inductions concurrentes ; voir « Justifier une thèse : de la preuve à la démonstration dialectique » à la section sur les raisonnements risqués). Si l'on se contentait de ce concept minimal de rationalité, des individus vivant dans le même monde pourraient avoir des conceptions radicalement différentes et être tous tenus pour rationnels. On obtiendrait une **unification formelle** (au niveau des règles logiques) mais un **éclatement du contenu**. La cohérence est condition nécessaire, non suffisante, de la rationalité ; le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » (section « Cohérentisme et non-contradiction ») traite le même point pour la justification.",
         },
         {
           b: "thm",
@@ -749,7 +749,7 @@ export const dialectiqueRationalite: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Objection : un cercle ?", t: "On définit la rationalité par la démonstration dialectique, que l'on justifie par sa propre rationalité. C'est exactement le cercle assumé de la section « Une démonstration circulaire » : le test est la comparaison avec les autres solutions (instrumentale, non-contradiction), dont la solution 3 résout des problèmes sans qu'elles résolvent aucun des siens." },
-            { titre: "Objection : la prémisse « seule la dialectique »", t: "La prémisse 4 n'est pas évidente. Elle repose sur l'examen, dans le chapitre « Justifier une thèse », des autres procédures de preuve (déduction, preuve réflexive, discussion), jugées insuffisantes ou incomplètes. Si une procédure nouvelle satisfaisait à la prétention de vérisimilitude, elle ferait tomber la prémisse. C'est le sens de l'indexation sur « l'état actuel des connaissances »." },
+            { titre: "Objection : la prémisse « seule la dialectique »", t: "La prémisse 4 n'est pas évidente. Elle repose sur l'examen, dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique », des autres procédures de preuve (déduction, preuve réflexive, discussion), jugées insuffisantes ou incomplètes. Si une procédure nouvelle satisfaisait à la prétention de vérisimilitude, elle ferait tomber la prémisse. C'est le sens de l'indexation sur « l'état actuel des connaissances »." },
             { titre: "Objection : les raisons ordinaires", t: "Un témoin qui dit qu'il pleut donne-t-il une « conclusion de démonstration dialectique » ? Ce n'est pas nécessaire : une bonne raison est une raison qui peut entrer dans une démonstration où sa position est comparée à celles de ses rivales, non une démonstration elle-même." },
             { titre: "Objection : trop de rationalité ?", t: "Exiger la comparaison avec les rivales connues rend irrationnels beaucoup d'actes quotidiens, accomplis sans comparer. La réponse est que le critère s'applique à qui prétend à la validité et s'engage dans une justification ; la partie « Unité de la raison » précise le cas de l'action." },
           ],
@@ -757,7 +757,7 @@ export const dialectiqueRationalite: Chapitre = {
         {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
-          t: "Les juristes et les théologiens connaissent depuis longtemps une procédure d'élimination des rivales : *al-sabr wa-l-taqsīm*, « l'examen et la division ». Pour trouver la cause (*ʿilla*) d'une règle, on énumère toutes les causes candidates, puis on élimine celles qui ne conviennent pas ; ce qui reste est retenu. Elle ressemble à la preuve apagogique de Lalande (exclure toutes les thèses alternatives), dont Panis distingue sa démonstration dialectique (voir « Justifier une thèse »). Les usūlistes distinguent précisément le cas où la division est **exhaustive par la raison** (« ou bien A, ou bien non-A »), qui donne une conclusion certaine (*qaṭʿī*), et celui où l'énumération résulte d'une **recherche** (*istiqrāʾ*), qui ne donne qu'une conclusion probable (*ẓannī*), parce que rien ne garantit qu'on ait épuisé les candidates. C'est très exactement la différence entre prétendre exclure toutes les thèses possibles et seulement les thèses connues.",
+          t: "Les juristes et les théologiens connaissent depuis longtemps une procédure d'élimination des rivales : *al-sabr wa-l-taqsīm*, « l'examen et la division ». Pour trouver la cause (*ʿilla*) d'une règle, on énumère toutes les causes candidates, puis on élimine celles qui ne conviennent pas ; ce qui reste est retenu. Elle ressemble à la preuve apagogique de Lalande (exclure toutes les thèses alternatives), dont Panis distingue sa démonstration dialectique (voir « Justifier une thèse : de la preuve à la démonstration dialectique »). Les usūlistes distinguent précisément le cas où la division est **exhaustive par la raison** (« ou bien A, ou bien non-A »), qui donne une conclusion certaine (*qaṭʿī*), et celui où l'énumération résulte d'une **recherche** (*istiqrāʾ*), qui ne donne qu'une conclusion probable (*ẓannī*), parce que rien ne garantit qu'on ait épuisé les candidates. C'est très exactement la différence entre prétendre exclure toutes les thèses possibles et seulement les thèses connues.",
         },
         {
           b: "retenir",
@@ -777,7 +777,7 @@ export const dialectiqueRationalite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La solution 3 du chapitre précédent donne à la théorie de la rationalité sa forme : on peut parler d'**unité de la raison** sans nier la **diversité des rationalités** et sans tomber dans le relativisme. Cette section dit à quel niveau se situe l'unité, ce qu'est une attitude rationnelle quand on agit sur un savoir imparfait, et quelle théorie de l'intelligence s'en dégage.",
+          t: "La solution 3 de la section précédente donne à la théorie de la rationalité sa forme : on peut parler d'**unité de la raison** sans nier la **diversité des rationalités** et sans tomber dans le relativisme. Cette section dit à quel niveau se situe l'unité, ce qu'est une attitude rationnelle quand on agit sur un savoir imparfait, et quelle théorie de l'intelligence s'en dégage.",
         },
         { b: "h", t: "Deux niveaux : des raisons variables, une règle commune" },
         {
@@ -873,7 +873,7 @@ export const dialectiqueRationalite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Conformément à sa méthode, Panis applique le critère de préférence à la démonstration dialectique elle-même : il en dégage les insuffisances et vérifie si d'autres positions les comblent. Le chapitre « Justifier une thèse » (section « Limites, écueils et objections : justifier n'est pas choisir ») en donne le détail (pas de hiérarchie entre prétentions, problèmes non mesurables, part de subjectivité, nécessité d'une discussion rationnelle). On se limite ici à ce qui touche la **rationalité** et le statut de la thèse, puis on examine l'objection de l'autoréfutation dans le cas de la Théorie critique.",
+          t: "Conformément à sa méthode, Panis applique le critère de préférence à la démonstration dialectique elle-même : il en dégage les insuffisances et vérifie si d'autres positions les comblent. Le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » (section « Limites, écueils et objections : justifier n'est pas choisir ») en donne le détail (pas de hiérarchie entre prétentions, problèmes non mesurables, part de subjectivité, nécessité d'une discussion rationnelle). On se limite ici à ce qui touche la **rationalité** et le statut de la thèse, puis on examine l'objection de l'autoréfutation dans le cas de la Théorie critique.",
         },
         { b: "h", t: "L'emboîtement des procédures et la réflexivité" },
         {
@@ -910,7 +910,7 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "L'échappatoire est la révision de la prétention à la validité : prétendre non à la vérité absolue ni à une validité purement hypothétique, mais à une position **meilleure** ou **plus vérisimilaire** que les concurrentes connues, et utiliser le critère de préférence. On évite ainsi, dit Panis, l'ambition absolutiste irréaliste sans tomber dans un relativisme autocontradictoire. Le détail de l'échappatoire est dans le chapitre de logique « Justifier une thèse ».",
+          t: "L'échappatoire est la révision de la prétention à la validité : prétendre non à la vérité absolue ni à une validité purement hypothétique, mais à une position **meilleure** ou **plus vérisimilaire** que les concurrentes connues, et utiliser le critère de préférence. On évite ainsi, dit Panis, l'ambition absolutiste irréaliste sans tomber dans un relativisme autocontradictoire. Le détail de l'échappatoire est dans le chapitre de logique « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         { b: "h", t: "Un art de penser" },
         {
@@ -928,7 +928,7 @@ export const dialectiqueRationalite: Chapitre = {
         { b: "h", t: "Une pensée naturelle, une « raison effective »" },
         {
           b: "p",
-          t: "Dans sa conclusion, Panis affirme que les procédés de la démonstration dialectique n'ont rien d'artificiel. Ce sont des procédés que nous utilisons spontanément ; ils sont employés par de nombreux auteurs sans être thématisés, et ils pourraient avoir un statut **a priori**, en rendant possible l'acquisition des autres concepts de la raison (voir « A priori et a posteriori » dans « Les sources du savoir »). La justification de la démonstration dialectique ne bouleverse donc pas nos habitudes ni nos intuitions : elle les **explicite et les légitime**. La perspective du travail est **normative**, mais sa portée est **descriptive** : le travail décrit la « pensée naturelle ». Si elle se présentait d'abord comme la fondation d'une pensée dialectique à construire, cette pensée est déjà réalisée. L'« art de penser » n'est pas un savoir-faire ajouté, à la manière du langage ou de la lecture, mais un savoir-faire à améliorer, comme la respiration ou l'écoute.",
+          t: "Dans sa conclusion, Panis affirme que les procédés de la démonstration dialectique n'ont rien d'artificiel. Ce sont des procédés que nous utilisons spontanément ; ils sont employés par de nombreux auteurs sans être thématisés, et ils pourraient avoir un statut **a priori**, en rendant possible l'acquisition des autres concepts de la raison (voir « A priori et a posteriori » dans « Les sources du savoir : perception, raison, a priori et innéité »). La justification de la démonstration dialectique ne bouleverse donc pas nos habitudes ni nos intuitions : elle les **explicite et les légitime**. La perspective du travail est **normative**, mais sa portée est **descriptive** : le travail décrit la « pensée naturelle ». Si elle se présentait d'abord comme la fondation d'une pensée dialectique à construire, cette pensée est déjà réalisée. L'« art de penser » n'est pas un savoir-faire ajouté, à la manière du langage ou de la lecture, mais un savoir-faire à améliorer, comme la respiration ou l'écoute.",
         },
         {
           b: "p",
@@ -981,17 +981,17 @@ export const dialectiqueRationalite: Chapitre = {
         },
         {
           b: "p",
-          t: "Le raisonnement de Panis a la forme suivante : (1) la prétention à la validité est indexée sur l'état actuel des connaissances ; (2) une thèse ainsi indexée n'entre pas en contradiction avec la finitude qu'elle affirme ; donc (3) le faillibilisme n'est pas autoréfutant. Il pratique ce que le dernier chapitre appelle un **faillibilisme rationnel** : la remise en cause des évidences et la poursuite illimitée de la recherche. Un adorniste pourrait répondre que cette réponse trahit ce qui fait la force de la critique : elle remplace l'embarras assumé, qui force à penser, par une norme d'acceptabilité qui rassure. À toi de juger : l'avantage de la réponse de Panis est qu'elle rend la Théorie critique cohérente, son coût est qu'elle exige de renoncer à la prétention de dire le tout de la domination ; Adorno, lui, tient à cette prétention.",
+          t: "Le raisonnement de Panis a la forme suivante : (1) la prétention à la validité est indexée sur l'état actuel des connaissances ; (2) une thèse ainsi indexée n'entre pas en contradiction avec la finitude qu'elle affirme ; donc (3) le faillibilisme n'est pas autoréfutant. Il rend ainsi possible un **faillibilisme rationnel**, qui admet la remise en cause des évidences et la poursuite illimitée de la recherche sans se détruire lui-même. Un adorniste pourrait répondre que cette réponse trahit ce qui fait la force de la critique : elle remplace l'embarras assumé, qui force à penser, par une norme d'acceptabilité qui rassure. À toi de juger : l'avantage de la réponse de Panis est qu'elle rend la Théorie critique cohérente, son coût est qu'elle exige de renoncer à la prétention de dire le tout de la domination ; Adorno, lui, tient à cette prétention.",
         },
         {
           b: "rem",
           titre: "La preuve réflexive",
-          t: "La preuve réflexive (typologie des autocontradictions, jugée inédite par Panis) justifie de manière **indubitable, non infaillible**, des propositions fondamentales : la non-contradiction, des procédures de la démonstration (la déduction), l'objection d'inconsistance. Elle est exposée dans le chapitre « Justifier une thèse » (section « La preuve réflexive et le critère de présupposition ») ; les recueils d'*insolubilia* qui l'ont précédée (voir « Les solutions arabes et médiévales » dans la logique « Paradoxes et vérité ») existaient sans volonté critique ou systématique. Voir aussi « La preuve réflexive (Hösle, Kuhlmann) et l'autofondation du principe de non-contradiction » dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ».",
+          t: "La preuve réflexive (typologie des autocontradictions, jugée inédite par Panis) justifie de manière **indubitable, non infaillible**, des propositions fondamentales : la non-contradiction, des procédures de la démonstration (la déduction), l'objection d'inconsistance. Elle est exposée dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » (section « La preuve réflexive et le critère de présupposition ») ; les recueils d'*insolubilia* qui l'ont précédée (voir « Les solutions arabes et médiévales » dans la logique « Paradoxes et vérité ») existaient sans volonté critique ou systématique. Voir aussi « La preuve réflexive (Hösle, Kuhlmann) et l'autofondation du principe de non-contradiction » dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ».",
         },
         { b: "h", t: "Une métaphysique faillible" },
         {
           b: "p",
-          t: "Sous finitude, il n'existe **aucun point de vue justifié en dehors d'un processus d'apprentissage** : le passé, le présent et l'horizon du sujet connaissant sont faits d'un tel processus (le milieu où évolue le sujet, éventuellement avec l'Être, le temps ou le langage ordinaire). D'où ce que Panis appelle une « métaphysique critique », au sens de Kant : un système des présupposés et des conditions a priori de la connaissance, exprimé ici dans la logique des processus d'apprentissage. Il rapproche cela du **constructivisme** (Jean-Louis Le Moigne, *Les épistémologies constructivistes*, 1995 ; voir « Constructivisme (Piaget, Vico, radical et trivial) » dans « Les grands courants »).",
+          t: "Sous finitude, il n'existe **aucun point de vue justifié en dehors d'un processus d'apprentissage** : le passé, le présent et l'horizon du sujet connaissant sont faits d'un tel processus (le milieu où évolue le sujet, éventuellement avec l'Être, le temps ou le langage ordinaire). D'où ce que Panis appelle une « métaphysique critique », au sens de Kant : un système des présupposés et des conditions a priori de la connaissance, exprimé ici dans la logique des processus d'apprentissage. Il rapproche cela du **constructivisme** (Jean-Louis Le Moigne, *Les épistémologies constructivistes*, 1995 ; voir « Constructivisme (Piaget, Vico, radical et trivial) » dans « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »).",
         },
         {
           b: "p",
@@ -1056,7 +1056,7 @@ export const dialectiqueRationalite: Chapitre = {
       options: [
         o("Parce que le problème de la justification concerne aussi sa propre argumentation : ne pas appliquer la solution la démentirait", "C'est l'argument de l'autofondation.", true),
         o("Parce que c'est une règle de logique qui permet de démontrer n'importe quoi", "Panis exclut cette lecture : c'est une exigence de cohérence, non une règle de démonstration universelle.", false),
-        o("Parce qu'Aristote l'exigeait dans les Topiques", "Aucun passage d'Aristote n'est invoqué en ce sens.", false),
+        o("Parce qu'Aristote l'exigeait dans les Topiques", "L'argument de l'autofondation est logique : il porte sur la cohérence de la thèse avec sa propre conclusion, non sur une autorité.", false),
         o("Pour abréger la thèse", "L'argument est logique, non pratique.", false),
       ],
     },
@@ -1244,6 +1244,16 @@ export const dialectiqueRationalite: Chapitre = {
         o("Aucune : ce sont deux noms du même défaut", "Panis les distingue.", false),
         o("La pétition de principe est un cercle herméneutique", "Ce dernier concerne la compréhension, pas la preuve.", false),
         o("Le cercle d'autofondation est une règle de déduction", "Ce n'est pas une règle d'inférence.", false),
+      ],
+    },
+    {
+      id: "e39", niveau: 3, notions: ["verisimilitude"], type: "qcm",
+      question: "Dans l'argument de la solution 3, quelle prémisse est la plus discutable, et sur quoi Panis l'appuie-t-il ?",
+      options: [
+        o("« Seule la démonstration dialectique permet de satisfaire à la prétention à la plus grande vérisimilitude » : elle repose sur l'examen des autres procédures de preuve, jugées insuffisantes dans l'état actuel des connaissances", "C'est la prémisse 4 : une procédure nouvelle qui satisferait à cette prétention la ferait tomber.", true),
+        o("« Les bonnes raisons sont des propositions » : elle est démentie par l'expérience", "Rien ne la conteste : c'est la définition des raisons, posée dans la chaîne de définitions.", false),
+        o("Aucune : la forme de l'argument est invalide, ce qui suffit à le rejeter", "La forme est valide ; ce qui se discute, ce sont les prémisses.", false),
+        o("« Toute proposition prétend à la plus grande vérisimilitude » : Panis la tient pour une pure convention de langage", "Il la présente comme une prétention immanente à toute proposition, comme la non-contradiction, non comme une convention.", false),
       ],
     },
     {

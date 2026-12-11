@@ -101,7 +101,7 @@ export const grandsCourants: Chapitre = {
         {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
-          t: "Le refus de faire des dieux des hommes agrandis rejoint le principe du **tanzīh** (la transcendance de Dieu au-dessus de toute ressemblance), que la théologie islamique appuie sur le verset لَيْسَ كَمِثْلِهِۦ شَىْءٌ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ (42:11), « Rien n'est semblable à Lui, et Il est Celui qui entend et qui voit ». Sur le statut de l'opinion, le Coran dit des polythéistes : وَمَا لَهُم بِهِۦ مِنْ عِلْمٍ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَإِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا (53:28), « Ils n'ont de cela aucune connaissance : ils ne suivent que la conjecture, et la conjecture ne tient lieu en rien de la vérité. » Attention à ne pas assimiler sans nuance la *doxa* grecque et le *ẓann* : les juristes distinguent la conjecture sans fondement, condamnée en matière de croyance, et la présomption forte (*ẓann ghālib*), qui suffit pour agir en droit. Le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » examine ces degrés.",
+          t: "Le refus de faire des dieux des hommes agrandis rejoint le principe du **tanzīh** (la transcendance de Dieu au-dessus de toute ressemblance), que la théologie islamique appuie sur le verset 42:11 (texte arabe dans le chapitre « Sens, référence, vérité et signification »), « Rien n'est semblable à Lui, et Il est Celui qui entend et qui voit ». Sur le statut de l'opinion, le Coran dit des polythéistes : وَمَا لَهُم بِهِۦ مِنْ عِلْمٍ إِن يَتَّبِعُونَ إِلَّا ٱلظَّنَّ وَإِنَّ ٱلظَّنَّ لَا يُغْنِى مِنَ ٱلْحَقِّ شَيْـًٔا (53:28), « Ils n'ont de cela aucune connaissance : ils ne suivent que la conjecture, et la conjecture ne tient lieu en rien de la vérité. » Attention à ne pas assimiler sans nuance la *doxa* grecque et le *ẓann* (la distinction entre conjecture et présomption forte, *ẓann ghālib*, est exposée dans « Savoir, croyance, vérité : définir la connaissance »). Le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » examine ces degrés.",
         },
         {
           b: "h",
@@ -442,7 +442,7 @@ export const grandsCourants: Chapitre = {
         {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
-          t: "Le Coran présente l'homme à la naissance comme dépourvu de savoir actuel et doté d'instruments pour connaître : وَٱللَّهُ أَخْرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمْ لَا تَعْلَمُونَ شَيْـًٔا وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَٰرَ وَٱلْأَفْـِٔدَةَ (16:78), « Allah vous a fait sortir du ventre de vos mères, ne sachant rien, et Il vous a donné l'ouïe, les yeux et les cœurs. » Un autre verset engage la responsabilité de celui qui juge : وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِۦ عِلْمٌ إِنَّ ٱلسَّمْعَ وَٱلْبَصَرَ وَٱلْفُؤَادَ كُلُّ أُو۟لَٰٓئِكَ كَانَ عَنْهُ مَسْـُٔولًا (17:36), « Ne poursuis pas ce dont tu n'as pas connaissance : l'ouïe, la vue et le cœur, de tout cela il sera demandé compte. » Ces versets ne tranchent pas la querelle : l'absence de savoir actuel à la naissance est compatible avec des dispositions naturelles (la tradition parle de *fiṭra*, voir le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »), et le *fuʾād* est entendu par les commentateurs comme le cœur ou l'intellect. La tradition aristotélicienne arabe (Avicenne, Averroès) reprend, pour l'intellect en puissance, l'image de la tablette vierge. Le point commun de ces textes est de lier la connaissance à des facultés dont on répond.",
+          t: "Le Coran présente l'homme à la naissance comme dépourvu de savoir actuel et doté d'instruments pour connaître : وَٱللَّهُ أَخْرَجَكُم مِّنۢ بُطُونِ أُمَّهَٰتِكُمْ لَا تَعْلَمُونَ شَيْـًٔا وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَٰرَ وَٱلْأَفْـِٔدَةَ (16:78), « Allah vous a fait sortir du ventre de vos mères, ne sachant rien, et Il vous a donné l'ouïe, les yeux et les cœurs. » Un autre verset (17:36) engage la responsabilité de celui qui juge : on ne doit pas poursuivre ce dont on n'a pas connaissance, car l'ouïe, la vue et le cœur seront interrogés (texte et commentaire dans le chapitre « Savoir, croyance, vérité : définir la connaissance »). Ces versets ne tranchent pas la querelle : l'absence de savoir actuel à la naissance est compatible avec des dispositions naturelles (la tradition parle de *fiṭra*, voir le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »), et le *fuʾād* est entendu par les commentateurs comme le cœur ou l'intellect. La tradition aristotélicienne arabe (Avicenne, Averroès) reprend, pour l'intellect en puissance, l'image de la tablette vierge. Le point commun de ces textes est de lier la connaissance à des facultés dont on répond.",
         },
         {
           b: "retenir",
@@ -779,7 +779,7 @@ export const grandsCourants: Chapitre = {
         },
         {
           b: "p",
-          t: "Avec Rolando Garcia (*Psychogenèse et histoire des sciences*, 1983), Piaget soutient que les mêmes mécanismes de construction se retrouvent dans l'histoire des sciences et dans le développement de l'enfant : un **fait** est toujours le résultat d'une composition entre ce que fournissent les objets et ce que construit le sujet. Cette idée met en cause la possibilité d'obtenir toujours des relations purement objectives. Thomas Kuhn dit avoir été marqué par la lecture de Piaget. En 1975, à Royaumont, Piaget a débattu de l'innéité avec Noam Chomsky, qui défendait des structures du langage largement innées (voir le chapitre « Langage, pensée, cognition et traduction » du domaine « Philosophie du langage »).",
+          t: "Avec Rolando Garcia (*Psychogenèse et histoire des sciences*, 1983), Piaget soutient que les mêmes mécanismes de construction se retrouvent dans l'histoire des sciences et dans le développement de l'enfant : un **fait** est toujours le résultat d'une composition entre ce que fournissent les objets et ce que construit le sujet. Cette idée met en cause la possibilité d'obtenir toujours des relations purement objectives. Thomas Kuhn dit avoir été marqué par la lecture de Piaget. Son débat de 1975 avec Chomsky sur l'innéité est exposé dans le chapitre « Les sources du savoir : perception, raison, a priori et innéité ».",
         },
         {
           b: "h",
@@ -1044,8 +1044,8 @@ export const grandsCourants: Chapitre = {
         },
         {
           b: "rem",
-          titre: "À transmettre : le faillibilisme",
-          t: "Peirce est aussi l'inventeur du **faillibilisme** : toute connaissance, même la mieux établie, est révisable, et on peut avoir des raisons de croire sans certitude absolue. La notion est définie et discutée au chapitre « Finitude cognitive et faillibilisme », où elle s'oppose à l'infaillibilisme (le savoir exige la certitude) et au scepticisme (on ne sait rien).",
+          titre: "Peirce et le faillibilisme",
+          t: "Peirce est aussi l'inventeur du **faillibilisme** (toute connaissance est révisable) : la notion est définie et discutée au chapitre « Finitude cognitive et faillibilisme ».",
         },
         {
           b: "h",

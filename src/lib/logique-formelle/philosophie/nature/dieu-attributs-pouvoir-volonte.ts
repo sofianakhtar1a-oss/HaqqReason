@@ -255,11 +255,7 @@ export const dieuAttributsPouvoirVolonte: Chapitre = {
         { b: "h", t: "L'obstruction mutuelle et le Coran" },
         {
           b: "p",
-          t: "Le **tamānuʿ** (obstruction mutuelle) est un argument voisin et classique du kalām : si A veut que Zayd soit vivant et B qu'il soit mort, ou bien les deux volontés s'accomplissent (contradiction), ou bien aucune (les deux sont impuissants), ou bien une seule (celle qui l'emporte est Dieu, l'autre ne l'est pas). Les commentateurs le rattachent à deux versets. La même forme sert à al-Jubbāʾī pour limiter le pouvoir divin : voir « Dieu, obligation et mensonge divin ».",
-        },
-        {
-          b: "p",
-          t: "لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ (21:22) : « S'il y avait dans les deux (le ciel et la terre) d'autres divinités que Dieu, les deux seraient corrompus. Gloire à Dieu, Seigneur du Trône, au-dessus de ce qu'ils décrivent ! »",
+          t: "Le **tamānuʿ** (obstruction mutuelle) est un argument voisin et classique du kalām : si A veut que Zayd soit vivant et B qu'il soit mort, ou bien les deux volontés s'accomplissent (contradiction), ou bien aucune (les deux sont impuissants), ou bien une seule (celle qui l'emporte est Dieu, l'autre ne l'est pas). Les commentateurs le rattachent à deux versets : 21:22 (« S'il y avait dans les deux d'autres divinités que Dieu, les deux seraient corrompus »), cité dans « Prédication et prétention à la validité », et 23:91 : La même forme sert à al-Jubbāʾī pour limiter le pouvoir divin : voir « Dieu, obligation et mensonge divin ».",
         },
         {
           b: "p",
@@ -599,7 +595,7 @@ export const dieuAttributsPouvoirVolonte: Chapitre = {
         },
         {
           b: "p",
-          t: "فَعَّالٌ لِّمَا يُرِيدُ (85:16) : « Il fait ce qu'Il veut. » ; إِنَّمَآ أَمْرُهُۥٓ إِذَآ أَرَادَ شَيْـًٔا أَن يَقُولَ لَهُۥ كُن فَيَكُونُ (36:82) : « Son commandement, quand Il veut quelque chose, est de lui dire : Sois ! et elle est. »",
+          t: "فَعَّالٌ لِّمَا يُرِيدُ (85:16) : « Il fait ce qu'Il veut. » Voir aussi 36:82 (« Sois ! et elle est »), cité dans « Actes de langage, implicature et communication ».",
         },
         {
           b: "piege",
@@ -649,45 +645,11 @@ export const dieuAttributsPouvoirVolonte: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La parole est, avec les attributs négatifs et l'universalité du pouvoir, l'un des principaux points de discorde entre ashʿarites et muʿtazilites. La question est la même que pour tout attribut (est-il réel ?), avec un enjeu de plus : le Coran, parole de Dieu, est-il créé ?",
-        },
+          t: "La parole est, avec les attributs négatifs et l'universalité du pouvoir, l'un des principaux points de discorde entre ashʿarites et muʿtazilites. La question est la même que pour tout attribut (est-il réel ?), avec un enjeu de plus : le Coran, parole de Dieu, est-il créé ? Le verset 4:164 (« Dieu a adressé Sa parole à Moïse, directement »), cité dans « Langage, pensée, cognition et traduction », est l'appui scripturaire commun.",
+        },        { b: "h", t: "Deux doctrines de la parole" },
         {
           b: "p",
-          t: "وَرُسُلًا قَدْ قَصَصْنَٰهُمْ عَلَيْكَ مِن قَبْلُ وَرُسُلًا لَّمْ نَقْصُصْهُمْ عَلَيْكَ وَكَلَّمَ ٱللَّهُ مُوسَىٰ تَكْلِيمًا (4:164) : « Il y a des messagers dont Nous t'avons déjà raconté l'histoire, et des messagers dont Nous ne t'avons pas raconté l'histoire ; et Dieu a adressé Sa parole à Moïse, directement. »",
-        },
-        { b: "h", t: "La thèse muʿtazilite : la parole est créée" },
-        {
-          b: "p",
-          t: "Pour le Qāḍī ʿAbd al-Jabbār (*al-Mughnī*, 7/3), la parole de Dieu est **du même genre que la nôtre** : des lettres et des sons séparés, un accident que Dieu crée dans des corps pour qu'il soit entendu et compris. Dire que Dieu est « parlant », c'est dire qu'Il crée la parole. La révélation se fait de même : Dieu crée la parole, l'ange l'entend et la transmet au prophète. Comme toutes les actions de Dieu sont originées, le Coran est **originé** (*ḥādith*, créé). D'où la formule *khalq al-Qurʾān*, « la création du Coran ».",
-        },
-        {
-          b: "histoire",
-          titre: "La mihna",
-          t: "La doctrine du Coran créé fut imposée sous le calife abbasside al-Maʾmūn : c'est l'« épreuve » (*mihna*), de 833 environ à 848 environ, où les savants furent interrogés sur la question. Ahmad b. Ḥanbal (m. 241/855) s'y opposa et devint le symbole de la résistance. L'enjeu théologique n'est pas le prestige d'une doctrine, mais la nature de la révélation : un énoncé produit dans le temps, ou un attribut de Dieu ?",
-        },
-        { b: "h", t: "La thèse ashʿarite : la parole intérieure" },
-        {
-          b: "p",
-          t: "Pour al-Ījī et les ashʿarites, la parole de Dieu est un **attribut éternel**, la **parole intérieure** (*kalām nafsī*), sens unique qui subsiste dans l'essence. Le **kalām lafẓī**, la parole verbale (suite de sons et de lettres), est la **manière dont ce sens est exprimé** : il est créé. Cette distinction permet de dire à la fois que le Coran est parole de Dieu et que sa récitation, en lettres et en sons, est créée.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Kalām nafsī", t: "Parole intérieure, éternelle, sens unique, attribut de l'essence. Elle se diversifie selon ses rattachements (ordre, interdiction, information)." },
-            { titre: "Kalām lafẓī", t: "Parole verbale : lettres et sons, suite de sons qui s'écoulent, créée. C'est l'expression (*ʿibāra*) du sens intérieur." },
-          ],
-        },
-        {
-          b: "p",
-          t: "Les ashʿarites appuient la distinction sur l'expérience : chez l'homme aussi, il y a une parole **intérieure**, que la langue n'exprime qu'ensuite. On cite à ce sujet un vers souvent attribué au poète al-Akhṭal (l'attribution est discutée) : la parole est dans le cœur, la langue n'en est que l'indice. Les māturīdites tiennent aussi une parole éternelle.",
-        },
-        {
-          b: "p",
-          t: "وَإِنْ أَحَدٌ مِّنَ ٱلْمُشْرِكِينَ ٱسْتَجَارَكَ فَأَجِرْهُ حَتَّىٰ يَسْمَعَ كَلَٰمَ ٱللَّهِ ثُمَّ أَبْلِغْهُ مَأْمَنَهُۥ ذَٰلِكَ بِأَنَّهُمْ قَوْمٌ لَّا يَعْلَمُونَ (9:6) : « Si l'un des associateurs te demande protection, accorde-la-lui jusqu'à ce qu'il entende la parole de Dieu ; puis fais-le parvenir en lieu sûr. Il en est ainsi parce que ce sont des gens qui ne savent pas. »",
-        },
-        {
-          b: "p",
-          t: "Ce verset est lu par les deux camps : on entend la parole de Dieu en entendant le Coran récité. Les ashʿarites en concluent que « parole de Dieu » se dit aussi de l'expression ; les muʿtazilites, que cette parole est ce que Dieu a produit.",
+          t: "Pour les muʿtazilites, la parole de Dieu est créée (le Coran est créé) ; pour al-Ījī et les ashʿarites, c'est un attribut éternel, le **kalām nafsī** (parole intérieure), dont les lettres et les sons récités (**kalām lafẓī**) sont l'expression créée. Les arguments, l'histoire (la *mihna*) et les autres écoles sont expliqués dans « Langage, pensée, cognition et traduction » : on ne garde ici que ce qui touche au pouvoir et à la volonté. Le verset 9:6 (« jusqu'à ce qu'il entende la parole de Dieu »), cité dans ce chapitre, est lu par les deux camps."
         },
         {
           b: "rem",

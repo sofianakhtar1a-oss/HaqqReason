@@ -122,15 +122,15 @@ export const sourcesDuSavoir: Chapitre = {
           titre: "La lune qui nous suit",
           t: "Quand tu marches, la lune paraît t'accompagner. C'est un effet de sa distance : à quelque 384 000 kilomètres, elle reste pratiquement dans la même direction quand tu avances de quelques mètres, alors que les arbres et les maisons proches changent de direction à chaque pas. Elle ne suit personne : l'apparence vient d'un rapport de distances. Le même mécanisme de correction par la raison, et non par une autre apparence, vaut pour la pierre qui, lâchée du haut d'une tour, semble tomber en ligne droite alors qu'elle partage le mouvement de la Terre ; cet exemple (repris de Feyerabend, *Contre la méthode*, 1975) est analysé au chapitre « Faillibilisme et histoire des réfutations » du domaine « Philosophie des sciences ».",
         },
-        { b: "h", t: "Un fondationnisme empiriste" },
+        { b: "h", t: "Un fondationnalisme empiriste" },
         {
           b: "def",
-          titre: "fondationnisme empiriste",
-          t: "Le **fondationnisme empiriste** soutient que toute connaissance du monde repose sur les sensations : une proposition serait fondée si on peut la rapporter à elles. Sa devise scolastique est *nihil est in intellectu quod non prius fuerit in sensu* (« rien n'est dans l'intellect qui ne soit d'abord dans les sens »), que l'on rattache à la tradition aristotélicienne et que reprend l'empirisme de Locke. Leibniz y ajoute *nisi ipse intellectus* (« sauf l'intellect lui-même ») : voir le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie ».",
+          titre: "fondationnalisme empiriste",
+          t: "Le **fondationnalisme empiriste** soutient que toute connaissance du monde repose sur les sensations : une proposition serait fondée si on peut la rapporter à elles. Sa devise scolastique est *nihil est in intellectu quod non prius fuerit in sensu* (« rien n'est dans l'intellect qui ne soit d'abord dans les sens »), que l'on rattache à la tradition aristotélicienne et que reprend l'empirisme de Locke. Leibniz y ajoute *nisi ipse intellectus* (« sauf l'intellect lui-même ») : voir le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie ».",
         },
         {
           b: "p",
-          t: "Russell (1912) en tire une version précise. Une vérité qui ne fait qu'énoncer ce qu'une expérience directe donne (« cette tache est rouge ») jouit, dit-il, d'une évidence de premier genre : l'évidence maximale, qui la garantit contre l'erreur. Si toute connaissance du monde pouvait se ramener à de telles vérités, on tiendrait le fondement cherché.",
+          t: "Russell (1912) en tire une version précise. Une vérité qui ne fait qu'énoncer ce qu'une expérience directe donne (« cette tache est rouge ») jouit, dit-il, de l'évidence du plus haut degré, qui la met à l'abri de l'erreur. Si toute connaissance du monde pouvait se ramener à de telles vérités, on tiendrait le fondement cherché.",
         },
         {
           b: "p",
@@ -146,7 +146,7 @@ export const sourcesDuSavoir: Chapitre = {
             "Les sources classiques du savoir sont les sens, l'introspection, la mémoire, la raison et le témoignage ; la tradition sunnite compte les sens sains, le rapport véridique et la raison (*asbāb al-ʿilm*).",
             "La sensation est l'expérience immédiate ; le stimulus est l'événement physique qui la provoque ; elle est une interprétation, apprise et modifiable, non un reflet.",
             "La sensation s'impose à celui qui l'éprouve ; la proposition qui la décrit se conteste. Aristote, Russell et Peirce y voient la part de certitude de l'expérience.",
-            "Le fondationnisme empiriste fait des sensations le sol de toute connaissance ; il laisse mal à l'aise les mathématiques et la logique.",
+            "Le fondationnalisme empiriste fait des sensations le sol de toute connaissance ; il laisse mal à l'aise les mathématiques et la logique.",
           ],
         },
       ],
@@ -157,7 +157,7 @@ export const sourcesDuSavoir: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Faire des sensations le sol de toute connaissance, c'est affirmer que ce qu'elles donnent vaut pour tous et reflète les choses. Trois objections se succèdent, et il faut ne pas les confondre. L'ordre de l'exposé suit celui d'une démonstration dialectique, de la thèse la plus forte aux difficultés qui amènent la suivante, et non l'ordre chronologique de l'histoire des idées.",
+          t: "Faire des sensations le sol de toute connaissance, c'est affirmer que ce qu'elles donnent vaut pour tous et reflète les choses. Trois objections se succèdent, et il faut ne pas les confondre. L'ordre de l'exposé suit celui de la démonstration dialectique de Sylvain Panis (*La démonstration dialectique*, thèse, 2007), dont ce chapitre reprend une partie des arguments : de la thèse la plus forte aux difficultés qui amènent la suivante, et non l'ordre chronologique de l'histoire des idées.",
         },
         {
           b: "cartes",
@@ -176,7 +176,7 @@ export const sourcesDuSavoir: Chapitre = {
         {
           b: "def",
           titre: "pyrrhonisme",
-          t: "Le **pyrrhonisme** (de Pyrrhon d'Élis, vers 360-270 avant J.-C.) est le scepticisme d'**enquête** (*skepsis* : examen). Le pyrrhonien n'affirme pas que la connaissance est impossible, ce qui serait déjà une thèse dogmatique ; il constate que, sur chaque question, des raisons opposées se valent, et il suspend son jugement. Il en attend la tranquillité de l'âme (*ataraxie*). Les arguments d'Agrippa et la suite de la tradition sont étudiés au chapitre « Scepticisme, doute et relativisme ».",
+          t: "Le **pyrrhonisme** est le scepticisme d'**enquête** : sur chaque question, des raisons opposées se valent, et l'on suspend son jugement. Les modes sont étudiés au chapitre « Scepticisme, doute et relativisme ».",
         },
         {
           b: "liste",
@@ -384,7 +384,7 @@ export const sourcesDuSavoir: Chapitre = {
         {
           b: "ex",
           titre: "Le lapin-canard et l'ornithorynque",
-          t: "Le dessin ambigu « lapin-canard » (connu depuis la fin du XIXᵉ siècle, étudié par le psychologue Joseph Jastrow en 1899, repris par Wittgenstein dans les *Recherches philosophiques*, seconde partie, XI) se voit tantôt comme une tête de lapin, tantôt comme une tête de canard, selon ce qu'on attend. Les Européens, quand ils découvrirent l'ornithorynque à la fin du XVIIIᵉ siècle, le tinrent pour un castor ou pour un canard, selon leurs théories ; cet épisode est analysé au chapitre « Faillibilisme et histoire des réfutations ». Kuhn en tire une formule : deux hommes qui reçoivent les mêmes impressions rétiniennes peuvent voir des choses différentes, et deux hommes aux impressions différentes peuvent voir la même chose. Il cite aussi les astronomes qui, après Copernic, voient des changements dans un ciel qu'on croyait immuable.",
+          t: "Le dessin ambigu « lapin-canard » (connu depuis la fin du XIXᵉ siècle, étudié par le psychologue Joseph Jastrow en 1899, repris par Wittgenstein dans les *Recherches philosophiques*, seconde partie, XI) se voit tantôt comme une tête de lapin, tantôt comme une tête de canard, selon ce qu'on attend. Quand les naturalistes européens reçurent les premiers spécimens d'ornithorynque, à la fin du XVIIIᵉ siècle, plusieurs y virent un montage (un bec de canard cousu sur un corps de mammifère) plutôt qu'un animal authentique, selon ce que leurs théories leur permettaient d'admettre ; cet épisode est analysé au chapitre « Faillibilisme et histoire des réfutations ». Kuhn en tire une formule : deux hommes qui reçoivent les mêmes impressions rétiniennes peuvent voir des choses différentes, et deux hommes aux impressions différentes peuvent voir la même chose. Il cite aussi les astronomes qui, après Copernic, voient des changements dans un ciel qu'on croyait immuable.",
         },
         {
           b: "p",
@@ -413,7 +413,7 @@ export const sourcesDuSavoir: Chapitre = {
         {
           b: "piege",
           titre: "Contradictoire ou simplement différent ?",
-          t: "L'argument ne vaut que pour des jugements **exclusifs** l'un de l'autre. « C'est une tête de lapin » et « c'est une tête de canard » ne se contredisent pas : le dessin supporte les deux lectures. En revanche « c'est un castor » et « ce n'est pas un castor » s'excluent, et une même sensation de l'animal a pu appuyer chacun. C'est dans ce second cas que D fait problème. La conception se supprime elle-même : en rendant valides des contradictoires, elle viole le principe dont dépend la validité qu'elle prétend définir.",
+          t: "L'argument ne vaut que pour des jugements **exclusifs** l'un de l'autre. « C'est une tête de lapin » et « c'est une tête de canard » ne se contredisent pas : le dessin supporte les deux lectures. En revanche « c'est un animal authentique » et « c'est un montage » s'excluent, et une même sensation de l'animal a pu appuyer chacun. C'est dans ce second cas que D fait problème. La conception se supprime elle-même : en rendant valides des contradictoires, elle viole le principe dont dépend la validité qu'elle prétend définir.",
         },
         {
           b: "retenir",
@@ -522,12 +522,12 @@ export const sourcesDuSavoir: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Si les sensations ne fondent pas la connaissance, une autre source reste en lice : la **raison**. Le rationaliste soutient qu'elle possède ses propres principes, qu'elle ne tient pas de l'expérience et sans lesquels aucune expérience ne pourrait être pensée. Ce sont les **principes premiers** : l'identité, la non-contradiction, le tiers exclu, et chez Leibniz la raison suffisante. Le débat commence très tôt. Dans la lecture de Maurice Sachot, que ce chapitre expose sans la faire sienne, Parménide d'Élée (début du Vᵉ siècle avant J.-C.) en serait le découvreur ; le chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » du domaine « Philosophie des sciences » présente l'ensemble de cette lecture et la lecture dominante, qui voit dans le Poème une thèse sur l'être. Ici l'on s'attache aux principes eux-mêmes.",
+          t: "Si les sensations ne fondent pas la connaissance, une autre source reste en lice : la **raison**. Le rationaliste soutient qu'elle possède ses propres principes, qu'elle ne tient pas de l'expérience et sans lesquels aucune expérience ne pourrait être pensée. Ce sont les **principes premiers** : l'identité, la non-contradiction, le tiers exclu, et chez Leibniz la raison suffisante. Le débat commence très tôt : dans la lecture de Maurice Sachot, que ce chapitre expose sans la faire sienne, Parménide d'Élée en serait le découvreur. Sa réponse au relativisme est présentée au chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie », et la lecture de Sachot, face à la lecture dominante (celle d'un Poème sur l'être), au chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » du domaine « Philosophie des sciences ». Ici l'on s'attache aux principes eux-mêmes.",
         },
         { b: "h", t: "Vérité-règle et vérité-contenu" },
         {
           b: "p",
-          t: "Pour Sachot, ce que Parménide nomme la **vérité** (*alètheia*) n'est pas un contenu de proposition : ce sont les **règles** que doit respecter toute pensée qui veut être vraie. Le contenu de nos propositions sur le monde relève de l'**opinion** (*doxa*), révisable. Parménide emploie les adjectifs *alèthès* et *etètumos* (« véridique », « véritable ») pour qualifier ce qui respecte ces règles. On a ainsi deux notions : une **vérité-règle**, condition formelle de toute énonciation vraie, et une **vérité-contenu**, ce que dit chaque proposition.",
+          t: "Rappel : pour Sachot, l'*alètheia* de Parménide désigne les règles de la pensée vraie, et non un contenu, qui relève de la *doxa* révisable (voir le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »). On a ainsi deux notions, que ce chapitre emploie : une **vérité-règle**, condition formelle de toute énonciation vraie, et une **vérité-contenu**, ce que dit chaque proposition.",
         },
         {
           b: "p",
@@ -634,7 +634,7 @@ export const sourcesDuSavoir: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Dans la lecture de Sachot, la vérité (*alètheia*) de Parménide est un ensemble de règles de la pensée vraie (vérité-règle), distinct du contenu des propositions, qui relève de la doxa (vérité-contenu).",
+            "Vérité-règle (condition formelle de toute pensée vraie, dans la lecture de Sachot) et vérité-contenu (ce que dit chaque proposition) sont deux notions distinctes.",
             "Principe d'existence : l'existence en tant que telle ne se nie pas ; corollaire : l'inexistence se conçoit, ne se constate pas. Avoir une idée n'est pas avoir un existant.",
             "Un axiome est, au sens traditionnel, évident et indémontrable ; au sens moderne, stipulé. La lecture de B 3 et de B 5 par Sachot est personnelle et contestée.",
             "Identité, non-contradiction, tiers exclu : le tiers exclu n'est pas dérivable des deux autres (contre-exemple intuitionniste), et l'on discute du statut de tous trois.",
@@ -665,7 +665,7 @@ export const sourcesDuSavoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Hume (*Enquête sur l'entendement humain*, IV, 1748) range ensemble, d'un côté, les « relations d'idées », que l'on connaît par la seule pensée, qui sont nécessaires et dont la négation est contradictoire, de l'autre les « choses de fait », connues par l'expérience, contingentes. Kant prend un chemin voisin : la nécessité et l'universalité strictes sont pour lui les marques sûres de l'a priori (*Critique de la raison pure*, introduction, II). Les trois couples coïncident alors, sauf dans la case « synthétique a priori » que Kant ajoute.",
+          t: "Pour Hume, les « relations d'idées » sont nécessaires et connues par la seule pensée, les « choses de fait » contingentes et connues par l'expérience (voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »). Kant prend un chemin voisin : la nécessité et l'universalité strictes sont pour lui les marques sûres de l'a priori (*Critique de la raison pure*, introduction, II). Les trois couples coïncident alors, sauf dans la case « synthétique a priori » que Kant ajoute.",
         },
         {
           b: "p",
@@ -844,7 +844,7 @@ export const sourcesDuSavoir: Chapitre = {
         { b: "h", t: "Descartes : idées adventices, factices et innées" },
         {
           b: "p",
-          t: "Dans la troisième *Méditation* (1641), Descartes classe les idées selon leur origine apparente : « les unes me semblent être nées avec moi, les autres être étrangères, les autres être faites par moi-même ».",
+          t: "Dans la troisième *Méditation* (1641), Descartes classe les idées selon leur origine apparente : « les unes me semblent être nées avec moi, les autres être étrangères et venir de dehors, et les autres être faites et inventées par moi-même ».",
         },
         {
           b: "cartes",
@@ -923,12 +923,11 @@ export const sourcesDuSavoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Le *Ménon* ajoute trois temps (80d-86c) : on fait trouver à un esclave ignorant, par de seules questions, la solution du doublement du carré (82b-85b) ; Socrate en conclut que des opinions vraies sont **éveillées** en lui (85c) ; l'esclave possédait donc ce savoir sans le savoir, parce que l'âme l'a de toujours. Platon ne se montre pas dogmatique : Socrate dit qu'il n'affirmerait pas tout cela avec assurance, mais qu'il croit meilleur de chercher que de ne pas chercher (86b-c).",
+          t: "Platon ne se montre pas dogmatique à la fin du *Ménon* : Socrate dit qu'il n'affirmerait pas tout cela avec assurance, mais qu'il croit meilleur de chercher que de ne pas chercher (86b-c). Les réserves sur le caractère guidant des questions sont exposées dans le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie ».",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Objection : les questions sont guidantes", t: "Socrate contient la réponse dans ses questions et trace des figures : l'esclave suit le guide plus qu'il ne retrouve un savoir. Cela affaiblit la prémisse selon laquelle l'esclave n'a reçu aucun apport extérieur (voir le chapitre « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »)." },
             { titre: "Objection : la prémisse 3 du Phédon", t: "Pour l'empiriste, la norme d'égalité se forme **par abstraction** à partir d'expériences d'égalités approchées ; il n'est pas nécessaire de la posséder d'avance. Le désaccord porte sur l'origine de la **perfection** d'un concept : la tire-t-on de l'expérience par idéalisation, ou doit-elle venir d'ailleurs ?" },
             { titre: "Un innéisme sans préexistence", t: "On peut garder l'innéité en renonçant à la vie antérieure de l'âme : Leibniz (dispositions virtuelles), Chomsky (grammaire universelle). Il reste alors à dire d'où vient le fonds inné : de Dieu, de la nature, de l'évolution." },
           ],
@@ -949,7 +948,7 @@ export const sourcesDuSavoir: Chapitre = {
         {
           b: "rem",
           titre: "Ménon, révélation et savoir qu'on ne peut atteindre seul",
-          t: "Le dilemme touche l'apologétique : comment apprend-on ce qu'on ne sait absolument pas ? Si l'inconnu absolu ne se cherche pas, un enseignement venu du dehors peut fournir le point de départ, le concept initial. Le Coran présente ainsi le premier savoir humain comme un enseignement : وَعَلَّمَ ءَادَمَ ٱلْأَسْمَآءَ كُلَّهَا ثُمَّ عَرَضَهُمْ عَلَى ٱلْمَلَٰٓئِكَةِ فَقَالَ أَنۢبِـُٔونِى بِأَسْمَآءِ هَٰٓؤُلَآءِ إِن كُنتُمْ صَٰدِقِينَ (2:31) : « Et Il apprit à Adam tous les noms ; puis Il les présenta aux anges et dit : Informez-Moi des noms de ceux-ci, si vous êtes véridiques. » La question est alors de reconnaître l'enseignement pour ce qu'il est, ce qui ramène à la circularité de la preuve de la prophétie : voir le chapitre « Témoignage, miracle et preuves de la prophétie en islam ». Pour l'inconnu absolu chez Rāzī, voir « Paradoxes de la connaissance ». La remarque de Jean Alphonse selon laquelle la réminiscence relèverait d'un rapport de l'existant « endocosmique » à l'être devenant, parallèle à l'intuition, est une thèse d'auteur formulée dans son vocabulaire propre ; elle ne repose pas sur un argument indépendant, et on la signale sans l'adopter.",
+          t: "Le dilemme touche l'apologétique : comment apprend-on ce qu'on ne sait absolument pas ? Si l'inconnu absolu ne se cherche pas, un enseignement venu du dehors peut fournir le point de départ, le concept initial. Le Coran présente ainsi le premier savoir humain comme un enseignement (2:31, dont le texte arabe est donné dans le chapitre « Le langage et le signe ») : « Et Il apprit à Adam tous les noms ; puis Il les présenta aux anges et dit : Informez-Moi des noms de ceux-ci, si vous êtes véridiques. » La question est alors de reconnaître l'enseignement pour ce qu'il est, ce qui ramène à la circularité de la preuve de la prophétie : voir le chapitre « Témoignage, miracle et preuves de la prophétie en islam ». Pour l'inconnu absolu chez Rāzī, voir « Paradoxes de la connaissance ». La remarque de Jean Alphonse selon laquelle la réminiscence relèverait d'un rapport de l'existant « endocosmique » à l'être devenant, parallèle à l'intuition, est une thèse d'auteur formulée dans son vocabulaire propre ; elle ne repose pas sur un argument indépendant, et on la signale sans l'adopter.",
         },
         { b: "h", t: "Fiṭra et pacte primordial dans la tradition islamique" },
         {
@@ -958,11 +957,11 @@ export const sourcesDuSavoir: Chapitre = {
         },
         {
           b: "p",
-          t: "فَأَقِمْ وَجْهَكَ لِلدِّينِ حَنِيفًا فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا لَا تَبْدِيلَ لِخَلْقِ ٱللَّهِ ذَٰلِكَ ٱلدِّينُ ٱلْقَيِّمُ وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ (30:30) : « Tourne ton visage vers la religion, en croyant droit : c'est la nature originelle sur laquelle Dieu a créé les hommes. Il n'y a pas de changement dans la création de Dieu. Telle est la religion de droiture, mais la plupart des gens ne savent pas. »",
+          t: "Sourate 30, verset 30 (texte arabe dans le chapitre « Dialectes, familles de langues et étymologie (linguistique) ») : « Tourne ton visage vers la religion, en croyant droit : c'est la nature originelle sur laquelle Dieu a créé les hommes. Il n'y a pas de changement dans la création de Dieu. Telle est la religion de droiture, mais la plupart des gens ne savent pas. »",
         },
         {
           b: "p",
-          t: "وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ أَلَسْتُ بِرَبِّكُمْ قَالُوا۟ بَلَىٰ شَهِدْنَآ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَٰمَةِ إِنَّا كُنَّا عَنْ هَٰذَا غَٰفِلِينَ (7:172) : « Et quand ton Seigneur tira des reins des fils d'Adam leur descendance et les fit témoigner contre eux-mêmes : Ne suis-Je pas votre Seigneur ? Ils dirent : Si, nous en témoignons. De peur que vous ne disiez, au Jour de la résurrection : Nous étions inattentifs à cela. »",
+          t: "Sourate 7, verset 172 (texte arabe dans le chapitre « L'être, l'existence et l'essence ») : « Et quand ton Seigneur tira des reins des fils d'Adam leur descendance et les fit témoigner contre eux-mêmes : Ne suis-Je pas votre Seigneur ? Ils dirent : Si, nous en témoignons. De peur que vous ne disiez, au Jour de la résurrection : Nous étions inattentifs à cela. »",
         },
         {
           b: "p",
@@ -986,7 +985,7 @@ export const sourcesDuSavoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Reste l'idée intéressante : on connaît du non-sensible par **analogie** et par **parabole**. Le Coran emploie couramment les paraboles (*amthāl*) comme voie de compréhension : وَتِلْكَ ٱلْأَمْثَٰلُ نَضْرِبُهَا لِلنَّاسِ وَمَا يَعْقِلُهَآ إِلَّا ٱلْعَٰلِمُونَ (29:43) : « Telles sont les paraboles que Nous proposons aux hommes ; mais seuls les savants les comprennent. » Elles donnent à penser l'invisible à partir de ce qu'on voit. La limite, que la tradition ne cache pas, est la même que celle de toute analogie : elle éclaire sans prouver, et suppose une ressemblance qu'il faut justifier.",
+          t: "Reste l'idée intéressante : on connaît du non-sensible par **analogie** et par **parabole**. Le Coran emploie couramment les paraboles (*amthāl*) comme voie de compréhension (29:43, texte arabe dans le chapitre « Vocabulaire sémantique et sémiotique ») : « Telles sont les paraboles que Nous proposons aux hommes ; mais seuls les savants les comprennent. » Elles donnent à penser l'invisible à partir de ce qu'on voit. La limite, que la tradition ne cache pas, est la même que celle de toute analogie : elle éclaire sans prouver, et suppose une ressemblance qu'il faut justifier.",
         },
         { b: "h", t: "Construire les catégories : Piaget, Kant et l'épigenèse" },
         {

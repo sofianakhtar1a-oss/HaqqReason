@@ -113,7 +113,7 @@ export const lingSonsEcriture: Chapitre = {
         {
           b: "rem",
           titre: "Ce qu'il faut nuancer",
-          t: "Le lien entre un son et ce qu'il signifie reste **arbitraire** au sens de Saussure (voir le chapitre « Le langage et le signe ») : rien dans le son [sœʁ] ne désigne la sœur. On a pourtant montré de faibles biais d'association entre sons et formes ou sensations (Wolfgang Köhler, 1929, avec les mots *takete* et *maluma* ; Ramachandran et Hubbard, 2001, avec *bouba* et *kiki*). Ces biais n'expliquent pas le vocabulaire ; ils montrent que le son n'est pas totalement indifférent. Les mots qui imitent des bruits (onomatopées) relèvent du chapitre « Analogie, formation des mots et emprunts (linguistique) ».",
+          t: "Le lien entre un son et ce qu'il signifie reste **arbitraire** au sens de Saussure (voir le chapitre « Le langage et le signe ») : rien dans le son [sœʁ] ne désigne la sœur. On a pourtant montré de faibles biais d'association entre sons et formes (voir « Analogie, formation des mots et emprunts (linguistique) », section « Formations spontanées : onomatopée, redoublement, métathèse »). Ces biais n'expliquent pas le vocabulaire ; ils montrent que le son n'est pas totalement indifférent. Les mots qui imitent des bruits (onomatopées) relèvent du chapitre « Analogie, formation des mots et emprunts (linguistique) ».",
         },
         { b: "h", t: "Le nombre des sons est-il borné ?" },
         {
@@ -250,7 +250,7 @@ export const lingSonsEcriture: Chapitre = {
           b: "def",
           titre: "accent de groupe et clitiques",
           t: [
-            "Dauzat classe les langues selon la force de l'accent d'intensité : maximum en italien (*pópolo*), minimum en français. Un fait important : l'accent ne porte pas sur un mot isolé mais sur un **groupe** de mots. Les mots faibles, comme les pronoms et les articles, s'appuient sur le mot qui les suit (**proclitiques** : *il vient*) ou qui les précède (**enclitiques** : *vient-il*), et ne forment avec lui qu'une unité de prononciation.",
+            "Dauzat classe les langues selon la force de l'accent d'intensité : maximum en italien (*pópolo*), minimum en français. Un fait important : l'accent ne porte pas sur un mot isolé mais sur un **groupe** de mots. Les mots faibles, comme les pronoms et les articles, s'appuient sur un mot voisin et ne forment avec lui qu'une unité de prononciation (proclitiques et enclitiques : voir « Le mot, l'idée et le changement de sens (linguistique) », section « Unité du mot »).",
             "Le français a ainsi, selon la description moderne, un accent fixe sur la dernière syllabe prononcée de chaque groupe rythmique, et pas d'accent lexical qui distinguerait deux mots. Les voyelles atones s'y affaiblissent : le *e* d'*arbre* devient muet, c'est une voyelle réduite.",
           ],
         },
@@ -499,7 +499,7 @@ export const lingSonsEcriture: Chapitre = {
         {
           b: "rem",
           titre: "Les mots « demi-savants »",
-          t: "Des mots comme *humble* (latin *humilis*) montrent un traitement partiel : l'intercalaire *b* est un phénomène populaire, mais l'ensemble ne suit pas toute la chaîne qu'aurait suivie un mot héréditaire. Dauzat soutient qu'il n'y a pas d'intermédiaire réel : un mot est savant ou ne l'est pas, mais il appartient à des couches différentes. Les doublets (*frêle* et *fragile*, du même latin *fragilis*) illustrent la juxtaposition de deux voies. L'étude des mots savants est reprise dans le chapitre « Analogie, formation des mots et emprunts (linguistique) ».",
+          t: "Des mots comme *humble* (latin *humilis*) montrent un traitement partiel : l'intercalaire *b* est un phénomène populaire, mais l'ensemble ne suit pas toute la chaîne qu'aurait suivie un mot héréditaire. Dauzat soutient qu'il n'y a pas d'intermédiaire réel : un mot est savant ou ne l'est pas, mais il appartient à des couches différentes. L'étude des mots savants est reprise dans le chapitre « Analogie, formation des mots et emprunts (linguistique) ».",
         },
         { b: "h", t: "Des synthèses : les mêmes tendances dans des langues sans lien" },
         {
@@ -525,7 +525,7 @@ export const lingSonsEcriture: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Ce que Dauzat avait déjà vu", t: "Les lois phonétiques sont régulières ; l'analogie et l'emprunt expliquent la plupart des exceptions ; l'évolution des sons est un fait normal." },
-            { titre: "Ce que la linguistique a précisé depuis", t: "La régularité est une hypothèse de méthode, nuancée par la diffusion mot par mot (*diffusion lexicale*, William Wang, 1969) ; le changement vient de la variation et de la perception autant que de l'articulation ; le contexte social joue un rôle central (Labov)." },
+            { titre: "Ce que la linguistique a précisé depuis", t: "La régularité est une hypothèse de méthode, nuancée par la diffusion mot par mot (*diffusion lexicale* : voir « Linguistique : naissance et courants (Dauzat) », section « Objections et écoles ») ; le changement vient de la variation et de la perception autant que de l'articulation ; le contexte social joue un rôle central (Labov)." },
             { titre: "Ce que Dauzat n'a pas pu voir", t: "La notion de **phonème** et l'étude des systèmes de sons (Prague, années 1930), la phonologie générative (Chomsky et Halle, *The Sound Pattern of English*, 1968), l'existence de langues entièrement gestuelles, l'étude acoustique par ordinateur." },
           ],
         },
@@ -754,7 +754,7 @@ export const lingSonsEcriture: Chapitre = {
         {
           b: "rem",
           titre: "L'école et la correction : l'hypothèse de Mohl",
-          t: "Dauzat rapporte l'hypothèse de Friedrich Mohl : l'instituteur romain aurait rétabli en Gaule et en Espagne la diphtongue latine *au*, contractée en *o* dans le latin parlé, mais non en Italie, parce que les élèves celtes et ibères, conscients de mal prononcer, étaient plus sensibles à la correction que les écoliers latins. L'exemple actuel est le contraste entre élèves de province et élèves de Paris. L'hypothèse est ancienne et discutée ; elle illustre un principe vérifié depuis par la sociolinguistique : la correction réussit là où les locuteurs **se sentent en défaut** vis-à-vis d'une norme prestigieuse.",
+          t: "Dauzat rapporte l'hypothèse de F. G. Mohl : l'instituteur romain aurait rétabli en Gaule et en Espagne la diphtongue latine *au*, contractée en *o* dans le latin parlé, mais non en Italie, parce que les élèves celtes et ibères, conscients de mal prononcer, étaient plus sensibles à la correction que les écoliers latins. L'exemple actuel est le contraste entre élèves de province et élèves de Paris. L'hypothèse est ancienne et discutée ; elle illustre un principe vérifié depuis par la sociolinguistique : la correction réussit là où les locuteurs **se sentent en défaut** vis-à-vis d'une norme prestigieuse.",
         },
         {
           b: "ex",
@@ -774,7 +774,7 @@ export const lingSonsEcriture: Chapitre = {
         },
         {
           b: "p",
-          t: "Dauzat applique ce principe à l'enseignement de la grammaire : la lettre est le signe graphique, souvent infidèle, d'un son ; les lois du langage sont les mêmes pour les langues littéraires et les parlers ; beaucoup d'idiomes vivent sans être écrits, aucun sans être parlé. En patois, *pti* (petit) fait *ptit* au féminin, par addition d'un *t*. Au Moyen Âge, l'orthographe correspondait à la prononciation, et l'*e* muet marquait le féminin à l'œil comme à l'oreille : aujourd'hui, seule la consonne finale le distingue à l'oreille. Considérer l'*e* muet comme marque du féminin est donc un **artefact de l'écriture**. La pédagogie de la grammaire est traitée dans le chapitre « Grammaire, logique et norme (linguistique) ».",
+          t: "Dauzat applique ce principe à l'enseignement de la grammaire : la lettre est le signe graphique, souvent infidèle, d'un son ; les lois du langage sont les mêmes pour les langues littéraires et les parlers ; beaucoup d'idiomes vivent sans être écrits, aucun sans être parlé. En patois, *pti* (petit) fait *ptit* au féminin, par addition d'un *t*., ce qui fait du *e* muet du féminin un artefact de l'écriture : le détail est dans « Grammaire, logique et norme (linguistique) », section « Pédagogie grammaticale ».",
         },
         {
           b: "retenir",
