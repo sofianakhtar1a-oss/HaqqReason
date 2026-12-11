@@ -343,7 +343,7 @@ export const ijiRaisonValeur: Chapitre = {
           items: [
             { titre: "Les premiers muʿtazilites : valeur intrinsèque aux deux pôles", t: "Ḥusn et qubḥ sont intrinsèques à l'acte. C'est un objectivisme **fort**. Voir ci-dessous pour leur identité." },
             { titre: "Abū al-Ḥusayn al-Baṣrī : qubḥ intrinsèque, ḥusn par défaut", t: "Seul le qubḥ est un attribut inhérent à l'acte. C'est un objectivisme **asymétrique**. Voir la section qui lui est consacrée." },
-            { titre: "Les jubbāʾites : valeur par aspects et considérations", t: "Pas de valeur intrinsèque ; ḥusn et qubḥ viennent d'aspects (*wujūh*) et de considérations (*iʿtibārāt*). C'est un objectivisme **relationnel**. Exemple d'al-Ījī : frapper un orphelin est ḥasan si c'est pour le corriger, qabīḥ si c'est pour le tourmenter ; le coup est l'acte, l'aspect (correction ou torture) fait la valeur. Les jubbāʾites sont Abū ʿAlī al-Jubbāʾī (m. 303/915) et ses disciples, dont son fils Abū Hāshim (m. 321/933)." },
+            { titre: "Les jubbāʾites : valeur par aspects et considérations", t: "Pas de valeur intrinsèque ; ḥusn et qubḥ viennent d'aspects (*wujūh*) et de considérations (*iʿtibārāt*). C'est un objectivisme **relationnel**. Son exemple de l'orphelin frappé pour le corriger ou pour le tourmenter est analysé dans « Les muʿtazilites : aspects et valeur objective ». Les jubbāʾites sont Abū ʿAlī al-Jubbāʾī (m. 303/915) et ses disciples, dont son fils Abū Hāshim (m. 321/933)." },
           ],
         },
         {
@@ -645,7 +645,7 @@ export const ijiRaisonValeur: Chapitre = {
         { b: "h", t: "La rétribution comme habitude" },
         {
           b: "p",
-          t: "Les muʿtazilites tirent une conséquence de l'objectivité de la valeur : si les actes sont objectivement ḥasan ou qabīḥ, Dieu doit récompenser et punir, sous peine de contredire sa sagesse. L'Écriture, disent-ils, renforce la conclusion : Dieu a promis de punir ; ne pas punir serait mentir ; or le mensonge est rationnellement impossible pour Lui. Cette thèse est le troisième des cinq principes muʿtazilites, selon l'ordre de ʿAbd al-Jabbār : l'unicité (*tawḥīd*), la justice (*ʿadl*), la promesse et la menace (*al-waʿd wa-l-waʿīd*), la position intermédiaire (*al-manzila bayna l-manzilatayn*), l'ordre du bien et l'interdiction du mal (*al-amr bi-l-maʿrūf*).",
+          t: "Les muʿtazilites tirent une conséquence de l'objectivité de la valeur : si les actes sont objectivement ḥasan ou qabīḥ, Dieu doit récompenser et punir, sous peine de contredire sa sagesse. L'Écriture, disent-ils, renforce la conclusion : Dieu a promis de punir ; ne pas punir serait mentir ; or le mensonge est rationnellement impossible pour Lui. Cette thèse est celle de la promesse et de la menace (*al-waʿd wa-l-waʿīd*), troisième des cinq principes muʿtazilites présentés dans « L'éthique du kalām : cadre, sources et auteurs ».",
         },
         {
           b: "liste",
@@ -664,7 +664,7 @@ export const ijiRaisonValeur: Chapitre = {
         {
           b: "def",
           titre: "qiyās al-ghāʾib ʿalā l-shāhid",
-          t: "Le **qiyās al-ghāʾib ʿalā l-shāhid** est l'analogie qui juge l'invisible (*al-ghāʾib*, Dieu) d'après le visible (*al-shāhid*, les créatures). Les deux écoles se la reprochent. Selon la thèse, al-Ījī la commet quand il juge louable à l'égard de Dieu ce qui est louable entre humains (ne pas exécuter sa menace), ce que les ashʿarites reprochent aux muʿtazilites (al-Āmidī, *Abkār al-afkār*, 2/414). Sur l'analogie comme schéma d'argumentation et son sophisme, voir « Les schémas d'argumentation, un par un » (Argumentation formelle) ; sur le tamthīl, voir « Induction, analogie, absurde » (La logique arabe classique).",
+          t: "Le **qiyās al-ghāʾib ʿalā l-shāhid** est l'analogie du visible à l'invisible (voir « L'éthique du kalām : cadre, sources et auteurs » ; son application au mensonge divin est étudiée dans « Dieu, obligation et mensonge divin »). Les deux écoles se la reprochent. Selon la thèse, al-Ījī la commet quand il juge louable à l'égard de Dieu ce qui est louable entre humains (ne pas exécuter sa menace), ce que les ashʿarites reprochent aux muʿtazilites (al-Āmidī, *Abkār al-afkār*, 2/414). Sur l'analogie comme schéma d'argumentation et son sophisme, voir « Les schémas d'argumentation, un par un » (Argumentation formelle) ; sur le tamthīl, voir « Induction, analogie, absurde » (La logique arabe classique).",
         },
         { b: "h", t: "Bilan : ce que l'argument établit" },
         {

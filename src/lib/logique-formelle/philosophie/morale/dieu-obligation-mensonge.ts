@@ -51,7 +51,7 @@ export const dieuObligationMensonge: Chapitre = {
             { titre: "(a) Dieu peut-Il mentir ?", t: "Possibilité et effectivité ; voir les sections sur le mensonge divin." },
             { titre: "(b) Peut-Il guider ou égarer ?", t: "Guidance et égarement, avec le tawfīq et le khidhlān de la section sur la grâce." },
             { titre: "(c) Agit-Il en vue d'une fin ?", t: "Cause (*ʿilla*) et but (*gharaḍ*) : voir « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) »." },
-            { titre: "(d) Que veut dire sa justice ?", t: "Le principe de justice (*ʿadl*) : section « Dieu et le qabīḥ »." },
+            { titre: "(d) Que veut dire sa justice ?", t: "Le principe de justice (*ʿadl*) : section « Dieu et le qabīḥ : un même énoncé, deux raisons »." },
             { titre: "(e) Que veut dire sa sagesse ?", t: "Même chapitre de finalité et de sagesse divines." },
             { titre: "(f) Que veut dire sa royauté ?", t: "Le *mulk* : souveraineté sur les créatures, discutée dans « Obligation et pouvoir ; rétribution »." },
           ],
@@ -61,7 +61,7 @@ export const dieuObligationMensonge: Chapitre = {
           titre: "Un chapitre à lire avec ceux du pouvoir et de la parole",
           t: "L'universalité du pouvoir divin et la parole éternelle sont établies dans le chapitre « Dieu, pouvoir et volonté chez al-Ījī » (domaine « Philosophie de la nature »). Ce chapitre-ci ne garde du pouvoir que ses enjeux éthiques ; pour la place de la science, du pouvoir et de la volonté dans l'action humaine, voir « Al-Ījī : kasb, motif et responsabilité ».",
         },
-        { b: "h", t: "Cinq positions sur le pouvoir de Dieu face aux actes qualifiés" },
+        { b: "h", t: "Quatre limites au pouvoir de Dieu, d'inspiration éthique" },
         {
           b: "p",
           t: "Pour établir que le pouvoir de Dieu englobe tout ce qui est contingent, al-Ījī doit réfuter plusieurs positions qui l'excluent d'une partie du monde. Quatre d'entre elles ont un fondement éthique. Elles se comprennent mieux côte à côte.",
@@ -203,21 +203,11 @@ export const dieuObligationMensonge: Chapitre = {
         { b: "h", t: "La raison muʿtazilite : justice, sagesse et principes" },
         {
           b: "p",
-          t: "Pour les muʿtazilites, attribuer le qabīḥ à Dieu contredit la **justice** (*ʿadl*), deuxième de leurs cinq principes (*uṣūl*). Le Qāḍī ʿAbd al-Jabbār précise que la justice divine porte sur ce qui est permis ou non à Dieu (*Sharḥ al-uṣūl al-khamsa*, p. 301).",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "1. Tawḥīd", t: "L'unicité de Dieu." },
-            { titre: "2. ʿAdl", t: "La justice : Dieu ne fait pas le mal et fait le meilleur. C'est elle qui engage la morale des actes divins." },
-            { titre: "3. Al-waʿd wa-l-waʿīd", t: "La promesse et la menace." },
-            { titre: "4. Al-manzila bayna l-manzilatayn", t: "La position intermédiaire (statut du grand pécheur)." },
-            { titre: "5. Al-amr bi-l-maʿrūf wa-l-nahy ʿan al-munkar", t: "Ordonner le bien, interdire le blâmable." },
-          ],
+          t: "Pour les muʿtazilites, attribuer le qabīḥ à Dieu contredit la **justice** (*ʿadl*), deuxième de leurs cinq principes (*uṣūl* ; leur liste est donnée dans « L'éthique du kalām : cadre, sources et auteurs »), celui qui engage la morale des actes divins. Le Qāḍī ʿAbd al-Jabbār précise que la justice divine porte sur ce qui est permis ou non à Dieu (*Sharḥ al-uṣūl al-khamsa*, p. 301).",
         },
         {
           b: "p",
-          t: "Dire « Dieu est juste et sage », selon le Qāḍī, c'est dire qu'Il ne fait ni ne choisit le qabīḥ et qu'Il s'acquitte de ce qui Lui incombe : tous ses actes sont ḥasan. Le qabīḥ s'applique donc *en droit* aux actes divins, ce qui est précisément ce que nient les ashʿarites. Pourquoi, alors, Dieu ne le choisit-Il pas ? Le Qāḍī répond par deux attributs : l'omniscience et l'autosuffisance (*ghinā*).",
+          t: "Dire « Dieu est juste et sage », selon le Qāḍī, c'est dire qu'Il ne fait ni ne choisit le qabīḥ et qu'Il s'acquitte de ce qui Lui incombe : tous ses actes sont ḥasan. Le qabīḥ s'applique donc *en droit* aux actes divins, ce qui est précisément ce que nient les ashʿarites. Pourquoi, alors, Dieu ne le choisit-Il pas ? Le Qāḍī répond par deux attributs : l'omniscience et l'autosuffisance (*ghinā*). Al-Ījī résume cette réponse en trois raisons pour lesquelles Dieu s'abstient du qabīḥ : Il en connaît le qubḥ, Il n'en a pas besoin, Il sait qu'Il en est indépendant ; elles valent, pour les muʿtazilites, pour l'agent contingent comme pour l'agent nécessaire.",
         },
         {
           b: "argument",
@@ -273,8 +263,8 @@ export const dieuObligationMensonge: Chapitre = {
           b: "ex",
           titre: "« Il n'est pas interrogé sur ce qu'Il fait »",
           t: [
-            "لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ (sourate al-Anbiyāʾ, 21:23)",
-            "Traduction : « Il n'est pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés. »",
+            "Coran 21:23 (sourate al-Anbiyāʾ) : « Il n'est pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés. »",
+            "Le texte arabe de ce verset est donné dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ».",
           ],
         },
         {
@@ -315,7 +305,7 @@ export const dieuObligationMensonge: Chapitre = {
         {
           b: "histoire",
           titre: "Kant : pas d'impératif pour une volonté sainte",
-          t: "On retrouve l'intuition ashʿarite dans la philosophie morale moderne : pour Kant (*Fondation de la métaphysique des mœurs*, 1785, section 2), les impératifs ne valent que pour des volontés imparfaites, que le devoir contraint ; une volonté parfaitement bonne, la volonté divine, n'a pas d'impératif, car elle accorde déjà par nature ses vouloirs à la loi. La comparaison n'est qu'un parallèle : chez Kant, le devoir reste un fait de raison qui commande aux êtres finis, alors que chez al-Ījī c'est l'absence d'un supérieur qui l'exclut.",
+          t: "Kant tient que les impératifs ne valent que pour des volontés imparfaites : une volonté parfaitement bonne n'en a pas (voir « Déontologie et conséquentialisme », section « Kant : impératif catégorique, humanité comme fin, devoir envers soi »). Le parallèle est lointain : chez al-Ījī, c'est l'absence d'un supérieur qui exclut l'obligation, non la perfection de la volonté.",
         },
         {
           b: "p",
@@ -379,12 +369,7 @@ export const dieuObligationMensonge: Chapitre = {
         {
           b: "rem",
           titre: "Un accord sur les concepts, un désaccord sur le fondement",
-          t: "Al-Ījī admet l'existence de certains concepts (grâce, devoirs) mais rejette leur justification : pour lui la source des valeurs est le commandement divin, qui ne vise pas Dieu, donc ces valeurs ne s'appliquent pas à Lui. Les muʿtazilites tiennent à des valeurs objectives communes à Dieu et à l'homme. On retrouve ici le dilemme d'Euthyphron, présenté dans « Métaéthique, valeurs et faits » et rappelé dans « Ḥusn et qubḥ : définitions et trois sens » : les ashʿarites prennent la branche du commandement ; les muʿtazilites celle de la valeur préalable, tout en la rattachant à l'intellect que Dieu a donné.",
-        },
-        {
-          b: "histoire",
-          titre: "Hourani : un intuitionnisme avant la lettre ?",
-          t: "George F. Hourani a rapproché l'éthique du Qāḍī ʿAbd al-Jabbār de l'intuitionnisme éthique britannique (Moore, Prichard, Ross) : des vérités morales objectives, connues par intuition de la raison, non réductibles à des faits ni à des attitudes (*Islamic Rationalism*, 1971 ; *Reason and Tradition in Islamic Ethics*, 1985, p. 98-107). Le rapprochement éclaire la structure, non l'identité des doctrines : le Qāḍī est un théologien qui fonde les devoirs de Dieu sur sa justice et sa sagesse. Selon la lecture qu'en propose la thèse de référence, son réalisme éthique est *théiste* ; voir « Les muʿtazilites : aspects et valeur objective ».",
+          t: "Al-Ījī admet l'existence de certains concepts (grâce, devoirs) mais rejette leur justification : pour lui la source des valeurs est le commandement divin, qui ne vise pas Dieu, donc ces valeurs ne s'appliquent pas à Lui. Les muʿtazilites tiennent à des valeurs objectives communes à Dieu et à l'homme. C'est le dilemme d'Euthyphron, présenté dans « Métaéthique, valeurs et faits » et rappelé dans « Ḥusn et qubḥ : définitions et trois sens ».",
         },
         {
           b: "retenir",
@@ -498,7 +483,7 @@ export const dieuObligationMensonge: Chapitre = {
         },
         {
           b: "p",
-          t: "Reste ce que « Dieu dit vrai » veut dire, qui dépend de la doctrine de la parole. Les muʿtazilites nient l'attribut de parole : Dieu est « parlant » en *créant* la parole, de même genre que la nôtre (lettres et sons, accident créé dans des corps) ; le Coran est une parole créée. Les ashʿarites tiennent que la parole est un attribut éternel, la parole intérieure (*kalām nafsī*), distincte des énoncés. La sémantique de la véracité de la parole divine est traitée dans « Sens, référence, vérité et signification », section « Noms divins et véracité de la parole divine ». Ce chapitre ne garde que le versant éthique.",
+          t: "Reste ce que « Dieu dit vrai » veut dire, qui dépend de la doctrine de la parole. Les muʿtazilites font de la parole divine une parole créée ; les ashʿarites, un attribut éternel, la parole intérieure (*kalām nafsī*), expliquée dans « Langage, pensée, cognition et traduction ». La sémantique de la véracité de la parole divine est traitée dans « Sens, référence, vérité et signification », section « Noms divins et véracité de la parole divine ». Ce chapitre ne garde que le versant éthique.",
         },
         { b: "h", t: "Deux raisons muʿtazilites de l'impossibilité" },
         {
@@ -723,7 +708,7 @@ export const dieuObligationMensonge: Chapitre = {
         },
         {
           b: "p",
-          t: "Aucune de ces voies ne caricature l'autre : les muʿtazilites ne diminuent pas Dieu en le soumettant à un devoir, ils donnent à sa fidélité une raison que tous peuvent examiner ; les ashʿarites ne rendent pas Dieu arbitraire, ils font de sa perfection et de sa parole le fondement de la confiance. Un croyant peut y trouver deux fondements complémentaires : la confiance n'est pas suspendue à un seul argument, et chaque argument sait où est sa prémisse fragile. Aux ashʿarites reste l'objection qu'ils doivent à la révélation ce qu'ils lui demandent ; aux muʿtazilites, celle de l'arbitraire de l'analogie du visible à l'invisible. Les deux se retrouvent devant le dilemme d'Euthyphron, sous une forme particulière : Dieu est véridique parce que le mensonge est mauvais, ou le mensonge est mauvais parce que Dieu l'interdit et qu'Il en est incapable ? Voir « Métaéthique, valeurs et faits ».",
+          t: "Aucune de ces voies ne caricature l'autre : les muʿtazilites ne diminuent pas Dieu en le soumettant à un devoir, ils donnent à sa fidélité une raison que tous peuvent examiner ; les ashʿarites ne rendent pas Dieu arbitraire, ils font de sa perfection et de sa parole le fondement de la confiance. Un croyant peut y trouver deux fondements complémentaires : la confiance n'est pas suspendue à un seul argument, et chaque argument sait où est sa prémisse fragile. Aux ashʿarites reste l'objection qu'ils doivent à la révélation ce qu'ils lui demandent ; aux muʿtazilites, celle de l'arbitraire de l'analogie du visible à l'invisible. Les deux se retrouvent devant le dilemme d'Euthyphron (« Métaéthique, valeurs et faits »), sous une forme particulière : Dieu est véridique parce que le mensonge est mauvais, ou le mensonge est mauvais parce que Dieu l'interdit et qu'Il en est incapable ?",
         },
         {
           b: "histoire",

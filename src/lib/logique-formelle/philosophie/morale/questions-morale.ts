@@ -641,7 +641,7 @@ export const questionsMorale: Chapitre = {
         {
           b: "def",
           titre: "les actes ne valent que par les intentions",
-          t: "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ — « Les actes ne valent que par les intentions » (hadith de ʿUmar ; Bukhārī, 1 ; Muslim, 1907).",
+          t: "Le hadith de ʿUmar, « les actes ne valent que par les intentions » (Bukhārī, 1 ; Muslim, 1907), fonde en droit et en éthique musulmans la place de l'intention dans la valeur de l'acte. Son texte arabe, sa traduction et son analyse comme énoncé figurent dans le chapitre « Actes de langage, implicature et communication » (domaine « Philosophie du langage »).",
         },
         { b: "h", t: "Pouvoir et trahison" },
         {

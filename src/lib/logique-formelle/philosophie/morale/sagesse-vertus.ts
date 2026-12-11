@@ -658,7 +658,7 @@ export const sagesseVertus: Chapitre = {
         {
           b: "def",
           titre: "l'âme inspirée",
-          t: "وَنَفْسٍ وَمَا سَوَّىٰهَا فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا — « Par l'âme et Celui qui l'a façonnée, et qui lui a inspiré sa perversité et sa piété » (Coran 91:7-8).",
+          t: "« Par l'âme et Celui qui l'a façonnée, et qui lui a inspiré sa perversité et sa piété » (Coran 91:7-8 ; texte arabe et commentaire dans le chapitre « Âme et volonté dans la tradition islamique »).",
         },
         {
           b: "p",
@@ -917,13 +917,8 @@ export const sagesseVertus: Chapitre = {
           t: "Aristote distingue trois amitiés selon ce qui les fonde : l'**utilité**, le **plaisir** et la **vertu** (*EN*, VIII, 3). Seule la dernière, entre gens de bien semblables, est complète : chacun aime l'autre pour lui-même, et elle dure autant que leur caractère. L'ami est « un autre soi-même » (IX, 4 et 9), et l'homme heureux a besoin d'amis, car l'activité vertueuse se vit mieux en partageant (IX, 9). Sur Épicure, pour qui l'amitié est le plus grand bien que procure la sagesse, voir plus haut. Montaigne en donne la forme extrême, parlant de La Boétie : « Parce que c'était lui, parce que c'était moi » (*Essais*, I, 28).",
         },
         {
-          b: "def",
-          titre: "aimer pour son frère ce qu'on aime pour soi",
-          t: "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ — « Aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même » (al-Bukhārī, 13 ; Muslim, 45).",
-        },
-        {
           b: "p",
-          t: "Le hadith fait de cette générosité réciproque une condition de la foi accomplie. Elle ressemble à la règle d'or, étudiée au chapitre « Déontologie et conséquentialisme ».",
+          t: "Le hadith « aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même » (al-Bukhārī, 13 ; Muslim, 45) fait de cette générosité réciproque une condition de la foi accomplie. Il ressemble à la règle d'or ; son texte arabe et son analyse sont dans le chapitre « Déontologie et conséquentialisme ».",
         },
         { b: "h", t: "Spinoza : la haine vaincue par l'amour" },
         {
@@ -960,12 +955,7 @@ export const sagesseVertus: Chapitre = {
         },
         {
           b: "p",
-          t: "Le Coran fonde la fraternité sur deux plans. Entre croyants : « Les croyants ne sont que des frères : réconciliez vos deux frères » (49:10). Entre tous les hommes, il rappelle l'origine commune et la diversité des peuples, voulue pour qu'ils se connaissent, et il fait de la piété, non de la naissance, le critère d'excellence.",
-        },
-        {
-          b: "def",
-          titre: "afin que vous vous connaissiez",
-          t: "يَٰٓأَيُّهَا ٱلنَّاسُ إِنَّا خَلَقْنَٰكُم مِّن ذَكَرٍ وَأُنثَىٰ وَجَعَلْنَٰكُمْ شُعُوبًا وَقَبَآئِلَ لِتَعَارَفُوٓا۟ إِنَّ أَكْرَمَكُمْ عِندَ ٱللَّهِ أَتْقَىٰكُمْ إِنَّ ٱللَّهَ عَلِيمٌ خَبِيرٌ — « Ô hommes ! Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des peuples et des tribus afin que vous vous connaissiez les uns les autres. Le plus noble d'entre vous auprès de Dieu est le plus pieux » (Coran 49:13).",
+          t: "Le Coran fonde la fraternité sur deux plans. Entre croyants : « Les croyants ne sont que des frères : réconciliez vos deux frères » (49:10). Entre tous les hommes, il rappelle l'origine commune et la diversité des peuples, voulue pour qu'ils se connaissent, et il fait de la piété, non de la naissance, le critère d'excellence (Coran 49:13 ; texte arabe et traduction dans le chapitre « La langue, fait social et historique (linguistique) »).",
         },
         {
           b: "p",

@@ -43,10 +43,10 @@ export const dieuFinaliteJustice: Chapitre = {
           items: [
             { titre: "But (*gharaḍ*)", t: "Ce que l'agent vise en agissant : l'état de choses dont l'obtention explique l'acte. Pour un humain, c'est un avantage cherché pour soi ou pour autrui." },
             { titre: "Raison, cause (*ʿilla*)", t: "Ce qui rend compte d'un acte ou d'un jugement. Le mot est très général ; en droit, il désigne le motif d'une règle (voir « Rāzī contre le réalisme muʿtazilite et éthique divine »)." },
-            { titre: "Motif (*dāʿī*)", t: "Ce qui incite l'agent à agir : chez les muʿtazilites, le savoir ou la croyance que l'acte a une propriété qui l'appelle ; chez Rāzī, la connaissance d'un bénéfice prépondérant (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »)." },
+            { titre: "Motif (*dāʿī*)", t: "Ce qui incite l'agent à agir. La notion, avec le prépondérant, est étudiée dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » ; chez Rāzī, c'est la connaissance d'un bénéfice prépondérant (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »)." },
             { titre: "Bénéfice, avantage (*manfaʿa*, *maṣlaḥa*)", t: "Ce qui profite à quelqu'un. Il faut toujours demander : à qui ? Au sujet agissant ou à un autre ?" },
             { titre: "Sagesse (*ḥikma*)", t: "La qualité de l'agent qui agit comme il convient. Son sens précis est l'un des points de désaccord (section suivante)." },
-            { titre: "Facteur préférentiel (*murajjiḥ*)", t: "Ce qui fait pencher l'agent vers l'une de deux possibilités : le choix n'est pas fortuit." },
+            { titre: "Facteur préférentiel (*murajjiḥ*)", t: "Ce qui fait pencher l'agent vers l'une de deux possibilités (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire »)." },
           ],
         },
         { b: "h", t: "Trois écoles, trois réponses" },
@@ -84,6 +84,33 @@ export const dieuFinaliteJustice: Chapitre = {
         {
           b: "p",
           t: "Les muʿtazilites y lisent des buts : la création a pour fin l'adoration ou l'épreuve, c'est-à-dire le taklīf et ce qui s'y attache. Les ashʿarites répondent que le texte dit ce qui *résulte* de la création, ou ce que Dieu *commande* aux hommes en les créant, sans en faire une cause qui déterminerait Dieu. La grammaire seule ne tranche pas : c'est la théologie d'ensemble qui oriente la lecture, comme pour les versets sur le devoir divin (voir « Dieu, obligation et mensonge divin »).",
+        },
+        { b: "h", t: "Pourquoi al-Ījī refuse tout but : trois arguments" },
+        {
+          b: "p",
+          t: "Reste à voir sur quoi s'appuie la thèse ashʿarite d'une action sans but. Al-Ījī (*Mawāqif*, 331-332) en donne plusieurs preuves ; trois ressortent.",
+        },
+        {
+          b: "p",
+          t: "**L'argument de la perfection.** Un *gharaḍ* est ce dont l'existence est préférable, pour l'agent, à sa non-existence. Si Dieu agissait pour un gharaḍ, ce gharaḍ serait donc meilleur pour Lui que son absence : Il serait privé d'une perfection qu'Il chercherait à obtenir par son acte. Or Dieu est parfait et se suffit à Lui-même.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "¬q"],
+          conclusion: "¬p",
+          legende: "$p$ : Dieu agit pour un gharaḍ ; $q$ : Dieu manque d'une perfection qu'Il cherche par son acte. La première prémisse découle de la définition du gharaḍ comme ce qui est meilleur pour l'agent ; la seconde est la perfection et l'autosuffisance de Dieu. L'argument est valide (*modus tollens*) ; la discussion porte sur la définition.",
+        },
+        {
+          b: "p",
+          t: "Les muʿtazilites répondent que le but peut bénéficier aux créatures et non à Dieu (voir la section « But de la création et du taklīf ») : l'argument ne vaut que si l'on admet que le gharaḍ est toujours préférable *pour l'agent*. Rāzī reprendra cette ligne de raisonnement, avec l'argument de l'intermédiaire superflu (voir « Rāzī contre le réalisme muʿtazilite et éthique divine »).",
+        },
+        {
+          b: "p",
+          t: "**L'argument de l'omnipotence.** Un but est extérieur à l'acte : c'est ce qui le suit. Or Dieu crée directement tout ce qui n'est pas Lui. Aucune créature n'est donc le produit d'une autre créature en tant que but d'un acte divin intermédiaire : il n'y a pas de chaîne de moyens et de fins dans l'action de Dieu.",
+        },
+        {
+          b: "p",
+          t: "**L'argument de la frivolité d'al-Siyālkūtī.** Il renforce le précédent. Si tout est également en son pouvoir, faire un acte intermédiaire pour obtenir un but serait *ʿabath*. L'image est celle d'un marchand qui irait vendre dans une ville lointaine ce qu'il peut vendre dix dirhams dans la sienne : en supposant que Dieu puisse produire directement le but, créer un moyen serait inutile. C'est une analogie du visible à l'invisible, dont la portée est discutée dans « Dieu, obligation et mensonge divin ».",
         },
         { b: "h", t: "L'argument du facteur préférentiel (Abū l-Ḥusayn al-Baṣrī)" },
         {
@@ -615,11 +642,6 @@ export const dieuFinaliteJustice: Chapitre = {
           t: "Les deux réponses sont de nature différente. R1 **déplace la thèse** : si le taklīf est faveur, Dieu n'est plus tenu à l'aṣlaḥ pour tous, ce que l'objection voulait démontrer. R2 **sauve la thèse** par un calcul global, mais ce calcul est invérifiable : on ne peut ni le confirmer ni le contredire, et il ne répond plus à la question du pécheur *pris individuellement*. Une réponse supplémentaire, que suggère la définition basrienne de l'aṣlaḥ, serait de dire que le pécheur a reçu tous les moyens de l'obéissance, et que le meilleur « en religion » ne comprend pas la mort prématurée ; elle ne figure pas dans les passages rapportés.",
         },
         {
-          b: "piege",
-          titre: "Sur l'élève d'ʿAbd al-Jabbār",
-          t: "On présente parfois Abū l-Ḥusayn comme un « élève » du Qāḍī ʿAbd al-Jabbār. Le point est contesté : il s'est écarté de lui sur plusieurs thèses (voir « Al-Ījī : la raison ne fonde pas la valeur »). On le comptera plutôt comme un muʿtazilite de la même époque, critique de l'école basrienne.",
-        },
-        {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
           t: "La querelle de l'aṣlaḥ n'est pas une subtilité d'école. Pour les ashʿarites, l'enjeu est que le bienfait de Dieu demeure un don et que sa liberté ne soit liée par rien. Pour les muʿtazilites, l'enjeu est que Dieu soit digne de confiance parce que sa justice est intelligible : un Dieu qui ferait le contraire du bien serait injustifiable. Les deux soucis sont légitimes ; les objections d'al-Ījī montrent seulement que la forme universelle de la doctrine est difficile à tenir.",
@@ -704,10 +726,9 @@ export const dieuFinaliteJustice: Chapitre = {
           b: "ex",
           titre: "Des versets que les deux camps lisent à leur manière",
           t: [
-            "رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى ٱللَّهِ حُجَّةٌۢ بَعْدَ ٱلرُّسُلِ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا (sourate al-Nisāʾ, 4:165)",
-            "Traduction : « [Il a envoyé] des messagers, annonciateurs et avertisseurs, afin que les gens n'aient aucun argument contre Dieu après les messagers. Dieu est Puissant et Sage. »",
-            "مَّنِ ٱهْتَدَىٰ فَإِنَّمَا يَهْتَدِى لِنَفْسِهِۦ وَمَن ضَلَّ فَإِنَّمَا يَضِلُّ عَلَيْهَا وَلَا تَزِرُ وَازِرَةٌ وِزْرَ أُخْرَىٰ وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا (sourate al-Isrāʾ, 17:15)",
-            "Traduction : « Quiconque suit la bonne voie ne la suit que pour lui-même ; quiconque s'égare ne s'égare qu'à son détriment. Nulle âme ne portera le fardeau d'une autre. Et Nous ne châtions pas tant que Nous n'avons pas envoyé de messager. »",
+            "Coran 4:165 (sourate al-Nisāʾ) : « [Il a envoyé] des messagers, annonciateurs et avertisseurs, afin que les gens n'aient aucun argument contre Dieu après les messagers. Dieu est Puissant et Sage. »",
+            "Coran 17:15 (sourate al-Isrāʾ) : « Quiconque suit la bonne voie ne la suit que pour lui-même ; quiconque s'égare ne s'égare qu'à son détriment. Nulle âme ne portera le fardeau d'une autre. Et Nous ne châtions pas tant que Nous n'avons pas envoyé de messager. »",
+            "Le texte arabe de ces deux versets est donné dans « Témoignage, miracle et preuves de la prophétie en islam ».",
           ],
         },
         {
@@ -1247,6 +1268,28 @@ export const dieuFinaliteJustice: Chapitre = {
         o("Dieu est dispensé de toute justification en toute circonstance.", "Rāzī ne dit pas cela : il fonde le silence sur une preuve générale de sa sagesse."),
         o("Les créatures ne seront pas interrogées sur leurs actes.", "Le verset dit le contraire : « alors qu'eux seront interrogés »."),
       ],
+    },
+    {
+      id: "e39",
+      niveau: 5,
+      notions: ["finalite"],
+      type: "qcm",
+      question: "Dans l'argument de la perfection, quelle prémisse les muʿtazilites contestent-ils ?",
+      options: [
+        o("Que le gharaḍ soit toujours préférable pour l'agent lui-même : le but peut bénéficier aux créatures.", "Si le but est pour autrui, Dieu n'est privé de rien, et la première prémisse tombe.", true),
+        o("Que Dieu soit parfait.", "Les deux écoles l'admettent."),
+        o("Que l'argument soit un *modus tollens*.", "La forme est valide : la discussion porte sur les prémisses."),
+        o("Que Dieu crée le monde.", "Personne ne le conteste ici."),
+      ],
+    },
+    {
+      id: "e40",
+      niveau: 5,
+      notions: ["finalite", "abath"],
+      type: "vraifaux",
+      affirmation: "Dans l'argument de la frivolité d'al-Siyālkūtī, le marchand qui va vendre au loin ce qu'il peut vendre chez lui illustre qu'un moyen inutile, quand le but est directement à la portée de l'agent, serait une ʿabath.",
+      juste: true,
+      pourquoi: "Si tout est également en son pouvoir, produire d'abord un intermédiaire pour atteindre un but que l'on pourrait atteindre directement est un détour sans raison, comme le voyage du marchand.",
     },
   ],
 };

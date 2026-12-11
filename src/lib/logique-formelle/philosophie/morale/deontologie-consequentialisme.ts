@@ -246,6 +246,14 @@ export const deontologieConsequentialisme: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "devoirs parfaits et imparfaits ; morale formelle et morale substantielle",
+          t: [
+            "Un **devoir parfait** (ou strict) n'admet aucune exception en faveur de l'inclination : ne pas faire de fausse promesse, ne pas se suicider (selon Kant). Un **devoir imparfait** (ou large) laisse une latitude sur la manière et le degré : cultiver ses talents, secourir autrui ; l'accomplir donne du mérite, le négliger révèle un manque de force morale plus qu'une transgression. Kant applique les deux catégories aux devoirs envers soi et envers autrui (*Fondements de la métaphysique des mœurs*, 2e section ; *Doctrine de la vertu*) : certains cours les rapportent surtout aux devoirs envers soi, ce qui simplifie. Le parallèle avec la logique déontique est net : obligation stricte d'un côté, recommandation de l'autre.",
+            "Une **morale substantielle** donne des recommandations concrètes (le Décalogue, un code de conduite) ; une **morale formelle** donne un principe général auquel soumettre toute règle, comme l'impératif catégorique. Paul oppose de même la lettre et l'esprit : « la lettre tue, l'esprit vivifie » (2 Corinthiens 3,6), formule que la tradition chrétienne a parfois lue comme une préférence pour une morale de l'intention sur la règle littérale.",
+          ],
+        },
+        {
           b: "ex",
           titre: "Tester la maxime d'un emprunt qu'on ne rendra pas",
           t: "Maxime : « Je ne rendrai pas l'argent emprunté quand je serai sûr de ne pas être retrouvé. » Généralisation : tout emprunteur qui se sait introuvable garde l'argent. Les prêteurs, qui connaissent cette règle, ne prêtent plus : la pratique de l'emprunt, dont la maxime dépend pour réussir, disparaît. La maxime se détruit dans sa propre généralisation : elle échoue au test, et le devoir de rendre est strict. Remarque : on n'a pas eu besoin de calculer les conséquences d'un cas particulier ; le test porte sur la forme de la règle.",
@@ -367,7 +375,7 @@ export const deontologieConsequentialisme: Chapitre = {
           items: [
             { titre: "Négatives", t: "« Ce que tu détestes, ne le fais à personne » (Tobie 4,15). Le rabbi Hillel, au Ier siècle avant notre ère, la dit à un homme qui demandait toute la Torah en se tenant sur un pied : ce qui t'est odieux, ne le fais pas à ton prochain, le reste est commentaire (Talmud de Babylone, *Shabbat* 31a). Confucius : ce que tu ne désires pas pour toi-même, ne l'impose pas aux autres (*Entretiens*, XV, 24)." },
             { titre: "Positives", t: "« Tout ce que vous voudriez que les hommes fassent pour vous, faites-le pour eux » (Matthieu 7,12 ; Luc 6,31)." },
-            { titre: "Dans la tradition islamique", t: "Le Prophète a dit qu'aucun d'entre vous ne croit réellement tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même (Bukhārī, n° 13 ; Muslim, n° 45). La formule est positive, et placée au cœur de la foi : l'amour d'autrui est une condition de la foi accomplie." },
+            { titre: "Dans la tradition islamique", t: "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ — « Aucun de vous ne croit vraiment tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même » (al-Bukhārī, 13 ; Muslim, 45). La formule est positive, et placée au cœur de la foi : l'amour d'autrui est une condition de la foi accomplie." },
           ],
         },
         {
