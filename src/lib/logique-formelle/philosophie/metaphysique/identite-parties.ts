@@ -54,70 +54,17 @@ export const identiteParties: Chapitre = {
           t: "Le signe $=$, ses propriétés (réflexivité, symétrie, transitivité) et la loi de Leibniz (ce qui est vrai de l'un est vrai de l'autre) sont étudiés dans le chapitre « L'identité et le dénombrement » de la logique « Logique des prédicats » ; la relation de partie, ses axiomes et la composition le sont dans la logique « Méréologie » ; les cinq universaux et la définition dans « La logique arabe classique (manṭiq) ». On part ici de ces acquis : la logique dit *comment* se comporte l'identité, la métaphysique demande *ce qui la rend vraie*.",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Identité numérique", t: "Il n'y a qu'une seule chose, désignée de deux façons : $a = b$ est vrai si « a » et « b » nomment le même objet. L'étoile du soir est Vénus, comme l'étoile du matin." },
-            { titre: "Identité qualitative", t: "Deux choses distinctes se ressemblent exactement : deux ampoules neuves. On parle ici de ressemblance parfaite, non d'identité au sens strict : il y a deux ampoules." },
-            { titre: "Identité diachronique", t: "Une chose est la même à des moments différents, malgré le changement : le même fleuve, le même arbre, le même navire." },
-            { titre: "Identité spécifique et générique", t: "Deux choses sont la même en espèce (Socrate et Callias : des hommes) ou en genre (un homme et un cheval : des animaux). C'est le sens de « même » dans « même nature »." },
-          ],
-        },
-        {
-          b: "histoire",
-          titre: "Aristote : trois façons d'être « le même »",
-          t: "Dans les *Topiques* (I, 7), Aristote distingue le même *en nombre* (une seule chose, plusieurs noms : « vêtement » et « manteau »), le même *en espèce* (deux hommes) et le même *en genre* (un homme et un cheval, qui sont tous deux des animaux). La métaphysique n'a cessé d'en tirer la conséquence : l'identité au sens strict est numérique ; l'espèce et le genre disent une communauté de nature, dont le chapitre étudie plus loin l'existence (voir « Universaux et leur querelle ») et le principe de multiplication (voir « Individuation et haeccéité »).",
-        },
-        { b: "h", t: "L'identité à travers le temps" },
-        {
           b: "p",
-          t: "La difficulté la plus ancienne est celle du changement. Une feuille est verte au printemps et rousse à l'automne : c'est la même feuille, et pourtant elle n'a pas les mêmes propriétés. Si l'identité se règle sur la loi de Leibniz, la feuille verte et la feuille rousse ne seraient pas identiques, puisque l'une a une propriété que l'autre n'a pas. Trois sorties sont possibles : relativiser les propriétés au temps (la feuille *est-verte-en-mai*, *est-rousse-en-octobre*) ; dire que ce qui est vert et ce qui est roux sont des morceaux différents de la feuille, ses parties temporelles ; nier que la feuille persiste vraiment. Les deux premières sont l'endurantisme et le perdurantisme, le problème du navire de Thésée en est l'épreuve : leur exposé et leurs effets sur la méréologie sont dans le chapitre « Composition, coïncidence, et Rāzī » (section « Le temps : endurance et perdurance »), et la première occurrence du problème (le fleuve d'Héraclite) dans « Introduction à la métaphysique et son histoire ». On ne les répète pas.",
-        },
-        {
-          b: "def",
-          titre: "identité diachronique",
-          t: "On dit qu'une chose a une **identité diachronique** quand elle est une seule et même chose à deux moments distincts, ou tout au long d'une période. Une **condition d'identité** (ou critère de persistance) est ce qui fait de cette chose la même : pour un tas de sable, la présence des mêmes grains ; pour un organisme, la continuité de sa vie ; pour un fleuve, la continuité de son lit et de son cours.",
-        },
-        { b: "h", t: "Le sortal : « le même quoi ? »" },
-        {
-          b: "p",
-          t: "On ne peut pas demander si x est le même que y sans dire *quoi* : le même tas, le même animal, le même organisme ? La réponse dépend du concept sous lequel on pose la question. Un concept qui dit ce qu'est une chose et fournit un critère de comptage et de persistance s'appelle un **sortal** (de l'anglais *sort*, « sorte ») : « cheval », « homme », « pierre » en sont ; « rouge » ou « grand » n'en sont pas, car on ne sait pas compter « les rouges » sans autre précision. Le mot vient de la tradition issue de Locke, qui parle des *sorts* de choses (*Essai sur l'entendement humain*, III) ; Strawson et Wiggins l'ont rendu courant.",
+          t: "Les sens du mot « même », l'identité à travers le temps, la notion de sortal et la distinction de la mêmeté et de l'ipséité sont exposés en détail dans le domaine « Philosophie de l'identité » : « Qu'est-ce que l'identité ? Notions, distinctions et histoire » (les sens de « même », Aristote, la mêmeté), « Identité relative, identité floue et critères d'identité » (sortaux, Geach, Wiggins), « Changer et durer : persistance, navire de Thésée et constitution » (l'identité diachronique), « L'identité personnelle : mémoire, corps, cerveau, animal » (Locke, Hume), « Le soi : récit, reconnaissance et non-soi » (l'ipséité) et « Le même et l'autre dans le kalām et la falsafa » (*huwiyya*, persistance). On en rappelle l'essentiel, dont la suite du chapitre a besoin.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Peter Geach : l'identité relative", t: "Dans *Reference and Generality* (1962) puis « Identity » (1967), Geach soutient qu'on ne dit jamais « x est identique à y » tout court : on dit « x est le même *A* que y », et x peut être le même *A* que y sans être le même *B*. Il refuse donc l'identité absolue ; la loi de Leibniz serait mal formulée." },
-            { titre: "David Wiggins : identité absolue, persistance sortale", t: "Dans *Sameness and Substance* (1980, repris en 2001 sous le titre *Sameness and Substance Renewed*), Wiggins défend contre Geach l'identité absolue. Mais la question de savoir *si* x persiste, et *dans quelles conditions*, dépend du concept de substance (le sortal) sous lequel on le range. Ce n'est donc pas « l'identité » qui est relative à un sortal, c'est la détermination de ses critères." },
-            { titre: "Locke : trois identités", t: "Dans l'*Essai* (II, xxvii, ajouté à la seconde édition de 1694), Locke distingue l'identité d'un atome (rester le même corps), celle d'un être vivant (conserver une même organisation et une même vie) et celle d'une personne (se rapporter par la conscience à ses états passés). Le critère change avec le sortal." },
-            { titre: "Hume : une fiction", t: "Dans le *Traité de la nature humaine* (I, IV, 6, 1739), Hume soutient qu'il n'y a pas d'identité parfaite à travers le temps pour les corps ni pour le moi : l'imagination prête l'unité à une suite d'objets très ressemblants ou liés par la causalité. L'identité personnelle est une fiction commode." },
+            { titre: "Les sens de « même »", t: "**Numérique** : une seule chose désignée de deux façons ($a = b$ : l'étoile du soir est Vénus, comme l'étoile du matin). **Qualitatif** : deux choses qui se ressemblent exactement (deux ampoules neuves). **Diachronique** : une chose la même à des moments différents, malgré le changement. **Spécifique** ou **générique** : deux choses de même espèce ou de même genre. Aristote (*Topiques*, I, 7) distingue déjà le même en nombre (une chose, plusieurs noms), en espèce (Socrate et Callias) et en genre (un homme et un cheval)." },
+            { titre: "Le sortal : « le même quoi ? »", t: "Un **sortal** est un concept qui dit ce qu'est une chose et donne un critère de comptage et de persistance (« cheval », non « rouge »). Geach (1962, 1967) nie l'identité absolue : x peut être le même A que y sans être le même B. Wiggins (*Sameness and Substance*, 1980) défend l'identité absolue, mais fait dépendre ses critères de persistance du sortal. On ne confond pas la question ontologique (qu'est-ce qui fait que x persiste ?) et la question épistémique (comment le reconnaît-on ?)." },
+            { titre: "Mêmeté et ipséité", t: "Paul Ricœur (*Soi-même comme un autre*, 1990) distingue la **mêmeté** (*idem* : permanence dans le temps, dont le caractère d'une personne) et l'**ipséité** (*ipse* : maintien de soi, tenir sa parole malgré le changement des désirs). Certains lexiques contemporains donnent à ces mots un autre sens : vérifier toujours l'auteur." },
+            { titre: "Huwiyya et persistance", t: "L'arabe dit l'identité d'une chose avec elle-même par *huwiyya*, formé sur *huwa* (« lui ») ; les traducteurs le rendent tantôt par « identité », tantôt par « être individuel » (Adamson le traduit par « être » dans un passage d'Avicenne cité plus bas). Si, pour les ashʿarites, les accidents ne durent pas plus d'un instant (voir « Éphémérité des accidents (kalām) » dans « Substance, accident, matière et forme »), la substance demeure sous les accidents qui passent ; la nature de cette durée (*baqāʾ*) est discutée : attribut ajouté pour les uns, simple considération de l'esprit pour d'autres, dont al-Ījī." },
           ],
-        },
-        {
-          b: "p",
-          t: "L'identité personnelle (Locke, Hume, Parfit, Nagel) est traitée dans le domaine « Philosophie de l'esprit » (chapitre « Inconscient, soi, affects et identité personnelle »). Retiens seulement ceci : la métaphysique pose le problème pour tous les êtres, et l'on ne confond pas la question *ontologique* (qu'est-ce qui fait que x persiste ?) avec la question *épistémique* (comment le reconnaît-on ?).",
-        },
-        { b: "h", t: "Mêmeté (idem) et ipséité (ipse)" },
-        {
-          b: "def",
-          titre: "mêmeté et ipséité",
-          t: [
-            "Le latin a deux mots pour « même » : *idem* (le même, l'identique) et *ipse* (soi-même, en personne). Paul Ricœur (*Soi-même comme un autre*, 1990) en fait la distinction centrale de sa réflexion sur l'identité personnelle. La **mêmeté** (*idem*) est l'identité comme permanence dans le temps : identité numérique, ressemblance, continuité ininterrompue, permanence d'un caractère (l'ensemble des marques durables qui font reconnaître quelqu'un). L'**ipséité** (*ipse*) est l'identité comme maintien de soi : se tenir à sa parole, tenir une promesse malgré le changement des désirs et des opinions.",
-            "Les deux ne coïncident pas : on peut rester le même par le caractère sans se maintenir (celui qui promet et ne tient pas), et se maintenir en changeant de caractère. Ricœur les relie par le récit : l'identité narrative est ce qui fait tenir ensemble ce qui change et ce qui demeure.",
-          ],
-        },
-        {
-          b: "piege",
-          titre: "« Mêmeté » et « ipséité » dans un lexique contemporain",
-          t: "Le lexique *Pour une métascience* (seconde moitié) emploie les deux mots dans un sens propre. L'*ipséité* y est ce qui fait qu'un être est soi (*ipse*), manifesté tel qu'il est et non selon ses apparences ; la *mêmeté* y est définie par une formule : l'autre « en genre » n'est autre que par séparation individuée, non par transformation métamorphique. Autrement dit, deux êtres du même genre diffèrent parce qu'ils sont chacun individuellement séparés, non parce que l'un serait devenu l'autre. C'est une thèse sur l'individuation (voir la section suivante), qui ne reprend pas le sens de Ricœur : si tu lis ce lexique en même temps que *Soi-même comme un autre*, ne les mélange pas.",
-        },
-        {
-          b: "ex",
-          titre: "l'iddité de l'auteur et l'objection de Hume",
-          t: "Le même lexique forge le mot **iddité** (ou *ceité*) pour ce qui, en chacun, reste soi-même à travers ses changements : ton corps se renouvelle presque entièrement en quelques années, mais tu restes « le même » toi. C'est, sous un autre nom, le *substrat* d'Aristote ou le *soi* des modernes. Hume y répond que nous n'avons aucune impression d'un moi qui demeure, seulement des perceptions qui se succèdent : l'iddité serait alors une construction, non une donnée. À l'inverse, l'ipséité de Ricœur ne prétend pas à une substance, seulement à un maintien de soi observable dans les actes.",
-        },
-        { b: "h", t: "Identité, existence et persistance chez les théologiens" },
-        {
-          b: "p",
-          t: "L'arabe dit l'identité d'une chose avec elle-même par le mot *huwiyya*, formé sur *huwa* (« il, lui »), que les traducteurs rendent tantôt par « identité », tantôt par « être individuel » : Adamson le traduit par « être » dans un passage d'Avicenne cité plus bas. Pour la persistance, le kalām radicalise le problème. Si, comme le soutiennent les ashʿarites, les accidents ne durent pas plus d'un instant et sont recréés sans cesse (voir « Éphémérité des accidents (kalām) » dans « Substance, accident, matière et forme »), qu'est-ce qui fait que ce corps blanc est le même qu'hier ? La réponse classique est que la substance (l'atome, le corps) demeure sous les accidents qui passent ; la discussion porte alors sur la nature de cette durée (*baqāʾ*), que les uns tiennent pour un attribut ajouté à la chose et d'autres, dont al-Ījī, pour une simple considération de l'esprit.",
         },
         {
           b: "retenir",

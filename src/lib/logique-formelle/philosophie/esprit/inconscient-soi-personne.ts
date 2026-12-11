@@ -367,7 +367,7 @@ export const inconscientSoiPersonne: Chapitre = {
             { titre: "Hume", t: "Quand j'entre dans ce que j'appelle moi, je tombe toujours sur une perception particulière (chaleur, plaisir, douleur), jamais sur le moi seul (*Traité de la nature humaine*, I, iv, 6, 1739). Il n'y a qu'un faisceau de perceptions. Voir la section « Critique du sujet »." },
             { titre: "Kant", t: "Le « je pense » doit pouvoir accompagner toutes mes représentations (*Critique de la raison pure*, 1781, aperception transcendantale) : c'est une unité formelle, non une connaissance de ce que je suis. La psychologie rationnelle qui en fait une substance simple commet des paralogismes." },
             { titre: "Sartre", t: "*La Transcendance de l'Ego* (1936) : le moi n'habite pas la conscience, il est un objet pour elle, comme celui d'autrui. La conscience est d'abord conscience (de) soi pré-réflexive (voir le chapitre « Conscience, qualia et phénoménologie »)." },
-            { titre: "Ricœur", t: "*Soi-même comme un autre* (1990) : le soi se dit en deux sens, la **mêmeté** (*idem*, ce qui reste identique) et l'**ipséité** (*ipse*, le maintien de soi par la promesse et le récit). Pour la mêmeté, voir le chapitre « Identité, individuation, universaux, parties et touts » du domaine « Métaphysique »." },
+            { titre: "Ricœur", t: "*Soi-même comme un autre* (1990) : le soi se dit en deux sens, la **mêmeté** (*idem*, ce qui reste identique) et l'**ipséité** (*ipse*, le maintien de soi par la promesse et le récit). La distinction et l'identité narrative sont exposées dans le chapitre « Le soi : récit, reconnaissance et non-soi » du domaine « Philosophie de l'identité »." },
           ],
         },
         { b: "h", t: "Le clivage du moi et l'auto-analyse" },
@@ -512,7 +512,7 @@ export const inconscientSoiPersonne: Chapitre = {
         { b: "h", t: "Hume, Kant, Sartre : un sujet sans substance" },
         {
           b: "p",
-          t: "Les trois positions présentées dans la section « Le soi et sa connaissance » sont des critiques différentes du sujet-substance : le sujet est un faisceau (Hume), une unité formelle (Kant), un objet pour la conscience et non son habitant (Sartre). Hume avoue d'ailleurs, dans l'Appendice de 1740 au *Traité*, ne pas savoir expliquer ce qui unit les perceptions. Le débat reprend dans la section « Identité personnelle : Locke, Parfit » avec la critique de la substance. On retrouve ici le **réductionnisme** : le soi n'est rien de plus que ses éléments.",
+          t: "Les trois positions présentées dans la section « Le soi et sa connaissance » sont des critiques différentes du sujet-substance : le sujet est un faisceau (Hume), une unité formelle (Kant), un objet pour la conscience et non son habitant (Sartre). Hume avoue d'ailleurs, dans l'Appendice de 1740 au *Traité*, ne pas savoir expliquer ce qui unit les perceptions. Le débat reprend dans la section « Identité personnelle : Locke, Parfit » avec la critique de la substance, et en détail dans le domaine « Philosophie de l'identité ». On retrouve ici le **réductionnisme** : le soi n'est rien de plus que ses éléments.",
         },
         { b: "h", t: "Deleuze : peut-on se passer du sujet ?" },
         {

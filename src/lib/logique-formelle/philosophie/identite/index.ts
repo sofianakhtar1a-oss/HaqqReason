@@ -7,6 +7,7 @@ import { notionsHistoire } from "./notions-histoire";
 import { parfitSurvie } from "./parfit-survie";
 import { personneCriteres } from "./personne-criteres";
 import { relativeFloueCriteres } from "./relative-floue-criteres";
+import { soiRecitReconnaissance } from "./soi-recit-reconnaissance";
 
 /** Les chapitres rédigés du domaine « Philosophie de l'identité », dans l'ordre de la carte. */
-export const CHAPITRES: Chapitre[] = [notionsHistoire, logiqueIdentite, necessiteReference, relativeFloueCriteres, changementPersistance, kalamFalsafa, personneCriteres, parfitSurvie];
+export const CHAPITRES: Chapitre[] = [notionsHistoire, logiqueIdentite, necessiteReference, relativeFloueCriteres, changementPersistance, kalamFalsafa, personneCriteres, parfitSurvie, soiRecitReconnaissance];
