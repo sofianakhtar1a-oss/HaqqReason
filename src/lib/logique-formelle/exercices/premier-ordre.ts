@@ -76,8 +76,12 @@ const vf = (b: boolean) => (b ? "vraie" : "fausse");
 /** La formule, suivie des valeurs données à ses variables libres : « Rxy (avec x = 1, y = 2) ». */
 function avec(f: Formule, g: Assignation): string {
   const libres = [...variablesLibres(f)].filter((x) => Object.hasOwn(g, x)).sort(comparerNoms);
-  return libres.length ? `${ecrire(f)} (avec ${libres.map((x) => `${x} = ${g[x]}`).join(", ")})` : ecrire(f);
+  return libres.length ? `${F(f)} (avec ${libres.map((x) => `${x} = ${g[x]}`).join(", ")})` : F(f);
 }
+
+/** Une formule ou un terme dans le texte d'une explication : entre $…$, pour qu'il soit dessiné en couleurs. */
+const F = (f: Formule) => `$${ecrire(f)}$`;
+const T = (t: Terme) => `$${ecrireTerme(t)}$`;
 
 /** L'explication, en quelques phrases, de la valeur d'une formule dans une structure. */
 export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation = {}, profondeur = 3): string[] {
@@ -89,7 +93,7 @@ export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation =
   switch (f.t) {
     case "pred": {
       if (f.args.length === 0) {
-        sortie.push(`${f.nom} est ${vf(v)} dans la structure.`);
+        sortie.push(`$${f.nom}$ est ${vf(v)} dans la structure.`);
         break;
       }
       const vals = f.args.map((a) => valeurTerme(a, M, g));
@@ -100,12 +104,12 @@ export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation =
     case "egal": {
       const a = valeurTerme(f.g, M, g);
       const b = valeurTerme(f.d, M, g);
-      sortie.push(`${avec(f, g)} est ${vf(v)} : ${ecrireTerme(f.g)} désigne ${a} et ${ecrireTerme(f.d)} désigne ${b}${v ? ", le même élément" : ", deux éléments différents"}.`);
+      sortie.push(`${avec(f, g)} est ${vf(v)} : ${T(f.g)} désigne ${a} et ${T(f.d)} désigne ${b}${v ? ", le même élément" : ", deux éléments différents"}.`);
       break;
     }
     case "vrai":
     case "faux":
-      sortie.push(`${ecrire(f)} est ${vf(v)} dans toute structure.`);
+      sortie.push(`${F(f)} est ${vf(v)} dans toute structure.`);
       break;
     case "un":
       if (f.op === "non") {
@@ -116,7 +120,7 @@ export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation =
     case "bin": {
       const a = satisfait(f.g, M, g);
       const b = satisfait(f.d, M, g);
-      sortie.push(`${avec(f, g)} est ${vf(v)} : à gauche, ${ecrire(f.g)} est ${vf(a)} ; à droite, ${ecrire(f.d)} est ${vf(b)}.`);
+      sortie.push(`${avec(f, g)} est ${vf(v)} : à gauche, ${F(f.g)} est ${vf(a)} ; à droite, ${F(f.d)} est ${vf(b)}.`);
       // On ne détaille que ce qui décide.
       if (f.op === "et") {
         if (!a) descendre(f.g, g);
@@ -136,7 +140,7 @@ export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation =
       const x = f.v;
       const temoins = M.domaine.filter((d) => satisfait(f.f, M, { ...g, [x]: d }));
       const contre = M.domaine.filter((d) => !temoins.includes(d));
-      const corps = ecrire(f.f);
+      const corps = F(f.f);
       if (f.q === "tout") {
         if (v) sortie.push(`${avec(f, g)} est vraie : ${corps} est vraie pour chaque valeur de ${x} (${M.domaine.join(", ")}).`);
         else {
@@ -160,7 +164,7 @@ export function expliquerSatisfaction(f: Formule, M: Structure, g: Assignation =
       break;
     }
     default:
-      sortie.push(`${ecrire(f)} est ${vf(v)}.`);
+      sortie.push(`${F(f)} est ${vf(v)}.`);
   }
   return sortie;
 }

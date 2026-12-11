@@ -6,9 +6,11 @@
 import { CARTE, type LogiquePrevue, PAR_ID } from "./carte";
 import type { Chapitre } from "./types";
 import { CHAPITRES as PROPOSITIONNELLE } from "./propositionnelle";
+import { CHAPITRES as PREDICATS } from "./predicats";
 
 const CONTENUS: Record<string, Chapitre[]> = {
   propositionnelle: PROPOSITIONNELLE,
+  predicats: PREDICATS,
 };
 
 export type ResumeChapitre = { id: string; titre: string; resume: string; redige: boolean; exercices: string[] };

@@ -71,19 +71,19 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | A2 | Carte exhaustive des logiques et des chapitres (sources croisées avec les programmes universitaires) | 2 | 2 |
 | A3 | Moteur : symboles, lexeur (raccourcis ASCII), analyseur multi-logiques, écriture, outils syntaxiques | 3 | 3 |
 | A4 | Moteur : sémantiques (propositionnelle, premier ordre fini, Kripke, LTL/CTL, intuitionniste, multivaluées, floue, LP/FDE, libre, PDL, conditionnelle, second ordre fini) | 4 | 3,5 |
-| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 3,5 |
+| A5 | Moteur : preuves (déduction naturelle, Hilbert, séquents, tableaux, résolution) et diagnostics d'erreurs | 4 | 4 |
 | A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | 2 |
 | B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 2 |
 | B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | 2 |
 | B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 3,5 |
 | B4 | Exercices : correction diagnostiquée, progression et points | 2 | 2 |
 | C1 | Logique propositionnelle classique | 9 | 9 |
-| C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | 7 |
-| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 3,5 |
-| C4 | Syllogistique | 3 | |
-| C5 | Logique arabe classique (manṭiq) | 2 | |
-| C6 | Second ordre et ordre supérieur | 3 | 2 |
-| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | |
+| C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | 8 |
+| C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 4 |
+| C4 | Syllogistique | 3 | 2 |
+| C5 | Logique arabe classique (manṭiq) | 2 | 1 |
+| C6 | Second ordre et ordre supérieur | 3 | 2,5 |
+| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | 3 |
 | C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | |
 | C9 | Logiques épistémique et doxastique | 3 | |
 | C10 | Logique déontique | 2 | |
@@ -100,8 +100,8 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | C21 | Logiques de description | 1 | |
 | C22 | Argumentation formelle | 1 | |
 | D1 | Tests automatisés (moteur et toutes les clés) | 3 | 2 |
-| D2 | Revue indépendante (sous-agent) et corrections | 3 | 1 |
-| D3 | Liste de couverture notion → exercices, sans trou | 2 | |
+| D2 | Revue indépendante (sous-agent) et corrections | 3 | 1,5 |
+| D3 | Liste de couverture notion → exercices, sans trou | 2 | 0,5 |
 | D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 0,5 |
 
 ## Journal
@@ -144,3 +144,9 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
   sémantique (validité, équivalence, formalisation) ; les formalisations en logique modale, déontique, épistémique,
   LTL sont comparées par équivalence dans leur logique (sinon le vérificateur refuse l'exercice) ; le texte du cours
   accepte les substitutions {x ↦ a}, ℕ, les chaînes a < b < c et les symboles + et × seuls.
+- **12:14** — La logique des prédicats est en ligne : 15 chapitres, 627 exercices, relus puis dédoublonnés (commit
+  suivant 714ea0f, qui publiait les arbres et la déduction modaux). Liste de couverture engendrée
+  (`docs/LOGIQUE-COUVERTURE.md`) : 2 logiques, 393 notions, 1301 exercices, aucun trou. Écrits : syllogistique (12),
+  manṭiq (11), modale (12) ; relus : métathéorie, second ordre, syllogistique 1 à 6, modale 1 à 4. En cours :
+  dédoublonnage de la métathéorie et du second ordre, relectures (syllogistique 7 à 12, manṭiq, modale 5 à 12),
+  rédaction des logiques temporelles, épistémique, déontique, intuitionniste.

@@ -48,6 +48,11 @@ function termeDecore(source: string, langage: LangageId): MorceauMeta | null {
   return t.ok ? { t: "terme", texte: s } : null;
 }
 
+const REPLI: Partial<Record<LangageId, (source: string) => LangageId | null>> = {
+  modale: () => "modale-po",
+  po: (source) => (/[□◇]/.test(source) ? "modale" : null),
+};
+
 /** Une chaîne de termes reliés par des relations (que le langage n'écrit pas comme une seule formule) ; null sinon. */
 function chaineDeTermes(source: string, langage: LangageId): MorceauMeta[] | null {
   if (!LANGAGES[langage].premierOrdre) return null;
@@ -128,6 +133,13 @@ function decouper(source: string): { texte: string; meta: boolean }[] {
 export function analyserMeta(source: string, langage: LangageId): MorceauMeta[] | null {
   const direct = analyser(source, langage);
   if (direct.ok) return [{ t: "formule", f: direct.valeur }];
+  // Le langage voisin, pour une formule d'un chapitre qui en cite une d'un langage plus riche : une formule modale
+  // quantifiée dans la logique modale, une formule de la logique de la prouvabilité (□, ◇) en métathéorie.
+  const voisin = REPLI[langage]?.(source);
+  if (voisin) {
+    const r = analyser(source, voisin);
+    if (r.ok) return [{ t: "formule", f: r.valeur }];
+  }
   const seul = symboleSeul(source);
   if (seul) return [{ t: "symbole", ...seul }];
   if (GLYPHES_TERMES.has(source.trim())) return [{ t: "meta", texte: source.trim() }];

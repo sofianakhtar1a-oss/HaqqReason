@@ -392,7 +392,9 @@ export function EvaluateurPO({ structure, formules, l = "po", legende }: { struc
           )}
           <ul className="lf-pourquoi">
             {resultat.pourquoi.map((x, i) => (
-              <li key={i}>{x}</li>
+              <li key={i}>
+                <TexteSur t={x} l={l} />
+              </li>
             ))}
           </ul>
         </div>

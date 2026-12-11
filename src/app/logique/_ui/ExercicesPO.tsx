@@ -372,7 +372,9 @@ export function SolutionPO({ e, l }: { e: Exercice; l: LangageId }) {
       return (
         <ul className="lf-pourquoi">
           {v.details.map((x, i) => (
-            <li key={i}>{x}</li>
+            <li key={i}>
+              <TexteSur t={x} l={l} />
+            </li>
           ))}
         </ul>
       );
