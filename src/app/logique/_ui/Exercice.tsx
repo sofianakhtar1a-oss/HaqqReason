@@ -794,9 +794,34 @@ function ReponsePolonaise({ e, l, onVerdict, verrouille }: { e: Extract<Exercice
   );
 }
 
+/**
+ * Ordre d'affichage des options d'une question à choix. Les options sont écrites avec la bonne réponse le plus souvent
+ * en premier ; on les mélange donc, mais toujours de la même façon pour une même question (même ordre au serveur et
+ * dans le navigateur, et d'une visite à l'autre). Les indices restent ceux de l'exercice : la correction ne change pas.
+ */
+function ordreDesOptions(n: number, graine: string): number[] {
+  let h = 2166136261;
+  for (let i = 0; i < graine.length; i++) h = Math.imul(h ^ graine.charCodeAt(i), 16777619);
+  let s = h >>> 0;
+  const alea = () => {
+    s = (s + 0x6d2b79f5) >>> 0;
+    let t = s;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const ordre = Array.from({ length: n }, (_, i) => i);
+  for (let i = n - 1; i > 0; i--) {
+    const j = Math.floor(alea() * (i + 1));
+    [ordre[i], ordre[j]] = [ordre[j], ordre[i]];
+  }
+  return ordre;
+}
+
 function ReponseQcm({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, { type: "qcm" }>; l: LangageId; onVerdict: (v: Verdict) => void; verrouille: boolean }) {
   const [choix, setChoix] = useState<number[]>([]);
   const plusieurs = Boolean(e.plusieurs);
+  const ordre = useMemo(() => ordreDesOptions(e.options.length, `${e.id}|${e.question}`), [e.id, e.question, e.options.length]);
   return (
     <>
       <p className="lf-p">
@@ -804,19 +829,22 @@ function ReponseQcm({ e, l, onVerdict, verrouille }: { e: Extract<Exercice, { ty
         {plusieurs && <span className="lf-legende"> (plusieurs réponses possibles)</span>}
       </p>
       <div className="lf-choix" role={plusieurs ? "group" : "radiogroup"}>
-        {e.options.map((o, i) => (
-          <button
-            key={i}
-            type="button"
-            className={`lf-option ${verrouille && o.juste ? "est-juste" : ""} ${verrouille && choix.includes(i) && !o.juste ? "est-faux" : ""}`}
-            role={plusieurs ? "checkbox" : "radio"}
-            aria-checked={choix.includes(i)}
-            disabled={verrouille}
-            onClick={() => setChoix(plusieurs ? (choix.includes(i) ? choix.filter((x) => x !== i) : [...choix, i]) : [i])}
-          >
-            <Texte t={o.t} l={l} />
-          </button>
-        ))}
+        {ordre.map((i) => {
+          const o = e.options[i];
+          return (
+            <button
+              key={i}
+              type="button"
+              className={`lf-option ${verrouille && o.juste ? "est-juste" : ""} ${verrouille && choix.includes(i) && !o.juste ? "est-faux" : ""}`}
+              role={plusieurs ? "checkbox" : "radio"}
+              aria-checked={choix.includes(i)}
+              disabled={verrouille}
+              onClick={() => setChoix(plusieurs ? (choix.includes(i) ? choix.filter((x) => x !== i) : [...choix, i]) : [i])}
+            >
+              <Texte t={o.t} l={l} />
+            </button>
+          );
+        })}
       </div>
       {!verrouille && <BoutonVerifier desactive={choix.length === 0} onClick={() => onVerdict(corrigerQcm(e, choix))} />}
     </>
