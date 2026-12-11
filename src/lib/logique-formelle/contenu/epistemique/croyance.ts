@@ -31,11 +31,13 @@ export const croyance: Chapitre = {
     "La logique doxastique KD45 : B_a, la différence entre savoir et croyance (T contre D), les interactions entre K et B, et la révision des croyances (AGM, 1985).",
   notions: [
     { id: "langage", nom: "L'opérateur B_a et la croyance comme exclusion de possibilités" },
+    { id: "doxastique-linguistique", nom: "Modalité doxastique : nécessité = cru, possibilité = crédible" },
     { id: "t-d", nom: "Savoir et croyance : T contre D, la croyance fausse" },
     { id: "kd45", nom: "KD45 : les axiomes K, D, 4, 5 et leurs cadres" },
     { id: "structure", nom: "La forme des modèles KD45 : racine et amas" },
     { id: "introspection", nom: "L'introspection de la croyance (4 et 5 pour B)" },
     { id: "interaction", nom: "Les interactions entre K et B (Stalnaker 2006)" },
+    { id: "combiner", nom: "Combiner les modalités : épistémique et temporelle, épistémique et déontique" },
     { id: "vraie-non-savoir", nom: "Croyance vraie sans savoir" },
     { id: "agm", nom: "Les opérations d'AGM : expansion, contraction, révision" },
     { id: "postulats", nom: "Les postulats de rationalité de la révision" },
@@ -69,6 +71,11 @@ export const croyance: Chapitre = {
           b: "def",
           titre: "croire vrai, croire faux",
           t: "Une croyance $B_a φ$ est **vraie** si $φ$ l'est, **fausse** sinon. $B_a φ ∧ ¬φ$ est possible : $a$ croit que $φ$, et $φ$ est fausse. Pour le savoir, $K_a φ ∧ ¬φ$ est inconsistante. Voilà la ligne de partage entre les deux logiques.",
+        },
+        {
+          b: "rem",
+          titre: "modalité doxastique",
+          t: "En linguistique, on parle de **modalité doxastique** pour un « il doit » ou un « il est probable que » fondé sur ce qu'on croit plutôt que sur un savoir établi : la nécessité doxastique est ce qui est cru, la possibilité ce qui est crédible (compatible avec ce qu'on croit). C'est la variante des modalités épistémiques que formalise $B_a$.",
         },
         {
           b: "p",
@@ -189,6 +196,21 @@ export const croyance: Chapitre = {
           formules: ["B_a p ∧ p ∧ ¬K_a p", "B_a p ∧ ¬p", "K_a p → B_a p", "B_a p → K_a B_a p", "B_a p → B_a K_a p"],
           titre: "Savoir et croyance dans un même modèle",
           legende: "La relation de savoir est universelle, celle de croyance concentre sur {w2, w3}. $K_a p → B_a p$ est vraie partout (la croyance est incluse dans le savoir) ; $B_a p → K_a B_a p$ aussi ($a$ sait ce qu'il croit). Mais $B_a p → B_a K_a p$ est fausse partout : $a$ ne croit pas savoir $p$.",
+        },
+        {
+          b: "h",
+          t: "Combiner les modalités",
+        },
+        {
+          b: "p",
+          t: "Chaque modalité vient avec son indice et sa relation, et un même langage peut en contenir plusieurs ; les formules mixtes se comprennent par leur ordre d'imbrication, et chaque indice porte ses propres axiomes. Deux combinaisons montrent ce qui est en jeu.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Épistémique et temporelle", t: "*K_a F φ* (« $a$ sait que $φ$ sera vraie ») n'est pas *F K_a φ* (« un jour $a$ saura que $φ$ »). On étudie les interactions : si l'agent n'oublie rien (mémoire parfaite), ce qu'il sait du pas suivant, il le saura au pas suivant : *K_a X φ → X K_a φ*. Ce ne sont pas des lois logiques, mais des hypothèses sur l'agent." },
+            { titre: "Épistémique et déontique", t: "*P K_a φ* : « il est permis que $a$ sache que $φ$ » (droit à l'information, confidentialité) ; *¬K_a F φ* : « $a$ ne sait pas que $φ$ est interdit » (ignorance de la loi). Ce sont des formules bien formées dont la validité dépend des axiomes d'interaction qu'on adopte." },
+          ],
         },
         {
           b: "retenir",
@@ -347,6 +369,19 @@ export const croyance: Chapitre = {
       pourquoi: "« On the logic of theory change: partial meet contraction and revision functions », *Journal of Symbolic Logic*, 50, 1985.",
     },
     {
+      id: "cr1",
+      niveau: 1,
+      notions: ["doxastique-linguistique"],
+      type: "qcm",
+      question: "En linguistique, que qualifie la modalité doxastique ?",
+      options: [
+        { t: "Un « il doit » ou un « il est probable » fondé sur des croyances plutôt que sur un savoir établi.", juste: true, pourquoi: "La nécessité doxastique est ce qui est cru, la possibilité ce qui est crédible." },
+        { t: "Un « il faut » fondé sur une règle.", pourquoi: "C'est le déontique." },
+        { t: "Un « il peut » fondé sur les circonstances.", pourquoi: "C'est l'aléthique ou la modalité de circonstances." },
+        { t: "Un « il sait » fondé sur une preuve.", pourquoi: "Le savoir établi relève de l'épistémique." },
+      ],
+    },
+    {
       id: "f-croit-faux",
       niveau: 2,
       notions: ["langage", "t-d"],
@@ -461,6 +496,15 @@ export const croyance: Chapitre = {
       affirmation: "Étendre un ensemble de croyances $K$ par une formule $φ$ dont la négation est dans $K$ donne un ensemble consistant.",
       juste: false,
       pourquoi: "Si *¬φ ∈ K*, alors *K + φ* contient $φ$ et $¬φ$ : il est inconsistant. C'est pourquoi on ne fait pas de simple expansion quand l'information contredit une croyance : on révise.",
+    },
+    {
+      id: "cr2",
+      niveau: 2,
+      notions: ["doxastique-linguistique"],
+      type: "vraifaux",
+      affirmation: "La possibilité doxastique est ce qui est compatible avec ce que l'agent croit, soit $¬B_a ¬φ$.",
+      juste: true,
+      pourquoi: "C'est le dual de $B_a$, comme $¬K_a ¬φ$ est le dual de $K_a$.",
     },
     {
       id: "v-4-KD",
@@ -606,6 +650,28 @@ export const croyance: Chapitre = {
       affirmation: "Si l'agent ne croit pas $¬φ$ et que son état est consistant, réviser par $φ$ revient simplement à ajouter $φ$ à ses croyances.",
       juste: true,
       pourquoi: "C'est l'effet combiné de l'inclusion (*K∗3*) et de la vacuité (*K∗4*) : *K ∗ φ = K + φ* quand $¬φ ∉ K$.",
+    },
+    {
+      id: "cr3",
+      niveau: 3,
+      notions: ["combiner"],
+      type: "qcm",
+      question: "Que distinguent *K_a F φ* et *F K_a φ* ?",
+      options: [
+        { t: "$a$ sait que $φ$ sera vraie, contre : un jour $a$ saura que $φ$.", juste: true, pourquoi: "L'ordre d'imbrication des modalités change le sens." },
+        { t: "Rien : l'ordre des opérateurs ne compte pas.", pourquoi: "Au contraire : savoir que $φ$ arrivera n'est pas apprendre un jour que $φ$." },
+        { t: "Seulement la négation.", pourquoi: "Il n'y a pas de négation." },
+        { t: "Le langage : l'une est épistémique, l'autre déontique.", pourquoi: "Les deux mêlent savoir et temps." },
+      ],
+    },
+    {
+      id: "cr4",
+      niveau: 3,
+      notions: ["combiner"],
+      type: "vraifaux",
+      affirmation: "Les formules mixtes (par exemple « il est permis que $a$ sache que $φ$ ») sont valides ou non selon les axiomes d'interaction qu'on adopte.",
+      juste: true,
+      pourquoi: "Chaque indice porte ses axiomes ; les formules mixtes ne sont pas des théorèmes d'office.",
     },
     {
       id: "c-sait-ignore",

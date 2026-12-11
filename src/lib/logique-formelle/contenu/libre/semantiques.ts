@@ -16,6 +16,7 @@ export const semantiques: Chapitre = {
     { id: "comparaison", nom: "Comparer les trois variantes : ce qui change, ce qui reste" },
     { id: "traduction", nom: "Traduire la négative dans la positive" },
     { id: "choix", nom: "Choisir une variante : arguments philosophiques" },
+    { id: "existence-culturelle", nom: "Entités de fiction : existence culturelle et temps du récit" },
   ],
   sections: [
     {
@@ -286,6 +287,14 @@ export const semantiques: Chapitre = {
           t: "Dans la pratique, on choisit selon l'application. Pour formaliser la fiction ou la mythologie, la positive est commode. Pour des théories qui n'attribuent des propriétés qu'à des objets existants (mathématiques, physique), la négative convient. Pour la sémantique des présuppositions du langage naturel, la neutre est la plus naturelle. On prend souvent la positive comme cadre de référence, parce que la négative s'y traduit.",
         },
         {
+          b: "rem",
+          titre: "Les entités de fiction : l'existence culturelle",
+          t: [
+            "Pour Panis, les énoncés sur des entités de fiction (« Ulysse est le fils de Laërte », « les licornes ont une corne au milieu du front ») entrent dans le champ de la validité, car leur sujet a une **existence culturelle** : il existe dans une tradition. Dans le langage courant, on les dit vrais ou faux ; la variante positive, qui permet de dire vrai de ce qui n'existe pas, en rend compte.",
+            "Panis ajoute une remarque sur le **temps du récit**. Chez Frege (« Sens et dénotation »), « Ulysse fut déposé sur le sol d'Ithaque… » a un sens mais sans doute pas de dénotation. Or le passé simple de la narration met le lecteur en position de **récit**, où le jugement est suspendu ; le présent (« Ulysse est le fils de Laërte ») fait passer au point de vue de la **description**, où l'on juge. (Panis écrit « passé antérieur » pour « fut déposé » : c'est en réalité un passé simple ; l'argument vaut tout de même pour la narration.)",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Une structure libre a un domaine intérieur (les existants, éventuellement vide) et un domaine extérieur ; les quantificateurs parcourent le premier ; $E!t$ vaut « $t$ désigne un élément du premier ».",
@@ -464,6 +473,19 @@ export const semantiques: Chapitre = {
       ],
     },
     {
+      id: "ls1",
+      niveau: 2,
+      notions: ["existence-culturelle"],
+      type: "qcm",
+      question: "Qu'est-ce que l'« existence culturelle » d'une entité de fiction ?",
+      options: [
+        { t: "Exister dans une tradition, une culture : c'est ce qui permet de dire vrais ou faux des énoncés sur elle.", juste: true, pourquoi: "Ulysse existe culturellement." },
+        { t: "Exister physiquement dans le passé.", pourquoi: "C'est l'existence au sens ordinaire." },
+        { t: "Être un objet mathématique.", pourquoi: "Sans rapport." },
+        { t: "Ne pas exister du tout.", pourquoi: "Elle n'est pas rien : elle a un statut dans la culture." },
+      ],
+    },
+    {
       id: "s15",
       niveau: 3,
       notions: ["comparaison", "negative"],
@@ -571,6 +593,15 @@ export const semantiques: Chapitre = {
       conclusion: "∃x E!x",
       consigne: "Si quelque chose est $F$, quelque chose existe : valide dans les trois variantes ?",
       explication: "Oui : $∃x Fx$ est vraie seulement s'il y a un élément dans le domaine intérieur, et alors $∃x E!x$ est vraie. À l'inverse, $∃x E!x$ n'entraîne pas $∃x Fx$.",
+    },
+    {
+      id: "ls2",
+      niveau: 3,
+      notions: ["existence-culturelle"],
+      type: "vraifaux",
+      affirmation: "Selon Panis, mettre « Ulysse fut déposé… » au présent fait passer d'un point de vue de récit à un point de vue de description.",
+      juste: true,
+      pourquoi: "Le passé simple suspend le jugement ; le présent le rétablit. Panis nomme à tort « passé antérieur » ce passé simple.",
     },
     {
       id: "s25",

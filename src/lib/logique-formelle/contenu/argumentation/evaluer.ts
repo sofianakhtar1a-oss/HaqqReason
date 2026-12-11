@@ -2,14 +2,14 @@ import type { Chapitre, Exercice } from "../types";
 
 type Niv = 1 | 2 | 3 | 4 | 5;
 const o = (t: string, pourquoi: string, juste = false) => (juste ? { t, pourquoi, juste: true } : { t, pourquoi });
-const qcm = (id: string, niveau: Niv, notions: string[], question: string, options: ReturnType<typeof o>[]): Exercice => ({ id, niveau, notions, type: "qcm", question, options });
+const qcm = (id: string, niveau: Niv, notions: string[], question: string, options: ReturnType<typeof o>[], plusieurs = false): Exercice => ({ id, niveau, notions, type: "qcm", question, options, ...(plusieurs ? { plusieurs: true } : {}) });
 const vf = (id: string, niveau: Niv, notions: string[], affirmation: string, juste: boolean, pourquoi: string): Exercice => ({ id, niveau, notions, type: "vraifaux", affirmation, juste, pourquoi });
 const nb = (id: string, niveau: Niv, notions: string[], question: string, reponse: number, pourquoi: string): Exercice => ({ id, niveau, notions, type: "nombre", question, reponse, pourquoi });
 
 export const evaluer: Chapitre = {
   id: "evaluer",
   titre: "Évaluer un argument",
-  resume: "Validité, solidité et force ; acceptabilité, pertinence et suffisance en pratique ; évaluer une généralisation, une analogie, un témoignage, une explication, un raisonnement causal ; l'intuition probabiliste (taux de base, règle de Bayes) ; arguments défaisables, présomption et grille d'évaluation.",
+  resume: "Validité, solidité et force ; acceptabilité, pertinence et suffisance en pratique ; évaluer une généralisation, une analogie, un témoignage, une explication, un raisonnement causal ; les raisonnements risqués (induction, projection faible, prédiction, abduction) ; l'intuition probabiliste (taux de base, règle de Bayes) ; arguments défaisables, présomption et grille d'évaluation.",
   notions: [
     { id: "mesures", nom: "Validité, solidité et force : trois mesures" },
     { id: "non-deductif", nom: "Raisonnement déductif et non déductif ; degrés de force" },
@@ -25,6 +25,16 @@ export const evaluer: Chapitre = {
     { id: "cumul", nom: "Peser et combiner les raisons : chaînes, convergence, raisonnement conductif" },
     { id: "defaisable", nom: "Arguments défaisables, présomption et exigence de preuve" },
     { id: "grille", nom: "Une grille d'évaluation en étapes" },
+    { id: "valide-position", nom: "Les trois sens de « valide » ; la forme, condition nécessaire mais non suffisante de la preuve" },
+    { id: "risque", nom: "Le raisonnement risqué : définition, tripartition, exclusion par la déduction, justification comparative" },
+    { id: "induction-forme", nom: "L'induction : les deux défauts de sa forme, ses définitions chez Aristote, ce qu'on en exclut" },
+    { id: "projection", nom: "La projection faible : prédiction, rétrodiction, extension ; prédiction fondée et conjecture" },
+    { id: "induction-prediction", nom: "Induction et prédiction : deux raisonnements distincts ; le problème de Hume, Popper, Hacking" },
+    { id: "pessimiste", nom: "L'induction pessimiste et la sous-détermination des hypothèses (Goodman)" },
+    { id: "abduction", nom: "L'abduction : explication et identification, sa forme et ses défauts" },
+    { id: "kuhn", nom: "Les vertus d'une théorie peuvent s'opposer : les critères de Kuhn et leur pondération" },
+    { id: "statistique", nom: "Du syllogisme statistique à la crédence : fréquence en prémisse, degré de croyance en conclusion" },
+    { id: "miseajour", nom: "La mise à jour d'une probabilité par l'information : pièce truquée, hypothèses rivales" },
   ],
   sections: [
     {
@@ -42,6 +52,7 @@ export const evaluer: Chapitre = {
             { titre: "Solidité (argument correct)", t: "Validité **et** prémisses vraies. Le chapitre « Raisonner, argumenter, valider » dit « argument correct » ; les manuels anglo-saxons disent *sound*. Un argument solide a une conclusion vraie." },
             { titre: "Force", t: "Question : si les prémisses étaient vraies, la conclusion serait-elle **probable, plausible, présumée** ? Réponse : par degrés. Elle sert à juger les arguments qui ne prétendent pas à la déduction." },
             { titre: "Argument concluant (cogent)", t: "Un argument **fort** dont les prémisses sont acceptables (ou vraies) et qui ne passe sous silence aucune information pertinente connue. C'est l'analogue de la solidité pour les arguments non déductifs." },
+            { titre: "Validité d'une position", t: "En philosophie de la connaissance, « valide » se dit aussi d'une affirmation, d'une théorie ou d'un avis d'expert jugés **légitimes** (c'est l'emploi de Panis). Ce troisième sens ne se réduit ni à la validité de forme ni à la vérité : voir « Justifier une thèse : de la preuve à la démonstration dialectique »." },
           ],
         },
         {
@@ -62,6 +73,20 @@ export const evaluer: Chapitre = {
           premisses: ["p → q", "p"],
           conclusion: "q",
           legende: "Un modus ponens est **valide** : cela ne dépend pas de ce que désignent $p$ et $q$. Que ses prémisses soient vraies, c'est une autre question, qu'on ne tranche pas en regardant la forme.",
+        },
+        {
+          b: "ex",
+          titre: "deux couples qui séparent la validité de la vérité",
+          t: [
+            "« Tout triangle est quadrilatère ; donc quelque quadrilatère est triangle. » L'énoncé de départ est faux, la conclusion aussi, et pourtant l'inférence est **valide** : c'est la conversion d'une universelle affirmative en particulière, qui exige de supposer le sujet non vide (voir « Les inférences immédiates » de la syllogistique).",
+            "« Quelques quadrilatères ont quatre côtés ; donc tous les quadrilatères ont quatre côtés. » Départ et conclusion sont vrais, mais passer de « quelques » à « tous » est un **défaut de forme**.",
+            "Conséquence : puisque la déduction ne présuppose rien du contenu, ses règles s'écrivent avec de simples variables ; c'est ce qui la rend formelle, applicable à tout contenu, et candidate au rang de procédure de preuve fondamentale (exemples empruntés à Blanché).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "nécessaire, non suffisante",
+          t: "La validité formelle est **nécessaire** à l'acceptation rationnelle, mais **non suffisante** : un raisonnement valide ne rend pas une thèse acceptable si ses prémisses ne le sont pas, ni sans comparaison avec les thèses rivales. La logique de la démonstration n'épuise pas le concept de preuve ; elle en est la condition formelle.",
         },
         {
           b: "h",
@@ -258,6 +283,150 @@ export const evaluer: Chapitre = {
       ],
     },
     {
+      id: "risque",
+      titre: "Les raisonnements risqués : induction, projection, abduction",
+      blocs: [
+        {
+          b: "p",
+          t: "Les appuis évalués dans ce chapitre (généralisation, analogie, explication, témoignage, cause) ont un trait commun : leur conclusion déborde leurs prémisses. Ian Hacking (*L'Ouverture au probable*) les appelle des raisonnements **risqués**, mot que Panis reprend. On précise ici la notion et ses trois formes, avant d'en examiner les difficultés.",
+        },
+        {
+          b: "def",
+          titre: "raisonnement risqué",
+          t: "Un raisonnement est **risqué** quand sa conclusion n'est qu'en partie contenue dans ses prémisses, sans les contredire. Il n'est donc pas valide en déduction, mais il n'est **ni fallacieux ni un paralogisme** : l'induction, la projection faible et l'abduction ne sont pas des fautes de forme, ce sont d'autres sortes de raisonnements. (Le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle range la prédiction avec l'induction, au sens large ; on les distingue ici, parce que la distinction éclaire le problème de l'induction.)",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'induction", t: "Du **particulier au général** : de « quelques *x* sont *y* » à « tous les *x* sont *y* » (ou « aucun *x* n'est *y* »). « Les cygnes que j'ai vus sont blancs ; donc tous les cygnes sont blancs. »" },
+            { titre: "La projection faible", t: "D'un **particulier à un autre particulier** de même prédication, en changeant seulement le repère spatio-temporel : « le soleil est revenu après chaque nuit ; donc il reviendra après la prochaine »." },
+            { titre: "L'abduction", t: "Vers une **explication** ou une **identification**, à partir d'un énoncé particulier : « ganglions enflammés et fièvre ; donc angine »." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "risqué et ampliatif",
+          t: "Les deux mots ne se recouvrent pas tout à fait. **Ampliatif** qualifie un raisonnement dont la conclusion dit plus que les prémisses ; **risqué**, un raisonnement dont la conclusion n'est qu'en partie contenue dans les prémisses, sans les contredire. La projection faible est risquée parce que la prédication est identique mais pas son indexation spatio-temporelle ; on peut hésiter à la dire ampliative au sens strict, puisqu'elle n'introduit aucune loi générale.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi tenir à ces raisonnements, que la déduction écarte ? **Argument** de Panis :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "La déduction exige la cohérence, la non-contradiction et l'implication analytique. Elle exclut donc les raisonnements risqués : prédictions, abductions, la plupart des inductions, raisonnements du présent vers un passé lointain.",
+            "Or ces raisonnements sont indispensables et courants en médecine, en astronomie, en historiographie.",
+            "**Donc** la logique déductive n'est pas d'application universelle : si l'on appelle « invalide » tout ce qui n'est pas déductif, on exclut des pratiques légitimes.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "les justifier : comparer",
+          t: "Pour Panis, la conclusion d'un raisonnement risqué ne se justifie pas en la déduisant : elle se justifie en **comparant** l'hypothèse retenue aux hypothèses concurrentes (critère de préférence). C'est la solution exposée dans « Justifier une thèse : de la preuve à la démonstration dialectique ». Elle s'applique aux trois formes, y compris à la prédiction.",
+        },
+        {
+          b: "h",
+          t: "L'induction : deux défauts de forme et une histoire",
+        },
+        {
+          b: "p",
+          t: "Vue comme une forme, l'induction a deux défauts déductifs. D'abord, la conclusion **excède** les prémisses : les cas non observés ne sont pas épuisés. Ensuite, **la forme autoriserait des conclusions contraires** : si l'on observait des cygnes blancs et des cygnes noirs, la même forme donnerait « tous les cygnes sont blancs » et « tous les cygnes sont noirs », qui se contredisent. Ce second défaut montre que la forme seule ne peut pas fonder l'induction : la force de chaque induction tient à sa matière (échantillon, variabilité de la propriété ; voir « Évaluer une généralisation et une analogie »).",
+        },
+        {
+          b: "ex",
+          titre: "un exemple à la manière de Hempel",
+          t: "« Tous les sels de sodium qu'on a chauffés ont coloré la flamme en jaune ; donc tous les sels de sodium le font. » C'est une induction, dont la conclusion est une loi : on passe de cas observés à tous les cas.",
+        },
+        {
+          b: "rem",
+          titre: "ce qu'on met à part",
+          t: "On écarte de l'induction au sens strict deux choses qui en portent le nom. L'**énumération complète** : si l'on a examiné **tous** les cas, la conclusion est déductive. L'**induction mathématique**, c'est-à-dire la récurrence, que Poincaré a analysée : c'est une déduction, non un raisonnement risqué.",
+        },
+        {
+          b: "histoire",
+          titre: "trois définitions chez Aristote",
+          t: "Aristote parle d'induction (*epagôgè*) en trois sens. Dans les *Premiers Analytiques* (II, 23), c'est un syllogisme par **énumération** des cas. Dans les *Seconds Analytiques* (II, 19), c'est la **perception** de ressemblances, qui mène à une intuition des principes. Dans les *Topiques* (I, 12 ; VIII, 1), c'est le **passage du particulier à l'universel**. C'est ce dernier sens, le plus proche de l'usage moderne, qu'on retient ici.",
+        },
+        {
+          b: "h",
+          t: "La projection faible et la prédiction",
+        },
+        {
+          b: "def",
+          titre: "projection faible",
+          t: "La **projection faible** conclut à une ou plusieurs propositions **particulières** à partir de propositions particulières de **même sujet et de même prédicat**, en ne changeant que le repère spatio-temporel (le mot « projection » vient de Goodman). Elle inclut la **prédiction**, mais aussi la **rétrodiction** et l'**extension à un autre lieu**. Elle est risquée : la prédication est identique, mais pas son indexation dans l'espace et le temps (Hempel en a donné, en 1943, une définition syntaxique de la confirmation).",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Prédiction** : « chaque nuit a pris fin avec le retour du jour ; donc la prochaine nuit prendra fin aussi ». Risqué : un nuage de cendres volcaniques pourrait prolonger l'obscurité.",
+            "**Rétrodiction** : « depuis ma naissance, le jour est revenu après chaque nuit ; donc il en fut de même avant ». Hobbes note (*Léviathan*, I, 3) qu'on conjecture le passé comme le futur, avec une incertitude presque égale.",
+            "**Extension spatiale** : « le soleil brûle la peau en altitude dans les Alpes ; donc dans les Andes ».",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "prédiction fondée et conjecture",
+          t: "Il faut distinguer la **prédiction par extrapolation**, qui s'appuie sur une régularité passée, de la **pure conjecture** (« demain, le loto donnera 3, 14 et 27 », sans prémisse aucune). La première est vraisemblable sans être garantie ; la seconde n'a aucun fondement. Hume demande pourquoi l'on tirerait de mille cas ce qu'on ne tire pas d'un seul. Quant aux futurs contingents, Aristote les traite dans le *De l'interprétation* (9) : voir « Le temps en logique » dans les logiques temporelles.",
+        },
+        {
+          b: "h",
+          t: "Induction et prédiction : deux raisonnements distincts",
+        },
+        {
+          b: "thm",
+          nom: "induction et prédiction",
+          t: [
+            "Toute induction implique plusieurs prédictions, mais une prédiction n'implique aucune induction.",
+            "« Tous les corbeaux sont noirs » implique « ces corbeaux-ci seront noirs demain » ; mais « ces cygnes-ci seront blancs demain » peut être vrai alors que « tous les cygnes sont blancs » est faux.",
+          ],
+          preuve: "Le premier sens est une déduction : d'une universelle on tire ses instances, y compris celles qui portent sur l'avenir. Le second est un contre-exemple : les cygnes d'ici peuvent rester blancs tandis qu'il existe, ailleurs, des cygnes noirs. Les deux raisonnements sont donc distincts. La prédiction n'a pas besoin de présupposer une loi universelle (« le soleil brillera éternellement ») pour être raisonnable.",
+        },
+        {
+          b: "piege",
+          titre: "un piège de vocabulaire",
+          t: "On confond souvent induction et prédiction. Hume n'emploie pas le mot « induction » : il pose surtout le problème de la **prédiction**, c'est-à-dire de l'extension à d'autres objets et au futur. Russell (*Problèmes de philosophie*, chap. VI) illustre l'induction par « le soleil se lèvera demain », qui est une prédiction ; et Goodman, dans la « nouvelle énigme de l'induction », parle surtout de prédiction. Le « problème de l'induction » est d'abord un problème de **projection vers l'inobservé**.",
+        },
+        {
+          b: "rem",
+          titre: "Hume, Popper, Hacking",
+          t: "Dans l'*Enquête sur l'entendement humain* (1748, chap. IV), Hume demande pourquoi une expérience limitée à des objets précis et à une période précise s'étendrait à d'autres objets et au futur. Popper (*La connaissance objective*) transforme la question en problème de la validité des **théories universelles**, non des cas singuliers. Hacking distingue deux inductions par simple énumération : de cas à cas, et de cas à généralisation. Panis en tire que l'induction est une forme extrême de prédiction : résoudre l'induction supprimerait le problème de la prédiction.",
+        },
+        {
+          b: "h",
+          t: "Deux objections à l'induction",
+        },
+        {
+          b: "rem",
+          titre: "l'induction pessimiste",
+          t: "« Les théories d'autrefois, jugées parfaitement fondées, se sont révélées fausses ; donc les nôtres le sont peut-être. » Ce raisonnement est une analogie entre le passé et le présent : il présuppose que les **conditions de justification et d'acceptation** n'ont pas changé. Or l'échec de la mécanique de Newton a pu les modifier. Il confond aussi le doute psychologique, qui explique la prudence, avec le doute rationnel, qui exigerait une raison de douter. Il en va de même pour les croyances individuelles : avoir été induit en erreur explique qu'on se méfie, non qu'on doive douter de tout. Une analogie entre passé et présent exige des **similitudes pertinentes**.",
+        },
+        {
+          b: "rem",
+          titre: "une observation ne soutient pas une seule hypothèse",
+          t: "L'énigme de Goodman (le prédicat « vleu », ou « grue » en anglais) montre qu'une même observation (des émeraudes vertes, jusqu'à aujourd'hui) soutient autant des hypothèses **incompatibles** (« toutes les émeraudes sont vertes » et « toutes les émeraudes sont vleues », qui diffèrent après un certain instant) : c'est la **sous-détermination** des hypothèses par les données. Il faut donc des critères supplémentaires pour choisir, et c'est là que la comparaison de positions intervient.",
+        },
+        {
+          b: "h",
+          t: "L'abduction : explication et identification",
+        },
+        {
+          b: "def",
+          titre: "abduction",
+          t: [
+            "L'**abduction** conclut, à partir d'un énoncé particulier, à une proposition **explicative** (on parle alors d'inférence à l'explication) ou à une **identification** (on parle aussi de jugement réfléchissant) : « inflammation des ganglions et fièvre, donc angine » ; « fleur de telle forme et de telle couleur, donc orchidée ».",
+            "Sa forme est celle de l'affirmation du conséquent : si H, alors E ; E ; donc H. Elle est risquée pour deux raisons : d'autres causes ou d'autres espèces produisent les mêmes signes, et la forme autoriserait des conclusions contraires (mêmes signes, hypertrophie de la thyroïde, grippe ou angine).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Aristote en donne une première trace dans les *Premiers Analytiques* (II, 25) ; Peirce la nomme « hypothèse » (*Collected Papers*, 2.636 et 2.640) ; Peter Lipton en fait l'inférence à la meilleure explication (1991), à laquelle on revient plus bas ; Lorenzo Magnani (2001) et Douglas Walton (*Abductive Reasoning*, 2004) l'ont étudiée en détail.",
+        },
+      ],
+    },
+    {
       id: "sources",
       titre: "Évaluer un témoignage, une autorité, une explication",
       blocs: [
@@ -329,6 +498,11 @@ export const evaluer: Chapitre = {
             { titre: "Testabilité", t: "Elle prédit des choses qu'on peut vérifier, au risque de se tromper." },
             { titre: "Absence de caractère ad hoc", t: "Elle n'a pas besoin d'être aménagée, cas par cas, pour sauver ce qu'elle disait." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "les vertus s'opposent, et rien ne les pondère",
+          t: "Thomas Kuhn (*La tension essentielle*, chap. XIII) retient cinq critères de choix d'une théorie : la précision, la cohérence, la portée, la simplicité, la fécondité. Il note que chacun est ambigu à appliquer et que les critères peuvent **entrer en conflit** : une théorie plus précise peut être moins simple. Il n'existe pas de règle neutre de pondération : deux savants également rationnels peuvent, devant les mêmes données, choisir des théories différentes. La liste des vertus aide donc à **dire pourquoi** on préfère, non à calculer qui l'emporte.",
         },
         {
           b: "def",
@@ -512,6 +686,34 @@ export const evaluer: Chapitre = {
         },
         {
           b: "h",
+          t: "De la fréquence à la crédence, puis à la mise à jour",
+        },
+        {
+          b: "ex",
+          titre: "un syllogisme statistique",
+          t: [
+            "« Si un dé n'est pas pipé, il a une chance sur six de tomber sur 5. Un dé non pipé est lancé, et son résultat est caché. Donc il est probable, à raison d'une chance sur six, qu'il soit tombé sur 5. »",
+            "La prémisse est **fréquentiste** : elle est vraie ou fausse. La conclusion est **épistémique** : elle exprime un degré de croyance, non une fréquence du lancer particulier. Le passage suppose qu'on s'est accordé sur la classe de référence (les lancers d'un dé non pipé) ; voir « Les schémas d'argumentation, un par un », schéma des probabilités.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la pièce truquée : l'information déplace la préférence, selon le point de départ",
+          t: [
+            "Une urne contient 1 000 pièces, dont une seule est truquée (deux faces « pile »). On en tire une au hasard et on la lance. Deux piles de suite : la probabilité qu'elle soit truquée passe d'environ 0,1 % à **0,4 %** (le rapport de vraisemblance est 4, face à un taux de base de un sur mille). On n'a presque rien appris.",
+            "Dix piles de suite : le rapport de vraisemblance est 1 024 (une pièce équilibrée donne dix piles une fois sur 1 024). Sur un million d'essais de ce genre, 1 000 se font avec la pièce truquée, qui donne dix piles chaque fois ; 999 000 avec une pièce équilibrée, qui en donne environ 976. La probabilité d'avoir la pièce truquée est alors 1 000 / 1 976, soit environ **51 %**. La même sorte d'information (« pile ») déplace donc peu ou beaucoup la préférence, selon qu'on en accumule peu ou beaucoup, et selon le taux de base. C'est la mise à jour bayésienne, que Hacking illustre par des lancers de pièces (*L'Ouverture au probable*) ; voir aussi Lipton, *Inference to the Best Explanation* (1991), chap. 7.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trois hypothèses, un indice (à la manière de Hacking)",
+          t: [
+            "Pour expliquer la disparition des dinosaures, trois hypothèses : (A) l'impact d'une météorite, (B) un bouleversement climatique graduel, (C) un volcanisme intense. Au départ, une chance sur trois chacune. Un indice apparaît : une couche mondiale riche en iridium, métal rare dans la croûte et abondant dans les météorites. Supposons que l'indice soit probable à 0,9 si A est vraie, 0,1 si B l'est, 0,4 si C l'est (certains volcans émettent de l'iridium). Les probabilités, après l'indice, deviennent proportionnelles à 0,9, 0,1 et 0,4 : A à 9/14, soit **64 %**, B à 1/14 (7 %), C à 4/14 (29 %).",
+            "Une information ultérieure (le même iridium dans des roches profondes d'origine terrestre) rendrait l'origine extraterrestre moins nécessaire et relèverait C. **Leçon** : la préférence repose sur les informations disponibles. D'où une exigence de méthode : collecter l'information, y compris celle qui étaye les rivales (exploration, expérimentation, mises à l'épreuve répétées). Il existe en réalité une infinité d'hypothèses (Goodman) : on les sélectionne (voir « Recenser les rivales, et choisir » dans « Construire un argument ») ou on leur affecte des probabilités infimes.",
+          ],
+        },
+        {
+          b: "h",
           t: "Ce que cela change en pratique",
         },
         {
@@ -663,6 +865,11 @@ export const evaluer: Chapitre = {
           t: "L'évaluation est une **aide** : elle dit ce qui tient, ce qui ne tient pas, et ce qu'il faudrait pour que cela tienne. Un verdict « modéré » n'est pas une condamnation, c'est une information précieuse : il précise où investir pour renforcer l'argument, ou jusqu'où le croire. Quand tu **évalues l'argument d'un autre**, applique la charité : évalue sa meilleure version.",
         },
         {
+          b: "rem",
+          titre: "des règles valides, mal appliquées",
+          t: "La démarche d'évaluation reste incertaine : elle comporte de la subjectivité dans l'interprétation et dans l'appréciation des problèmes, elle n'est pas mécanique, et plusieurs personnes peuvent aboutir à des résultats différents. Cela n'ôte rien à la validité des règles, qui ne dépend ni de la difficulté de les appliquer ni de la valeur du contenu : une déduction mal conduite, ou partie de prémisses fausses, n'invalide pas les règles de la déduction.",
+        },
+        {
           b: "retenir",
           t: [
             "Validité, solidité, force sont **trois mesures** ; on choisit celle que l'argument vise.",
@@ -670,6 +877,7 @@ export const evaluer: Chapitre = {
             "Chaque type d'appui a ses critères : échantillon (généralisation), pertinence des ressemblances (analogie), accès-compétence-intérêt (témoignage), rivales et vertus (explication), cause commune et Mill (causalité), taux de base (probabilités).",
             "Les arguments défaisables s'évaluent par la **recherche de défaiteurs** ; la présomption déplace la charge ; le niveau d'exigence croît avec l'enjeu.",
             "La grille en sept étapes : reconstruire, typer, acceptabilité, lien, défaiteurs, suffisance, verdict nuancé.",
+            "Les raisonnements risqués (induction, projection faible dont la prédiction, abduction) ne sont ni des fautes ni des déductions : une induction implique des prédictions, non l'inverse ; on les justifie en comparant l'hypothèse retenue à ses rivales.",
           ],
         },
         {
@@ -839,5 +1047,114 @@ export const evaluer: Chapitre = {
       o("Compter les raisons : le côté le plus fourni l'emporte.", "Une raison peut peser plus que quatre : compter n'est pas peser."),
       o("Chercher une déduction valide de la conclusion.", "Le raisonnement conductif n'est pas déductif : on lui reproche à tort de ne pas l'être."),
     ]),
+    vf("e40", 1, ["induction-prediction"], "« Ces cygnes-ci seront blancs demain » implique que tous les cygnes sont blancs.", false, "Une prédiction n'implique aucune induction : les cygnes d'ici peuvent rester blancs tandis qu'il existe ailleurs des cygnes noirs. C'est l'inverse qui vaut : toute induction implique plusieurs prédictions."),
+    vf("e41", 1, ["risque"], "Un raisonnement risqué (induction, projection faible, abduction) est un raisonnement fallacieux, un paralogisme.", false, "Sa conclusion n'est qu'en partie contenue dans les prémisses, sans les contredire. Il n'est pas valide en déduction, mais ce n'est pas une faute de forme : il relève d'une autre sorte de raisonnement, qu'on évalue par sa force."),
+    qcm("e42", 2, ["valide-position", "mesures"], "En philosophie de la connaissance, que veut dire « valide » quand on parle d'une théorie ou de l'avis d'un expert ?", [
+      o("Légitime : un troisième sens, qui ne se réduit ni à la validité de forme ni à la vérité.", "C'est l'emploi de Panis : on juge la légitimité de ce qui est avancé.", true),
+      o("Dont la forme est valide.", "La validité de forme concerne un raisonnement, non une théorie."),
+      o("Vraie.", "On peut juger une théorie valide, au sens de légitime, sans la savoir vraie."),
+    ]),
+    qcm("e43", 2, ["induction-forme", "generalisation"], "Quels sont les deux défauts déductifs de la forme « quelques cygnes sont blancs, donc tous les cygnes sont blancs » ?", [
+      o("La conclusion excède les prémisses, et la même forme autoriserait aussi « tous les cygnes sont noirs » selon les cas observés.", "Les cas non observés ne sont pas épuisés, et la forme seule ne départage pas deux conclusions contraires.", true),
+      o("La conclusion contredit les prémisses, et l'échantillon est toujours trop petit.", "Elle ne les contredit pas : elle va au-delà, ce qui n'est pas la même chose."),
+      o("La forme est valide, mais les prémisses sont toujours fausses.", "La forme n'est pas valide, et les prémisses peuvent être vraies."),
+    ]),
+    qcm("e44", 2, ["projection"], "« Le soleil brûle la peau en altitude dans les Alpes ; donc dans les Andes. » De quel raisonnement s'agit-il ?", [
+      o("D'une projection faible, par extension à un autre lieu.", "On passe d'un particulier à un autre particulier de même prédication, en changeant seulement le repère spatial.", true),
+      o("D'une induction : on va du particulier au général.", "La conclusion n'est pas une loi générale : elle porte sur un autre lieu particulier."),
+      o("D'une abduction : on remonte à une explication.", "Aucune explication n'est cherchée."),
+    ]),
+    qcm("e45", 2, ["abduction"], "« Ganglions enflammés et fièvre ; donc angine. » Quelle est la forme de ce raisonnement ?", [
+      o("Une abduction : si angine, alors ganglions et fièvre ; ganglions et fièvre ; donc angine (affirmation du conséquent).", "Elle conclut à l'hypothèse qui explique les signes, sans que la forme soit valide.", true),
+      o("Une déduction valide.", "Affirmer le conséquent n'est pas une forme valide : d'autres maladies donnent les mêmes signes."),
+      o("Une induction.", "On ne généralise pas : on cherche l'explication d'un cas particulier."),
+    ]),
+    qcm("e46", 3, ["statistique"], "« Un dé non pipé a une chance sur six de tomber sur 5. Un dé non pipé est lancé, résultat caché. Donc il est probable, à raison d'une chance sur six, qu'il soit tombé sur 5. » Quelle est la nature de la conclusion ?", [
+      o("Un degré de croyance : une conclusion épistémique, tirée d'une prémisse fréquentiste.", "La prémisse est vraie ou fausse ; la conclusion exprime une croyance graduée.", true),
+      o("Une certitude : le dé est tombé sur 5.", "Rien ne garantit le résultat particulier."),
+      o("Une fréquence observée : on a compté les lancers.", "Aucun lancer n'a été compté ici : la fréquence est dans la prémisse."),
+    ]),
+    qcm("e47", 3, ["projection"], "« Depuis ma naissance, le jour est revenu après chaque nuit ; donc il en fut de même avant ma naissance. » De quelle sorte de projection faible s'agit-il ?", [
+      o("D'une rétrodiction, vers le passé.", "Le repère temporel change vers l'antérieur ; Hobbes note qu'une telle conjecture est presque aussi incertaine que celle du futur.", true),
+      o("D'une prédiction, vers le futur.", "La conclusion porte sur le passé, non sur l'avenir."),
+      o("D'une extension à un autre lieu.", "Le lieu ne change pas, seul le temps."),
+    ]),
+    qcm("e48", 3, ["induction-prediction"], "Quelle relation logique y a-t-il entre induction et prédiction ?", [
+      o("Toute induction implique plusieurs prédictions, mais une prédiction n'implique aucune induction.", "D'une universelle on tire ses instances, y compris futures ; l'inverse est faux.", true),
+      o("Toute prédiction implique une induction.", "« Ces cygnes-ci seront blancs » peut être vrai quand « tous les cygnes sont blancs » est faux."),
+      o("Induction et prédiction sont synonymes.", "Les deux raisonnements sont distincts, comme le montre ce contre-exemple."),
+    ]),
+    qcm("e49", 3, ["induction-forme"], "Quelle définition aristotélicienne de l'induction y voit le passage du particulier à l'universel ?", [
+      o("Celle des Topiques (I, 12).", "C'est la définition la plus proche de l'usage moderne.", true),
+      o("Celle des Premiers Analytiques (II, 23).", "Elle y voit un syllogisme par énumération des cas."),
+      o("Celle des Seconds Analytiques (II, 19).", "Elle y voit la perception de ressemblances, qui mène à une intuition des principes."),
+    ]),
+    qcm("e50", 3, ["kuhn", "explication"], "Selon Kuhn, que se passe-t-il quand la précision, la simplicité et les autres vertus d'une théorie s'opposent ?", [
+      o("Il n'existe pas de règle neutre de pondération : deux savants rationnels peuvent choisir différemment.", "Les critères sont ambigus à appliquer et peuvent entrer en conflit.", true),
+      o("La théorie la plus précise l'emporte toujours.", "Aucune vertu n'a de priorité automatique."),
+      o("On compte les vertus et la théorie qui en a le plus l'emporte.", "Compter n'est pas peser : une vertu peut compter plus que deux autres."),
+    ]),
+    qcm("e51", 3, ["risque"], "Pourquoi Panis juge-t-il que la logique déductive n'est pas d'application universelle ?", [
+      o("Parce qu'elle exclut des raisonnements risqués, pourtant indispensables en médecine, en astronomie ou en historiographie.", "Appeler « invalide » tout ce qui n'est pas déductif exclut des pratiques légitimes.", true),
+      o("Parce que la déduction est toujours fausse.", "La déduction valide transmet la vérité des prémisses à la conclusion."),
+      o("Parce que la déduction ne s'applique qu'en mathématiques.", "Elle s'applique partout où l'on raisonne de façon déductive."),
+    ]),
+    nb("e52", 4, ["miseajour", "bayes"], "On choisit au hasard l'une de deux pièces : l'une équilibrée, l'autre à deux faces « pile ». On la lance deux fois : deux piles. Quelle est, en pourcentage, la probabilité qu'on ait pris la pièce truquée ?", 80, "Probabilité des deux piles : 1 pour la pièce truquée, 1/4 pour l'équilibrée. Sur quatre essais avec chaque pièce, la truquée en donne 4, l'équilibrée 1 : 4 sur 5, soit 80 %."),
+    qcm("e53", 4, ["miseajour"], "Dans une urne de 1 000 pièces dont une seule est truquée (deux piles), la pièce tirée donne deux piles de suite. Que dire de la probabilité qu'elle soit truquée ?", [
+      o("Elle reste très faible, autour de 0,4 % : le taux de base est faible et l'indice, peu discriminant.", "Le rapport de vraisemblance vaut 4 seulement, face à un taux de base de un sur mille.", true),
+      o("Elle devient certaine.", "Deux piles sont courants avec une pièce équilibrée (une fois sur quatre)."),
+      o("Elle dépasse 50 %.", "Il faudrait un rapport de vraisemblance proche de 1 000, soit environ dix piles de suite."),
+    ]),
+    qcm("e54", 4, ["pessimiste", "analogie"], "Quel présupposé caché contient l'induction pessimiste (« les théories d'autrefois, jugées fondées, ont été fausses ; donc les nôtres peut-être aussi ») ?", [
+      o("Que les conditions de justification et d'acceptation n'ont pas changé depuis.", "Or l'échec d'une théorie comme celle de Newton a pu les modifier ; une analogie entre passé et présent exige des similitudes pertinentes.", true),
+      o("Que toute théorie est fausse.", "C'est ce qu'elle voudrait établir, non un présupposé caché."),
+      o("Que le passé n'enseigne jamais rien.", "Elle utilise au contraire le passé comme leçon."),
+    ]),
+    qcm("e55", 4, ["pessimiste", "induction-forme"], "Qu'illustre l'énigme de Goodman (« vleu ») à propos de l'évaluation d'une induction ?", [
+      o("Qu'une observation soutient autant des hypothèses incompatibles : il faut des critères supplémentaires pour choisir.", "C'est la sous-détermination des hypothèses par les données.", true),
+      o("Que toute induction est valide.", "L'énigme ne rend rien valide : elle complique le choix."),
+      o("Que l'échantillon est toujours trop petit.", "Le problème tient à la pluralité des hypothèses, non à la taille de l'échantillon."),
+    ]),
+    qcm("e56", 4, ["induction-prediction"], "De quoi Hume traite-t-il surtout, sans employer le mot « induction » ?", [
+      o("Du problème de la prédiction : pourquoi étendre l'expérience à d'autres objets et au futur.", "C'est le sens premier du « problème de l'induction », que Popper reformulera en problème de la validité des lois universelles.", true),
+      o("De la validité des syllogismes.", "Ce n'est pas l'objet de son Enquête, chap. IV."),
+      o("De l'abduction à la meilleure explication.", "Le mot et la théorie sont ultérieurs, de Peirce et Lipton."),
+    ]),
+    qcm("e57", 4, ["statistique", "miseajour"], "Trois hypothèses A, B et C ont chacune une probabilité de 1/3. Un indice est probable à 0,9 si A est vraie, 0,1 si B l'est, 0,4 si C l'est. Quelle est la probabilité de A après l'indice ?", [
+      o("Environ 64 %, soit 9/14.", "Les probabilités finales sont proportionnelles à 0,9, 0,1 et 0,4, de somme 1,4.", true),
+      o("90 %.", "0,9 est la probabilité de l'indice si A est vraie, non celle de A sachant l'indice."),
+      o("33 %.", "C'est la probabilité de départ : l'indice la déplace."),
+    ]),
+    qcm("e58", 5, ["projection", "induction-forme", "abduction"], "Parmi ces raisonnements, lesquels sont des projections faibles ?", [
+      o("« Ces cygnes-ci étaient blancs hier ; ils le seront demain. »", "Même sujet, même prédicat, seul le temps change.", true),
+      o("« Le soleil brûle la peau dans les Alpes ; donc dans les Andes. »", "Même prédication, seul le lieu change.", true),
+      o("« Tous les cygnes que j'ai vus sont blancs ; donc tous les cygnes sont blancs. »", "C'est une induction : on passe au général."),
+      o("« Fièvre et ganglions enflammés ; donc angine. »", "C'est une abduction : on remonte à une explication."),
+    ], true),
+    qcm("e59", 5, ["risque", "abduction"], "Lesquelles de ces affirmations sur les raisonnements risqués sont justes ?", [
+      o("Leur conclusion n'est qu'en partie contenue dans les prémisses, sans les contredire.", "C'est leur définition.", true),
+      o("Ils comprennent l'induction, la projection faible et l'abduction.", "C'est la tripartition retenue.", true),
+      o("Pour Panis, on les justifie en comparant l'hypothèse retenue aux hypothèses concurrentes, non en la déduisant.", "C'est la solution comparative du critère de préférence.", true),
+      o("Ce sont des paralogismes, c'est-à-dire des fautes de forme.", "Ils ne sont pas fallacieux : ils sont non valides en déduction, voilà tout."),
+    ], true),
+    qcm("e60", 5, ["valide-position", "mesures"], "« Quelques quadrilatères ont quatre côtés ; donc tous les quadrilatères ont quatre côtés. » La prémisse et la conclusion sont vraies. Que dire de l'inférence ?", [
+      o("Elle n'est pas valide : le passage de « quelques » à « tous » est un défaut de forme, bien que tout soit vrai.", "La validité dépend de la forme seule, non de la vérité des énoncés.", true),
+      o("Elle est valide, puisque la conclusion est vraie.", "La vérité de la conclusion ne rend pas une forme valide."),
+      o("Elle est solide, puisque les prémisses sont vraies.", "La solidité exige la validité, qui manque ici."),
+    ]),
+    qcm("e61", 5, ["valide-position", "mesures"], "« Tout triangle est quadrilatère ; donc quelque quadrilatère est triangle. » L'énoncé de départ est faux, la conclusion aussi. Que dire ?", [
+      o("L'inférence est valide (conversion d'une universelle en particulière) dans la syllogistique traditionnelle, qui suppose le sujet non vide : la validité est indépendante de la vérité.", "La conversion de A en I est valide avec l'import existentiel ; les énoncés faux n'y changent rien.", true),
+      o("Elle est invalide, puisque la conclusion est fausse.", "Une conclusion fausse n'invalide pas la forme ; elle montre seulement qu'une prémisse est fausse."),
+      o("Elle est solide, puisqu'elle est valide.", "La solidité exige aussi des prémisses vraies, ce qui manque ici."),
+    ]),
+    qcm("e62", 5, ["abduction", "risque"], "Pourquoi la forme de l'abduction (si H alors E ; E ; donc H) est-elle risquée ?", [
+      o("Elle affirme le conséquent : d'autres hypothèses donnent les mêmes signes, et la forme autoriserait des conclusions contraires.", "Grippe, angine ou hypertrophie de la thyroïde peuvent produire des signes voisins.", true),
+      o("Elle nie l'antécédent.", "Ce serait une autre forme invalide."),
+      o("Elle suppose que toute explication est vraie.", "Elle suppose seulement qu'une explication est la meilleure du lot."),
+    ]),
+    vf("e63", 3, ["grille"], "Une règle d'évaluation valide, mal appliquée par quelqu'un, cesse d'être valide.", false, "La validité des règles ne dépend ni de la difficulté de les appliquer ni du contenu : comme pour la déduction, mal appliquée ou partie de prémisses fausses, les règles restent valides. Plusieurs évaluateurs peuvent diverger, ce qui n'invalide pas la grille."),
+    vf("e64", 2, ["kuhn", "explication"], "Pour Kuhn, il existe une règle neutre qui pondère précisément la précision, la cohérence, la portée, la simplicité et la fécondité d'une théorie.", false, "Les critères sont ambigus à appliquer et peuvent entrer en conflit : il n'existe pas de règle neutre de pondération, et deux savants rationnels peuvent choisir différemment."),
+    vf("e65", 3, ["miseajour", "bayes"], "Une information du même type (« pile ») peut déplacer très peu ou beaucoup la probabilité d'une hypothèse selon le taux de base et la quantité d'information accumulée.", true, "Avec un taux de base de un sur mille, deux piles font passer la probabilité d'une pièce truquée à 0,4 % ; dix piles la portent autour de 51 %."),
+    vf("e66", 2, ["induction-forme", "risque"], "On écarte de l'induction au sens strict l'énumération complète des cas et l'induction mathématique (la récurrence).", true, "Examiner tous les cas rend la conclusion déductive ; la récurrence est elle-même une déduction. Ni l'une ni l'autre n'est un raisonnement risqué."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

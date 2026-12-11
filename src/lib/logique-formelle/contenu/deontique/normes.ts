@@ -25,15 +25,23 @@ export const normes: Chapitre = {
     { id: "norme", nom: "Norme et raisonnement normatif" },
     { id: "sortes", nom: "Les sortes de normes et les éléments d'une norme (von Wright)" },
     { id: "statuts", nom: "Obligatoire, interdit, permis, facultatif" },
+    { id: "moyen-fin", nom: "Des fins aux moyens : O(q → p), O q ⊢ O p" },
     { id: "permission", nom: "Permission faible et permission forte" },
     { id: "lacunes", nom: "Lacunes, conflits et règle de clôture" },
+    { id: "cloture-equivalence", nom: "« Non permis donc interdit » et « non interdit donc permis »" },
+    { id: "contradiction-taklif", nom: "Non-contradiction déontique et taklīf de l'impossible" },
+    { id: "typologie-normes", nom: "Concepts déontiques, axiologiques, anankastiques" },
+    { id: "gardies-deo", nom: "Opérateurs déontiques de Gardies : forte/faible, indice d'autorité" },
     { id: "etre-faire", nom: "Devoir-être et devoir-faire" },
     { id: "langue", nom: "Devoir, pouvoir, falloir : du français aux opérateurs" },
+    { id: "boulique-teleo", nom: "Modalités bouliques et téléologiques" },
+    { id: "raisonnement-pratique", nom: "Le raisonnement pratique défaisable" },
     { id: "leibniz", nom: "Leibniz et les modalités du droit" },
     { id: "mally", nom: "Mally (1926) et l'effondrement de son système" },
     { id: "vonwright", nom: "Von Wright (1951) et la logique déontique moderne" },
     { id: "descriptif", nom: "Norme et proposition normative, usage prescriptif et usage descriptif" },
     { id: "jorgensen", nom: "Le dilemme de Jørgensen (1937)" },
+    { id: "anticognitivisme", nom: "Anticognitivisme, émotivisme, Frege-Geach" },
     { id: "homonymes-deo", nom: "O, P, F : leurs autres sens (temps, syllogistique) et leur ressemblance avec □, ◇" },
   ],
   sections: [
@@ -60,6 +68,14 @@ export const normes: Chapitre = {
         {
           b: "p",
           t: "Deux raisons de s'y intéresser. La première est pratique : les juristes, les informaticiens qui écrivent des règlements ou des contrats exécutables, les concepteurs de systèmes d'intelligence artificielle qui doivent « obéir » à des règles ont besoin de savoir ce qui découle d'un ensemble de normes, et si cet ensemble est cohérent. La seconde est théorique : les normes mettent à l'épreuve la logique, car elles posent des problèmes que ni la vérité ni la nécessité ne connaissaient (on les rencontrera dans le chapitre « Les paradoxes déontiques »).",
+        },
+        {
+          b: "ex",
+          titre: "Des fins aux moyens : un raisonnement normatif",
+          t: [
+            "« Je dois me rendre à un colloque à Lyon. Pour me rendre à Lyon, il faut que j'achète mon billet. Donc je dois acheter mon billet. » Avec $p$ = « j'achète mon billet » et $q$ = « je me rends à Lyon » : $O q$ et $O(q → p)$, donc $O p$. L'inférence est valide en logique déontique standard, car $O$ se distribue sur l'implication (axiome K) : les obligations se **transmettent de la fin aux moyens nécessaires**.",
+            "Prudence : « pour aller à Lyon, il faut acheter un billet » est un énoncé de **nécessité du moyen** (on le dit *anankastique*, voir plus bas), non d'obligation au sens de la loi. Le schéma $O(q → p), O q ⊢ O p$ ne vaut que si l'on prend ce « il faut » comme une obligation de la même source que la première.",
+          ],
         },
       ],
     },
@@ -139,6 +155,38 @@ export const normes: Chapitre = {
             "*Lacune.* Un règlement de piscine interdit de courir et oblige à se doucher. Il ne dit rien du port d'un bonnet : le bonnet n'est ni obligatoire, ni interdit, ni explicitement permis. Avec la règle de clôture, il est permis.",
             "*Conflit.* Deux articles : « les visiteurs doivent déposer leur sac à l'entrée » et « les visiteurs ne doivent rien laisser sans surveillance ». Pour qui n'a personne à qui confier son sac, déposer le sac est à la fois obligatoire et interdit.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "Une lecture rationaliste des statuts",
+          t: "Les théologiens muʿtazilites lisent les statuts comme **déterminés par la nature rationnelle de l'acte**, avant toute Loi : un acte est obligatoire si son omission est *qabīḥ* (mauvaise), interdit s'il est *qabīḥ*, permis s'il n'est ni l'un ni l'autre ; la Loi vient confirmer ou compléter. Pour les ashʿarites, il n'y a pas de statut avant la Loi. La logique déontique est neutre sur cette question : voir le chapitre « Les cinq qualifications (al-aḥkām al-khamsa) » pour les définitions classiques et leur débat.",
+        },
+        {
+          b: "rem",
+          titre: "Tout ce qui n'est pas permis est interdit : deux formules, une seule ?",
+          t: [
+            "Deux phrases circulent : « tout ce qui n'est pas **permis** est interdit » et « tout ce qui n'est pas **interdit** est permis ». Si l'on définit $F p$ comme $¬P p$ (interdit = non permis), la première s'écrit $¬P p → F p$ et la seconde $¬F p → P p$ : ce sont deux manières de dire la même équivalence, donc elles sont **logiquement équivalentes** et triviales.",
+            "La question n'a de sens que pour un système où « interdit » et « permis » sont **déclarés par des textes distincts**. La première phrase exprime alors une **fermeture** (rien n'est permis sans texte) ; la seconde, une **liberté par défaut** (rien n'est interdit sans texte). Elles cessent d'être équivalentes, et si aucune des deux n'est adoptée, il reste des lacunes.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Non-contradiction déontique et obligation impossible",
+          t: "Dans SDL, la formule $O p ∧ O ¬p$ est exclue par l'axiome D. En théorie du droit islamique (uṣūl), on exclut qu'un même acte soit à la fois obligatoire et interdit sous le même rapport pour une **autre raison** : on y verrait une imposition de l'impossible (*taklīf mā lā yuṭāq*, voir le chapitre « Les paradoxes déontiques »). Deux motifs différents, la même conclusion : l'un tient à un axiome du système, l'autre à une conception de la justice de la Loi.",
+        },
+        {
+          b: "rem",
+          titre: "Normes, valeurs, nécessité du moyen",
+          t: "Von Wright (*Norm and Action*, 1963) distingue les concepts **déontiques** (obligatoire, permis, interdit), **axiologiques** (bon, mauvais, meilleur) et **anankastiques** (nécessaire pour atteindre une fin : « pour passer l'examen, il faut réviser »). La logique déontique standard ne formalise que la première famille ; les deux autres demandent un traitement propre (logique des préférences ; logique des moyens et des fins).",
+        },
+        {
+          b: "h",
+          t: "Quatre opérateurs chez Gardies",
+        },
+        {
+          b: "rem",
+          titre: "La liste de symboles de Gardies : une notation, non un cadre à reprendre",
+          t: "Dans la liste de symboles de l'*Essai sur la logique des modalités* (1979), Gardies note les opérateurs déontiques par des lettres voisines de celles de ce cours, avec une dualité **forte/faible** aussi pour l'obligation : *Op* (obligation forte) et *Pp* (permission faible), puis *O'p* (obligation faible) et *P'p* (permission forte, autorisation positive). Il indexe aussi par l'**autorité** : *O_x p* se lit « l'autorité $x$ oblige à ce que $p$ ». Nous ne disposons que d'extraits de l'ouvrage : les définitions exactes de chaque opérateur restent à vérifier dans le texte complet. Retenir surtout l'idée de l'indice d'autorité, qui permet de traiter des normes de sources différentes (loi, parent, contrat) et leurs conflits.",
         },
       ],
     },
@@ -262,6 +310,11 @@ export const normes: Chapitre = {
             "Depuis les années 1980 : logiques déontiques temporelles, de l'action, **défaisables**, systèmes à entrées-sorties.",
           ],
         },
+        {
+          b: "histoire",
+          titre: "Von Wright, de 1951 à 1968",
+          t: "Après l'article fondateur de 1951 (« Deontic Logic », *Mind*), von Wright revient sur ses choix : *Norm and Action* (1963) étudie les types de normes, puis *An Essay in Deontic Logic and the General Theory of Action* (1968) fait de la logique déontique une partie d'une théorie générale de l'**action**, où l'obligation porte sur des actes plutôt que sur des états de choses.",
+        },
       ],
     },
     {
@@ -310,6 +363,11 @@ export const normes: Chapitre = {
           titre: "Ne pas confondre les deux usages",
           t: "Dire « $F p$ » pour prescrire (« ne faites pas $p$ ! ») et dire « $F p$ » pour rapporter (« d'après la loi, $p$ est interdit ») sont deux actes. Dans les exercices et les preuves, on prend toujours le second : $F p$ est un énoncé vrai ou faux dans un modèle.",
         },
+        {
+          b: "rem",
+          titre: "D'où vient le dilemme ? L'anticognitivisme",
+          t: "Le dilemme de Jørgensen a une source de métaéthique : si les jugements moraux n'ont pas de valeur de vérité (**anticognitivisme** : l'émotivisme d'A. J. Ayer et de C. L. Stevenson y voit l'expression d'une attitude, l'expressivisme plus généralement), la validité ne peut plus se définir comme préservation de la vérité. Le **problème de Frege-Geach** (Peter Geach, années 1960) en est le pendant : « si mentir est mal, alors… » ne **dit** pas que mentir est mal ; comment alors raisonner correctement avec un tel énoncé ? Les deux difficultés posent la même question : sur quoi fonder la validité d'un raisonnement qui contient des normes ?",
+        },
       ],
     },
     {
@@ -342,6 +400,27 @@ export const normes: Chapitre = {
           t: "Deux autres traits de la langue à ne pas manquer. D'abord « devoir » et « pouvoir » sont polysémiques (on l'a vu dans le chapitre sur les modalités : « tu peux sortir » est une permission, « il peut pleuvoir » une éventualité). Ensuite, dans « il est interdit de ne pas déclarer ses revenus », les deux négations s'**annulent** : $F ¬p$ est $O ¬¬p$, c'est-à-dire $O p$ : déclarer est obligatoire.",
         },
         {
+          b: "rem",
+          titre: "Expressions du français, impératifs, éthique",
+          t: "En français courant, la **permission** se dit « avoir le droit de », « être autorisé à » ; l'**obligation**, « il faut que », « avoir à ». L'impératif (« ferme la porte ! ») a une dimension déontique : il crée une obligation, et le même énoncé peut être rapporté par « tu dois fermer la porte ». Enfin, la modalité dite **éthique** (les devoirs moraux) n'est qu'un **cas particulier** du déontique, celui où la source des normes est la morale.",
+        },
+        {
+          b: "def",
+          titre: "modalités bouliques et téléologiques",
+          t: [
+            "La modalité **boulique** exprime ce qui est possible ou nécessaire relativement à un **désir** : « tu devrais aller en Finlande pour Noël, toi qui aimes le froid ». La modalité **téléologique** l'exprime relativement à un **but** : « pour venir chez moi, il faut prendre le ferry ».",
+            "Ces deux modalités ont la même structure que le déontique : un ensemble de mondes **idéaux** (ceux où le désir est comblé, ceux où le but est atteint). Seule change la **source de l'idéal** : un désir ou un objectif, au lieu d'une loi.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Le raisonnement pratique : vouloir, moyen, devoir",
+          t: [
+            "(1) « Je veux être élu maire ; je ne le serai que si je vais souvent au pub ; donc je dois aller souvent au pub. » Le schéma est : but voulu, condition nécessaire, conclusion « je dois faire le moyen ». Ce n'est pas une déduction au sens strict : elle suppose que le but **prime**.",
+            "(2) Ajoutons : « je ne veux pas aller au pub ». Deux désirs s'opposent et le raisonnement ne dit pas lequel l'emporte : la conclusion n'est plus tirée. Le raisonnement pratique est donc **défaisable**. Les désirs en jeu relèvent du boulique, non du déontique pur.",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Une **norme** prescrit ; une **proposition normative** décrit ce qu'un système de normes prescrit, et elle est vraie ou fausse.",
@@ -356,7 +435,7 @@ export const normes: Chapitre = {
         {
           b: "rem",
           titre: "Pour aller plus loin",
-          t: "Lectures conseillées pour tout le cours. Pour une vue d'ensemble : Paul McNamara, « Deontic Logic », dans la *Stanford Encyclopedia of Philosophy* ; Lennart Åqvist, « Deontic Logic », dans le *Handbook of Philosophical Logic*, 2ᵉ éd., vol. 8 (2002) ; Dov Gabbay et al. (dir.), *Handbook of Deontic Logic and Normative Systems* (2013). Pour l'histoire et les textes fondateurs : Risto Hilpinen (dir.), *Deontic Logic : Introductory and Systematic Readings* (1971) et *New Studies in Deontic Logic* (1981). Pour les normes elles-mêmes : G. H. von Wright, *Norm and Action* (1963).",
+          t: "Lectures conseillées pour tout le cours. Pour une vue d'ensemble : Paul McNamara, « Deontic Logic », dans la *Stanford Encyclopedia of Philosophy* ; Lennart Åqvist, « Deontic Logic », dans le *Handbook of Philosophical Logic*, 2ᵉ éd., vol. 8 (2002) ; Dov Gabbay et al. (dir.), *Handbook of Deontic Logic and Normative Systems* (2013). Pour l'histoire et les textes fondateurs : Risto Hilpinen (dir.), *Deontic Logic : Introductory and Systematic Readings* (1971) et *New Studies in Deontic Logic* (1981). Pour les normes elles-mêmes : G. H. von Wright, *Norm and Action* (1963) et *An Essay in Deontic Logic and the General Theory of Action* (1968). Pour la rationalité morale et juridique selon Gardies : J.-L. Gardies, *Essai sur les fondements a priori de la rationalité morale et juridique* (LGDJ, 1972).",
         },
       ],
     },
@@ -443,6 +522,19 @@ export const normes: Chapitre = {
       affirmation: "En logique déontique comme en logique du temps, $F p$ se lit « il sera le cas que $p$ ».",
       juste: false,
       pourquoi: "En logique du temps, $F p$ se lit « il sera le cas que $p$ ». En logique déontique, $F p$ se lit « il est interdit que $p$ » (de *forbidden*). Même lettre, deux opérateurs."
+    },
+    {
+      id: "dn7",
+      niveau: 1,
+      notions: ["typologie-normes"],
+      type: "qcm",
+      question: "« Pour passer l'examen, il faut réviser » est un énoncé…",
+      options: [
+        { t: "anankastique : nécessité d'un moyen pour une fin.", juste: true, pourquoi: "Von Wright distingue ce type des concepts déontiques et axiologiques." },
+        { t: "déontique : une loi l'oblige.", pourquoi: "Aucune norme n'est invoquée, seulement un but." },
+        { t: "axiologique : la révision est « bonne ».", pourquoi: "Il n'est pas question de valeur." },
+        { t: "de permission forte.", pourquoi: "Il n'y a pas d'autorisation." },
+      ],
     },
     {
       id: "n08",
@@ -578,6 +670,56 @@ export const normes: Chapitre = {
           pourquoi: "$O$ est l'analogue déontique de $□$, mais son axiome est D (sérialité), pas T (réflexivité)."
         }
       ]
+    },
+    {
+      id: "dn1",
+      niveau: 2,
+      notions: ["moyen-fin"],
+      type: "valide-modal",
+      formule: "O p",
+      premisses: ["O(q → p)", "O q"],
+      systeme: "K",
+      consigne: "Avec $O(q → p)$ et $O q$ en prémisses, la conclusion $O p$ (je dois acheter mon billet) est-elle valide ?",
+    },
+    {
+      id: "dn3",
+      niveau: 2,
+      notions: ["cloture-equivalence"],
+      type: "vraifaux",
+      affirmation: "Si l'on définit $F p$ comme $¬P p$, « tout ce qui n'est pas permis est interdit » et « tout ce qui n'est pas interdit est permis » sont logiquement équivalents.",
+      juste: true,
+      pourquoi: "Elles s'écrivent $¬P p → F p$ et $¬F p → P p$, deux formes de l'équivalence $F p ↔ ¬P p$.",
+    },
+    {
+      id: "dn8",
+      niveau: 2,
+      notions: ["typologie-normes"],
+      type: "vraifaux",
+      affirmation: "La logique déontique standard formalise aussi bien les concepts axiologiques (bon, meilleur) que les concepts déontiques.",
+      juste: false,
+      pourquoi: "Elle ne formalise que la famille déontique ; les valeurs relèvent d'une logique des préférences.",
+    },
+    {
+      id: "dn11",
+      niveau: 2,
+      notions: ["boulique-teleo"],
+      type: "qcm",
+      question: "« Pour venir chez moi, il faut prendre le ferry » est une modalité…",
+      options: [
+        { t: "téléologique : nécessité relative à un but.", juste: true, pourquoi: "L'idéal est le monde où le but (venir chez moi) est atteint." },
+        { t: "boulique : relative à un désir.", pourquoi: "Aucun désir n'est exprimé." },
+        { t: "déontique : une loi l'impose.", pourquoi: "Aucune loi n'est invoquée." },
+        { t: "épistémique : relative à un savoir.", pourquoi: "Il ne s'agit pas de savoir." },
+      ],
+    },
+    {
+      id: "dn12",
+      niveau: 2,
+      notions: ["boulique-teleo"],
+      type: "vraifaux",
+      affirmation: "Les modalités bouliques ont la même structure que le déontique : seule change la source de l'idéal.",
+      juste: true,
+      pourquoi: "Dans tous les cas, on quantifie sur des mondes idéaux ; la source est un désir, un but ou une norme.",
     },
     {
       id: "n18",
@@ -717,6 +859,102 @@ export const normes: Chapitre = {
       ]
     },
     {
+      id: "dn2",
+      niveau: 3,
+      notions: ["moyen-fin"],
+      type: "qcm",
+      question: "Pourquoi le raisonnement « je dois aller à Lyon ; pour y aller il faut un billet ; donc je dois acheter un billet » demande-t-il de la prudence ?",
+      options: [
+        { t: "Le « il faut » du moyen est une nécessité pratique, non forcément une obligation de même source que la première.", juste: true, pourquoi: "Le schéma $O(q → p), O q ⊢ O p$ suppose que les deux « il faut » soient des obligations de la même source." },
+        { t: "Parce que le schéma n'est pas valide en SDL.", pourquoi: "Il est valide : O se distribue sur l'implication (axiome K)." },
+        { t: "Parce qu'il contient une négation.", pourquoi: "Il n'y a aucune négation." },
+        { t: "Parce que $O q$ est fausse par définition.", pourquoi: "Rien ne rend $O q$ fausse : c'est une prémisse." },
+      ],
+    },
+    {
+      id: "dn4",
+      niveau: 3,
+      notions: ["cloture-equivalence"],
+      type: "qcm",
+      question: "Dans un système où « permis » et « interdit » sont déclarés par des textes distincts, que dit « tout ce qui n'est pas interdit est permis » ?",
+      options: [
+        { t: "Que rien n'est interdit sans texte : liberté par défaut.", juste: true, pourquoi: "C'est la règle de clôture libérale." },
+        { t: "Que rien n'est permis sans texte : fermeture du système.", pourquoi: "C'est la lecture de l'autre phrase (« tout ce qui n'est pas permis est interdit »)." },
+        { t: "Que tout est obligatoire.", pourquoi: "Elle ne concerne pas l'obligation." },
+        { t: "Qu'il n'y a jamais de lacune.", pourquoi: "Seule la première phrase (fermeture) ou la seconde (liberté) comble les lacunes ; il faut en adopter une." },
+      ],
+    },
+    {
+      id: "dn5",
+      niveau: 3,
+      notions: ["contradiction-taklif"],
+      type: "qcm",
+      question: "Pourquoi la tradition des uṣūl exclut-elle un acte à la fois obligatoire et interdit sous le même rapport ?",
+      options: [
+        { t: "Parce que ce serait imposer l'impossible (taklīf mā lā yuṭāq).", juste: true, pourquoi: "On ne peut à la fois faire et ne pas faire le même acte." },
+        { t: "Parce que l'axiome D l'interdit.", pourquoi: "C'est le motif de SDL, non celui des uṣūl : le système formel n'est pas la raison que ces auteurs donnent." },
+        { t: "Parce que l'acte serait mubāḥ.", pourquoi: "Le mubāḥ n'est ni obligatoire ni interdit." },
+        { t: "Parce que la Loi ne parle jamais d'actes.", pourquoi: "La Loi parle d'actes ; c'est la justice de l'imposition qui est en jeu." },
+      ],
+    },
+    {
+      id: "dn6",
+      niveau: 3,
+      notions: ["contradiction-taklif"],
+      type: "vraifaux",
+      affirmation: "En SDL (système KD), $¬(O p ∧ O ¬p)$ est une formule valide.",
+      juste: true,
+      pourquoi: "C'est l'axiome D sous une autre forme : une obligation et son contraire ne peuvent coexister dans un monde qui a au moins un idéal.",
+    },
+    {
+      id: "dn9",
+      niveau: 3,
+      notions: ["gardies-deo"],
+      type: "qcm",
+      question: "Dans la notation déontique de Gardies présentée ici, que permet l'indice d'autorité (*O_x p*) ?",
+      options: [
+        { t: "Traiter des normes de sources différentes (loi, parent, contrat) et leurs conflits.", juste: true, pourquoi: "L'indice nomme l'autorité qui oblige." },
+        { t: "Remplacer l'opérateur de permission.", pourquoi: "Il ne remplace rien : il précise la source." },
+        { t: "Exprimer le temps de l'obligation.", pourquoi: "Il désigne une autorité, non une date." },
+        { t: "Distinguer le faire de l'être.", pourquoi: "Telle n'est pas sa fonction." },
+      ],
+    },
+    {
+      id: "dn13",
+      niveau: 3,
+      notions: ["raisonnement-pratique"],
+      type: "qcm",
+      question: "Pourquoi le raisonnement « je veux être maire ; je ne le serai qu'en allant au pub ; donc je dois aller au pub » est-il défaisable ?",
+      options: [
+        { t: "Un désir opposé (« je ne veux pas aller au pub ») empêche de conclure.", juste: true, pourquoi: "Deux désirs en conflit : le raisonnement ne dit pas lequel l'emporte." },
+        { t: "Parce qu'il est invalide en logique classique.", pourquoi: "Il n'est pas déduction stricte, mais ce n'est pas la raison de sa défaisabilité." },
+        { t: "Parce que le but est faux.", pourquoi: "Un but n'est ni vrai ni faux." },
+        { t: "Parce que l'obligation est de nature juridique.", pourquoi: "Le désir relève du boulique." },
+      ],
+    },
+    {
+      id: "dn14",
+      niveau: 3,
+      notions: ["raisonnement-pratique"],
+      type: "vraifaux",
+      affirmation: "Dans ce raisonnement, la conclusion « je dois aller au pub » découle déductivement du seul désir et de la condition nécessaire.",
+      juste: false,
+      pourquoi: "Il faut supposer en outre que le but prime ; ajouter un désir contraire suffit à bloquer la conclusion.",
+    },
+    {
+      id: "dn15",
+      niveau: 3,
+      notions: ["anticognitivisme"],
+      type: "qcm",
+      question: "Quel est le rapport entre le dilemme de Jørgensen et l'anticognitivisme ?",
+      options: [
+        { t: "Si les jugements moraux n'ont pas de valeur de vérité, la validité ne peut plus se définir par préservation de la vérité.", juste: true, pourquoi: "C'est la source métaéthique du dilemme." },
+        { t: "L'anticognitivisme prouve que la logique déontique est triviale.", pourquoi: "Il ne prouve rien de tel." },
+        { t: "Le dilemme est une conséquence de l'axiome D.", pourquoi: "Le dilemme est antérieur et indépendant." },
+        { t: "Le dilemme n'a rien à voir avec la vérité.", pourquoi: "Il porte précisément sur elle." },
+      ],
+    },
+    {
       id: "n29",
       niveau: 4,
       notions: ["jorgensen"],
@@ -779,6 +1017,24 @@ export const normes: Chapitre = {
       fausses: [],
       systeme: "KD",
       consigne: "Construis un modèle sériel et un monde où $p$ est interdite et pourtant réalisée : la norme est violée.",
+    },    {
+      id: "dn10",
+      niveau: 4,
+      notions: ["gardies-deo"],
+      type: "vraifaux",
+      affirmation: "Les définitions exactes des opérateurs de Gardies sont ici établies d'après l'ouvrage complet.",
+      juste: false,
+      pourquoi: "Nous n'avons que des extraits : la liste de symboles est rapportée prudemment et reste à vérifier dans le texte complet.",
     },
+    {
+      id: "dn16",
+      niveau: 4,
+      notions: ["anticognitivisme"],
+      type: "vraifaux",
+      affirmation: "Le problème de Frege-Geach demande comment raisonner avec « si mentir est mal, alors… » alors que l'antécédent n'asserte pas que mentir est mal.",
+      juste: true,
+      pourquoi: "C'est le pendant métaéthique du dilemme de Jørgensen.",
+    },
+
   ],
 };

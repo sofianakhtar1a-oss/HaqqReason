@@ -14,6 +14,7 @@ export const modale: Chapitre = {
     { id: "barbara", nom: "Les deux Barbara : Barbara NXN et Barbara XNN" },
     { id: "peiorem", nom: "Théophraste et la règle peiorem" },
     { id: "moderne", nom: "Le pont vers la logique modale moderne" },
+    { id: "posterite", nom: "La postérité de la syllogistique modale" },
   ],
   sections: [
     {
@@ -23,6 +24,11 @@ export const modale: Chapitre = {
         {
           b: "p",
           t: "Dans les chapitres précédents, les propositions étaient simplement **assertées** : « tout homme est mortel » dit ce qui est. Aristote sait qu'on peut dire plus : « il est **nécessaire** que tout homme soit mortel », « il est **possible** que cet homme marche ». Ces mots, qui modifient la manière dont un prédicat convient à un sujet, sont des **modalités** (de *modus*, « manière »). Le premier traité des modalités se trouve dans *De l'interprétation* (chapitres 12 et 13), et leur emploi dans le syllogisme dans les *Premiers Analytiques* (I, 3 et I, 8-22).",
+        },
+        {
+          b: "rem",
+          titre: "une postérité plus mince que celle de l'assertorique",
+          t: "Les modalités occupent une place importante des *Premiers Analytiques* (surtout I, 8-22, à peu près un tiers du livre I). Pourtant la syllogistique modale d'Aristote a été bien moins reprise que sa syllogistique assertorique, malgré les développements que la logique des modalités a connus chez Diodore Cronos, chez Chrysippe, puis chez les médiévaux : aucun d'eux n'en a fait la logique de référence. Les raisons plausibles tiennent à la difficulté du sujet (la validité des deux Barbara dépend de la lecture *de re* ou *de dicto* de la nécessité), aux obscurités du texte, et à des désaccords précoces (Théophraste contre Aristote sur la règle *peiorem*, plus bas).",
         },
         {
           b: "def",
@@ -327,6 +333,15 @@ export const modale: Chapitre = {
       ],
     },
     {
+      id: "o30",
+      niveau: 2,
+      notions: ["posterite"],
+      type: "vraifaux",
+      affirmation: "La syllogistique modale d'Aristote a été bien moins reprise que sa syllogistique assertorique.",
+      juste: true,
+      pourquoi: "Sa difficulté, ses obscurités textuelles et des désaccords précoces (Théophraste contre Aristote) ont empêché qu'elle devienne la logique de référence, même si les stoïciens et les médiévaux ont développé la logique des modalités.",
+    },
+    {
       id: "o9",
       niveau: 3,
       notions: ["complementarite", "contingent"],
@@ -402,6 +417,18 @@ export const modale: Chapitre = {
         { t: "Nécessaire, assertorique, contingent.", juste: true, pourquoi: "Le nécessaire entraîne le vrai, qui entraîne le possible ; la conclusion prend la modalité de la prémisse la plus faible." },
         { t: "Contingent, assertorique, nécessaire.", pourquoi: "C'est l'ordre inverse." },
         { t: "Assertorique, nécessaire, contingent.", pourquoi: "Le nécessaire est plus fort que l'assertorique, pas plus faible." },
+      ],
+    },
+    {
+      id: "o31",
+      niveau: 3,
+      notions: ["posterite", "peiorem"],
+      type: "qcm",
+      question: "Parmi ces raisons, laquelle explique la moindre postérité de la syllogistique modale ?",
+      options: [
+        { t: "La validité des deux Barbara dépend de la lecture de re ou de dicto de la nécessité, et ce texte est obscur.", juste: true, pourquoi: "Cette difficulté, jointe aux désaccords précoces sur la règle peiorem, rendait le système difficile à maîtriser." },
+        { t: "Aristote n'a jamais traité des modalités dans les Premiers Analytiques.", pourquoi: "Faux : les modalités y occupent une place importante (surtout I, 8-22), environ un tiers du livre I." },
+        { t: "Les stoïciens et les médiévaux ont abandonné toute logique des modalités.", pourquoi: "Faux : Diodore, Chrysippe puis les médiévaux l'ont développée, sans en faire la logique de référence." },
       ],
     },
     {

@@ -22,6 +22,7 @@ export const tbox: Chapitre = {
     "Une base de connaissances = une terminologie (TBox) et des faits (ABox) : définitions, inclusions, dépliage, cycles ; assertions ; cohérence, instance, classification ; monde ouvert contre monde clos.",
   notions: [
     { id: "kb", nom: "Base de connaissances : TBox et ABox" },
+    { id: "contingent", nom: "TBox non contingente, ABox contingente" },
     { id: "definition", nom: "Définitions (≡) et inclusions primitives (⊑)" },
     { id: "acyclique", nom: "TBox acyclique : conditions" },
     { id: "depliage", nom: "Dépliage (expansion) d'un concept" },
@@ -33,6 +34,7 @@ export const tbox: Chapitre = {
     { id: "nom-unique", nom: "L'hypothèse du nom unique" },
     { id: "monde-ouvert", nom: "Monde ouvert contre monde clos" },
     { id: "coherence", nom: "Cohérence d'une base et satisfiabilité par rapport à une TBox" },
+    { id: "non-vacuite", nom: "Non-vacuité et non-redondance d'un concept" },
     { id: "instance", nom: "Vérification d'instance et recherche d'instances" },
     { id: "classification", nom: "Classification, taxonomie, réalisation" },
     { id: "signes-tbox", nom: "≡ de TBox, ≡ de concepts, ≡ des formules ; ⊨ des bases" },
@@ -59,6 +61,11 @@ export const tbox: Chapitre = {
           b: "histoire",
           titre: "les mots TBox et ABox",
           t: "Ils viennent du système KRYPTON (Brachman, Fikes et Levesque, 1983), qui sépare explicitement la partie terminologique (T-box) de la partie assertionnelle (A-box), alors que KL-ONE les mêlait. Cette séparation est restée la structure de toutes les logiques de description et d'OWL (où l'on parle d'axiomes de classes et d'assertions d'individus).",
+        },
+        {
+          b: "rem",
+          titre: "Non contingent contre contingent",
+          t: "La TBox contient des connaissances tenues pour **non contingentes** : vraies à tout instant et dans toute situation (« une mère est un parent », « un père est une personne ») ; on la compare aux **contraintes d'intégrité** d'une base de données. L'ABox contient des connaissances **contingentes** : vraies de certains individus à un instant donné, qui reste implicite (« Anne est la mère de Charles »). C'est la distinction du nécessaire et du contingent de la logique modale : les axiomes de la TBox sont vrais en **tout** monde (conséquence globale), les assertions de l'ABox en **un** monde.",
         },
       ],
     },
@@ -336,6 +343,14 @@ export const tbox: Chapitre = {
             { titre: "Requêtes conjonctives", t: "Plus général : « les couples *(x, y)* tels que *aEnfant(x, y)* et *Médecin(y)* ». Le calcul est plus coûteux (avec l'inverse des rôles, la complexité combinée des requêtes conjonctives est 2EXPTIME-complète, Lutz, 2008) ; les profils OWL QL et EL du dernier chapitre sont choisis pour qu'il reste raisonnable." },
           ],
         },
+        {
+          b: "def",
+          titre: "cinq services de raisonnement",
+          t: [
+            "Raisonner, c'est tirer de la base plus qu'elle ne dit : de *{Pere ⊑ Pers}* et *Pere(Bob)*, on tire *Pers(Bob)*, qui n'y est pas écrit. On distingue cinq services : (1) inférer les **propriétés d'un individu** ; (2) inférer les **relations entre individus** ; (3) tester la **subsomption** de concepts ; (4) tester la **satisfiabilité** ; (5) tester la **non-vacuité** et la **non-redondance** d'un concept.",
+            "Un concept est **non vide** s'il est satisfiable : sinon sa définition est inutile. Par exemple, avec la TBox *Mere ≡ Femme ⊓ ∃parentDe.Pers*, le concept *Mere ⊓ ∀parentDe.⊥* (une mère sans enfant) est insatisfiable modulo la TBox : il a été mal défini. (Sans cette TBox, il serait satisfiable.) Un concept est **non redondant** s'il n'est pas équivalent à un concept déjà défini : sinon il est superflu.",
+          ],
+        },
       ],
     },
     /* ------------------------------------------------------------------ */
@@ -571,6 +586,19 @@ export const tbox: Chapitre = {
       pourquoi: "Comme axiome, *≡* est une hypothèse sur les modèles : on ne retient que les interprétations qui la satisfont. Comme question, *C ≡ D ?* demande si l'équivalence est une conséquence de la TBox."
     },
     {
+      id: "dx1",
+      niveau: 2,
+      notions: ["contingent"],
+      type: "qcm",
+      question: "« Une mère est un parent » et « Anne est la mère de Charles » relèvent respectivement…",
+      options: [
+        { t: "De la TBox (non contingent) et de l'ABox (contingent).", juste: true, pourquoi: "La TBox est vraie en tout monde ; l'ABox, en un monde donné." },
+        { t: "De l'ABox et de la TBox.", pourquoi: "C'est l'inverse." },
+        { t: "Toutes deux de la TBox.", pourquoi: "Le second énoncé parle d'individus." },
+        { t: "Toutes deux de l'ABox.", pourquoi: "Le premier est général." },
+      ],
+    },
+    {
       id: "t17",
       niveau: 3,
       notions: ["monde-ouvert", "instance"],
@@ -690,6 +718,37 @@ export const tbox: Chapitre = {
           pourquoi: "En monde ouvert, ne pas pouvoir prouver *¬C(a)* n'est pas avoir *C(a)*."
         }
       ]
+    },
+    {
+      id: "dx2",
+      niveau: 3,
+      notions: ["contingent"],
+      type: "vraifaux",
+      affirmation: "Les axiomes de la TBox se comparent aux contraintes d'intégrité d'une base de données.",
+      juste: true,
+      pourquoi: "Ils sont vrais dans toute situation admissible.",
+    },
+    {
+      id: "dx3",
+      niveau: 3,
+      notions: ["non-vacuite"],
+      type: "qcm",
+      question: "Avec *Mere ≡ Femme ⊓ ∃parentDe.Pers*, le concept *Mere ⊓ ∀parentDe.⊥* est…",
+      options: [
+        { t: "Insatisfiable modulo la TBox : il est vide, donc mal défini.", juste: true, pourquoi: "Une mère a au moins un enfant, qui ne peut être dans ⊥." },
+        { t: "Satisfiable : une mère sans enfant existe.", pourquoi: "La TBox exige un enfant." },
+        { t: "Redondant avec *Femme*.", pourquoi: "Il n'est pas équivalent à *Femme*." },
+        { t: "Une tautologie.", pourquoi: "Il est insatisfiable." },
+      ],
+    },
+    {
+      id: "dx4",
+      niveau: 3,
+      notions: ["non-vacuite"],
+      type: "vraifaux",
+      affirmation: "Un concept est redondant s'il est équivalent à un concept déjà défini.",
+      juste: true,
+      pourquoi: "Il est alors superflu ; l'autre défaut est la vacuité (concept insatisfiable).",
     },
     {
       id: "t25",

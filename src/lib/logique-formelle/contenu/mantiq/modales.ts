@@ -35,6 +35,11 @@ export const modales: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "rubāʿiyya, la « quadripartite »",
+          t: "On appelle aussi la modale **rubāʿiyya** (« à quatre parties »). La proposition non modale a trois éléments, le sujet, le prédicat et le rapport qui les lie ; la modale en a un quatrième, le **mode** (jiha), qui dit sous quelle forme le rapport tient. Le nom est une étiquette de commentateur : retiens surtout l'idée, un rapport plus sa manière.",
+        },
+        {
           b: "ex",
           titre: "modalité exprimée, matière réelle",
           t: "« Tout homme est écrivain, nécessairement » est une proposition dont la modalité est « nécessairement ». Sa **matière** est fausse : l'écriture est seulement possible pour l'homme. Elle est donc fausse. On la corrige en « Tout homme est écrivain, possiblement », dont la modalité et la matière s'accordent.",
@@ -57,6 +62,11 @@ export const modales: Chapitre = {
             { titre: "Tant que l'essence du sujet existe", t: "On regarde l'individu pendant toute son existence (mā dāma dhāt al-mawḍūʿ mawjūdan). Exemple : « Tout homme est animal » : un homme reste animal tout le temps qu'il existe." },
             { titre: "Tant que la description tient (waṣf ʿunwānī)", t: "On regarde l'individu seulement pendant qu'il porte le titre du sujet. Exemple : un écrivain remue les doigts tant qu'il écrit ; il cesse de le faire une fois la plume posée, bien qu'il existe encore." },
           ],
+        },
+        {
+          b: "def",
+          titre: "description indicative (waṣf ʿunwānī)",
+          t: "La **description indicative** (waṣf ʿunwānī, « le titre ») est la qualité sous laquelle on désigne l'individu : « écrivain » pour celui qui écrit. « Tant que la description tient » veut dire : tant que cette qualité lui convient. Elle sert à désigner le sujet, non à dire ce qu'il est par essence.",
         },
         {
           b: "rem",
@@ -84,6 +94,16 @@ export const modales: Chapitre = {
             { titre: "7. muṭlaqa ʿāmma (مطلقة عامة), absolue générale", t: "B appartient à J **de fait**, dans l'un des trois temps (passé, présent, futur). Exemple : « Tout homme respire »." },
             { titre: "8. mumkina ʿāmma (ممكنة عامة), possible générale", t: "B **peut** appartenir à J : la nécessité du **contraire** est exclue. Exemple : « Tout homme est écrivain, possiblement »." },
           ],
+        },
+        {
+          b: "ex",
+          titre: "une temporelle absolue négative : la quadrature",
+          t: "« Aucune lune n'est éclipsée, nécessairement, à l'instant où elle est à 90° du soleil, vu de la Terre » (position dite de **quadrature**). C'est une waqtiyya muṭlaqa négative : le moment est déterminé (la quadrature), la nécessité porte sur la négation. Une éclipse de lune exige que la Terre s'interpose, ce qui exclut ce moment.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi « générale » ?",
+          t: "La **mumkina ʿāmma** est le possible au sens large : elle n'exclut que la nécessité du contraire. On la dit « générale » parce qu'elle est plus large que la possibilité **spéciale** (mumkina khāṣṣa, la contingence), qui exclut à la fois la nécessité de l'affirmation et celle de la négation. Sa version affirmative ou négative peut donc être vraie sans que l'autre soit fausse.",
         },
         {
           b: "p",
@@ -145,6 +165,16 @@ export const modales: Chapitre = {
             "(ii) Il n'est pas vrai qu'il dort toujours, c'est-à-dire qu'il y a un moment où il ne dort pas (muṭlaqa ʿāmma, négative).",
             "Les deux sont vraies de **chaque** homme. Si l'une manque pour un seul homme, la composée est fausse.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "« pas toujours » se lit selon l'entité",
+          t: "La clause complémentaire des conditionnées et conventionnelles spéciales s'entend **selon l'entité** (bi-ḥasab al-dhāt) : « pas toujours » veut dire pas pendant toute l'existence du sujet, et non pas pendant tout le temps où il porte son titre. Le raisonnement est simple : la modale de base affirme déjà le rapport pendant toute la description ; une clause qui le nierait pendant la description la contredirait. C'est ce qui fait de la modale spéciale une modale plus informative que la générale correspondante.",
+        },
+        {
+          b: "piege",
+          titre: "« tout homme est étonné en fait, pas toujours »",
+          t: "On découpe cette composée en « tout homme est étonné, de fait » et « aucun homme n'est étonné, de fait ». Mais la seconde moitié ne se lit **pas** pour la classe entière : sinon elle contredirait la première. Elle se lit **pour chacun, à un autre moment** : chaque homme a un moment où il est étonné et un moment où il ne l'est pas. Les sources l'écrivent de façon elliptique ; fais toujours la lecture individu par individu.",
         },
         {
           b: "h",
@@ -243,6 +273,11 @@ export const modales: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "la ḥīniyya mumkina",
+          t: "« Tout homme atteint de pneumonie peut tousser à un moment où il est atteint » : on écarte seulement la nécessité du contraire (ne pas tousser) pendant que la description (« atteint de pneumonie ») tient. C'est une ḥīniyya mumkina universelle affirmative ; sa contradictoire est « Quelque pneumonique ne tousse pas, nécessairement, tant qu'il est atteint », une conditionnée générale négative particulière.",
+        },
+        {
           b: "p",
           t: "Les contradictoires des autres modales d'un même type se déduisent par le même calcul (tu peux les retrouver en niant « pour tout J »). Pour une universelle affirmative : celle de la **muṭlaqa ʿāmma** est « Quelque J n'est jamais B » (perpétuelle négative) ; celle de la **mumkina ʿāmma** est « Quelque J n'est pas B, nécessairement » ; celle de la **muntashira muṭlaqa** est « Quelque J peut, à tout moment, ne pas être B » ; celle de la **waqtiyya muṭlaqa** est « Quelque J peut, au moment indiqué, ne pas être B ». Pour une **particulière**, la quantité s'inverse : « Quelque J est B, nécessairement » a pour contradictoire « Aucun J n'est B, possiblement », c'est-à-dire « tout J peut ne pas être B ».",
         },
@@ -329,7 +364,7 @@ export const modales: Chapitre = {
         },
         {
           b: "rem",
-          t: "La contraposition des modales (voir le chapitre « Les conversions » pour la contraposition des absolues) demande des précautions semblables. Les manuels élémentaires l'omettent ; elle relève des grands traités.",
+          t: "La contraposition des modales (voir le chapitre « Les conversions » pour la contraposition des absolues) demande des précautions semblables. Le Tahdhīb en donne la règle : la contraposition des affirmatives suit les règles de conversion des négatives, et celle des négatives suit les règles de conversion des affirmatives. Ainsi, la nécessaire et la perpétuelle affirmatives donnent une perpétuelle absolue négative (sur les termes contradictoires) ; les deux générales donnent une ʿurfiyya ʿāmma ; les deux spéciales, une ʿurfiyya non perpétuelle en partie. Les autres modales (temporelles, existentielles, possibles, absolue générale) n'ont pas de contraposition. Le détail fin de ces règles est à vérifier sur le texte arabe.",
         },
       ],
     },
@@ -518,6 +553,27 @@ export const modales: Chapitre = {
       ],
     },
     {
+      id: "m10b",
+      niveau: 2,
+      notions: ["jiha"],
+      type: "qcm",
+      question: "Pourquoi appelle-t-on la modale rubāʿiyya (« à quatre parties ») ?",
+      options: [
+        { t: "Parce qu'elle a quatre éléments : le sujet, le prédicat, le rapport et le mode.", juste: true, pourquoi: "La proposition non modale n'en a que trois ; la modale y ajoute la modalité (jiha)." },
+        { t: "Parce qu'elle existe sous quatre formes A, E, I, O.", pourquoi: "Toute proposition catégorique quantifiée existe sous ces quatre formes ; ce n'est pas ce que dit ce nom." },
+        { t: "Parce qu'il y a quatre modalités.", pourquoi: "Les manuels en comptent treize ou quinze." },
+      ],
+    },
+    {
+      id: "m10c",
+      niveau: 2,
+      notions: ["simples"],
+      type: "vraifaux",
+      affirmation: "La mumkina ʿāmma est dite « générale » parce qu'elle est plus large que la mumkina khāṣṣa, qui exclut en plus la nécessité de l'affirmation.",
+      juste: true,
+      pourquoi: "La générale n'exclut que la nécessité du contraire ; la spéciale (la contingence) exclut à la fois la nécessité de l'affirmation et celle de la négation.",
+    },
+    {
       id: "m11",
       niveau: 3,
       notions: ["composees"],
@@ -605,6 +661,27 @@ export const modales: Chapitre = {
       ],
     },
     {
+      id: "m16c",
+      niveau: 3,
+      notions: ["essence-description", "composees"],
+      type: "qcm",
+      question: "Dans « Tout écrivain remue les doigts, nécessairement tant qu'il écrit, mais pas toujours » (mashrūṭa khāṣṣa), que veut dire « pas toujours » ?",
+      options: [
+        { t: "Pas pendant toute l'existence de l'écrivain (selon l'entité).", juste: true, pourquoi: "Il remue les doigts tant qu'il écrit, mais pas pendant toute son existence : il lui arrive de poser la plume." },
+        { t: "Pas pendant tout le temps où il écrit.", pourquoi: "Ce serait contredire la modale de base, qui affirme le mouvement pendant toute la description." },
+        { t: "Jamais.", pourquoi: "« Pas toujours » n'exclut que la perpétuité, non tous les moments." },
+      ],
+    },
+    {
+      id: "m16d",
+      niveau: 3,
+      notions: ["simples", "temps"],
+      type: "vraifaux",
+      affirmation: "« Aucune lune n'est éclipsée, nécessairement, à l'instant où elle est à 90° du soleil, vu de la Terre » est une temporelle absolue (waqtiyya muṭlaqa) négative.",
+      juste: true,
+      pourquoi: "Le moment est déterminé (la quadrature) et la nécessité porte sur la négation. Une éclipse de lune demande l'interposition de la Terre, qui exclut ce moment.",
+    },
+    {
       id: "m17",
       niveau: 4,
       notions: ["force", "simples"],
@@ -677,6 +754,27 @@ export const modales: Chapitre = {
       formule: "□p ↔ ¬◇¬p",
       systeme: "K",
       consigne: "La contradiction entre ḍarūriyya muṭlaqa et mumkina ʿāmma de qualité inverse correspond à une dualité. La formule □p ↔ ¬◇¬p est-elle valide dans K ?",
+    },
+    {
+      id: "m22b",
+      niveau: 4,
+      notions: ["composees"],
+      type: "qcm",
+      question: "« Tout homme est étonné, de fait, mais pas toujours » se découpe en « tout homme est étonné, de fait » et « aucun homme n'est étonné, de fait ». Comment lire la seconde moitié pour que la composée ne soit pas contradictoire ?",
+      options: [
+        { t: "Pour chaque homme, il y a un autre moment où il ne l'est pas.", juste: true, pourquoi: "La négative muṭlaqa ʿāmma se lit individu par individu : chacun a un moment sans étonnement." },
+        { t: "Aucun homme n'est jamais étonné.", pourquoi: "Cela contredit la première moitié." },
+        { t: "Seulement certains hommes ne sont pas étonnés.", pourquoi: "La composée est universelle : la clause vaut pour chaque homme, pas pour certains seulement." },
+      ],
+    },
+    {
+      id: "m22c",
+      niveau: 4,
+      notions: ["contradictoires", "essence-description"],
+      type: "vraifaux",
+      affirmation: "« Tout homme atteint de pneumonie peut tousser à un moment où il est atteint » est une ḥīniyya mumkina : elle écarte seulement la nécessité du contraire pendant que la description tient.",
+      juste: true,
+      pourquoi: "Le possible porte sur la description (« atteint de pneumonie »), non sur l'essence de l'homme : on exclut seulement qu'il soit nécessairement dispensé de tousser pendant la maladie.",
     },
     {
       id: "m23",

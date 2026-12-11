@@ -38,6 +38,8 @@ export const regles: Chapitre = {
     { id: "noms-modes", nom: "Les noms mnémotechniques et le vers « Barbara, Celarent… »" },
     { id: "lire-nom", nom: "Lire un nom : voyelles, figure, initiale" },
     { id: "procedure", nom: "Démarche : tester un syllogisme" },
+    { id: "contre-exemple-termes", nom: "Réfuter un mode par des termes concrets (méthode d'Aristote)" },
+    { id: "tamis-port-royal", nom: "Tamiser les 64 triplets : la méthode de Port-Royal" },
   ],
   sections: [
     {
@@ -224,6 +226,42 @@ export const regles: Chapitre = {
           titre: "chez Aristote",
           t: "Aristote reconnaît Darapti et Felapton (il les prouve par conversion ou par une construction dite *ecthèse*, qui choisit un individu témoin) ; sa syllogistique suppose les termes non vides. Il ne compte pas les modes de la quatrième figure comme tels, ni les modes affaiblis par subalternation de la conclusion (Barbari, Celaront…), qui sont de simples affaiblissements. Les noms de la quatrième figure varient d'un manuel à l'autre. Le mode AEE-4 s'appelle **Camenes** dans le vers traditionnel cité plus bas, **Calemes** dans de nombreux manuels ; l'affaibli AEO-4 se nomme alors Calemos, nom que ce chapitre garde. De même Bramantip s'écrit aussi Bamalip, Dimaris Dimatis, Fresison Fresismo.",
         },
+        {
+          b: "h",
+          t: "Tamiser les 64 triplets : la méthode de Port-Royal",
+        },
+        {
+          b: "p",
+          t: "Port-Royal ne passe pas par les 256 combinaisons de mode et de figure : il examine d'abord les 4 × 4 × 4 = 64 **triplets** de propositions (majeure, mineure, conclusion), sans figure, et élimine ceux que les règles générales excluent. Voici le tamis, avec les nombres recomptés.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Deux prémisses négatives** (E ou O) **ou deux prémisses particulières** (I ou O) : 16 + 16 − 4 = **28** triplets. Chaque cas donne 4 couples de prémisses × 4 conclusions = 16 triplets ; les couples dont les deux prémisses sont O comptent dans les deux cas, soit 4 triplets à ne pas compter deux fois.",
+            "Parmi les 36 restants, ceux dont **la conclusion est plus forte que la plus faible prémisse** (affirmative alors qu'une prémisse est négative, ou universelle alors qu'une prémisse est particulière) : **20** triplets.",
+            "Parmi les 16 restants, ceux qui tirent une **conclusion négative de deux prémisses affirmatives** (AAE, AAO, AIO, IAO) : **4** triplets.",
+            "Il reste douze triplets. **IEO** n'est valide dans aucune figure, et **AEO** n'a pour seuls modes que Camestros et Calemos, des modes affaiblis que Port-Royal ne compte pas : **2** de plus.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Il reste donc 64 − 28 − 20 − 4 − 2 = **10** triplets, dits « concluants » : quatre affirmatifs (AAA, AII, AAI, IAI) et six négatifs (EAE, AEE, EAO, AOO, OAO, EIO). Ils ne tiennent pas compte de la figure : un même triplet peut être valide en plusieurs figures.",
+        },
+        {
+          b: "rem",
+          titre: "4 + 4 + 6 + 5 = 19",
+          t: "Par figure, Port-Royal compte 4 modes en première (AAA, AII, EAE, EIO), 4 en deuxième (EAE, AEE, EIO, AOO), 6 en troisième (AAI, AII, IAI, EAO, EIO, OAO) et 5 en quatrième (AAI, IAI, AEE, EAO, EIO), soit **19** modes : exactement les 19 noms du vers mnémotechnique. Ce sont les 15 modes valides au point de vue booléen plus quatre modes affaiblis, Darapti, Felapton, Bramantip et Fesapo. Port-Royal ne compte pas les cinq autres modes affaiblis (Barbari, Celaront, Cesaro, Camestros, Calemos), qu'il juge superflus : leur conclusion particulière est déjà contenue dans la conclusion universelle d'un mode de la même figure.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "BAR-BA-RA", t: "« Quiconque laisse mourir de faim ceux qu'il doit nourrir est homicide ; les riches qui ne donnent pas l'aumône dans les nécessités publiques le font ; donc ils sont homicides. » Chaque syllabe code une proposition : A (majeure), A (mineure), A (conclusion)." },
+            { titre: "CE-LA-RENT", t: "Exemple dans le goût de Port-Royal : « Nul voleur impénitent ne peut espérer être sauvé ; tout usurier qui garde son gain mal acquis est voleur impénitent ; donc nul usurier de ce genre ne peut l'espérer. » Voyelles E, A, E." },
+            { titre: "DA-RI-I", t: "« Tout ce qui sert au salut est avantageux ; certaines afflictions servent au salut ; donc certaines afflictions sont avantageuses. » Voyelles A, I, I." },
+            { titre: "FE-RI-O", t: "« Ce qui est suivi d'un juste repentir n'est jamais à souhaiter ; il y a des plaisirs suivis d'un juste repentir ; donc il y a des plaisirs qui ne sont pas à souhaiter. » Voyelles E, I, O." },
+          ],
+        },
       ],
     },
     {
@@ -303,6 +341,36 @@ export const regles: Chapitre = {
             "Contrôle par les règles : le moyen (sujet d'une E) est distribué ; le majeur « mammifère », distribué dans la conclusion O, l'est aussi dans la majeure E ; il y a une prémisse négative et la conclusion est négative ; une prémisse particulière et une conclusion particulière. Aucune règle n'est violée.",
             "Pour un cas invalide, reprends le syllogisme du moyen non distribué (AAA en figure 2, plus haut) : il n'a aucun nom, il viole la règle 1, et le contre-modèle est un chat qui est mammifère sans être un chien : les prémisses sont vraies, la conclusion est fausse.",
           ],
+        },
+        {
+          b: "h",
+          t: "Réfuter par des termes : la méthode d'Aristote",
+        },
+        {
+          b: "p",
+          t: "Aristote n'a ni diagrammes ni règles de distribution : pour montrer que deux prémisses ne permettent aucune conclusion, il exhibe des **termes concrets**. Il cherche deux triplets de termes qui rendent vraies les mêmes prémisses, l'un avec une conclusion universelle affirmative vraie (« tout S est P »), l'autre avec une universelle négative vraie (« nul S n'est P »). Si les deux existent, aucune conclusion ne suit nécessairement : une conclusion affirmative est incompatible avec une négative, et pourtant l'une et l'autre sont compatibles avec les prémisses. Aujourd'hui on dit : on a deux **contre-exemples**, ou deux contre-modèles ; c'est l'ancêtre de la méthode sémantique.",
+        },
+        {
+          b: "ex",
+          titre: "les prémisses « Tout homme est animal ; nul cheval n'est homme »",
+          t: [
+            "Termes (animal, homme, cheval) : tout homme est animal, nul cheval n'est homme, et tout cheval est animal (conclusion A vraie).",
+            "Termes (animal, homme, pierre) : tout homme est animal, nulle pierre n'est homme, et nulle pierre n'est animal (conclusion E vraie).",
+            "Les deux conclusions contraires sont possibles avec les mêmes prémisses : de « Tout M est P » et de « Nul S n'est M », rien ne suit. Même méthode pour deux prémisses E : (science, ligne, médecine) donne « toute médecine est science », (science, ligne, unité) donne « nulle unité n'est science ».",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Majeure particulière, mineure A", t: "« Quelque état est bon ; toute prudence est un état » : toute prudence est bonne (A vraie). « Quelque état est bon ; toute ignorance est un état » : nulle ignorance n'est bonne (E vraie). Rien ne suit de « Quelque M est P ; tout S est M »." },
+            { titre: "Majeure A, mineure O", t: "« Tout homme est animal ; quelque chose de blanc n'est pas homme ». Le cygne est blanc, n'est pas homme et est animal ; la neige est blanche, n'est pas homme et n'est pas animal. Ces deux cas, pris *dans* le blanc, prouvent que rien ne suit." },
+            { titre: "Deux particulières", t: "« Quelque blanc est animal ; quelque cheval est blanc ; donc tout cheval est animal » (vrai). « Quelque blanc est animal ; quelque pierre est blanche ; donc nulle pierre n'est animal » (vrai). Les contraires sont compatibles avec les mêmes prémisses : rien ne suit." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un exemple numérique",
+          t: "Prémisses : « Quelque nombre premier est pair ; nul Γ n'est premier ». Avec Γ = multiple de 4 : la seconde prémisse est vraie, et « tout multiple de 4 est pair » est vraie. Avec Γ = entier impair composé : la seconde prémisse est vraie, et « nul entier impair n'est pair » est vraie. Deux conclusions contraires sont possibles : aucune ne suit nécessairement.",
         },
         {
           b: "rem",
@@ -533,5 +601,101 @@ export const regles: Chapitre = {
     },
     { id: "r40", niveau: 5, notions: ["vingt-quatre-modes", "regle-existentielle"], type: "syllogisme", syllogisme: mk("AEO", 4, { S: "chien", P: "chat", M: "félin" }), pointDeVue: trad, demande: ["validite", "nom"] },
     { id: "r41", niveau: 5, notions: ["vingt-quatre-modes", "regle-existentielle"], type: "syllogisme", syllogisme: mk("AEO", 4, { S: "chien", P: "chat", M: "félin" }), pointDeVue: bool, demande: ["validite", "regle"] },
+    {
+      id: "r42",
+      niveau: 2,
+      notions: ["contre-exemple-termes"],
+      type: "qcm",
+      question: "Tout chat est mammifère ; nul chien n'est chat. Que peut-on conclure sur les chiens et les mammifères ?",
+      options: [
+        { t: "Rien : aucune conclusion ne suit nécessairement.", juste: true, pourquoi: "Avec (mammifère, chat, chien), tout chien est mammifère (A vraie) ; avec (mammifère, chat, table), nulle table n'est mammifère (E vraie). Deux conclusions contraires sont compatibles avec les mêmes prémisses." },
+        { t: "Aucun chien n'est mammifère.", pourquoi: "Faux : les chiens sont des mammifères, et les prémisses sont vraies." },
+        { t: "Tout chien est mammifère.", pourquoi: "Vrai en fait, mais cela ne suit pas des prémisses : avec (mammifère, chat, table), les mêmes prémisses vont avec la conclusion contraire." },
+      ],
+    },
+    {
+      id: "r43",
+      niveau: 3,
+      notions: ["contre-exemple-termes"],
+      type: "qcm",
+      question: "Prémisses : « Quelque nombre premier est pair ; nul Γ n'est premier ». On essaie Γ = multiple de 4, puis Γ = entier impair composé. Que montre ce choix ?",
+      options: [
+        { t: "Les deux fois la seconde prémisse est vraie ; « tout Γ est pair » est vraie dans le premier cas, « nul Γ n'est pair » dans le second : aucune conclusion n'est valide pour ces formes de prémisses.", juste: true, pourquoi: "Aucun multiple de 4 n'est premier et tous sont pairs ; aucun impair composé n'est premier et aucun n'est pair. Deux conclusions contraires sont possibles." },
+        { t: "Que « tout Γ est pair » suit des prémisses.", pourquoi: "Elle est vraie dans un cas, mais fausse dans l'autre : une conclusion qui suit doit être vraie dans tous les cas où les prémisses le sont." },
+        { t: "Que les prémisses sont fausses.", pourquoi: "« Quelque nombre premier est pair » est vraie (2) et la seconde prémisse est vraie dans les deux cas." },
+      ],
+    },
+    {
+      id: "r44",
+      niveau: 3,
+      notions: ["tamis-port-royal"],
+      type: "nombre",
+      question: "Parmi les 64 triplets de propositions (majeure, mineure, conclusion), combien ont leurs deux prémisses négatives, ou leurs deux prémisses particulières ?",
+      reponse: 28,
+      pourquoi: "Deux prémisses négatives (E ou O) : 2 × 2 = 4 couples, 4 conclusions, soit 16 triplets. Deux prémisses particulières (I ou O) : 16 triplets. Les couples dont les deux prémisses sont O sont comptés deux fois : 4 triplets. 16 + 16 − 4 = 28.",
+    },
+    {
+      id: "r45",
+      niveau: 4,
+      notions: ["contre-exemple-termes"],
+      type: "syllogisme",
+      syllogisme: sy(c("I", "blanc", "animal"), c("I", "cheval", "blanc"), c("A", "cheval", "animal")),
+      pointDeVue: trad,
+      demande: ["validite", "regle"],
+    },
+    {
+      id: "r46",
+      niveau: 4,
+      notions: ["tamis-port-royal"],
+      type: "nombre",
+      question: "Après le tamis de Port-Royal (deux négatives, deux particulières, conclusion plus forte que la plus faible prémisse, conclusion négative de deux affirmatives, AEO et IEO), combien de triplets restent-ils ?",
+      reponse: 10,
+      pourquoi: "64 − 28 − 20 − 4 − 2 = 10 : AAA, AII, AAI, IAI, EAE, AEE, EAO, AOO, OAO, EIO.",
+    },
+    {
+      id: "r47",
+      niveau: 4,
+      notions: ["tamis-port-royal", "noms-modes"],
+      type: "qcm",
+      question: "Port-Royal compte 4 + 4 + 6 + 5 = 19 modes. Lesquels de ces modes n'en font PAS partie ?",
+      options: [
+        { t: "Barbari, Celaront, Cesaro, Camestros et Calemos.", juste: true, pourquoi: "Ce sont cinq modes affaiblis dont la conclusion particulière est déjà dans la conclusion universelle d'un autre mode de la même figure." },
+        { t: "Darapti, Felapton, Bramantip et Fesapo.", pourquoi: "Port-Royal les compte : ce sont les quatre modes affaiblis qu'il garde, à côté des 15 modes valides au booléen." },
+        { t: "Baroco et Bocardo.", pourquoi: "Ils sont valides sans condition d'existence ; Port-Royal les compte." },
+      ],
+    },
+    {
+      id: "r48",
+      niveau: 5,
+      notions: ["contre-exemple-termes"],
+      type: "qcm",
+      question: "Aristote réfute « Tout homme est animal ; quelque chose de blanc n'est pas homme ; donc… » en isolant deux cas contenus dans le blanc. Lesquels et pourquoi ?",
+      options: [
+        { t: "Le cygne (blanc, non homme, animal) et la neige (blanche, non homme, non animal) : les deux conclusions contraires sont compatibles avec les prémisses.", juste: true, pourquoi: "Les deux cas vérifient les mêmes prémisses, mais l'un donne « est animal » et l'autre « n'est pas animal » : rien ne suit." },
+        { t: "Deux hommes blancs, pour montrer que l'universelle est vraie.", pourquoi: "Les hommes ne vérifient pas la seconde prémisse (le blanc qui n'est pas homme)." },
+        { t: "Un seul cas, la neige, qui contredit la conclusion.", pourquoi: "Un seul cas ne suffit pas : il faut deux cas aux conclusions contraires pour établir qu'aucune ne suit." },
+      ],
+    },
+    {
+      id: "r49",
+      niveau: 5,
+      notions: ["tamis-port-royal", "completude-regles"],
+      type: "vraifaux",
+      affirmation: "Parmi les 64 triplets, AEO est écarté par Port-Royal parce qu'il n'est valide dans aucune figure.",
+      juste: false,
+      pourquoi: "AEO est valide en deuxième figure (Camestros) et en quatrième (Calemos) au point de vue traditionnel. Port-Royal l'écarte parce que ses deux seuls modes sont des modes affaiblis qu'il ne compte pas. C'est IEO qui n'est valide dans aucune figure.",
+    },
+    {
+      id: "r50",
+      niveau: 3,
+      notions: ["lire-nom", "noms-modes"],
+      type: "qcm",
+      question: "Dans le nom DA-RI-I, que code chaque syllabe ?",
+      options: [
+        { t: "Sa voyelle donne la forme d'une proposition : A pour la majeure, I pour la mineure, I pour la conclusion.", juste: true, pourquoi: "Darii est le mode AII de la première figure : « Tout M est P ; quelque S est M ; donc quelque S est P »." },
+        { t: "La figure du syllogisme.", pourquoi: "La figure se lit au vers mnémotechnique, non aux syllabes." },
+        { t: "Le nombre de termes de la proposition.", pourquoi: "Un syllogisme a toujours trois termes ; les syllabes codent les propositions." },
+      ],
+    },
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

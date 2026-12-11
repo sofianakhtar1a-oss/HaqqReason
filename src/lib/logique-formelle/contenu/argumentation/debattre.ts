@@ -30,6 +30,10 @@ export const debattre: Chapitre = {
     { id: "stratagemes", nom: "Les stratagèmes de mauvaise foi (Schopenhauer) et leurs parades" },
     { id: "ethique", nom: "L'éthique du débat : sincérité, équité (inṣāf), « je ne sais pas »" },
     { id: "coran", nom: "Les indications coraniques sur la discussion (16:125, 29:46, 2:111, 2:258)" },
+    { id: "bonne-foi", nom: "La bonne foi des deux partenaires : idéal platonicien, ruses, chicane du répondant, familiarité et ignorance" },
+    { id: "rationnelle", nom: "La discussion rationnelle : engagement de toute thèse, conditions idéales, bénéfices, issues, cercle vicieux, limites" },
+    { id: "vertus", nom: "Les vertus du débatteur honnête et les remèdes à la faillibilité" },
+    { id: "livre8", nom: "Le vocabulaire grec de la stratégie dialectique (Topiques VIII)" },
   ],
   sections: [
     {
@@ -111,6 +115,11 @@ export const debattre: Chapitre = {
           t: "Remplace le mot en litige par **deux mots distincts**, un pour chaque sens. Si, une fois la distinction faite, les deux parties s'accordent sur les faits, le désaccord était verbal. S'il subsiste, il est **réel**, et il faut chercher dans quel état de cause il se trouve. Ce travail est celui que le chapitre « Réfuter et répondre aux objections » appelle *distinguer*.",
         },
         {
+          b: "rem",
+          titre: "s'entendre sur la chose, non sur le nom",
+          t: "Platon formule l'exigence dans le *Sophiste* (218b-c). Avant d'enquêter sur le sophiste, l'Étranger propose d'en chercher une **définition** : on n'a en commun que le nom, et il faut s'entendre sur la chose par une définition plutôt que sur le nom seul. C'est l'ordre du désaccord verbal : on vérifie d'abord qu'on parle de la même chose.",
+        },
+        {
           b: "piege",
           titre: "changer d'état de cause en cours de route",
           t: "Qui passe de « je ne l'ai pas fait » à « c'était justifié » a changé de terrain : la défense a glissé du fait à la qualité, ce qui peut valoir aveu du fait. À l'inverse, répondre par une question de **valeur** (« mais c'était pour la bonne cause ») à une question de **fait** (« l'as-tu fait ? ») est une manière d'esquiver. Repère le glissement en demandant : « parlons-nous de ce qui **est**, de la façon dont on doit **l'appeler**, ou de ce qui est **juste** ? »",
@@ -179,9 +188,32 @@ export const debattre: Chapitre = {
           t: "Les manuels résument les obligations du répondant dans une formule : *in kunta nāqilan fa-l-ṣiḥḥa, wa-in kunta mudʿiyan fa-l-dalīl*, « si tu **rapportes** (un propos, un texte, un chiffre), l'**authenticité** ; si tu **affirmes** (une thèse), la **preuve** ». Qui cite doit pouvoir montrer que la citation est exacte ; qui avance une thèse doit la prouver. Le questionneur, lui, peut légitimement demander la source (« est-ce authentique ? ») ou la preuve (« pourquoi ? »).",
         },
         {
+          b: "p",
+          t: "Pourquoi la preuve est-elle due ? Parce que toute thèse **engage contre ses rivales**. **Argument** :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Une proposition valide exclut les propositions incompatibles avec elle : prétendre à la validité, c'est prétendre à la non-contradiction.",
+            "**Donc** affirmer une thèse, c'est prétendre que les thèses incompatibles sont fausses ou insuffisantes.",
+            "Toute thèse est ainsi un engagement contre ses rivales : c'est le point de départ du critère de préférence (voir « Justifier une thèse : de la preuve à la démonstration dialectique »).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "la charge de la justification est déclenchée par la contestation",
+          t: "Objection : on avance chaque jour des propositions sans les justifier (« Il faut se laver les dents »). Réponse : la prétention à la justification exige seulement qu'**une justification existe** et qu'on puisse l'**expliciter** si la proposition est contestée. Il serait absurde de justifier chaque évidence ; c'est la contestation qui déclenche la charge (voir « Réfuter et répondre aux objections » pour la charge de la preuve).",
+        },
+        {
           b: "piege",
           titre: "le manʿ n'est pas une arme de blocage",
           t: "On n'a pas le droit de tout refuser indéfiniment. Si chaque prémisse, même évidente, est refusée sans appui, la discussion s'arrête sans que personne n'ait rien appris : c'est la mukābara. Les règles protègent **les deux** parties : le questionneur contre qui affirme sans preuve, le répondant contre qui refuse sans raison. Ce déséquilibre apparent (l'un prouve, l'autre refuse) est un partage du travail, pas une inégalité des droits.",
+        },
+        {
+          b: "piege",
+          titre: "s'identifier à sa position",
+          t: "Le questionneur ne devient un adversaire que lorsque l'un des deux tient mal son rôle, par exemple en prétendant savoir d'avance où mène l'investigation. Le cas le plus courant est celui du répondant qui, jugeant sa position valide avec assurance, **la fait sienne** et refuse systématiquement ce qui pourrait servir à l'attaquer : c'est refuser la discussion franche et la pervertir en **chicane**, à moins que l'interlocuteur ne le ramène à l'ordre (Platon met en scène ces dérobades dans le *Protagoras*). Le défaut inverse n'est pas meilleur : **accorder pour faire plaisir**, sans conviction, fausse l'épreuve autant qu'un refus de principe.",
         },
         {
           b: "rem",
@@ -260,6 +292,16 @@ export const debattre: Chapitre = {
           titre: "des ressemblances, pas une identité",
           t: "Les rôles de l'opposant et du répondant ressemblent à ceux du questionneur et du répondant de la munāẓara, et le *concedo / nego* au manʿ ou à l'acceptation. Mais la disputatio se joue devant un **maître** qui détermine la question, alors que la munāẓara se joue entre deux parties qui s'arrêtent quand l'une cède. Pour les *obligationes* (jeux de cohérence où le répondant « s'oblige » à une hypothèse), voir le chapitre « Dialogue et dialectique ».",
         },
+        {
+          b: "histoire",
+          titre: "après le Moyen Âge : des manuels de disputation",
+          t: "L'exercice ne s'arrête pas avec les universités médiévales. La Renaissance et l'âge classique produisent des **manuels de la méthode de discuter** (ceux de Reneccius, de Horneius, de Heine) et des **traités d'éthique de la discussion** : Arnold Geulincx écrit un *Tractatus de officio disputantium*, sur les devoirs de ceux qui disputent, et Christian Wolff consacre à l'art de disputer un chapitre de sa *Deutsche Logik* (« Wie man disputieren soll »).",
+        },
+        {
+          b: "rem",
+          titre: "des antécédents de la démonstration comparative",
+          t: "Le dialogue critique de Platon, la dialectique d'Aristote et la disputatio scolastique ont un point commun : ils font de la discussion de positions concurrentes un moyen de justifier. Panis y voit les antécédents de sa démonstration comparative : penser sous finitude n'est pas seulement percevoir, croire ou construire, c'est **comparer et hiérarchiser**, donc engager une controverse, une *disputatio*. La pensée rationnelle n'est pas monologique, elle est comparative et dialectique (voir « Dialogue et dialectique » et « Justifier une thèse : de la preuve à la démonstration dialectique »).",
+        },
       ],
     },
     {
@@ -307,6 +349,11 @@ export const debattre: Chapitre = {
           titre: "annoncer son plan",
           t: "Dans un discours de débat, dis ce que tu vas faire (« j'ai deux arguments ») et **étiquette** chaque argument par une phrase courte. Un juge, un public, un adversaire qui retient mal te suivront mieux, et pourront te citer. C'est la **disposition** de la rhétorique, que le chapitre « Persuader : rhétorique et nouvelle rhétorique » détaille.",
         },
+        {
+          b: "rem",
+          titre: "improviser, mais se préparer",
+          t: "Le dialecticien doit savoir **improviser** : une situation imprévue exige qu'il se serve de ses instruments sur-le-champ. Mais l'idéal est de se préparer, comme un soldat surpris en embuscade sans armes doit se débrouiller avec ce qu'il a, alors qu'un soldat armé d'avance s'en sort mieux. Garde donc une **vigilance constante** : sur les sujets de discussion probables, tiens à jour le stock des opinions reçues (ce qu'on admet communément, ce que disent les spécialistes, les chiffres vérifiés) et repère, pour chaque sujet, ce qui est endoxal.",
+        },
       ],
     },
     {
@@ -326,7 +373,9 @@ export const debattre: Chapitre = {
             "**Une idée par question.** Deux idées permettent de répondre à la plus facile.",
             "**Brièveté** : ta question doit tenir en une phrase.",
             "**La marche d'escalier** : des concessions faciles et successives, dont la dernière est la conséquence qu'on veut.",
-            "**Ne pas demander la conclusion** : l'adversaire la nierait. Garde-la pour ton discours.",
+            "**Ne pas demander la conclusion** : l'adversaire la nierait. Garde-la pour ton discours. Aristote donne déjà la règle (*Topiques* VIII, 1) : on obtient les prémisses, on ne demande jamais la conclusion elle-même ; une fois les prémisses accordées, il suffit de l'énoncer comme conclusion, de sorte qu'on ne puisse plus refuser de s'engager.",
+            "**Ne pas insister sur un même point** : y revenir longuement lasse l'interlocuteur et l'alerte (*Topiques* VIII, 1).",
+            "**Cacher ce qu'on préfère** : rends le moins évident possible laquelle des deux contradictoires tu veux obtenir, car un répondant mal disposé accorde ou refuse selon l'utilité de la réponse plutôt que selon sa vérité (*Topiques* VIII, 1 ; la raison est détaillée dans « Le jeu dialectique : questionneur et répondant »).",
             "**Ne pose pas de question dont tu ne sais pas comment elle peut mal tourner.** Les avocats le disent depuis longtemps : une question dont toute réponse te sert est une bonne question.",
             "**Contrôler poliment** : « Ma question était : oui ou non ? » ; reprendre ses mots exacts.",
           ],
@@ -369,6 +418,11 @@ export const debattre: Chapitre = {
           t: "Réponds **brièvement**, mais ne te laisse pas enfermer : ajoute une phrase de précision quand le oui ou le non fausserait ta pensée (« oui, et cela ne signifie pas que… »). Chaque concession a un prix, parce qu'elle sera citée contre toi : réfléchis avant d'accorder une prémisse (c'est la prudence du répondant dans le jeu des *Topiques*). Dis non quand c'est non ; dis « je ne sais pas » quand c'est vrai.",
         },
         {
+          b: "rem",
+          titre: "à froid ou sous l'interrogation",
+          t: "Aristote note une très grande différence entre résoudre un raisonnement quand on est interrogé et le résoudre à loisir (*Réfutations sophistiques* 18, 177a6-8 ; 16, 175a20 sq.) : pris à froid, le défaut se voit sans peine ; sous la question, il faut prévoir la suite sans temps de réflexion. Deux partenaires vraiment tournés vers la vérité peuvent s'accorder tout le temps nécessaire (« laisse-moi y réfléchir », « reprenons demain »). La hâte est un trait du dialogue disputatif, qui en use pour acculer.",
+        },
+        {
           b: "h",
           t: "Gérer le temps",
         },
@@ -390,6 +444,24 @@ export const debattre: Chapitre = {
             "**Montrer le schéma** : si tous reposent sur le même présupposé, c'est lui qu'il faut attaquer.",
             "**Exiger les sources** d'un ou deux chiffres, au hasard : si ces chiffres ne tiennent pas, le reste est suspect.",
             "**Expliquer au tiers** pourquoi l'on procède ainsi : la règle d'équité vaut aussi pour le public.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Le vocabulaire du livre VIII des Topiques",
+        },
+        {
+          b: "p",
+          t: "Le livre VIII des *Topiques* est le manuel de la stratégie du questionneur et du répondant (voir « Le jeu dialectique : questionneur et répondant »). Son vocabulaire grec donne des mots précis aux gestes de ce chapitre.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Dissimuler (krupsis)", t: "Cacher la conclusion visée (155b23 ; 156a7). On peut aussi obtenir à l'avance ce dont on aura besoin, par un raisonnement préparatoire (*prokatalambanein*, *prosyllogizesthai*)." },
+            { titre: "Contre-attaquer et attaquer d'avance", t: "*Antepicheirein* : répondre à une attaque par une attaque (160b5). *Prolambanein* : attaquer d'avance, avant que l'autre ne le fasse (160b15)." },
+            { titre: "Facile ou difficile à attaquer", t: "Une position est *euepicheirètos* (facile à attaquer, 111a11) ou *dusepicheirètos* (difficile à attaquer, 158b5) : le répondant choisit et défend autant que possible les secondes." },
+            { titre: "Prendre garde (eulabeia)", t: "La précaution du répondant (160a3). Le mot *haplôs*, ou *euèthès*, nomme au contraire la simplicité naïve, qui accorde sans voir où cela mène." },
+            { titre: "Abandonner l'argumentation (apokopein)", t: "Couper court quand l'échange ne mène plus nulle part (158a30)." },
           ],
         },
       ],
@@ -431,6 +503,79 @@ export const debattre: Chapitre = {
       ],
     },
     {
+      id: "rationnelle",
+      titre: "La discussion rationnelle : conditions, bénéfices, limites",
+      blocs: [
+        {
+          b: "p",
+          t: "Tout ce qui précède règle un face-à-face. Reste une question : pourquoi ce face-à-face compte-t-il pour la vérité ? Habermas, que Panis reprend, répond par l'idée de **discussion rationnelle** : prétendre à la validité, c'est prétendre à l'accord de tout être rationnel, et la discussion est la procédure qui éprouve cette prétention. On y regarde ici ce que cela demande des participants, ce qu'on y gagne, et jusqu'où cela va.",
+        },
+        {
+          b: "def",
+          titre: "le critère de Habermas",
+          t: "La discussion rationnelle est une procédure de justification de la **validité universelle**, déduite de la prétention elle-même : une proposition valide serait acceptable par tout être rationnel, partout, toujours. Habermas l'énonce ainsi : j'attribue un prédicat à un objet si et seulement si toute autre personne pouvant argumenter avec moi l'attribuerait aussi (*Sociologie et théorie du langage*). L'ensemble des interlocuteurs possibles comprend ceux que l'on rencontrerait si sa biographie était coextensive à l'histoire de l'humanité.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Une discussion publique et inclusive", t: "Son déroulement est public, et tous les intéressés y sont inclus." },
+            { titre: "Des droits égaux", t: "Les droits de communication sont répartis également." },
+            { titre: "Sans violence", t: "Aucune contrainte : seule agit la force non coercitive du meilleur argument." },
+            { titre: "Sincère", t: "Les participants disent ce qu'ils pensent." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces quatre conditions (Habermas, *Vérité et justification*) définissent la **situation idéale de parole**. Elles s'accompagnent du **principe de discussion**, dit principe D : sont valides, à strictement parler, les normes d'action sur lesquelles toutes les personnes concernées pourraient se mettre d'accord comme participants à des discussions rationnelles (*Droit et démocratie*). Habermas le formule pour les normes ; l'idée de justification discursive gouverne aussi ses analyses des énoncés théoriques. L'image rapportée par Panis est celle d'une machine à laver : les discussions filtrent ce qui est rationnellement acceptable.",
+        },
+        {
+          b: "h",
+          t: "Ce qu'on gagne d'une controverse",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Prendre conscience de sa particularité** : sa position n'est qu'une position parmi d'autres.",
+            "**Localiser les points litigieux** : savoir ce qu'il faut renforcer ou corriger (c'est le point de désaccord de la section précédente, considéré ici comme un gain).",
+            "**Réviser à répétition** : chaque révision donne un nouveau point de vue sur les positions adverses, jusqu'à une position qui élimine toute particularité et que tous reconnaissent. C'est un apprentissage « accéléré », où l'on devient plus impartial.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "trois issues, dont une négative",
+          t: "Un débat peut aboutir à un **accord**, à un **désaccord reconnu**, ou à une **indécision reconnue** (« nous n'avons pas assez d'arguments pour trancher »). Ce résultat négatif n'est pas un échec s'il fait consensus. Même sans victoire, on apprend : selon Boyer, cité par Panis, un nouveau problème, un point de vue, une conséquence inaperçue, et la logique interne du débat éclaire mes propres convictions.",
+        },
+        {
+          b: "p",
+          t: "L'idée est ancienne. **Argument** de John Stuart Mill (*De la liberté*, 1859, troisième raison de la liberté de discussion) :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Une opinion vraie, mais jamais contestée, est tenue comme un **préjugé** : on n'en comprend pas les fondements.",
+            "Qui a cherché toutes les objections et tenu sa position contre tous les contradicteurs peut se fier à son jugement.",
+            "**Donc** la confiance justifiée vient de la discussion, même pour une opinion vraie.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Panis voit en Mill l'un des rares auteurs à avoir explicité la **fonction probative** de la collecte des positions rivales, idée déjà présente chez Aristote.",
+        },
+        {
+          b: "piege",
+          titre: "le cercle vicieux des conditions répressives",
+          t: "La discussion peut tourner en **cercle vicieux** quand les conditions qui la rendent possible sont elles-mêmes répressives : censure d'État, tabous, exclusion des femmes, des enfants, des hérétiques, des étrangers, des sans-diplôme. Le consensus qui en sort est faux, et difficile à déceler quand ces conditions sont admises inconsciemment. Distingue ce cercle du **cercle logique** de l'auto-fondation (une procédure qui s'applique à elle-même sans contradiction : voir « Justifier une thèse : de la preuve à la démonstration dialectique ») : le premier est une faute, le second peut être consistant. La discussion a heureusement une capacité **autoréflexive** : elle peut prendre ses propres conditions pour objet, et ainsi surmonter en partie ce cercle.",
+        },
+        {
+          b: "rem",
+          titre: "ce que la discussion ne garantit pas",
+          t: "Bilan : la discussion **se fonde elle-même** (elle échappe donc au trilemme) et elle libère des préjugés. Mais elle ne garantit ni un point de vue impartial ni un consensus rationnel : elle n'assure donc ni la reconnaissance rationnelle pleine ni l'universalité. D'où sa place dans la preuve : un complément nécessaire de la démonstration dialectique, jamais sa remplaçante (voir « Dialogue et dialectique »).",
+        },
+      ],
+    },
+    {
       id: "ethique",
       titre: "L'éthique du débat et les indications du Coran",
       blocs: [
@@ -446,6 +591,43 @@ export const debattre: Chapitre = {
             { titre: "Que la vérité paraisse, de n'importe quelle bouche", t: "On rapporte d'al-Shāfiʿī qu'il disait n'avoir jamais discuté avec quelqu'un sans désirer que Dieu fasse paraître la vérité sur sa langue ou sur la mienne. Le mot a circulé sous plusieurs formes ; l'idée reste : le gagnant, c'est le vrai. On cite aussi, avec des réserves sur l'authenticité de la lettre qui le contient, le mot attribué à ʿUmar : revenir à la vérité vaut mieux que s'obstiner dans l'erreur." },
             { titre: "Savoir dire « je ne sais pas »", t: "*Lā adrī.* Une anecdote célèbre, transmise avec des variantes, montre Mālik ibn Anas répondant « je ne sais pas » à un grand nombre des questions d'un visiteur venu de loin. Dire qu'on ne sait pas **protège la confiance** : l'ethos de celui qui reconnaît ses limites est plus solide que celui qui bluffe (voir « Persuader »). Et « je ne sais pas encore, je vérifie » est une réponse complète." },
             { titre: "La retenue", t: "On discute des **idées**, pas des personnes. Garder le ton posé n'affaiblit pas l'argument ; c'est, selon le Coran, la manière même de discuter (16:125)." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Trois vertus du débatteur honnête (Panis)", t: "**Curiosité érudite** : collecter les positions de toutes les disciplines, courants et époques (contrairement à l'accent que Popper met sur l'innovation), mêlée d'**intransigeance**, car une seule position est finalement valide. **Courage** et esprit de compétition : se mesurer aux adversaires les plus forts. **Impartialité et humilité** : décrire exactement ses propres problèmes et admettre qu'ils sont résolus ailleurs." },
+            { titre: "Les remèdes à la faillibilité", t: "Les vertus du chercheur, les **traditions et institutions** (bibliothèques, groupes de recherche, forums), la volonté politique, et la **sagacité** acquise par la pratique des textes (la *subtilitas applicandi* de Gadamer, reprise de Rambach) : appliquer les arguments à des sujets variés, les confronter, les soumettre à divers auditoires. On apprend à évaluer des positions comme on apprend un art." },
+          ],
+        },
+        {
+          b: "h",
+          t: "La bonne foi des deux partenaires",
+        },
+        {
+          b: "histoire",
+          titre: "l'idéal platonicien de l'entretien",
+          t: "Platon (*République* VI, 499a) évoque les beaux entretiens où l'on cherche la vérité de toutes ses forces et par toutes les voies, en écartant les faux brillants, la dispute et la chicane. C'est l'arrière-plan de l'investigation dialectique, dont les règles du chapitre « Le jeu dialectique : questionneur et répondant » sont la traduction pratique.",
+        },
+        {
+          b: "ex",
+          titre: "chercher la clarté, non la victoire",
+          t: [
+            "Dans le *Charmide* (166d-e), Socrate demande à Critias de répondre selon ce qu'il pense, sans se soucier de savoir si c'est Critias ou Socrate qui sera réfuté : on apprécie la valeur de ce qui est dit, non son auteur.",
+            "Dans l'*Hippias majeur* (294e), il remercie Hippias d'avoir proposé de bonne grâce une définition qui prête le flanc à l'examen. Plus loin (298b), Hippias suggère qu'un point douteux passera inaperçu de l'adversaire ; Socrate répond que ce qu'il ne se permettrait pas, c'est de prétendre dire quelque chose sans examen, et d'affirmer qu'il sait ce qu'il ne sait pas. Platon associe d'ailleurs volontiers *exetazein* (examiner) et *erôtan* (demander) : examiner, c'est interroger, et ne pas avoir demandé, c'est ne pas avoir examiné.",
+            "Le gain d'un échange réussi est la **clarté**, non la victoire personnelle. Le dialecticien honnête ressemble au vrai savant, le véreux au faux savant.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pas de ruses mutuelles",
+          t: "Dans l'investigation, les deux partenaires s'interdisent les ruses : le répondant **ne retient pas une arme valable** contre sa propre position, et le questionneur ne profite pas d'un moment d'inattention pour arracher un accord qu'il faudrait refuser ou nuancer ; il aurait honte d'obtenir un consentement trop rapide. Ces règles de bonne foi valent entre partenaires de confiance ; devant un adversaire qui ruse, on retrouve la prudence du chapitre « Le jeu dialectique : questionneur et répondant ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'effet de familiarité", t: "Examiner sur un pied d'égalité une thèse endoxale et une thèse paradoxale laisse l'auditeur peu averti avec l'impression que la seconde est moins paradoxale qu'on ne l'avait dit : on pense à « mentez, mentez, il en restera toujours quelque chose ». Cela explique en partie la méfiance d'Athènes envers l'examen que Socrate faisait de ses opinions admises, qui a fini par le condamner." },
+            { titre: "L'ignorance qu'on ne supporte pas", t: "L'ignorance est pénible et humiliante : presque tous préfèrent supposer un « savant » dans le dialogue, ce qui fausse la lecture de Socrate. On lui prête un savoir caché (ironie), alors que sa position est celle d'une ignorance consciente et partagée. Lafrance y voit le lieu d'une tension entre savoir authentique et ignorance feinte, entre savoir apparent et ignorance qui s'ignore." },
           ],
         },
         {
@@ -532,6 +714,12 @@ export const debattre: Chapitre = {
       o("29:46.", "Ce verset règle la manière de discuter avec les gens du Livre."),
     ]),
     vf("d7", 1, ["disputatio"], "Dans la forme écrite de la quaestio, les objections (videtur quod) viennent avant la réponse du maître (respondeo).", true, "Ordre classique : utrum, videtur quod, sed contra, respondeo, puis la réponse à chaque objection."),
+    qcm("d41", 1, ["bonne-foi", "ethique"], "Dans l'investigation entre partenaires de bonne foi, que ne fait pas le répondant ?", [
+      o("Il retient une arme valable contre sa propre position.", "Il ne le fait pas : il ne prive pas le questionneur d'un argument valable, car l'enjeu est l'examen de la position, non sa défense à tout prix.", true),
+      o("Il accorde les prémisses endoxales.", "C'est au contraire son rôle."),
+      o("Il demande des précisions sur un mot ambigu.", "Cela relève de la bonne foi, pas d'une faute."),
+    ]),
+    vf("d42", 1, ["rationnelle"], "Un débat qui s'achève sur « nous n'avons pas assez d'arguments pour trancher » est un échec, même si les deux parties le reconnaissent.", false, "Une indécision reconnue est une issue légitime, au même titre que l'accord ou le désaccord reconnu : ce n'est pas un échec si elle fait consensus, et l'on peut y apprendre un nouveau problème ou une conséquence inaperçue."),
     // Niveau 2
     qcm("d8", 2, ["etats"], "Dans un débat, X dit : « Ce n'est pas un vol, c'est un emprunt. » Quel état de cause est en jeu ?", [
       o("Le fait.", "X ne nie pas que l'objet ait été pris."),
@@ -565,6 +753,17 @@ export const debattre: Chapitre = {
       o("Accepter la reformulation pour avancer.", "Accepter engage sur une thèse que tu n'as pas soutenue."),
     ]),
     vf("d15", 2, ["ethique"], "Dire « je ne sais pas » dans un débat est une faute qui affaiblit toujours celui qui parle.", false, "Non : reconnaître ses limites protège la confiance. L'anecdote de Mālik et les manuels le valorisent."),
+    vf("d43", 2, ["nizaa", "bonne-foi"], "Dans le Sophiste (218b-c), l'Étranger propose de chercher une définition de la chose plutôt que de s'entendre sur le seul nom.", true, "On n'a en commun que le nom ; il faut s'entendre sur la chose par une définition. C'est l'ordre du désaccord verbal : vérifier d'abord qu'on parle de la même chose."),
+    qcm("d44", 2, ["livre8", "interrogatoire"], "Que désigne krupsis dans le vocabulaire du livre VIII des Topiques ?", [
+      o("La dissimulation : cacher la conclusion visée.", "C'est ce que fait le questionneur qui ne laisse pas voir où il va.", true),
+      o("La contre-attaque.", "Elle se dit antepicheirein."),
+      o("L'abandon de l'argumentation.", "Il se dit apokopein."),
+    ]),
+    qcm("d45", 2, ["vertus", "ethique"], "Parmi les trois vertus du débatteur honnête, laquelle consiste à se mesurer aux adversaires les plus forts ?", [
+      o("La curiosité érudite.", "Elle consiste à collecter les positions de toutes les disciplines, courants et époques."),
+      o("Le courage, ou esprit de compétition.", "Il pousse à affronter les meilleurs adversaires plutôt qu'à choisir des cibles faciles.", true),
+      o("L'humilité.", "Elle consiste à décrire exactement ses propres problèmes et à admettre qu'ils sont résolus ailleurs."),
+    ]),
     // Niveau 3
     qcm("d16", 3, ["naqd"], "Pour réfuter la preuve « ce qui plaît aux foules est vrai, donc cela est vrai », tu réponds : « avec cette forme, on prouverait que telle erreur répandue est vraie. » Sans désigner de prémisse. Quel coup ?", [
       o("Un naqḍ global (ijmālī).", "Tu montres que la forme de la preuve engendrerait un résultat faux, sans dire où elle pèche.", true),
@@ -619,6 +818,33 @@ export const debattre: Chapitre = {
       o("L'énoncer sans l'argumenter.", "Ce n'est pas un conseil d'Aristote."),
       o("L'abandonner si elle est contestable.", "Aristote ne dit pas cela."),
     ]),
+    qcm("d46", 3, ["rationnelle"], "Laquelle de ces propositions n'est PAS une condition de la discussion rationnelle idéale (Habermas) ?", [
+      o("L'inclusion complète des intéressés.", "C'est la première condition : un déroulement public et tous les intéressés inclus."),
+      o("L'égale répartition des droits de communication.", "C'est la deuxième condition."),
+      o("La désignation du meilleur argument par une autorité extérieure.", "Seule agit la force non coercitive du meilleur argument : aucune autorité ne tranche à la place des participants.", true),
+      o("La sincérité des déclarations.", "C'est la quatrième condition."),
+    ]),
+    qcm("d47", 3, ["livre8", "interrogatoire"], "Un questionneur énonce, sous forme de demande, la conclusion même qu'il veut obtenir. Quelle règle de Topiques VIII, 1 enfreint-il ?", [
+      o("Ne pas faire de la conclusion une demande.", "On obtient les prémisses ; la conclusion, on l'énonce une fois les prémisses accordées, sans la demander.", true),
+      o("Ne pas insister longuement sur un même point.", "Il n'insiste sur rien : il a seulement demandé la conclusion."),
+      o("Ne jamais poser de question fermée.", "Ce n'est pas une règle : les questions fermées sont recommandées."),
+    ]),
+    qcm("d48", 3, ["bonne-foi", "ethique"], "Dans le Charmide (166d-e), Socrate demande à Critias de répondre selon ce qu'il pense, sans se soucier de savoir qui sera réfuté. Que montre cet exemple ?", [
+      o("Que le gain d'un échange réussi est la clarté, non la victoire personnelle.", "On apprécie la valeur de ce qui est dit, non son auteur.", true),
+      o("Que Socrate cherche à ridiculiser Critias.", "C'est le contraire de l'attitude décrite."),
+      o("Que le répondant doit toujours céder.", "Aucune concession forcée n'est demandée : on répond selon ce qu'on pense."),
+    ]),
+    qcm("d49", 3, ["rationnelle"], "Dans le modèle en trois temps du bénéfice d'une controverse, quel est le deuxième temps ?", [
+      o("Prendre conscience de sa particularité.", "C'est le premier temps."),
+      o("Localiser les points litigieux, pour savoir quoi renforcer ou corriger.", "C'est le deuxième temps, qui prépare la révision.", true),
+      o("Réviser à répétition jusqu'à une position que tous reconnaissent.", "C'est le troisième temps, itératif."),
+    ]),
+    vf("d50", 3, ["disputatio"], "Les manuels de la méthode de discuter de Reneccius, de Horneius et de Heine précèdent la disputatio médiévale.", false, "Ils viennent après le Moyen Âge, à la Renaissance et à l'âge classique, avec des traités d'éthique de la discussion comme le De officio disputantium de Geulincx."),
+    qcm("d51", 3, ["temps", "interrogatoire"], "Pourquoi est-il plus difficile de résoudre un raisonnement sous l'interrogation qu'à loisir (Réfutations sophistiques 18) ?", [
+      o("Parce qu'il faut prévoir la suite sans temps de réflexion.", "Pris à froid, le défaut se voit sans peine ; sous la question, on n'a pas le temps de le chercher.", true),
+      o("Parce qu'un raisonnement pris à froid est toujours valide.", "Il peut être fautif : c'est justement à loisir qu'on repère la faille."),
+      o("Parce que l'interrogateur a toujours raison.", "Aucune règle ne donne raison à l'interrogateur."),
+    ]),
     // Niveau 4
     qcm("d28", 4, ["dilemme", "interrogatoire"], "L'adversaire te propose : « Ou bien tu admets que la loi est injuste, ou bien tu admets qu'elle doit être appliquée sans exception. » Tu réponds qu'on peut la juger juste et prévoir des exceptions. Quelle parade utilises-tu ?", [
       o("Saisir par les cornes.", "Tu n'as pas accepté l'une des branches."),
@@ -657,6 +883,28 @@ export const debattre: Chapitre = {
       o("Les arguments faibles sont plus nombreux que les solides.", "Ce n'est pas ce que dit le principe."),
       o("Tout argument rapide est faux.", "Rien de tel ; seulement l'asymétrie d'effort."),
     ]),
+    qcm("d52", 4, ["bonne-foi", "man"], "Un répondant, jugeant sa position valide avec assurance, refuse systématiquement tout ce qui pourrait servir à l'attaquer. De quoi s'agit-il ?", [
+      o("D'une chicane : il fait sa position sienne et pervertit la discussion franche.", "S'identifier à sa position au point de rejeter tout ce qui pourrait l'attaquer est un défaut de bonne foi.", true),
+      o("D'un manʿ légitime avec sanad.", "Le manʿ a une raison (un sanad) : ici, on refuse sans raison, par principe."),
+      o("D'une muʿāraḍa.", "Il n'établit aucune thèse contraire."),
+    ]),
+    qcm("d53", 4, ["rationnelle"], "Qu'est-ce qui distingue le cercle vicieux de la discussion du cercle logique d'une procédure qui s'auto-fonde ?", [
+      o("Les conditions répressives (censure, tabous, exclusions) rendent le consensus faux, sans qu'on le voie toujours.", "Le cercle vicieux vient des conditions de la discussion elle-même ; le cercle logique peut être consistant.", true),
+      o("Le cercle vicieux est toujours conscient.", "Il est justement difficile à déceler quand les conditions sont admises inconsciemment."),
+      o("Les deux sont identiques.", "L'un est une faute, l'autre peut ne pas en être une."),
+    ]),
+    qcm("d54", 4, ["rationnelle", "nature"], "Pourquoi, selon la troisième raison de Mill, même une opinion vraie doit-elle être discutée ?", [
+      o("Sinon on la tient comme un préjugé, sans en comprendre les fondements ; la confiance justifiée vient d'avoir affronté toutes les objections.", "C'est l'argument de De la liberté (1859) : qui n'a pas contesté ce qu'il croit ne sait pas pourquoi il le croit.", true),
+      o("Parce qu'une opinion vraie ne peut jamais l'être sans discussion.", "La vérité d'une opinion ne dépend pas d'être discutée : c'est la confiance qu'on lui accorde qui en dépend."),
+      o("Parce que toute opinion vraie finit par devenir fausse.", "Aucune telle thèse n'est avancée."),
+    ]),
+    qcm("d55", 4, ["vertus"], "Selon Panis, de quelles ressources la faillibilité de la recherche appelle-t-elle l'appui ?", [
+      o("Les vertus du chercheur (humilité, curiosité, esprit de compétition).", "Ce sont les premiers remèdes.", true),
+      o("Les traditions et institutions : bibliothèques, groupes de recherche, forums.", "Elles organisent la confrontation des positions.", true),
+      o("La volonté politique.", "Elle crée les conditions de la recherche.", true),
+      o("L'autorité d'un seul maître qui tranche.", "La recherche repose au contraire sur la confrontation des positions."),
+    ], true),
+    vf("d56", 4, ["rationnelle"], "Pour Panis, la discussion rationnelle garantit un consensus rationnel et assure l'universalité de ce qu'elle établit.", false, "Elle se fonde elle-même et libère des préjugés, mais elle ne garantit ni un point de vue impartial ni un consensus rationnel, donc ni la reconnaissance rationnelle pleine ni l'universalité."),
     // Niveau 5
     qcm("d36", 5, ["man", "naqd", "muaraada"], "Dans l'ordre : (a) « Je n'accorde pas que tout ce qui est ancien soit vrai » ; (b) « Avec ta forme de preuve, on prouverait aussi que telle erreur ancienne est vraie » ; (c) « Je soutiens au contraire que le nouveau corrige l'ancien, et voici pourquoi ». Quels sont les trois coups ?", [
       o("naqḍ, manʿ, muʿāraḍa.", "(a) est un refus de prémisse, donc un manʿ, et non un naqḍ."),
@@ -683,6 +931,21 @@ export const debattre: Chapitre = {
       o("Gagner par tous les moyens.", "C'est le contraire : la manière la plus belle interdit l'injure et les manœuvres."),
       o("Discuter avec courtoisie, clarté et preuve, plutôt qu'en querelle.", "C'est l'éthique du débat : la discussion y devient une recherche commune de la vérité, non une dispute.", true),
       o("Éviter toute opposition.", "Le verset ordonne de discuter, non de se taire."),
+    ]),
+    qcm("d57", 5, ["bonne-foi"], "Un orateur examine, devant des spectateurs peu avertis, une thèse admise et une thèse paradoxale sur un pied d'égalité. Quel effet risque-t-il de produire ?", [
+      o("Les spectateurs concluent que la thèse paradoxale l'est moins qu'on ne l'avait dit : effet de familiarité.", "Cet effet explique en partie la méfiance d'Athènes envers l'examen socratique.", true),
+      o("Les spectateurs deviennent plus exigeants envers les deux thèses.", "L'effet de familiarité joue en sens inverse de l'exigence critique."),
+      o("Les spectateurs refusent de juger.", "Ce n'est pas l'effet décrit."),
+    ]),
+    qcm("d58", 5, ["rationnelle", "man"], "Quelqu'un affirme : « Il faut se laver les dents. » On lui reproche de ne rien justifier. Que répondre ?", [
+      o("La prétention à la justification exige seulement qu'une justification existe et puisse être explicitée si la proposition est contestée.", "C'est la contestation qui déclenche la charge ; justifier chaque évidence serait absurde.", true),
+      o("Toute affirmation doit être justifiée au moment même où elle est énoncée.", "Cela mènerait à justifier chaque évidence, ce qui est absurde."),
+      o("Une affirmation évidente n'a jamais de justification.", "Elle en a une, mais on n'a pas à la donner tant qu'elle n'est pas contestée."),
+    ]),
+    qcm("d59", 5, ["rationnelle", "roles"], "Pourquoi peut-on dire que toute thèse engage contre ses rivales ?", [
+      o("Parce que prétendre à la validité, c'est prétendre à la non-contradiction : les thèses incompatibles sont donc tenues pour fausses ou insuffisantes.", "Une proposition valide exclut les propositions incompatibles avec elle ; affirmer, c'est s'engager contre elles.", true),
+      o("Parce que toute thèse est fausse tant qu'elle n'est pas prouvée.", "Ce n'est pas le raisonnement : il part de la prétention à la validité."),
+      o("Parce que les rivales de toute thèse sont toujours des adversaires de mauvaise foi.", "Il s'agit de relations logiques entre thèses, non d'intentions."),
     ]),
   ] as Exercice[]),
 };

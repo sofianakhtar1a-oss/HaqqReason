@@ -59,6 +59,7 @@ export const principes: Chapitre = {
     { id: "correspondance", nom: "Les axiomes et les propriétés de la relation d'indiscernabilité" },
     { id: "systemes", nom: "S4, S4.2, S4.3, S5 : quelle logique pour le savoir ?" },
     { id: "omniscience", nom: "L'omniscience logique" },
+    { id: "cloture-sceptique", nom: "Clôture forte et clôture modeste ; l'argument sceptique (Unger, Stroud, DeRose)" },
     { id: "remedes", nom: "Les remèdes : mondes impossibles, conscience, justification" },
     { id: "trois-k", nom: "K opérateur, K axiome, K système ; B croyance, B axiome" },
   ],
@@ -287,6 +288,24 @@ export const principes: Chapitre = {
           titre: "idéalisation ou erreur ?",
           t: "Selon l'usage visé, l'omniscience logique n'est pas un défaut. Pour décrire ce qu'une information **implique** (ce que « sait » un système qui ne perd aucune donnée, ou un joueur idéal), la fermeture est exactement ce qu'on veut : on parle de savoir **implicite**. Pour décrire ce qu'un agent humain peut **dire ou utiliser**, c'est un défaut : on parle de savoir **explicite**.",
         },
+        {
+          b: "h",
+          t: "La clôture en épistémologie, et le scepticisme",
+        },
+        {
+          b: "p",
+          t: "Les épistémologues parlent d'un **principe de clôture** : si $a$ sait $φ$ et que $φ$ implique $ψ$, alors $a$ sait $ψ$. Sous cette forme **forte**, c'est la fermeture sous conséquence ci-dessus. La forme **modeste** ne l'exige que pour les implications que l'agent connaît : si $a$ sait $φ$ et sait que $φ$ implique $ψ$, alors $a$ sait $ψ$. C'est exactement l'axiome K : $K_a φ ∧ K_a(φ → ψ) → K_a ψ$.",
+        },
+        {
+          b: "argument",
+          premisses: ["K_a(m → ¬c)", "¬K_a ¬c"],
+          conclusion: "¬K_a m",
+          legende: "L'argument sceptique (Unger, Stroud ; DeRose en étudie les ressorts). Soit $m$ : « j'ai des mains » et $c$ : « je suis un cerveau dans une cuve ». Je sais que mes mains excluent la cuve ; je ne sais pas que je ne suis pas dans une cuve ; donc, par la clôture, je ne sais pas que j'ai des mains.",
+        },
+        {
+          b: "p",
+          t: "Pour y échapper, on refuse la prémisse sceptique ou le principe de clôture. Panis fait valoir contre la forme forte qu'on peut savoir « l'espace est courbe » sans connaître toutes les implications de la relativité générale ; la forme modeste, qui ne demande que les implications connues, est plus raisonnable, et c'est celle que valide la logique normale.",
+        },
       ],
     },
     {
@@ -482,6 +501,19 @@ export const principes: Chapitre = {
       ]
     },
     {
+      id: "pc2",
+      niveau: 2,
+      notions: ["cloture-sceptique"],
+      type: "qcm",
+      question: "Quelle forme du principe de clôture est l'axiome K ?",
+      options: [
+        { t: "La forme modeste : si $a$ sait $φ$ et sait que $φ$ implique $ψ$, alors $a$ sait $ψ$.", juste: true, pourquoi: "C'est $K_a φ ∧ K_a(φ → ψ) → K_a ψ$." },
+        { t: "La forme forte : $a$ sait tout ce qu'implique ce qu'il sait.", pourquoi: "Cette forme correspond à la nécessitation et à la fermeture sous conséquence logique." },
+        { t: "Aucune des deux.", pourquoi: "L'axiome K *est* la clôture modeste." },
+        { t: "La clôture sous conjonction seulement.", pourquoi: "Elle est une autre propriété, valide en logique normale." },
+      ],
+    },
+    {
       id: "cad-marge",
       niveau: 3,
       notions: ["correspondance", "intro-pos"],
@@ -626,6 +658,25 @@ export const principes: Chapitre = {
           pourquoi: "Correct, c'est l'opérateur."
         }
       ]
+    },
+    {
+      id: "pc1",
+      niveau: 3,
+      notions: ["cloture-sceptique"],
+      type: "valide-modal",
+      formule: "¬K_a m",
+      premisses: ["K_a(m → ¬c)", "¬K_a ¬c"],
+      systeme: "K",
+      consigne: "Soit $m$ : « j'ai des mains » et $c$ : « je suis un cerveau dans une cuve ». Si je sais que mes mains excluent la cuve et que je ne sais pas que je ne suis pas dans une cuve, s'ensuit-il que je ne sais pas que j'ai des mains ?",
+    },
+    {
+      id: "pc3",
+      niveau: 3,
+      notions: ["cloture-sceptique"],
+      type: "vraifaux",
+      affirmation: "La forme forte du principe de clôture, appliquée à des implications que l'agent ignore, exige qu'on connaisse tout ce qu'implique ce qu'on sait.",
+      juste: true,
+      pourquoi: "C'est l'omniscience logique : Panis la juge irréaliste (on peut savoir « l'espace est courbe » sans connaître toutes les conséquences de la relativité générale).",
     },
     {
       id: "m-fourche",

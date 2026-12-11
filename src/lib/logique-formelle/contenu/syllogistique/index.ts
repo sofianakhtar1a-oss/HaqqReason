@@ -1,7 +1,10 @@
 import type { Chapitre } from "../types";
 import { carre } from "./carre";
 import { composes } from "./composes";
+import { dialectique } from "./dialectique";
 import { inferences } from "./inferences";
+import { jeuDialectique } from "./jeu-dialectique";
+import { lieux } from "./lieux";
 import { modale } from "./modale";
 import { moderne } from "./moderne";
 import { modernes } from "./modernes";
@@ -27,5 +30,8 @@ export const CHAPITRES: Chapitre[] = [
   stoiciens,
   modale,
   organon,
+  dialectique,
+  lieux,
+  jeuDialectique,
   modernes,
 ];

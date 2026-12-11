@@ -11,6 +11,7 @@ export const traductions: Chapitre = {
     { id: "gg-theoreme", nom: "Correction de la traduction et stabilité des formules négatives" },
     { id: "kolmogorov-kuroda", nom: "Kolmogorov (1925) et Kuroda (1951)" },
     { id: "s4", nom: "La traduction de Gödel vers S4" },
+    { id: "modale-intuitionniste", nom: "Logiques modales intuitionnistes" },
     { id: "s4-theoreme", nom: "Gödel, McKinsey et Tarski : le plongement de IPC dans S4" },
     { id: "arithmetique", nom: "Conséquences : cohérence relative de PA et HA" },
     { id: "portee", nom: "Portée et limites des traductions" },
@@ -209,6 +210,11 @@ export const traductions: Chapitre = {
           titre: "Un lien avec la prouvabilité",
           t: "Pour Gödel, le □ se lit « démontrable » au sens **informel** et absolu, non dans un système formel donné (l'axiome T de S4 y serait faux) : voir le chapitre « La logique de la prouvabilité » de la métathéorie. La traduction vers S4 vaut donc comme **interprétation sémantique** (les mondes de Kripke sont des états de connaissance).",
         },
+        {
+          b: "rem",
+          titre: "Logiques modales par-dessus l'intuitionniste",
+          t: "Les systèmes modaux usuels (K, T, S4, S5…) sont des **extensions de la logique classique** : ils contiennent toutes les tautologies. On peut aussi bâtir des modalités par-dessus la logique **intuitionniste** : ce sont les logiques modales intuitionnistes, où □ et ◇ ne sont plus interdéfinissables. Elles sont plus délicates et ne sont pas traitées dans le cours de logique modale. À ne pas confondre avec la traduction de Gödel, qui plonge l'intuitionniste **dans** une logique modale classique (S4).",
+        },
       ],
     },
     {
@@ -363,6 +369,19 @@ export const traductions: Chapitre = {
       affirmation: "La traduction de Kolmogorov (1925) place une double négation devant chaque sous-formule, atomes compris.",
       juste: true,
       pourquoi: "C'est la plus brutale des traductions négatives. Elle marche déjà dans la logique minimale (Johansson, 1937) ; celles de Gödel-Gentzen et de Kuroda économisent les négations.",
+    },
+    {
+      id: "it1",
+      niveau: 2,
+      notions: ["modale-intuitionniste"],
+      type: "qcm",
+      question: "Que dit-on des logiques modales intuitionnistes ?",
+      options: [
+        { t: "Elles bâtissent □ et ◇ sur la logique intuitionniste, et ces opérateurs n'y sont pas interdéfinissables.", juste: true, pourquoi: "Les systèmes K, T, S4, S5 sont, eux, des extensions de la logique classique." },
+        { t: "Elles sont le système S4.", pourquoi: "S4 est une logique modale classique, dans laquelle on plonge IPC." },
+        { t: "Elles ne contiennent aucune tautologie classique.", pourquoi: "Ce n'est pas le critère." },
+        { t: "Elles sont traitées dans le cours de logique modale.", pourquoi: "Elles n'y sont pas traitées." },
+      ],
     },
     {
       id: "t8",
@@ -541,6 +560,15 @@ export const traductions: Chapitre = {
       "affirmation": "Dans la traduction de Gödel vers S4, □p se lit « il est nécessaire que p » au sens de la logique modale du monde réel, et non « p est démontrable ».",
       "juste": false,
       "pourquoi": "Dans cette traduction, □φ se lit « φ est démontrable » : ce n'est pas la nécessité métaphysique. Le même signe a plusieurs lectures dans les logiques du site (voir la logique modale et la logique de la prouvabilité)."
+    },
+    {
+      id: "it2",
+      niveau: 3,
+      notions: ["modale-intuitionniste"],
+      type: "vraifaux",
+      affirmation: "Les systèmes modaux usuels (K, T, S4, S5) contiennent toutes les tautologies classiques.",
+      juste: true,
+      pourquoi: "Ce sont des extensions de la logique classique.",
     },
     {
       id: "t14",

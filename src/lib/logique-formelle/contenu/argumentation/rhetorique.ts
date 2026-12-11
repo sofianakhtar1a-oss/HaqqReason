@@ -29,6 +29,14 @@ export const rhetorique: Chapitre = {
     { id: "figures", nom: "Les figures qui argumentent" },
     { id: "khitaba", nom: "La khaṭāba dans la tradition arabe" },
     { id: "rushd", nom: "La lecture d'Ibn Rushd de 16:125 : burhān, khaṭāba, jadal" },
+    { id: "cadre", nom: "Le cadre civique de la rhétorique : lieux de la démocratie, antilogie, couples de valeurs, rôle du public" },
+    { id: "atechnoi", nom: "Les preuves extra-techniques : ce qu'elles sont et ce qu'elles valent" },
+    { id: "pithanon", nom: "Rhétorique et dialectique : singulier contingent, croyable (pithanon) et endoxe" },
+    { id: "lieuxrhet", nom: "Les lieux rhétoriques, lieux dialectiques resserrés : contraires, espèces, possible, deux méthodes" },
+    { id: "ducrot-sens", nom: "Ducrot : argumentation linguistique et rhétorique, argumentativisme du sens et argumentativisme généralisé" },
+    { id: "grize", nom: "Grize : l'argumentation comme schématisation" },
+    { id: "convaincre", nom: "Convaincre et persuader : les partages de Perelman, de Habermas et Panis, de Blanché ; dialogue critique et dialogue dialectique" },
+    { id: "raison", nom: "La raison au-delà de la déduction : l'élève sans croyance, la comparaison de positions, la pensée comme dialogue et comme enquête" },
   ],
   sections: [
     {
@@ -43,6 +51,16 @@ export const rhetorique: Chapitre = {
           b: "histoire",
           titre: "d'un art décrié à une discipline",
           t: "Au Vᵉ siècle avant notre ère, les sophistes enseignent l'art de bien parler, que Platon attaque dans le *Gorgias* comme un savoir-faire de flatterie, et dont il esquisse dans le *Phèdre* une version fondée sur la connaissance des âmes. Aristote (384-322) rédige sa *Rhétorique* en trois livres : le livre I traite des genres de discours et des preuves, le livre II des caractères, des passions et des lieux, le livre III du style et de l'ordre du discours. Il ouvre le traité en déclarant la rhétorique **antistrophe** (pendant, contrepartie) de la dialectique : toutes deux portent sur des questions que chacun peut aborder sans science particulière. Il la définit (I, 2) comme la faculté de découvrir, pour chaque sujet, **ce qui est propre à persuader**.",
+        },
+        {
+          b: "rem",
+          titre: "la dialectique quand l'objet est un singulier contingent",
+          t: "Ce que la dialectique traite en général (« la justice est-elle un bien ? »), la rhétorique le traite sur un **singulier contingent** : « Callias a-t-il commis une injustice ? », « faut-il voter cette loi ? ». Sur ce terrain, les opinions universelles reçues de tous ne suffisent plus à fonder la recherche : l'orateur s'appuie sur des règles d'expérience, des constances, des coutumes qui souffrent des exceptions, et il doit joindre à la raison des facteurs affectifs. Son critère s'appelle le **pithanon**, le *croyable* : ce que l'auditoire aime à tenir pour la réalité, et à quoi il s'attend que l'action se conforme. Il est plus éloigné de l'exigence rationnelle que l'**endoxon** de la dialectique, l'idée admise sans réticence (voir « La dialectique d'Aristote : endoxe, problème, instruments »). Mais les deux ont même racine, un flair naturel pour l'argumentation imparfaitement démonstrative. La définition d'Aristote se laisse d'ailleurs transposer : la rhétorique est la puissance de discerner, pour chaque cause, le croyable disponible ; la dialectique, celle de discerner, pour chaque problème, l'endoxe où il peut se résoudre.",
+        },
+        {
+          b: "histoire",
+          titre: "la rhétorique est liée aux lieux de la démocratie",
+          t: "Le premier cadre de la rhétorique est politique et social : le **tribunal**, l'**Assemblée du peuple** (*ekklèsia*) et les réunions commémoratives, les trois lieux de la démocratie athénienne où l'on s'adresse au peuple. Les règles de procédure y font de l'affrontement de deux citoyens-orateurs la **méta-règle** : le procès classique est une lutte (*agôn*) dont l'issue est une victoire (*nikè*), et l'autorité (le magistrat, le jury) suit la joute et en homologue le résultat, comme l'a montré l'helléniste Louis Gernet. Platon, dans le *Phèdre* (261a-b), tente de dissocier l'art de ce cadre : une science de la persuasion devrait valoir aussi bien pour une âme seule que pour un peuple, à condition de connaître son destinataire.",
         },
         {
           b: "h",
@@ -60,6 +78,19 @@ export const rhetorique: Chapitre = {
           b: "rem",
           titre: "un cadre pour choisir ses arguments",
           t: "Le genre dit **quelle question** est posée à l'auditoire. Dans un débat, la motion indique le genre : « la ville devrait… » est délibératif, « il est coupable de… » est judiciaire, « il fut un grand… » est épidictique. Le genre commande les valeurs en jeu (utilité, justice, honneur) donc les arguments pertinents. Il rejoint les états de cause du chapitre « Débattre : l'art de la controverse ».",
+        },
+        {
+          b: "def",
+          titre: "antilogie : deux discours, un couple de valeurs",
+          t: [
+            "Dans chaque genre, le discours se pense **contre un discours opposé**, et chaque genre a sa paire d'actes et son couple de valeurs (*Rhétorique* I, 3) : au tribunal, **accuser ou défendre** porte sur le juste et l'injuste ; à l'assemblée, **conseiller ou déconseiller** porte sur l'utile et le nuisible ; dans les réunions commémoratives, **louer ou blâmer** porte sur le beau et le laid.",
+            "On nomme **antilogie** cette forme de base : deux discours contradictoires, pourvus de droits et de moyens égaux. Elle traduit en procédure l'égal droit de parole de la démocratie (l'isègorie : voir « Dialogue et dialectique », où Wolff compare rhétorique, dialectique et science). Le public n'y est jamais un simple spectateur : il **juge** (*kritès*) dans les trois genres, le juge au tribunal, l'assemblée qui vote, le spectateur qui apprécie l'éloge (II, 1 ; II, 18).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une classification probablement due à Aristote",
+          t: "Avant Aristote, on distinguait des **espèces** de discours (accusations, défenses, oraisons funèbres). Selon George Kennedy, la répartition en trois **genres** fut vraisemblablement introduite par Aristote lui-même (I, 3) et s'imposa ensuite comme un acquis ; elle structure tout le traité.",
         },
         {
           b: "h",
@@ -85,6 +116,19 @@ export const rhetorique: Chapitre = {
             "« Imaginez l'angoisse d'une mère qui attend seule, la nuit, devant des urgences fermées » : **pathos** (compassion, crainte).",
             "« Il y avait trois services d'urgence dans ce secteur il y a dix ans, il n'en reste qu'un ; les temps d'attente ont doublé » : **logos** (raison et donnée).",
           ],
+        },
+        {
+          b: "h",
+          t: "Les preuves extra-techniques",
+        },
+        {
+          b: "p",
+          t: "Aristote (I, 15) range à part, hors de l'art de l'orateur, cinq moyens que la pratique judiciaire grecque reconnaît : les **lois**, les **témoins**, les **conventions** (contrats), les **aveux arrachés aux esclaves par la torture** et les **serments**. Le droit athénien y joignait la **sommation** (*proklèsis*), mise en demeure de produire un esclave, un document ou un serment. La *Rhétorique à Alexandre*, attribuée à Anaximène de Lampsaque, parle plutôt de preuves **auxiliaires**. Leur point commun : l'orateur ne les invente pas, il les **utilise**.",
+        },
+        {
+          b: "rem",
+          titre: "une preuve n'est pas ici une pièce à conviction",
+          t: "Même ces moyens ne sont pas empiriques au sens moderne. Un témoin n'y vaut pas par ce qu'il a observé, comme dans une enquête : son témoignage est un élément de discours plus ou moins stéréotypé (souvent, il se borne à répéter que ce que dit tel plaideur est vrai), qui pèse par le **nombre** et le **statut social** des témoins, et n'a de force que s'il est **intégré au discours** de l'orateur, face au pouvoir égal accordé au discours adverse. Tout se joue dans le *logos*. N'applique donc pas à ces « preuves » la notion moderne de preuve (pièces à conviction, recoupements d'indices) : voir plutôt « Évaluer un argument » pour juger un témoignage d'aujourd'hui.",
         },
         {
           b: "h",
@@ -123,6 +167,55 @@ export const rhetorique: Chapitre = {
           b: "p",
           t: "Le livre II, au chapitre 23, dresse une liste de **vingt-huit lieux** d'enthymèmes démonstratifs, et le chapitre 24 des **enthymèmes apparents**, c'est-à-dire des raisonnements qui ont l'air de preuves sans en être (voir « Les sophismes : les reconnaître, y répondre »). Le livre III traite de l'**élocution** (clarté, convenance, métaphore) et de l'**ordre** du discours : la matière de la section suivante.",
         },
+        {
+          b: "h",
+          t: "Le lieu rhétorique est un lieu dialectique resserré",
+        },
+        {
+          b: "p",
+          t: "Le lieu de la rhétorique n'est pas d'une autre nature que celui de la dialectique : c'est la **même relation logique** (contraire, plus et moins, semblable, définition), resserrée sur l'examen de l'**utile** ou du **juste** dans des actions singulières (la théorie du lieu est dans « Les lieux des Topiques »). Aristote distingue d'ailleurs, pour choisir ses arguments, deux méthodes (II, 22) : partir des **espèces**, lieux propres à chaque genre de discours, et partir des **éléments**, les lieux communs. Les livres I et II sont en grande partie un catalogue d'espèces (ce qui est bon, juste, beau, avec les passions et les caractères) : l'espèce donne d'avance l'essentiel de l'argument, et la moitié de la vérification de ce qui est admis est déjà faite ; il ne reste qu'à contrôler le cas particulier. Les deux chapitres de lieux « universels » de II, 23-24 jouent le rôle des lieux communs des *Topiques* : on ne peut pas énumérer les lieux propres de tout problème, et cette liste prend le relais pour ce qui reste.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Le même lieu, deux traités", t: "Les *Topiques* (II, 8) et la *Rhétorique* (II, 23) donnent le même lieu des **contraires** : on examine si le contraire appartient au contraire ; s'il lui appartient, on établit ; sinon, on détruit. Exemple d'Aristote : être tempérant est bon, car être intempérant est nuisible." },
+            { titre: "Le lieu contracté en espèce", t: "Resserré sur l'attribut « bon », ce lieu devient l'espèce « ce dont le contraire est un mal est un bien » (I, 6). On n'applique plus la relation logique générale, mais la relation avec le **bien**, le **préférable**, l'**utile**, le **juste**, le **beau**." },
+            { titre: "Le grand et le petit, le plus et le moins", t: "« Le grand et le petit » est une **espèce commune** à tous les genres de discours, utile pour amplifier ou diminuer (II, 18). « Le plus et le moins » est un **lieu commun** logique (I, 2 ; II, 23). Aristote dit qu'amplifier et diminuer ne sont pas des éléments (II, 26) : il ne nie pas que les espèces soient des lieux, il avertit de ne pas confondre les deux." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la paix, pas à pas",
+          t: [
+            "**Problème** : la paix est-elle le plus grand bien ? **Lieu** : les contraires, resserré en espèce du bien.",
+            "On vérifie parmi les opinions admises que le plus grand bien et la paix ont des contraires : le plus grand mal et la guerre.",
+            "On vérifie que le contraire appartient au contraire : la guerre est le plus grand mal.",
+            "On conclut : la paix est le plus grand bien. Même schéma : la sincérité est un grand bien, puisque l'hypocrisie est un grand mal.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le beau par le honteux",
+          t: "Pour le **beau**, Aristote donne une espèce du même type : sont beaux les actes dont le contraire inspire de la honte, car c'est le laid, en paroles, en actes ou en intentions, dont on a honte (I, 9). On l'emploie surtout à l'éloge. Est-il beau de porter secours à un blessé sur la route ? Il suffit de se demander si le contraire, le laisser sans secours, inspire de la honte : oui ; l'acte est donc beau.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Si le contraire est possible…", t: "Si l'un de deux contraires peut être, l'autre le peut aussi (II, 19). « S'il est possible de fermer ce service, il est possible de le rouvrir. »" },
+            { titre: "Si le semblable est possible…", t: "Si une chose est possible, son semblable l'est aussi. « Ce village a pu se doter d'une crèche : le village voisin, comparable, le peut aussi. »" },
+            { titre: "Si le plus difficile est possible…", t: "Si le plus difficile est possible, le plus facile l'est aussi. « Nous avons su rénover une gare entière : nous saurons rénover cette école. »" },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "des genres aux attributs : les lieux propres",
+          t: "Chaque genre de discours vise un attribut (l'utile, le beau, le juste) et possède donc ses **lieux propres**, comme les *Topiques* ont leurs lieux propres à chaque modalité d'attribution (accident, genre, propre, définition). La différence : ici, la conclusion est matériellement déterminée (utile, beau ou juste) ; là, elle ne l'est que par la modalité. Les espèces de chaque attribut s'ordonnent d'ailleurs en partant de la définition de l'attribut, puis des aspects moins essentiels. On ne confondra pas ces lieux propres délibératifs avec les lieux dialectiques du préférable : le lieu dialectique est universel, le lieu rhétorique porte sur l'action singulière. Pelletier critique ainsi la lecture de De Pater et de Thionville, qui tiennent à tort les lieux des modalités pour des lieux communs ou fondent toute division des lieux sur elles.",
+        },
+        {
+          b: "histoire",
+          titre: "Perelman renonce aux lieux d'Aristote",
+          t: "Dans son *Traité*, Perelman laisse de côté la classification d'Aristote pour ne pas lier son point de vue à une métaphysique particulière ; Pelletier objecte que les lieux sont des relations logiques, non des thèses métaphysiques. Eleonore Stump a de son côté noté que les listes de lieux varient avec l'inspiration de chaque logicien. Pour aller plus loin sur l'invention et les lieux rhétoriques : Cicéron (*De l'invention*, *Topiques*), Quintilien (*Institution oratoire*, V, 10), Edward Grimaldi (« The Aristotelian Topics », 1958, puis *Studies in the Philosophy of Aristotle's Rhetoric*, 1972), Eugene King (« Aristotle's Theory of Topos », 1950) et Ambroise Gardeil (*La notion de lieu théologique*, 1908), qui transpose la méthode des lieux en théologie.",
+        },
       ],
     },
     {
@@ -132,6 +225,11 @@ export const rhetorique: Chapitre = {
         {
           b: "p",
           t: "Les rhéteurs latins organisent l'art autour de **cinq tâches** de l'orateur. On les trouve dans la *Rhétorique à Hérennius* (vers 85 avant notre ère, d'auteur inconnu), dans le *De l'invention* de Cicéron, puis dans l'*Institution oratoire* de Quintilien (fin du Iᵉʳ siècle de notre ère). Aristote traite explicitement l'invention, le style et l'ordre ; la mémoire est un apport latin.",
+        },
+        {
+          b: "rem",
+          titre: "les trois moments d'Aristote",
+          t: "Aristote n'en compte que **trois** dans la *Rhétorique* (III, 1) : d'abord ce qui vient en premier par nature, c'est-à-dire d'où les choses tirent leur crédibilité (les preuves) ; ensuite leur disposition dans l'expression ; enfin l'**action** (la voix, le jeu), qui a beaucoup de force. La tradition latine intercale le style et la mémoire avant l'action. Remarque : Aristote range la disposition parmi les nécessités du dialecticien lui-même (voir « Le jeu dialectique : questionneur et répondant »).",
         },
         {
           b: "cartes",
@@ -187,12 +285,25 @@ export const rhetorique: Chapitre = {
         {
           b: "histoire",
           titre: "le Traité de l'argumentation (1958)",
-          t: "Chaïm Perelman (1912-1984), philosophe du droit à Bruxelles, et Lucie Olbrechts-Tyteca (1899-1987) publient en 1958 le *Traité de l'argumentation. La nouvelle rhétorique*. Contre l'idée que seules les mathématiques et les sciences empiriques relèvent de la raison, ils montrent que le droit, la morale et la philosophie disposent d'une **logique propre**, qui n'est pas la déduction. Ils reprennent Aristote (dialectique et rhétorique) pour l'étendre aux textes écrits et aux discours philosophiques.",
+          t: "Chaïm Perelman (1912-1984), philosophe du droit à Bruxelles, et Lucie Olbrechts-Tyteca (1899-1987) publient en 1958 le *Traité de l'argumentation. La nouvelle rhétorique*. Contre l'idée que seules les mathématiques et les sciences empiriques relèvent de la raison, ils montrent que le droit, la morale et la philosophie disposent d'une **logique propre**, qui n'est pas la déduction. Ils reprennent Aristote (dialectique et rhétorique) pour l'étendre aux textes écrits et aux discours philosophiques. Le *Traité* est réédité à Bruxelles en 1976, et Perelman prolonge sa réflexion dans *L'Empire rhétorique. Rhétorique et argumentation* (1977).",
         },
         {
           b: "def",
           titre: "auditoire",
           t: "Tout discours s'adresse à un **auditoire**, c'est-à-dire, selon la formule du Traité, à l'ensemble de ceux que l'orateur veut influencer par son argumentation. On y distingue l'**auditoire particulier** (un public précis : des juges, des électeurs, un interlocuteur) et l'**auditoire universel**, qui est l'humanité raisonnable, telle que **l'orateur se la représente**. Perelman en fait un critère : une argumentation qui prétend valoir pour tout être de raison **convainc** ; celle qui ne vaut que pour un auditoire particulier **persuade**. La frontière tient à l'intention de l'orateur et reste mouvante.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Perelman : le critère est l'auditoire", t: "Convaincre vise un **auditoire universel**, persuader un **auditoire particulier**." },
+            { titre: "Habermas et Panis : le critère est la rationalité des arguments", t: "**Convaincre**, c'est obtenir l'accord par de bons arguments ; **persuader**, c'est obtenir l'adhésion **sans argument**, ou avec des arguments non rationnels." },
+            { titre: "Blanché : deux fonctions d'une démonstration", t: "Ce qui relève de l'organisation rigoureuse est sa **fonction logique** (la déduction) ; ce qui relève de l'adhésion du destinataire, sa **fonction persuasive** (la dialectique). Panis juge « **convaincante** » plus exact : on convainc par des raisons, on persuade par tout moyen. Le partage de Wolff est dans « La structure d'un argument »." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "le dialogue critique et le dialogue dialectique selon Perelman",
+          t: "Perelman (*Traité*, pp. 28-29) distingue le **dialogue critique**, qui éprouve une thèse en montrant son incompatibilité avec d'autres thèses que son auteur admet (cohérence interne : un examen formel, qu'on peut mener seul), et le **dialogue dialectique**, où les interlocuteurs cherchent à s'accorder sur ce qui est vrai ou le plus assuré (un accord matériel). Pelletier juge que cette opposition entre le formel et le matériel ne recoupe pas celle d'Aristote entre l'examen **investigatoire** et l'examen **probatoire** (*Réfutations sophistiques*, 2) : c'est un désaccord d'interprétation, à signaler plutôt qu'à trancher ici.",
         },
         {
           b: "def",
@@ -202,6 +313,19 @@ export const rhetorique: Chapitre = {
         {
           b: "p",
           t: "Ce point a des conséquences pratiques. Un argument que ton auditoire **rejette** ne l'atteint pas, quelle que soit sa solidité logique : il faut le reformuler ou le fonder sur un accord déjà acquis. La demande de **prémisses concédées** (musallamāt) dans le jadal arabe repose sur la même idée (voir le chapitre « Les cinq arts »). Et « partir de ce qui est commun » (29:46, cité dans « Débattre : l'art de la controverse ») en est l'application.",
+        },
+        {
+          b: "p",
+          t: "Le cas limite est l'auditoire universel poussé à bout. **Argument** de Wolff :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "L'élève, supposé ne rien croire, ne donne son accord qu'à l'**indéniable**.",
+            "Le maître ne peut donc sauter **aucun maillon**, même évident pour une foule.",
+            "**Donc** la démonstration scientifique est formalisée : elle s'adresse à un auditoire sans croyances, ce que Perelman nomme l'auditoire universel.",
+          ],
         },
         {
           b: "h",
@@ -238,6 +362,11 @@ export const rhetorique: Chapitre = {
           titre: "les « quasi logiques » ne sont pas des preuves",
           t: "Leur force de persuasion vient de ce qu'elles **ressemblent** à de la logique. Mais les prémisses (« ces deux cas sont de même catégorie », « ces deux choses sont réciproques ») demandent l'adhésion de l'auditoire, donc la discussion. Une règle de justice dont on conteste l'identité des cas tombe.",
         },
+        {
+          b: "histoire",
+          titre: "Grize : l'argumentation comme schématisation",
+          t: "Jean-Blaise Grize (logicien et philosophe suisse, 1922-2013 ; *De la logique à l'argumentation*, 1982 ; *Logique et langage*, 1990 ; *Logique naturelle et communications*, 1996) appelle **logique naturelle** l'étude des opérations par lesquelles le discours ordinaire construit une représentation. Pour lui, argumenter, c'est **schématiser** : élaborer par la langue un **micro-univers**, une version choisie du réel, que A présente à B dans l'intention d'obtenir un certain effet sur lui. La démarche est large : elle vise à intervenir sur l'opinion, l'attitude, voire le comportement, et identifie presque l'activité argumentative à l'activité discursive. Contraste avec la logique formelle, qui ne s'occupe pas de ce micro-univers et ne retient que la forme.",
+        },
       ],
     },
     {
@@ -250,8 +379,30 @@ export const rhetorique: Chapitre = {
         },
         {
           b: "def",
+          titre: "argumentation rhétorique et argumentation linguistique",
+          t: "Ducrot oppose deux sens du mot. L'**argumentation rhétorique** est l'activité verbale visant à faire croire quelque chose à quelqu'un. L'**argumentation linguistique** est le simple enchaînement de deux segments de discours, A (l'**argument**) et C (la **conclusion**), reliés, explicitement ou non, par un connecteur du type *donc*, *alors*, *par conséquent* : on la note « A donc C ». Ce second sens écarte volontairement toute idée de but. « Il est tard, donc dépêche-toi » est un enchaînement ; « Il est tard, mais on peut finir » en est un autre, où le connecteur change l'orientation.",
+        },
+        {
+          b: "def",
           titre: "orientation argumentative",
           t: "L'**orientation argumentative** d'un énoncé est l'ensemble des **conclusions** vers lesquelles il pousse. « Il est déjà huit heures » oriente vers « dépêchons-nous » ; « Il n'est que huit heures » oriente vers « nous avons le temps » : l'information est la même, l'orientation est inverse. Deux énoncés de **même orientation** appartiennent à la même **classe argumentative**.",
+        },
+        {
+          b: "p",
+          t: "Ducrot en tire une thèse sur le **sens**, qu'on appelle l'**argumentativisme du sens** : l'orientation de A vers C fait partie du sens même de A. Elle s'oppose à la conception **justificatoire** usuelle, et la ruine, selon lui. **Argument** en trois temps :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Conception usuelle : A **justifie** C, donc on peut évaluer A indépendamment de C.",
+            "Thèse de Ducrot : l'orientation de A vers C est constitutive du sens de A (« Il est déjà huit heures » ne dit pas seulement l'heure, il pousse à se dépêcher).",
+            "**Donc** on ne peut pas juger A en soi, puis le « relier » à C : la justification est une **illusion**, et le sens des énoncés se définit par les enchaînements argumentatifs possibles.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "C'est une **théorie sémantique** (fonder la signification des énoncés sur les enchaînements argumentatifs), non une théorie de la persuasion. Elle est reçue de façon ambivalente : l'orientation argumentative et l'analyse des connecteurs (mais, donc, pourtant, d'ailleurs) sont très reprises, ses implications générales sont critiquées.",
         },
         {
           b: "def",
@@ -281,7 +432,7 @@ export const rhetorique: Chapitre = {
         {
           b: "rem",
           titre: "une thèse discutée",
-          t: "La thèse **radicale** de Ducrot (tout sens est argumentatif) est contestée, notamment par Plantin : elle fait de l'argumentation un trait de tout énoncé. On retient ici la partie incontestable : la **valeur argumentative** de certains mots est une partie de leur sens.",
+          t: "La thèse **radicale** de Ducrot (tout sens est argumentatif) est contestée, notamment par Plantin : elle fait de l'argumentation un trait de tout énoncé. On l'appelle **argumentativisme généralisé** (voir aussi « La structure d'un argument »), et son défaut est méthodologique : si tout énoncé argumente du seul fait qu'il signifie, le mot ne distingue plus rien, et l'on ne peut plus opposer un discours argumentatif à un discours qui ne l'est pas. On retient ici la partie incontestable : la **valeur argumentative** de certains mots est une partie de leur sens.",
         },
       ],
     },
@@ -361,6 +512,22 @@ export const rhetorique: Chapitre = {
       ],
     },
     {
+      id: "pensee",
+      titre: "Penser, c'est aussi argumenter : prolongements",
+      blocs: [
+        {
+          b: "rem",
+          titre: "l'effet rhétorique d'un exposé par positions successives",
+          t: "Présenter sa thèse comme l'aboutissement d'une série de positions rivales, celles des grands auteurs, a deux effets qui relèvent de la rhétorique, indépendamment de la solidité de la comparaison. L'**autorité par filiation** : on se range au terme d'une lignée et l'on s'attribue son autorité. Le **suspense** : la tension entre les positions rivales retient l'attention. Selon Panis, ces effets renforcent, voire suppléent, l'argumentation hypothético-déductive. Ne les confonds pas avec la fonction probative de la comparaison, qui est étudiée dans « Justifier une thèse : de la preuve à la démonstration dialectique ».",
+        },
+        {
+          b: "histoire",
+          titre: "contre la réduction de la raison à la déduction",
+          t: "L'idée que la raison se réduit à la déduction a été critiquée de plusieurs côtés : Hegel dans la préface de la *Phénoménologie de l'esprit* (1807), Karl-Otto Apel dans son éthique de la discussion, Perelman dans *L'Empire rhétorique* (1977). Dans la même veine, on a vu dans la pensée un **dialogue intérieur** : Platon la définit comme un dialogue de l'âme avec elle-même (*Théétète* 189e-190a ; *Sophiste* 263e), ce qui rejoint le registre « monogéré » de « La structure d'un argument », où une seule voix gère le discours et le contre-discours. John Dewey (*Comment nous pensons*, 1910 ; *Logique. La théorie de l'enquête*, 1938) la décrit comme une **enquête** : peser, délibérer, écarter les alternatives, jusqu'à celle qui reçoit un fondement positif. Dans les deux images, penser, c'est confronter, non seulement déduire.",
+        },
+      ],
+    },
+    {
       id: "khitaba",
       titre: "La khaṭāba dans la tradition arabe, et Ibn Rushd",
       blocs: [
@@ -372,6 +539,11 @@ export const rhetorique: Chapitre = {
           b: "histoire",
           titre: "la khaṭāba logique",
           t: "Dans la tradition qui passe par Alexandrie et Bagdad, la *Rhétorique* et la *Poétique* d'Aristote sont **rattachées à l'Organon** : on les compte parmi les arts du raisonnement. Al-Fārābī consacre des écrits à la khaṭāba, Ibn Sīnā en fait une partie de la logique du *Shifāʾ*, Ibn Rushd rédige un commentaire moyen de la *Rhétorique*. Pour les prémisses de cet art (maqbūlāt et maẓnūnāt) et son but, l'iqnāʿ, on renvoie au chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) », sans le répéter. Le **qiyās khaṭābī** est l'enthymème, et le **tamthīl** est rapproché de l'exemple.",
+        },
+        {
+          b: "rem",
+          titre: "l'utilité de l'art, selon le Mirqāt",
+          t: "Le manuel de logique *al-Mirqāt* (Faḍl Imām al-Khayrābādī) souligne l'utilité de cet art, qu'il juge immense : il sert à **ordonner les affaires de ce monde** et à **faire accepter les règles religieuses** qui concernent l'au-delà, en les rendant désirables ou à éviter. Les anciens sages s'en sont servis dans leurs prêches à l'adresse de la foule. Les prémisses doivent donc être de celles que l'auditoire reçoit et qui servent le but du discours, c'est-à-dire qui profitent au prédicateur.",
         },
         {
           b: "histoire",
@@ -443,6 +615,17 @@ export const rhetorique: Chapitre = {
     ]),
     vf("r6", 1, ["khitaba"], "Dans la tradition arabe issue d'Alexandrie et de Bagdad, la Rhétorique d'Aristote est rattachée à l'Organon, donc à la logique.", true, "La khaṭāba y est comptée parmi les arts du raisonnement, aux côtés de la démonstration, de la dialectique et de la poétique."),
     nb("r7", 1, ["cinqparties"], "Combien de parties (tâches) la tradition latine distingue-t-elle dans l'art de l'orateur ?", 5, "Cinq : invention, disposition, élocution, mémoire, action."),
+    qcm("r41", 1, ["cadre", "genres"], "Dans la Rhétorique, quel couple de valeurs se rattache au genre délibératif ?", [
+      o("Le juste et l'injuste.", "C'est le couple du genre judiciaire (accuser ou défendre)."),
+      o("L'utile et le nuisible.", "On conseille ou on déconseille une action devant une assemblée en jugeant de son utilité.", true),
+      o("Le beau et le laid.", "C'est le couple du genre épidictique (louer ou blâmer)."),
+    ]),
+    vf("r42", 1, ["atechnoi"], "Selon Aristote, les témoins, les contrats et les serments sont des preuves que l'orateur construit par son art.", false, "Ce sont des preuves extra-techniques : l'orateur les trouve toutes faites (Rhétorique I, 15) et les utilise ; les preuves techniques (ethos, pathos, logos) sont celles qu'il construit."),
+    qcm("r43", 1, ["ducrot-sens"], "Qu'appelle Ducrot l'argumentation « linguistique » ?", [
+      o("L'enchaînement de deux segments A et C reliés par un connecteur du type donc, alors, par conséquent, sans idée de but.", "C'est le sens volontairement dépouillé de toute visée : A est l'argument, C la conclusion.", true),
+      o("L'activité verbale visant à faire croire quelque chose à quelqu'un.", "C'est l'argumentation rhétorique, l'autre sens du mot."),
+      o("L'étude des langues naturelles par la logique formelle.", "Ce n'est pas la définition de Ducrot."),
+    ]),
     // Niveau 2
     qcm("r8", 2, ["genres"], "Un éloge funèbre relève de quel genre ?", [
       o("Le délibératif.", "Il ne conseille pas d'action."),
@@ -476,6 +659,21 @@ export const rhetorique: Chapitre = {
       o("La prétérition.", "On dit la chose en prétendant ne pas la dire.", true),
     ]),
     vf("r15", 2, ["rushd"], "Selon la lecture d'Ibn Rushd, 16:125 distingue trois méthodes : la démonstration, la rhétorique et la dialectique.", true, "Il lit la sagesse comme le burhān, la belle exhortation comme la khaṭāba et la discussion de la meilleure manière comme le jadal."),
+    qcm("r44", 2, ["pithanon", "lieux"], "Sur quel type d'objet porte surtout la rhétorique, par contraste avec la dialectique ?", [
+      o("Sur des principes premiers, évidents par eux-mêmes.", "Ce sont les principes de la science, que ni l'une ni l'autre ne démontre."),
+      o("Sur un singulier contingent : Callias a-t-il commis une injustice ? faut-il voter cette loi ?", "La rhétorique est la dialectique appliquée à une action particulière, d'où le recours à des règles d'expérience et à des facteurs affectifs.", true),
+      o("Sur des questions générales comme « la justice est-elle un bien ? ».", "C'est l'objet ordinaire d'un problème dialectique."),
+    ]),
+    qcm("r45", 2, ["grize"], "Pour Jean-Blaise Grize, qu'est-ce qu'argumenter ?", [
+      o("Schématiser : construire par la langue un micro-univers que A présente à B pour obtenir un effet sur lui.", "C'est sa définition, large : elle vise l'opinion, l'attitude, voire le comportement.", true),
+      o("Déduire une conclusion de prémisses valides.", "C'est ce que fait la logique formelle, qui ne retient que la forme."),
+      o("Démontrer devant un auditoire universel.", "C'est un trait de la distinction de Perelman, non la définition de Grize."),
+    ]),
+    qcm("r46", 2, ["lieuxrhet", "lieux"], "« Être tempérant est bon, car être intempérant est nuisible. » Quel lieu Aristote y reconnaît-il (Rhétorique II, 23) ?", [
+      o("Les contraires : le contraire appartient au contraire.", "On examine si le contraire de l'attribut appartient au contraire du sujet, ce qui établit la thèse.", true),
+      o("Le plus et le moins.", "Aucune comparaison de degrés n'est faite."),
+      o("Le jugement antérieur.", "Aucune décision passée n'est citée."),
+    ]),
     // Niveau 3
     qcm("r16", 3, ["enthymeme"], "Aristote raisonne : Pisistrate et Théagène ont demandé une garde avant de devenir tyrans ; Denys en demande une ; donc Denys vise la tyrannie. Quel type de raisonnement est-ce ?", [
       o("Un exemple (paradeigma) : d'un cas particulier à un autre.", "C'est l'induction rhétorique, qui va du semblable au semblable sans règle générale énoncée.", true),
@@ -528,6 +726,26 @@ export const rhetorique: Chapitre = {
       o("L'exorde.", "Il ouvre le discours sans exposer les faits."),
     ]),
     vf("r26", 3, ["manipulation"], "Selon Aristote, il est légitime de pousser le juge à la colère ou à la pitié pour fausser son jugement.", false, "Au début de la Rhétorique, il critique les manuels qui ne traitent que des passions : il juge mauvais de fausser le juge."),
+    vf("r47", 3, ["cadre", "genres"], "Dans les trois genres, l'auditoire n'est qu'un spectateur : seul le tribunal comprend un juge.", false, "L'auditoire juge dans les trois genres : le juge au tribunal, l'assemblée qui vote dans le délibératif, le spectateur qui apprécie l'éloge dans l'épidictique."),
+    vf("r48", 3, ["cadre"], "Selon George Kennedy, la classification en trois genres de discours est vraisemblablement due à Aristote lui-même.", true, "Avant lui on distinguait des espèces de discours (accusations, défenses, oraisons funèbres) ; la répartition en trois genres (Rhétorique I, 3) organise le plan du traité."),
+    qcm("r49", 3, ["atechnoi"], "Pourquoi ne faut-il pas assimiler un témoin de la rhétorique grecque à un témoin d'enquête moderne ?", [
+      o("Parce que son témoignage est un élément de discours, qui pèse par le nombre et le statut social des témoins et n'a de force que s'il est intégré au plaidoyer.", "Tout est dans le logos : le témoin répète souvent que ce que dit un plaideur est vrai, face à un discours adverse aux droits égaux.", true),
+      o("Parce que les témoins grecs étaient toujours des esclaves.", "Ce sont les esclaves dont on tirait l'aveu par la torture ; les témoins étaient en général des citoyens."),
+      o("Parce que les Grecs ne connaissaient pas la notion de témoignage.", "Ils la connaissaient, et en faisaient une preuve extra-technique."),
+    ]),
+    qcm("r50", 3, ["lieuxrhet", "lieux"], "« Nous avons su rénover une gare entière, bien plus difficile : nous saurons rénover cette école. » Quel lieu du possible est employé ?", [
+      o("Si le plus difficile est possible, le plus facile l'est aussi.", "On passe d'un cas plus difficile, réussi, à un cas plus facile.", true),
+      o("Si l'un de deux contraires peut être, l'autre le peut aussi.", "Aucun contraire n'est invoqué."),
+      o("Si le semblable est possible, son semblable l'est aussi.", "Les deux projets ne sont pas présentés comme semblables, mais comme inégalement difficiles."),
+    ]),
+    vf("r51", 3, ["ducrot-sens"], "Pour Ducrot, l'orientation de A vers C est extérieure au sens de A : on peut donc évaluer A en soi, puis le relier à C.", false, "C'est la conception justificatoire usuelle, que Ducrot rejette : l'orientation vers C est constitutive du sens de A, d'où l'idée que la justification est une illusion."),
+    qcm("r52", 3, ["lieuxrhet"], "Quelle différence y a-t-il entre « le grand et le petit » (II, 18) et « le plus et le moins » ?", [
+      o("Le premier est une espèce commune à tous les genres de discours, utile pour amplifier ou diminuer ; le second est un lieu commun logique.", "Aristote dit qu'amplifier et diminuer ne sont pas des éléments : il ne faut pas confondre ces deux notions.", true),
+      o("Ils désignent la même chose sous deux noms.", "L'un est une espèce, l'autre un lieu commun."),
+      o("Le premier est un lieu propre du genre judiciaire seulement.", "C'est une espèce commune aux trois genres."),
+    ]),
+    vf("r53", 3, ["pithanon"], "Pour l'orateur, le critère est le pithanon, le croyable, plus éloigné de l'exigence rationnelle que l'endoxon de la dialectique.", true, "La rhétorique est la puissance de discerner, pour chaque cause, le croyable disponible ; la dialectique, celle de discerner l'endoxe où un problème peut se résoudre."),
+    nb("r54", 3, ["cinqparties"], "Combien de moments Aristote distingue-t-il dans la Rhétorique (III, 1) avant que la tradition latine n'en compte cinq ?", 3, "Trois : les preuves (ce qui rend croyable), leur disposition dans l'expression, l'action. La tradition latine intercale le style et la mémoire avant l'action."),
     // Niveau 4
     qcm("r27", 4, ["auditoire", "accord"], "Selon Perelman, quelle est la différence entre convaincre et persuader ?", [
       o("Convaincre vise l'auditoire universel, persuader un auditoire particulier.", "L'argumentation qui prétend valoir pour tout être de raison convainc ; celle qui ne vaut que pour un public précis persuade.", true),
@@ -574,6 +792,34 @@ export const rhetorique: Chapitre = {
       o("Au jadal.", "Le jadal correspond à la discussion de la meilleure manière."),
       o("À la khaṭāba.", "La rhétorique persuade le plus grand nombre par l'exhortation.", true),
     ]),
+    qcm("r55", 4, ["convaincre", "auditoire"], "Comment le partage de Habermas et Panis entre convaincre et persuader se compare-t-il à celui de Perelman ?", [
+      o("Chez Perelman le critère est l'auditoire (universel ou particulier) ; chez Habermas et Panis, c'est la rationalité des arguments.", "Pour Habermas et Panis, convaincre obtient l'accord par de bons arguments, persuader l'adhésion sans argument ou avec des arguments non rationnels.", true),
+      o("Les deux partages sont identiques.", "Les critères diffèrent : l'auditoire d'un côté, la qualité des arguments de l'autre."),
+      o("Chez Habermas et Panis, convaincre consiste à émouvoir.", "C'est l'inverse : convaincre passe par des raisons."),
+    ]),
+    qcm("r56", 4, ["convaincre"], "Pourquoi Panis juge-t-il « fonction convaincante » plus exact que « fonction persuasive » (Blanché) ?", [
+      o("Parce qu'on convainc par des raisons, alors qu'on persuade par tout moyen.", "Ce qui relève de l'adhésion rationnelle du destinataire est convaincant ; persuader couvre aussi les moyens non rationnels.", true),
+      o("Parce que persuader est impossible en dialectique.", "Panis ne dit rien de tel : il discute le choix d'un mot."),
+      o("Parce que la fonction logique n'existe pas.", "Blanché distingue bien une fonction logique, la déduction."),
+    ]),
+    qcm("r57", 4, ["raison", "auditoire"], "Quel est le fil de l'argument de Wolff sur l'élève supposé ne rien croire ?", [
+      o("L'élève n'accorde que l'indéniable ; le maître ne peut sauter aucun maillon ; donc la démonstration est formalisée, parce qu'elle s'adresse à un auditoire sans croyances.", "C'est l'auditoire universel de Perelman poussé à bout : aucun maillon implicite n'est admis.", true),
+      o("L'élève croit tout ; le maître peut donc abréger ; donc la démonstration est un discours rhétorique.", "L'élève de l'argument ne croit rien : c'est l'inverse."),
+      o("L'élève refuse toute démonstration ; donc la science n'est pas argumentative.", "Il donne son accord à l'indéniable : la démonstration reste possible."),
+    ]),
+    qcm("r58", 4, ["ducrot-sens"], "Quel est le défaut méthodologique de l'argumentativisme généralisé ?", [
+      o("Si tout énoncé argumente dès qu'il signifie, le mot ne distingue plus rien : on ne peut plus opposer discours argumentatif et discours qui ne l'est pas.", "C'est l'objection de Plantin à la thèse radicale de Ducrot.", true),
+      o("Il refuse toute orientation aux énoncés.", "Au contraire : il en voit une partout."),
+      o("Il exclut les connecteurs de l'analyse.", "Les connecteurs sont au cœur de la théorie, dont l'analyse est très reprise."),
+    ]),
+    vf("r59", 4, ["grize"], "Pour Grize, l'argumentation est une activité étroite, réservée aux débats contradictoires.", false, "Sa conception est large : schématiser, c'est construire un micro-univers pour agir sur l'opinion, l'attitude ou le comportement ; elle identifie presque l'activité argumentative à l'activité discursive."),
+    qcm("r60", 4, ["raison"], "Parmi ces effets d'un exposé qui présente sa thèse comme l'aboutissement d'une lignée de grands auteurs rivaux, lesquels sont rhétoriques, indépendamment de la solidité de la comparaison ?", [
+      o("L'autorité par filiation : on se range au terme d'une lignée.", "On s'attribue l'autorité des prédécesseurs.", true),
+      o("Le suspense : la tension entre positions rivales retient l'attention.", "L'effet tient au mode d'exposition, non à la preuve.", true),
+      o("La preuve que la thèse résout plus de problèmes que ses rivales.", "C'est la fonction probative de la comparaison, distincte de l'effet rhétorique."),
+      o("La garantie que la thèse est vraie.", "Aucun exposé ne donne cette garantie."),
+    ], true),
+    vf("r61", 4, ["khitaba"], "Selon le Mirqāt, la rhétorique sert à ordonner les affaires de ce monde et à faire accepter les règles religieuses relatives à l'au-delà.", true, "Le manuel y voit un art très utile, que les anciens sages ont employé dans leurs prêches à l'adresse de la foule."),
     // Niveau 5
     qcm("r36", 5, ["connecteurs", "echelles"], "« Le projet est cher, mais il est utile ; d'ailleurs même ses adversaires le reconnaissent. » Quelles analyses sont justes ?", [
       o("« Mais » donne l'avantage à « il est utile » : l'énoncé oriente vers l'adoption.", "Le segment qui suit « mais » l'emporte.", true),
@@ -602,6 +848,22 @@ export const rhetorique: Chapitre = {
       o("Il doit absolument inclure une narration détaillée du passé.", "Dans le délibératif, on traite du futur : la narration peut manquer ou être brève."),
       o("Il peut réduire la narration, car il traite du futur ; en revanche, il soigne l'invention (les conséquences, l'utile) et la disposition.", "Le délibératif se mesure à l'utile et regarde le futur ; la narration y est moins nécessaire.", true),
       o("Il n'a pas besoin d'ordre ni d'exorde.", "Les cinq tâches et les parties du discours s'appliquent à tous les genres."),
+    ]),
+    qcm("r62", 5, ["lieuxrhet", "lieux", "pithanon"], "Parmi ces affirmations sur les lieux de la Rhétorique et ceux des Topiques, lesquelles sont justes ?", [
+      o("Le lieu rhétorique n'est pas d'une autre nature que le lieu dialectique : c'est la même relation logique, resserrée sur l'utile ou le juste dans des actions singulières.", "Le lieu des contraires est le même dans les Topiques (II, 8) et dans la Rhétorique (II, 23).", true),
+      o("Aristote distingue deux manières de choisir ses arguments : par les espèces (lieux propres) et par les éléments (lieux communs).", "C'est la distinction de II, 22.", true),
+      o("La liste des lieux de II, 23-24 joue le rôle des lieux communs des Topiques.", "On ne peut pas énumérer les lieux propres de tout problème : cette liste prend le relais.", true),
+      o("Les lieux propres délibératifs s'identifient aux lieux dialectiques du préférable.", "Le lieu dialectique est universel ; le lieu rhétorique porte sur l'action singulière."),
+    ], true),
+    qcm("r63", 5, ["raison"], "Qu'ont en commun la pensée comme « dialogue de l'âme avec elle-même » (Platon) et la pensée comme « enquête » (Dewey) ?", [
+      o("Dans les deux cas, penser, c'est confronter des réponses ou des alternatives, et non seulement déduire.", "Le dialogue intérieur et l'enquête qui écarte les alternatives sont des figures de la comparaison, que la déduction seule ne résume pas.", true),
+      o("Dans les deux cas, penser, c'est déduire de prémisses valides.", "Ces deux conceptions ont été avancées contre la réduction de la raison à la déduction."),
+      o("Dans les deux cas, penser est un acte purement rhétorique devant un public.", "Le dialogue est intérieur et l'enquête n'a pas de public."),
+    ]),
+    qcm("r64", 5, ["cadre", "genres", "lieuxrhet"], "Quelle affirmation sur le cadre de la rhétorique grecque est juste ?", [
+      o("Le procès classique est un agôn dont l'issue est une nikè ; l'autorité suit la joute et en homologue le résultat.", "Le tribunal, l'Assemblée et les cérémonies publiques sont les lieux où l'on s'adresse au peuple, et l'affrontement de deux orateurs y est la méta-règle.", true),
+      o("La rhétorique ne s'exerce qu'au tribunal.", "Elle s'exerce aussi à l'Assemblée (délibératif) et dans les réunions commémoratives (épidictique)."),
+      o("Platon, dans le Phèdre, enferme la rhétorique dans le cadre de la cité.", "Il tente au contraire de la dissocier de ce cadre : une science de la persuasion devrait valoir pour une âme seule comme pour un peuple."),
     ]),
   ] as Exercice[]),
 };

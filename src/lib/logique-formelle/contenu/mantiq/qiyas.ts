@@ -21,6 +21,15 @@ export const qiyas: Chapitre = {
     { id: "munfasila", nom: "L'istithnāʾī de la disjonctive (munfaṣila)" },
     { id: "forme-matiere", nom: "Forme et matière : validité n'est pas vérité" },
     { id: "moderne", nom: "Lecture en logique des prédicats" },
+    { id: "exemples-modes", nom: "Un exemple pour chaque mode, et les exemples du Coran et du hadith" },
+    { id: "elimination", nom: "Éliminer les seize couples : décompte des modes stériles par figure" },
+    { id: "modalite-axes", nom: "Les trois axes des conditions : qualité, quantité, modalité (jiha)" },
+    { id: "moyen-distribue", nom: "La règle du moyen terme pris universellement" },
+    { id: "reduction-iv", nom: "Autres voies de réduction de la quatrième figure" },
+    { id: "iqtirani-autres-figures", nom: "Les figures II et III du syllogisme conditionnel" },
+    { id: "ellipse-cinq", nom: "Les cinq cas d'ellipse (ḥadhf) du syllogisme" },
+    { id: "regression", nom: "Prémisses premières : éviter le cercle et la régression à l'infini" },
+    { id: "distinction", nom: "Prouver que deux notions sont distinctes : un cas de l'une sans l'autre" },
   ],
   sections: [
     {
@@ -61,8 +70,13 @@ export const qiyas: Chapitre = {
           items: [
             "Une **proposition seule** que l'on retourne (conversion, contraposition) : c'est une inférence immédiate, non un syllogisme.",
             "L'**induction** et l'**analogie** : leur conclusion ne suit pas nécessairement des prémisses (chapitre « Induction, analogie, absurde »).",
-            "Un raisonnement qui exige une prémisse **non énoncée** pour conclure. Exemple : « A égale B ; B égale C ; donc A égale C » suppose le principe « ce qui est égal à un égal est égal » ; sans lui, rien ne se conclut par la seule forme des deux prémisses.",
+            "Un raisonnement qui exige une prémisse **non énoncée** pour conclure. Exemple : « A égale B ; B égale C ; donc A égale C » suppose le principe « ce qui est égal à un égal est égal » ; sans lui, rien ne se conclut par la seule forme des deux prémisses. Les raisonnements sur des **relations** (égal à, plus grand que, à gauche de) échappent ainsi à la syllogistique d'Aristote, qui ne connaît que des prédicats à une place.",
           ],
+        },
+        {
+          b: "ex",
+          titre: "un syllogisme composé (commentaire du Sullam)",
+          t: "« Le fossoyeur dérobe en secret le bien d'autrui ; quiconque dérobe le bien d'autrui est un voleur ; tout voleur doit avoir la main coupée ; donc le fossoyeur doit avoir la main coupée. » Deux syllogismes s'enchaînent : le premier conclut « le fossoyeur est un voleur », conclusion intermédiaire que le second reprend comme prémisse. Seul compte ici l'enchaînement, non la valeur juridique des prémisses, que les juristes discutent. Les syllogismes composés sont étudiés au chapitre « Induction, analogie, absurde ».",
         },
         {
           b: "h",
@@ -82,7 +96,7 @@ export const qiyas: Chapitre = {
           titre: "mineur ne veut pas dire « moins étendu »",
           t: [
             "Certains commentaires disent que le petit terme est « celui qui a le moins d'extension ». C'est inexact en général : l'extension relative des termes varie avec les modes. Dans « Quelque animal est raisonnable » (conclusion de la troisième figure), le sujet « animal » est **plus étendu** que le prédicat « raisonnable ».",
-            "Retiens la définition par la **place dans la conclusion** : le mineur est le sujet, le majeur le prédicat. De même, « la mineure est contenue dans la majeure » n'est vrai qu'à la première figure.",
+            "Retiens la définition par la **place dans la conclusion** : le mineur est le sujet, le majeur le prédicat. De même, « la mineure est contenue dans la majeure » n'est vrai qu'à la première figure. Une traduction de la source dit que le majeur a « moins de membres » : c'est une erreur de copie ; le texte arabe dit que le mineur a **le moins** d'individus **en général** (aqall afrād ghāliban) et le majeur **le plus** (akthar afrād ghāliban), ce qui n'est exact qu'à Barbara. Le même texte dit « majeure affirmative » pour la première figure : c'est la **mineure** qui doit être affirmative (ṣughrā mūjiba).",
           ],
         },
         {
@@ -122,6 +136,11 @@ export const qiyas: Chapitre = {
             "La **figure** (shakl) est la disposition des deux prémisses selon la **place du moyen terme**, sans regarder les quantificateurs.",
             "Le **mode** (ḍarb ; pluriel ḍurūb) est la disposition qui tient compte, en plus, de la quantité et de la qualité (A, E, I, O) de chaque prémisse.",
           ],
+        },
+        {
+          b: "def",
+          titre: "qarīna (قرينة), « accouplement »",
+          t: "Le Mirqāt nomme **qarīna** (ou iqtirān) le couple formé par la mineure et la majeure, que le moyen terme relie. Le même couple, considéré selon la quantité et la qualité de chacune des deux prémisses, s'appelle **ḍarb** (mode). Les traductions rendent parfois qarīna par « connexion » ou, à tort, par ḍarb.",
         },
         {
           b: "cartes",
@@ -180,6 +199,17 @@ export const qiyas: Chapitre = {
           b: "rem",
           t: "Dans les titres ci-dessus, on écrit « mineure + majeure → conclusion » à l'arabe. L'ordre est l'inverse de celui des logiciens latins, qui écrivent majeure, mineure, conclusion : « A + E → E » est donc le mode Cesare, dont la majeure est une E et la mineure une A. Garde le nom latin sous la main pour t'y retrouver quand tu lis des traités occidentaux.",
         },
+        {
+          b: "rem",
+          titre: "la série du Mirqāt : seule la place du moyen change",
+          t: [
+            "Le Mirqāt illustre les figures par des exemples où l'on déplace le moyen, pour montrer que les figures se lisent sur sa place, non sur la matière.",
+            "Ire figure (moyen « changeant ») : « Le monde est changeant ; tout changeant est originé ; donc le monde est originé. »",
+            "IIe figure (moyen « animal ») : « Tout homme est animal ; aucune pierre n'est animal ; donc aucun homme n'est pierre. »",
+            "IIIe figure (moyen « homme ») : « Tout homme est animal ; quelque homme est écrivain ; donc quelque animal est écrivain. »",
+            "IVe figure (moyen « homme », sujet de la mineure et prédicat de la majeure) : « Tout homme est animal ; quelque écrivain est homme ; donc quelque animal est écrivain. »",
+          ],
+        },
       ],
     },
     {
@@ -216,6 +246,22 @@ export const qiyas: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "pourquoi la deuxième figure exige des qualités différentes",
+          t: [
+            "Deux affirmatives, le moyen étant prédicat des deux. Matière 1 : « Tout homme est animal ; tout cheval est animal » : la conclusion vraie est « Aucun homme n'est cheval ». Matière 2 : « Tout homme est animal ; tout être apte à rire est animal » : la conclusion vraie est « Tout homme est apte à rire ».",
+            "Même forme, une conclusion négative dans un cas, affirmative dans l'autre : deux affirmatives sont stériles à la deuxième figure.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "pourquoi la majeure doit être universelle à la deuxième figure",
+          t: [
+            "Prends mineure E, majeure I. Matière 1 : « Aucun homme n'est cheval ; quelque animal est cheval » : la conclusion vraie est « Tout homme est animal ». Matière 2 : « Aucun homme n'est cheval ; quelque être qui hennit est cheval » : la conclusion vraie est « Aucun homme n'est un être qui hennit ».",
+            "Même forme (E + I), conclusions de qualités opposées : la majeure particulière rend la deuxième figure stérile.",
+          ],
+        },
+        {
           b: "h",
           t: "Les conditions et les modes productifs, figure par figure",
         },
@@ -240,6 +286,14 @@ export const qiyas: Chapitre = {
           b: "piege",
           titre: "huit modes à la quatrième figure ?",
           t: "Certains exposés tardifs comptent **huit** modes à la quatrième figure. Les trois modes supplémentaires sont **invalides** : un contre-modèle à quelques éléments suffit à les réfuter. Ne retiens que les cinq modes ci-dessus.",
+        },
+        {
+          b: "h",
+          t: "Une règle qui résume les figures : le moyen terme pris universellement",
+        },
+        {
+          b: "rem",
+          t: "Les conditions détaillées figure par figure se ramènent à une directive générale, que les manuels attribuent à al-Taftāzānī : **le moyen terme doit être pris universellement au moins une fois**, c'est-à-dire être sujet d'une universelle ou prédicat d'une négative. Sinon les deux prémisses parlent de portions du moyen qui peuvent ne pas se recouvrir, et rien ne relie le mineur au majeur. On le vérifie sur les quatre figures : à la première, le moyen est sujet d'une majeure universelle ; à la deuxième, il est prédicat d'une négative ; à la troisième, sujet d'une universelle ; à la quatrième, sujet d'une mineure universelle ou prédicat d'une majeure négative. Cette règle explique pourquoi deux affirmatives sont stériles à la deuxième figure : le moyen y est prédicat de deux affirmatives, donc jamais pris universellement. Une seconde directive du même passage, sur le sujet de la majeure, est transmise de façon trop elliptique pour être reprise ici (le mode Bocardo la contredit).",
         },
         {
           b: "h",
@@ -281,6 +335,141 @@ export const qiyas: Chapitre = {
             "Mineure affirmative + une universelle : troisième figure (6 modes, conclusion particulière).",
             "Quatrième figure : 5 modes (pas huit).",
             "La conclusion suit la plus faible des prémisses, sauf Darapti, Felapton, Bramantip et Fesapo qui supposent un terme non vide.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "elimination",
+      titre: "Éliminer les seize couples : méthode et décompte",
+      blocs: [
+        {
+          b: "p",
+          t: "Pour trouver les modes productifs d'une figure, les manuels croisent les quatre mineures (A, I, E, O) et les quatre majeures, soit **seize couples**, puis éliminent ceux qui violent une condition. Le Mirqāt compte trois axes de conditions : la **qualité** (kayf : affirmative ou négative), la **quantité** (kamm : universelle ou particulière) et la **modalité** (jiha : potentielle ou actuelle). Pour les prémisses simples de ce chapitre, la modalité est acquise ; elle ne compte que pour les prémisses modales.",
+        },
+        {
+          b: "h",
+          t: "Première figure : douze couples éliminés, quatre gardés",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Mineure A (ligne)", t: "A + A et A + E sont productifs (Barbara, Celarent) ; A + I et A + O sont éliminés : majeure particulière." },
+            { titre: "Mineure I (ligne)", t: "I + A et I + E sont productifs (Darii, Ferio) ; I + I et I + O sont éliminés : majeure particulière." },
+            { titre: "Mineure E (ligne)", t: "E + A, E + E, E + I, E + O : les quatre sont éliminés (1 à 4), car la mineure est négative." },
+            { titre: "Mineure O (ligne)", t: "O + A, O + E, O + I, O + O : les quatre sont éliminés (5 à 8), car la mineure est négative." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Le décompte du Mirqāt est donc : d'abord les quatre couples à mineure négative universelle (1 à 4), puis les quatre à mineure négative particulière (5 à 8), soit huit éliminés par la condition « mineure affirmative » ; parmi les huit restants (mineure A ou I), on retire les quatre couples dont la majeure est I ou O (9 à 12) par la condition « majeure universelle ». **4 + 4 + 4 = 12 éliminés, 4 gardés** : A + A, A + E, I + A, I + E.",
+        },
+        {
+          b: "h",
+          t: "Deuxième à quatrième figure",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "2ᵉ figure : 4 gardés, 12 éliminés", t: "Gardés : A + E, E + A, I + E, O + A. Éliminés : les 4 couples de deux affirmatives (A + A, A + I, I + A, I + I) et les 4 de deux négatives (E + E, E + O, O + E, O + O), car les qualités doivent différer ; puis les 4 couples de qualités différentes à majeure particulière (A + O, E + I, I + O, O + I)." },
+            { titre: "3ᵉ figure : 6 gardés, 10 éliminés", t: "Gardés : A + A, I + A, A + I, A + E, I + E, A + O. Éliminés : les 8 couples dont la mineure est négative (E ou O avec les quatre majeures) ; puis les 2 couples à mineure I et majeure particulière (I + I, I + O), faute de prémisse universelle." },
+            { titre: "4ᵉ figure : 5 gardés, 11 éliminés", t: "Gardés : A + A, A + I, E + A, A + E, I + E. Éliminés : les 4 couples de deux négatives ; les 2 couples d'affirmatives à mineure particulière (I + A, I + I) ; les 5 couples de qualités différentes qui ne satisfont pas la condition (A + O, I + O, E + I, O + A, O + I)." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Éliminés par figure : 12, 12, 10, 11 ; gardés : 4, 4, 6, 5, soit 19 modes productifs.",
+            "La méthode ne dit pas pourquoi un couple est stérile ; elle le classe. La preuve de la stérilité reste le désaccord de deux matières.",
+          ],
+        },
+        {
+          b: "h",
+          t: "La modalité, troisième axe",
+        },
+        {
+          b: "p",
+          t: "Quand les prémisses sont modales (chapitre « Les propositions modales »), la qualité et la quantité ne suffisent plus. À la **première figure**, la mineure doit être **actuelle** (fiʿliyya) : de « tout J est B, possiblement » et « tout B est A », on ne peut pas conclure que J est A en fait, puisque J n'est peut-être pas B. À la **troisième figure**, la mineure doit être actuelle aussi : une mineure seulement possible ne garantit pas que le moyen ait un individu commun avec le mineur. À la **deuxième figure**, les manuels ajoutent des conditions de modalité pour les prémisses non absolues (perpétuité de la mineure ou conversion de la négative de la majeure) ; leur formulation est elliptique dans notre traduction du Tahdhīb et nous ne la détaillons pas. On comprend cependant leur raison : Cesare et Festino se réduisent par la conversion de la majeure négative, qui n'est licite que pour certaines modales (voir « Les propositions modales », section « Les conversions des modales »).",
+        },
+      ],
+    },
+    {
+      id: "exemples-modes",
+      titre: "Un exemple pour chaque mode",
+      blocs: [
+        {
+          b: "p",
+          t: "Voici un exemple pour chacun des dix-neuf modes, à l'arabe : mineure ; majeure ; conclusion. Les prémisses et la conclusion sont vraies ; la validité vient de la forme. Les termes restent voisins d'un mode à l'autre (homme, animal, vivant, pierre) pour que la différence de forme ressorte.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Barbara (A + A → A)", t: "Tout homme est animal ; tout animal est corps ; donc tout homme est corps." },
+            { titre: "Celarent (A + E → E)", t: "Tout homme est animal ; nul animal n'est pierre ; donc nul homme n'est pierre." },
+            { titre: "Darii (I + A → I)", t: "Quelque animal est cheval ; tout cheval hennit ; donc quelque animal hennit." },
+            { titre: "Ferio (I + E → O)", t: "Quelque animal est raisonnable ; nul raisonnable ne brait ; donc quelque animal ne brait pas." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Cesare (A + E → E)", t: "Tout homme est vivant ; nulle pierre n'est vivante ; donc nul homme n'est pierre." },
+            { titre: "Camestres (E + A → E)", t: "Nulle pierre n'est vivante ; tout homme est vivant ; donc nulle pierre n'est homme." },
+            { titre: "Festino (I + E → O)", t: "Quelques gens savent écrire ; nul illettré ne sait écrire ; donc quelque homme n'est pas illettré." },
+            { titre: "Baroco (O + A → O)", t: "Quelques pierres ne sont pas vivantes ; tout homme est vivant ; donc quelque pierre n'est pas homme." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Darapti (A + A → I)", t: "Tout homme est vivant ; tout homme est raisonnable ; donc quelque vivant est raisonnable." },
+            { titre: "Datisi (I + A → I)", t: "Quelque homme est vivant ; tout homme est raisonnable ; donc quelque vivant est raisonnable." },
+            { titre: "Disamis (A + I → I)", t: "Tout homme est vivant ; quelque homme est raisonnable ; donc quelque vivant est raisonnable." },
+            { titre: "Felapton (A + E → O)", t: "Tout homme est vivant ; nul homme n'est pierre ; donc quelque vivant n'est pas pierre." },
+            { titre: "Ferison (I + E → O)", t: "Quelques roses sont rouges ; nulle rose n'est du sang ; donc quelque rouge n'est pas du sang." },
+            { titre: "Bocardo (A + O → O)", t: "Tout homme est vivant ; quelque homme n'est pas pierre ; donc quelque vivant n'est pas pierre." },
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Bramantip (A + A → I)", t: "Tout homme est vivant ; tout raisonnable est homme ; donc quelque vivant est raisonnable." },
+            { titre: "Dimaris (A + I → I)", t: "Tout homme est vivant ; quelque raisonnable est homme ; donc quelque vivant est raisonnable." },
+            { titre: "Camenes (E + A → E)", t: "Nul homme n'est pierre ; tout raisonnable est homme ; donc nulle pierre n'est raisonnable." },
+            { titre: "Fesapo (A + E → O)", t: "Tout homme est vivant ; nulle pierre n'est homme ; donc quelque vivant n'est pas pierre." },
+            { titre: "Fresison (I + E → O)", t: "Quelque homme est vivant ; nulle pierre n'est homme ; donc quelque vivant n'est pas pierre. C'est le mode où la mineure est particulière et la majeure négative universelle : malgré les deux « états inférieurs », il conclut une négative particulière, la plus basse des conclusions." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Dans le Coran et le hadith",
+        },
+        {
+          b: "p",
+          t: "Les manuels (l'Īsāghūjī en tête) citent des textes révélés comme exemples ; la majeure ou la mineure y est parfois sous-entendue. Ce sont des **exemples de forme** : le raisonnement est valide si les prémisses sont vraies, et la vérité des prémisses se juge ailleurs.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Barbara : le berger", t: "كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ (Bukhārī et Muslim) : « Chacun de vous est un berger, et chacun de vous est responsable de son troupeau. » Mineure : chacun de vous est un berger ; majeure : tout berger est responsable de son troupeau ; donc chacun de vous est responsable de son troupeau. La mineure, singulière, est traitée comme une universelle." },
+            { titre: "Barbara : Adam", t: "Hadith cité par Abū Dāwūd et al-Tirmidhī : « Chacun de vous vient d'Adam, et Adam vient de la poussière. » Chacun de vous vient d'Adam ; Adam vient de la poussière ; donc chacun de vous vient de la poussière. La majeure, singulière, est traitée comme universelle." },
+            { titre: "Celarent : 55:26", t: "كُلُّ مَنْ عَلَيْهَا فَانٍ (55:26) : « Tout ce qui est sur elle disparaît. » Tout ce qui est sur la terre disparaît ; rien de ce qui disparaît n'est sans commencement ; donc rien de ce qui est sur la terre n'est sans commencement." },
+            { titre: "Celarent : 31:33", t: "لَّا يَجْزِى وَالِدٌ عَن وَلَدِهِۦ (31:33) : « Nul père ne peut rien payer pour son enfant. » Tout aïeul est un père, au sens large d'ascendant ; nul père ne peut rien payer pour son enfant ; donc nul aïeul ne peut rien payer pour son descendant. Le moyen « père » est prédicat de la mineure et sujet de la majeure : c'est la première figure, un Celarent, et non un Camenes." },
+            { titre: "Darii : 2:8", t: "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْءَاخِرِ وَمَا هُم بِمُؤْمِنِينَ (2:8) : « Et parmi les gens, il en est qui disent : nous croyons en Allah et au Jour dernier, alors qu'ils ne sont pas croyants. » Quelque homme dit « je crois » sans croire ; tout homme qui dit « je crois » sans croire est hypocrite ; donc quelque homme est hypocrite." },
+            { titre: "Darii : 5:49", t: "وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ لَفَٰسِقُونَ (5:49) : « Beaucoup de gens sont pervers. » Beaucoup de gens sont pervers ; tout pervers est égaré ; donc beaucoup de gens sont égarés (lu comme : quelque homme est égaré)." },
+            { titre: "Ferio : 2:204", t: "وَمِنَ ٱلنَّاسِ مَن يُعْجِبُكَ قَوْلُهُۥ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا (2:204) : « Et parmi les gens, il en est dont la parole sur la vie d'ici-bas te plaît. » Quelque homme est de ceux-là ; nul croyant pieux n'est de ceux-là ; donc quelque homme n'est pas un croyant pieux." },
+            { titre: "Festino : 42:7", t: "فَرِيقٌ فِى ٱلْجَنَّةِ وَفَرِيقٌ فِى ٱلسَّعِيرِ (42:7) : « Un groupe sera au Paradis, un groupe dans la Fournaise. » Quelque homme sera au Paradis ; nul incroyant n'y sera ; donc quelque homme n'est pas incroyant. Le moyen « au Paradis » est prédicat des deux prémisses : deuxième figure, et la majeure est une négative universelle, comme l'exige la condition de production." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Les syllogismes composés dans le Coran et le hadith",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Deux conjonctives (5:64)", t: "كُلَّمَآ أَوْقَدُوا۟ نَارًا لِّلْحَرْبِ أَطْفَأَهَا ٱللَّهُ (5:64) : « Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint. » Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint ; chaque fois qu'Allah l'éteint, son mal cesse ; donc chaque fois qu'ils allument un feu pour la guerre, son mal cesse. Le conséquent de la mineure est l'antécédent de la majeure : première figure." },
+            { titre: "Catégorique et disjonctive (hadith)", t: "كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا (Muslim, Kitāb al-Ṭahāra) : « Tous les hommes partent au matin et se vendent eux-mêmes : les uns s'affranchissent, les autres se perdent. » Mineure : tout homme part au matin et se vend ; majeure : tout homme qui se vend s'affranchit ou se perd ; donc tout homme part et se vend en s'affranchissant ou en se perdant." },
           ],
         },
       ],
@@ -328,6 +517,28 @@ export const qiyas: Chapitre = {
             "Supposons la conclusion fausse. Sa contradictoire est « Tout animal est mammifère ». Avec « Tout mammifère est vertébré », la première figure (Barbara) donne « Tout animal est vertébré ». Or cette phrase contredit la mineure « Quelque animal n'est pas vertébré ». Absurde : la conclusion est vraie.",
           ],
         },
+        {
+          b: "ex",
+          titre: "le khulf hors des figures : l'éternité de Dieu",
+          t: "Le commentaire du Sullam donne ce modèle théologique : « S'il n'était pas éternel, il serait contingent ; s'il était contingent, il aurait un créateur, et ainsi de suite jusqu'à l'impossible. Or ce qui conduit à l'impossible est faux ; donc il est faux que Dieu ne soit pas éternel. » Le schéma est celui du khulf : on suppose la contradictoire de la thèse, on en tire une conséquence impossible, et l'on conclut à la thèse.",
+        },
+        {
+          b: "h",
+          t: "Autres voies pour la quatrième figure",
+        },
+        {
+          b: "p",
+          t: "Au lieu de remonter directement à la première figure, on peut ramener un mode de la quatrième à la **troisième** en convertissant la majeure (le moyen devient sujet des deux prémisses), ou à la **deuxième** en convertissant la mineure (le moyen devient prédicat des deux). Avec le khulf, l'interversion des prémisses puis la conversion de la conclusion, et la conversion des deux prémisses, cela fait **quatre procédés**.",
+        },
+        {
+          b: "ex",
+          titre: "Dimaris ramené à Disamis, Fesapo et Camenes à la deuxième figure",
+          t: [
+            "Dimaris : « Tout B est J ; quelque A est B ; donc quelque J est A. » On convertit la majeure en « Quelque B est A ». Avec « Tout B est J », le moyen B est sujet des deux : c'est Disamis, qui donne « Quelque J est A ».",
+            "Fesapo : « Tout B est J ; aucun A n'est B ; donc quelque J n'est pas A. » On convertit la mineure en « Quelque J est B ». Avec « Aucun A n'est B », le moyen B est prédicat des deux : c'est Festino, qui donne « Quelque J n'est pas A ».",
+            "Camenes : « Aucun B n'est J ; tout A est B ; donc aucun J n'est A. » On convertit la mineure E en « Aucun J n'est B ». Avec « Tout A est B », c'est Camestres, qui donne « Aucun J n'est A ».",
+          ],
+        },
       ],
     },
     {
@@ -359,6 +570,21 @@ export const qiyas: Chapitre = {
           b: "rem",
           t: "L'écriture $φ → ψ$ ne rend que l'ossature de la conjonctive. La conditionnelle du manṭiq ajoute souvent un **lien** (luzūma) entre l'antécédent et le conséquent, ce que l'implication matérielle ne dit pas.",
         },
+        {
+          b: "h",
+          t: "Les autres figures, avec les quantificateurs de la conditionnelle",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Deuxième figure : le moyen est conséquent des deux prémisses", t: "« Chaque fois que Zayd est homme, il est animal ; jamais, s'il est pierre, il n'est animal ; donc jamais, s'il est homme, il n'est pierre. » C'est l'équivalent de Cesare : mineure universelle affirmative, majeure universelle négative (laysa al-battata), conclusion négative." },
+            { titre: "Troisième figure : le moyen est antécédent des deux prémisses", t: "« Chaque fois que Zayd est homme, il est animal ; chaque fois qu'il est homme, il est raisonnable ; donc il arrive que, s'il est animal, il soit raisonnable. » C'est l'équivalent de Darapti : kullamā + kullamā donne qad yakūn, une particulière." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Comme pour Darapti, la conclusion particulière suppose qu'il existe au moins un cas où l'antécédent commun se réalise : la tradition le tient pour acquis. Les quantificateurs (kullamā, laysa al-battata, qad yakūn) jouent ici le rôle de « tout », « aucun », « quelque ».",
+        },
       ],
     },
     {
@@ -372,6 +598,11 @@ export const qiyas: Chapitre = {
         {
           b: "p",
           t: "Pour que l'argument conclue, la conditionnelle doit être **universelle** (« toutes les fois que… ») ou porter sur un **cas déterminé**. Une conditionnelle seulement particulière (« il arrive que, si A, B ») ne permet pas de conclure, car le cas dont on parle peut ne pas être celui-là. Nous nous limitons à la conjonctive **implicative** (luzūmiyya), dont le conséquent découle de l'antécédent par un lien.",
+        },
+        {
+          b: "rem",
+          titre: "lākin, istithnāʾ et istidrāk",
+          t: "Grammaticalement, **lākin** (« mais ») est une particule de **rectification** (istidrāk) : elle corrige ou complète ce qui précède. Les logiciens l'appellent pourtant **istithnāʾ** (exception), par ressemblance : toutes deux ajoutent quelque chose à ce qui les précède. Le commentaire du Sullam note aussi une hiérarchie des mots : le syllogisme **conditionnel** (sharṭī) est plus général que l'exceptif ; il comprend le syllogisme de liaison à prémisses conditionnelles et l'exceptif. Un syllogisme peut donc être à la fois de liaison et conditionnel, mais l'attributif est toujours de liaison et l'exceptif toujours conditionnel.",
         },
         {
           b: "h",
@@ -412,7 +643,7 @@ export const qiyas: Chapitre = {
           b: "ex",
           titre: "un modus tollens du Coran",
           t: [
-            "Le verset de la Sourate des Prophètes énonce : « لَوْ كَانَ فِيهِمَا آلِهَةٌ إِلَّا اللَّهُ لَفَسَدَتَا » — « S'il y avait dans les deux (le ciel et la terre) des divinités autres qu'Allah, les deux seraient certainement corrompus. » (21:22)",
+            "Le verset de la Sourate des Prophètes énonce : « لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا » — « S'il y avait dans les deux (le ciel et la terre) des divinités autres qu'Allah, les deux seraient certainement corrompus. » (21:22)",
             "Les manuels de logique et de théologie en font un exemple de syllogisme exceptif : la majeure est la conditionnelle du verset ; si l'on pose en mineure que les cieux et la terre ne sont pas dans le désordre, la conclusion est qu'il n'y a pas de telles divinités. La forme est celle du modus tollens.",
           ],
         },
@@ -476,6 +707,41 @@ export const qiyas: Chapitre = {
       ],
     },
     {
+      id: "ellipse",
+      titre: "Le syllogisme abrégé : les cinq cas d'ellipse",
+      blocs: [
+        {
+          b: "p",
+          t: "On énonce rarement un syllogisme en entier. Le Sullam (vers 98) compte **cinq cas** d'ellipse (ḥadhf) : on retranche l'une des trois propositions (mineure, majeure ou conclusion), ou bien deux d'entre elles, mais toujours avec la conclusion. Le commentaire donne un exemple unique pour les cinq.",
+        },
+        {
+          b: "argument",
+          premisses: ["Dzayd", "∀x(Dx → Fx)"],
+          conclusion: "Fzayd",
+          l: "po",
+          legende: "Le syllogisme complet : « Zayd est un débauché » ($Dzayd$), « tout débauché doit être flagellé » ($∀x(Dx → Fx)$), donc « Zayd doit être flagellé » ($Fzayd$).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Mineure retranchée", t: "« Tout débauché doit être flagellé ; donc Zayd doit être flagellé. »" },
+            { titre: "2. Majeure retranchée", t: "« Zayd est un débauché ; donc il doit être flagellé. »" },
+            { titre: "3. Conclusion retranchée", t: "« Zayd est un débauché, et tout débauché doit être flagellé. »" },
+            { titre: "4. Mineure et conclusion retranchées", t: "« Tout débauché doit être flagellé. »" },
+            { titre: "5. Majeure et conclusion retranchées", t: "« Zayd est un débauché. »" },
+          ],
+        },
+        {
+          b: "retenir",
+          titre: "la méthode pour rétablir",
+          t: [
+            "Identifie d'abord la conclusion visée, puis le moyen terme, puis complète la prémisse absente.",
+            "Rétablis la prémisse cachée avant de juger : si elle est fausse ou contestable, c'est elle qu'il faut discuter. L'ellipse en général est traitée au chapitre « Induction, analogie, absurde ».",
+          ],
+        },
+      ],
+    },
+    {
       id: "regards",
       titre: "Forme, matière et regard moderne",
       blocs: [
@@ -526,7 +792,50 @@ export const qiyas: Chapitre = {
         {
           b: "rem",
           titre: "pourquoi la conclusion suit-elle ?",
-          t: "Les théologiens et les philosophes de la tradition se sont demandé ce qui relie la connaissance des prémisses à celle de la conclusion. Les commentaires du Sullam rapportent quatre explications : un lien **d'habitude** (ʿāda, que Dieu établit entre les deux connaissances : thèse ashʿarite), un lien **rationnel** (ʿaqlī), une **génération** (tawlīd) de l'une par l'autre, et une **nécessité** (ījāb) du type de celle qu'admettent les philosophes. La logique formelle ne dépend pas de ce choix : les modes sont valides ou non, quelle que soit l'explication métaphysique qu'on en donne.",
+          t: "Les théologiens et les philosophes de la tradition se sont demandé ce qui relie la connaissance des prémisses à celle de la conclusion. Les commentaires du Sullam rapportent quatre explications : un lien **purement logique** entre les prémisses et la conclusion, comme celui de l'accident à la substance (Imām al-Ḥaramayn, al-Juwaynī, opinion que al-Ghazālī attribue à la majorité des orthodoxes) ; un lien **d'habitude** (ʿāda, que Dieu établit entre les deux connaissances, comme entre le feu et la brûlure : Abū l-Ḥasan al-Ashʿarī, pour qui Dieu crée la connaissance de la conclusion à la suite de celle des prémisses, par un effet de sa générosité et non par une nécessité) ; une **génération** (tawlīd) de l'une par l'autre, comme la main qui meut la clef (muʿtazilites) ; et une **nécessité essentielle** (ījāb) qu'admettent les philosophes. La logique formelle ne dépend pas de ce choix : les modes sont valides ou non, quelle que soit l'explication métaphysique qu'on en donne.",
+        },
+        {
+          b: "p",
+          t: "Le qiyās istithnāʾī tire son nom de la particule d'exception ou de reprise (**lākin**, « mais », ou **istithnāʾ**, « exception ») qui introduit la mineure : on reprend un membre de la majeure pour en tirer la conclusion. Deux conditions s'ajoutent à celles des figures : la majeure disjonctive doit être **affirmative**, et l'une des deux prémisses doit être universelle ou singulière.",
+        },
+        {
+          b: "p",
+          t: "Le Coran donne des modus tollens. En 37:143-144, à propos de Yūnus : « فَلَوْلَآ أَنَّهُۥ كَانَ مِنَ ٱلْمُسَبِّحِينَ » (*s'il n'avait pas été de ceux qui glorifient…*), « il serait resté dans son ventre jusqu'au jour où ils seront ressuscités ». Or il n'y est pas resté ; donc la condition (« il n'avait pas été de ceux qui glorifient ») est niée : il était de ceux qui glorifient. En 69:44-46, si le Prophète avait forgé des paroles contre Dieu, Dieu le saisirait de la main droite puis lui trancherait l'aorte ; or il n'en est pas ainsi ; donc il n'a rien forgé. Dans les deux cas, la négation du conséquent nie l'antécédent.",
+        },
+        {
+          b: "rem",
+          t: "En 46:11 (« لَوْ كَانَ خَيْرًا مَّا سَبَقُونَآ إِلَيْهِ »), les incroyants disent : *si c'était un bien, ils ne nous auraient pas devancés*. Le raisonnement est **valide en forme** (modus tollens), mais **non solide** : sa majeure est fausse, car le mérite d'une voie ne se mesure pas à l'ordre de ceux qui la prennent. Valide ne veut pas dire vrai.",
+        },
+        {
+          b: "rem",
+          titre: "un syllogisme où le moyen manque",
+          t: "Quand deux prémisses n'ont aucun terme en commun, il n'y a pas de syllogisme : « tout homme est animal » et « toute pierre est minérale » ne donnent aucune conclusion, faute de moyen terme. Un bon syllogisme demande qu'un terme soit **répété** (qarīna : le lien entre prémisses ; ḍarb : le mode de chaque combinaison). Même une répétition ne suffit pas : deux prémisses négatives (« nulle pierre n'est homme ; nul cheval n'est pierre ») ne tirent rien de la première figure.",
+        },
+        {
+          b: "ex",
+          titre: "un syllogisme sans moyen, et un couple de négatives",
+          t: [
+            "« Tout homme est animal ; tout cheval hennit. » Aucun terme n'est répété (homme, animal, cheval, hennir) : aucune figure n'est réalisée, rien ne suit.",
+            "« Aucun homme n'est pierre ; aucune pierre n'est animal. » Le moyen « pierre » est répété (première figure), mais la mineure est négative. Ni « aucun homme n'est animal » (fausse, alors que les prémisses sont vraies) ni « quelque homme n'est pas animal » (fausse aussi) ne suivent : le mode E + E est stérile.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un syllogisme valide dont on conteste la matière",
+          t: "Les mu'tazilites argumentent ainsi contre la vision de Dieu : « Dieu n'est pas dans un lieu ; tout ce qui est vu est dans un lieu ; donc Dieu ne sera pas vu. » La forme est correcte (Camestres), mais l'adversaire ashʿarite refuse la majeure. Une prémisse peut donc être contestée sans toucher à la forme : la validité ne suffit pas.",
+        },
+        {
+          b: "h",
+          t: "Où s'arrête la chaîne des preuves ?",
+        },
+        {
+          b: "p",
+          t: "Un syllogisme repose sur des prémisses. Si celles-ci doivent à leur tour être prouvées par un syllogisme, il en faut d'autres, et ainsi de suite. Pour éviter le **cercle** (prouver A par B, puis B par A) et la **régression à l'infini**, la chaîne doit s'arrêter sur des propositions **évidentes** (ḍarūriyyāt, awwaliyyāt) qu'on ne prouve pas. C'est, pour les propositions, le pendant de l'argument qui impose des notions premières (chapitre « Concept et jugement »). Les familles de prémisses certaines sont étudiées au chapitre « Les cinq arts ».",
+        },
+        {
+          b: "rem",
+          titre: "prouver que deux notions sont distinctes",
+          t: "Une technique des théologiens : si deux attributs étaient identiques, ils coexisteraient toujours. Il suffit donc d'un cas où l'un est présent sans l'autre pour prouver qu'ils sont distincts. On peut vouloir boire un remède amer sans le désirer : la volonté n'est pas le désir. On peut souhaiter (tamannī) l'impossible ou le passé, mais non le vouloir : le souhait n'est pas la volonté. C'est un contre-exemple, au sens de la logique : un cas suffit pour réfuter l'identité, mais aucun nombre de cas ne la prouve.",
         },
         {
           b: "retenir",
@@ -691,6 +1000,39 @@ export const qiyas: Chapitre = {
       attendue: "p ⊕ q",
     },
     {
+      id: "q44",
+      niveau: 2,
+      notions: ["figures"],
+      type: "vraifaux",
+      affirmation: "Deux prémisses sans terme commun suffisent à produire une conclusion si elles sont toutes deux universelles affirmatives.",
+      juste: false,
+      pourquoi: "Sans moyen terme répété, rien ne relie le sujet au prédicat : il n'y a pas de syllogisme.",
+    },
+    {
+      id: "qm1",
+      niveau: 2,
+      notions: ["qiyas-def", "figures"],
+      type: "qcm",
+      question: "« Tout homme est animal ; tout cheval hennit. » Ce discours est-il un qiyās productif ?",
+      options: [
+        { t: "Non : aucun terme n'est répété, donc aucun moyen terme ne relie les prémisses et aucune figure n'est réalisée.", juste: true, pourquoi: "Les quatre termes (homme, animal, cheval, hennir) sont distincts : rien ne relie le mineur au majeur." },
+        { t: "Oui : c'est un Barbara.", pourquoi: "Barbara suppose un moyen terme, sujet de la majeure et prédicat de la mineure ; ici aucun terme n'est commun." },
+        { t: "Oui : c'est un istithnāʾī.", pourquoi: "L'istithnāʾī a une majeure conditionnelle ; ici les deux prémisses sont attributives." },
+      ],
+    },
+    {
+      id: "qm2",
+      niveau: 2,
+      notions: ["exemples-modes", "shurut-1", "figures"],
+      type: "qcm",
+      question: "« Chacun de vous est un berger ; tout berger est responsable de son troupeau ; donc chacun de vous est responsable de son troupeau. » Quelle est la figure, le mode, la nature de la conclusion ?",
+      options: [
+        { t: "1re figure, mode A + A → A (Barbara) : conclusion affirmative universelle.", juste: true, pourquoi: "Le moyen « berger » est prédicat de la mineure et sujet de la majeure ; les deux prémisses sont universelles affirmatives (la singulière « chacun de vous » vaut universelle) ; la conclusion est A." },
+        { t: "2e figure, mode A + E → E.", pourquoi: "Le moyen n'est pas prédicat des deux prémisses, et aucune prémisse n'est négative." },
+        { t: "3e figure, mode A + A → I.", pourquoi: "Le moyen n'est pas sujet des deux prémisses : il est prédicat de la mineure." },
+      ],
+    },
+    {
       id: "q12b",
       niveau: 3,
       notions: ["qiyas-def", "deux-especes"],
@@ -816,6 +1158,142 @@ export const qiyas: Chapitre = {
       phrase: "Cet objet ne peut pas être à la fois un arbre et une pierre (il peut n'être ni l'un ni l'autre).",
       dictionnaire: { p: "cet objet est un arbre", q: "cet objet est une pierre" },
       attendue: "¬(p ∧ q)",
+    },
+    {
+      id: "q43",
+      niveau: 3,
+      notions: ["muttasila"],
+      type: "vraifaux",
+      affirmation: "En 46:11, le raisonnement « si c'était un bien, ils ne nous auraient pas devancés » est invalide en forme.",
+      juste: false,
+      pourquoi: "La forme (modus tollens) est valide ; c'est la majeure, fausse, qui rend l'argument non solide.",
+    },
+    {
+      id: "qm3",
+      niveau: 3,
+      notions: ["elimination", "figures"],
+      type: "nombre",
+      question: "Parmi les seize couples de prémisses de la deuxième figure, combien sont éliminés (stériles) ?",
+      reponse: 12,
+      pourquoi: "Quatre couples seulement sont productifs (A + E, E + A, I + E, O + A) : 16 − 4 = 12.",
+    },
+    {
+      id: "qm4",
+      niveau: 3,
+      notions: ["elimination", "shurut-3"],
+      type: "nombre",
+      question: "Parmi les seize couples de la troisième figure, combien sont éliminés ?",
+      reponse: 10,
+      pourquoi: "Six couples sont productifs (A + A, I + A, A + I, A + E, I + E, A + O) : 16 − 6 = 10, dont huit à mineure négative et deux (I + I, I + O) sans prémisse universelle.",
+    },
+    {
+      id: "qm5",
+      niveau: 3,
+      notions: ["exemples-modes", "shurut-1"],
+      type: "syllogisme",
+      syllogisme: {
+        majeure: { type: "E", sujet: "raisonnable", predicat: "brayeur" },
+        mineure: { type: "I", sujet: "animal", predicat: "raisonnable" },
+        conclusion: { type: "O", sujet: "animal", predicat: "brayeur" },
+      },
+      pointDeVue: "traditionnel",
+      demande: ["figure", "mode", "validite", "nom"],
+      consigne: "Exemple du Mirqāt : « quelque animal est raisonnable ; nul raisonnable ne brait ; donc quelque animal ne brait pas ».",
+    },
+    {
+      id: "qm6",
+      niveau: 3,
+      notions: ["exemples-modes", "figures"],
+      type: "syllogisme",
+      syllogisme: {
+        majeure: { type: "E", sujet: "père", predicat: "garant de son enfant" },
+        mineure: { type: "A", sujet: "aïeul", predicat: "père" },
+        conclusion: { type: "E", sujet: "aïeul", predicat: "garant de son enfant" },
+      },
+      pointDeVue: "traditionnel",
+      demande: ["figure", "nom"],
+      consigne: "Sur 31:33, on a proposé un exemple : « tout aïeul est un père ; nul père ne peut rien payer pour son enfant ; donc nul aïeul ne peut rien payer pour son descendant ». Place-le : est-ce un Camenes ?",
+    },
+    {
+      id: "qm7",
+      niveau: 3,
+      notions: ["moyen-distribue"],
+      type: "vraifaux",
+      affirmation: "Dans un mode productif, le moyen terme est pris universellement au moins une fois : il est sujet d'une universelle ou prédicat d'une négative.",
+      juste: true,
+      pourquoi: "C'est la directive générale qui résume les conditions des quatre figures : sans elle, les deux prémisses peuvent parler de portions du moyen qui ne se recouvrent pas.",
+    },
+    {
+      id: "qm8",
+      niveau: 3,
+      notions: ["reduction-iv", "reduction"],
+      type: "qcm",
+      question: "Comment ramène-t-on Dimaris (« Tout B est J ; quelque A est B ; donc quelque J est A ») à la troisième figure ?",
+      options: [
+        { t: "En convertissant la majeure « Quelque A est B » en « Quelque B est A » : on obtient Disamis.", juste: true, pourquoi: "Le moyen B devient sujet des deux prémisses (figure III) ; avec « Tout B est J » (A) et « Quelque B est A » (I), c'est Disamis, qui donne « Quelque J est A »." },
+        { t: "En convertissant la mineure « Tout B est J » en « Quelque J est B ».", pourquoi: "Cela conduirait à la deuxième figure, et la majeure I y est interdite." },
+        { t: "En convertissant la conclusion seulement.", pourquoi: "La conclusion se convertit après coup ; ce qui change de figure, c'est la conversion d'une prémisse." },
+      ],
+    },
+    {
+      id: "qm9",
+      niveau: 3,
+      notions: ["ellipse-cinq"],
+      type: "qcm",
+      question: "« Zayd est un débauché ; donc Zayd doit être flagellé. » Quelle proposition du syllogisme est retranchée ?",
+      options: [
+        { t: "La majeure : « tout débauché doit être flagellé ».", juste: true, pourquoi: "Il reste la mineure et la conclusion ; le moyen « débauché » ne relie plus qu'à une règle tue. Le Sullam compte ce cas parmi les cinq." },
+        { t: "La mineure : « Zayd est un débauché ».", pourquoi: "Elle est énoncée." },
+        { t: "La conclusion.", pourquoi: "Elle est énoncée (« donc… »)." },
+      ],
+    },
+    {
+      id: "qm10",
+      niveau: 3,
+      notions: ["ellipse-cinq"],
+      type: "qcm",
+      question: "« Zayd est un débauché. » est tout ce qu'on dit d'un syllogisme complet. Quel cas d'ellipse est-ce ?",
+      options: [
+        { t: "La majeure et la conclusion sont retranchées (cinquième cas).", juste: true, pourquoi: "Il ne reste que la mineure ; on rétablit la majeure « tout débauché doit être flagellé » et la conclusion « Zayd doit être flagellé »." },
+        { t: "La mineure et la conclusion sont retranchées (quatrième cas).", pourquoi: "Ce cas laisse la majeure « tout débauché doit être flagellé », non la mineure." },
+        { t: "Seule la conclusion est retranchée (troisième cas).", pourquoi: "Dans ce cas, les deux prémisses sont énoncées." },
+      ],
+    },
+    {
+      id: "qm11",
+      niveau: 3,
+      notions: ["iqtirani-autres-figures"],
+      type: "qcm",
+      question: "Dans « Chaque fois que Zayd est homme, il est animal ; jamais, s'il est pierre, il n'est animal », où se trouve le moyen « il est animal » et de quelle figure s'agit-il ?",
+      options: [
+        { t: "Conséquent des deux prémisses : deuxième figure.", juste: true, pourquoi: "Comme dans les catégoriques, un moyen prédicat (ici conséquent) des deux prémisses fait la deuxième figure ; la majeure est négative." },
+        { t: "Antécédent des deux prémisses : troisième figure.", pourquoi: "« Il est animal » est le conséquent des deux prémisses, non l'antécédent." },
+        { t: "Conséquent de la mineure et antécédent de la majeure : première figure.", pourquoi: "Il est conséquent dans les deux prémisses." },
+      ],
+    },
+    {
+      id: "qm12",
+      niveau: 3,
+      notions: ["modalite-axes", "shurut-1"],
+      type: "qcm",
+      question: "Quels sont les trois axes des conditions de production selon le Mirqāt ?",
+      options: [
+        { t: "La qualité (kayf), la quantité (kamm) et la modalité (jiha).", juste: true, pourquoi: "Affirmative ou négative ; universelle ou particulière ; potentielle ou actuelle. Pour les prémisses simples, la modalité est acquise." },
+        { t: "Le sujet, le prédicat et le moyen.", pourquoi: "Ce sont les termes du syllogisme, non les axes des conditions." },
+        { t: "L'antécédent, le conséquent et la copule.", pourquoi: "Ce sont les parties d'une conditionnelle." },
+      ],
+    },
+    {
+      id: "qm13",
+      niveau: 3,
+      notions: ["forme-matiere"],
+      type: "qcm",
+      question: "« Dieu n'est pas dans un lieu ; tout ce qui est vu est dans un lieu ; donc Dieu ne sera pas vu » est un Camestres. Que contestent les adversaires ashʿarites ?",
+      options: [
+        { t: "La majeure « tout ce qui est vu est dans un lieu » : la forme est bonne, la matière est contestée.", juste: true, pourquoi: "Un syllogisme valide ne prouve rien si l'une de ses prémisses est refusée : on peut contester la matière sans toucher à la forme." },
+        { t: "La validité de la deuxième figure.", pourquoi: "Camestres est un mode productif : la forme n'est pas en cause." },
+        { t: "La conclusion, mais pas les prémisses.", pourquoi: "Si les prémisses étaient accordées, la conclusion suivrait ; c'est donc une prémisse qu'on refuse." },
+      ],
     },
     {
       id: "q21b",
@@ -968,6 +1446,118 @@ export const qiyas: Chapitre = {
       pourquoi: "La troisième exige une mineure affirmative et une prémisse universelle. La quatrième accepte deux affirmatives à mineure universelle, ou des qualités différentes dont la négative est universelle (et la majeure universelle aussi quand la mineure est la négative) : ses cinq modes ne sont pas ceux de la troisième.",
     },
     {
+      id: "qm14",
+      niveau: 4,
+      notions: ["elimination", "shurut-4"],
+      type: "nombre",
+      question: "Parmi les seize couples de la quatrième figure, combien sont éliminés ?",
+      reponse: 11,
+      pourquoi: "Cinq modes sont productifs (A + A, A + I, E + A, A + E, I + E) : 16 − 5 = 11 (4 de deux négatives, 2 d'affirmatives à mineure particulière, 5 de qualités différentes qui ne satisfont pas la condition).",
+    },
+    {
+      id: "qm15",
+      niveau: 4,
+      notions: ["shurut-4", "exemples-modes"],
+      type: "syllogisme",
+      syllogisme: {
+        majeure: { type: "E", sujet: "pierre", predicat: "homme" },
+        mineure: { type: "I", sujet: "homme", predicat: "vivant" },
+        conclusion: { type: "O", sujet: "vivant", predicat: "pierre" },
+      },
+      pointDeVue: "traditionnel",
+      demande: ["figure", "mode", "validite", "nom"],
+      consigne: "« Quelque homme est vivant ; nulle pierre n'est homme ; donc quelque vivant n'est pas pierre. » (a) Quelle figure ? (b) Le mode est-il productif ? (c) Quel nom ?",
+    },
+    {
+      id: "qm16",
+      niveau: 4,
+      notions: ["shurut-2", "moyen-distribue"],
+      type: "qcm",
+      question: "Pourquoi deux affirmatives sont-elles stériles à la deuxième figure ?",
+      options: [
+        { t: "Une même forme donne des conclusions vraies de qualités opposées (« aucun homme n'est cheval » et « tout homme est apte à rire »), car le moyen n'y est jamais pris universellement.", juste: true, pourquoi: "Avec « Tout homme est animal » et « tout cheval est animal », la conclusion vraie est négative ; avec « tout être apte à rire est animal », elle est affirmative : rien ne suit de la forme." },
+        { t: "Parce que la conclusion serait toujours particulière.", pourquoi: "La question n'est pas la quantité de la conclusion, mais l'absence de conclusion unique." },
+        { t: "Parce que la deuxième figure n'admet que des particulières.", pourquoi: "Elle admet des universelles : A + E, E + A." },
+      ],
+    },
+    {
+      id: "qm17",
+      niveau: 4,
+      notions: ["moyen-distribue"],
+      type: "qcm",
+      question: "Dans Barbara (« Tout S est M ; tout M est P ; donc tout S est P »), où le moyen M est-il pris universellement ?",
+      options: [
+        { t: "Comme sujet de la majeure universelle affirmative.", juste: true, pourquoi: "Le sujet d'une universelle est distribué : le jugement de la majeure couvre tout M, donc aussi ce que la mineure dit de S." },
+        { t: "Comme prédicat de la mineure.", pourquoi: "Le prédicat d'une affirmative n'est pas distribué." },
+        { t: "Nulle part : Barbara n'a pas besoin de cette règle.", pourquoi: "Tout mode productif la respecte." },
+      ],
+    },
+    {
+      id: "qm18",
+      niveau: 4,
+      notions: ["reduction-iv"],
+      type: "qcm",
+      question: "Comment ramène-t-on Fesapo (« Tout B est J ; aucun A n'est B ; donc quelque J n'est pas A ») à la deuxième figure ?",
+      options: [
+        { t: "En convertissant la mineure « Tout B est J » en « Quelque J est B » : on obtient Festino.", juste: true, pourquoi: "Le moyen B devient prédicat des deux prémisses ; avec « Quelque J est B » (I) et « Aucun A n'est B » (E), c'est Festino, qui donne « Quelque J n'est pas A »." },
+                { t: "En convertissant la majeure « Aucun A n'est B » en « Aucun B n'est A » : on obtient Festino.", pourquoi: "Cette conversion fait du moyen le sujet des deux prémisses : on arrive à la troisième figure (Felapton), non à la deuxième." },
+        { t: "On ne peut pas : Fesapo ne se réduit qu'à la première figure.", pourquoi: "Les manuels connaissent aussi le retour à la deuxième ou à la troisième figure." },
+      ],
+    },
+    {
+      id: "qm19",
+      niveau: 4,
+      notions: ["iqtirani-autres-figures"],
+      type: "qcm",
+      question: "À la troisième figure conditionnelle (« Chaque fois que Zayd est homme, il est animal ; chaque fois qu'il est homme, il est raisonnable »), quelle est la conclusion ?",
+      options: [
+        { t: "« Il arrive que, s'il est animal, il soit raisonnable » : kullamā + kullamā donne qad yakūn.", juste: true, pourquoi: "Comme Darapti, deux universelles affirmatives donnent une particulière, la conversion par limitation étant supposée licite." },
+        { t: "« Chaque fois qu'il est animal, il est raisonnable. »", pourquoi: "Ce serait la converse universelle, fausse : l'animal n'est pas toujours raisonnable." },
+        { t: "« Jamais, s'il est animal, il n'est raisonnable. »", pourquoi: "La conclusion est affirmative, comme les prémisses." },
+      ],
+    },
+    {
+      id: "qm20",
+      niveau: 4,
+      notions: ["regression"],
+      type: "vraifaux",
+      affirmation: "Une chaîne de preuves peut se prolonger indéfiniment sans nuire à la preuve, pourvu que chaque syllogisme soit valide.",
+      juste: false,
+      pourquoi: "Si chaque prémisse devait être prouvée par un nouveau syllogisme, rien ne serait jamais établi : il faut s'arrêter sur des propositions évidentes, sous peine de régression à l'infini ou de cercle.",
+    },
+    {
+      id: "qm21",
+      niveau: 4,
+      notions: ["modalite-axes", "shurut-1"],
+      type: "vraifaux",
+      affirmation: "De « tout J est B, possiblement » et « tout B est A », on peut conclure « tout J est A » en fait.",
+      juste: false,
+      pourquoi: "La mineure n'est que possible : J n'est peut-être pas B de fait. La première figure exige une mineure actuelle (fiʿliyya).",
+    },
+    {
+      id: "qm22",
+      niveau: 4,
+      notions: ["exemples-modes", "shurut-2"],
+      type: "syllogisme",
+      syllogisme: {
+        majeure: { type: "E", sujet: "incroyant", predicat: "habitant du Paradis" },
+        mineure: { type: "I", sujet: "homme", predicat: "habitant du Paradis" },
+        conclusion: { type: "O", sujet: "homme", predicat: "incroyant" },
+      },
+      pointDeVue: "traditionnel",
+      demande: ["figure", "mode", "nom"],
+      consigne: "À partir de 42:7 (« un groupe sera au Paradis ») : « quelque homme sera au Paradis ; nul incroyant n'y sera ; donc quelque homme n'est pas incroyant ».",
+    },
+    {
+      id: "qm23",
+      niveau: 4,
+      notions: ["muttasila"],
+      type: "vraifaux",
+      affirmation: "Grammaticalement, lākin (« mais ») est une particule de rectification (istidrāk) ; les logiciens la nomment istithnāʾī par ressemblance avec l'exception.",
+      juste: true,
+      pourquoi: "Le commentaire du Sullam note cette double appellation : la rectification et l'exception ajoutent toutes deux quelque chose à ce qui précède.",
+    },
+    {
       id: "q33b",
       niveau: 5,
       notions: ["reduction", "figures"],
@@ -1087,6 +1677,39 @@ export const qiyas: Chapitre = {
         { t: "Affirmation du conséquent.", pourquoi: "On ne pose pas le conséquent : on le nie." },
         { t: "Syllogisme iqtirānī de la première figure.", pourquoi: "Il a une majeure conditionnelle et une mineure qui nie un membre : c'est un istithnāʾī." },
       ],
+    },
+    {
+      id: "qm24",
+      niveau: 5,
+      notions: ["regression"],
+      type: "qcm",
+      question: "Pourquoi les propositions évidentes (awwaliyyāt) sont-elles nécessaires à une preuve ?",
+      options: [
+        { t: "Parce que, sans prémisses premières, toute preuve en demanderait une autre : on tomberait dans le cercle ou la régression à l'infini.", juste: true, pourquoi: "Le même argument vaut pour les propositions que pour les notions : il faut un point de départ qu'on ne prouve pas." },
+        { t: "Parce qu'une proposition évidente ne peut pas être fausse.", pourquoi: "L'évidence n'est pas ce qui est demandé ici ; c'est l'arrêt de la chaîne." },
+        { t: "Parce que le syllogisme ne conclut que sur des propositions universelles.", pourquoi: "Il conclut aussi sur des particulières ; la question est celle de l'origine des prémisses." },
+      ],
+    },
+    {
+      id: "qm25",
+      niveau: 5,
+      notions: ["distinction"],
+      type: "qcm",
+      question: "Pour prouver que la volonté et le désir sont deux choses distinctes, que suffit-il d'exhiber ?",
+      options: [
+        { t: "Un cas où l'on veut boire un remède amer sans le désirer.", juste: true, pourquoi: "Si volonté et désir étaient identiques, ils coexisteraient toujours : un cas de l'une sans l'autre réfute l'identité." },
+        { t: "Plusieurs cas où volonté et désir coexistent.", pourquoi: "Aucun nombre de cas de coexistence ne prouve l'identité, et ils ne réfutent rien." },
+        { t: "Une définition de chacun.", pourquoi: "Une définition n'établit pas la distinction ; un contre-cas suffit." },
+      ],
+    },
+    {
+      id: "qm26",
+      niveau: 5,
+      notions: ["distinction"],
+      type: "vraifaux",
+      affirmation: "Voir deux attributs coexister dans dix cas prouve qu'ils sont identiques.",
+      juste: false,
+      pourquoi: "Un seul cas où l'un est sans l'autre suffit à les distinguer, mais aucun nombre de cas de coexistence ne prouve l'identité : la coexistence peut être accidentelle.",
     },
   ],
 };

@@ -24,6 +24,7 @@ export const dung: Chapitre = {
   notions: [
     { id: "cadre", nom: "Cadre d'argumentation : arguments et attaques" },
     { id: "graphe", nom: "Le graphe d'attaques : chaînes, cycles, auto-attaques" },
+    { id: "retablissement", nom: "Rétablir un argument : l'attaque ne fixe pas le statut" },
     { id: "modeliser", nom: "Modéliser un débat par un cadre" },
     { id: "attaque-ens", nom: "Attaque d'un ensemble" },
     { id: "sans-conflit", nom: "Ensemble sans conflit" },
@@ -88,6 +89,14 @@ export const dung: Chapitre = {
           b: "def",
           titre: "attaquant, attaqué",
           t: "L'**attaquant** d'un argument b est tout argument a tel que a → b. Un argument **non attaqué** n'a aucun attaquant. Dans une chaîne, le premier maillon est non attaqué.",
+        },
+        {
+          b: "def",
+          titre: "rétablir un argument",
+          t: [
+            "Être attaqué ne suffit pas pour être rejeté. Si a attaque b, un troisième argument c qui attaque a **rétablit** b (en anglais *reinstatement*, la réinstallation) : l'attaquant de b est battu, et b retrouve sa pleine valeur.",
+            "Dans la chaîne c → a → b, c n'est attaqué par personne ; a est battu ; b, dont l'unique attaquant est battu, est rétabli. Le statut d'un argument se lit donc de proche en proche, sur plusieurs niveaux : celui de ses attaquants, puis celui des attaquants de ceux-ci, et ainsi de suite. Les chapitres suivants en font une définition exacte (la défense, la fonction caractéristique) ; le chapitre « Les extensions » en donne la version par niveaux.",
+          ],
         },
         {
           b: "h",
@@ -207,6 +216,15 @@ export const dung: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "d'autres prolongements, à connaître de nom",
+          t: [
+            "**Cadre symétrique** (Coste-Marquis, Devred et Marquis) : toute attaque est réciproque, de sorte que le graphe est non orienté. Chaque argument se défend alors tout seul, puisqu'il attaque tous ses attaquants : les ensembles admissibles sont les ensembles sans conflit, et les extensions préférées sont les ensembles sans conflit maximaux (si aucun argument ne s'attaque lui-même, ce sont aussi les extensions stables).",
+            "**Cadre à contraintes** (Coste-Marquis et al., 2006) : on impose en plus des relations logiques entre les arguments acceptés (« si a est accepté, alors b l'est aussi », « a et c ne le sont pas ensemble »), sous forme de formules propositionnelles dont les arguments sont les variables. **Cadre hiérarchique** (Modgil, 2006) et **cadre étendu** (Modgil, 2009) : on discute des préférences ou des attaques elles-mêmes, qui deviennent des arguments (voir le chapitre « Au-delà de Dung : soutien, valeurs, poids »).",
+            "**Cadre multi-trié** (Rienstra et al., 2011), pour des arguments de plusieurs sortes ; **cadre uniforme** (Atkinson et al., 2012) ; **codage en formules booléennes quantifiées** (Arieli et Caminada), qui exprime chaque sémantique comme la satisfiabilité d'une formule quantifiée et permet de les calculer avec des solveurs QBF ; **ASPIC et ASPIC+** (Prakken), qui donnent un contenu logique aux arguments (voir le chapitre « L'argumentation déductive »).",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Un cadre est un graphe d'attaques entre arguments sans contenu.",
@@ -291,6 +309,16 @@ export const dung: Chapitre = {
     ]),
     vf("d33", 2, ["attaque-ens", "sans-conflit"], "Un ensemble S est sans conflit exactement quand S et S⁺ sont disjoints.", true, "S⁺ est l'ensemble des arguments attaqués par S : un conflit interne est un membre de S dans S⁺."),
     vf("d34", 3, ["au-dela"], "Dans un cadre bipolaire, un argument ne peut qu'en attaquer un autre.", false, "Les cadres bipolaires ajoutent une relation de soutien à celle d'attaque."),
+    qcm("d35", 2, ["retablissement"], "Dans la chaîne a → b → c → d, quel argument est attaqué mais rétabli (accepté parce que son attaquant est battu) ?", [
+      o("c : son attaquant b est battu par a, qui n'est attaqué par personne.", "a est accepté, b est battu, donc c retrouve sa pleine valeur ; d, attaqué par c accepté, est battu à son tour.", true),
+      o("b : il est attaqué par a.", "b est attaqué par a, qui n'est lui-même attaqué par personne : b est battu pour de bon."),
+      o("d : il est le dernier maillon.", "d est attaqué par c, qui est accepté : d est battu."),
+      o("a : il est au début de la chaîne.", "a n'est jamais attaqué : on ne le rétablit pas, il n'a jamais été en danger."),
+    ]),
+    vf("d36", 3, ["retablissement"], "Si a attaque b, alors b est rejeté quelle que soit la sémantique.", false, "Si un argument c attaque a et n'est pas lui-même battu, c bat a et rétablit b : dans la chaîne c → a → b, b est accepté dans l'extension fondée {c, b}."),
+    nb("d37", 3, ["retablissement"], "Dans la chaîne a → b → c → d → e, combien d'arguments sont attaqués au départ mais finalement rétablis ?", 2, "a est accepté, b battu, c rétabli, d battu, e rétabli : c et e, soit deux."),
+    nb("d38", 4, ["au-dela"], "Dans le cadre symétrique a ↔ b, b ↔ c, c ↔ a, combien d'extensions préférées y a-t-il ?", 3, "Chaque argument attaque tous les autres : les ensembles sans conflit maximaux sont {a}, {b} et {c}, et dans un cadre symétrique sans auto-attaque ils sont exactement les extensions préférées."),
+    vf("d39", 4, ["au-dela"], "Dans un cadre symétrique sans auto-attaque, tout ensemble sans conflit est admissible.", true, "Chaque membre attaque tous ses attaquants (l'attaque est réciproque) : l'ensemble se défend de lui-même."),
     ens("d30", 4, ["admissible"], tri, []),
     qcm("d31", 5, ["lemme", "caracteristique"], "Si S est admissible, que peut-on dire de S par rapport à F ?", [
       o("S ⊆ F(S).", "Chaque membre de S est défendu par S.", true),

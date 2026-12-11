@@ -44,6 +44,8 @@ export const paradoxes: Chapitre = {
   resume: "Ross (1941), le bon Samaritain (Prior, 1958), Chisholm (1963) et les obligations contraires au devoir, le meurtre doux (Forrester), la permission de libre choix (Kamp, 1973), les conflits d'obligations ; les réponses : dyadique, temporelle, stit.",
   notions: [
     { id: "ross", nom: "Le paradoxe de Ross (1941)" },
+    { id: "dip-kalam", nom: "« Devoir implique pouvoir » chez les muʿtazilites et les ashʿarites" },
+    { id: "weil-conflit", nom: "Le conflit ordinaire de deux secours (Weil)" },
     { id: "samaritain", nom: "Le bon Samaritain (Prior, 1958)" },
     { id: "chisholm", nom: "Chisholm (1963) et les obligations contraires au devoir" },
     { id: "forrester", nom: "Le meurtre doux (Forrester, 1984)" },
@@ -305,6 +307,23 @@ export const paradoxes: Chapitre = {
           titre: "Un dilemme dans K",
           legende: "Un monde sans alternative idéale : toute formule $O φ$ y est vraie, $P φ$ y est fausse. Ce modèle satisfait $O a ∧ O ¬a$, mais il n'est pas sériel : on est hors de SDL. C'est la lecture « dilemme » de K, où l'obligation est universelle à vide.",
         },
+        {
+          b: "rem",
+          titre: "« Devoir implique pouvoir » en théologie islamique",
+          t: [
+            "Le principe se retrouve en *kalām* à propos du **taklīf mā lā yuṭāq** (l'imposition d'un acte hors de portée). Les muʿtazilites le défendent : par justice, Dieu ne charge pas d'un acte qu'on ne peut accomplir. Les ashʿarites tiennent que la raison **admet la possibilité** d'une telle imposition, car Dieu n'est soumis à aucune norme ; mais ils affirment que la Loi ne l'impose pas. Ils s'appuient sur le Coran, par exemple :",
+            "« لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا » — « Allah n'impose à aucune âme que selon sa capacité » (Coran, 2:286, première proposition).",
+            "Pour SDL, la question est celle de l'axiome *O p → ◇p* : les ashʿarites distinguent ce qui est **possible en droit** (la raison ne l'exclut pas) de ce que la **Loi établit** (elle n'impose que le possible).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Deux malheureux, un seul secours",
+          t: [
+            "Éric Weil donne l'exemple de deux malheureux $a$ et $b$ que l'on ne peut secourir ensemble. Chaque secours est un devoir : $O s_a$ et $O s_b$. Mais $s_a ∧ s_b$ est impossible : $O(s_a ∧ s_b)$, obtenu par agglomération, viole « devoir implique pouvoir ».",
+            "Deux issues. Ou l'on garde l'agglomération et l'on conclut que l'un des deux devoirs n'existe pas tout bien considéré (l'autre l'emporte, par proximité, urgence ou intensité du besoin) ; ou l'on garde les deux devoirs et l'on renonce à l'agglomération. Ce que l'on peut affirmer sans difficulté, c'est $O(s_a ∨ s_b)$ : il faut secourir l'un **ou** l'autre.",
+          ],
+        },
       ],
     },
     {
@@ -508,6 +527,19 @@ export const paradoxes: Chapitre = {
       consigne: "Et dans K ? Si ce n'est pas une contradiction, construis un modèle des quatre formules.",
     },
     {
+      id: "dp1",
+      niveau: 2,
+      notions: ["dip-kalam"],
+      type: "qcm",
+      question: "Quelle est la position des ashʿarites sur l'imposition de l'impossible (taklīf mā lā yuṭāq) ?",
+      options: [
+        { t: "La raison en admet la possibilité, mais la Loi ne l'impose pas (Coran 2:286).", juste: true, pourquoi: "Ils séparent le possible en droit de ce que la Loi établit." },
+        { t: "Elle est impossible en toute hypothèse, parce que Dieu doit être juste.", pourquoi: "C'est l'argument des muʿtazilites." },
+        { t: "Elle est obligatoire.", pourquoi: "Aucune école ne la tient pour obligatoire." },
+        { t: "Le problème ne se pose pas en théologie.", pourquoi: "Il y est débattu." },
+      ],
+    },
+    {
       id: "p14",
       niveau: 3,
       notions: ["chisholm"],
@@ -579,6 +611,28 @@ export const paradoxes: Chapitre = {
       formule: "O a ∧ O ¬a",
       monde: "w1",
       consigne: "Dans ce monde sans alternative idéale, a-t-on un dilemme $O a ∧ O ¬a$ ? Ce modèle est-il un modèle de SDL ?",
+    },
+    {
+      id: "dp2",
+      niveau: 3,
+      notions: ["dip-kalam"],
+      type: "vraifaux",
+      affirmation: "Les muʿtazilites défendent « devoir implique pouvoir » au nom de la justice divine.",
+      juste: true,
+      pourquoi: "Pour eux, Dieu ne charge pas d'un acte qu'on ne peut accomplir.",
+    },
+    {
+      id: "dp3",
+      niveau: 3,
+      notions: ["weil-conflit"],
+      type: "qcm",
+      question: "Deux malheureux $a$ et $b$ ne peuvent être secourus ensemble. Quelle formule reste sans difficulté ?",
+      options: [
+        { t: "$O(s_a ∨ s_b)$ : il faut secourir l'un ou l'autre.", juste: true, pourquoi: "Elle est réalisable ; $O(s_a ∧ s_b)$ ne l'est pas." },
+        { t: "$O(s_a ∧ s_b)$.", pourquoi: "Cette conjonction est impossible : elle viole « devoir implique pouvoir »." },
+        { t: "$F s_a$.", pourquoi: "Rien n'interdit de secourir $a$." },
+        { t: "$¬O s_a ∧ ¬O s_b$.", pourquoi: "Chaque secours reste un devoir." },
+      ],
     },
     {
       id: "p23",
@@ -671,6 +725,15 @@ export const paradoxes: Chapitre = {
         { t: "Deux détachements déontiques.", pourquoi: "Un seul des deux est déontique." },
         { t: "Aucun détachement : l'inconsistance est immédiate.", pourquoi: "Il faut les deux détachements pour obtenir $O t$ et $O ¬t$." },
       ],
+    },
+    {
+      id: "dp4",
+      niveau: 4,
+      notions: ["weil-conflit"],
+      type: "vraifaux",
+      affirmation: "On peut garder les deux devoirs $O s_a$ et $O s_b$ en renonçant à l'agglomération.",
+      juste: true,
+      pourquoi: "C'est l'une des deux issues : l'autre garde l'agglomération et nie qu'un des devoirs subsiste tout bien considéré.",
     },
     {
       id: "p31",

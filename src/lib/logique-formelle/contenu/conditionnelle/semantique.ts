@@ -53,6 +53,9 @@ export const semantique: Chapitre = {
     { id: "bizet", nom: "Bizet et Verdi : Stalnaker contre Lewis" },
     { id: "imbrication", nom: "Contrefactuels imbriqués" },
     { id: "vide", nom: "Antécédent impossible et vérité à vide" },
+    { id: "pont-modal", nom: "Pont entre logiques modales et conditionnelles (R réflexive et transitive)" },
+    { id: "katsuno", nom: "Généralisations des sphères (Katsuno-Satoh, voisinages)" },
+    { id: "stock-croyances", nom: "Le monde possible comme stock de croyances hypothétiques" },
     { id: "comparatif", nom: "La possibilité comparative" },
   ],
   sections: [
@@ -67,6 +70,11 @@ export const semantique: Chapitre = {
             "En 1968, **Robert Stalnaker** publie « A Theory of Conditionals » dans un volume dirigé par Nicholas Rescher. Il y transforme le test de Ramsey (voir le chapitre précédent) en une sémantique par les mondes possibles : pour évaluer « si $φ$, alors $ψ$ », on se place dans le monde où $φ$ est vrai qui **ressemble le plus** au monde actuel, et l'on regarde si $ψ$ y est vrai.",
             "Avec **Richmond Thomason**, il en donne la logique (« A Semantic Analysis of Conditional Logic », *Theoria*, 1970). Stalnaker écrit son conditionnel *A > B*. Nous gardons ici le signe $□→$ de Lewis, qui désigne la même chose dans ce modèle.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "Un monde possible, c'est un stock de croyances hypothétiques",
+          t: "Stalnaker présente son monde sélectionné comme l'analogue, sur le plan de l'**être**, de ce que le test de Ramsey fait sur celui de la **croyance** : un stock de croyances hypothétiques, rendu cohérent après qu'on y a ajouté l'antécédent. L'implication matérielle échoue précisément parce qu'elle ne regarde que les mondes où l'antécédent est **faux**, au lieu de se placer dans ceux où il est vrai.",
         },
         {
           b: "def",
@@ -128,6 +136,11 @@ export const semantique: Chapitre = {
         {
           b: "rem",
           t: "Sans critères fixes, la logique des contrefactuels ne peut pas porter sur la vérité d'un contrefactuel particulier, mais seulement sur les formes **valides** : celles qui sont vraies quel que soit l'ordre des mondes, pourvu qu'il respecte certaines contraintes générales. C'est ce que font les sphères de Lewis.",
+        },
+        {
+          b: "rem",
+          titre: "Quand la proximité devient un ordre de préférence : le pont modal",
+          t: "On peut traduire un conditionnel dans un langage **modal** quand l'accessibilité représente une relation de préférence ou de proximité entre mondes. Il faut alors que cette relation soit **réflexive** (un monde est au moins aussi proche de lui-même que tout autre) et **transitive** (si $w'$ est au moins aussi proche que $w''$, et $w''$ que $w'''$, alors $w'$ l'est de $w'''$). On travaille donc dans un cadre de type S4 (voir le chapitre « T, B, S4, S5 et les autres »). Cette correspondance entre logiques modales et conditionnelles est présentée par Lamarre (1992) ; elle exige que le conditionnel soit traduisible dans le langage modal choisi.",
         },
       ],
     },
@@ -366,6 +379,11 @@ export const semantique: Chapitre = {
           legende: "a : on gagne au loto (monde le plus lointain, w3) ; b : on rencontre un ancien ami (w2, plus proche). La première couche contenant un monde-(a ou b) est {w2}, où b est vrai : (b ∨ a) ◇→ b est vrai, (b ∨ a) ◇→ a est faux.",
         },
         {
+          b: "rem",
+          titre: "Katsuno et Satoh, et d'autres sémantiques",
+          t: "Katsuno et Satoh (1991) généralisent les sphères : à chaque monde, ils associent non plus un système emboîté, mais un ensemble de mondes muni d'un **ordre** ou d'une **relation d'accessibilité** dont les propriétés (réflexive, transitive…) caractérisent les systèmes obtenus. D'autres cadres existent : modèles relationnels, **fonctions de sélection** de classes de mondes, modèles extensionnels, sémantiques de **voisinage** (Nute 1980, Burgess 1981, Arló-Costa et Shapiro 1992).",
+        },
+        {
           b: "retenir",
           t: [
             "**Stalnaker** : fonction de sélection $f$, monde absurde $λ$, quatre conditions (succès, absurdité, centrage, cohérence).",
@@ -530,6 +548,19 @@ export const semantique: Chapitre = {
       consigne: "Chez Stalnaker (un seul monde le plus proche, w2) : le tiers exclu conditionnel est-il vrai en w1 ?",
     },
     {
+      id: "ks5",
+      niveau: 2,
+      notions: ["stock-croyances"],
+      type: "qcm",
+      question: "Pour Stalnaker, que joue sur le plan de l'être le même rôle que le test de Ramsey sur celui de la croyance ?",
+      options: [
+        { t: "Le monde sélectionné, c'est-à-dire un stock de croyances hypothétiques rendu cohérent.", juste: true, pourquoi: "L'analogie unit le test de Ramsey et la sémantique des mondes." },
+        { t: "L'implication matérielle.", pourquoi: "Elle ne regarde que les mondes où l'antécédent est faux." },
+        { t: "Le centrage fort.", pourquoi: "Le centrage est une condition sur la sélection." },
+        { t: "La clôture par union.", pourquoi: "Elle concerne les sphères de Lewis." },
+      ],
+    },
+    {
       id: "s15",
       niveau: 3,
       notions: ["cem", "might"],
@@ -623,6 +654,41 @@ export const semantique: Chapitre = {
       consigne: "Même modèle : « si p avait été le cas, q aurait pu l'être » est-il vrai en w1 ?",
     },
     {
+      id: "ks1",
+      niveau: 3,
+      notions: ["pont-modal"],
+      type: "qcm",
+      question: "Pour traduire un conditionnel dans un langage modal à l'aide d'une relation de préférence, quelles propriétés de $R$ demande-t-on ?",
+      options: [
+        { t: "Réflexive et transitive : un cadre de type S4.", juste: true, pourquoi: "Un monde est au moins aussi proche de lui-même ; la proximité s'enchaîne." },
+        { t: "Symétrique seulement.", pourquoi: "La proximité n'est pas symétrique par nature." },
+        { t: "Euclidienne et sérielle.", pourquoi: "Ce sont les propriétés de KD45." },
+        { t: "Aucune.", pourquoi: "Sans propriétés, la traduction n'est pas garantie." },
+      ],
+    },
+    {
+      id: "ks3",
+      niveau: 3,
+      notions: ["katsuno"],
+      type: "qcm",
+      question: "Que changent Katsuno et Satoh (1991) par rapport aux sphères de Lewis ?",
+      options: [
+        { t: "À chaque monde, ils associent un ensemble de mondes muni d'un ordre ou d'une accessibilité, au lieu d'un système emboîté.", juste: true, pourquoi: "Les propriétés de la relation caractérisent les systèmes obtenus." },
+        { t: "Ils suppriment la notion de monde.", pourquoi: "Les mondes restent." },
+        { t: "Ils remplacent les mondes par des probabilités.", pourquoi: "Le cadre reste qualitatif." },
+        { t: "Ils reviennent à l'implication matérielle.", pourquoi: "Au contraire, ils généralisent les sphères." },
+      ],
+    },
+    {
+      id: "ks6",
+      niveau: 3,
+      notions: ["stock-croyances"],
+      type: "vraifaux",
+      affirmation: "L'implication matérielle échoue, dit Stalnaker, parce qu'elle regarde les mondes où l'antécédent est faux.",
+      juste: true,
+      pourquoi: "Il faut se placer dans les mondes où l'antécédent est vrai.",
+    },
+    {
       id: "s24",
       niveau: 4,
       notions: ["vide"],
@@ -676,6 +742,24 @@ export const semantique: Chapitre = {
       formule: "(b ∨ a) ◇→ a",
       monde: "w1",
       consigne: "Et a (gagner au loto) est-il au moins aussi possible que b ? Formule : (b ∨ a) ◇→ a.",
+    },
+    {
+      id: "ks2",
+      niveau: 4,
+      notions: ["pont-modal"],
+      type: "vraifaux",
+      affirmation: "Cette correspondance est valable pour n'importe quel conditionnel, sans condition de traduisibilité.",
+      juste: false,
+      pourquoi: "Il faut que le conditionnel soit traduisible dans le langage modal choisi (Lamarre, 1992).",
+    },
+    {
+      id: "ks4",
+      niveau: 4,
+      notions: ["katsuno"],
+      type: "vraifaux",
+      affirmation: "Les sémantiques de voisinage sont l'un des cadres alternatifs aux sphères cités pour les conditionnels.",
+      juste: true,
+      pourquoi: "Avec les modèles relationnels, les fonctions de sélection de classes et les modèles extensionnels.",
     },
     {
       id: "s29",

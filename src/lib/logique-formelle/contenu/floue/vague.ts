@@ -6,6 +6,7 @@ export const vague: Chapitre = {
   resume: "Le paradoxe du tas et l'idée des degrés de vérité : le sorite d'Eubulide, les cas limites, les réponses (épistémicisme, supervaluationnisme, degrés) et ce que la logique floue propose.",
   notions: [
     { id: "vague-def", nom: "Prédicats vagues : cas limites, frontières floues, sorite" },
+    { id: "vague-echelle", nom: "Le vague dépend du contexte et de l'échelle" },
     { id: "sorite", nom: "Le sorite d'Eubulide : forme et variantes" },
     { id: "limites", nom: "Cas limites et vague d'ordre supérieur" },
     { id: "episte", nom: "L'épistémicisme (Williamson)" },
@@ -41,6 +42,14 @@ export const vague: Chapitre = {
           t: [
             "« Grand » est vague : 2 m est grand, 1 m 50 ne l'est pas, mais 1 m 78 ? « Chauve », « tas », « mince », « proche », « tôt » le sont aussi. « Être un nombre premier », « avoir exactement deux enfants » ne le sont pas : chaque entier est premier ou ne l'est pas.",
             "Le vague touche aussi des termes sans échelle numérique évidente (« jeu », « religion », « fleuve », « montagne » : où finit la colline ?) et des termes à plusieurs critères (« intelligent », « sain »).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Vague et échelle : « hexagonale », « longtemps »",
+          t: [
+            "« La France est hexagonale » est vraie à l'échelle d'une carte scolaire et contestable à celle du cadastre, où la côte est découpée : la vérité d'un énoncé approximatif dépend de l'**échelle** retenue, donc de l'intention du locuteur. Le vague n'est pas seulement dans les mots : il tient aussi au contexte.",
+            "« La Terre existe depuis longtemps » est trop imprécis pour être tenu pour vrai ou pour faux : « longtemps » n'a pas de seuil. Une pratique rigoureuse de l'argumentation écarte de tels énoncés de la démonstration. Le cas rappelle le sorite : où fixer la limite ?",
           ],
         },
         {
@@ -295,6 +304,19 @@ export const vague: Chapitre = {
       ],
     },
     {
+      id: "fv1",
+      niveau: 1,
+      notions: ["vague-echelle"],
+      type: "qcm",
+      question: "« La France est hexagonale » : pourquoi cette phrase est-elle vague ?",
+      options: [
+        { t: "Sa vérité dépend de l'échelle : vraie sur une carte scolaire, contestable à celle du cadastre.", juste: true, pourquoi: "Le vague dépend du contexte." },
+        { t: "Parce que « France » est ambigu.", pourquoi: "Ce n'est pas le point." },
+        { t: "Parce qu'elle est fausse.", pourquoi: "Elle est vraie à une certaine échelle." },
+        { t: "Parce qu'elle est générale.", pourquoi: "Générale ne veut pas dire vague." },
+      ],
+    },
+    {
       id: "v5",
       niveau: 2,
       notions: ["sorite"],
@@ -492,6 +514,15 @@ export const vague: Chapitre = {
       formule: "p → q",
       valuation: { p: 0.9, q: 0.85 },
       consigne: "Les mêmes degrés, mais avec l'implication de Gödel.",
+    },
+    {
+      id: "fv2",
+      niveau: 2,
+      notions: ["vague-echelle"],
+      type: "vraifaux",
+      affirmation: "« La Terre existe depuis longtemps » est trop imprécise pour être tenue pour vraie ou fausse, car « longtemps » n'a pas de seuil.",
+      juste: true,
+      pourquoi: "Le cas rappelle le sorite.",
     },
     {
       id: "v20",

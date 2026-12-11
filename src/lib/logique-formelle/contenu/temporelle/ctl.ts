@@ -30,6 +30,14 @@ const structureGuichet: StructureCTL = {
   initiaux: ["i"],
 };
 
+/** Un état initial qui peut boucler sur lui-même ou aller vers un état b qui boucle : EF b est vraie, AF b est fausse. */
+const structureBoucle: StructureCTL = {
+  etats: ["s0", "s1"],
+  transitions: [["s0", "s0"], ["s0", "s1"], ["s1", "s1"]],
+  etiquettes: { s0: [], s1: ["b"] },
+  initiaux: ["s0"],
+};
+
 const brut: Chapitre = {
   id: "ctl",
   titre: "CTL : le temps arborescent",
@@ -48,6 +56,7 @@ const brut: Chapitre = {
     { id: "points-fixes", nom: "Développements de point fixe" },
     { id: "lois", nom: "Lois : distributivité et commutation des opérateurs" },
     { id: "proprietes", nom: "Propriétés usuelles : sûreté, vivacité, atteignabilité, réinitialisation" },
+    { id: "accessibilite", nom: "« Accessibilité » : atteignable (EF b) ou inévitable (AF b)" },
     { id: "equite", nom: "Équité en CTL : ce qu'elle ne sait pas dire, CTL équitable" },
     { id: "ltl-ctl", nom: "LTL contre CTL : AF AG p et F G p" },
     { id: "ctl-etoile", nom: "CTL* : la logique qui contient LTL et CTL" },
@@ -294,6 +303,20 @@ const brut: Chapitre = {
           b: "ex",
           titre: "inévitable et possible",
           t: "Dans le guichet : $EF a$ est vraie dans les quatre états (on peut toujours finir par arriver en $s$). $AF a$ n'est vraie qu'en $s$ : depuis $i$, le système peut rester au repos pour toujours, et depuis $w$ il peut attendre pour toujours. Un seul chemin qui évite $a$ pour toujours (repos éternel, attente éternelle) suffit à rendre « inévitable » faux.",
+        },
+        {
+          b: "rem",
+          titre: "le mot « accessibilité »",
+          t: [
+            "Les cours ne s'entendent pas sur ce que veut dire « un état intéressant sera toujours atteint dans le futur ». Chez certains, l'**accessibilité** (*reachability*) dit qu'un bon état est atteignable sur *au moins un* chemin : c'est $EF b$. Chez d'autres, elle dit qu'il est atteint sur *tous* les chemins, c'est-à-dire l'**inévitabilité** : $AF b$, ou $F b$ en LTL, qui quantifie sur tous les chemins. Les deux sont différentes.",
+          ],
+        },
+        {
+          b: "ctl",
+          structure: structureBoucle,
+          formules: ["EF b", "AF b"],
+          titre: "Possible, mais pas inévitable",
+          legende: "L'état initial s0 peut boucler sur lui-même pour toujours, ou aller en s1, où $b$ est vraie. $EF b$ est vraie partout (on peut atteindre $b$), $AF b$ ne l'est qu'en s1 : le chemin qui boucle en s0 n'atteint jamais $b$.",
         },
         {
           b: "h",
@@ -883,6 +906,44 @@ const exercices: Exercice[] = [
     type: "ctl",
     structure: structureGuichet,
     formule: "AG(r → AF a) ∨ EF a",
+  },
+  {
+    id: "ctl50",
+    niveau: 2,
+    notions: ["accessibilite", "proprietes"],
+    type: "ctl",
+    structure: structureBoucle,
+    formule: "EF b",
+  },
+  {
+    id: "ctl51",
+    niveau: 3,
+    notions: ["accessibilite", "proprietes"],
+    type: "ctl",
+    structure: structureBoucle,
+    formule: "AF b",
+  },
+  {
+    id: "ctl52",
+    niveau: 2,
+    notions: ["accessibilite"],
+    type: "qcm",
+    question: "Un cours dit : « l'état b est accessible depuis l'état initial ». Quelle lecture est une inévitabilité, et non une simple possibilité ?",
+    options: [
+      { t: "$AF b$ : sur tous les chemins, $b$ finit par arriver.", juste: true, pourquoi: "L'inévitabilité quantifie sur tous les chemins ; dans la structure à boucle, elle échoue en s0." },
+      { t: "$EF b$ : sur au moins un chemin, $b$ arrive.", pourquoi: "C'est l'atteignabilité, ou possibilité." },
+      { t: "$EG b$ : sur un chemin, $b$ reste vraie.", pourquoi: "Cette formule parle d'un invariant sur un chemin." },
+      { t: "$AG b$ : $b$ est toujours vraie.", pourquoi: "Elle dit que $b$ est vraie dans tous les états atteignables, ce qui est bien plus fort." },
+    ],
+  },
+  {
+    id: "ctl53",
+    niveau: 3,
+    notions: ["accessibilite"],
+    type: "vraifaux",
+    affirmation: "Si $AF b$ est vraie en un état, alors $EF b$ l'est aussi.",
+    juste: true,
+    pourquoi: "Si $b$ finit par arriver sur tous les chemins, elle arrive en particulier sur un chemin (il en existe un, la relation étant totale). La réciproque est fausse, comme le montre l'état initial de la structure à boucle.",
   },
 ];
 

@@ -19,6 +19,9 @@ export const carre: Chapitre = {
     { id: "portee-existentielle", nom: "La portée existentielle (point de vue traditionnel)" },
     { id: "point-de-vue-booleen", nom: "Le point de vue booléen : ce qui reste du carré" },
     { id: "hexagone", nom: "L'hexagone de Blanché : U et Y" },
+    { id: "antonymes", nom: "Les mots opposés : contradictoires, contraires, scalaires, polaires, réciproques" },
+    { id: "preuve-relations", nom: "Déduire les relations du carré à partir des contradictoires" },
+    { id: "singuliere-indefinie", nom: "Singulières et indéfinies dans l'opposition" },
   ],
   sections: [
     {
@@ -67,7 +70,36 @@ export const carre: Chapitre = {
           t: [
             "Aristote étudie les oppositions entre propositions dans *De l'interprétation* (chapitre 7) : il y distingue les « contradictoires » et les « contraires ». La figure du carré, elle, n'est pas d'Aristote. On la trouve chez Apulée (IIᵉ siècle) puis chez Boèce (VIᵉ siècle), qui la transmet au Moyen Âge, où elle devient un outil classique de l'enseignement de la logique.",
             "Le nom **subcontraires** (en latin *subcontrariae*) dit qu'elles sont « sous » les contraires dans le dessin ; **subalternes** (« placées sous l'autre ») dit que la particulière est sous l'universelle.",
+            "La *Logique* de Port-Royal (1662) associe aux quatre sortes de propositions les lettres A, E, I, O et dresse le carré avec toutes les relations de vérité (contradictoires, contraires, subcontraires, subalternes), établies de manière exhaustive. Elles s'y démontrent à partir des seules contradictoires (voir la section suivante).",
           ],
+        },
+        {
+          b: "h",
+          t: "Les mots opposés : contradictoires, contraires, réciproques",
+        },
+        {
+          b: "p",
+          t: "La langue elle-même range les mots en couples d'opposés, et le carré sert à les trier. Un test suffit : se demande-t-on si, en niant l'un, on affirme l'autre, et s'il existe un milieu ?",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Contradictoires", t: "Pas de milieu : nier l'un, c'est affirmer l'autre. *Pair* et *impair* pour les entiers, *présent* et *absent* à l'appel. Comme A et O sur le carré." },
+            { titre: "Contraires", t: "Jamais ensemble, mais un milieu est possible : *blanc* et *noir* (le gris), *bon* et *méchant* (ni l'un ni l'autre). Nier l'un n'affirme pas l'autre. Comme A et E." },
+            { titre: "Scalaires", t: "Des contraires qui se mesurent sur une échelle : *chaud* et *froid* (le tiède), *grand* et *petit*, *haut* et *bas*. Le comparatif (« plus chaud ») trahit le milieu." },
+            { titre: "Polaires", t: "Les deux pôles d'un même axe, chacun se pensant par l'autre : *mâle* et *femelle*, *nord* et *sud*, *yin* et *yang*. Dans leur domaine ils épuisent les cas, comme des contradictoires ; hors de leur domaine, aucun ne convient (un caillou n'est ni mâle ni femelle)." },
+            { titre: "Réciproques", t: "Une même relation lue dans les deux sens : « x achète à y » équivaut à « y vend à x » ; *prêter* et *emprunter*, *parent* et *enfant*. Ce ne sont pas des propositions opposées : l'une se déduit de l'autre." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "contraire ou réciproque ?",
+          t: "Deux mots qui s'opposent par le sens ne sont pas toujours réciproques : *bon* et *méchant* sont des contraires (rien n'oblige à être l'un ou l'autre), non des réciproques, car « x est bon pour y » ne se lit pas « y est méchant pour x ». Le test de la réciproque est l'échange des deux places : acheter de x à y, c'est vendre de y à x.",
+        },
+        {
+          b: "rem",
+          titre: "Antonymie, antithèse, antinomie",
+          t: "Trois mots proches, trois niveaux. L'**antonymie** oppose deux *mots* de sens contraire (le lexique). L'**antithèse** oppose deux *idées* dans une même phrase ou un même discours (la rhétorique). L'**antinomie** est un conflit entre deux *propositions* opposées dont chacune paraît démontrée, comme les antinomies de la raison pure chez Kant. Seule la dernière relève du carré : c'est une opposition de propositions.",
         },
       ],
     },
@@ -111,6 +143,16 @@ export const carre: Chapitre = {
           b: "piege",
           titre: "indéterminé ne veut pas dire faux",
           t: "Dans chaque case, l'*indéterminé* n'est pas « faux ». Si A est fausse, on **ne peut pas** conclure que E est vraie : dans un monde où la moitié des philosophes seulement sont sages, A et E sont toutes deux fausses. De même, I vraie n'entraîne pas O, ni l'inverse.",
+        },
+        {
+          b: "thm",
+          nom: "Les relations se déduisent des contradictoires",
+          t: "Au point de vue traditionnel (sujet non vide), il suffit de connaître les contradictoires A–O et E–I et les deux subalternations A ⇒ I et E ⇒ O pour retrouver les autres relations : A et E ne sont jamais vraies ensemble, I et O ne sont jamais fausses ensemble.",
+          preuve: [
+            "*Les contraires A et E.* Si A est vraie, sa contradictoire O est fausse. Or E entraîne O (subalternation) : si E était vraie, O le serait aussi, contradiction. Donc E est fausse. A et E ne sont jamais vraies ensemble.",
+            "*Les subcontraires I et O.* Si I est fausse, sa contradictoire E est vraie. Or E entraîne O : O est vraie. Donc I et O ne sont jamais fausses ensemble.",
+            "Dans « Quelque homme est juste » et « Quelque homme n'est pas juste », « quelque homme » ne désigne pas les mêmes individus : les deux propositions peuvent être vraies ensemble, sans contradiction. Au point de vue booléen, la subalternation E ⇒ O disparaît (si S est vide, E est vraie et O fausse) et la preuve s'arrête : on le vérifiera à la section suivante.",
+          ],
         },
       ],
     },
@@ -224,6 +266,21 @@ export const carre: Chapitre = {
           titre: "réfuter n'est pas contredire par l'excès",
           t: "Quand on réfute une affirmation générale (« Tous les politiciens mentent »), un seul contre-exemple suffit : c'est O, pas E. Vouloir rétorquer « Aucun politicien ne ment » est une **surenchère** qui prête à l'adversaire une thèse plus forte que la sienne. La même exigence vaut dans l'autre sens.",
         },
+        {
+          b: "piege",
+          titre: "sans mot de quantité, pas de contradictoire",
+          t: "« L'homme est blanc » et « L'homme n'est pas blanc » (le sujet est général mais sans mot de quantité) peuvent être vraies en même temps, comme I et O : la seconde semble dire « nul homme n'est blanc », elle ne le dit pas. Il faut d'abord préciser la quantité (« Tout homme… » ou « Quelque homme… ») pour obtenir une vraie contradictoire. Aristote le note dans *De l'interprétation* (7).",
+        },
+        {
+          b: "rem",
+          titre: "la singulière : une contradictoire sans milieu",
+          t: "« Socrate est blanc » et « Socrate n'est pas blanc » sont contradictoires : exactement l'une est vraie. La tradition range les singulières avec les universelles (voir le chapitre « Les propositions catégoriques »), mais elles ne se comportent pas comme A et E, qui sont seulement contraires : un individu n'a pas de parties, il n'y a donc pas de milieu où une moitié des Socrate serait blanche. La singulière joue à la fois le rôle de A et celui de I, et le carré se réduit à une seule paire de contradictoires.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi la logique moderne ne garde que la contradiction",
+          t: "La contrariété et la subcontrariété se définissent pour des paires dont l'une est universelle et l'autre particulière, et dépendent de la quantité et de l'existence du sujet. La contradiction, elle, se définit pour **toute** proposition par le seul échange du vrai et du faux, sans regarder sa structure interne : c'est pourquoi les mathématiques ne conservent que celle-ci (la négation).",
+        },
       ],
     },
     {
@@ -265,6 +322,11 @@ export const carre: Chapitre = {
           b: "rem",
           titre: "un gain : le « troisième terme »",
           t: "Le carré ne connaissait que l'opposition entre « tout » et « rien », et ne pouvait nommer la situation intermédiaire. Y nomme cet entre-deux : les S sont *partagés*. L'hexagone met à jour une structure en **trois** (tout, rien, partagé) que le carré cachait. Blanché montre que la même figure organise d'autres familles de concepts : nécessaire, impossible, contingent (A, E, Y), possible, non nécessaire, et la disjonction « nécessaire ou impossible » (U) en logique des modalités.",
+        },
+        {
+          b: "rem",
+          titre: "une critique de la logique par la logique",
+          t: "Blanché ne se contente pas d'ajouter deux sommets : il critique d'abord le carré traditionnel (celui d'Apulée), qu'il juge insuffisant, avant d'introduire l'hexagone (*Structures intellectuelles*, 1966). Cette démarche est typique : les logiques alternatives et les nouveaux axiomes se justifient en montrant ce que la logique standard laisse échapper. La logique elle-même obéit à la méthode qu'elle étudie : on la corrige par comparaison.",
         },
         {
           b: "rem",
@@ -341,6 +403,18 @@ export const carre: Chapitre = {
         { t: "Quelque élève n'est pas présent.", pourquoi: "Cette proposition (O) n'a pas de lien nécessaire avec la négation de E." },
       ],
     },
+    {
+      id: "c43",
+      niveau: 2,
+      notions: ["antonymes"],
+      type: "qcm",
+      question: "Pour les entiers, « pair » et « impair » sont des opposés de quel type ?",
+      options: [
+        { t: "Contradictoires.", juste: true, pourquoi: "Un entier est pair ou impair, jamais les deux, et il n'y a pas de milieu : nier l'un affirme l'autre." },
+        { t: "Contraires.", pourquoi: "Des contraires admettent un milieu (blanc et noir : le gris). Il n'y a pas d'entier ni pair ni impair." },
+        { t: "Réciproques.", pourquoi: "Des réciproques sont les deux lectures d'une même relation (acheter et vendre), pas deux propriétés exclusives." },
+      ],
+    },
     { id: "c19", niveau: 3, notions: ["point-de-vue-booleen", "subalternes"], type: "opposition", de: "A", vers: "I", pointDeVue: bool },
     { id: "c20", niveau: 3, notions: ["point-de-vue-booleen", "contraires"], type: "opposition", de: "A", vers: "E", pointDeVue: bool },
     { id: "c21", niveau: 3, notions: ["point-de-vue-booleen", "subcontraires"], type: "opposition", de: "I", vers: "O", pointDeVue: bool },
@@ -378,6 +452,39 @@ export const carre: Chapitre = {
       affirmation: "Au point de vue booléen, A et E peuvent être vraies en même temps.",
       juste: true,
       pourquoi: "Si S est vide, « Tout S est P » et « Aucun S n'est P » sont toutes deux vraies, faute de contre-exemple : A et E ne sont plus contraires.",
+    },
+    {
+      id: "c44",
+      niveau: 3,
+      notions: ["antonymes"],
+      type: "qcm",
+      question: "« Bon » et « méchant » sont des opposés de quel type ?",
+      options: [
+        { t: "Contraires : on ne peut être les deux à la fois, mais on peut n'être ni l'un ni l'autre.", juste: true, pourquoi: "Il existe un milieu (une action indifférente) : nier l'un n'affirme pas l'autre." },
+        { t: "Contradictoires : nier l'un, c'est affirmer l'autre.", pourquoi: "Ce serait vrai sans milieu. Or une chose peut n'être ni bonne ni méchante." },
+        { t: "Réciproques : « x est bon pour y » se lit « y est méchant pour x ».", pourquoi: "Cette équivalence est fausse : les deux mots ne sont pas les deux sens d'une même relation." },
+      ],
+    },
+    {
+      id: "c45",
+      niveau: 3,
+      notions: ["antonymes"],
+      type: "qcm",
+      question: "Quelle paire est formée de deux réciproques ?",
+      options: [
+        { t: "Prêter et emprunter.", juste: true, pourquoi: "« x prête à y » équivaut à « y emprunte à x » : une relation, deux sens de lecture." },
+        { t: "Grand et petit.", pourquoi: "Ce sont des contraires scalaires, avec un milieu." },
+        { t: "Pair et impair.", pourquoi: "Ce sont des contradictoires." },
+      ],
+    },
+    {
+      id: "c46",
+      niveau: 3,
+      notions: ["singuliere-indefinie"],
+      type: "vraifaux",
+      affirmation: "« Socrate est blanc » et « Socrate n'est pas blanc » sont contradictoires : exactement l'une des deux est vraie.",
+      juste: true,
+      pourquoi: "Un individu n'a pas de parties : il est blanc ou il ne l'est pas, sans milieu. C'est ce qui distingue la singulière de la paire A–E, qui n'est que contraire.",
     },
     { id: "c30", niveau: 4, notions: ["subalternes"], type: "opposition", de: "I", vers: "A", pointDeVue: trad },
     { id: "c31", niveau: 4, notions: ["contraires", "point-de-vue-booleen"], type: "opposition", de: "E", vers: "A", pointDeVue: bool },
@@ -431,6 +538,30 @@ export const carre: Chapitre = {
       affirmation: "Au point de vue traditionnel, si I est vraie, on peut en déduire que O est vraie.",
       juste: false,
       pourquoi: "Les subcontraires peuvent être vraies ensemble, mais la vérité de l'une ne dit rien de l'autre : O est indéterminée. C'est lorsque l'une est *fausse* que l'autre est vraie.",
+    },
+    {
+      id: "c47",
+      niveau: 4,
+      notions: ["singuliere-indefinie"],
+      type: "qcm",
+      question: "« L'homme est blanc » et « L'homme n'est pas blanc », sans mot de quantité, peuvent-elles être vraies ensemble ?",
+      options: [
+        { t: "Oui : elles se comportent comme I et O, car « l'homme » peut vouloir dire « certains hommes ».", juste: true, pourquoi: "Sans mot de quantité, la négation d'une indéfinie n'est pas une contradictoire. Il faut préciser la quantité avant de contredire." },
+        { t: "Non : l'une est la contradictoire de l'autre.", pourquoi: "Ce serait vrai pour « Tout homme est blanc » et « Quelque homme n'est pas blanc », non pour des indéfinies." },
+        { t: "Non : elles sont contraires, comme A et E.", pourquoi: "Rien n'indique qu'il s'agit de tous les hommes : la lecture universelle n'est pas imposée." },
+      ],
+    },
+    {
+      id: "c48",
+      niveau: 4,
+      notions: ["preuve-relations", "contraires"],
+      type: "qcm",
+      question: "Pour prouver que A et E ne sont jamais vraies ensemble (point de vue traditionnel), de quoi se sert-on ?",
+      options: [
+        { t: "De la contradictoire de A (O) et de la subalternation E ⇒ O.", juste: true, pourquoi: "Si A est vraie, O est fausse ; si E l'était aussi, E entraînerait O vraie : contradiction." },
+        { t: "De la seule définition des subcontraires.", pourquoi: "Les subcontraires sont I et O, et leur relation est une conséquence du même raisonnement, non son point de départ." },
+        { t: "De la conversion de E.", pourquoi: "La conversion échange sujet et prédicat ; elle n'intervient pas dans l'opposition de A et de E." },
+      ],
     },
     {
       id: "c37",
@@ -493,6 +624,15 @@ export const carre: Chapitre = {
       dictionnaire: { E: "x est un élève", P: "x est présent" },
       attendue: "∃x(Ex ∧ Px) ∧ ∃x(Ex ∧ ¬Px)",
       explication: "C'est Y, la conjonction de I et de O.",
+    },
+    {
+      id: "c49",
+      niveau: 5,
+      notions: ["preuve-relations", "subcontraires"],
+      type: "vraifaux",
+      affirmation: "La preuve que I et O ne sont jamais fausses ensemble (I fausse donc E vraie donc O vraie) reste valable au point de vue booléen.",
+      juste: false,
+      pourquoi: "Elle passe par E ⇒ O, la subalternation, qui exige que le sujet soit non vide. Si S est vide, E est vraie, O est fausse, et I est fausse : I et O sont alors fausses ensemble.",
     },
   ],
 };

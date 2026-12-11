@@ -22,6 +22,7 @@ export const tableaux: Chapitre = {
     "L'algorithme des tableaux pour ALC : forme normale négative, règles ⊓, ⊔, ∃, ∀, clash, complétion ; terminaison, correction, complétude ; TBox générale et blocage ; complexité (PSPACE, EXPTIME).",
   notions: [
     { id: "principe", nom: "Le principe : chercher un modèle en le construisant" },
+    { id: "config-abox", nom: "Tableau par configurations d'ABox" },
     { id: "regles", nom: "Les quatre règles : ⊓, ⊔, ∃, ∀" },
     { id: "clash", nom: "Clash, branche fermée, tableau complet" },
     { id: "nondet", nom: "Le non-déterminisme de la règle ⊔ et le retour arrière" },
@@ -32,6 +33,7 @@ export const tableaux: Chapitre = {
     { id: "tbox-tab", nom: "Tableaux avec TBox acyclique et avec TBox générale" },
     { id: "blocage", nom: "Le blocage" },
     { id: "complexite", nom: "Complexité : PSPACE, EXPTIME" },
+    { id: "etendre-tableau", nom: "Étendre le tableau (rôles réflexifs, transitifs, nominaux)" },
     { id: "liens-modaux", nom: "Les tableaux d'ALC sont les arbres de la logique modale" },
   ],
   sections: [
@@ -137,6 +139,14 @@ export const tableaux: Chapitre = {
         {
           b: "p",
           t: "Voici encore le travail à faire sur une disjonction qui se résout par retour arrière : *(A ⊔ B) ⊓ (¬A ⊔ C) ⊓ (¬B ⊔ C) ⊓ ¬C*. L'individu est *A* ou *B* ; si *A*, alors par la deuxième disjonction *C* (puisque *¬A* contredirait *A*), qui contredit *¬C* ; si *B*, de même par la troisième. Les deux branches se ferment : *(A ⊔ B) ⊓ (¬A ⊔ C) ⊓ (¬B ⊔ C) ⊑ C*. C'est le raisonnement « par cas » de la logique propositionnelle, traité par l'arbre.",
+        },
+        {
+          b: "def",
+          titre: "version par configurations d'ABox",
+          t: [
+            "Le tableau se présente aussi sur des **ABox**. L'entrée est une ABox *A* en forme normale négative ; on maintient une **configuration** *S*, ensemble fini d'ABox (une par branche non encore explorée), initialement *{A}*. Une règle s'écrit *S, A[X] ⟶ S, A[Y₁] | … | A[Yₙ]* : si les assertions *X* figurent dans l'une des ABox *A* de *S*, on remplace *A* par *n* ABox, *A* étendue par *Y₁*, …, ou par *Yₙ*. La règle n'est applicable que si aucun *Yᵢ* n'est déjà inclus dans *A*.",
+            "Une règle à **une** conclusion est déterministe ; celle de ⊔ a deux conclusions et ouvre des branches. C'est la même méthode que le tableau d'étiquettes *L(x)*, avec une autre façon de tenir les comptes.",
+          ],
         },
       ],
     },
@@ -272,6 +282,14 @@ export const tableaux: Chapitre = {
           b: "piege",
           titre: "décidable ne veut pas dire facile",
           t: "Dire qu'ALC est « décidable » assure qu'il existe un programme qui s'arrête toujours ; il ne dit pas qu'il est rapide. PSPACE-complet veut dire que, sauf miracle de la théorie de la complexité, il n'y a pas d'algorithme polynomial. Mais la plupart des concepts rencontrés dans la pratique sont traités sans difficulté : le pire cas est atteint par des concepts conçus pour cela, comme les chaînes de disjonctions et de restrictions entrelacées.",
+        },
+        {
+          b: "h",
+          t: "Étendre l'algorithme",
+        },
+        {
+          b: "liste",
+          items: ["**Rôle réflexif** *R* : tout individu est son propre *R*-successeur ; on ajoute la règle « si *(∀R.C)(a)* est dans l'ABox, ajouter *C(a)* ».", "**Rôle transitif** *R* : la règle ∀ est étendue : si *(∀R.C)(a)* et *R(a, b)*, on ajoute *C(b)* et aussi *(∀R.C)(b)*, puisque les *R*-successeurs de *b* sont des *R*-successeurs de *a*.", "**Cardinalités qualifiées** : règles pour créer jusqu'à *n* successeurs distincts et pour **fusionner** (égalité) quand on dépasse la borne.", "**Indécidabilité** : combiner des cardinalités avec des rôles transitifs (non simples) rend la satisfiabilité indécidable ; c'est la raison de la restriction aux rôles simples dans SROIQ.", "**Nominaux** : le constructeur « un parmi » *{a₁, …, aₙ}* a pour extension *{a₁ᴵ, …, aₙᴵ}* ; par exemple *Pers ≡ {Alice, Bob, Charles}*.", "**Domaines concrets** : comparer à des entiers, par exemple *Adulte ≡ Pers ⊓ ∃ageDe.≥18*."],
         },
         {
           b: "retenir",
@@ -532,6 +550,32 @@ export const tableaux: Chapitre = {
     },
     /* ---- niveau 4 ---- */
     {
+      id: "dt1",
+      niveau: 3,
+      notions: ["config-abox"],
+      type: "qcm",
+      question: "Dans la version « par configurations », que remplace une règle à deux conclusions (cas de ⊔) ?",
+      options: [
+        { t: "Une ABox de la configuration par deux ABox, chacune étendue d'une conclusion.", juste: true, pourquoi: "La règle ouvre deux branches." },
+        { t: "Une ABox par une seule ABox.", pourquoi: "Ce serait une règle déterministe." },
+        { t: "La configuration entière par une seule ABox.", pourquoi: "La configuration est un ensemble de branches." },
+        { t: "Aucune ABox.", pourquoi: "Sinon la règle ne ferait rien." },
+      ],
+    },
+    {
+      id: "dt3",
+      niveau: 3,
+      notions: ["etendre-tableau"],
+      type: "qcm",
+      question: "Pour un rôle transitif *R*, que fait la règle ∀ étendue sur *(∀R.C)(a)* et *R(a, b)* ?",
+      options: [
+        { t: "Elle ajoute *C(b)* et aussi *(∀R.C)(b)*.", juste: true, pourquoi: "Les *R*-successeurs de *b* sont des *R*-successeurs de *a*." },
+        { t: "Elle ajoute seulement *C(b)*.", pourquoi: "C'est la règle ordinaire, insuffisante pour un rôle transitif." },
+        { t: "Elle supprime *R(a, b)*.", pourquoi: "Une règle de tableau ne supprime rien." },
+        { t: "Elle crée un nouvel individu.", pourquoi: "C'est le rôle de la règle ∃." },
+      ],
+    },
+    {
       id: "r25",
       niveau: 4,
       notions: ["blocage", "tbox-tab"],
@@ -605,6 +649,24 @@ export const tableaux: Chapitre = {
       c: "Père",
       d: "¬Mère",
       tbox: ["Femme ⊑ Personne", "Homme ⊑ Personne ⊓ ¬Femme", "Mère ≡ Femme ⊓ ∃aEnfant.Personne", "Père ≡ Homme ⊓ ∃aEnfant.Personne", "Parent ≡ Mère ⊔ Père", "GrandParent ≡ Parent ⊓ ∃aEnfant.Parent"],
+    },
+    {
+      id: "dt2",
+      niveau: 4,
+      notions: ["config-abox"],
+      type: "vraifaux",
+      affirmation: "Une règle est applicable même si l'un de ses *Yᵢ* est déjà inclus dans l'ABox.",
+      juste: false,
+      pourquoi: "Elle n'est applicable que si aucun *Yᵢ* n'y est déjà inclus : sinon on ne ferait que redonner la même ABox.",
+    },
+    {
+      id: "dt4",
+      niveau: 4,
+      notions: ["etendre-tableau"],
+      type: "vraifaux",
+      affirmation: "Combiner des cardinalités avec des rôles transitifs non simples rend la satisfiabilité indécidable.",
+      juste: true,
+      pourquoi: "D'où la restriction aux rôles simples dans SROIQ.",
     },
     {
       id: "r32",

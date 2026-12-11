@@ -44,6 +44,10 @@ export const conditionnels: Chapitre = {
     { id: "typologie", nom: "Autres « si » : concessifs, « biscuits », antécédents impossibles" },
     { id: "indicatif-debat", nom: "Que faire des indicatifs ? Matériel, Stalnaker, Adams" },
     { id: "trois-si", nom: "→, ⥽, □→, ◇→ : trois portées pour « si… alors »" },
+    { id: "ducrot", nom: "« Si » comme deux actes (Ducrot) et « si » de pertinence" },
+    { id: "hypothetique", nom: "Proposition conditionnelle et proposition hypothétique" },
+    { id: "elvis", nom: "Contrefactuels à antécédent faux : kangourous et Elvis" },
+    { id: "notation-fleche", nom: "Autres notations du conditionnel (⇒, >)" },
   ],
   sections: [
     {
@@ -184,6 +188,14 @@ export const conditionnels: Chapitre = {
         {
           b: "p",
           t: "Trois autres lois de $→$ (la monotonie, la transitivité et la contraposition) ne tiennent pas non plus pour les contrefactuels : on les passe en revue, avec leurs contre-modèles, dans le chapitre « Ce qui ne vaut plus ».",
+        },
+        {
+          b: "ex",
+          titre: "Les kangourous et Elvis",
+          t: [
+            "« Si les kangourous n'avaient pas de queue, ils tomberaient à la renverse. » « Si Elvis était vivant, il serait président des États-Unis. » « Si Elvis était vivant, il ne serait pas vivant. » Ce sont des contrefactuels : leur antécédent est **faux** par construction (les kangourous ont une queue, Elvis est mort).",
+            "Lu comme $φ → ψ$, chacun serait vrai, puisque l'antécédent est faux ; la dernière phrase le serait aussi bien que la première. Or on juge la première plausible, la deuxième douteuse et la troisième absurde. On évalue plutôt le conséquent dans les mondes **les plus proches** où l'antécédent est vrai : ceux où les kangourous n'ont pas de queue, ceux où Elvis vit encore. Au passage : $→$ n'exige **aucun lien** entre antécédent et conséquent, ce qui est son défaut général pour rendre le « si… alors » de la langue.",
+          ],
         },
       ],
     },
@@ -343,6 +355,27 @@ export const conditionnels: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "Ducrot : « si » comme deux actes",
+          t: [
+            "Pour Oswald Ducrot (*Dire et ne pas dire*, 1972), « si $p$, $q$ » n'exprime pas d'abord une cause ou une condition. Le locuteur accomplit **deux actes** : (1) il demande d'**imaginer** $p$ ; (2) il **affirme** $q$ dans la situation imaginée. On entend une dépendance entre $p$ et $q$ parce qu'on voit mal pourquoi quelqu'un ferait précéder son affirmation d'une supposition s'il n'y avait aucun lien.",
+            "Grammaticalement, « si » est une conjonction de subordination (subordonnée $p$, principale $q$) ; l'analyse de Ducrot est **pragmatique** : elle explique l'impression de lien sans l'inscrire dans les conditions de vérité.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Le « si » de pertinence : contraposée absurde",
+          t: [
+            "« Si tu as soif, il y a de la bière au frigo. » La contraposée, « s'il n'y a pas de bière au frigo, tu n'as pas soif », est absurde : le « si » ne donne pas une condition d'existence de la bière, mais une condition de **pertinence** de l'affirmation (c'est le cas du conditionnel « biscuit » ci-dessus).",
+            "Un cas voisin en mathématiques : « si $x$ et $y$ sont strictement positifs, *ln(xy) = ln x + ln y* ». Pour *x* ≤ 0, *ln x* n'a pas de sens : la conclusion n'est alors ni vraie ni fausse, ce n'est donc pas une implication au sens strict. On préfère l'énoncé universel « pour tous *x*, *y* > 0, … ».",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Conditionnelle et hypothétique : une distinction de Panis",
+          t: "Dans *La démonstration dialectique*, Panis oppose la proposition **conditionnelle** (« si l'eau bout, elle s'évapore », que l'on peut affirmer catégoriquement parce qu'elle exprime une nécessité) à la proposition **hypothétique** (« supposons que *si A alors B* », faite pour voir où mène la supposition). Il rapproche, avec réserve, la distinction de celle entre modalités *de re* (la nécessité porte sur les choses) et *de dicto* (elle porte sur la proposition). Le rapprochement est discutable : les logiciens médiévaux appellent aussi « hypothétiques » les propositions composées (conditionnelle, disjonctive, conjonctive), et la distinction de Panis est d'ordre **pragmatique** (affirmée ou supposée) plutôt que logique. Les logiciens eux-mêmes ne l'ont pas toujours faite (Lambert, *Neues Organon*, 1764).",
+        },
+        {
           b: "p",
           t: "Il reste que, même parmi les « vrais » conditionnels, on ne s'entend pas sur la sémantique des indicatifs. Trois positions principales existent.",
         },
@@ -357,6 +390,11 @@ export const conditionnels: Chapitre = {
         {
           b: "p",
           t: "Deux autres éclairages complètent ce tableau. **Angelika Kratzer** (« Conditionals », 1986) soutient que « si » n'est pas un connecteur : il **restreint** le domaine d'un opérateur modal, explicite (« probablement », « nécessairement ») ou sous-entendu. Un conditionnel nu est alors un « serait » ou un « doit » dont la base modale est réduite aux mondes où l'antécédent est vrai. Cette analyse par **restricteur** rapproche les deux sortes de « si » : ils ne diffèrent que par la base modale choisie. D'autre part, **Allan Gibbard** (1981) imagine deux témoins également bien informés, mais sur des points différents, qui affirment l'un « s'il a suivi, il a gagné », l'autre « s'il a suivi, il a perdu » (cas dit de *Sly Pete*) : chacun a raison d'asserter son indicatif, sans que l'autre le contredise. Le conditionnel semble donc relatif à l'information de celui qui parle, ce qui rend douteux qu'un indicatif ait des conditions de vérité absolues.",
+        },
+        {
+          b: "rem",
+          titre: "Autres notations du conditionnel",
+          t: "Dans une partie de la littérature d'intelligence artificielle (Chellas, Lamarre, Raddaoui), le conditionnel s'écrit *φ ⇒ ψ*, où *φ* est l'**antécédent** et *ψ* la **conclusion** : c'est le même opérateur que $φ □→ ψ$ de Lewis ; Stalnaker écrit *A > B*. Il ne faut confondre ce *⇒* ni avec l'implication matérielle $→$, ni avec le « implique » du métalangage.",
         },
         {
           b: "retenir",
@@ -586,6 +624,45 @@ export const conditionnels: Chapitre = {
       pourquoi: "$l → ¬t$ est vraie : son antécédent est faux en ce monde. $l □→ ¬t$ est fausse : dans le monde le plus proche où je lâche le verre, il tombe. L'implication matérielle ne regarde que le monde actuel ; le contrefactuel regarde le monde le plus proche."
     },
     {
+      id: "kd1",
+      niveau: 2,
+      notions: ["ducrot"],
+      type: "qcm",
+      question: "Selon Ducrot, que fait un locuteur qui dit « si $p$, $q$ » ?",
+      options: [
+        { t: "Deux actes : demander d'imaginer $p$, puis affirmer $q$ dans la situation imaginée.", juste: true, pourquoi: "L'impression de dépendance vient de ce qu'on voit mal l'intérêt d'une supposition sans lien." },
+        { t: "Il affirme que $p$ cause $q$.", pourquoi: "Pour Ducrot, « si » n'exprime pas d'abord une cause." },
+        { t: "Il affirme $p ∧ q$.", pourquoi: "Il ne s'engage pas sur $p$." },
+        { t: "Il nie $p$.", pourquoi: "Il ne dit rien de la vérité de $p$." },
+      ],
+    },
+    {
+      id: "kd5",
+      niveau: 2,
+      notions: ["elvis"],
+      type: "qcm",
+      question: "Pourquoi « si Elvis était vivant, il ne serait pas vivant » est-il vrai si on le lit comme $φ → ψ$ ?",
+      options: [
+        { t: "Parce que l'antécédent est faux, ce qui rend toute implication matérielle vraie.", juste: true, pourquoi: "C'est le défaut de $→$ pour les contrefactuels." },
+        { t: "Parce que le conséquent est vrai.", pourquoi: "Le conséquent est faux (Elvis ne serait pas vivant dans le monde où il l'est)." },
+        { t: "Parce que $φ → ψ$ exige un lien entre $φ$ et $ψ$.", pourquoi: "Au contraire, $→$ n'en exige aucun." },
+        { t: "Il n'est pas vrai sous cette lecture.", pourquoi: "Il l'est : antécédent faux." },
+      ],
+    },
+    {
+      id: "kd7",
+      niveau: 2,
+      notions: ["notation-fleche"],
+      type: "qcm",
+      question: "Dans la littérature d'IA citée, que note *α ⇒ β* ?",
+      options: [
+        { t: "Le conditionnel, même opérateur que $□→$ de Lewis (α antécédent, β conclusion).", juste: true, pourquoi: "Stalnaker note *A > B*." },
+        { t: "L'implication matérielle.", pourquoi: "Il ne faut pas la confondre avec $→$." },
+        { t: "Le « implique » du métalangage.", pourquoi: "Il s'agit d'un connecteur du langage objet." },
+        { t: "Un conditionnel probabiliste.", pourquoi: "Pas de probabilité en jeu." },
+      ],
+    },
+    {
       id: "c16",
       niveau: 3,
       notions: ["langage"],
@@ -711,6 +788,46 @@ export const conditionnels: Chapitre = {
       ]
     },
     {
+      id: "kd2",
+      niveau: 3,
+      notions: ["ducrot"],
+      type: "vraifaux",
+      affirmation: "La contraposée de « si tu as soif, il y a de la bière au frigo » (« s'il n'y a pas de bière, tu n'as pas soif ») est une conséquence acceptable.",
+      juste: false,
+      pourquoi: "Le « si » donne une condition de pertinence de l'affirmation, non une condition d'existence de la bière : la contraposée est absurde.",
+    },
+    {
+      id: "kd3",
+      niveau: 3,
+      notions: ["hypothetique"],
+      type: "qcm",
+      question: "Dans la distinction de Panis, que dit-on d'une proposition « hypothétique » ?",
+      options: [
+        { t: "C'est une supposition faite pour voir où elle mène : « supposons que si A alors B ».", juste: true, pourquoi: "Elle s'oppose à la conditionnelle, qu'on peut affirmer catégoriquement." },
+        { t: "C'est une conditionnelle qui exprime une nécessité, affirmée sans supposition.", pourquoi: "C'est la conditionnelle, non l'hypothétique." },
+        { t: "C'est une disjonction.", pourquoi: "Les médiévaux emploient aussi « hypothétique » pour les composées, mais ce n'est pas la distinction de Panis." },
+        { t: "C'est un contrefactuel.", pourquoi: "Il s'agit d'un acte (supposer), non d'un type de conditionnel." },
+      ],
+    },
+    {
+      id: "kd6",
+      niveau: 3,
+      notions: ["elvis"],
+      type: "vraifaux",
+      affirmation: "On évalue « si les kangourous n'avaient pas de queue, ils tomberaient » en regardant les mondes les plus proches où ils n'ont pas de queue.",
+      juste: true,
+      pourquoi: "C'est la lecture par similarité de Stalnaker et Lewis.",
+    },
+    {
+      id: "kd8",
+      niveau: 3,
+      notions: ["notation-fleche"],
+      type: "vraifaux",
+      affirmation: "Le > de Stalnaker et le $□→$ de Lewis sont deux notations pour la même sorte de conditionnel, mais deux sémantiques différentes.",
+      juste: true,
+      pourquoi: "Même rôle syntaxique ; sémantiques distinctes (monde le plus proche contre sphères).",
+    },
+    {
       id: "c25",
       niveau: 4,
       notions: ["typologie", "langage"],
@@ -757,6 +874,15 @@ export const conditionnels: Chapitre = {
         { t: "Le connecteur, qui devient $→$.", pourquoi: "Faux : on garde $□→$ dans les deux modèles." },
         { t: "Le monde actuel.", pourquoi: "Faux : c'est $w1$ dans les deux cas." },
       ],
+    },
+    {
+      id: "kd4",
+      niveau: 4,
+      notions: ["hypothetique"],
+      type: "vraifaux",
+      affirmation: "La distinction de Panis coïncide exactement avec la distinction modale *de re* / *de dicto*.",
+      juste: false,
+      pourquoi: "Le rapprochement est fait « sous toute réserve » : la distinction est pragmatique (affirmée ou supposée), et les médiévaux emploient « hypothétique » aussi pour les propositions composées.",
     },
     {
       id: "c29",

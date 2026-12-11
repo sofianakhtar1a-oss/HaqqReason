@@ -40,6 +40,7 @@ export const venn: Chapitre = {
     { id: "contre-modele", nom: "Le contre-modèle des syllogismes invalides" },
     { id: "existence", nom: "L'existence et le point de vue traditionnel" },
     { id: "venn-regles", nom: "Venn et règles : deux méthodes, le même verdict" },
+    { id: "croix-peirce", nom: "L'origine de la croix : un ajout de Peirce" },
   ],
   sections: [
     {
@@ -76,6 +77,11 @@ export const venn: Chapitre = {
           b: "rem",
           titre: "Venn et Boole",
           t: "Venn dessine l'algèbre de la logique de George Boole (1854) : une classe y peut être vide, et dire « Tout S est P », c'est dire que la classe « S qui n'est pas P » est vide. Ce point de vue est le **booléen** ; le chapitre le compare plus bas au point de vue **traditionnel**, où les classes sont supposées non vides.",
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient la croix",
+          t: "Dans les diagrammes de Venn d'origine, les régions vides sont ombrées, mais les régions habitées n'ont pas de marque propre. La croix qui note l'existence (le « quelque ») est un ajout de Charles Sanders Peirce, vers 1896, que les manuels mêlent souvent à la méthode de Venn.",
         },
       ],
     },
@@ -461,6 +467,27 @@ export const venn: Chapitre = {
         { t: "Non : la règle dit invalide, le diagramme valide.", pourquoi: "Les deux méthodes ne divergent jamais." },
         { t: "Non : le diagramme dit invalide, la règle valide.", pourquoi: "La règle du moyen distribué est violée (« mammifère » est prédicat de deux A)." },
       ],
+    },
+    {
+      id: "v41",
+      niveau: 3,
+      notions: ["croix-peirce", "conventions"],
+      type: "qcm",
+      question: "À qui doit-on la croix qui marque une région habitée dans les diagrammes de Venn ?",
+      options: [
+        { t: "À Charles Sanders Peirce (vers 1896), qui l'a ajoutée à la méthode de Venn.", juste: true, pourquoi: "Venn ombrait les régions vides, sans marque propre pour les régions habitées ; la croix existentielle est de Peirce." },
+        { t: "À Leonhard Euler, dans ses *Lettres à une princesse d'Allemagne*.", pourquoi: "Euler dessinait un cercle par classe et figurait directement les relations ; il ne marquait ni régions vides ni croix." },
+        { t: "À George Boole, dans son algèbre de la logique.", pourquoi: "Boole travaillait par équations de classes, sans dessin." },
+      ],
+    },
+    {
+      id: "v42",
+      niveau: 4,
+      notions: ["croix-peirce", "croix-ligne"],
+      type: "vraifaux",
+      affirmation: "Dans les diagrammes de Venn d'origine (1880), une proposition particulière se marquait déjà par une croix.",
+      juste: false,
+      pourquoi: "Venn ombrait les régions vides ; la croix pour l'existence est un ajout de Peirce, vers 1896. Les manuels mêlent les deux conventions, d'où l'impression qu'elles sont d'un même auteur.",
     },
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

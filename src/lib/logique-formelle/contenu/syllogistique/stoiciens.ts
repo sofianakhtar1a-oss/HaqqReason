@@ -15,6 +15,13 @@ export const stoiciens: Chapitre = {
     { id: "themata", nom: "Les thèmes (themata) et l'analyse des arguments" },
     { id: "argument", nom: "L'argument concluant et son conditionnel associé" },
     { id: "comparaison", nom: "Logique des propositions et logique des termes" },
+    { id: "formalisme-loi-regle", nom: "Plus formalistes qu'Aristote ; loi logique et règle d'inférence" },
+    { id: "dialectique-stoicienne", nom: "À quoi sert la logique ; les deux volets de la dialectique" },
+    { id: "consecutif-causal", nom: "Consécutif (puisque), causal (parce que), comparatif" },
+    { id: "diodore-temps", nom: "Le temps chez Diodore : l'implication quantifiée" },
+    { id: "pourquoi-cinq", nom: "Pourquoi cinq indémontrables et la substitution de variables" },
+    { id: "identite-stoicienne", nom: "Une évidence démontrée : « si le premier, le premier »" },
+    { id: "port-royal-connexion", nom: "Port-Royal et le critère de la connexion" },
   ],
   sections: [
     {
@@ -34,12 +41,22 @@ export const stoiciens: Chapitre = {
           ],
         },
         {
+          b: "histoire",
+          titre: "à quoi sert la logique, selon le Portique",
+          t: "Les stoïciens comptent la logique, avec la physique et l'éthique, parmi les parties de la philosophie, et la divisent en rhétorique (bien parler) et dialectique (discuter par questions et réponses). Selon Diogène Laërce, ils la justifient par quatre services : l'étude des syllogismes est très utile, car le syllogisme a un pouvoir démonstratif, contribue à la droite compréhension des propositions, met de l'ordre dans la compréhension des sciences et soutient la mémoire.",
+        },
+        {
           b: "def",
           titre: "lekton et axiôma",
           t: [
             "Pour les stoïciens, un signe linguistique renvoie à trois choses : le **son** ou la phrase écrite (corporels), l'**objet** désigné (corporel), et le **lekton**, ce qui est « dit », le contenu signifié, qui est **incorporel**. Un lekton complet est une phrase qui a un sens achevé.",
             "L'**axiôma** est le lekton complet qui est **vrai ou faux** : c'est ce que nous appelons une proposition. Les questions, les ordres et les souhaits sont des lekta complets mais ne sont pas des axiômata.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "deux volets de la dialectique",
+          t: "La dialectique stoïcienne a deux volets : l'un porte sur les **signifiants** (les sons, les mots, la grammaire), l'autre sur les **signifiés** (les *lekta*, sens incorporels). Les stoïciens veulent que les structures logiques s'accordent autant que possible avec les structures grammaticales : une phrase bien formée doit exprimer un axiôma bien formé. D'où leur souci des formes canoniques, présenté plus bas.",
         },
         {
           b: "p",
@@ -84,7 +101,7 @@ export const stoiciens: Chapitre = {
         {
           b: "rem",
           titre: "d'autres connecteurs",
-          t: "Les stoïciens connaissent aussi le **causal** (« puisque il fait jour, il fait clair » : vrai quand l'antécédent est vrai et que le conditionnel correspondant est vrai) et les connecteurs de comparaison (« plutôt que », « moins que »). Ces connecteurs ne jouent pas de rôle dans les schémas fondamentaux.",
+          t: "La liste de Diogène Laërce comprend aussi trois connecteurs qu'on range mal à la hâte. Le **consécutif** ou **inférentiel** (« puisqu'il fait jour, il fait clair ») est vrai quand son antécédent est vrai et que le conditionnel correspondant l'est : sa valeur dépend donc de celle du conditionnel, et du critère qu'on a choisi. Le **causal** (« parce qu'il fait jour, il fait clair ») dit que l'antécédent est la cause du conséquent : ne confonds pas « puisque » (qui constate une inférence) et « parce que » (qui énonce une cause). Le **comparatif** (« il fait plus jour que nuit ») compare deux degrés. Le causal et le comparatif ne se lisent pas sur les seules valeurs de vérité de leurs composantes (deux composantes vraies ne font pas une cause), et c'est pourquoi la logique stoïcienne proprement dite ne retient que la négation, le conditionnel, la conjonction et la disjonction, seuls connecteurs dont la valeur se lit sur celle des parties. Ces autres connecteurs ne jouent pas de rôle dans les schémas fondamentaux.",
         },
         {
           b: "h",
@@ -113,6 +130,24 @@ export const stoiciens: Chapitre = {
         },
         {
           b: "rem",
+          titre: "le temps comme variable : une implication quantifiée",
+          t: [
+            "Dans l'exemple « s'il est jour, je discute », la valeur dépend de l'instant où on l'énonce. On la rend fixe en lisant : pour tout instant *x*, si *x* est un jour, alors je discute en *x*.",
+            "C'est une implication précédée d'un quantificateur sur le temps, qui est vraie ou fausse tout court :",
+          ],
+        },
+        {
+          b: "formule",
+          f: "∀x(Jour(x) → Discute(x))",
+          legende: "Philon lit l'implication entre deux propositions, aux valeurs prises à un instant donné ; Diodore lit en réalité l'implication universellement quantifiée.",
+        },
+        {
+          b: "rem",
+          titre: "ce qui explique les trois définitions",
+          t: "Leur désaccord vient en grande partie de ce que les stoïciens parlaient à la fois de propositions qui varient avec le temps et de lois générales, sans avoir les outils pour séparer les deux. La logique des prédicats lève l'ambiguïté en distinguant l'implication entre propositions de l'implication quantifiée : $P → Q$ d'un côté, $∀x(Px → Qx)$ de l'autre.",
+        },
+        {
+          b: "rem",
           titre: "le possible selon Diodore",
           t: "Diodore appelle **possible** ce qui est ou sera vrai : le possible se mesure au temps, et ce qui ne se réalise jamais est impossible. Cette conception, qu'il défend par l'argument dominateur, est étudiée dans la logique modale (chapitre « Des mégariques à Kripke »).",
         },
@@ -120,6 +155,11 @@ export const stoiciens: Chapitre = {
           b: "def",
           titre: "le conditionnel de la connexion (sunartèsis)",
           t: "Un conditionnel est vrai quand **la contradictoire de son conséquent est incompatible avec son antécédent**. Il faut donc qu'il y ait un **lien** entre antécédent et conséquent. C'est le critère qu'on attribue à Chrysippe et à la plupart des stoïciens.",
+        },
+        {
+          b: "rem",
+          titre: "Port-Royal retrouve la connexion",
+          t: "Pour la vérité d'une conditionnelle, Port-Royal (1662) retient le critère de la **bonne conséquence** : le conséquent doit suivre réellement de l'antécédent. Une conditionnelle peut donc être vraie alors que ses deux parties sont fausses, si elle exprime un lien correct : « si la volonté de la créature empêche que la volonté absolue de Dieu s'accomplisse, Dieu n'est pas tout-puissant ». Ce n'est pas la table de vérité de l'implication matérielle (voir le chapitre « Les connecteurs, un par un » de la logique propositionnelle), mais le critère stoïcien de la connexion.",
         },
         {
           b: "p",
@@ -203,6 +243,14 @@ export const stoiciens: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "pourquoi cinq et pas huit",
+          t: [
+            "Pour l'implication, « si p alors q » n'est pas symétrique : deux schémas distincts, selon qu'on pose le premier (modus ponens) ou qu'on nie le second (modus tollens). Pour la conjonction niée et pour la disjonction, p et q jouent le même rôle : un schéma qui pose p et un autre qui pose q sont la même loi. Chrysippe n'écrit donc qu'un schéma par connecteur symétrique : il a reconnu la symétrie, ce qui laisse **cinq** schémas au lieu de huit.",
+            "Selon Blanché, cela suppose qu'il sait substituer une variable à une autre (échanger « le premier » et « le second »). Cette substitution d'une variable à une variable est une opération différente de l'instanciation d'une variable par une proposition concrète ; les stoïciens connaissent les deux, et manient donc les variables en logiciens, non comme de simples abréviations.",
+          ],
+        },
+        {
           b: "ex",
           titre: "le chien de Chrysippe",
           t: "Sextus Empiricus (*Esquisses pyrrhoniennes* I, 69) rapporte, sans en répondre, que Chrysippe voyait dans le chien une preuve de la raison animale : arrivé à un carrefour à trois chemins, il flaire les deux premiers puis s'élance sur le troisième sans le flairer. Il raisonnerait selon le cinquième indémontrable, étendu à trois membres : ou bien le premier chemin, ou bien le deuxième, ou bien le troisième ; or ni le premier ni le deuxième ; donc le troisième.",
@@ -249,6 +297,11 @@ export const stoiciens: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une évidence démontrée",
+          t: "Parmi les rares arguments stoïciens conservés figure « si le premier alors le premier ; or le premier ; donc le premier » : le premier indémontrable appliqué au principe d'identité. On peut s'étonner qu'on démontre une évidence. C'est que le but n'est pas de découvrir du nouveau, mais de faire entrer tout raisonnement dans un système où chaque pas se ramène aux indémontrables : unifier en système déductif des propositions jusque-là isolées. (Le critère de l'implication du quatrième critère, qui jugerait faux « s'il fait jour, il fait jour », n'est évidemment pas celui qu'on suppose ici.)",
+        },
+        {
           b: "argument",
           premisses: ["p → q", "q → r", "p"],
           conclusion: "r",
@@ -288,6 +341,32 @@ export const stoiciens: Chapitre = {
             { titre: "Chrysippe : logique des propositions", t: "Il relie des **propositions** entières par des connecteurs (non, et, ou, si). Ses variables sont des propositions ; il n'a pas de théorie des quantités ni des termes généraux. Sa théorie est celle des **indémontrables**." },
             { titre: "Ce que chacune ne voit pas", t: "La logique des termes ne voit pas « si… alors » ni « ou ». La logique des propositions ne voit pas « tout » : elle traite « Tout homme est mortel » comme un bloc, sans en lire l'intérieur." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "plus formalistes qu'Aristote",
+          t: "Là où Aristote écrit une même proposition de plusieurs façons, les stoïciens se donnent des formes canoniques fixes (« si le premier, le second », « ou le premier ou le second ») et s'y tiennent mot pour mot : le raisonnement devient presque un calcul sur des suites de mots, sans rien sous-entendre, et ils tâchent d'expliciter toutes les présuppositions qu'exige l'inférence. Leurs mots « si », « et », « ou », « non » jouent déjà le rôle de constantes logiques : on ne peut plus les remplacer. C'est ce qu'on veut dire en les déclarant plus **formalistes** qu'Aristote, qui reste formel sans être formaliste (voir le chapitre « L'Organon, la dialectique et les sophismes »).",
+        },
+        {
+          b: "def",
+          titre: "loi logique et règle d'inférence",
+          t: [
+            "Une **loi logique** est un énoncé conditionnel qui reste vrai quelle que soit la façon de remplir les lettres ; elle ne pose aucune proposition comme vraie. Une **règle d'inférence** est une procédure : de deux propositions **posées** comme vraies, on passe à une troisième, qu'on pose à son tour.",
+            "Aristote présente ses syllogismes comme des lois (« si P₁ et P₂, alors C », voir le chapitre « Le syllogisme catégorique ») ; les stoïciens, comme des règles (« P₁, P₂, donc C »). La logique moderne distingue soigneusement la flèche $→$ (connecteur d'une loi) de la barre $⊢$ (règle).",
+          ],
+        },
+        {
+          b: "formule",
+          f: "((p → q) ∧ p) → q",
+          l: "prop",
+          legende: "La loi sous-jacente au premier indémontrable : une phrase conditionnelle valable pour tout p et tout q, qui ne pose ni p ni q.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → q", "p"],
+          conclusion: "q",
+          l: "prop",
+          legende: "Le premier indémontrable comme règle : posées vraies, les deux prémisses permettent de poser la conclusion.",
         },
         {
           b: "argument",
@@ -464,6 +543,27 @@ export const stoiciens: Chapitre = {
       consigne: "Le conditionnel de Philon est-il équivalent à la négation de « p et non-q » ?",
     },
     {
+      id: "s35",
+      niveau: 2,
+      notions: ["dialectique-stoicienne"],
+      type: "qcm",
+      question: "Selon Diogène Laërce, comment les stoïciens divisent-ils la logique ?",
+      options: [
+        { t: "En rhétorique (bien parler) et en dialectique (discuter par questions et réponses).", juste: true, pourquoi: "La logique est, avec la physique et l'éthique, une partie de la philosophie." },
+        { t: "En logique des termes et logique des propositions.", pourquoi: "C'est l'opposition d'Aristote et de Chrysippe, non la division stoïcienne de la logique." },
+        { t: "En syllogistique et en topique.", pourquoi: "Ce sont des divisions de l'Organon d'Aristote." },
+      ],
+    },
+    {
+      id: "s36",
+      niveau: 2,
+      notions: ["formalisme-loi-regle"],
+      type: "vraifaux",
+      affirmation: "Pour les stoïciens, les mots « si », « et », « ou », « non » jouent déjà le rôle de constantes logiques : on ne peut pas les remplacer.",
+      juste: true,
+      pourquoi: "Ils se tiennent à des formes canoniques fixes, mot pour mot, ce qui rend leur logique presque un calcul sur des suites de mots : c'est ce que Blanché appelle plus formaliste qu'Aristote.",
+    },
+    {
       id: "s13",
       niveau: 3,
       notions: ["diodore"],
@@ -549,6 +649,72 @@ export const stoiciens: Chapitre = {
       consigne: "Le syllogisme hypothétique : si p alors q ; si q alors r ; donc si p alors r. Valide en logique classique ?",
     },
     {
+      id: "s37",
+      niveau: 3,
+      notions: ["consecutif-causal"],
+      type: "qcm",
+      question: "Quelle phrase est un consécutif (ou inférentiel) stoïcien, à distinguer du causal ?",
+      options: [
+        { t: "« Puisqu'il fait jour, il fait clair. »", juste: true, pourquoi: "Il est vrai quand son antécédent est vrai et que le conditionnel correspondant l'est : il constate une inférence." },
+        { t: "« Parce qu'il fait jour, il fait clair. »", pourquoi: "C'est le causal : l'antécédent est cause du conséquent." },
+        { t: "« S'il fait jour, il fait clair. »", pourquoi: "C'est le conditionnel simple, qui ne pose pas son antécédent." },
+      ],
+    },
+    {
+      id: "s38",
+      niveau: 3,
+      notions: ["consecutif-causal"],
+      type: "vraifaux",
+      affirmation: "La logique stoïcienne proprement dite ne retient que les connecteurs dont la valeur se lit sur celle des parties : négation, conditionnel, conjonction, disjonction.",
+      juste: true,
+      pourquoi: "Le causal (« parce que ») et le comparatif (« plus que ») ne se lisent pas sur les seules valeurs de vérité de leurs composantes : deux composantes vraies ne font pas une cause.",
+    },
+    {
+      id: "s39",
+      niveau: 3,
+      notions: ["diodore-temps"],
+      type: "qcm",
+      question: "Comment rend-on fixe la valeur du conditionnel « s'il est jour, je discute », qui change avec l'instant ?",
+      options: [
+        { t: "En le lisant : pour tout instant x, si x est un jour, alors je discute en x.", juste: true, pourquoi: "On obtient une implication quantifiée sur le temps, vraie ou fausse une fois pour toutes." },
+        { t: "En supprimant l'antécédent.", pourquoi: "On perdrait la condition même du conditionnel." },
+        { t: "En le remplaçant par une conjonction.", pourquoi: "Une conjonction affirmerait les deux membres, ce que le conditionnel ne fait pas." },
+      ],
+    },
+    {
+      id: "s40",
+      niveau: 3,
+      notions: ["pourquoi-cinq"],
+      type: "qcm",
+      question: "Pourquoi Chrysippe n'a-t-il que cinq indémontrables et non huit ?",
+      options: [
+        { t: "Parce que, pour la conjonction niée et la disjonction, p et q jouent le même rôle : un schéma qui pose p et un autre qui pose q sont la même loi.", juste: true, pourquoi: "Seule l'implication est asymétrique : elle demande deux schémas, selon qu'on pose le premier ou qu'on nie le second." },
+        { t: "Parce que les trois autres schémas sont invalides.", pourquoi: "Ils sont valides ; ils sont des duplicata de schémas déjà présents." },
+        { t: "Parce que Chrysippe ignorait la disjonction.", pourquoi: "Il la connaissait : le quatrième et le cinquième indémontrables la portent." },
+      ],
+    },
+    {
+      id: "s41",
+      niveau: 3,
+      notions: ["formalisme-loi-regle"],
+      type: "qcm",
+      question: "Quelle est la différence entre une loi logique et une règle d'inférence ?",
+      options: [
+        { t: "Une loi est un énoncé conditionnel vrai quelles que soient les lettres, qui ne pose rien ; une règle fait passer de propositions posées vraies à une autre qu'on pose à son tour.", juste: true, pourquoi: "Aristote présente ses syllogismes en lois, les stoïciens leurs schémas en règles." },
+        { t: "Une loi suppose toujours des prémisses vraies ; une règle jamais.", pourquoi: "C'est l'inverse : une règle part de propositions posées vraies, une loi ne pose rien." },
+        { t: "Il n'y en a aucune : les deux mots désignent la même chose.", pourquoi: "La logique moderne distingue la flèche → de la barre ⊢ précisément pour cela." },
+      ],
+    },
+    {
+      id: "s48",
+      niveau: 3,
+      notions: ["dialectique-stoicienne"],
+      type: "vraifaux",
+      affirmation: "La dialectique stoïcienne ne s'occupe que des significations, jamais des mots ni de la grammaire.",
+      juste: false,
+      pourquoi: "Elle a deux volets : les signifiants (sons, mots, grammaire) et les signifiés (les lekta). Les stoïciens veulent même que les structures logiques s'accordent avec les structures grammaticales.",
+    },
+    {
       id: "s33",
       niveau: 4,
       notions: ["diodore", "philon"],
@@ -626,6 +792,49 @@ export const stoiciens: Chapitre = {
       consigne: "Le conditionnel associé du modus ponens (premier indémontrable) est-il équivalent à ⊤, c'est-à-dire toujours vrai ?",
     },
     {
+      id: "s42",
+      niveau: 4,
+      notions: ["identite-stoicienne"],
+      type: "validite",
+      l: "prop",
+      premisses: ["p → p", "p"],
+      conclusion: "p",
+      consigne: "« Si le premier, le premier ; or le premier ; donc le premier » : le premier indémontrable appliqué au principe d'identité est-il valide ?",
+    },
+    {
+      id: "s43",
+      niveau: 4,
+      notions: ["identite-stoicienne"],
+      type: "qcm",
+      question: "Pourquoi les stoïciens démontrent-ils une évidence comme « si le premier, le premier » ?",
+      options: [
+        { t: "Parce que le but est de faire entrer tout raisonnement dans un système où chaque pas se ramène aux indémontrables.", juste: true, pourquoi: "Il s'agit d'unifier en système déductif des propositions jusque-là isolées, non de découvrir du nouveau." },
+        { t: "Parce qu'ils doutaient de l'identité.", pourquoi: "Ils ne la mettent pas en doute : c'est un postulat fondamental du système." },
+        { t: "Parce que c'est la seule application du premier indémontrable.", pourquoi: "Le schéma s'applique à n'importe quel conditionnel et à n'importe quel antécédent." },
+      ],
+    },
+    {
+      id: "s44",
+      niveau: 4,
+      notions: ["port-royal-connexion"],
+      type: "qcm",
+      question: "Quel critère Port-Royal retient-il pour juger qu'une conditionnelle est vraie ?",
+      options: [
+        { t: "La bonne conséquence : le conséquent doit suivre réellement de l'antécédent ; deux parties fausses peuvent faire une conditionnelle vraie.", juste: true, pourquoi: "C'est proche du critère stoïcien de la connexion, non de l'implication matérielle." },
+        { t: "La table de vérité de l'implication matérielle.", pourquoi: "C'est le critère de Philon de Mégare, que Port-Royal n'adopte pas pour les conditionnelles." },
+        { t: "La vérité de l'antécédent.", pourquoi: "Une conditionnelle ne pose pas son antécédent." },
+      ],
+    },
+    {
+      id: "s45",
+      niveau: 4,
+      notions: ["diodore-temps", "formalisme-loi-regle"],
+      type: "vraifaux",
+      affirmation: "La logique des prédicats lève l'ambiguïté des trois définitions du conditionnel en distinguant l'implication entre propositions de l'implication universellement quantifiée.",
+      juste: true,
+      pourquoi: "Philon lit l'implication entre propositions, aux valeurs prises à un instant donné ; Diodore lit l'implication quantifiée sur le temps. Les stoïciens n'avaient pas les outils pour séparer les deux.",
+    },
+    {
       id: "s27",
       niveau: 5,
       notions: ["comparaison"],
@@ -673,6 +882,36 @@ export const stoiciens: Chapitre = {
         { t: "La phrase écrite.", pourquoi: "Une phrase est un objet corporel (une inscription, un son) : elle n'est ni vraie ni fausse par elle-même." },
         { t: "L'objet désigné.", pourquoi: "Un objet n'est ni vrai ni faux : il existe ou non." },
       ],
+    },
+    {
+      id: "s46",
+      niveau: 5,
+      notions: ["pourquoi-cinq", "indemontrables"],
+      type: "vraifaux",
+      affirmation: "Substituer une variable à une variable (remplacer « le premier » par « le second ») est la même opération qu'instancier une variable par une proposition concrète.",
+      juste: false,
+      pourquoi: "Ce sont deux opérations différentes. Les stoïciens connaissent les deux ; la première supporte que Chrysippe n'écrive qu'un schéma par connecteur symétrique.",
+    },
+    {
+      id: "s47",
+      niveau: 5,
+      notions: ["consecutif-causal", "connecteurs"],
+      type: "qcm",
+      question: "Pourquoi ne faut-il pas confondre « puisque » et « parce que » dans la liste de Diogène Laërce ?",
+      options: [
+        { t: "Le premier (consécutif) constate une inférence et s'appuie sur la vérité du conditionnel ; le second (causal) énonce une cause, qu'aucune valeur de vérité des parties ne suffit à établir.", juste: true, pourquoi: "Deux composantes vraies ne font pas une cause : le causal échappe aux seules valeurs de vérité." },
+        { t: "Ce sont deux noms du même connecteur.", pourquoi: "Ils expriment des liens différents : une inférence constatée, une cause." },
+        { t: "Le premier est un comparatif.", pourquoi: "Le comparatif est un autre connecteur (« plus que », « moins que »)." },
+      ],
+    },
+    {
+      id: "s49",
+      niveau: 5,
+      notions: ["port-royal-connexion", "connexion"],
+      type: "vraifaux",
+      affirmation: "Pour Port-Royal, « si la volonté de la créature empêche la volonté absolue de Dieu de s'accomplir, Dieu n'est pas tout-puissant » est faux, puisque son antécédent est faux.",
+      juste: false,
+      pourquoi: "Port-Royal juge la conditionnelle vraie : elle exprime une bonne conséquence, même si l'antécédent et le conséquent sont faux. C'est le critère de la connexion, non celui de Philon.",
     },
   ],
 };

@@ -27,6 +27,12 @@ export const composes: Chapitre = {
     { id: "hypothetiques", nom: "Les syllogismes hypothétiques : conditionnel, disjonctif, conjonctif" },
     { id: "dilemme", nom: "Le dilemme constructif et destructif" },
     { id: "riposte", nom: "Répondre à un dilemme" },
+    { id: "chaine-conditionnelle", nom: "Chaîne conditionnelle et syllogisme catégorique : deux écritures" },
+    { id: "poser-conditionner", nom: "Poser ou conditionner une conclusion : affirmer et supposer" },
+    { id: "conditionnelle-mediate", nom: "Conditionnelles médiates et immédiates (Port-Royal)" },
+    { id: "syllogisme-conjonctif", nom: "Le syllogisme conjonctif de Port-Royal" },
+    { id: "buridan", nom: "Cornes du dilemme et alternative indépartageable" },
+    { id: "sorite-carroll", nom: "Le problème des kangourous de Lewis Carroll" },
   ],
   sections: [
     {
@@ -177,6 +183,48 @@ export const composes: Chapitre = {
           t: "« Tout A est B ; quelque B est C ; tout C est D ; donc quelque A est D » est invalide : la prémisse particulière n'est ni la première ni la dernière. Rien n'assure que les B qui sont C soient des A. De même, « tout A est B ; aucun B n'est C ; tout C est D ; donc aucun A n'est D » est invalide : la négative est au milieu.",
         },
         {
+          b: "h",
+          t: "Un sorite à dix prémisses : les kangourous de Lewis Carroll",
+        },
+        {
+          b: "p",
+          t: "Lewis Carroll (*Symbolic Logic*, 1896) propose un problème célèbre : dix prémisses, une conclusion à tirer. Voici le dictionnaire (chaque lettre est un prédicat de $x$, tout étant universel) puis les prémisses.",
+        },
+        {
+          b: "liste",
+          items: [
+            "*Maison* : être dans cette maison ; *Chat* ; *Lune* : aimer contempler la lune ; *Familier* : être apte à devenir familier ;",
+            "*Deteste* : être un animal que je déteste ; *Evite* : être un animal que j'évite ; *Rode* : rôder dehors la nuit ;",
+            "*Carnivore* ; *Souris* : tuer des souris ; *Attache* : s'attacher à moi ; *Kangourou*.",
+          ],
+        },
+        {
+          b: "argument",
+          premisses: [
+            "∀x(Maison(x) → Chat(x))",
+            "∀x(Lune(x) → Familier(x))",
+            "∀x(Deteste(x) → Evite(x))",
+            "∀x(Carnivore(x) → Rode(x))",
+            "∀x(Chat(x) → Souris(x))",
+            "∀x(Attache(x) → Maison(x))",
+            "∀x(Kangourou(x) → ¬Familier(x))",
+            "∀x(¬Carnivore(x) → ¬Souris(x))",
+            "∀x(¬Attache(x) → Deteste(x))",
+            "∀x(Rode(x) → Lune(x))",
+          ],
+          conclusion: "∀x(Kangourou(x) → Evite(x))",
+          legende: "Les animaux de la maison sont des chats ; qui aime la lune est apte à devenir familier ; je déteste, donc j'évite ; tout carnivore rôde la nuit ; aucun chat ne manque de tuer des souris ; qui s'attache à moi est dans la maison ; les kangourous ne sont pas aptes à devenir familiers ; seuls les carnivores tuent des souris ; je déteste ceux qui ne s'attachent pas à moi ; ce qui rôde la nuit aime la lune. Conclusion : j'évite toujours les kangourous.",
+        },
+        {
+          b: "p",
+          t: "La solution est un sorite. Il faut ranger les prémisses en chaîne, en prenant des **contraposées** là où il le faut (voir le chapitre « Les inférences immédiates »). La chaîne part de *kangourou* : kangourou → non-familier (prémisse 7) ; non-familier → non-lune (contraposée de 2) ; non-lune → non-rôdeur (contraposée de 10) ; non-rôdeur → non-carnivore (contraposée de 4) ; non-carnivore → non-tueur de souris (8) ; non-tueur de souris → non-chat (contraposée de 5) ; non-chat → non-maison (contraposée de 1) ; non-maison → non-attaché (contraposée de 6) ; non-attaché → déteste (9) ; déteste → évite (3). Dix conditionnelles enchaînées donnent : tout kangourou est évité.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi un dessin ne suffit pas",
+          t: "Il y a onze termes et neuf syllogismes cachés (dix prémisses font un sorite à neuf étapes). Avec les diagrammes de Venn, il faudrait un diagramme à trois termes à chaque pas, soit neuf dessins. En logique des prédicats, la conclusion est une suite d'enchaînements de contraposées, que le moteur du site vérifie d'un coup.",
+        },
+        {
           b: "retenir",
           t: [
             "Un sorite à n prémisses cache n − 1 syllogismes.",
@@ -237,6 +285,57 @@ export const composes: Chapitre = {
           titre: "aut et vel",
           t: "Les scolastiques disent que le syllogisme disjonctif qui nie l'un pour poser l'autre vaut avec n'importe quel « ou », mais que celui qui pose l'un pour nier l'autre ne vaut qu'avec un « ou » **exclusif**. Ils rendent souvent l'exclusif par *aut* et l'inclusif par *vel*, distinction commode que les auteurs latins n'observent pas toujours.",
         },
+        {
+          b: "h",
+          t: "Deux écritures d'un même raisonnement",
+        },
+        {
+          b: "ex",
+          titre: "chaîne conditionnelle et forme catégorique",
+          t: [
+            "Forme catégorique (Barbara) : « Tout animal est substance ; tout homme est animal ; donc tout homme est substance. » Forme conditionnelle : « S'il y a un homme, il y a un animal ; s'il y a un animal, il y a une substance ; donc s'il y a un homme, il y a une substance. »",
+            "Pelletier y voit le même raisonnement à trois termes, et refuse l'idée que le syllogisme dialectique n'ait pas de moyen terme. Aristote refuse pourtant d'appeler syllogisme la seconde écriture (*Premiers Analytiques* I, 32), parce qu'elle n'indique pas clairement le rapport d'attribution (genre, espèce, simple concomitance) que le syllogisme exige.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "validité et mot « syllogisme »",
+          t: "La restriction d'Aristote porte sur ce qu'il appelle syllogisme (la forme prédicative), non sur la validité. En logique propositionnelle moderne, la transitivité de l'implication (le syllogisme hypothétique) est valide quelle que soit la structure sujet–prédicat des propositions.",
+        },
+        {
+          b: "h",
+          t: "Poser ou conditionner une conclusion",
+        },
+        {
+          b: "def",
+          titre: "« donc » et « si… alors » : affirmer et supposer",
+          t: [
+            "Un raisonnement comme « Tout corps qui réfléchit la lumière de toutes parts est raboteux ; or la Lune réfléchit la lumière de toutes parts ; donc la Lune est raboteuse » peut s'abréger en deux propositions (« …donc, si la Lune réfléchit la lumière de toutes parts, elle est raboteuse »), puis en une seule phrase conditionnelle qui contient tout. Les trois formes se ressemblent mais ne posent pas la même chose.",
+            "Dans la première, accorder les prémisses oblige à accorder la conclusion. Dans la deuxième, on accorde la règle, et la conclusion reste **conditionnelle** : l'adversaire n'a encore rien obtenu, il lui reste à faire admettre la condition. C'est la différence entre **affirmer** (« donc » pose la conclusion) et **supposer** (« si… alors » la conditionne ; on n'affirme pas l'antécédent). Elle annonce le théorème de la déduction.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Les conditionnelles de Port-Royal",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Immédiate : même sujet", t: "Les deux parties portent sur le même sujet : « Si l'homme est juste, il est heureux »." },
+            { titre: "Immédiate : même attribut", t: "Les deux parties ont le même attribut : « Si Pierre est mortel, Paul est mortel »." },
+            { titre: "Immédiate : chaînée", t: "L'attribut de la première devient le sujet de la seconde (« Si la vertu est un bien, le bien est désirable »), ou le sujet de la première devient l'attribut de la seconde quand celle-ci est négative." },
+            { titre: "Médiate", t: "Rien dans les termes ne relie les deux parties : « Si la Terre est immobile, le Soleil tourne »." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Dans une conditionnelle, la partie où se trouve la condition est l'**antécédent**, l'autre le **conséquent**. Port-Royal appelle **immédiate** une conditionnelle dont les deux parties sont liées par leurs termes, et **médiate** celle où rien dans les termes ne les relie : seule la connaissance du monde la justifie. Voir, dans le chapitre « La logique des stoïciens », le critère de la connexion.",
+        },
+        {
+          b: "def",
+          titre: "syllogisme conjonctif",
+          t: "Pour Port-Royal, un **syllogisme conjonctif** est un syllogisme dont la première proposition (la majeure) est conditionnelle, disjonctive ou copulative, et **enferme déjà toute la conclusion** : la mineure n'a plus qu'à poser ou à retirer une partie, et la conclusion en tire l'autre. Il en distingue donc trois genres, **conditionnels**, **disjonctifs** et **copulatifs**. C'est pourquoi la mineure ne fait que poser ou ôter, sans introduire de moyen terme.",
+        },
       ],
     },
     {
@@ -251,6 +350,14 @@ export const composes: Chapitre = {
           b: "def",
           titre: "dilemme simple, dilemme complexe",
           t: "Les formes valides, **constructive** (on pose la disjonction des antécédents de deux conditionnelles) et **destructive** (on nie un conséquent de l'une ou de l'autre), sont présentées au chapitre « Arguments valides et sophismes formels » de la logique propositionnelle, avec le faux dilemme et l'affirmation des conséquents. La tradition ajoute une distinction : le dilemme est **simple** quand les deux conditionnelles ont le même conséquent (constructif) ou le même antécédent (destructif), **complexe** quand elles en ont de différents. « Que tu viennes ou non, je serai content » est un dilemme constructif simple ; « si p alors r ; si q alors s ; or non-r ou non-s ; donc non-p ou non-q » un dilemme destructif complexe.",
+        },
+        {
+          b: "rem",
+          titre: "les cornes, et l'alternative qui ne se départage pas",
+          t: [
+            "Chaque branche du dilemme est une **corne** : on pose deux hypothèses qui épuisent les cas, chacune mène à une conséquence, et on conclut. Le dilemme n'est ni une impasse ni un blocage : c'est un raisonnement, qui force l'adversaire à choisir.",
+            "Il faut le distinguer de l'**alternative indépartageable**, où des options parfaitement équilibrées empêchent de choisir : c'est l'âne de Buridan, mourant de faim entre deux tas de foin identiques. L'image est attribuée à Jean Buridan (XIVᵉ siècle), mais on ne la trouve pas dans ses textes conservés ; le thème est plus ancien (Aristote cite, dans *Du ciel* II, 13, un homme également affamé et assoiffé). Elle sert surtout à débattre du libre arbitre. Ici, ce n'est pas la conséquence qui est bloquée, c'est la décision.",
+          ],
         },
         {
           b: "h",
@@ -406,6 +513,27 @@ export const composes: Chapitre = {
       ],
     },
     {
+      id: "c31",
+      niveau: 2,
+      notions: ["poser-conditionner"],
+      type: "qcm",
+      question: "Quelle est la différence entre « donc » et « si… alors » dans la conclusion d'un raisonnement ?",
+      options: [
+        { t: "« Donc » pose la conclusion ; « si… alors » la conditionne : on n'affirme pas l'antécédent, on le suppose.", juste: true, pourquoi: "Accorder les prémisses oblige à accorder une conclusion posée ; devant une conclusion conditionnelle, l'adversaire n'a encore rien obtenu." },
+        { t: "Il n'y en a aucune : les deux disent la même chose.", pourquoi: "Dans le premier cas, la conclusion est affirmée ; dans le second, elle reste conditionnelle à une hypothèse qu'on n'a pas encore admise." },
+        { t: "« Si… alors » affirme l'antécédent et le conséquent.", pourquoi: "C'est le contraire : une conditionnelle ne pose pas son antécédent." },
+      ],
+    },
+    {
+      id: "c32",
+      niveau: 2,
+      notions: ["chaine-conditionnelle"],
+      type: "vraifaux",
+      affirmation: "Aristote refuse d'appeler syllogisme la chaîne conditionnelle « s'il y a un homme, il y a un animal ; s'il y a un animal, il y a une substance ; donc… », parce qu'elle serait invalide.",
+      juste: false,
+      pourquoi: "Elle est valide (transitivité de l'implication). Aristote refuse le nom de syllogisme parce que la forme ne montre pas le rapport d'attribution (genre, espèce, concomitance) qu'exige le syllogisme prédicatif, non parce qu'elle serait invalide.",
+    },
+    {
       id: "c13",
       niveau: 3,
       notions: ["sorite"],
@@ -499,6 +627,48 @@ export const composes: Chapitre = {
       ],
     },
     {
+      id: "c33",
+      niveau: 3,
+      notions: ["chaine-conditionnelle"],
+      type: "validite",
+      premisses: ["∀x(Homme(x) → Animal(x))", "∀x(Animal(x) → Substance(x))"],
+      conclusion: "∀x(Homme(x) → Substance(x))",
+      consigne: "La forme catégorique du raisonnement « tout animal est substance ; tout homme est animal » : valide ou non ?",
+    },
+    {
+      id: "c34",
+      niveau: 3,
+      notions: ["conditionnelle-mediate"],
+      type: "qcm",
+      question: "« Si la Terre est immobile, le Soleil tourne » est, pour Port-Royal, une conditionnelle :",
+      options: [
+        { t: "Médiate : rien dans les termes ne relie ses deux parties.", juste: true, pourquoi: "Les deux parties ont des sujets et des attributs différents ; seule la connaissance du monde les associe." },
+        { t: "Immédiate : même sujet.", pourquoi: "Les sujets sont différents (la Terre, le Soleil)." },
+        { t: "Immédiate : même attribut.", pourquoi: "Les attributs diffèrent aussi (immobile, tourne)." },
+      ],
+    },
+    {
+      id: "c35",
+      niveau: 3,
+      notions: ["syllogisme-conjonctif"],
+      type: "qcm",
+      question: "Pourquoi, pour Port-Royal, la mineure d'un syllogisme conjonctif n'a-t-elle qu'à poser ou ôter une partie ?",
+      options: [
+        { t: "Parce que la majeure (conditionnelle, disjonctive ou copulative) enferme déjà toute la conclusion.", juste: true, pourquoi: "La mineure pose ou retire une partie, la conclusion en tire l'autre : pas de moyen terme à ajouter." },
+        { t: "Parce que la majeure est toujours catégorique.", pourquoi: "C'est le contraire : la majeure d'un syllogisme conjonctif est composée." },
+        { t: "Parce que le syllogisme conjonctif n'a pas de conclusion.", pourquoi: "Il a une conclusion ; c'est elle que la majeure contient déjà." },
+      ],
+    },
+    {
+      id: "c36",
+      niveau: 3,
+      notions: ["buridan"],
+      type: "vraifaux",
+      affirmation: "Dans un dilemme, l'alternative est équilibrée au point qu'on ne peut plus décider : c'est le blocage de l'âne de Buridan.",
+      juste: false,
+      pourquoi: "Un dilemme est un raisonnement : deux hypothèses exhaustives, chacune menant à une conséquence, d'où une conclusion qui force l'adversaire à choisir. L'âne de Buridan désigne l'alternative indépartageable, où c'est la décision qui est bloquée.",
+    },
+    {
       id: "c30",
       niveau: 4,
       notions: ["hypothetiques"],
@@ -544,6 +714,49 @@ export const composes: Chapitre = {
       ],
     },
     {
+      id: "c37",
+      niveau: 4,
+      notions: ["sorite-carroll"],
+      type: "nombre",
+      question: "Le problème des kangourous de Lewis Carroll a dix prémisses : combien de syllogismes se cachent dans le sorite qui en tire la conclusion ?",
+      reponse: 9,
+      pourquoi: "Un sorite à n prémisses cache n − 1 syllogismes : 10 − 1 = 9.",
+    },
+    {
+      id: "c38",
+      niveau: 4,
+      notions: ["conditionnelle-mediate", "poser-conditionner"],
+      type: "qcm",
+      question: "« Si l'homme est juste, il est heureux » est une conditionnelle immédiate. Pourquoi ?",
+      options: [
+        { t: "Parce que les deux parties ont le même sujet, ce qui les lie par leurs termes.", juste: true, pourquoi: "Le lien est visible dans les termes (« l'homme » dans les deux parties) : la conditionnelle est immédiate." },
+        { t: "Parce que son antécédent est vrai.", pourquoi: "L'immédiateté ne dépend pas de la vérité des parties." },
+        { t: "Parce qu'elle n'a pas de conséquent.", pourquoi: "Elle en a un : « il est heureux »." },
+      ],
+    },
+    {
+      id: "c39",
+      niveau: 4,
+      notions: ["buridan", "dilemme"],
+      type: "qcm",
+      question: "À propos de l'âne de Buridan, laquelle de ces affirmations est exacte ?",
+      options: [
+        { t: "L'image est traditionnellement attribuée à Buridan, mais on ne la trouve pas dans ses textes conservés ; le thème est plus ancien.", juste: true, pourquoi: "Aristote (*Du ciel* II, 13) cite déjà un homme également affamé et assoiffé." },
+        { t: "Buridan l'a inventée dans un traité sur les dilemmes.", pourquoi: "Rien de tel dans ses textes conservés." },
+        { t: "C'est un exemple de dilemme constructif.", pourquoi: "C'est une alternative indépartageable : un blocage de la décision, non un raisonnement." },
+      ],
+    },
+    {
+      id: "c40",
+      niveau: 4,
+      notions: ["syllogisme-conjonctif"],
+      type: "formaliser",
+      phrase: "S'il pleut, la route est mouillée ; or il pleut ; donc la route est mouillée (un syllogisme conjonctif conditionnel : la majeure contient la conclusion).",
+      dictionnaire: { P: "Il pleut", M: "La route est mouillée" },
+      attendue: "(P → M) ∧ P → M",
+      explication: "La conditionnelle contient toute la conclusion ; la mineure pose l'antécédent P ; on en tire M. La forme est le modus ponens : $((P → M) ∧ P) → M$.",
+    },
+    {
       id: "c26",
       niveau: 5,
       notions: ["riposte"],
@@ -572,6 +785,24 @@ export const composes: Chapitre = {
         { t: "Tout reptile est un serpent.", pourquoi: "Cette prémisse est fausse, et elle ne donnerait pas la conclusion voulue : elle parle de tous les reptiles, pas de tous les serpents." },
         { t: "Aucun serpent n'est un reptile.", pourquoi: "Elle est fausse, et elle ne relie pas les deux termes de la conclusion." },
       ],
+    },
+    {
+      id: "c41",
+      niveau: 5,
+      notions: ["sorite-carroll"],
+      type: "validite",
+      premisses: ["∀x(Maison(x) → Chat(x))", "∀x(Lune(x) → Familier(x))", "∀x(Deteste(x) → Evite(x))", "∀x(Carnivore(x) → Rode(x))", "∀x(Chat(x) → Souris(x))", "∀x(Attache(x) → Maison(x))", "∀x(Kangourou(x) → ¬Familier(x))", "∀x(¬Carnivore(x) → ¬Souris(x))", "∀x(¬Attache(x) → Deteste(x))", "∀x(Rode(x) → Lune(x))"],
+      conclusion: "∀x(Kangourou(x) → Evite(x))",
+      consigne: "Le problème des kangourous de Lewis Carroll : la conclusion « j'évite toujours les kangourous » suit-elle des dix prémisses ?",
+    },
+    {
+      id: "c42",
+      niveau: 5,
+      notions: ["sorite-carroll", "poser-conditionner"],
+      type: "validite",
+      premisses: ["∀x(Maison(x) → Chat(x))", "∀x(Lune(x) → Familier(x))", "∀x(Deteste(x) → Evite(x))", "∀x(Carnivore(x) → Rode(x))", "∀x(Chat(x) → Souris(x))", "∀x(Kangourou(x) → ¬Familier(x))", "∀x(¬Carnivore(x) → ¬Souris(x))", "∀x(¬Attache(x) → Deteste(x))", "∀x(Rode(x) → Lune(x))"],
+      conclusion: "∀x(Kangourou(x) → Evite(x))",
+      consigne: "On retire la prémisse « qui s'attache à moi est dans la maison » : la conclusion suit-elle encore ?",
     },
   ],
 };

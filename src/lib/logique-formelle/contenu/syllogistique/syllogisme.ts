@@ -21,6 +21,13 @@ export const syllogisme: Chapitre = {
     { id: "quatre-termes", nom: "Le sophisme des quatre termes" },
     { id: "validite-verite", nom: "Validité, vérité des prémisses, correction du syllogisme" },
     { id: "dictum", nom: "Le dictum de omni et de nullo" },
+    { id: "sullogismos", nom: "Le mot sullogismos : sens large et sens strict" },
+    { id: "terme-horos", nom: "Le terme (horos) : unité de la chose dite" },
+    { id: "moyen-intermediaire", nom: "Pourquoi trois termes, un moyen, deux prémisses" },
+    { id: "variables-aristote", nom: "Les lettres d'Aristote : marque-places" },
+    { id: "loi-raisonnement", nom: "Loi logique, raisonnement, proposition : trois niveaux" },
+    { id: "preuve-figures", nom: "Pourquoi quatre figures exactement" },
+    { id: "limites-syllogistique", nom: "Ce que la syllogistique ne fait pas" },
   ],
   sections: [
     {
@@ -37,6 +44,14 @@ export const syllogisme: Chapitre = {
           t: "Dans les *Premiers Analytiques* (I, 1), Aristote le définit comme un discours dans lequel, certaines choses étant posées, **quelque chose d'autre que ces données en résulte nécessairement, par le seul fait de ces données**. C'est la définition de la validité : si les prémisses sont posées, la conclusion s'ensuit forcément.",
         },
         {
+          b: "rem",
+          titre: "le mot sullogismos",
+          t: [
+            "Le grec *sullogismos* (de *sun*, « avec », et *logos*, « parole, raison » : un assemblage de propositions dont sort une conclusion) ne désigne pas toujours le syllogisme technique des *Premiers Analytiques*. Aristote l'emploie d'abord en un sens **large** : tout passage d'un connu à une connaissance nouvelle, même ténu, imparfait ou seulement apparent (*Topiques* I, 1). Il l'emploie ensuite en un sens plus **strict** : un raisonnement où l'inférence est effective, distingué par sa matière (démonstratif, dialectique, éristique : *Réfutations sophistiques* 9) ou par sa voie (par l'impossible, par supposition, par induction, par division). La définition des *Premiers Analytiques* (I, 1) est identique à celle des *Topiques* : elle vise le raisonnement en général, dont le syllogisme catégorique n'est qu'une espèce.",
+            "De là des choix de traduction. *Sullogismos* devient « syllogisme », « argument », « déduction » (Brunschwig, Barnes) ou « raisonnement » (Pelletier, qui garde ainsi la racine de *logos*, « raison »). Quand le mot prend un complément, comme le « syllogisme des extrêmes » de *Premiers Analytiques* I, 4, « raisonnement » traduit mal : le mot garde alors son sens d'assemblage.",
+          ],
+        },
+        {
           b: "def",
           titre: "syllogisme catégorique",
           t: "Un **syllogisme catégorique** est un raisonnement formé de **trois propositions catégoriques** (deux **prémisses** et une **conclusion**) qui portent sur **trois termes**, dont chacun apparaît dans **deux** des trois propositions.",
@@ -50,6 +65,28 @@ export const syllogisme: Chapitre = {
         {
           b: "p",
           t: "Ce raisonnement a un schéma net : on part de **deux** propositions qui ont un terme en commun (« homme »), et on en tire une troisième qui relie les deux autres termes (« grec » et « mortel »), le terme commun ayant disparu. On voit la **forme** : si l'on remplace les mots par des lettres (« Tout M est P ; tout S est M ; donc tout S est P »), le raisonnement reste valable quel que soit le contenu.",
+        },
+        {
+          b: "histoire",
+          titre: "la découverte des lettres",
+          t: [
+            "Aristote est le premier à écrire des raisonnements avec des lettres à la place des termes. Dans les *Seconds Analytiques*, il pose A : « perdre ses feuilles », B : « avoir de larges feuilles », C : « vigne ». Si A appartient à tout B et B à tout C, alors A appartient à tout C : toute vigne perd ses feuilles. Les lettres sont de simples **marque-places** : elles tiennent la place de termes qu'on pourra y mettre ; ce ne sont pas des noms d'objets. Cette substitution rend le raisonnement indépendant de son contenu, et certains historiens y voient la découverte logique la plus importante d'Aristote.",
+            "Selon Blanché, même chez Théophraste, successeur d'Aristote, dont la formulation suppose un troisième terme indéterminé, les lettres servent encore surtout d'abréviations, non de variables qu'on substitue. Le rôle plein de la substitution viendra avec les stoïciens (voir le chapitre « La logique des stoïciens »). Aristote reste formel sans être formaliste (voir le chapitre « L'Organon, la dialectique et les sophismes »).",
+          ],
+        },
+        {
+          b: "def",
+          titre: "un syllogisme est une loi logique, non un raisonnement",
+          t: [
+            "Aristote n'écrit pas « Tous les carrés sont des rectangles ; … » : il écrit un schéma conditionnel, « si A est affirmé de tout B et B de tout Γ, alors nécessairement A est affirmé de tout Γ ». C'est une **loi** : une phrase conditionnelle valable pour tous les termes A, B, Γ, qui ne dit pas que ses propositions sont vraies, mais que, si les prémisses le sont, la conclusion l'est.",
+            "Un **raisonnement** concret en est une instance : « Tous les carrés sont des rectangles ; tous les rectangles sont des parallélogrammes ; donc tous les carrés sont des parallélogrammes ». La loi se rédige avec des lettres ; le raisonnement, avec des mots. Les stoïciens exprimeront leurs schémas comme des *règles* d'inférence, non comme des lois (voir le chapitre « La logique des stoïciens »).",
+          ],
+        },
+        {
+          b: "syllogisme",
+          syllogisme: { majeure: { type: "E", sujet: "oiseau", predicat: "mammifère" }, mineure: { type: "A", sujet: "rossignol", predicat: "oiseau" }, conclusion: { type: "E", sujet: "rossignol", predicat: "mammifère" } },
+          titre: "Une instance de la définition",
+          legende: "Certaines choses étant posées (aucun oiseau n'est mammifère ; tout rossignol est oiseau), autre chose en résulte (aucun rossignol n'est mammifère). C'est le mode Celarent : le mineur (rossignol) est dans le moyen (oiseau), qui est exclu du majeur (mammifère).",
         },
         {
           b: "rem",
@@ -79,6 +116,19 @@ export const syllogisme: Chapitre = {
         },
         {
           b: "def",
+          titre: "terme (horos)",
+          t: [
+            "Aristote appelle **terme** (*horos*, « borne ») ce en quoi une proposition se résout : l'attribut et le sujet, auxquels s'ajoute l'être ou le non-être qui les lie (*Premiers Analytiques* I, 1). Les prémisses et la conclusion ne sont donc pas les éléments ultimes du raisonnement : chacune est un rapport entre deux termes.",
+            "C'est cette analyse qui ramène tout raisonnement à trois termes seulement, sans avoir à ajouter des propositions supplémentaires (garant, fondement) pour justifier le passage, comme le fait le schéma de Toulmin (voir le chapitre « La structure d'un argument » de la logique de l'argumentation formelle). Certains commentateurs (De Pater, Grimaldi) font valoir cette économie contre le schéma de Toulmin, plus étalé. Elle fait l'élégance du syllogisme.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "un terme n'est pas toujours un mot",
+          t: "« Animal raisonnable » ou « ce qui est bipède et terrestre » forment **un seul** terme si l'on affirme ou nie une seule chose. L'unité d'un terme est celle de la chose dite, non le nombre de mots (*De l'interprétation* 11). C'est pourquoi la complexité apparente des phrases ne change rien : toute conclusion unit ou sépare deux termes, un sujet et un attribut.",
+        },
+        {
+          b: "def",
           titre: "majeure, mineure",
           t: [
             "La **majeure** est la prémisse qui contient le terme **majeur** P (avec le moyen terme).",
@@ -96,6 +146,19 @@ export const syllogisme: Chapitre = {
           b: "piege",
           titre: "mineur et majeur ne se définissent pas par l'étendue",
           t: "Le nom vient d'un cas particulier, celui de « Tout M est P ; tout S est M ; donc tout S est P » (« Tout homme est mortel ; tout Grec est homme… ») où le mineur est le plus restreint (Grec) et le majeur le plus large (mortel). Mais **ce n'est pas vrai en général** : dans « Quelque M est P ; tout M est S ; donc quelque S est P », le mineur peut être plus étendu que le majeur. La seule définition sûre est donc **par la place** : le sujet de la conclusion est le mineur, le prédicat le majeur.",
+        },
+        {
+          b: "h",
+          t: "Pourquoi trois termes, et un moyen",
+        },
+        {
+          b: "p",
+          t: "On ne peut pas lier deux termes sans rien de commun : si l'on n'a que des propositions sur A seul et sur B seul, rien ne les relie. Pour juger du rapport de A et de B, il faut un troisième terme dont on connaisse ou admette le rapport à chacun des deux : c'est l'argument d'Aristote pour le moyen terme (*Premiers Analytiques* I, 23), une nécessité et non une convention. La *Rhétorique* (II, 22) le dit de toute argumentation, pas seulement scientifique : argumenter, c'est comparer deux termes à un troisième déjà lié à chacun. Chaque terme est nommé d'après son rôle : premier extrême, moyen, dernier extrême (*Premiers Analytiques* I, 4). Et comme trois termes donnent deux rapports, celui du moyen avec chaque extrême, il y a deux prémisses et pas davantage (I, 25) : tout raisonnement se fait par trois termes seulement.",
+        },
+        {
+          b: "rem",
+          titre: "le moyen terme comme intermédiaire",
+          t: "Chez Aristote, les trois termes d'un syllogisme parfait sont rangés comme des classes emboîtées : le mineur (le « petit extrême ») est contenu dans le moyen, qui est contenu dans le majeur (le « grand extrême »). Le moyen est « au milieu » parce qu'il contient un terme et qu'il est contenu dans un autre. Dans sa notation, A est le majeur, B le moyen et Γ le mineur : si A est affirmé de tout B, et B de tout Γ, alors A est affirmé de tout Γ (c'est Barbara). L'emboîtement ne vaut que pour cette disposition : le piège ci-dessus rappelle qu'en général majeur et mineur se définissent par leur place dans la conclusion.",
         },
         {
           b: "rem",
@@ -164,6 +227,16 @@ export const syllogisme: Chapitre = {
             { titre: "Figure 2", t: "M est **prédicat** des deux prémisses : P–M, S–M, donc S–P." },
             { titre: "Figure 3", t: "M est **sujet** des deux prémisses : M–P, M–S, donc S–P." },
             { titre: "Figure 4", t: "M est **prédicat** de la majeure et **sujet** de la mineure : P–M, M–S, donc S–P." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Il y a exactement quatre figures",
+          t: "Un syllogisme ne peut avoir que quatre figures : les quatre places que le moyen terme peut occuper dans les deux prémisses.",
+          preuve: [
+            "La conclusion est donnée d'avance : son sujet est le mineur S, son prédicat le majeur P. Seules les deux prémisses organisent donc les termes, et le moyen M y est sujet ou prédicat.",
+            "Il y a 2 × 2 = 4 façons de placer M dans le couple (majeure, mineure) : sujet puis prédicat (figure 1), prédicat deux fois (figure 2), sujet deux fois (figure 3), prédicat puis sujet (figure 4). La conclusion ne compte pas.",
+            "Port-Royal ajoute que la quatrième figure donne bien parfois une conclusion nécessaire, même si Aristote ne la reconnaît pas comme figure à part.",
           ],
         },
         {
@@ -274,6 +347,11 @@ export const syllogisme: Chapitre = {
           t: "Les deux premiers modes de la première figure, Barbara et Celarent, appliquent directement ce principe : le moyen terme y est distribué dans la majeure, et la mineure place S sous M. Darii et Ferio y ajoutent une partie seulement. Ce sont les syllogismes « parfaits » d'Aristote. Les autres figures se *ramènent* à eux ; c'est l'objet du chapitre « La réduction à la première figure ».",
         },
         {
+          b: "rem",
+          titre: "la formulation d'Aristote",
+          t: "Aristote exprime le principe par l'inclusion (*Premiers Analytiques* I, 4). Quand trois termes sont tels que le dernier (le mineur) est tout entier dans le moyen, et que le moyen est, ou n'est pas, tout entier dans le premier (le majeur), il y a nécessairement entre les extrêmes un raisonnement **parfait**. Parfait veut dire qu'il n'a besoin de rien d'autre que ce qui est posé pour que la nécessité apparaisse.",
+        },
+        {
           b: "h",
           t: "Valide ne veut pas dire vrai",
         },
@@ -285,6 +363,19 @@ export const syllogisme: Chapitre = {
           b: "ex",
           titre: "valide, prémisse fausse, conclusion vraie",
           t: "« Tout poisson vole ; tout moineau est poisson ; donc tout moineau vole. » Prémisses fausses, conclusion vraie, syllogisme **valide** (c'est Barbara) : la forme garantit le passage des prémisses à la conclusion, indépendamment de la vérité des prémisses.",
+        },
+        {
+          b: "def",
+          titre: "trois niveaux : proposition, loi, raisonnement",
+          t: [
+            "Aristote distingue trois choses. (1) Une **proposition** est vraie ou fausse. (2) Une **loi logique** (un schéma comme Barbara) est **valide** quand elle est vraie pour toute manière de remplacer les lettres par des termes. (3) Un **raisonnement** concret est **correct** quand il est l'instance d'une loi valide *et* que ses prémisses sont vraies : alors sa conclusion est vraie.",
+            "L'exemple des poissons ci-dessus est l'instance d'une loi valide, mais à prémisses fausses : valide, non correct. Port-Royal en tire une leçon : la plupart des erreurs des hommes ne viennent pas de mauvaises conséquences, mais de faux jugements, c'est-à-dire de fausses prémisses dont on tire de bonnes ou de mauvaises conséquences. Un raisonnement valide à prémisses fausses conduit à l'erreur autant qu'un raisonnement invalide : soigner la seule forme ne suffit pas.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "ce que la syllogistique ne fait pas",
+          t: "La théorie du syllogisme ne cherche pas à établir que telle prémisse est vraie : elle garantit seulement que, *si* les prémisses sont vraies, la conclusion l'est, en vertu de la seule forme. Elle ne couvre pas non plus tous les raisonnements, ni tout le réel : les relations (« être plus grand que ») et les propositions à quantificateurs imbriqués lui échappent, ce qui motive la logique des prédicats (voir le chapitre « La syllogistique dans la logique moderne »).",
         },
         {
           b: "retenir",
@@ -430,6 +521,39 @@ export const syllogisme: Chapitre = {
       attendue: "∀x(Gx → Hx)",
     },
     {
+      id: "s31",
+      niveau: 2,
+      notions: ["terme-horos"],
+      type: "qcm",
+      question: "Que veut dire *horos*, le mot par lequel Aristote désigne le terme ?",
+      options: [
+        { t: "Une « borne » : ce en quoi la proposition se résout, ses deux extrémités.", juste: true, pourquoi: "Les termes sont les deux bouts entre lesquels court l'affirmation : le sujet et l'attribut." },
+        { t: "Un « mot » du dictionnaire.", pourquoi: "Un terme n'est pas toujours un mot : « animal raisonnable » est un seul terme." },
+        { t: "Une « prémisse ».", pourquoi: "La prémisse est une proposition, faite de deux termes." },
+      ],
+    },
+    {
+      id: "s32",
+      niveau: 2,
+      notions: ["variables-aristote"],
+      type: "qcm",
+      question: "Que sont les lettres A, B, Γ des syllogismes d'Aristote ?",
+      options: [
+        { t: "Des marque-places pour des termes qu'on pourra y mettre.", juste: true, pourquoi: "On peut remplacer chaque lettre par un terme quelconque : c'est ce qui rend le raisonnement indépendant de son contenu." },
+        { t: "Des noms d'objets mathématiques particuliers.", pourquoi: "Ce ne sont pas des noms d'objets : elles tiennent la place de termes généraux." },
+        { t: "Des abréviations de noms propres de philosophes.", pourquoi: "Elles ne désignent aucune personne." },
+      ],
+    },
+    {
+      id: "s33",
+      niveau: 2,
+      notions: ["moyen-intermediaire"],
+      type: "nombre",
+      question: "Dans un raisonnement à trois termes, le moyen est lié à chaque extrême. Combien cela fait-il de prémisses ?",
+      reponse: 2,
+      pourquoi: "Le moyen est lié au majeur (une prémisse) et au mineur (une autre) : trois termes donnent deux rapports, donc deux prémisses, et pas davantage.",
+    },
+    {
       id: "s14",
       niveau: 3,
       notions: ["figures", "mode"],
@@ -497,6 +621,63 @@ export const syllogisme: Chapitre = {
         { t: "Tout rosier est arbuste.", juste: true, pourquoi: "La mineure contient le terme mineur (rosier, sujet de la conclusion) avec le moyen terme (arbuste)." },
         { t: "Aucun arbuste n'est herbe.", pourquoi: "Elle contient le majeur « herbe » : c'est la majeure." },
         { t: "Aucun rosier n'est herbe.", pourquoi: "C'est la conclusion." },
+      ],
+    },
+    {
+      id: "s34",
+      niveau: 3,
+      notions: ["terme-horos"],
+      type: "vraifaux",
+      affirmation: "Un terme est toujours un mot unique : « animal raisonnable » compte donc pour deux termes.",
+      juste: false,
+      pourquoi: "L'unité d'un terme est celle de la chose dite, non le nombre de mots. « Animal raisonnable » désigne une seule classe : c'est un seul terme.",
+    },
+    {
+      id: "s35",
+      niveau: 3,
+      notions: ["moyen-intermediaire"],
+      type: "qcm",
+      question: "Pourquoi un raisonnement ne peut-il pas se contenter de deux termes ?",
+      options: [
+        { t: "Parce que, de propositions sur A seul et sur B seul, rien ne relie A à B : il faut un troisième terme lié à chacun.", juste: true, pourquoi: "C'est l'argument d'Aristote (*Premiers Analytiques* I, 23) : le moyen terme est une nécessité, non une convention." },
+        { t: "Parce que la tradition l'a décidé.", pourquoi: "Ce n'est pas une convention : sans terme intermédiaire, il n'y a rien à comparer." },
+        { t: "Parce que deux termes ne forment jamais de proposition.", pourquoi: "Deux termes forment une proposition (sujet et prédicat) : c'est l'étape suivante qui manque, le lien entre deux propositions." },
+      ],
+    },
+    {
+      id: "s36",
+      niveau: 3,
+      notions: ["sullogismos"],
+      type: "qcm",
+      question: "En quel sens large Aristote emploie-t-il d'abord *sullogismos* (*Topiques* I, 1) ?",
+      options: [
+        { t: "Tout passage d'un connu à une connaissance nouvelle, même ténu, imparfait ou seulement apparent.", juste: true, pourquoi: "Le sens strict, celui d'un raisonnement où l'inférence est effective, vient ensuite." },
+        { t: "Uniquement le syllogisme catégorique à trois termes.", pourquoi: "C'est le sens technique des *Premiers Analytiques*, une espèce du raisonnement en général." },
+        { t: "Un procédé de rhétorique sans valeur de vérité.", pourquoi: "Le mot désigne un raisonnement, non une figure de style." },
+      ],
+    },
+    {
+      id: "s37",
+      niveau: 3,
+      notions: ["loi-raisonnement"],
+      type: "qcm",
+      question: "Quelle différence y a-t-il entre la loi « si A est affirmé de tout B et B de tout Γ, alors A de tout Γ » et un raisonnement concret ?",
+      options: [
+        { t: "La loi vaut pour tous les termes et ne pose aucune proposition comme vraie ; le raisonnement en est une instance, avec des termes précis.", juste: true, pourquoi: "La loi est conditionnelle et générale ; le raisonnement remplit les lettres par des termes." },
+        { t: "Il n'y en a aucune : ce sont deux noms du même objet.", pourquoi: "Une loi est un schéma ; un raisonnement est un cas particulier de ce schéma." },
+        { t: "La loi est vraie seulement si ses prémisses le sont.", pourquoi: "La loi est valide indépendamment de la vérité des prémisses ; elle ne les affirme pas." },
+      ],
+    },
+    {
+      id: "s38",
+      niveau: 3,
+      notions: ["limites-syllogistique"],
+      type: "qcm",
+      question: "Laquelle de ces phrases la syllogistique ne sait-elle pas traiter ?",
+      options: [
+        { t: "Marie est plus grande que Paul.", juste: true, pourquoi: "C'est une relation entre deux individus : elle ne se range pas sous A, E, I, O, ce qui motive la logique des prédicats." },
+        { t: "Tout chat est félin.", pourquoi: "C'est un A." },
+        { t: "Quelque philosophe n'est pas sage.", pourquoi: "C'est un O." },
       ],
     },
     {
@@ -571,6 +752,45 @@ export const syllogisme: Chapitre = {
       conclusion: "∀x(Grec(x) → Mortel(x))",
     },
     {
+      id: "s39",
+      niveau: 4,
+      notions: ["loi-raisonnement"],
+      type: "vraifaux",
+      affirmation: "Un raisonnement concret dont les prémisses sont fausses peut être l'instance d'une loi valide.",
+      juste: true,
+      pourquoi: "« Tous les poissons volent ; tous les moineaux sont des poissons ; donc tous les moineaux volent » est l'instance de Barbara, loi valide : il est valide, mais non correct, car ses prémisses sont fausses.",
+    },
+    {
+      id: "s40",
+      niveau: 4,
+      notions: ["preuve-figures"],
+      type: "qcm",
+      question: "Pourquoi la place des termes dans la conclusion n'entre-t-elle pas dans le décompte des figures ?",
+      options: [
+        { t: "Parce que le sujet de la conclusion est toujours le mineur et son prédicat le majeur : seules les prémisses placent le moyen.", juste: true, pourquoi: "La figure est la place du moyen terme dans les deux prémisses : 2 × 2 = 4 possibilités." },
+        { t: "Parce que la conclusion n'a pas de termes.", pourquoi: "La conclusion a bien deux termes, les extrêmes, mais leur place est fixée d'avance." },
+        { t: "Parce que la conclusion change selon le mode.", pourquoi: "Le mode varie, mais le sujet et le prédicat de la conclusion restent le mineur et le majeur." },
+      ],
+    },
+    {
+      id: "s41",
+      niveau: 4,
+      notions: ["limites-syllogistique"],
+      type: "vraifaux",
+      affirmation: "Si un syllogisme est valide, sa conclusion est vraie.",
+      juste: false,
+      pourquoi: "La validité garantit le passage des prémisses à la conclusion : la conclusion est vraie seulement si les prémisses le sont. Établir la vérité des prémisses n'est pas l'affaire de la logique formelle.",
+    },
+    {
+      id: "s42",
+      niveau: 4,
+      notions: ["variables-aristote"],
+      type: "vraifaux",
+      affirmation: "Chez Théophraste, les lettres servent déjà de variables que l'on substitue, comme dans la logique moderne.",
+      juste: false,
+      pourquoi: "Selon Blanché, elles servent encore surtout d'abréviations. Le rôle plein de la substitution (remplacer une variable par une autre, ou par une proposition) vient avec les stoïciens.",
+    },
+    {
       id: "s28",
       niveau: 5,
       notions: ["validite-verite", "figures"],
@@ -597,6 +817,24 @@ export const syllogisme: Chapitre = {
       syllogisme: sy(c("E", "reptile", "mammifère"), c("A", "mammifère", "vertébré"), c("O", "vertébré", "reptile")),
       pointDeVue: bool,
       demande: ["figure", "mode", "validite"],
+    },
+    {
+      id: "s43",
+      niveau: 5,
+      notions: ["preuve-figures", "figures"],
+      type: "vraifaux",
+      affirmation: "Si l'on permettait que le sujet de la conclusion soit aussi le majeur, il y aurait plus de quatre figures.",
+      juste: false,
+      pourquoi: "Le nombre de figures ne dépend pas de la conclusion, mais de la place du moyen dans les prémisses : 2 × 2 = 4. Le rôle des extrêmes dans la conclusion ne crée aucune place nouvelle pour le moyen.",
+    },
+    {
+      id: "s44",
+      niveau: 5,
+      notions: ["sullogismos"],
+      type: "vraifaux",
+      affirmation: "La définition de *Premiers Analytiques* I, 1 ne vaut que pour le syllogisme catégorique à trois termes.",
+      juste: false,
+      pourquoi: "Elle est identique à celle des *Topiques* et vise le raisonnement en général (sullogismos) : le syllogisme catégorique n'en est qu'une espèce, avec les raisonnements par l'impossible, par induction ou par division.",
     },
   ],
 };

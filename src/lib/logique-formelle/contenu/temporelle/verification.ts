@@ -25,6 +25,14 @@ const exclusion: StructureCTL = {
   initiaux: ["NN"],
 };
 
+/** Un protocole de transmission : initialisation (i), transmission (t) qui peut boucler, succès (s) ou échec (e). */
+const transmission: StructureCTL = {
+  etats: ["s0", "s1", "s2", "s3"],
+  transitions: [["s0", "s1"], ["s1", "s1"], ["s1", "s2"], ["s1", "s3"], ["s2", "s2"], ["s3", "s3"]],
+  etiquettes: { s0: ["i"], s1: ["t"], s2: ["s"], s3: ["e"] },
+  initiaux: ["s0"],
+};
+
 /** Une exécution du protocole où le processus 1 demande l'entrée et ne l'obtient jamais : le processus 2 passe sans cesse devant. */
 const famine: TraceSaisie = {
   prefixe: [["n₁", "n₂"], ["t₁", "n₂"], ["t₁", "t₂"]],
@@ -39,6 +47,7 @@ const brut: Chapitre = {
     { id: "histoire", nom: "Clarke, Emerson, Queille, Sifakis, prix Turing 2007" },
     { id: "mc-def", nom: "Le problème : M ⊨ φ, vérifier plutôt que tester ou prouver" },
     { id: "modelisation", nom: "Modéliser un système par une structure de Kripke" },
+    { id: "etiquetage-l", nom: "L'étiquetage l : S → 2^AP et la totalité de R" },
     { id: "etiquetage", nom: "L'algorithme d'étiquetage de la CTL" },
     { id: "points-fixes-mc", nom: "Points fixes : E[φ U ψ] (le plus petit), EG φ (le plus grand)" },
     { id: "scc-eg", nom: "EG par composantes fortement connexes" },
@@ -48,11 +57,13 @@ const brut: Chapitre = {
     { id: "vacuite", nom: "Produit et test du vide : cycle acceptant accessible" },
     { id: "contre-exemple", nom: "Contre-exemples et témoins : chemins et lassos" },
     { id: "complexite-ltl", nom: "Complexité de la LTL : linéaire en M, exponentielle en φ" },
+    { id: "formule-petite", nom: "Formule petite, modèle énorme : où est le coût en pratique" },
     { id: "explosion", nom: "L'explosion du nombre d'états" },
     { id: "bdd", nom: "Diagrammes de décision binaires et vérification symbolique" },
     { id: "techniques", nom: "Ordre partiel, symétries, abstraction, vérification bornée" },
     { id: "outils", nom: "SPIN, NuSMV et les autres outils" },
     { id: "exemple", nom: "Exemple complet : l'exclusion mutuelle" },
+    { id: "transmission", nom: "Le protocole de transmission : succès, échec, boucle, F s et X(t U s)" },
     { id: "limites", nom: "Ce que la vérification de modèles garantit, et ce qu'elle ne garantit pas" },
   ],
   sections: [
@@ -62,12 +73,12 @@ const brut: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On a un **modèle** du système, une **spécification** écrite en logique temporelle, et l'on demande : le modèle satisfait-il la spécification ? Quand le modèle est une structure de Kripke finie et la spécification une formule φ de la CTL ou de la LTL, la réponse est calculée par un algorithme, **sans intervention humaine**, et, si elle est négative, accompagnée d'un **contre-exemple** : une exécution qui viole φ.",
+          t: "On a un **modèle** du système, une **spécification** écrite en logique temporelle, et l'on demande : le modèle satisfait-il la spécification ? Quand le modèle est une structure de Kripke finie et la spécification une formule φ de la CTL ou de la LTL (voir les chapitres « CTL : le temps arborescent » et « LTL : le temps linéaire »), la réponse est calculée par un algorithme, **sans intervention humaine**, et, si elle est négative, accompagnée d'un **contre-exemple** : une exécution qui viole φ.",
         },
         {
           b: "def",
           titre: "vérification de modèles (model checking)",
-          t: "Étant donnés une structure de Kripke finie *M*, un état initial *s* et une formule φ, **vérifier** φ, c'est décider si *M*, *s* ⊨ φ. Pour la CTL, cela veut dire : φ est vraie à l'état *s*. Pour la LTL, cela veut dire : **tout** chemin de *M* issu de *s* satisfait φ. On dit que *M* ⊨ φ si cela vaut pour tous les états initiaux de *M*.",
+          t: "Étant donnés une structure de Kripke finie *M*, un état initial *s* et une formule φ, **vérifier** φ, c'est décider si *M*, *s* ⊨ φ (le signe ⊨ se lit « satisfait » : φ est vraie à l'état *s* de *M*). Pour la CTL, cela veut dire : φ est vraie à l'état *s*. Pour la LTL, cela veut dire : **tout** chemin de *M* issu de *s* satisfait φ. On dit que *M* ⊨ φ si cela vaut pour tous les états initiaux de *M*.",
         },
         {
           b: "histoire",
@@ -105,6 +116,30 @@ const brut: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "une autre écriture : l'étiquetage l",
+          t: "Une structure s'écrit *M* = (*S*, *R*, *s*₀, *V*), où *S* est l'ensemble des états, *R* la relation de transition, *s*₀ l'état initial et *V* la valuation : à chaque proposition atomique de l'ensemble AP, elle associe l'ensemble des états où elle est vraie (on note 2^AP, ou 2^S, l'ensemble des parties de AP, ou de S). On écrit parfois à la place *M* = (*S*, *R*, *s*₀, *l*) avec *l* : *S* → 2^AP, où *l*(*s*) est l'ensemble des propositions vraies en *s*, et *V* : AP → 2^*S*. Les deux présentations s'échangent : p ∈ l(s) si et seulement si s ∈ V(p). Quand R est totale (tout état a au moins un successeur), tout état commence un chemin infini ; sinon, il faut ajouter une boucle sur les états bloquants.",
+        },
+        {
+          b: "p",
+          t: "Rappel des opérateurs de la CTL (voir le chapitre « CTL : le temps arborescent »). Un quantificateur de chemins, **A** (sur tous les chemins issus de l'état) ou **E** (sur au moins un), précède un opérateur temporel : **X** (au pas suivant), **F** (un jour), **G** (toujours), **U** (jusqu'à). Ainsi $EF s$ se lit « il existe un chemin sur lequel $s$ arrivera un jour », $AF s$ « sur tous les chemins, $s$ arrivera un jour » et $AG φ$ « sur tous les chemins, $φ$ est toujours vraie ». Les opérateurs sans quantificateur ($F$, $G$, $X$, $U$) sont ceux de la LTL : ils parlent d'un seul chemin."
+        },
+        {
+          b: "ctl",
+          structure: transmission,
+          formules: ["EF s", "AF s", "AG(t → EF s)"],
+          titre: "Un protocole de transmission",
+          legende: "Les propositions sont $i$ (initialisation), $t$ (transmission), $s$ (succès) et $e$ (échec). Depuis s1, la transmission peut boucler, réussir ou échouer. $EF s$ est vraie en s0, s1 et s2 ; $AF s$ ne l'est qu'en s2 : sur le chemin s0 s1^ω, sur celui qui mène à s3, le succès n'arrive jamais.",
+        },
+        {
+          b: "ex",
+          titre: "lire une formule sur le protocole de transmission",
+          t: [
+            "Quatre états : s0 (initialisation), s1 (transmission), s2 (succès), s3 (échec) ; transitions s0 → s1, s1 → s1, s1 → s2, s1 → s3, s2 → s2, s3 → s3. La notation s1^ω désigne l'état s1 répété indéfiniment : s0 s1^ω est le chemin qui reste pour toujours en s1. La formule $F s$ (« un jour $s$ ») est fausse sur le chemin s0 s1^ω et sur s0 s1 s3^ω : le système ne satisfait pas $F s$ sur tous ses chemins, seule $EF s$ tient. De même, $X(t U s)$ (« au pas suivant, on transmet jusqu'au succès ») est vraie sur s0 s1 s2^ω, mais fausse sur s0 s1 s3^ω, où l'échec arrive avant le succès.",
+            "Pour rendre $F s$ vraie sur tous les chemins, il faudrait supprimer s3 et la boucle sur s1, ou ajouter une hypothèse d'équité (voir le chapitre « LTL : le temps linéaire »).",
+          ],
+        },
+        {
           b: "p",
           t: "Le modèle est une **abstraction** du système réel : on a oublié des détails (les valeurs précises, le temps physique) pour garder ce qui importe à la propriété. La qualité de cette abstraction n'est pas vérifiée par l'outil ; c'est le talon d'Achille de la méthode (voir « Ce que la vérification garantit »).",
         },
@@ -125,13 +160,13 @@ const brut: Chapitre = {
             { titre: "EX ψ", t: "Les états qui ont **au moins un** successeur dans *sat*(ψ) : un pas en arrière sur les transitions." },
             { titre: "$E[ψ U χ]$", t: "On part de *sat*(χ), puis on ajoute les états de *sat*(ψ) qui ont un successeur déjà obtenu, jusqu'à stabilisation : un parcours **en arrière** à partir de *sat*(χ), à travers les états de *sat*(ψ). C'est le **plus petit point fixe** de *Z* = *sat*(χ) ∪ (*sat*(ψ) ∩ *pré*(*Z*)), où *pré*(*Z*) est l'ensemble des états qui ont un successeur dans *Z*." },
             { titre: "EG ψ", t: "On restreint la structure aux états de *sat*(ψ), on y cherche les composantes fortement connexes **non triviales** (une boucle ou plus d'un état), puis on garde tous les états de *sat*(ψ) qui peuvent les atteindre à l'intérieur de la restriction. C'est le **plus grand point fixe** de *Z* = *sat*(ψ) ∩ *pré*(*Z*)." },
-            { titre: "Les autres", t: "Tous les autres opérateurs se ramènent à ces trois par les dualités : $AX ψ ≡ ¬EX ¬ψ$, $AF ψ ≡ ¬EG ¬ψ$, $AG ψ ≡ ¬EF ¬ψ$, $A[ψ U χ] ≡ ¬E[¬χ U (¬ψ ∧ ¬χ)] ∧ ¬EG ¬χ$." },
+            { titre: "Les autres", t: "Tous les autres opérateurs (AX, AF, AG et A[ψ U χ] sont les versions « sur tous les chemins » de X, F, G et U) se ramènent à ces trois par les dualités : $AX ψ ≡ ¬EX ¬ψ$, $AF ψ ≡ ¬EG ¬ψ$, $AG ψ ≡ ¬EF ¬ψ$, $A[ψ U χ] ≡ ¬E[¬χ U (¬ψ ∧ ¬χ)] ∧ ¬EG ¬χ$." },
           ],
         },
         {
           b: "thm",
           nom: "complexité de l'étiquetage",
-          t: "La vérification d'une formule CTL φ sur une structure de *|S|* états et *|R|* transitions se fait en temps *O*(|φ| × (|*S*| + |*R*|)) : **linéaire** en la formule et en la structure.",
+          t: "La vérification d'une formule CTL φ sur une structure de *|S|* états et *|R|* transitions se fait en temps *O*(|φ| × (|*S*| + |*R*|)) (|φ| est le nombre de symboles de φ, |*S*| celui des états, et *O* désigne l'ordre de grandeur du temps de calcul) : **linéaire** en la formule et en la structure.",
           preuve: "Chaque sous-formule est traitée une fois (il y en a au plus |φ|). $EX$ se calcule en parcourant les transitions, en *O*(|*S*| + |*R*|). $E[ψ U χ]$ se calcule par un parcours en arrière à partir de *sat*(χ) où chaque transition est examinée une fois. $EG ψ$ se calcule en restreignant la structure puis en calculant les composantes fortement connexes par l'algorithme de Tarjan, en *O*(|*S*| + |*R*|), puis un parcours en arrière. Les opérateurs dérivés ne coûtent qu'un complément en *O*(|*S*|).",
         },
         {
@@ -206,7 +241,7 @@ const brut: Chapitre = {
         {
           b: "thm",
           nom: "test du vide",
-          t: "Le langage d'un automate de Büchi est non vide si et seulement s'il existe un état acceptant, accessible depuis l'état initial, et accessible depuis lui-même par un chemin non vide (un **cycle acceptant accessible**). Le test se fait en temps linéaire en la taille de l'automate. Et si le langage est non vide, il contient un mot **ultimement périodique** *u v^ω*.",
+          t: "Le langage d'un automate de Büchi est non vide si et seulement s'il existe un état acceptant, accessible depuis l'état initial, et accessible depuis lui-même par un chemin non vide (un **cycle acceptant accessible**). Le test se fait en temps linéaire en la taille de l'automate. Et si le langage est non vide, il contient un mot **ultimement périodique** *u v^ω* (un préfixe fini *u*, puis un bloc *v* répété indéfiniment).",
           preuve: "Si un calcul acceptant existe, il visite un état de $F$ infiniment souvent ; comme il y a un nombre fini d'états, il en visite un, $q$, une infinité de fois : $q$ est accessible depuis $q₀$ et depuis lui-même. Réciproquement, si $q ∈ F$ est accessible et sur un cycle, on suit un chemin de $q₀$ à $q$ puis on répète le cycle : c'est un calcul acceptant et le mot lu est de la forme préfixe puis boucle. Algorithmiquement, on calcule les composantes fortement connexes (algorithme de Tarjan) ou l'on emploie la **double recherche en profondeur** (*nested depth-first search*) de Courcoubetis, Vardi, Wolper et Yannakakis (1992), qui n'a besoin que de peu de mémoire.",
         },
         {
@@ -227,6 +262,11 @@ const brut: Chapitre = {
           nom: "complexité de la vérification LTL",
           t: "La vérification d'une formule LTL φ sur une structure *M* se fait en temps *O*(|*M*| × 2^O(|φ|)) : **linéaire en la taille du modèle**, **exponentielle en celle de la formule**. Le problème est **PSPACE-complet** en la formule (Sistla et Clarke, 1985 : voir le chapitre « LTL : le temps linéaire »).",
           preuve: "L'automate *A*ₙ a 2^O(|φ|) états ; le produit avec *A*ₘ en a au plus |*M*| × 2^O(|φ|) ; le test du vide est linéaire en cette taille. Pour l'espace, on ne construit pas le produit : on devine un chemin du produit état par état, ce qui ne demande qu'un espace polynomial (méthode « à la volée »).",
+        },
+        {
+          b: "rem",
+          titre: "formule petite, modèle énorme",
+          t: "La formule d'une spécification a en général quelques dizaines de symboles ; c'est le modèle (produit d'automates, état d'un programme) qui peut compter des milliards d'états. Le coût exponentiel en |φ| n'est donc pas le facteur dominant en pratique : c'est le coût linéaire en |M|, dont la taille explose avec le nombre de composants. D'où l'importance des BDD, de la réduction d'ordres partiels et de l'abstraction (voir « L'explosion des états et comment la combattre »).",
         },
         {
           b: "trace",
@@ -769,6 +809,90 @@ const exercices: Exercice[] = [
     affirmation: "Un outil de vérification de modèles qui répond « fausse » exhibe en général une exécution du modèle qui viole la propriété.",
     juste: true,
     pourquoi: "C'est l'un des grands atouts de la méthode : un chemin fini pour une propriété de sûreté, un lasso pour une propriété de vivacité. On peut rejouer la trace pour comprendre et corriger la faute.",
+  },
+  {
+    id: "ver90",
+    niveau: 2,
+    notions: ["transmission", "exemple"],
+    type: "trace",
+    trace: { prefixe: [["i"], ["t"], ["t"]], boucle: [["s"]] },
+    formule: "F s",
+  },
+  {
+    id: "ver91",
+    niveau: 3,
+    notions: ["transmission"],
+    type: "trace",
+    trace: { prefixe: [["i"], ["t"], ["t"]], boucle: [["s"]] },
+    formule: "X(t U s)",
+  },
+  {
+    id: "ver92",
+    niveau: 3,
+    notions: ["transmission"],
+    type: "trace",
+    trace: { prefixe: [["i"], ["t"], ["t"]], boucle: [["s"]] },
+    formule: "t U s",
+  },
+  {
+    id: "ver93",
+    niveau: 2,
+    notions: ["transmission", "exemple"],
+    type: "ctl",
+    structure: transmission,
+    formule: "EF s",
+  },
+  {
+    id: "ver94",
+    niveau: 3,
+    notions: ["transmission"],
+    type: "ctl",
+    structure: transmission,
+    formule: "AF s",
+  },
+  {
+    id: "ver95",
+    niveau: 2,
+    notions: ["etiquetage-l"],
+    type: "vraifaux",
+    affirmation: "Écrire p ∈ l(s) ou s ∈ V(p) revient au même : ce sont deux présentations de l'étiquetage.",
+    juste: true,
+    pourquoi: "l associe à chaque état l'ensemble des propositions vraies, V associe à chaque proposition l'ensemble des états où elle est vraie : on passe de l'une à l'autre en échangeant les rôles.",
+  },
+  {
+    id: "ver96",
+    niveau: 2,
+    notions: ["etiquetage-l"],
+    type: "qcm",
+    question: "Que fait-on d'un état de la structure qui n'a aucun successeur ?",
+    options: [
+      { t: "On lui ajoute une boucle sur lui-même, pour que R soit totale.", juste: true, pourquoi: "Tout état doit commencer un chemin infini ; l'état bloquant boucle." },
+      { t: "On le supprime de la structure.", pourquoi: "On perdrait les chemins qui y mènent et le comportement de blocage." },
+      { t: "On le laisse : les chemins finis suffisent.", pourquoi: "LTL et CTL parlent de chemins infinis." },
+      { t: "On l'étiquette par $⊥$.", pourquoi: "L'étiquetage ne remplace pas la totalité de R." },
+    ],
+  },
+  {
+    id: "ver97",
+    niveau: 3,
+    notions: ["formule-petite"],
+    type: "qcm",
+    question: "Pourquoi le coût exponentiel en la taille de la formule LTL n'est-il pas le facteur dominant en pratique ?",
+    options: [
+      { t: "Les formules de spécification sont petites ; c'est la taille du modèle, linéaire dans le coût, qui explose.", juste: true, pourquoi: "Une spécification a quelques dizaines de symboles, alors que le modèle peut avoir des milliards d'états." },
+      { t: "Parce que la vérification LTL est en réalité linéaire en la formule.", pourquoi: "Elle est PSPACE-complète en la formule." },
+      { t: "Parce qu'on ne vérifie jamais qu'une seule formule.", pourquoi: "On en vérifie des dizaines ; ce n'est pas le point." },
+      { t: "Parce que les formules sont toujours de la forme $G p$.", pourquoi: "Les formules sont variées ; c'est leur petite taille qui compte." },
+    ],
+  },
+  {
+    id: "ver98",
+    niveau: 3,
+    notions: ["formule-petite"],
+    type: "vraifaux",
+    affirmation: "Réduire la taille de la formule suffit à vaincre l'explosion des états.",
+    juste: false,
+    pourquoi: "L'explosion vient du modèle, non de la formule : on la combat par les BDD, la réduction d'ordres partiels et l'abstraction.",
   },
 ];
 

@@ -10,6 +10,9 @@ export const presupposes: Chapitre = {
     { id: "denotation", nom: "Tout nom dénote : le présupposé de dénotation" },
     { id: "inferences", nom: "Les inférences qui reposent sur ces présupposés" },
     { id: "noms-vides", nom: "Les noms vides et leur variété" },
+    { id: "athena", nom: "L'argument d'Athéna : un nom signifie-t-il son porteur ?" },
+    { id: "panis-sans-denotation", nom: "Énoncés sans dénotation (Panis) : hors du champ de la validité" },
+    { id: "americain-moyen", nom: "Paraphrase et engagement ontologique (l'Américain moyen)" },
     { id: "pegase", nom: "« Pégase n'existe pas » : le paradoxe de la négation d'existence" },
     { id: "reponses", nom: "Les réponses classiques : objet choisi, élimination des noms" },
     { id: "histoire", nom: "Histoire : Mostowski, Hailperin, Quine, Leonard, Hintikka, Lambert" },
@@ -218,6 +221,22 @@ export const presupposes: Chapitre = {
           b: "rem",
           t: "Ne confonds pas un **nom vide** avec un **prédicat vide**. Un prédicat comme « licorne » n'a aucune instance, mais il est interprété normalement : son extension est l'ensemble vide, et $∃x Licorne(x)$ est simplement fausse. La logique classique s'en accommode parfaitement. La difficulté vient d'un **terme singulier** qui n'a pas de référent, c'est-à-dire d'une constante qui ne choisit aucun élément.",
         },
+        {
+          b: "def",
+          titre: "l'argument d'Athéna",
+          t: [
+            "Si un nom a pour signification **l'objet qu'il nomme** (la théorie « le langage reflète la réalité », où les catégories linguistiques calquent celles de l'être), que signifie « Athéna » ?",
+            "**P1.** Un nom a pour signification son porteur. **P2.** Il n'y a pas d'Athéna. **P3.** « Athéna est sage » a un sens. **Conclusion embarrassante.** « Athéna » n'a pas de signification, donc la phrase non plus, ce qui contredit P3. Même difficulté pour le faux : « Socrate est sphérique » se comprend sans qu'il existe un état de choses correspondant ; on le résout en disant que Socrate existe mais n'a pas cette configuration, ce qui ne règle pas le cas du nom vide.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Trois réponses à la difficulté du nom vide",
+        },
+        {
+          b: "cartes",
+          items: [{"titre": "Réponse de l'idée", "t": "Le nom « Athéna » désignerait **l'idée** d'Athéna, qui existe. Objection : « Athéna est sage » dirait alors qu'une **idée** est sage, ce qui n'est pas ce que dit la phrase. On a changé de sujet."}, {"titre": "Réforme du langage", "t": "Réserver les noms aux existants et créer une **catégorie grammaticale à part** pour les noms apparents (« Athéna », « Euterpe »). Ce rêve d'un langage idéal où se lirait la structure du réel est peu plausible : la logique du premier ordre ne le réalise pas."}, {"titre": "Le langage reflète nos croyances", "t": "Mieux vaut renverser l'idée : ce que nous disons révèle ce que nous **croyons** exister. La fausseté est guérissable (on corrige la croyance) ; la confusion ne l'est pas."}],
+        },
       ],
     },
     {
@@ -284,6 +303,19 @@ export const presupposes: Chapitre = {
         {
           b: "p",
           t: "Il existe un troisième parti, celui de **Meinong**, pour qui « Pégase » désigne un objet qui n'existe pas mais qui possède bien les propriétés qu'on lui prête. Il est examiné dans le dernier chapitre. La logique libre propose une quatrième voie : modifier **les règles** pour que les noms qui ne désignent aucun existant soient permis, sans pour autant les remplacer par un objet ni par une description.",
+        },
+        {
+          b: "rem",
+          titre: "Une troisième voie : refuser d'évaluer",
+          t: "Dans *La démonstration dialectique*, Panis range l'énoncé « l'actuel roi de France est chauve » parmi les énoncés **sans dénotation** (« absurdes ») : faute de sujet, il ne peut être évalué et sort du champ de la validité. On a donc, à côté de Russell (faux) et de Strawson (ni vrai ni faux), la position d'un théoricien de l'argumentation : la question ne se pose pas.",
+        },
+        {
+          b: "ex",
+          titre: "Existe-t-il un Américain moyen ?",
+          t: [
+            "Lu à la lettre, « l'Américain moyen est droitier » s'écrit « il existe exactement un *x* tel que *x* est l'Américain moyen et *x* est droitier » : il engage envers un objet de plus. On le **paraphrase** par un énoncé sur les Américains (« la plupart des Américains sont droitiers »), sans quantifier sur l'Américain moyen.",
+            "Règle de choix : on garde la paraphrase qui rend la vision d'ensemble du monde plus simple et plus cohérente. La question se pose aussi pour les tables (des nuages de particules ?) : jusqu'où paraphraser est un choix de théorie.",
+          ],
         },
         {
           b: "retenir",
@@ -400,6 +432,11 @@ export const presupposes: Chapitre = {
         {
           b: "p",
           t: "Il y a aussi des objections. Quine, dans « On What There Is », soutenait qu'il suffisait de bien analyser les noms. Sa position est cohérente, mais elle oblige à décrire la langue d'une façon qui n'est pas la sienne. La logique libre répond que **la logique doit s'adapter au langage, et non l'inverse** ; Quine répond que la logique classique est la meilleure théorie, et qu'on a de bonnes raisons de réformer le langage. La discussion reste ouverte, et les deux camps ont chacun leurs systèmes formels.",
+        },
+        {
+          b: "rem",
+          titre: "Ce que le premier ordre rend visible",
+          t: "Le premier ordre ne dit pas **ce qui existe** (affaire de science et de métaphysique) ; il rend visible ce que l'on **dit** exister. Transcrire sa théorie en formules révèle ses engagements (des nombres ? des propriétés ? des esprits ? des valeurs morales ?), ce qui permet de la réviser ou de juger le langage inadéquat. La logique est un miroir, non de la réalité, mais de nos opinions réfléchies sur elle.",
         },
         {
           b: "retenir",
@@ -614,6 +651,45 @@ export const presupposes: Chapitre = {
       "pourquoi": "≝ n'est pas un connecteur : il introduit une abréviation. La formule évaluée est E!a, ou ∃x x = a, séparément."
     },
     {
+      id: "lp1",
+      niveau: 2,
+      notions: ["athena"],
+      type: "qcm",
+      question: "Quelle prémisse, avec « il n'y a pas d'Athéna » et « Athéna est sage a un sens », mène à la conclusion embarrassante ?",
+      options: [
+        { t: "Un nom a pour signification l'objet qu'il nomme.", juste: true, pourquoi: "Sans porteur, « Athéna » n'aurait pas de signification, donc la phrase non plus." },
+        { t: "Toute phrase a une valeur de vérité.", pourquoi: "Elle n'est pas utilisée dans l'argument." },
+        { t: "Les dieux existent.", pourquoi: "C'est contraire à la prémisse P2." },
+        { t: "Le langage est ambigu.", pourquoi: "Sans rapport." },
+      ],
+    },
+    {
+      id: "lp3",
+      niveau: 2,
+      notions: ["panis-sans-denotation"],
+      type: "qcm",
+      question: "Pour Panis, que faire de « l'actuel roi de France est chauve » ?",
+      options: [
+        { t: "Le tenir hors du champ de la validité, faute de sujet.", juste: true, pourquoi: "Il ne peut pas être évalué." },
+        { t: "Le tenir pour faux (Russell).", pourquoi: "C'est la position de Russell, non de Panis." },
+        { t: "Le tenir pour ni vrai ni faux (Strawson).", pourquoi: "C'est la position de Strawson." },
+        { t: "Le tenir pour vrai.", pourquoi: "Aucune des positions ne le fait." },
+      ],
+    },
+    {
+      id: "lp5",
+      niveau: 2,
+      notions: ["americain-moyen"],
+      type: "qcm",
+      question: "Comment éliminer l'engagement envers « l'Américain moyen » dans « l'Américain moyen est droitier » ?",
+      options: [
+        { t: "Par une paraphrase sur les Américains : la plupart des Américains sont droitiers.", juste: true, pourquoi: "On ne quantifie plus sur l'Américain moyen." },
+        { t: "En le déclarant faux.", pourquoi: "Il n'y a aucune raison de le déclarer faux." },
+        { t: "En ajoutant un prédicat d'existence.", pourquoi: "Cela ne supprime pas l'engagement." },
+        { t: "En ne le formalisant pas.", pourquoi: "On cherche justement à le formaliser." },
+      ],
+    },
+    {
       id: "p16",
       niveau: 3,
       notions: ["reponses", "noms-vides"],
@@ -706,6 +782,33 @@ export const presupposes: Chapitre = {
         { t: "À Meinong, dans la théorie des objets.", pourquoi: "Meinong sépare l'être-tel de l'être : il n'identifie pas l'existence à une quantification." },
         { t: "À Lambert, qui forge l'expression « free logic » dès 1960.", pourquoi: "Lambert est postérieur : il reprend et développe cette définition, mais elle précède son terme." },
       ],
+    },
+    {
+      id: "lp2",
+      niveau: 3,
+      notions: ["athena"],
+      type: "vraifaux",
+      affirmation: "La réponse « le nom désigne l'idée d'Athéna » résout la difficulté sans rien changer au sens de la phrase.",
+      juste: false,
+      pourquoi: "« Athéna est sage » dirait alors qu'une idée est sage : on a changé de sujet.",
+    },
+    {
+      id: "lp4",
+      niveau: 3,
+      notions: ["panis-sans-denotation"],
+      type: "vraifaux",
+      affirmation: "La position de Panis s'ajoute à celles de Russell et de Strawson comme troisième réponse.",
+      juste: true,
+      pourquoi: "La question ne se pose pas, faute de dénotation.",
+    },
+    {
+      id: "lp6",
+      niveau: 3,
+      notions: ["americain-moyen"],
+      type: "vraifaux",
+      affirmation: "Pour choisir entre deux paraphrases, on garde celle qui rend la vision d'ensemble du monde plus simple et plus cohérente.",
+      juste: true,
+      pourquoi: "C'est un critère pragmatique, non une règle logique.",
     },
     {
       id: "p24",

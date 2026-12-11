@@ -11,6 +11,8 @@ export const constructivisme: Chapitre = {
     { id: "negation", nom: "La négation constructive et la double négation" },
     { id: "refus", nom: "Ce que l'intuitionniste refuse, ce qu'il garde" },
     { id: "decidable", nom: "Formules décidables et formules stables" },
+    { id: "existence-pure", nom: "Existence pure et existence constructive (Bishop)" },
+    { id: "refuter-inexistence", nom: "Réfuter l'inexistence ne fournit pas d'objet (Brouwer)" },
     { id: "exemples", nom: "Preuves non constructives et contre-exemples faibles" },
     { id: "bishop", nom: "Bishop, l'école russe, Martin-Löf : les autres constructivismes" },
     { id: "omniscience", nom: "L'échelle LPO, WLPO, LLPO et la mathématique constructive à rebours" },
@@ -246,6 +248,11 @@ export const constructivisme: Chapitre = {
           b: "rem",
           t: "L'ex falso est accepté par Heyting : puisque ⊥ n'a aucune preuve, la construction « de toute preuve de ⊥ vers une preuve de n'importe quoi » n'a aucune donnée à traiter et est donc trivialement correcte. Il a pourtant été contesté : la **logique minimale** le retire (voir le chapitre « La déduction naturelle intuitionniste »).",
         },
+        {
+          b: "rem",
+          titre: "Réfuter l'inexistence ne fournit pas d'objet",
+          t: "Brouwer en tire une conséquence : montrer qu'il est **contradictoire** qu'aucun nombre n'ait la propriété *P* ne permet pas d'**inférer** qu'un tel nombre existe. Pour lui, un objet se construit à partir d'une intuition, non indirectement par une opération logique. La preuve par l'absurde qui conclut à une **négation** (« *P* est absurde, donc non-*P* ») reste admise ; ce qui est refusé, c'est la double négation éliminée, *¬¬A ⊢ A*, donc ici le passage de « il est absurde qu'il n'existe pas de *x* » à « il existe un *x* ».",
+        },
       ],
     },
     {
@@ -352,6 +359,11 @@ export const constructivisme: Chapitre = {
             { titre: "L'école russe de Markov", t: "**A. A. Markov** (1903-1979) développe dans les années 1950 une analyse fondée sur les **algorithmes** : tout objet est donné par un procédé de calcul. Elle admet le **principe de Markov**, que Brouwer et Bishop refusent (défini au chapitre « Le premier ordre intuitionniste »)." },
             { titre: "Martin-Löf : la théorie des types", t: "**Per Martin-Löf** (né en 1942) propose dans les années 1970-1980 une théorie des types intuitionniste, où les propositions sont des types et leurs preuves des programmes (voir le chapitre « Preuves et programmes »). Elle sert de fondement à plusieurs assistants de preuve." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "Existence pure et existence constructive",
+          t: "La mathématique constructive distingue **démontrer** qu'un objet existe, sans pouvoir le produire (existence « pure »), et le **construire** explicitement. Bishop (*Foundations of Constructive Analysis*, 1967) y voit une exigence de sens, et dénonce ce qu'il tient pour un **avilissement** (*debasement*) du sens des mots dans la mathématique classique, vidés de contenu calculable. Les classicistes jugent ces restrictions contraignantes, voire d'une sensibilité terminologique excessive. Le débat est un bon exemple de distinction conceptuelle jugée « subtile » qui engage pourtant toute une méthodologie.",
         },
         {
           b: "rem",
@@ -603,6 +615,28 @@ export const constructivisme: Chapitre = {
       "pourquoi": "⇒ est un signe du métalangage : il dit qu'on démontre WLPO en ajoutant LPO. L'implication $→$ appartient aux formules."
     },
     {
+      id: "ic1",
+      niveau: 2,
+      notions: ["existence-pure"],
+      type: "qcm",
+      question: "Qu'est-ce que l'existence « pure » ?",
+      options: [
+        { t: "Savoir qu'un objet existe sans pouvoir le produire.", juste: true, pourquoi: "Par opposition à l'existence constructive, qui exhibe l'objet." },
+        { t: "L'existence d'un objet explicitement construit.", pourquoi: "C'est l'existence constructive." },
+        { t: "L'existence d'objets physiques.", pourquoi: "Il s'agit de mathématiques." },
+        { t: "L'inexistence prouvée.", pourquoi: "Ce n'est pas l'existence." },
+      ],
+    },
+    {
+      id: "ic4",
+      niveau: 2,
+      notions: ["refuter-inexistence"],
+      type: "vraifaux",
+      affirmation: "Pour un intuitionniste, la preuve « supposons *P* ; contradiction ; donc non-*P* » est irrecevable.",
+      juste: false,
+      pourquoi: "Elle est admise : c'est la définition de la négation. Le refus porte sur le passage de ¬¬A à A.",
+    },
+    {
       id: "c16",
       niveau: 3,
       notions: ["decidable", "tiers-exclu"],
@@ -742,6 +776,28 @@ export const constructivisme: Chapitre = {
       "affirmation": "Pour un intuitionniste, $¬(p ∧ q) → ¬p ∨ ¬q$ est démontrable parce que, comme en logique classique, la négation échange le vrai et le faux.",
       "juste": false,
       "pourquoi": "La négation n'échange rien : elle réfute. Savoir que la conjonction est absurde ne dit pas quel côté est réfuté, et la formule n'est pas démontrable (seul le sens inverse l'est)."
+    },
+    {
+      id: "ic2",
+      niveau: 3,
+      notions: ["existence-pure"],
+      type: "vraifaux",
+      affirmation: "Bishop reproche à la mathématique classique d'avilir le sens des mots en les vidant de contenu calculable.",
+      juste: true,
+      pourquoi: "Il y voit une exigence de sens ; les classicistes jugent ces restrictions contraignantes.",
+    },
+    {
+      id: "ic3",
+      niveau: 3,
+      notions: ["refuter-inexistence"],
+      type: "qcm",
+      question: "Qu'est-ce que Brouwer refuse ?",
+      options: [
+        { t: "Passer de « il est absurde qu'il n'existe pas de nombre *P* » à « il existe un nombre *P* ».", juste: true, pourquoi: "C'est l'élimination de la double négation : elle ne fournit aucun objet." },
+        { t: "Conclure à une négation à partir d'une absurdité.", pourquoi: "La preuve par l'absurde d'une négation reste admise." },
+        { t: "Toute démonstration d'existence.", pourquoi: "Il demande qu'elle soit constructive." },
+        { t: "Le principe de non-contradiction.", pourquoi: "Il est conservé." },
+      ],
     },
     {
       id: "c23",

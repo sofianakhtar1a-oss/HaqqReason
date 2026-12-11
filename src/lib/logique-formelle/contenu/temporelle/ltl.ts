@@ -17,6 +17,8 @@ const brut: Chapitre = {
     { id: "histoire", nom: "Pnueli (1977), Kamp, Lamport : l'histoire de la LTL" },
     { id: "reactif", nom: "Systèmes réactifs et propriétés de leurs calculs" },
     { id: "syntaxe", nom: "Syntaxe, priorités, lecture des formules LTL" },
+    { id: "dessins", nom: "Quatre dessins : X p, F p, G p, p U q sur une ligne d'états" },
+    { id: "satisfaction-systeme", nom: "M ⊨ φ, M ⊨ Aφ, M ⊨ ∀φ : satisfaction par un système, quantificateur de chemins" },
     { id: "trace", nom: "Traces infinies, traces ultimement périodiques (lasso)" },
     { id: "semantique", nom: "Sémantique : (σ, i) ⊨ φ, satisfaction, validité, conséquence" },
     { id: "next", nom: "Suivant (X)" },
@@ -203,6 +205,11 @@ const brut: Chapitre = {
         },
         {
           b: "rem",
+          titre: "satisfaction par un système : M ⊨ ∀φ",
+          t: "Pour un système M, on dit que M **satisfait** la formule φ quand tous les chemins d'exécution issus de l'état initial la satisfont. On le note *M ⊨ φ*, ou *M ⊨ Aφ* (A : « sur tous les chemins »), ou encore *M ⊨ ∀φ* dans les cours où ∀ désigne la quantification sur les chemins et non sur les individus. La variante existentielle *M ⊨ Eφ* (« au moins un chemin ») s'écrit de même ; *Eφ* n'est pas la négation de *Aφ*, mais celle de *A¬φ*. Il ne faut pas confondre le ∀ des chemins avec le ∀ du premier ordre.",
+        },
+        {
+          b: "rem",
           titre: "formule initiale et formule globale",
           t: "On distingue deux questions : « φ est-elle vraie à l'instant 0 ? » et « φ est-elle vraie à chaque instant ? ». La seconde est la première appliquée à $G φ$. C'est pourquoi les spécifications commencent presque toutes par $G$ : on veut une propriété qui vaille à chaque instant, pas seulement au démarrage.",
         },
@@ -224,6 +231,15 @@ const brut: Chapitre = {
           formules: ["q", "F q", "G p", "p U q", "p W q", "q R p", "p R q"],
           titre: "Une trace pour comparer : {p} {p} {p, q} ( {} )^ω",
           legende: "Sur cette trace, $q$ n'est vraie qu'à l'instant 2 et $p$ cesse d'être vraie à l'instant 3. Compare ce que disent $U$, $W$ et $R$ aux instants 0 à 3.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Quatre dessins : $X p$", t: "Une ligne d'états dont le **deuxième** satisfait $p$ ; le premier peut ne pas la satisfaire." },
+            { titre: "$F p$", t: "Une ligne dont un état **futur** quelconque (le troisième, par exemple) satisfait $p$ ; les autres, comme on veut." },
+            { titre: "$G p$", t: "Une ligne dont **tous** les états satisfont $p$, à partir de celui où l'on se place." },
+            { titre: "$p U q$", t: "Une ligne où $p$ tient aux premiers états, puis un état où $q$ tient, avec $p$ vraie jusque-là ; après lui, tout est permis." },
+          ],
         },
         {
           b: "h",
@@ -1190,6 +1206,50 @@ const exercices: Exercice[] = [
     type: "valide-ltl",
     premisses: ["G(p → q)"],
     formule: "G(F p → F q)",
+  },
+  {
+    id: "ltl90",
+    niveau: 1,
+    notions: ["dessins"],
+    type: "vraifaux",
+    affirmation: "Pour que $G p$ soit vraie en un état, il suffit que $p$ soit vraie à l'état suivant.",
+    juste: false,
+    pourquoi: "$G p$ demande $p$ à l'état courant **et** à tous les suivants ; l'état suivant seul, c'est $X p$.",
+  },
+  {
+    id: "ltl91",
+    niveau: 2,
+    notions: ["dessins"],
+    type: "qcm",
+    question: "Quelle ligne d'états dessine $p U q$ ?",
+    options: [
+      { t: "$p$ aux premiers états, puis un état où $q$ tient, $p$ étant vraie jusque-là.", juste: true, pourquoi: "C'est le schéma de l'attente : $q$ finit par arriver et $p$ tient d'ici là." },
+      { t: "$p$ dans tous les états, $q$ nulle part.", pourquoi: "Ce serait $p W q$ (jusqu'à faible), mais pas $p U q$ : l'opérateur fort exige que $q$ arrive." },
+      { t: "$q$ à l'état suivant seulement.", pourquoi: "C'est $X q$." },
+      { t: "Un état quelconque où $p$ tient.", pourquoi: "C'est $F p$." },
+    ],
+  },
+  {
+    id: "ltl92",
+    niveau: 2,
+    notions: ["satisfaction-systeme"],
+    type: "qcm",
+    question: "Que veut dire M ⊨ ∀φ dans un cours de LTL où ∀ est le quantificateur de chemins ?",
+    options: [
+      { t: "Tous les chemins d'exécution issus de l'état initial satisfont φ.", juste: true, pourquoi: "C'est la lecture universelle : la même chose que M ⊨ φ en LTL, ou M ⊨ Aφ." },
+      { t: "Il existe un chemin d'exécution qui satisfait φ.", pourquoi: "C'est la variante existentielle M ⊨ Eφ." },
+      { t: "φ est vraie dans tous les individus d'un domaine.", pourquoi: "Ce serait le ∀ du premier ordre, à ne pas confondre avec le ∀ des chemins." },
+      { t: "φ est valide.", pourquoi: "Valide veut dire vraie dans tout système, non dans un système donné." },
+    ],
+  },
+  {
+    id: "ltl93",
+    niveau: 3,
+    notions: ["satisfaction-systeme"],
+    type: "vraifaux",
+    affirmation: "*Eφ* est la négation de *Aφ*.",
+    juste: false,
+    pourquoi: "La négation de *Aφ* est *E¬φ* : quelque chemin ne satisfait pas φ. *Eφ* dit qu'un chemin satisfait φ.",
   },
 ];
 

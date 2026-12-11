@@ -41,6 +41,7 @@ export const paradoxes: Chapitre = {
     { id: "surprise", nom: "L'examen surprise" },
     { id: "introspection", nom: "Les limites du savoir de soi : connaître son ignorance sans connaître sa phrase de Moore" },
     { id: "connaisseur", nom: "Le paradoxe du connaisseur" },
+    { id: "opacite", nom: "Opacité des contextes épistémiques : Œdipe, Superman" },
   ],
   sections: [
     {
@@ -293,6 +294,18 @@ export const paradoxes: Chapitre = {
           t: "Si l'on traite « savoir » non plus comme un opérateur modal mais comme un **prédicat** portant sur des phrases, l'auto-référence (une phrase κ qui dit « κ n'est pas connue ») rend inconsistants la factivité et le savoir des principes logiques (Kaplan et Montague, 1960 ; Montague, 1963). L'énoncé, la preuve et les issues sont dans le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité » ; c'est une raison pour laquelle la logique épistémique emploie un opérateur.",
         },
         {
+          b: "h",
+          t: "Œdipe et Superman : les contextes opaques",
+        },
+        {
+          b: "p",
+          t: "Dans un contexte ordinaire, on peut remplacer un nom par un autre qui désigne la même chose (loi de Leibniz) : « Jocaste est la mère d'Œdipe ; Œdipe a épousé Jocaste ; donc Œdipe a épousé sa mère » est valide. Mais « Œdipe sait qu'il a épousé Jocaste » ne donne pas « Œdipe sait qu'il a épousé sa mère » : il ignore que Jocaste est sa mère. Même chose pour Lois Lane, qui sait que Superman vole sans savoir que Clark Kent vole, alors que Superman est Clark Kent.",
+        },
+        {
+          b: "p",
+          t: "On dit que les contextes épistémiques sont **opaques** (non extensionnels), comme les contextes modaux dans l'objection de Quine (voir le chapitre « La logique modale du premier ordre » de la logique modale). L'opérateur « sait que » ne se traite donc pas comme un prédicat portant sur un objet : on le traite par des mondes, où les deux noms peuvent désigner des individus différents.",
+        },
+        {
           b: "retenir",
           t: [
             "Moore : $p ∧ ¬K_a p$ est consistante, mais on ne peut jamais la savoir (T) ni la croire (KD45).",
@@ -419,6 +432,19 @@ export const paradoxes: Chapitre = {
       attendue: "p ∧ B_a ¬p",
     },
     {
+      id: "pa1",
+      niveau: 2,
+      notions: ["opacite"],
+      type: "qcm",
+      question: "Pourquoi ne peut-on pas conclure « Œdipe sait qu'il a épousé sa mère » de « Œdipe sait qu'il a épousé Jocaste » et de « Jocaste est sa mère » ?",
+      options: [
+        { t: "Parce que les contextes épistémiques sont opaques : Œdipe ignore que Jocaste est sa mère.", juste: true, pourquoi: "La substitution d'identiques échoue sous « sait que »." },
+        { t: "Parce que Jocaste n'existe pas.", pourquoi: "Le problème n'est pas l'existence mais la substitution." },
+        { t: "Parce que Œdipe ne sait rien.", pourquoi: "Il sait qu'il a épousé Jocaste." },
+        { t: "Parce que « sa mère » n'est pas un nom.", pourquoi: "Une description définie peut figurer dans un contexte épistémique ; c'est la substitution qui échoue." },
+      ],
+    },
+    {
       id: "p10",
       niveau: 3,
       notions: ["fitch"],
@@ -538,6 +564,15 @@ export const paradoxes: Chapitre = {
       formule: "¬K_a p → K_a ¬K_a p",
       systeme: "S5",
       consigne: "En S5, l'agent connaît-il ses ignorances ? Si la formule n'est pas valide, construis un contre-modèle.",
+    },
+    {
+      id: "pa2",
+      niveau: 3,
+      notions: ["opacite"],
+      type: "vraifaux",
+      affirmation: "Lois Lane sait que Superman vole ; Superman est Clark Kent ; donc Lois sait que Clark Kent vole.",
+      juste: false,
+      pourquoi: "Lois ignore l'identité de Superman et de Clark Kent : la substitution d'identiques échoue dans un contexte épistémique, qui est opaque.",
     },
     {
       id: "p14",

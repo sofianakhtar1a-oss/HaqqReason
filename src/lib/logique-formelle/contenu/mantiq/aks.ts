@@ -75,6 +75,14 @@ export const aks: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "deux conversions de E tirées du droit et de la foi (Īsāghūjī)",
+          t: [
+            "« Aucun musulman ne nie la mission de Muḥammad » se convertit en « Aucun de ceux qui la nient n'est musulman ». Le sujet « musulman » et le prédicat « qui nie la mission de Muḥammad » échangent leurs places, et la négation reste universelle.",
+            "« Nulle fornication (zinā) n'est licite » se convertit en « Nul acte licite n'est une fornication ». Ici encore la converse dit exactement la même séparation, vue depuis l'autre classe : c'est la marque de E.",
+          ],
+        },
+        {
           b: "p",
           t: "On résume l'idée par une règle de mémoire : **la conversion marche quand elle ne dit rien de plus que l'original**. Les deux formes qui parlent d'un recoupement ou d'une séparation **symétriques** (I : des choses sont dans les deux classes ; E : aucune chose n'est dans les deux) se convertissent telles quelles. L'universelle affirmative dit que J est *contenu* dans B : cette relation n'est pas symétrique, on n'en garde que le recoupement. La particulière négative dit qu'une partie de J *dépasse* B : retournée, elle prétendrait que B dépasse J, ce que rien n'assure.",
         },
@@ -185,7 +193,7 @@ export const aks: Chapitre = {
           b: "ex",
           titre: "deux faux problèmes",
           t: [
-            "« Tout vieillard a été enfant » est vrai. On est tenté de le retourner en « Quelque enfant est vieillard », qui paraît faux. Mais le prédicat est « ayant été enfant ». La bonne converse est « Quelque ayant-été-enfant est vieillard », vraie.",
+            "« Tout vieillard a été enfant » est vrai. On est tenté de le retourner en « Quelque enfant est vieillard », qui paraît faux. Mais le prédicat est « ayant été enfant ». La bonne converse est « Quelque ayant-été-enfant est vieillard », vraie. Le Mirqāt donne une seconde réponse : la conversion n'a pas à conserver la relation de temps (« a été »), mais alors « Quelque jeune est vieillard » serait fausse d'une personne actuellement jeune ; la première réponse, qui reformule le prédicat, est donc la plus sûre.",
             "« Quelque livre est sur la table » est vrai. Retourné mot à mot, « Quelque table est sur le livre » est faux. La bonne converse est « Quelque chose qui est sur la table est un livre », vraie. Les manuels discutent ces objections et répondent toujours de la même façon : il faut reformuler le prédicat en terme.",
           ],
         },
@@ -205,6 +213,11 @@ export const aks: Chapitre = {
             "« Il arrive que, lorsque A, B » se convertit en « Il arrive que, lorsque B, A », comme I.",
             "La conditionnelle particulière négative n'a pas de converse, comme O.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "ce que dit le Sullam, et ce qu'il ne dit pas",
+          t: "Le Sullam d'al-Akhḍarī (vers 76-77) n'étudie la conversion et l'opposition que pour les propositions attributives (ḥamliyya) ; il ne dit rien des conditionnelles. Les règles ci-dessus viennent donc des commentateurs, qui les calquent sur A, E, I, O. Garde une précaution : la converse particulière d'une conjonctive universelle est toujours sûre, mais la converse universelle ne l'est que si le lien est réciproque, comme dans « si Zayd est le fils de Khālid, Khālid est le père de Zayd » ; c'est alors une propriété de la matière, non de la forme. Pour les règles des conditionnelles elles-mêmes, voir le chapitre « Les propositions ».",
         },
         {
           b: "p",

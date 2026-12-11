@@ -14,6 +14,7 @@ export const deduction: Chapitre = {
     { id: "intermediaires", nom: "Logiques intermédiaires : KC, LC" },
     { id: "disjonction", nom: "La propriété de la disjonction" },
     { id: "heyting-alg", nom: "L'algèbre de Heyting" },
+    { id: "ouvert-intervalle", nom: "Le tiers exclu échoue à la frontière d'un ouvert" },
     { id: "admissibles", nom: "Formules de Harrop, règles admissibles, indépendance des connecteurs" },
     { id: "strategies", nom: "Stratégies et erreurs de preuve intuitionnistes" },
     {
@@ -344,6 +345,14 @@ export const deduction: Chapitre = {
             "Tiers exclu, ¬¬E, Peirce, $(φ → ψ) → ¬φ ∨ ψ$ sont équivalents entre eux au-dessus de IPC ; le tiers exclu faible (KC) et $(φ → ψ) ∨ (ψ → φ)$ (LC) sont strictement plus faibles.",
             "Propriété de la disjonction : un théorème $φ ∨ ψ$ livre $φ$ ou $ψ$.",
             "Les algèbres de Heyting généralisent les algèbres de Boole : le tiers exclu y échoue en général.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Un intervalle ouvert : le tiers exclu échoue à la frontière",
+          t: [
+            "On interprète chaque variable par un ouvert de la droite réelle, ∧ par l'intersection, ∨ par la réunion, ¬ par l'**intérieur du complémentaire**, et l'implication par l'intérieur de (complémentaire de *A*) ∪ *B*. Une formule est valide si sa valeur est ℝ tout entier pour toute affectation.",
+            "Soit *p* interprétée par l'intervalle ]0, 1[. Alors *¬p* est l'intérieur de son complémentaire, soit ]−∞, 0[ ∪ ]1, +∞[, et *p ∨ ¬p* est la réunion, qui ne contient ni 0 ni 1 : ce n'est pas ℝ. Donc *p ∨ ¬p* n'est pas valide. Le tiers exclu échoue à cause de la **frontière** de l'ouvert, que ni *p* ni *¬p* ne couvre.",
           ],
         },
       ],
@@ -793,6 +802,28 @@ export const deduction: Chapitre = {
           "pourquoi": "La négation est a ⇒ 0."
         }
       ]
+    },
+    {
+      id: "id1",
+      niveau: 3,
+      notions: ["ouvert-intervalle"],
+      type: "qcm",
+      question: "Avec *p* = ]0, 1[ dans les ouverts de ℝ, que vaut *p ∨ ¬p* ?",
+      options: [
+        { t: "ℝ privé de 0 et de 1.", juste: true, pourquoi: "*¬p* = ]−∞, 0[ ∪ ]1, +∞[ ; la réunion avec *p* manque les deux points de frontière." },
+        { t: "ℝ tout entier.", pourquoi: "Il manquerait la frontière : c'est ce qui rend le tiers exclu non valide." },
+        { t: "L'ensemble vide.", pourquoi: "*p* n'est pas vide." },
+        { t: "]0, 1[ seulement.", pourquoi: "Il faut ajouter *¬p*." },
+      ],
+    },
+    {
+      id: "id2",
+      niveau: 3,
+      notions: ["ouvert-intervalle"],
+      type: "vraifaux",
+      affirmation: "Dans cette sémantique, la négation d'un ouvert est son complémentaire.",
+      juste: false,
+      pourquoi: "C'est l'**intérieur** du complémentaire, afin que le résultat reste ouvert.",
     },
     {
       id: "d18",

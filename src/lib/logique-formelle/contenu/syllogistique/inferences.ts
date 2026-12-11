@@ -22,6 +22,8 @@ export const inferences: Chapitre = {
     { id: "conditions", nom: "Conditions de validité : distribution et existence" },
     { id: "points-de-vue", nom: "Validité selon le point de vue (traditionnel, booléen)" },
     { id: "enchainement", nom: "Enchaîner les inférences" },
+    { id: "equivalence-conversion", nom: "Conversions équivalentes ou simplement implicatives" },
+    { id: "sujet-vide", nom: "L'exemple du sujet vide en mathématiques" },
   ],
   sections: [
     {
@@ -39,6 +41,11 @@ export const inferences: Chapitre = {
             "Une **inférence immédiate** est un raisonnement à **une seule prémisse** catégorique, qui conclut à une proposition catégorique, **sans intermédiaire** : aucun moyen terme n'intervient.",
             "Elle est **valide** quand il est impossible que la prémisse soit vraie et la conclusion fausse.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "le mot « éduction »",
+          t: "Certains manuels de logique appellent **éduction** l'ensemble des inférences immédiates (conversion, obversion, contraposition) : on y « tire » une proposition d'une autre. Ne confonds pas ce mot avec celui de la philosophie scolastique de la nature, où l'éduction est le fait de tirer une forme de la puissance de la matière (*educere formam e potentia materiae*). Ici, il ne s'agit que de logique : l'éduction n'est qu'un autre nom de l'inférence immédiate.",
         },
         {
           b: "p",
@@ -102,6 +109,14 @@ export const inferences: Chapitre = {
           t: "Cette inférence est valide **au point de vue traditionnel** : A donne I en supposant que S n'est pas vide (il y a des chiens), E donne O en supposant que P n'est pas vide (il y a des mammifères). Elle est **invalide** au point de vue booléen : si la classe est vide, la prémisse est vraie sans que la conclusion le soit (voir plus bas).",
         },
         {
+          b: "ex",
+          titre: "un sujet vide en mathématiques",
+          t: [
+            "Prenons le prédicat « $n² = 3$ » sur les entiers naturels : aucun entier ne le vérifie. La phrase « Pour tout entier $n$, si $n² = 3$ alors $n = 0$ » est vraie (sa condition n'est jamais remplie). La convertir par accident donnerait « il existe un entier $n$ tel que $n² = 3$ et $n = 0$ », qui est fausse.",
+            "Le passage de A à I n'est donc valable qu'avec l'hypothèse que le sujet n'est pas vide. La règle correcte s'écrit : si $∀x(Fx → Gx)$ et $∃x Fx$, alors $∃x(Fx ∧ Gx)$. En langage d'ensembles : si la classe *A* est contenue dans *B* et n'est pas vide, alors *A* et *B* ont un élément commun.",
+          ],
+        },
+        {
           b: "h",
           t: "Pourquoi ces conversions marchent ou échouent : la distribution",
         },
@@ -124,6 +139,16 @@ export const inferences: Chapitre = {
           b: "histoire",
           titre: "chez Aristote",
           t: "Les *Premiers Analytiques* (I, 2) traitent de la conversion juste avant la théorie du syllogisme, parce qu'elle sert à démontrer certains modes à partir d'autres : l'universelle négative et la particulière affirmative se convertissent simplement, l'universelle affirmative se convertit en particulière, la particulière négative ne se convertit pas. La tradition arabe reprend cette doctrine : voir le chapitre « Les conversions » de la logique arabe classique (manṭiq).",
+        },
+        {
+          b: "rem",
+          titre: "trois conversions, deux équivalences et une implication",
+          t: "Aristote énonce les trois conversions de la même manière, comme des règles de passage de la prémisse à sa converse. Mais elles ne sont pas de même nature. Pour E et pour I, la conversion simple est une **équivalence** : la converse entraîne aussi la proposition de départ. Pour A, la conversion par accident n'est qu'une **implication** : de « Quelque mammifère est chien » on ne peut pas revenir à « Tout chien est mammifère », et même cette implication exige que le sujet ne soit pas vide. C'est le langage des quantificateurs qui rend la différence lisible : simple, c'est une équivalence ; par accident, une implication à sens unique, sous réserve d'existence.",
+        },
+        {
+          b: "histoire",
+          titre: "du sens à la règle mécanique",
+          t: "La conversion de « Nul A n'est B » en « Nul B n'est A » est d'abord justifiée par le sens : aucun ne peut être dans les deux classes. Boole la reprend comme règle de calcul sur des équations de classes : « Nul A n'est B » s'écrit $xy = 0$, et convertir revient à observer que $xy = yx$, sans penser un instant à ce que veulent dire A et B. Cette alternance (justifier par le sens, puis manipuler mécaniquement, puis vérifier que le résultat s'accorde au sens) est le mouvement même de la logique formelle ; on la retrouve au chapitre « La syllogistique dans la logique moderne ».",
         },
         {
           b: "piege",
@@ -444,6 +469,45 @@ export const inferences: Chapitre = {
       affirmation: "Au point de vue traditionnel, de « Aucun S n'est P » on peut conclure « Quelque P n'est pas S », mais cela suppose que P n'est pas vide.",
       juste: true,
       pourquoi: "C'est la conversion par accident de E. Si P est vide, « Quelque P n'est pas S » est fausse alors que l'universelle négative est vraie ; au traditionnel, on exclut ce cas.",
+    },
+    {
+      id: "i38",
+      niveau: 2,
+      notions: ["equivalence-conversion"],
+      type: "vraifaux",
+      affirmation: "La conversion simple de E (« Aucun S n'est P » donne « Aucun P n'est S ») est une équivalence.",
+      juste: true,
+      pourquoi: "La converse entraîne à son tour la proposition de départ : dans les deux sens, on dit seulement qu'aucun individu n'est à la fois dans S et dans P.",
+    },
+    {
+      id: "i39",
+      niveau: 3,
+      notions: ["equivalence-conversion", "conversion-accident"],
+      type: "qcm",
+      question: "Laquelle de ces conversions n'est PAS une équivalence ?",
+      options: [
+        { t: "De « Tout chien est mammifère » à « Quelque mammifère est chien ».", juste: true, pourquoi: "On ne peut pas revenir de la particulière à l'universelle. De plus, l'inférence suppose que le sujet n'est pas vide." },
+        { t: "De « Quelque philosophe est poète » à « Quelque poète est philosophe ».", pourquoi: "I se convertit simplement : c'est une équivalence." },
+        { t: "De « Aucun reptile n'est mammifère » à « Aucun mammifère n'est reptile ».", pourquoi: "E se convertit simplement : c'est une équivalence." },
+      ],
+    },
+    {
+      id: "i40",
+      niveau: 4,
+      notions: ["sujet-vide", "conversion-accident"],
+      type: "validite",
+      premisses: ["∀x(Trois(x) → Nul(x))"],
+      conclusion: "∃x(Trois(x) ∧ Nul(x))",
+      consigne: "Trois(x) : « x est un entier dont le carré vaut 3 ». On convertit par accident sans prémisse d'existence : valide ou non ?",
+    },
+    {
+      id: "i41",
+      niveau: 4,
+      notions: ["sujet-vide", "conversion-accident"],
+      type: "validite",
+      premisses: ["∀x(Trois(x) → Nul(x))", "∃x Trois(x)"],
+      conclusion: "∃x(Trois(x) ∧ Nul(x))",
+      consigne: "On ajoute la prémisse d'existence « il y a un entier dont le carré vaut 3 » : valide ou non ?",
     },
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

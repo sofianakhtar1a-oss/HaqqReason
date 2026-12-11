@@ -27,6 +27,9 @@ export const reduction: Chapitre = {
     { id: "quatrieme", nom: "La quatrième figure et les modes indirects" },
     { id: "portee", nom: "Portée de la réduction ; la conversion par accident et l'existence" },
     { id: "fleche-reduction", nom: "La flèche « → » des réductions (se réduit à)" },
+    { id: "principe-conversion", nom: "Le principe de conversion d'un syllogisme" },
+    { id: "absurde-aristote", nom: "La démonstration par l'impossible chez Aristote" },
+    { id: "reduction-existence", nom: "L'absurde qui cache l'existence : Darapti" },
   ],
   sections: [
     {
@@ -189,6 +192,23 @@ export const reduction: Chapitre = {
           ],
         },
         {
+          b: "def",
+          titre: "démonstration par l'impossible (Aristote)",
+          t: [
+            "Aristote (*Premiers Analytiques* II, 11) dit qu'un raisonnement montre **par l'impossible** quand on pose la contradictoire de la conclusion et qu'on lui ajoute une autre prémisse. Il diffère de la démonstration directe (II, 14) : dans celle-ci, on tire la conclusion de prémisses admises ; dans l'autre, on présume nécessairement la conclusion niée, pour aboutir à un énoncé reconnu faux.",
+            "La contradiction vise la position elle-même dans la réfutation dialectique, seulement une conséquence dans la réduction (voir le chapitre « La dialectique d'Aristote : endoxe, problème, instruments » pour la stratégie qui choisit l'une ou l'autre).",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Principe de conversion d'un syllogisme",
+          t: "Si deux prémisses $P₁$, $P₂$ entraînent une conclusion $C$, alors $P₁$ et la contradictoire de $C$ entraînent la contradictoire de $P₂$ (et de même en échangeant les rôles de $P₁$ et de $P₂$).",
+          preuve: [
+            "Supposons $P₁$ vraie et la contradictoire de $C$ vraie (donc $C$ fausse). Si $P₂$ était vraie, $P₁$ et $P₂$ entraîneraient $C$ : $C$ serait vraie, ce qui est exclu. Donc $P₂$ est fausse, c'est-à-dire que sa contradictoire est vraie.",
+            "C'est la contraposition de la conséquence : si l'antécédent amène le conséquent, nier le conséquent amène à nier l'antécédent (le rouge entraîne le coloré, donc ce qui n'est pas coloré n'est pas rouge). Pour un argument, de la destruction de la conclusion on passe à la destruction d'au moins une prémisse. C'est le fondement de la réduction de Baroco et de Bocardo, et des vérifications de la tradition.",
+          ],
+        },
+        {
           b: "ex",
           titre: "réduire Baroco",
           t: [
@@ -205,6 +225,22 @@ export const reduction: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "Baroco avec des termes",
+          t: [
+            "Tout plaisir sain est un bien ; certain plaisir n'est pas un bien ; donc certain plaisir n'est pas sain. Supposons la conclusion fausse : tout plaisir est sain. Avec la majeure (tout plaisir sain est un bien), Barbara donne : tout plaisir est un bien, qui contredit la mineure.",
+            "On voit l'intérêt de la démarche : la rigueur de Baroco, dont la mineure est une négative particulière en deuxième figure, ne saute pas aux yeux ; celle de la déduction en Barbara, à prémisses universelles affirmatives, si.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une réduction à l'absurde qui exige l'existence : Darapti",
+          t: [
+            "Darapti (troisième figure, AAI) : *Tout M est P ; tout M est S ; donc quelque S est P*. Supposons la conclusion fausse : *Nul S n'est P*. Avec la mineure *Tout M est S*, Celarent donne *Nul M n'est P*. Cette conclusion contredit la majeure *Tout M est P*.",
+            "La contradiction n'est pourtant acquise que si M n'est pas vide : *Tout M est P* et *Nul M n'est P* sont des **contraires**, non des contradictoires, et elles sont vraies ensemble quand M est vide. La preuve par l'absurde cache donc l'hypothèse d'existence : c'est pourquoi Darapti est valide dans la tradition (termes non vides) et invalide en logique moderne.",
+          ],
+        },
+        {
           b: "piege",
           titre: "l'absurde n'est pas un raisonnement circulaire",
           t: "On ne démontre pas la conclusion en la supposant : on suppose sa **contradictoire** et on en tire une contradiction avec une prémisse. La réduction par l'absurde est un raisonnement tout à fait légitime en logique classique ; elle reste cependant plus « lourde » que la conversion, et c'est pourquoi on y a recours seulement quand la conversion ne suffit pas.",
@@ -217,7 +253,7 @@ export const reduction: Chapitre = {
         {
           b: "rem",
           titre: "d'autres voies chez Aristote",
-          t: "Aristote connaît aussi l'**ekthesis** (« exposition ») : on pose un individu, ou une partie déterminée du terme, qui vérifie les prémisses, et on lit la conclusion sur lui. Il l'emploie pour établir plusieurs modes de la troisième figure, et il en donne une seconde preuve de Bocardo, à côté de la réduction à l'impossible. Il montre enfin (*Premiers Analytiques* I, 7) que tout syllogisme peut se ramener à l'un des deux modes universels de la première figure, Barbara et Celarent : Darii et Ferio eux-mêmes se réduisent à eux par l'absurde.",
+          t: "Aristote connaît aussi l'**ekthesis** (« exposition ») : on pose un individu, ou une partie déterminée du terme, qui vérifie les prémisses, et on lit la conclusion sur lui. Il l'emploie pour établir plusieurs modes de la troisième figure, et il en donne une seconde preuve de Bocardo, à côté de la réduction à l'impossible. Il s'en sert aussi pour prouver qu'un mode n'est **pas** concluant : en isolant deux cas contenus dans un terme, il montre que les mêmes prémisses admettent deux conclusions contraires (voir le chapitre « Les règles et les noms des modes », section « Tester un syllogisme »). L'ecthèse est ainsi à la fois outil de démonstration et outil de réfutation. Il montre enfin (*Premiers Analytiques* I, 7) que tout syllogisme peut se ramener à l'un des deux modes universels de la première figure, Barbara et Celarent : Darii et Ferio eux-mêmes se réduisent à eux par l'absurde.",
         },
       ],
     },
@@ -310,6 +346,16 @@ export const reduction: Chapitre = {
           b: "rem",
           titre: "une réserve",
           t: "La liste des modes dits « affaiblis » (neuf au total, voir le chapitre « Les règles et les noms des modes ») inclut aussi des modes comme Cesaro et Camestros, dont le nom ne contient pas de *p* : ils sont déduits d'un mode universel de leur figure par subalternation, et c'est cette subalternation, non une lettre, qui exige l'existence. La règle « les modes qui contiennent p exigent l'existence » est vraie, mais elle ne couvre pas tous les modes affaiblis.",
+        },
+        {
+          b: "rem",
+          titre: "du sens à l'écriture : syntaxe et sémantique",
+          t: "La conversion et l'absurde sont justifiées au départ par le sens : on a vu pourquoi E se convertit, pourquoi une conclusion fausse contredit une prémisse. Mais quand on s'en sert pour démontrer Camestres ou Bocardo, on les applique comme des règles d'écriture, sans plus regarder ce que signifient « chien » ou « mammifère ». C'est la même articulation que celle de la distributivité en algèbre : possibilité établie par le sens, emploi mécanique, puis vérification de l'accord avec le sens (voir le chapitre « Les inférences immédiates », section sur la conversion).",
+        },
+        {
+          b: "histoire",
+          titre: "l'absurde poussé à l'extrême : Saccheri",
+          t: "Le jésuite Giovanni Girolamo Saccheri (1667-1733) fait de la *consequentia mirabilis* (si la négation d'une proposition entraîne cette proposition elle-même, on conclut cette proposition : $(¬P → P) → P$) un principe de démonstration, dans sa *Logica demonstrativa* (Turin, 1697). Sur le même modèle, il tente de prouver le postulat des parallèles en niant celui-ci pour y chercher une contradiction. La loi se trouve dans le chapitre « Tautologies, contradictions, contingences » de la logique propositionnelle ; Saccheri est aussi présenté dans le chapitre « Port-Royal, Leibniz et Boole ».",
         },
         {
           b: "retenir",
@@ -468,6 +514,18 @@ export const reduction: Chapitre = {
       ]
     },
     {
+      id: "r36",
+      niveau: 2,
+      notions: ["principe-conversion"],
+      type: "qcm",
+      question: "Si les prémisses P₁ et P₂ entraînent C, que peut-on affirmer de P₁ et de la contradictoire de C ?",
+      options: [
+        { t: "Elles entraînent la contradictoire de P₂.", juste: true, pourquoi: "Si P₂ était vraie, P₁ et P₂ donneraient C, contre l'hypothèse que C est fausse. C'est la contraposition de la conséquence." },
+        { t: "Elles entraînent P₂.", pourquoi: "Ce serait l'inverse : on retire P₂ de la liste des prémisses vraies, on ne la déduit pas." },
+        { t: "Elles n'entraînent rien : on ne peut pas raisonner sur une conclusion fausse.", pourquoi: "On le peut : c'est l'essence de la réduction à l'absurde." },
+      ],
+    },
+    {
       id: "r12",
       niveau: 3,
       notions: ["directe", "lettres"],
@@ -555,6 +613,36 @@ export const reduction: Chapitre = {
       pourquoi: "Le connecteur → relie deux formules et se calcule par une table de vérité. La flèche du catalogue note l'opération « se réduit à » entre deux noms de modes : ce n'est pas une formule."
     },
     {
+      id: "r37",
+      niveau: 3,
+      notions: ["principe-conversion"],
+      type: "qcm",
+      question: "Dans Barbara (« Tout M est P ; tout S est M ; donc tout S est P »), que donnent la majeure et la contradictoire de la conclusion ?",
+      options: [
+        { t: "La contradictoire de la mineure : « Quelque S n'est pas M ».", juste: true, pourquoi: "La contradictoire de la conclusion est « Quelque S n'est pas P ». Avec « Tout M est P », elle donne « Quelque S n'est pas M », contradictoire de la mineure : c'est Baroco, de la deuxième figure." },
+        { t: "La contradictoire de la majeure : « Quelque M n'est pas P ».", pourquoi: "C'est ce qu'on obtient avec la mineure et la contradictoire de la conclusion, non avec la majeure." },
+        { t: "La conclusion elle-même.", pourquoi: "La conclusion est la proposition qu'on a niée au départ." },
+      ],
+    },
+    {
+      id: "r31",
+      niveau: 3,
+      notions: ["absurde-aristote"],
+      type: "vraifaux",
+      affirmation: "Dans la démonstration par l'impossible, on présume nécessairement que la conclusion est niée, alors que dans la démonstration directe on part de prémisses admises.",
+      juste: true,
+      pourquoi: "C'est la différence que marque Aristote (*Premiers Analytiques* II, 11 et 14) : on pose la contradictoire de la conclusion et on lui ajoute une autre prémisse, jusqu'à un énoncé reconnu faux.",
+    },
+    {
+      id: "r35",
+      niveau: 3,
+      notions: ["portee"],
+      type: "vraifaux",
+      affirmation: "Les règles de conversion et d'absurde sont justifiées par le sens, mais s'emploient ensuite comme des règles d'écriture, sans regarder ce que signifient les termes.",
+      juste: true,
+      pourquoi: "C'est l'articulation de la syntaxe et de la sémantique : la possibilité de ces traitements s'établit par le sens, leur emploi est mécanique, comme celui de la distributivité en algèbre.",
+    },
+    {
       id: "r19",
       niveau: 4,
       notions: ["lettres", "conversions", "portee"],
@@ -630,6 +718,27 @@ export const reduction: Chapitre = {
       pourquoi: "*Tout M est P ; quelque M est S* : la mineure convertie donne *Quelque S est M*, et Darii conclut *Quelque S est P*, la conclusion de Datisi. Le nom l'indique : D-a-t-i-**s**-i, avec un seul s, après la deuxième voyelle.",
     },
     {
+      id: "r32",
+      niveau: 4,
+      notions: ["absurde-aristote"],
+      type: "qcm",
+      question: "Chez Aristote, que vise la contradiction dans une réduction à l'absurde ?",
+      options: [
+        { t: "Seulement une conséquence de la position, non la position elle-même.", juste: true, pourquoi: "Dans la réfutation dialectique, la contradiction vise la position même ; dans la réduction, elle atteint une conséquence reconnue absurde." },
+        { t: "La position elle-même, comme dans la réfutation.", pourquoi: "C'est la réfutation qui s'attaque directement à la position." },
+        { t: "La conclusion, qui est toujours fausse.", pourquoi: "La conclusion est seulement supposée fausse pour le raisonnement : on l'établit en montrant qu'elle ne peut pas l'être." },
+      ],
+    },
+    {
+      id: "r33",
+      niveau: 4,
+      notions: ["reduction-existence"],
+      type: "vraifaux",
+      affirmation: "Dans la réduction de Darapti par l'absurde, « Tout M est P » et « Nul M n'est P » sont contradictoires : l'absurde est donc acquis sans condition.",
+      juste: false,
+      pourquoi: "Elles sont contraires : elles peuvent être vraies ensemble si M est vide. L'absurde n'est acquis qu'avec l'hypothèse que M n'est pas vide, d'où la validité de Darapti dans la tradition seulement.",
+    },
+    {
       id: "r24",
       niveau: 5,
       notions: ["portee", "parfait"],
@@ -679,6 +788,18 @@ export const reduction: Chapitre = {
       affirmation: "Dans la réduction de Baroco par l'absurde, on suppose la conclusion de Baroco et on en tire la mineure.",
       juste: false,
       pourquoi: "On suppose la **contradictoire** de la conclusion (« tout S est P »). Avec la majeure, elle donne par Barbara « tout S est M », qui contredit la mineure : on a donc une contradiction, et la conclusion de Baroco est vraie.",
+    },
+    {
+      id: "r34",
+      niveau: 5,
+      notions: ["reduction-existence", "portee"],
+      type: "qcm",
+      question: "Pourquoi la réduction de Darapti par l'absurde ne le rend-elle pas valide en logique moderne ?",
+      options: [
+        { t: "Parce que la contradiction obtenue (entre contraires) suppose que le moyen terme n'est pas vide.", juste: true, pourquoi: "Si M est vide, « Tout M est P » est vraie, « Nul M n'est P » aussi, et il n'y a plus de contradiction." },
+        { t: "Parce que Celarent est invalide.", pourquoi: "Celarent est valide aux deux points de vue ; ce n'est pas lui qui pose problème." },
+        { t: "Parce que l'absurde n'est pas admis en logique moderne.", pourquoi: "La logique classique admet l'absurde ; c'est l'hypothèse d'existence cachée qui fait défaut." },
+      ],
     },
   ],
 };

@@ -71,3 +71,10 @@ Philosophie** (`/logique/philosophie`, sept domaines, même forme que les logiqu
   chapitres sur quinze), prédicats (dix sur quinze), métathéorie (toute, avec le nouveau chapitre « Rappels de théorie
   des ensembles »), méréologie (toute), manṭiq (six chapitres sur onze). Erreur du site corrigée : mawṣūl et mafṣūl
   al-natāʾij étaient inversés.
+- **17 h 35** — Mise en ligne demandée par le créateur. Publiés : toutes les logiques complétées d'après les documents
+  (temps, savoir, devoir, conditionnels, descriptions, logique libre, intuitionniste, floue ; manṭiq entier ;
+  syllogistique entière, avec trois chapitres neufs sur les Topiques ; argumentation, avec « Justifier une thèse » et
+  « Calculer les arguments ») et les 23 premiers chapitres de l'espace Philosophie (sept domaines, 103 chapitres
+  prévus, 6 833 éléments relevés dans les documents, chacun affecté à un chapitre). Restent en rédaction :
+  « Conflits sans contradiction » et les 80 autres chapitres de philosophie.
+

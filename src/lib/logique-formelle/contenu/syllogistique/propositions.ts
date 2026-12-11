@@ -17,6 +17,10 @@ export const propositions: Chapitre = {
     { id: "sens-distribution", nom: "Le sens de la distribution" },
     { id: "terme-negatif", nom: "Termes négatifs et propositions négatives" },
     { id: "traduction", nom: "Lecture ensembliste et traduction en logique des prédicats" },
+    { id: "apophansis", nom: "La proposition, discours où réside le vrai ou le faux ; concevoir et juger" },
+    { id: "predication", nom: "Prédiquer sans la forme sujet–copule–prédicat" },
+    { id: "termes-complexes", nom: "Termes et propositions complexes" },
+    { id: "exponibles-composes", nom: "Inceptives, désitives, comparatives ; contredire une exclusive" },
   ],
   sections: [
     {
@@ -26,6 +30,22 @@ export const propositions: Chapitre = {
         {
           b: "p",
           t: "Avant de raisonner, il faut savoir ce qu'on énonce. La syllogistique d'Aristote ne s'intéresse qu'à une sorte de phrases, très simples, qui disent *qu'une chose appartient ou n'appartient pas à une autre* : « Tout homme est mortel », « Aucun reptile n'est un mammifère ». Toute la théorie du syllogisme, des figures aux diagrammes de Venn, se bâtit sur quatre phrases-types. Ce chapitre les met en place.",
+        },
+        {
+          b: "def",
+          titre: "proposition (apophansis)",
+          t: [
+            "Pour Aristote, tout discours n'est pas une proposition. Dans *De l'interprétation* (4), il appelle **proposition** (*apophansis*, d'où l'adjectif « apophantique ») le discours qui **affirme ou nie** quelque chose de quelque chose et dans lequel **réside le vrai ou le faux**. Un ordre (« Ferme la porte ! »), une question, un souhait, une prière (« Puissent les dieux m'entendre ! ») sont bien des discours : ils ne sont ni vrais ni faux, et relèvent de la rhétorique ou de la poétique, non de la logique.",
+            "Cette exigence annonce le principe de bivalence (voir le chapitre « La logique des stoïciens » de cette logique, qui le défend avec force). On a bâti plus tard des logiques des ordres et des questions (logique déontique, logique érotétique) ; la syllogistique, elle, ne traite que le discours déclaratif. Les mots dont une proposition est faite (nom, verbe) et le discours en général sont présentés dans le chapitre « L'Organon, la dialectique et les sophismes ».",
+          ],
+        },
+        {
+          b: "def",
+          titre: "concevoir, puis juger",
+          t: [
+            "Aristote distingue deux actes de la pensée (*De l'âme* III, 6 ; *De l'interprétation* 1). Le premier **conçoit** : il saisit la nature d'une chose et s'en forme une notion (cheval, animal, blanc), que le mot isolé exprime. Le second **juge** : il compare la notion à la réalité et dit que tel sujet est bien un cheval, un animal, blanc, ce qu'exprime la phrase énonciative. La logique des termes et celle des propositions reposent sur cette coupure ; les logiciens arabes la font sous les noms de taṣawwur et de taṣdīq (voir le chapitre « Concept et jugement » de la logique arabe classique).",
+            "Port-Royal en tire le vocabulaire de la proposition : juger, c'est **lier** deux idées quand elles conviennent (on affirme) ou les **délier** quand elles ne conviennent pas (on nie), et les deux termes ainsi liés ou déliés s'appellent **sujet** (ce dont on affirme ou nie) et **attribut** ou prédicat (ce qu'on affirme ou nie). Les mots d'une proposition sont pour l'essentiel des noms, des pronoms et des verbes. Le chapitre « Port-Royal, Leibniz et Boole » donne les quatre opérations de l'esprit de cet ouvrage.",
+          ],
         },
         {
           b: "def",
@@ -52,12 +72,34 @@ export const propositions: Chapitre = {
           t: "Pour que la forme reste uniforme, la tradition réécrit tout verbe avec la copule : « Les oiseaux volent » devient « Tout oiseau est volant » ; « Pierre court » devient « Pierre est courant ». Le prédicat est alors un *terme* (un nom, un adjectif, une expression) qui désigne une classe. La copule ne dit pas que la chose existe : « Aucune licorne n'est un cheval ordinaire » parle correctement de licornes, qu'il en existe ou non (cette question est reprise au chapitre sur le carré).",
         },
         {
+          b: "rem",
+          titre: "Prédiquer n'exige pas la forme sujet–copule–prédicat",
+          t: [
+            "Prédiquer, c'est dire quelque chose de quelque chose ; la forme grammaticale n'y est pour rien. « Aïe ! » dit la douleur d'un être sensible, sans sujet ni verbe apparents ; « Socrate court » dit quelque chose de Socrate avec un verbe intransitif, sans copule. La réécriture « Socrate est coureur » ne change pas ce que la phrase dit : elle la met sous la forme où la logique sait la traiter.",
+            "Même un raisonnement peut s'énoncer comme une prédication unique. Dire « Tout A est B, donc quelque A est B », c'est dire que « quelque A est B » **se déduit** de « tout A est B » ; cette inférence est étudiée au chapitre « Le carré logique et l'hexagone » (la subalternation).",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Complexe par le sujet", t: "« Tout élève qui a révisé est reçu » : le sujet est le terme complexe *élève qui a révisé*, un nom accompagné d'une relative." },
+            { titre: "Complexe par l'attribut", t: "« Socrate est un homme qui aime la sagesse » : c'est l'attribut qui est complexe (*homme qui aime la sagesse*), le sujet est simple." },
+            { titre: "Complexe par les deux", t: "« Tout élève qui a révisé est un candidat que le jury félicitera » : la complexion tombe sur le sujet et sur l'attribut à la fois." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Propositions complexes",
+          t: "Un **terme complexe** est un terme accompagné d'une relative ou d'un complément. Une proposition dont le sujet ou l'attribut (ou les deux) est complexe, comme celles des trois cartes ci-dessus, reste une proposition catégorique A, E, I ou O : on prend le terme complexe comme un seul terme, car l'unité d'un terme est celle de la classe désignée, non le nombre de mots. Il y a une réserve : une relative **déterminative** (elle précise de quels élèves on parle) fait partie du terme, mais une relative **explicative** (« Les élèves, qui sont fatigués, rentrent ») ajoute une affirmation de plus, et la phrase contient alors deux jugements, à exposer en deux propositions (cette distinction des incidentes est reprise dans le chapitre « Port-Royal, Leibniz et Boole »).",
+        },
+        {
           b: "histoire",
           titre: "Aristote et la proposition",
           t: [
             "Dans *De l'interprétation* et les *Premiers Analytiques* (IVᵉ siècle avant notre ère), Aristote définit la proposition comme un discours qui *affirme* ou *nie* quelque chose de quelque chose. Il l'écrit à l'envers de nous : « A appartient à tout B », où le prédicat A vient en premier. Le Moyen Âge a renversé l'ordre en « Tout B est A », que nous suivons.",
             "Aristote dit « appartient à tout » (A), « n'appartient à nul » (E), « appartient à quelque » (I) et « n'appartient pas à quelque » (O) : les quatre formes sont déjà là. Le mot **terme** (*horos*, en grec : la « borne » d'une proposition) vient aussi de lui : les termes sont les deux extrémités entre lesquelles court l'affirmation.",
             "Les logiciens de Port-Royal (Arnauld et Nicole, *La Logique ou l'Art de penser*, 1662) reprennent ce cadre et ajoutent que les propositions singulières se rangent avec les universelles, parce que leur sujet, pris à part, est tout entier concerné.",
+            "Leur ouvrage est un manuel pour former le jugement, qui n'écrit aucun schéma à lettres (voir le chapitre « Port-Royal, Leibniz et Boole »). Aristote, au contraire, écrit ses lois avec des lettres, et les logiciens de la fin du XIXᵉ siècle assumeront pleinement la formalisation.",
           ],
         },
       ],
@@ -184,6 +226,14 @@ export const propositions: Chapitre = {
           t: "Les scolastiques (Pierre d'Espagne, XIIIᵉ siècle) appelaient **exponibles** les phrases qu'il faut « exposer » en deux propositions plus simples : « Seuls les S sont P » (exclusive) et « Tous les S sauf T sont P » (exceptive). C'est ce que fait la section suivante, pour les exclusives.",
         },
         {
+          b: "rem",
+          titre: "Inceptives, désitives et comparatives",
+          t: [
+            "Port-Royal range parmi les propositions composées « dans le sens » trois autres familles que les exclusives et les exceptives. Les **inceptives** (« commence à ») et les **désitives** (« cesse de ») disent à la fois un état et un changement : « La suite $u$ devient croissante au rang 6 » affirme qu'elle est croissante à partir du rang 6 et qu'elle ne l'était pas à partir du rang 5. Les **comparatives** (« Pierre est plus savant que Paul ») comparent deux degrés d'une même qualité, et la tradition les expose elles aussi en deux affirmations, une pour chaque membre de la comparaison ; ce sont déjà des relations, que la syllogistique ne traite pas (voir plus bas).",
+            "Cet exemple montre qu'il faut lever l'ambiguïté avant de démontrer. « La suite $u$ est croissante à partir du rang 6 » se lit au sens **strict** (croissante à partir de 6, et pas à partir de 5 : deux choses à démontrer) ou au sens **large**, plus usuel (au moins à partir de 6 : une seule propriété, qui peut être vraie dès le rang 0). Au sens large, ce n'est pas une conjonction.",
+          ],
+        },
+        {
           b: "h",
           t: "Ce qui n'est pas catégorique",
         },
@@ -195,7 +245,7 @@ export const propositions: Chapitre = {
           b: "liste",
           items: [
             "les **quantités autres** : « la plupart des élèves », « au moins trois élèves », « exactement deux élèves », « quatre cinquièmes des élèves » ;",
-            "les phrases **relationnelles** : « Marie est plus grande que Paul », « Tout élève connaît un poème » (un quantificateur à l'intérieur d'un autre) ;",
+            "les phrases **relationnelles** : « Marie est plus grande que Paul », « Tout élève connaît un poème », « Tout nombre entier a un successeur plus grand » (un quantificateur à l'intérieur d'un autre : il faudra attendre Frege pour les traiter) ;",
             "les phrases **composées** : « Tous les élèves sont présents ou excusés » ;",
             "les **exceptives** : « Tous les élèves sauf Léa ont réussi » (deux affirmations en une : les élèves autres que Léa ont réussi, et Léa a échoué, ou du moins on ne dit rien d'elle).",
           ],
@@ -254,6 +304,14 @@ export const propositions: Chapitre = {
           b: "piege",
           titre: "« seuls » : l'inversion",
           t: "Pour « Seuls les S sont P », la tentation est d'écrire « Tout S est P ». C'est faux : « Seuls les électeurs inscrits votent » ne dit pas que tout électeur inscrit vote (certains s'abstiennent), mais que tout votant est inscrit. Sur le plan de la logique pure, la phrase ne dit rien de plus ; la conversation y ajoute parfois « et certains S sont bien P ».",
+        },
+        {
+          b: "rem",
+          titre: "Contredire une exclusive : trois façons",
+          t: [
+            "Port-Royal expose l'exclusive « Seul Pierre est savant » en deux jugements : l'attribut convient au sujet (*Pierre est savant*) et il ne convient à nul autre (*personne d'autre n'est savant*). La phrase est fausse dès que l'un des deux jugements l'est, donc de **trois** façons : le premier seul est faux (« Pierre n'est pas savant, et nul autre ne l'est »), le second seul est faux (« Pierre est savant, et quelqu'un d'autre l'est aussi »), ou les deux le sont (« Pierre n'est pas savant, mais quelqu'un d'autre l'est »). Sa contradictoire est la disjonction de ces trois cas : « Pierre n'est pas savant, ou quelqu'un d'autre l'est ».",
+            "Pour « Seuls les S sont P », la même analyse donne « Tout P est S » (le second jugement, qui est « Nul non-S n'est P ») et, quand la conversation l'ajoute, « Quelque S est P » (le premier). La contradictoire du second est « Quelque P n'est pas S ».",
+          ],
         },
         {
           b: "rem",
@@ -447,6 +505,19 @@ export const propositions: Chapitre = {
       ],
     },
     {
+      id: "p38",
+      niveau: 1,
+      notions: ["apophansis"],
+      type: "qcm",
+      question: "Lequel de ces énoncés est une proposition au sens d'Aristote (un discours où réside le vrai ou le faux) ?",
+      options: [
+        { t: "Le Soleil est une étoile.", juste: true, pourquoi: "Il affirme quelque chose de quelque chose : il est vrai (ou faux), c'est une proposition." },
+        { t: "Ferme la porte !", pourquoi: "C'est un ordre : un discours, mais ni vrai ni faux." },
+        { t: "Quelle heure est-il ?", pourquoi: "Une question n'affirme ni ne nie rien : elle n'est ni vraie ni fausse." },
+        { t: "Puissent les dieux m'entendre !", pourquoi: "C'est une prière : Aristote la cite précisément comme un discours qui n'est ni vrai ni faux." },
+      ],
+    },
+    {
       id: "p09",
       niveau: 2,
       notions: ["distribution"],
@@ -517,6 +588,24 @@ export const propositions: Chapitre = {
       dictionnaire: { R: "x est un reptile", M: "x est un mammifère" },
       attendue: "∀x(Rx → ¬Mx)",
       explication: "La forme $¬∃x(Rx ∧ Mx)$ est aussi acceptée : les deux sont équivalentes.",
+    },
+    {
+      id: "p39",
+      niveau: 2,
+      notions: ["apophansis"],
+      type: "vraifaux",
+      affirmation: "Former la notion de « cheval » est déjà affirmer ou nier quelque chose, donc quelque chose de vrai ou de faux.",
+      juste: false,
+      pourquoi: "Concevoir est le premier acte de la pensée : la notion, exprimée par un mot isolé, n'est ni vraie ni fausse. C'est le second acte, juger (« ceci est un cheval »), qui lie ou délie deux termes et peut se tromper.",
+    },
+    {
+      id: "p40",
+      niveau: 2,
+      notions: ["predication"],
+      type: "vraifaux",
+      affirmation: "Une phrase ne dit quelque chose de quelque chose que si elle a la forme grammaticale sujet–copule–prédicat.",
+      juste: false,
+      pourquoi: "« Socrate court » dit quelque chose de Socrate sans copule, et « Aïe ! » dit la douleur d'un être sensible sans sujet ni verbe apparents. La forme sujet–copule–prédicat est celle où la logique range les phrases, non une condition de la prédication.",
     },
     {
       id: "p19",
@@ -601,6 +690,57 @@ export const propositions: Chapitre = {
       ],
     },
     {
+      id: "p41",
+      niveau: 3,
+      notions: ["predication"],
+      type: "qcm",
+      question: "Quelle est la mise en forme catégorique de « Socrate court » ?",
+      options: [
+        { t: "« Socrate est coureur » (singulière, traitée comme un A).", juste: true, pourquoi: "On remplace le verbe par la copule et un prédicat ; une singulière se range avec les universelles." },
+        { t: "« Quelque Socrate est coureur ».", pourquoi: "Socrate n'est pas une classe à plusieurs membres : le « quelque » n'a rien à choisir et la quantité est celle d'une universelle." },
+        { t: "« Tout coureur est Socrate ».", pourquoi: "C'est la converse, qui dit autre chose : que Socrate est le seul coureur." },
+        { t: "Aucune : un verbe intransitif n'est pas une prédication.", pourquoi: "Faux : « court » dit bien quelque chose de Socrate ; seule la forme grammaticale diffère." },
+      ],
+    },
+    {
+      id: "p42",
+      niveau: 3,
+      notions: ["termes-complexes"],
+      type: "categorique",
+      proposition: c("A", "élève qui a révisé", "candidat reçu"),
+      demande: ["type", "distribution"],
+    },
+    {
+      id: "p43",
+      niveau: 3,
+      notions: ["exponibles-composes"],
+      type: "vraifaux",
+      affirmation: "La comparative « Pierre est plus savant que Paul » est une proposition catégorique A, E, I ou O.",
+      juste: false,
+      pourquoi: "Elle compare deux degrés d'une même qualité : c'est une relation entre deux individus, que la tradition expose en deux affirmations et que la syllogistique ne sait pas traiter. Les quatre formes ne portent que sur un sujet et un prédicat.",
+    },
+    {
+      id: "p44",
+      niveau: 3,
+      notions: ["exponibles-composes"],
+      type: "qcm",
+      question: "« La suite u est croissante à partir du rang 6 », lue au sens strict (inceptive). Que faut-il établir ?",
+      options: [
+        { t: "Qu'elle est croissante à partir du rang 6, et qu'elle ne l'est pas à partir du rang 5.", juste: true, pourquoi: "L'inceptive dit un état et un changement : deux choses à démontrer." },
+        { t: "Seulement qu'elle est croissante à partir du rang 6.", pourquoi: "C'est le sens large : une seule propriété, vraie aussi si la suite croît dès le rang 0." },
+        { t: "Qu'elle est strictement décroissante avant le rang 6.", pourquoi: "Le sens strict exige seulement qu'elle ne soit pas croissante à partir du rang 5, non qu'elle décroisse." },
+      ],
+    },
+    {
+      id: "p45",
+      niveau: 3,
+      notions: ["termes-complexes"],
+      type: "vraifaux",
+      affirmation: "Dans « Les élèves, qui sont fatigués, rentrent », la relative précise de quels élèves on parle.",
+      juste: false,
+      pourquoi: "Cette relative est explicative : elle ajoute une affirmation (les élèves sont fatigués) au lieu de restreindre le sujet. La phrase contient donc deux jugements. Une relative déterminative, comme dans « Les élèves qui sont fatigués rentrent », ferait partie du terme.",
+    },
+    {
       id: "p27",
       niveau: 4,
       notions: ["sens-distribution", "distribution"],
@@ -669,6 +809,28 @@ export const propositions: Chapitre = {
       explication: "Un nom propre est une constante : la proposition singulière s'écrit sans quantificateur.",
     },
     {
+      id: "p46",
+      niveau: 4,
+      notions: ["exponibles-composes"],
+      type: "qcm",
+      question: "Lue comme deux jugements (Pierre est savant ; nul autre ne l'est), laquelle de ces phrases suffit à rendre fausse « Seul Pierre est savant » ?",
+      options: [
+        { t: "Paul est savant.", juste: true, pourquoi: "Elle rend faux le second jugement (quelqu'un d'autre est savant) : l'exclusive est fausse." },
+        { t: "Pierre est savant.", pourquoi: "C'est le premier jugement, que l'exclusive affirme déjà." },
+        { t: "Nul n'est savant sauf Pierre.", pourquoi: "C'est une tournure exceptive qui redit l'exclusive." },
+        { t: "Tout savant est Pierre.", pourquoi: "C'est exactement le second jugement (nul autre n'est savant) : elle ne contredit rien." },
+      ],
+    },
+    {
+      id: "p47",
+      niveau: 4,
+      notions: ["exponibles-composes"],
+      type: "nombre",
+      question: "Une exclusive se compose de deux jugements. De combien de façons distinctes, exclusives les unes des autres, peut-elle être fausse ?",
+      reponse: 3,
+      pourquoi: "Un faux seul (le premier ou le second) ou les deux faux : 2² − 1 = 3 combinaisons de valeurs de vérité rendent la conjonction fausse.",
+    },
+    {
       id: "p34",
       niveau: 5,
       notions: ["terme-negatif", "quantite-qualite"],
@@ -708,6 +870,18 @@ export const propositions: Chapitre = {
         { t: "La plupart des élèves ont réussi.", juste: true, pourquoi: "« La plupart » dit « plus de la moitié » : ce n'est ni « tout » ni « quelque », et le premier ordre lui-même ne l'exprime pas ; il faut des quantificateurs généralisés." },
         { t: "Il y a des élèves qui ont réussi.", pourquoi: "C'est un I : « Quelque élève est reçu ». Le « il y a des » est une manière de dire « quelque »." },
         { t: "Nul élève n'a réussi.", pourquoi: "C'est un E : « Aucun élève n'est reçu »." },
+      ],
+    },
+    {
+      id: "p48",
+      niveau: 5,
+      notions: ["apophansis", "exponibles-composes"],
+      type: "qcm",
+      question: "Pourquoi la logique syllogistique d'Aristote laisse-t-elle de côté la prière, l'ordre et la question ?",
+      options: [
+        { t: "Parce que ce ne sont pas des propositions : elles n'affirment ni ne nient, et n'ont pas de valeur de vérité.", juste: true, pourquoi: "La proposition est le discours où réside le vrai ou le faux ; le reste relève de la rhétorique ou de la poétique." },
+        { t: "Parce qu'elles sont toujours fausses.", pourquoi: "Elles ne sont pas fausses, elles ne sont ni vraies ni fausses." },
+        { t: "Parce qu'aucune logique ne peut les traiter.", pourquoi: "Faux : il existe des logiques des ordres (déontique) et des questions (érotétique), bâties bien plus tard." },
       ],
     },
   ],

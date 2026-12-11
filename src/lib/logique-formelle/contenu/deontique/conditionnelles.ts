@@ -33,6 +33,7 @@ export const conditionnelles: Chapitre = {
     { id: "chisholm", nom: "Chisholm en logique dyadique" },
     { id: "reparation", nom: "Devoirs de réparation (obligations contraires au devoir)" },
     { id: "defaisable", nom: "Défaisabilité et obligations prima facie" },
+    { id: "effectif", nom: "Devoir prima facie, devoir effectif, devoir conditionnel" },
     { id: "limites", nom: "Ce que la logique dyadique ne règle pas" },
   ],
   sections: [
@@ -238,6 +239,19 @@ export const conditionnelles: Chapitre = {
           t: "O(rendre | emprunté) : parmi les mondes où on a emprunté, les meilleurs sont ceux où on rend. Mais O(¬rendre | emprunté ∧ prêteur fou) est vraie : parmi les mondes où l'emprunteur a reçu les armes d'un prêteur devenu furieux, les meilleurs sont ceux où il ne rend pas. Les deux obligations coexistent, sans contradiction, car la seconde a une condition plus riche. C'est le **principe de spécificité** : l'obligation de la condition la plus précise l'emporte.",
         },
         {
+          b: "def",
+          titre: "devoir prima facie, devoir effectif, devoir conditionnel",
+          t: [
+            "Chez Ross (1930), les devoirs *prima facie* sont **sept** : fidélité (tenir ses promesses), réparation, gratitude, justice, bienfaisance, perfectionnement de soi, non-malfaisance. Chacun s'impose en l'absence de raison contraire. Le **devoir effectif** (*all things considered*) est le résultat de la **pesée** de ces devoirs dans la situation : seul celui-ci détermine ce qu'il faut faire.",
+            "Ne pas confondre le devoir *prima facie* avec le devoir **conditionnel**, qui ne vaut que **si une condition est remplie** ($O(ψ | φ)$). Le premier vaut faute d'élément nouveau et peut être **vaincu** ; le second suppose une condition et peut être vrai ou faux selon qu'elle est satisfaite. En cas de conflit, on suppose un ordre de priorité entre devoirs.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Une promesse et un accidenté",
+          t: "Tu as promis de rejoindre un ami. En chemin, tu croises un accidenté. Le devoir de fidélité est un devoir *prima facie*, de même que le devoir de porter secours. Ici le second **l'emporte** : le devoir effectif est de secourir. Le devoir de fidélité, vaincu, ne disparaît pas sans trace : le regret et l'obligation de prévenir ou de réparer subsistent.",
+        },
+        {
           b: "p",
           t: "D'autres formalismes capturent la même idée par d'autres moyens. La **logique des défauts** de Reiter (1980) lit les obligations comme des règles par défaut ; John Horty (*Reasons as Defaults*, 2012) y voit des **raisons** qui peuvent être surpassées. Dans la **logique des entrées-sorties** de Makinson et van der Torre (2000), les normes sont des **paires** (condition, obligation) et non des formules, ce qui évite d'avoir à écrire une implication : la déduction se fait sur des paires, sans contraposition. Le renforcement de la condition, présent dans le système de base, est retiré dans les variantes conçues pour les obligations contraires au devoir.",
         },
@@ -399,6 +413,19 @@ export const conditionnelles: Chapitre = {
       pourquoi: "w1 (rang 0) dépasse strictement w2 (rang 1). Le seul meilleur monde $g$ est w1.",
     },
     {
+      id: "dc1",
+      niveau: 2,
+      notions: ["effectif"],
+      type: "qcm",
+      question: "Qu'est-ce qu'un devoir effectif (tout bien considéré) chez Ross ?",
+      options: [
+        { t: "Le résultat de la pesée des devoirs prima facie dans la situation.", juste: true, pourquoi: "Seul il détermine ce qu'il faut faire." },
+        { t: "Un devoir qui ne vaut que si une condition est remplie.", pourquoi: "C'est le devoir conditionnel, notion distincte." },
+        { t: "Un devoir qui s'impose sans exception.", pourquoi: "Le devoir prima facie peut être vaincu." },
+        { t: "Un devoir de justice seulement.", pourquoi: "La justice n'est que l'un des sept devoirs prima facie." },
+      ],
+    },
+    {
       id: "c14",
       niveau: 3,
       notions: ["preference", "chisholm"],
@@ -477,6 +504,19 @@ export const conditionnelles: Chapitre = {
       systeme: "KD",
       premisses: ["O q"],
       consigne: "Si $q$ est obligatoire, le conditionnel « si $p$ alors $q$ » l'est-il ? (C'est un autre défaut de la portée large.)",
+    },
+    {
+      id: "dc2",
+      niveau: 3,
+      notions: ["effectif"],
+      type: "qcm",
+      question: "Tu as promis de rejoindre un ami, mais tu croises un accidenté. Quel est ton devoir effectif ?",
+      options: [
+        { t: "Secourir l'accidenté : le devoir de fidélité, vaincu, laisse un regret.", juste: true, pourquoi: "Le secours l'emporte ; l'autre devoir ne disparaît pas sans trace." },
+        { t: "Honorer ta promesse : une promesse prime toujours.", pourquoi: "Aucun devoir prima facie ne prime toujours." },
+        { t: "Aucun : les deux devoirs s'annulent.", pourquoi: "L'un l'emporte." },
+        { t: "Les deux à la fois.", pourquoi: "Ils sont incompatibles ici." },
+      ],
     },
     {
       id: "c23",

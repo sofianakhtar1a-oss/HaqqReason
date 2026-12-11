@@ -15,6 +15,9 @@ export const tanaqud: Chapitre = {
     { id: "contraires-subcontraires", nom: "Contraires et subcontraires : ce qui n'est pas contradictoire" },
     { id: "lecture-existence", nom: "Contradiction et existence du sujet" },
     { id: "conditionnelles", nom: "La contradictoire des conditionnelles" },
+    { id: "particulieres-opposees", nom: "Deux particulières de qualités opposées : quand sont-elles vraies ensemble ?" },
+    { id: "cond-genre-espece", nom: "Contradiction des conditionnelles : même genre, même espèce, qualités opposées" },
+    { id: "cond-pas-toujours", nom: "Nier le quantificateur : la forme « pas toujours »" },
     { id: "usage", nom: "À quoi sert la contradiction : preuve par l'absurde, dispute, lois de la pensée" },
   ],
   sections: [
@@ -101,8 +104,21 @@ export const tanaqud: Chapitre = {
         },
         {
           b: "ex",
+          titre: "deux exemples du Mirqāt",
+          t: [
+            "**Puissance et acte** : « le vin qui est dans la carafe est enivrant » est vrai **en puissance** (il enivrera si on le boit) et faux **en acte** (dans la carafe, il n'enivre personne). L'affirmation et la négation ne portent pas sur le même état du vin.",
+            "**Tout et partie** : « cet Éthiopien est noir » (sa peau) et « il n'est pas noir » (ses dents) ne se contredisent pas : la première parle d'une partie, la seconde d'une autre.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une liste qui se mémorisait",
+          t: "Les manuels de madrasa fixaient la liste des unités dans deux vers de mémoire, selon l'usage de l'enseignement traditionnel : on apprenait ainsi la suite sujet, prédicat, lieu, temps, condition, relation, partie et tout, puissance et acte. Les éditions ne s'accordent pas sur la lettre de ces vers (le texte dont nous disposons est altéré) ; nous ne les citons donc pas, et l'on retiendra seulement que l'ordre des huit vient de cette tradition de mémorisation.",
+        },
+        {
+          b: "ex",
           titre: "une illustration que citent les manuels",
-          t: "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ اللَّهَ رَمَىٰ (sourate al-Anfāl, 8:17) : « Et ce n'est pas toi qui as lancé quand tu as lancé, mais Allah a lancé. » Al-Abharī le cite parmi les cas où une affirmation et une négation du même acte ne se contredisent pas faute d'unité. Une lecture courante, que les manuels retiennent pour l'exemple, distingue deux rapports : le geste de lancer, d'un côté, et l'effet atteint, de l'autre. Les exégètes du Coran en donnent d'autres lectures, que nous ne tranchons pas ; ce qui compte ici est la forme du raisonnement : une négation et une affirmation du même mot ne se contredisent pas si le rapport diffère.",
+          t: "وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ ٱللَّهَ رَمَىٰ (sourate al-Anfāl, 8:17) : « Et ce n'est pas toi qui as lancé quand tu as lancé, mais Allah a lancé. » Al-Abharī le cite parmi les cas où une affirmation et une négation du même acte ne se contredisent pas faute d'unité. Une lecture courante, que les manuels retiennent pour l'exemple, distingue deux rapports : le geste de lancer, d'un côté, et l'effet atteint, de l'autre. Les exégètes du Coran en donnent d'autres lectures, que nous ne tranchons pas ; ce qui compte ici est la forme du raisonnement : une négation et une affirmation du même mot ne se contredisent pas si le rapport diffère.",
         },
         {
           b: "retenir",
@@ -176,6 +192,11 @@ export const tanaqud: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "quand deux particulières de qualités opposées sont-elles vraies ensemble ?",
+          t: "« Quelque animal est homme » et « quelque animal n'est pas homme » sont **toutes deux vraies**, parce que « animal » est strictement plus général qu'« homme » : le sujet déborde le prédicat sans en être séparé. Elles le sont chaque fois que le sujet et le prédicat se recoupent sans que le sujet soit contenu dans le prédicat ; c'est le cas, en particulier, quand le sujet est strictement plus général que le prédicat. Si le sujet et le prédicat ont la même extension (« homme » et « apte à rire »), « quelque homme est apte à rire » est vraie et « quelque homme n'est pas apte à rire » est fausse. C'est pourquoi I et O ne sont subcontraires que par la forme : elles ne sont pas fausses ensemble, mais rien n'oblige qu'une seule soit vraie.",
+        },
+        {
           b: "piege",
           titre: "la contradictoire de « tout » n'est pas « aucun »",
           t: "La faute la plus fréquente est de croire que le contraire de « tout homme est poète » est « aucun homme n'est poète ». Si la première est fausse, la seconde peut l'être aussi. Le contradictoire est la **particulière négative**, plus modeste : il suffit d'un homme qui ne soit pas poète.",
@@ -226,6 +247,14 @@ export const tanaqud: Chapitre = {
           ],
         },
         {
+          b: "h",
+          t: "Nier le quantificateur : la forme « pas toujours »",
+        },
+        {
+          b: "p",
+          t: "On peut aussi obtenir la contradictoire sans toucher au reste de la phrase : on nie seulement son quantificateur (laysa dāʾiman, « pas toujours »). « Toujours, chaque fois que le feu brûle, il y a de la chaleur » devient « pas toujours, chaque fois que le feu brûle, il y a de la chaleur », ce qui équivaut à « il peut arriver que le feu brûle sans chaleur ». Pour une disjonctive, « toujours, ce nombre est pair ou impair » devient « pas toujours, ce nombre est pair ou impair » : il y a au moins un cas où il n'est ni pair ni impair, ou à la fois pair et impair.",
+        },
+        {
           b: "p",
           t: "Pour les disjonctives, on nie ce que chacune affirme.",
         },
@@ -246,6 +275,11 @@ export const tanaqud: Chapitre = {
         },
         {
           b: "rem",
+          titre: "même genre, même espèce, qualités opposées",
+          t: "Deux conditionnelles ne se contredisent que si elles ont le **même genre** (toutes deux conjonctives, muttaṣila, ou toutes deux disjonctives, munfaṣila), la **même espèce** (impliquée, luzūmiyya, ou concordante, ittifāqiyya, pour les conjonctives ; antagoniste, ʿināḍiyya, ou concordante pour les disjonctives) et des **qualités opposées**. La contradictoire de « chaque fois que A, B » (conjonctive impliquée affirmative) est donc une conjonctive impliquée négative, « il n'est pas vrai que, chaque fois que A, B » ; celle d'une disjonctive antagoniste affirmative est une disjonctive antagoniste négative. Une conjonctive et une disjonctive ne se contredisent jamais, même de qualités opposées, et une impliquée ne contredit pas une concordante.",
+        },
+        {
+          b: "rem",
           t: "La contradictoire d'une proposition **modale** est elle aussi une modale, mais d'une autre sorte : celle d'une nécessaire est une possible générale de qualité et de quantité opposées. Il ne suffit donc pas de changer la qualité et la quantité : il faut que les modalités se répondent exactement. Deux modales de qualités opposées, mais qui ne se répondent pas, peuvent être vraies ou fausses ensemble sans être contradictoires. Le détail des contradictoires modales est donné au chapitre « Les propositions modales ».",
         },
       ],
@@ -263,8 +297,13 @@ export const tanaqud: Chapitre = {
           t: "La **preuve par l'absurde** (qiyās al-khalf) établit une proposition en réfutant sa contradictoire : on suppose la contradictoire, on en tire une absurdité, et l'on conclut que la proposition est vraie. Elle suppose que, de deux contradictoires, il y en a toujours une de vraie ; c'est le point qu'on vient d'établir. Sa construction en deux syllogismes est étudiée au chapitre « Induction, analogie, absurde ». Une erreur courante la gâte : réfuter le **contraire** (« aucun A n'est B ») au lieu du contradictoire (« quelque A n'est pas B ») ne prouve pas « tout A est B », car les contraires peuvent être fausses ensemble.",
         },
         {
+          b: "rem",
+          titre: "les contraires dépendent de la matière",
+          t: "Quand seule la qualité change et que la quantité reste universelle, le résultat dépend de la matière : « Tout homme est animal » et « Aucun homme n'est animal » (contraires) ne sont jamais vraies ensemble, mais « Tout animal est homme » et « Aucun animal n'est homme » sont fausses ensemble. Seule la contradictoire, qui change qualité **et** quantité, a toujours une vraie et une fausse.",
+        },
+        {
           b: "p",
-          t: "La contradiction sert aussi à **réfuter** dans la dispute. Pour combattre une thèse, il suffit d'établir sa contradictoire. Al-Abharī cite, comme exemple de deux singulières contradictoires, un échange coranique. À ceux qui disent لَا تَأْتِينَا السَّاعَةُ, « l'Heure ne viendra pas à nous », la réponse est قُلْ بَلَىٰ وَرَبِّي لَتَأْتِيَنَّكُمْ, « Dis : Mais si ! par mon Seigneur, elle viendra à vous » (sourate Sabaʾ, 34:3, les deux citations). Même sujet, même prédicat, même temps : l'une affirme ce que l'autre nie.",
+          t: "La contradiction sert aussi à **réfuter** dans la dispute. Pour combattre une thèse, il suffit d'établir sa contradictoire. Al-Abharī cite, comme exemple de deux singulières contradictoires, un échange coranique. À ceux qui disent لَا تَأْتِينَا ٱلسَّاعَةُ, « l'Heure ne viendra pas à nous », la réponse est قُلْ بَلَىٰ وَرَبِّى لَتَأْتِيَنَّكُمْ, « Dis : Mais si ! par mon Seigneur, elle viendra à vous » (sourate Sabaʾ, 34:3, les deux citations). Même sujet, même prédicat, même temps : l'une affirme ce que l'autre nie. Les huit unités sont donc réunies : si l'une des deux avait changé de temps ou de relation, la contradiction disparaîtrait.",
         },
         {
           b: "p",
@@ -436,6 +475,27 @@ export const tanaqud: Chapitre = {
       ],
     },
     {
+      id: "k14b",
+      niveau: 2,
+      notions: ["huit-unites", "unites-exemples"],
+      type: "qcm",
+      question: "« Cet Éthiopien est noir » (sa peau) et « cet Éthiopien n'est pas noir » (ses dents) peuvent être vraies ensemble. Quelle unité manque ?",
+      options: [
+        { t: "L'unité de partie et de tout", juste: true, pourquoi: "La première parle de la peau, la seconde des dents : deux parties du même être." },
+        { t: "L'unité de temps", pourquoi: "Rien n'indique deux moments différents." },
+        { t: "L'unité de sujet", pourquoi: "Le sujet est le même Éthiopien ; c'est la partie visée qui change." },
+      ],
+    },
+    {
+      id: "k14c",
+      niveau: 2,
+      notions: ["huit-unites", "unites-exemples"],
+      type: "vraifaux",
+      affirmation: "« Le vin qui est dans la carafe est enivrant » est vrai en puissance et faux en acte ; dire cela, c'est montrer que l'unité de puissance et d'acte manque entre l'affirmation et la négation.",
+      juste: true,
+      pourquoi: "Le vin enivrera si on le boit (puissance), mais dans la carafe il n'enivre personne (acte) : les deux propositions ne portent pas sur le même état.",
+    },
+    {
       id: "k15",
       niveau: 2,
       notions: ["singulieres-indefinies"],
@@ -524,6 +584,51 @@ export const tanaqud: Chapitre = {
       pourquoi: "Ce sont des contraires : elles ne peuvent être vraies ensemble, mais peuvent être fausses ensemble. Si certains hommes sont poètes et d'autres non, les deux sont fausses.",
     },
     {
+      id: "k22b",
+      niveau: 3,
+      notions: ["particulieres-opposees", "contraires-subcontraires"],
+      type: "qcm",
+      question: "Pour laquelle de ces paires les deux particulières, de qualités opposées, ne sont-elles pas vraies ensemble ?",
+      options: [
+        { t: "« Quelque homme est apte à rire » et « quelque homme n'est pas apte à rire ».", juste: true, pourquoi: "« Homme » et « apte à rire » ont la même extension : la première est vraie, la seconde fausse." },
+        { t: "« Quelque animal est homme » et « quelque animal n'est pas homme ».", pourquoi: "« Animal » est strictement plus général qu'« homme » : il y a des hommes, et des animaux qui ne le sont pas. Les deux sont vraies." },
+        { t: "« Quelque homme est savant » et « quelque homme n'est pas savant ».", pourquoi: "Des hommes sont savants et d'autres ne le sont pas : les deux sont vraies." },
+      ],
+    },
+    {
+      id: "k22c",
+      niveau: 3,
+      notions: ["particulieres-opposees"],
+      type: "vraifaux",
+      affirmation: "Si le sujet est strictement plus général que le prédicat (et que le prédicat n'est pas vide), « quelque S est P » et « quelque S n'est pas P » sont toutes deux vraies.",
+      juste: true,
+      pourquoi: "Le prédicat étant non vide et contenu dans le sujet, certains S sont P ; le sujet étant plus large, d'autres S ne sont pas P. C'est le cas d'« animal » et d'« homme ».",
+    },
+    {
+      id: "k22d",
+      niveau: 3,
+      notions: ["cond-genre-espece", "conditionnelles"],
+      type: "qcm",
+      question: "Laquelle de ces propositions est la contradictoire de « Chaque fois que le soleil est levé, il fait jour » (conjonctive impliquée affirmative) ?",
+      options: [
+        { t: "« Il n'est pas vrai que, chaque fois que le soleil est levé, il fasse jour » (conjonctive impliquée négative).", juste: true, pourquoi: "Même genre (conjonctive), même espèce (impliquée), qualité opposée : c'est la contradictoire." },
+        { t: "« Ou bien le soleil est levé, ou bien il fait jour » (disjonctive).", pourquoi: "Une disjonctive n'est jamais la contradictoire d'une conjonctive : le genre diffère." },
+        { t: "« Jamais, quand le soleil est levé, il ne fait jour » (conjonctive universelle négative).", pourquoi: "C'est le contraire : les deux peuvent être fausses ensemble, quand le jour tient dans certains cas seulement." },
+      ],
+    },
+    {
+      id: "k22e",
+      niveau: 3,
+      notions: ["cond-pas-toujours", "conditionnelles"],
+      type: "qcm",
+      question: "En niant seulement le quantificateur, quelle est la contradictoire de « Toujours, ce nombre est pair ou impair » ?",
+      options: [
+        { t: "« Pas toujours, ce nombre est pair ou impair ».", juste: true, pourquoi: "On nie le quantificateur « toujours » et on laisse le reste : la contradictoire d'une universelle est une particulière négative." },
+        { t: "« Jamais, ce nombre n'est pair ou impair ».", pourquoi: "C'est l'universelle négative, le contraire : elle peut être fausse en même temps que la première." },
+        { t: "« Toujours, ce nombre est pair et impair ».", pourquoi: "Ce n'est pas la négation de la première, mais une autre universelle, sur un autre rapport." },
+      ],
+    },
+    {
       id: "k23",
       niveau: 4,
       notions: ["conditionnelles"],
@@ -598,6 +703,27 @@ export const tanaqud: Chapitre = {
         { t: "« Zayd n'est pas non-voyant »", juste: true, pourquoi: "On nie ce que la première affirme, le prédicat négatif lui-même." },
         { t: "« Zayd n'est pas voyant »", pourquoi: "C'est la contradictoire de « Zayd est voyant ». Elle équivaut à la première seulement si Zayd existe : s'il n'existe pas, la première est fausse et celle-ci vraie, donc elles ne sont pas contradictoires." },
         { t: "« Zayd est voyant »", pourquoi: "Si Zayd n'existe pas, les deux sont fausses : ce ne sont pas des contradictoires." },
+      ],
+    },
+    {
+      id: "k28b",
+      niveau: 4,
+      notions: ["cond-genre-espece"],
+      type: "vraifaux",
+      affirmation: "Une conjonctive affirmative et une disjonctive négative peuvent être contradictoires, puisque leurs qualités sont opposées.",
+      juste: false,
+      pourquoi: "Il faut aussi le même genre : une conjonctive et une disjonctive ne se contredisent jamais, quelles que soient leurs qualités. De même, une impliquée ne contredit pas une concordante.",
+    },
+    {
+      id: "k28c",
+      niveau: 4,
+      notions: ["cond-pas-toujours"],
+      type: "qcm",
+      question: "« Pas toujours, ce nombre est pair ou impair » (disjonctive véritable) revient à dire :",
+      options: [
+        { t: "Il y a au moins un cas où il n'est ni pair ni impair, ou à la fois pair et impair.", juste: true, pourquoi: "La disjonctive véritable exige que l'un des membres exactement soit vrai ; la nier, c'est admettre un cas où les deux sont faux ou les deux vrais." },
+        { t: "Il n'est jamais pair ni impair.", pourquoi: "C'est beaucoup plus fort : « pas toujours » n'exclut que le « toujours », non tous les cas." },
+        { t: "Il est toujours pair.", pourquoi: "Rien dans la négation ne fixe un des membres." },
       ],
     },
     {

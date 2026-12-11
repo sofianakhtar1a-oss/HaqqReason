@@ -27,7 +27,7 @@ const ex6 = cad("abcde", "ab ba bc cd de ec");
 export const extensions: Chapitre = {
   id: "extensions",
   titre: "Les extensions : complète, fondée, préférée, stable, semi-stable",
-  resume: "Les sémantiques de Dung et de Caminada : extension complète, fondée (plus petit point fixe), préférée, stable, semi-stable, idéale ; existence et unicité ; acceptation crédule et sceptique ; étiquetages in, out, undec ; complexité.",
+  resume: "Les sémantiques de Dung et de Caminada : extension complète, fondée (plus petit point fixe), préférée, stable, semi-stable, idéale ; existence et unicité ; argument justifié, niveaux de Pollock, acceptation crédule et sceptique ; étiquetages in, out, undec ; complexité.",
   notions: [
     { id: "semantique", nom: "Sémantique d'extensions : l'idée" },
     { id: "complete", nom: "Extension complète" },
@@ -38,7 +38,9 @@ export const extensions: Chapitre = {
     { id: "ideale", nom: "Extension idéale et autres sémantiques" },
     { id: "hierarchie", nom: "Liens entre les sémantiques" },
     { id: "existence", nom: "Existence et unicité des extensions" },
+    { id: "justifie", nom: "Argument justifié : une définition récursive" },
     { id: "acceptation", nom: "Acceptation crédule et sceptique" },
+    { id: "niveaux", nom: "Les niveaux de Pollock" },
     { id: "etiquetage", nom: "Étiquetages in, out, undec" },
     { id: "complexite", nom: "Complexité du calcul" },
   ],
@@ -176,12 +178,29 @@ export const extensions: Chapitre = {
           titre: "extension idéale et autres sémantiques",
           t: "L'**extension idéale** (Dung, Mancarella et Toni, 2007) est le plus grand ensemble admissible contenu dans l'intersection de toutes les extensions préférées : elle existe, elle est unique, elle contient l'extension fondée et elle est contenue dans toute extension préférée. On rencontre encore l'extension **naïve** (sans conflit maximale), la **sémantique CF2** (Baroni, Giacomin) qui traite mieux les cycles, et la sémantique **eager** (Caminada, 2007), plus audacieuse que l'idéale : le plus grand ensemble admissible contenu dans l'intersection des extensions semi-stables, ce qui donne fondée ⊆ idéale ⊆ eager.",
         },
+        {
+          b: "rem",
+          titre: "trois autres sémantiques, à connaître de nom",
+          t: [
+            "**Récursive** (Baroni et Giacomin, 2003) : on calcule les extensions par récurrence sur les composantes fortement connexes du graphe d'attaques. On choisit une extension dans les composantes initiales, on retire du cadre les arguments qu'elle attaque, puis on recommence sur les sous-cadres restants ; CF2 en est un cas particulier.",
+            "**Prudente** (Coste-Marquis, Devred et Marquis, 2005) : on interdit qu'une extension contienne deux arguments dont l'un attaque l'autre **indirectement**, c'est-à-dire par un chemin d'attaques de longueur impaire. Elle écarte ainsi des positions que la sémantique de base tolère.",
+            "**Équationnelle** (Gabbay, 2011) : on donne à chaque argument une valeur dans l'intervalle *[0, 1]* et à chaque attaque une équation (par exemple, quand a est le seul attaquant de b, *v(b) = 1 − v(a)*). Les degrés d'acceptation sont les solutions du système, ce qui passe de l'accepté ou rejeté au graduel (voir le chapitre « Au-delà de Dung : soutien, valeurs, poids »).",
+          ],
+        },
       ],
     },
     {
       id: "acceptation",
       titre: "Accepter un argument",
       blocs: [
+        {
+          b: "def",
+          titre: "argument justifié",
+          t: [
+            "Avant toute sémantique, voici l'idée courante. Un argument est **justifié** (on dit aussi **avalisé** ou **acceptable**, en anglais *warranted*) quand il n'a aucun défaiseur, ou que chacun de ses défaiseurs est lui-même défait. Ce sont les arguments qui « gagneraient » un dialogue entre deux agents. Toute thèse soutenue par un argument justifié est une **conclusion** du raisonnement.",
+            "Attention : avoir un argument pour une thèse ne suffit pas. L'acceptabilité d'une conclusion dépend de l'existence d'un argument pour elle **et** de l'absence de contre-arguments qui ne soient pas, à leur tour, attaqués. La définition est donc **récursive** : le statut d'un argument dépend de celui de ses attaquants, de leurs propres attaquants, et ainsi de suite. Sur un cycle (a et b qui s'attaquent), cette récursion ne se termine pas d'elle-même ; les sémantiques ci-dessus sont autant de manières de la rendre exacte.",
+          ],
+        },
         {
           b: "def",
           titre: "acceptation crédule et sceptique",
@@ -208,6 +227,33 @@ export const extensions: Chapitre = {
             "Un argument accepté crédulement en préférée l'est crédulement en admissible : il suffit qu'il appartienne à un ensemble admissible.",
           ],
           preuve: "La fondée est contenue dans toute extension complète, donc dans toute préférée. Pour le second point, une extension préférée est admissible ; réciproquement un admissible est contenu dans une préférée.",
+        },
+        {
+          b: "h",
+          t: "Une autre voie : les niveaux de Pollock",
+        },
+        {
+          b: "def",
+          titre: "la procédure par niveaux",
+          t: [
+            "Dans l'esprit de John Pollock (« How to reason defeasibly », 1992), on évalue les arguments par couches successives plutôt que par un ensemble choisi d'un coup. **Niveau 0** : tous les arguments sont tenus. **Niveau n + 1** : un argument est tenu quand aucun de ses attaquants n'est tenu au niveau n. On regarde ce qui se stabilise : un argument est **justifié** s'il est tenu à tous les niveaux à partir d'un certain rang, **battu** s'il ne l'est plus à partir d'un certain rang, et **indécis** s'il alterne sans fin.",
+            "Le niveau 1 ne garde que les arguments non attaqués : les attaqués sont battus à titre **provisoire**. Au niveau suivant, un argument dont tous les attaquants ont été battus est **rétabli**, et le mouvement continue.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trois cadres, trois comportements",
+          t: [
+            "Chaîne a → b → c. Niveau 0 : {a, b, c}. Niveau 1 : {a} (b et c sont attaqués par des arguments tenus). Niveau 2 : {a, c} (b est battu par a ; c, dont l'attaquant b n'est plus tenu, est rétabli). Niveau 3 : {a, c}, et plus rien ne change : a et c sont justifiés, b est battu.",
+            "Attaque mutuelle a ↔ b. Niveau 0 : {a, b} ; niveau 1 : ∅ (chacun est attaqué par un argument tenu) ; niveau 2 : {a, b} ; et ainsi de suite en alternant. Aucun des deux n'est justifié ni battu : ils sont indécis.",
+            "Auto-attaque a → a. Niveau 0 : {a} ; niveau 1 : ∅ ; niveau 2 : {a}… : a alterne, il est indécis (undec dans l'étiquetage de base).",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "les niveaux de Pollock calculent l'extension fondée",
+          t: "Dans un cadre fini, les arguments justifiés par la procédure par niveaux sont exactement ceux de l'extension fondée *G* ; les arguments battus sont ceux que $G$ attaque ; les arguments indécis sont les undec de l'étiquetage de base.",
+          preuve: "Pour un ensemble S, soit N(S) l'ensemble des arguments qu'aucun membre de S n'attaque. Le niveau n + 1 est N(niveau n), et un argument est défendu par S exactement quand aucun de ses attaquants n'est dans N(S) : la fonction caractéristique est F = N ∘ N. Le niveau 0 est l'ensemble de tous les arguments, qui vaut N(∅), donc le niveau 2k + 1 vaut F^(k+1)(∅) : ces niveaux croissent jusqu'à l'extension fondée G (plus petit point fixe, en un nombre fini d'étapes). Le niveau 2k vaut N(F^k(∅)) : il décroît jusqu'à N(G), l'ensemble des arguments que G n'attaque pas, qui contient G. Un argument est tenu à tous les niveaux à partir d'un certain rang s'il est dans G ; il n'est plus jamais tenu s'il est hors de G et hors de N(G), c'est-à-dire attaqué par G ; les autres alternent.",
         },
       ],
     },
@@ -268,6 +314,11 @@ export const extensions: Chapitre = {
           ],
         },
         {
+          b: "histoire",
+          titre: "la complexité des autres familles",
+          t: "Les études de complexité couvrent toutes les familles de systèmes d'argumentation, pas seulement les cadres abstraits : cadres abstraits (Dunne et Bench-Capon, 2002 ; Dunne et Wooldridge, 2009 ; Dvořák et Woltran, 2010), argumentation fondée sur des hypothèses (Dimopoulos et al., 2002), argumentation défaisable (Cecchi et al., 2006) et argumentation déductive (voir le chapitre « L'argumentation déductive » : Parsons, Wooldridge et Amgoud, 2003 ; Hirsch et Gorogiannis ; Creignou et al.).",
+        },
+        {
           b: "retenir",
           t: [
             "Complète : sans conflit et S = F(S). Fondée : la plus petite complète (point fixe de F à partir de ∅), toujours unique.",
@@ -315,6 +366,30 @@ export const extensions: Chapitre = {
       o("Toute extension complète est préférée.", "Faux : ∅ est complète dans a ↔ b mais pas préférée."),
     ]),
     nb("e22", 2, ["fondee"], "Combien d'arguments compte l'extension fondée de la chaîne a → b → c → d → e ?", 3, "F(∅) = {a}, puis {a, c}, puis {a, c, e} : point fixe de trois arguments."),
+    qcm("e50", 2, ["justifie"], "Qu'est-ce qu'un argument justifié (avalisé, acceptable) ?", [
+      o("Un argument sans défaiseur, ou dont chaque défaiseur est lui-même défait.", "La définition est récursive : on regarde le statut des attaquants, puis celui de leurs propres attaquants.", true),
+      o("Un argument pour lequel on a trouvé au moins une raison.", "Avoir un argument ne suffit pas : encore faut-il qu'aucun contre-argument ne subsiste."),
+      o("Un argument qui n'est attaqué que par un seul argument.", "Le nombre d'attaquants ne décide pas : un seul attaquant non défait suffit à le battre."),
+    ]),
+    vf("e51", 3, ["justifie"], "Si une thèse possède un argument en sa faveur, elle est une conclusion du raisonnement.", false, "Encore faut-il que cet argument soit justifié : un contre-argument non lui-même attaqué le bat. L'existence d'un argument est nécessaire, non suffisante."),
+    qcm("e52", 2, ["niveaux"], "Dans la chaîne a → b → c, quels arguments sont tenus au niveau 1 de la procédure de Pollock (le niveau 0 les tenant tous) ?", [
+      o("{a} seulement : seul a n'est attaqué par aucun argument tenu.", "b est attaqué par a et c par b, tous deux tenus au niveau 0.", true),
+      o("{a, c} : a est accepté et c est rétabli.", "Le rétablissement de c n'a lieu qu'au niveau 2, quand b n'est plus tenu."),
+      o("{b} : c'est l'argument du milieu.", "b est attaqué par a, tenu au niveau 0."),
+    ]),
+    nb("e53", 3, ["niveaux"], "Dans la chaîne a → b → c → d → e, combien d'arguments sont justifiés par la procédure de Pollock ?", 3, "Le niveau 1 garde {a}, le niveau 2 {a, c, e}… et la suite se stabilise : a, c, e sont justifiés, b et d sont battus."),
+    vf("e54", 3, ["niveaux"], "Dans le cadre a ↔ b, la procédure de Pollock alterne entre {a, b} et l'ensemble vide : ni a ni b n'est justifié.", true, "Chacun est attaqué par un argument tenu au niveau précédent : les niveaux alternent {a, b}, ∅, {a, b}… Les deux sont indécis."),
+    qcm("e55", 4, ["niveaux", "fondee"], "Quel lien y a-t-il entre la procédure de Pollock et l'extension fondée, dans un cadre fini ?", [
+      o("Les arguments justifiés par la procédure sont exactement ceux de l'extension fondée.", "Les niveaux impairs croissent vers l'extension fondée et les niveaux pairs décroissent vers ce que la fondée n'attaque pas.", true),
+      o("La procédure donne l'extension préférée la plus grande.", "Elle ne choisit rien : elle ne retient que ce qui est inévitable."),
+      o("La procédure ne coïncide avec la fondée que sans cycle d'attaques.", "Elle coïncide dans tout cadre fini : sur un cycle, elle laisse simplement les arguments indécis, comme la fondée."),
+    ]),
+    qcm("e56", 4, ["ideale"], "Que fait la sémantique prudente de Coste-Marquis, Devred et Marquis ?", [
+      o("Elle interdit qu'une extension contienne deux arguments dont l'un attaque l'autre indirectement.", "Une attaque indirecte passe par un chemin d'attaques de longueur impaire ; la sémantique prudente exclut ces conflits cachés.", true),
+      o("Elle ne retient que l'extension fondée.", "La sémantique de base est une autre sémantique."),
+      o("Elle attribue à chaque argument un degré donné par une équation.", "C'est la sémantique équationnelle de Gabbay."),
+    ]),
+    vf("e57", 4, ["ideale"], "Dans la sémantique équationnelle de Gabbay, les degrés d'acceptation des arguments sont les solutions d'un système d'équations associé aux attaques.", true, "À chaque attaque correspond une équation (par exemple *v(b) = 1 − v(a)* quand a est le seul attaquant de b) ; l'acceptation devient graduelle."),
     vf("e45", 2, ["semantique"], "Deux sémantiques différentes peuvent donner des extensions différentes pour un même cadre.", true, "Dans a ↔ b, la fondée est vide alors que les préférées sont {a} et {b} : chaque sémantique traduit une attitude différente devant le désaccord."),
     dg("e23", 3, ["semi-stable"], tri4, "semi-stable"),
     dg("e24", 3, ["semi-stable", "stable"], pp, "semi-stable"),
