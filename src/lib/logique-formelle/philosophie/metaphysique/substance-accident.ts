@@ -98,13 +98,8 @@ export const substanceAccident: Chapitre = {
           t: "**Leibniz** reprend l'idée d'activité. Dans le *Discours de métaphysique* (1686, § 8), la notion d'une substance individuelle est si complète qu'on peut en déduire tous les prédicats du sujet. Dans sa maturité, il définit la **monade** : une substance simple, sans parties (*Monadologie*, 1714, § 1), dont les seules propriétés sont la **perception** (la représentation, dans l'unité, d'une multitude : les états du monde) et l'**appétition** (la tendance qui fait passer d'une perception à une autre). Une lettre à De Volder du 30 juin 1704 le dit d'une phrase : il n'y a dans les choses que des substances simples et, en elles, perception et appétit. La perception chez Leibniz est étudiée dans le chapitre « Leibniz : perception, conscience et petites perceptions » (philosophie de l'esprit).",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Descartes", t: "Substance : n'avoir besoin que de soi pour exister (strictement, Dieu seul). Deux substances créées : la pensée et l'étendue." },
-            { titre: "Spinoza", t: "Substance : ce qui est en soi et se conçoit par soi. Attribut : ce que l'intellect perçoit de la substance comme constituant son essence. Mode : ce qui est dans autre chose et se conçoit par cette chose (I, déf. 3 à 5)." },
-            { titre: "Leibniz", t: "Substances simples, sans parties ni fenêtres : les monades, définies par perception et appétition. Chacune exprime l'univers de son point de vue." },
-            { titre: "Locke", t: "Un substrat inconnu qui soutient les qualités. Nous n'avons pas d'idée claire de ce qui soutient ; Locke ne conclut pourtant pas que cela n'existe pas." },
-          ],
+          b: "p",
+          t: "Chez Spinoza, la substance a des **attributs** (ce que l'intellect perçoit d'elle comme constituant son essence) et des **modes** (ce qui est dans autre chose et se conçoit par cette chose : *Éthique*, I, déf. 3 à 5). Locke ne conclut pas de son « je ne sais quoi » que le substrat n'existe pas : il dit seulement que nous n'en avons aucune idée claire.",
         },
         { b: "h", t: "Hypostase" },
         {
@@ -465,12 +460,12 @@ export const substanceAccident: Chapitre = {
         {
           b: "piege",
           titre: "Relation n'est pas fiction",
-          t: "Dire que la relation est un être de raison (*iʿtibārī*) ne la réduit pas à une invention : elle a un **fondement dans la chose**. « Père de » est fondé sur le fait qu'un homme en a engendré un autre (voir « Êtres de raison et êtres mentaux » dans « L'être, l'existence et l'essence »). La thèse est que ce fondement ne s'ajoute pas comme un nouvel existant à ses deux termes.",
+          t: "Dire que la relation est un être de raison (*iʿtibārī*) ne la réduit pas à une invention : elle a un fondement dans la chose (le cas de la paternité est expliqué dans « Êtres de raison et êtres mentaux », chapitre « L'être, l'existence et l'essence »). La thèse est que ce fondement ne s'ajoute pas comme un nouvel existant à ses deux termes.",
         },
         { b: "h", t: "Le corrélationnisme : l'être comme relation" },
         {
           b: "p",
-          t: "Faut-il inverser l'ordre et faire des relations le fond de la réalité ? Octave Hamelin (1856-1907), dans son *Essai sur les éléments principaux de la représentation* (1907), considère le monde comme une synthèse de relations. Le philosophe espagnol Ángel Amor Ruibal (1869-1930), dans *Los problemas fundamentales de la filosofía y del dogma* (1914-1936), en tire une doctrine générale, la **corrélation** : l'être est relation, et toute chose existe dans la corrélation avec les autres, comme la goutte dans l'océan. Le substantialisme (le monde est fait de substances qui ont des relations) s'oppose ainsi au **relationnisme** (le monde est fait de relations dont les substances sont des nœuds), proche de Leibniz et de la métaphysique du processus de Whitehead (*Procès et réalité*, 1929). L'auteur du lexique qui rapporte cette doctrine y voit aussi l'aséité et l'abaléité comme deux faces d'une même relation : voir « Aséité et abaléité » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire ».",
+          t: "Faut-il inverser l'ordre et faire des relations le fond de la réalité ? Octave Hamelin (1856-1907), dans son *Essai sur les éléments principaux de la représentation* (1907), considère le monde comme une synthèse de relations. Le philosophe espagnol Ángel Amor Ruibal (1869-1930), dans *Los problemas fundamentales de la filosofía y del dogma* (1914-1936), en tire une doctrine générale, la **corrélation** : l'être est relation, et toute chose existe dans la corrélation avec les autres, comme la goutte dans l'océan. Le substantialisme (le monde est fait de substances qui ont des relations) s'oppose ainsi au **relationnisme** (le monde est fait de relations dont les substances sont des nœuds), proche de Leibniz et de la métaphysique du processus de Whitehead (*Procès et réalité*, 1929). L'auteur du lexique qui rapporte cette doctrine y voit aussi l'aséité et l'abaléité comme deux faces d'une même relation : voir « Aséité et abaléité : exister par soi, exister par un autre » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire ».",
         },
         {
           b: "piege",
@@ -695,7 +690,7 @@ export const substanceAccident: Chapitre = {
         {
           b: "rem",
           titre: "Un rapprochement avec la tradition islamique",
-          t: "L'idée d'un Dieu « partout » dans l'espace est rejetée par le **tanzīh** (la transcendance) des sunnites : Dieu n'est pas dans un lieu et rien ne lui ressemble ; voir « Immanence et transcendance » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire », où le verset 42:11 est cité avec sa traduction. Pour être juste envers Newton, il faut noter qu'il dit lui-même que Dieu n'*est* pas l'espace, qu'il en est le fondateur et non le contenu. Les mutakallimūn ont leur propre débat sur l'étendue : la théorie du lieu de Rāzī (surface ou extension) est exposée dans « Le lieu selon Rāzī : les théories et leur défense » (philosophie de la nature).",
+          t: "L'idée d'un Dieu « partout » dans l'espace est rejetée par le *tanzīh* (la transcendance) des sunnites : Dieu n'est pas dans un lieu et rien ne lui ressemble ; voir « Immanence et transcendance » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire », où le verset 42:11 est cité avec sa traduction. Pour être juste envers Newton, il faut noter qu'il dit lui-même que Dieu n'*est* pas l'espace, qu'il en est le fondateur et non le contenu. Les mutakallimūn ont leur propre débat sur l'étendue : la théorie du lieu de Rāzī (surface ou extension) est exposée dans « Le lieu selon Rāzī : les théories et leur défense » (philosophie de la nature).",
         },
         {
           b: "def",
@@ -724,7 +719,7 @@ export const substanceAccident: Chapitre = {
         { b: "h", t: "Un continuum absolu ? Une thèse à situer" },
         {
           b: "p",
-          t: "Un lexique contemporain (Alphonse) soutient qu'à côté du monde fini des individuations, borné, relatif et variable (le **bornable**), existe un **continuum de plénitude *in extenso*** absolu, infini et invariant, auquel on ne peut rien ajouter ni retirer. La thèse est celle de l'auteur. On la rapproche de l'acte pur d'Aristote, immuable, opposé aux êtres en devenir, et de la distinction d'Avicenne entre le **nécessaire par soi** (*wājib al-wujūd*) et le **possible** (*mumkin*) : voir « Nécessaire, possible, impossible » et « Infini et indéfini » dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire ». Pour l'étendue, elle rappelle la place de l'espace chez Newton : un cadre immuable, qui conditionne sans agir.",
+          t: "Un lexique contemporain (Alphonse) soutient qu'à côté du monde fini des individuations, borné, relatif et variable (le **bornable**), existe un **continuum de plénitude *in extenso*** absolu, infini et invariant, auquel on ne peut rien ajouter ni retirer. La thèse est celle de l'auteur. On la rapproche de l'acte pur d'Aristote, immuable, opposé aux êtres en devenir, et de la distinction d'Avicenne entre le **nécessaire par soi** (*wājib al-wujūd*) et le **possible** (*mumkin*) : voir « Nécessaire, possible, impossible : les statuts de l'être » et « Infini et indéfini » dans le chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire ». Pour l'étendue, elle rappelle la place de l'espace chez Newton : un cadre immuable, qui conditionne sans agir.",
         },
         {
           b: "retenir",
@@ -755,7 +750,7 @@ export const substanceAccident: Chapitre = {
         { b: "h", t: "Le dilemme d'al-Ashʿarī" },
         {
           b: "p",
-          t: "Al-Ashʿarī (mort vers 935) démontre l'éphémérité sur le cas du pouvoir (*qudra*) : le pouvoir est un accident, donc il ne dure pas plus d'un instant. Voici son argument, tel que l'expose al-Jurjānī.",
+          t: "Al-Ashʿarī (mort vers 936) démontre l'éphémérité sur le cas du pouvoir (*qudra*) : le pouvoir est un accident, donc il ne dure pas plus d'un instant. Voici son argument, tel que l'expose al-Jurjānī.",
         },
         {
           b: "liste",
@@ -795,7 +790,7 @@ export const substanceAccident: Chapitre = {
         {
           b: "histoire",
           titre: "Pourquoi les théologiens y tiennent",
-          t: "La thèse est liée à la preuve de l'origine du monde. Dans la méthode ashʿarite, on divise tout ce qui n'est pas Dieu en substances et accidents ; on montre que les accidents sont originés (ils ne durent pas, ils changent) ; on en conclut qu'une substance qui ne peut être sans accidents originés est elle-même originée. L'étude de cette preuve est dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (section « Preuves d'al-Ījī et de Rāzī »). L'éphémérité est un moyen de cette démonstration ; ses critiques (avicenniens, certains muʿtazilites) en nient les prémisses, mais le mouvement ou le son, par exemple, sont tenus pour transitoires par beaucoup d'autres écoles, y compris les falāsifa.",
+          t: "La thèse est liée à la preuve de l'origine du monde. Dans la méthode ashʿarite, on divise tout ce qui n'est pas Dieu en substances et accidents ; on montre que les accidents sont originés (ils ne durent pas, ils changent) ; on en conclut qu'une substance qui ne peut être sans accidents originés est elle-même originée. L'étude de cette preuve est dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (section « Les preuves d'Avicenne, d'al-Ījī et de Rāzī »). L'éphémérité est un moyen de cette démonstration ; ses critiques (avicenniens, certains muʿtazilites) en nient les prémisses, mais le mouvement ou le son, par exemple, sont tenus pour transitoires par beaucoup d'autres écoles, y compris les falāsifa.",
         },
         {
           b: "retenir",

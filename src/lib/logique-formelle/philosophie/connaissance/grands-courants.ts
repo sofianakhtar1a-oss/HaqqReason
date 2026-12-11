@@ -553,7 +553,7 @@ export const grandsCourants: Chapitre = {
         },
         {
           b: "p",
-          t: "Daniel Panis (*La démonstration dialectique*) propose de juger une position d'autant plus sérieuse qu'elle a été confrontée de façon exhaustive et rigoureuse à ses rivales. L'objection kantienne se présente ainsi : Kant a montré que la métaphysique dogmatique (Dieu, l'âme, la liberté) n'est pas une science, ni même une connaissance, bien que beaucoup de positions y aient été analysées et confrontées. La confrontation ne serait donc pas un critère de scientificité. Le critère de Panis est discuté dans le chapitre « Réfutabilité, démarcation et critique de la falsification » du domaine « Philosophie des sciences ».",
+          t: "Sylvain Panis (*La démonstration dialectique*) propose de juger une position d'autant plus sérieuse qu'elle a été confrontée de façon exhaustive et rigoureuse à ses rivales. L'objection kantienne se présente ainsi : Kant a montré que la métaphysique dogmatique (Dieu, l'âme, la liberté) n'est pas une science, ni même une connaissance, bien que beaucoup de positions y aient été analysées et confrontées. La confrontation ne serait donc pas un critère de scientificité. Le critère de Panis est discuté dans le chapitre « Réfutabilité, démarcation et critique de la falsification » du domaine « Philosophie des sciences ».",
         },
         {
           b: "argument",
@@ -869,7 +869,7 @@ export const grandsCourants: Chapitre = {
         },
         {
           b: "p",
-          t: "Daniel Panis généralise l'argument : toute **prétention à la validité** (la vérité, mais aussi la justesse normative et la sincérité) pourrait être calquée sur les sciences empiriques. Elle serait réduite à la description fondée sur les stimulations des récepteurs : l'épistémologie découvrirait comment la science se développe et s'apprend en réalité ; la morale décrirait les comportements moraux au lieu de les fonder. Il propose quatre objections (la prétention à la validité est étudiée au chapitre « La prétention à la validité et à l'universalité »).",
+          t: "Sylvain Panis généralise l'argument : toute **prétention à la validité** (la vérité, mais aussi la justesse normative et la sincérité) pourrait être calquée sur les sciences empiriques. Elle serait réduite à la description fondée sur les stimulations des récepteurs : l'épistémologie découvrirait comment la science se développe et s'apprend en réalité ; la morale décrirait les comportements moraux au lieu de les fonder. Il propose quatre objections (la prétention à la validité est étudiée au chapitre « La prétention à la validité et à l'universalité »).",
         },
         {
           b: "liste",

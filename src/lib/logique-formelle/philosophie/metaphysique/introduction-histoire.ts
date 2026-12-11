@@ -219,19 +219,8 @@ export const introductionHistoire: Chapitre = {
           t: "Le mot grec *katēgoria* signifie « attribution » ; les Latins le rendent par *praedicamentum*, d'où **prédicament**. Chez Aristote, les prédicaments sont les dix genres les plus généraux de ce qui se dit, c'est-à-dire de ce que signifient les termes pris isolément (*Catégories*, 4).",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Substance (ousia)", t: "Ce qui est un « ceci » : l'homme, le cheval." },
-            { titre: "Quantité", t: "Deux coudées, trois." },
-            { titre: "Qualité", t: "Blanc, grammairien." },
-            { titre: "Relation", t: "Double, plus grand." },
-            { titre: "Lieu", t: "Au Lycée, sur la place." },
-            { titre: "Temps", t: "Hier, l'an dernier." },
-            { titre: "Position", t: "Être couché, être assis." },
-            { titre: "Avoir (état)", t: "Être chaussé, être armé." },
-            { titre: "Action", t: "Couper, brûler." },
-            { titre: "Passion", t: "Être coupé, être brûlé." },
-          ],
+          b: "p",
+          t: "Les dix prédicaments sont : la substance (*ousia*), la quantité, la qualité, la relation, le lieu, le temps, la position, l'avoir (l'état), l'action et la passion. Chacun est illustré, avec ses équivalents arabes (*maqūlāt*), dans « Les dix catégories » du chapitre « Les cinq universaux » (logique du manṭiq), qu'on ne recopie pas ici.",
         },
         {
           b: "p",
@@ -263,8 +252,8 @@ export const introductionHistoire: Chapitre = {
           b: "def",
           titre: "prédicables",
           t: [
-            "Les **prédicables** sont les manières dont un prédicat peut se rapporter à son sujet. Porphyre (*Isagogè*, IIIᵉ siècle) en compte cinq : le **genre**, l'**espèce**, la **différence**, le **propre** et l'**accident**. Les prédicaments classent *ce qui* est dit ; les prédicables classent *comment* il est dit. « Homme » est dans la catégorie de la substance ; « animal » en est le genre et « raisonnable » la différence.",
-            "On ordonne les genres en échelle : au sommet, le **genre suprême** (*genus generalissimum*, une catégorie) ; au bas, l'**espèce infime** (*species specialissima*), qui ne se divise plus qu'en individus ; entre les deux, des genres **subalternes**. On parle parfois de « genre maître » et de « genre esclave » : ces mots ne sont pas ceux de la tradition. Pour le développement logique de ces notions, voir « Les cinq universaux » dans la logique arabe classique et « L'Organon, la dialectique et les sophismes » dans la syllogistique.",
+            "Les **prédicables** sont les manières dont un prédicat peut se rapporter à son sujet : genre, espèce, différence, propre, accident (Porphyre, *Isagogè*). Les prédicaments classent *ce qui* est dit ; les prédicables classent *comment* il est dit. « Homme » est dans la catégorie de la substance ; « animal » en est le genre et « raisonnable » la différence.",
+            "Leur développement logique (l'échelle des genres, de l'espèce infime au genre suprême, et les cinq universaux) est dans « Les cinq universaux » ; l'Organon est présenté dans « L'Organon, la dialectique et les sophismes » (syllogistique).",
           ],
         },
         {
@@ -585,7 +574,7 @@ export const introductionHistoire: Chapitre = {
           b: "def",
           titre: "théologie négative (apophase)",
           t: [
-            "La **théologie négative** parle de l'absolu en niant ce qu'il n'est pas : c'est la *via negativa*, l'**apophase**. Elle part de l'idée que les mots de notre expérience ne s'appliquent pas à ce qui les dépasse. Chez Plotin, on ne peut dire de l'Un ni qu'il est ni qu'il pense ; chez Damascius, on ne peut même pas dire qu'il est un.",
+            "La **théologie négative** parle de l'absolu en niant ce qu'il n'est pas : c'est la *via negativa*, l'**apophase**. Elle part de l'idée que les mots de notre expérience ne s'appliquent pas à ce qui les dépasse. Chez Plotin, on ne peut dire de l'Un ni qu'il est ni qu'il pense ; chez Damascius, on ne peut même pas dire qu'il est un. Son contraire est la **voie affirmative** (cataphase, *via affirmationis*), qui attribue à Dieu des perfections (savant, puissant, vivant) ; on dit *apophatique* la théologie qui suit la première voie, *cataphatique* celle qui suit la seconde.",
             "Les noms qu'on rencontre : Denys l'Aréopagite (ou Pseudo-Denys, v. 500), auteur de la *Théologie mystique* et des *Noms divins*, qui fonde la triple voie ; Maître Eckhart (v. 1260-1328), qui distingue Dieu et la déité (*Gottheit*) ; Maïmonide (1138-1204), qui soutient dans le *Guide des égarés* (I, 58) que les seuls attributs justes de Dieu sont négatifs.",
           ],
         },
@@ -609,7 +598,7 @@ export const introductionHistoire: Chapitre = {
         {
           b: "histoire",
           titre: "Nāṣir-i Khusraw et l'hénologie négative",
-          t: "Nāṣir-i Khusraw (1004 - v. 1088), poète et philosophe ismaélien persan (*Khwān al-ikhwān*, *Jāmiʿ al-ḥikmatayn*), représente une théologie négative poussée très loin : même « être » ne s'applique pas à Dieu au sens ordinaire. L'expression « hénologie négative » est celle de l'auteur d'un vocabulaire, non un terme classique. Les sunnites ont reproché à cette théologie ismaélienne son dépouillement des attributs (*taʿṭīl*) ; le reproche est polémique, mais il montre l'enjeu.",
+          t: "Nāṣir-i Khusraw (né en 1004, mort après 1070), poète et philosophe ismaélien persan (*Khwān al-ikhwān*, *Jāmiʿ al-ḥikmatayn*), représente une théologie négative poussée très loin : même « être » ne s'applique pas à Dieu au sens ordinaire. L'expression « hénologie négative » est celle de l'auteur d'un vocabulaire, non un terme classique. Les sunnites ont reproché à cette théologie ismaélienne son dépouillement des attributs (*taʿṭīl*) ; le reproche est polémique, mais il montre l'enjeu.",
         },
         {
           b: "retenir",
@@ -639,7 +628,7 @@ export const introductionHistoire: Chapitre = {
             { titre: "Avicenne (Ibn Sīnā, 980-1037)", t: "*Kitāb al-Shifāʾ* (*Le Livre de la guérison*, rédigé vers 1020-1027) et ses *Ishārāt* : la distinction essence/existence, le nécessaire par soi (*wājib al-wujūd*) et le possible par soi (*mumkin al-wujūd*), la « preuve des véridiques » (*burhān al-ṣiddīqīn*)." },
             { titre: "Al-Ghazālī (1058-1111)", t: "*Tahāfut al-falāsifa* (*L'Incohérence des philosophes*, vers 1095) : il réfute vingt thèses, dont trois qu'il juge contraires à la foi (éternité du monde, ignorance de Dieu des particuliers, résurrection corporelle niée)." },
             { titre: "Averroès (Ibn Rushd, 1126-1198)", t: "*Tahāfut al-tahāfut* (réponse à Ghazālī), *Faṣl al-maqāl* (l'accord de la loi religieuse et de la sagesse), grands commentaires d'Aristote." },
-            { titre: "Fakhr al-Dīn al-Rāzī (1149-1209)", t: "Théologien et philosophe ashʿarite. Il commente Avicenne et en critique les preuves, et fait entrer dans le kalām le vocabulaire de la falsafa." },
+            { titre: "Fakhr al-Dīn al-Rāzī (1149-1210)", t: "Théologien et philosophe ashʿarite. Il commente Avicenne et en critique les preuves, et fait entrer dans le kalām le vocabulaire de la falsafa." },
             { titre: "Al-Ījī (v. 1281-1355)", t: "*Al-Mawāqif fī ʿilm al-kalām* : la somme du kalām tardif, qui incorpore la métaphysique avicennienne à la dogmatique ashʿarite." },
           ],
         },
@@ -731,7 +720,7 @@ export const introductionHistoire: Chapitre = {
         { b: "h", t: "Thomas d'Aquin : la première voie et la distinction réelle" },
         {
           b: "p",
-          t: "Thomas d'Aquin (1224/25-1274) donne cinq voies vers Dieu (*Somme théologique* I, q. 2, a. 3). La première part du mouvement.",
+          t: "Thomas d'Aquin (1225-1274) donne cinq voies vers Dieu (*Somme théologique* I, q. 2, a. 3). La première part du mouvement.",
         },
         {
           b: "liste",
@@ -858,7 +847,7 @@ export const introductionHistoire: Chapitre = {
           items: [
             { titre: "Le calcul", t: "Leibniz rêve d'une langue et d'un calcul universels (la caractéristique) où l'on trancherait un différend en calculant. Voir « Port-Royal, Leibniz et Boole »." },
             { titre: "Un calcul n'est pas une chose", t: "Une série de nombres n'engendre pas de matière : il faut un second pilier, la perfection de Dieu, pour passer de l'ordre calculable des possibles à l'existence de ce qui est." },
-            { titre: "Les monades", t: "Les substances simples, sans parties ni fenêtres (*Monadologie*, 1714), dont chacune exprime tout l'univers de son point de vue : « notre âme exprime Dieu et l'univers », chaque monade est un miroir. L'harmonie préétablie en est la conséquence : les monades ne communiquent pas, mais sont synchronisées par Dieu." },
+            { titre: "Les monades", t: "Substances simples, sans fenêtres (définition dans « Substance et hypostase », chapitre « Substance, accident, matière et forme »), dont chacune exprime tout l'univers de son point de vue : « notre âme exprime Dieu et l'univers », chaque monade est un miroir. L'harmonie préétablie en est la conséquence : les monades ne communiquent pas, mais sont synchronisées par Dieu." },
           ],
         },
         { b: "h", t: "Le meilleur des mondes possibles" },

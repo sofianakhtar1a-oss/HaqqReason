@@ -31,7 +31,7 @@ export const faillibilisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Pourquoi les scientifiques d'aujourd'hui disent-ils si volontiers que leurs théories sont des hypothèses, des approximations, des constructions provisoires ? Ce n'est pas une pose : c'est le résultat d'une histoire, et cette histoire est le premier argument en faveur du faillibilisme. Le présent chapitre la raconte et en discute la portée, d'après l'étude de Sébastien Panis, *La démonstration dialectique* (thèse, 2007).",
+          t: "Pourquoi les scientifiques d'aujourd'hui disent-ils si volontiers que leurs théories sont des hypothèses, des approximations, des constructions provisoires ? Ce n'est pas une pose : c'est le résultat d'une histoire, et cette histoire est le premier argument en faveur du faillibilisme. Le présent chapitre la raconte et en discute la portée, d'après l'étude de Sylvain Panis, *La démonstration dialectique* (thèse, 2007).",
         },
         {
           b: "p",

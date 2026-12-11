@@ -68,7 +68,7 @@ export const necessaireDieu: Chapitre = {
         {
           b: "def",
           titre: "nécessaire de tous les côtés (min kull al-jihāt)",
-          t: "Dans ses *Maṭālib* (vol. 6), à propos de l'essence du temps, Fakhr al-Dīn al-Rāzī (1149-1209) précise que le Nécessaire par soi est nécessaire d'existence **sous tous les aspects** (*min kull al-wujūh*, ou *min kull al-jihāt*). Cela exclut qu'Il soit le lieu d'altérations et de changements, et qu'une potentialité s'attache à Lui : rien en Lui n'est à l'état de simple possibilité. La précision sépare la nécessité **de l'être** de Dieu des relations qu'Il a avec le monde. Selon Rāzī, un changement dans ces relations et ces rapports n'entraîne aucun changement dans Son essence ni dans Ses attributs véritables. L'existence de Dieu est nécessaire ; il n'en suit pas que tout ce qui s'y rapporte le soit au même titre. On y reviendra à propos de la cause totale et de l'éternité de l'effet.",
+          t: "Dans ses *Maṭālib* (vol. 6), à propos de l'essence du temps, Fakhr al-Dīn al-Rāzī (1149-1210) précise que le Nécessaire par soi est nécessaire d'existence **sous tous les aspects** (*min kull al-wujūh*, ou *min kull al-jihāt*). Cela exclut qu'Il soit le lieu d'altérations et de changements, et qu'une potentialité s'attache à Lui : rien en Lui n'est à l'état de simple possibilité. La précision sépare la nécessité **de l'être** de Dieu des relations qu'Il a avec le monde. Selon Rāzī, un changement dans ces relations et ces rapports n'entraîne aucun changement dans Son essence ni dans Ses attributs véritables. L'existence de Dieu est nécessaire ; il n'en suit pas que tout ce qui s'y rapporte le soit au même titre. On y reviendra à propos de la cause totale et de l'éternité de l'effet.",
         },
         {
           b: "p",
@@ -293,19 +293,10 @@ export const necessaireDieu: Chapitre = {
           b: "p",
           t: "Tout ce chapitre emploie le mot « cause » sans cesse. Ce n'est pas une cause au sens de la physique (un choc qui déplace une bille) mais une cause au sens de la **métaphysique** : ce *en vertu de quoi* une chose existe plutôt que de ne pas exister. La causalité de la nature, avec Hume, l'ordre habituel et l'occasionnalisme, est étudiée dans le chapitre « Causalité naturelle et divine, occasionnalisme » (domaine « Philosophie de la nature ») ; on ne retient ici que ce qu'il faut pour comprendre les preuves de l'Être nécessaire.",
         },
-        { b: "h", t: "Les quatre causes" },
+        { b: "h", t: "Parmi les quatre causes, l'efficiente" },
         {
           b: "p",
-          t: "Aristote distingue quatre manières de répondre à la question « pourquoi ? » (*Physique*, II, 3 ; *Métaphysique*, Δ, 2). La tradition les reprend sous le nom de causes.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Cause matérielle", t: "Ce dont la chose est faite, et qui subsiste en elle : le bronze d'une statue." },
-            { titre: "Cause formelle", t: "Ce qui fait que la chose est ce qu'elle est : sa forme, son essence. Pour les platoniciens, elle advient d'après un modèle (un archétype) ; elle suppose un substrat capable de la recevoir, qu'on dira plus ou moins malléable." },
-            { titre: "Cause efficiente (fāʿilī)", t: "Ce qui produit le changement ou fait exister : le sculpteur. C'est celle qui compte pour les preuves de ce chapitre : on cherche l'agent (fāʿil) qui fait passer un possible à l'existence." },
-            { titre: "Cause finale", t: "Ce en vue de quoi la chose est faite. Voir le chapitre « Finalité, ordre du monde et théodicée » (domaine « Philosophie de la nature »)." },
-          ],
+          t: "Les quatre causes d'Aristote (matérielle, formelle, efficiente, finale) sont présentées dans « Aristote et la tradition péripatéticienne » (chapitre « Introduction à la métaphysique et son histoire »). Seule la **cause efficiente** (*fāʿilī*) compte ici : on cherche l'agent (*fāʿil*) qui fait passer un possible à l'existence. Les platoniciens font advenir la forme d'après un modèle (un archétype), dans un substrat capable de la recevoir, qu'on dira plus ou moins malléable. Pour la cause finale, voir le chapitre « Finalité, ordre du monde et théodicée » (domaine « Philosophie de la nature »).",
         },
         { b: "h", t: "Cause totale, condition, empêchement" },
         {
@@ -573,9 +564,9 @@ export const necessaireDieu: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Prémisse 1 : il existe un possible", t: "On l'établit par l'expérience : les choses naissent, changent, sont composées de parties. Ce qui est composé dépend de ses composants et n'est donc pas nécessaire par soi." },
-            { titre: "Prémisse 2 : le possible qui existe a une cause", t: "C'est le principe de causalité, fondé sur l'imkān (voir « Causalité métaphysique ») : un être dont l'essence est indifférente à l'existence ne passe à l'existence que par un prépondérant." },
+            { titre: "Prémisse 2 : le possible qui existe a une cause", t: "C'est le principe de causalité, fondé sur l'imkān (voir « Causalité métaphysique : causes, conditions, préparation ») : un être dont l'essence est indifférente à l'existence ne passe à l'existence que par un prépondérant." },
             { titre: "Prémisse 4 : pas de régression ni de cercle", t: "Le cercle est exclu directement ; la régression, pour les causes essentiellement ordonnées, par l'argument de la dépendance (voir « La régression infinie (tasalsul) est-elle impossible ? »). Ibn Sīnā ajoute que l'ensemble des possibles (la *jumla*) est lui-même possible, donc dépend d'une cause extérieure." },
-            { titre: "Conclusion et identification", t: "À ce stade, on a prouvé un Nécessaire par soi, pas encore Dieu au sens de la religion. Il reste à montrer qu'il est unique, simple, sans corps, savant et puissant. Ibn Sīnā le fait par la notion de nécessité (voir « Aséité et abaléité »). Le passage de $s$ à $t$ est donc une prémisse de plus, qu'il faut défendre." },
+            { titre: "Conclusion et identification", t: "À ce stade, on a prouvé un Nécessaire par soi, pas encore Dieu au sens de la religion. Il reste à montrer qu'il est unique, simple, sans corps, savant et puissant. Ibn Sīnā le fait par la notion de nécessité (voir « Aséité et abaléité : exister par soi, exister par un autre »). Le passage de $s$ à $t$ est donc une prémisse de plus, qu'il faut défendre." },
           ],
         },
         {
@@ -718,7 +709,7 @@ export const necessaireDieu: Chapitre = {
           num: true,
           items: [
             "**L'argument ne dit pas « tout a une cause ».** Il dit : tout ce qui est contingent, ou tout ce qui a commencé, a une cause. La question « qui a créé Dieu ? » prête à l'argument une prémisse qu'il n'affirme pas.",
-            "**Ce n'est pas un traitement de faveur.** La raison du besoin de cause est le ḥudūth (le commencement) ou l'imkān (la contingence) : voir « Causalité métaphysique ». Dieu n'a pas commencé, et Il n'est pas contingent ; la raison du besoin est absente, non écartée au hasard.",
+            "**Ce n'est pas un traitement de faveur.** La raison du besoin de cause est le ḥudūth (le commencement) ou l'imkān (la contingence) : voir « Causalité métaphysique : causes, conditions, préparation ». Dieu n'a pas commencé, et Il n'est pas contingent ; la raison du besoin est absente, non écartée au hasard.",
             "**Un Dieu créé serait contingent.** Si une cause faisait exister Dieu, ce serait un possible par soi, non le Nécessaire. La question détruit la notion qu'elle interroge : on ne peut pas à la fois chercher une cause du wājib et conserver le sens de wājib.",
             "**Le véritable adversaire est le fait brut.** Celui qui refuse de poser un Nécessaire doit poser autre chose qui n'a pas de cause : l'univers, ses lois, un fait sans raison. Le débat devient : qu'est-ce qui est le plus raisonnable à tenir pour inconditionné ? L'univers est composé de parties, variable et changeant ; ce sont, selon Ibn Sīnā, les marques du possible. Un adversaire répondra que l'univers entier, ou un principe sous-jacent, peut être la réalité dernière. On touche à une question de fond, non à une erreur de logique.",
           ],
@@ -726,7 +717,7 @@ export const necessaireDieu: Chapitre = {
         { b: "h", t: "Si Dieu est nécessaire, le monde l'est-il ?" },
         {
           b: "p",
-          t: "Une objection interne : si l'existence de Dieu est nécessaire et que sa cause du monde est complète et éternelle, le monde en découle nécessairement et éternellement ; la liberté de Dieu disparaîtrait. C'est la ligne que les falāsifa semblent suivre, et al-Ghazālī la critique dans le *Tahāfut al-falāsifa*. Les ashʿarites répondent que Dieu agit par volonté, qui choisit : la cause n'est pas une nature qui produit son effet, mais un agent qui spécifie. Rāzī distingue en outre la nécessité de l'être divin « sous tous les aspects » de celle de ses relations : un changement dans ses relations avec le monde n'implique pas un changement dans son essence (voir plus haut « Nécessaire, possible, impossible »). Le versant logique de l'objection, à savoir que le principe de raison suffisante appliqué à tout fait contingent rendrait tout nécessaire, est l'objection de van Inwagen (1983), exposée dans « Les arguments modaux ».",
+          t: "Une objection interne : si l'existence de Dieu est nécessaire et que sa cause du monde est complète et éternelle, le monde en découle nécessairement et éternellement ; la liberté de Dieu disparaîtrait. C'est la ligne que les falāsifa semblent suivre, et al-Ghazālī la critique dans le *Tahāfut al-falāsifa*. Les ashʿarites répondent que Dieu agit par volonté, qui choisit : la cause n'est pas une nature qui produit son effet, mais un agent qui spécifie. Rāzī distingue en outre la nécessité de l'être divin « sous tous les aspects » de celle de ses relations : un changement dans ses relations avec le monde n'implique pas un changement dans son essence (voir plus haut « Nécessaire, possible, impossible : les statuts de l'être »). Le versant logique de l'objection, à savoir que le principe de raison suffisante appliqué à tout fait contingent rendrait tout nécessaire, est l'objection de van Inwagen (1983), exposée dans « Les arguments modaux ».",
         },
         {
           b: "retenir",
@@ -864,16 +855,8 @@ export const necessaireDieu: Chapitre = {
         },
         { b: "h", t: "Voie négative, voie affirmative" },
         {
-          b: "def",
-          titre: "apophase et cataphase",
-          t: [
-            "La **voie négative** (apophase, *via negationis*) dit ce que Dieu n'est pas : Il n'est ni corps, ni limité, ni changeant. C'est la **théologie apophatique**.",
-            "La **voie affirmative** (cataphase, *via affirmationis*) lui attribue des perfections : Il est savant, puissant, vivant. C'est la **théologie cataphatique**.",
-          ],
-        },
-        {
           b: "p",
-          t: "Le Pseudo-Denys l'Aréopagite (vers l'an 500) associe les deux voies, et place la négation au-dessus de l'affirmation. La tradition islamique connaît le même couple sous les noms de **tanzīh** (la transcendance : écarter de Dieu tout ce qui convient aux créatures) et de **ṣifāt** (les attributs affirmés). Ibn Sīnā va plus loin que la plupart : pour lui, les attributs qu'on dit de Dieu sont négatifs ou relatifs (relations aux créatures), sans composer l'essence. Dire que Dieu n'est pas corporel est un énoncé apophatique.",
+          t: "La voie négative (apophase) et la voie affirmative (cataphase), ainsi que la triple voie de Denys, sont définies dans « Néoplatonisme, émanation et théologie négative » (chapitre « Introduction à la métaphysique et son histoire »). Dire que Dieu n'est pas corporel est un énoncé apophatique ; dire qu'Il est savant est un énoncé cataphatique. La tradition islamique connaît le même couple sous les noms de **tanzīh** (la transcendance : écarter de Dieu tout ce qui convient aux créatures) et de **ṣifāt** (les attributs affirmés). Ibn Sīnā va plus loin que la plupart : pour lui, les attributs qu'on dit de Dieu sont négatifs ou relatifs (relations aux créatures), sans composer l'essence.",
         },
         {
           b: "p",
@@ -886,7 +869,7 @@ export const necessaireDieu: Chapitre = {
         },
         {
           b: "p",
-          t: "يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلْفُقَرَآءُ إِلَى ٱللَّهِ وَٱللَّهُ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ (35:15) : « Ô hommes ! C'est vous qui avez besoin de Dieu, alors que Dieu est le Riche par Lui-même, le Digne de louange. »",
+          t: "يَٰٓأَيُّهَا ٱلنَّاسُ أَنتُمُ ٱلْفُقَرَآءُ إِلَى ٱللَّهِ وَٱللَّهُ هُوَ ٱلْغَنِىُّ ٱلْحَمِيدُ (35:15) : « Ô hommes ! C'est vous qui avez besoin de Dieu, alors que Dieu est le Riche, le Digne de louange. »",
         },
         {
           b: "argument",
@@ -1038,7 +1021,7 @@ export const necessaireDieu: Chapitre = {
         },
         {
           b: "p",
-          t: "قُلْ هُوَ ٱللَّهُ أَحَدٌ (112:1) : « Dis : Il est Dieu, Unique. » ٱللَّهُ ٱلصَّمَدُ (112:2) : « Dieu est le Ṣamad (le Maître absolu, vers lequel tous se tournent, et qui n'a besoin de personne). » لَمْ يَلِدْ وَلَمْ يُولَدْ (112:3) : « Il n'a pas engendré et n'a pas été engendré. » وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4) : « Et nul n'est égal à Lui. » Le verset 42:11, cité plus haut (« Rien n'est semblable à Lui »), dit aussi la différence absolue entre le Créateur et le créé.",
+          t: "قُلْ هُوَ ٱللَّهُ أَحَدٌ (112:1) : « Dis : Il est Dieu, Unique. » ٱللَّهُ ٱلصَّمَدُ (112:2) : « Dieu est le Ṣamad. » (Mot rare, que les commentateurs entendent comme le Maître vers lequel tous se tournent, ou Celui qui n'a besoin de personne.) لَمْ يَلِدْ وَلَمْ يُولَدْ (112:3) : « Il n'a pas engendré et n'a pas été engendré. » وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ (112:4) : « Et nul n'est égal à Lui. » Le verset 42:11, cité plus haut (« Rien n'est semblable à Lui »), dit aussi la différence absolue entre le Créateur et le créé.",
         },
         {
           b: "p",
@@ -1052,7 +1035,7 @@ export const necessaireDieu: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "L'hypostase seconde", t: "Sans une multitude d'êtres limités qui interprètent leur rôle, le monde ne serait que le dialogue de Dieu avec Lui-même. Il faudrait donc une deuxième hypostase (un *logos* démiurgique) qui donne un visage à l'Univers et rende possible l'action des êtres. L'auteur rapproche ici explicitement la doctrine chrétienne (la Trinité) et le néoplatonisme (le Logos démiurgique) : ce rapprochement lui est propre et n'est pas une conséquence de l'argument. **Critique islamique :** attribuer à Dieu un besoin d'interlocuteurs contredit Sa suffisance (*ghinā*, voir 35:15 et 112:2). Une réponse de Rāzī s'ajoute : puisque la nécessité de l'être n'entraîne pas celle des relations (voir « Nécessaire, possible, impossible »), Dieu n'a pas besoin du monde." },
+            { titre: "L'hypostase seconde", t: "Sans une multitude d'êtres limités qui interprètent leur rôle, le monde ne serait que le dialogue de Dieu avec Lui-même. Il faudrait donc une deuxième hypostase (un *logos* démiurgique) qui donne un visage à l'Univers et rende possible l'action des êtres. L'auteur rapproche ici explicitement la doctrine chrétienne (la Trinité) et le néoplatonisme (le Logos démiurgique) : ce rapprochement lui est propre et n'est pas une conséquence de l'argument. **Critique islamique :** attribuer à Dieu un besoin d'interlocuteurs contredit Sa suffisance (*ghinā*, voir 35:15 et 112:2). Une réponse de Rāzī s'ajoute : puisque la nécessité de l'être n'entraîne pas celle des relations (voir « Nécessaire, possible, impossible : les statuts de l'être »), Dieu n'a pas besoin du monde." },
             { titre: "La prosopopée divine", t: "Dieu, auteur de la pièce, délègue Sa « superpersonnalité » aux acteurs que sont les êtres, créant un face-à-face entre l'unicité divine et la pluralité ; la présence divine serait au noyau de chaque être. Jusque-là, on peut y lire un théisme classique. L'auteur ajoute que l'Être suprême évoluerait avec l'ensemble des êtres. **Critique :** attribuer à Dieu le devenir contredit la doctrine classique de l'immutabilité (Thomas d'Aquin, *Somme de théologie*, I, question 9) et le tanzīh islamique. L'idée rejoint la théologie du processus (Alfred North Whitehead, *Process and Reality*, 1929 ; Charles Hartshorne)." },
             { titre: "Le macroprosope", t: "Les termes kabbalistiques *macroprosope* et *microprosope* traduisent *Arikh Anpin* (« le Long Visage », l'aspect transcendant de la divinité) et *Zeir Anpin* (« le Petit Visage », son aspect manifesté dans la création), dans la *Kabbala denudata* de Knorr von Rosenroth (1677-1684). L'auteur y voit le corps cosmique de Dieu, qui évoluerait avec l'Univers. **Critique :** l'idée d'un corps cosmique de Dieu est étrangère au tanzīh, qui exclut tout corps et toute ressemblance (42:11)." },
           ],
@@ -1114,7 +1097,7 @@ export const necessaireDieu: Chapitre = {
         { b: "h", t: "Virtuel et potentiel" },
         {
           b: "p",
-          t: "L'auteur oppose le **potentialisé** (ce qui peut se réaliser dans le cours de l'Univers : le domaine du possible), le **non-potentialisé** (l'ensemble des impossibilités) et le **virtuel** (ce qui existe de façon contingente mais n'est pas réalisable). Quand le potentialisé s'actualise, sa « contradictoire virtuelle » n'est ni fait, ni être, ni avoir. Il soutient aussi que la contrepartie virtuelle d'un caractère n'en existe pas moins, bien qu'absente en aucune situation donnée.",
+          t: "Le lexique cité (voir « Puissance et acte » dans le chapitre « Substance, accident, matière et forme ») oppose aussi le *potentialisé* (ce qui peut se réaliser dans le cours de l'Univers : le domaine du possible), le **non-potentialisé** (l'ensemble des impossibilités) et le **virtuel** (ce qui existe de façon contingente mais n'est pas réalisable). Quand le potentialisé s'actualise, sa « contradictoire virtuelle » n'est ni fait, ni être, ni avoir. Il soutient aussi que la contrepartie virtuelle d'un caractère n'en existe pas moins, bien qu'absente en aucune situation donnée.",
         },
         {
           b: "piege",

@@ -268,7 +268,7 @@ export const paradigmesChoix: Chapitre = {
         },
         {
           b: "p",
-          t: "Sébastien Panis (*La démonstration dialectique*, thèse de 2007) emploie « paradigme » au sens moderne de matrice disciplinaire et le reconstruit en deux ensembles de paramètres. Il l'assimile à ce que Popper et Lakatos appellent un « programme scientifique de recherche » ; l'équivalence n'est qu'approximative, car le programme de Lakatos est une suite de théories avec une heuristique, alors que le paradigme de Kuhn inclut une communauté et des exemples (voir « Progrès, vérisimilitude et démonstration dialectique »).",
+          t: "Sylvain Panis (*La démonstration dialectique*, thèse de 2007) emploie « paradigme » au sens moderne de matrice disciplinaire et le reconstruit en deux ensembles de paramètres. Il l'assimile à ce que Popper et Lakatos appellent un « programme scientifique de recherche » ; l'équivalence n'est qu'approximative, car le programme de Lakatos est une suite de théories avec une heuristique, alors que le paradigme de Kuhn inclut une communauté et des exemples (voir « Progrès, vérisimilitude et démonstration dialectique »).",
         },
         {
           b: "def",
