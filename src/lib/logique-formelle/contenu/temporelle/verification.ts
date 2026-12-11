@@ -1,0 +1,777 @@
+import type { Chapitre, Exercice } from "../types";
+import type { StructureCTL, TraceSaisie } from "../types-temps";
+
+/**
+ * Le protocole d'exclusion mutuelle « naïf » à deux processus. Un état est écrit « XY » : X est la phase du processus 1,
+ * Y celle du processus 2, parmi N (hors section critique), T (demande d'entrée), C (en section critique).
+ * Un processus passe de N à T quand il veut, de T à C si l'autre n'est pas en C, et de C à N. L'état CC est inatteignable.
+ */
+const exclusion: StructureCTL = {
+  etats: ["NN", "TN", "NT", "TT", "CN", "NC", "CT", "TC"],
+  transitions: [
+    ["NN", "TN"], ["NN", "NT"],
+    ["TN", "CN"], ["TN", "TT"],
+    ["NT", "TT"], ["NT", "NC"],
+    ["TT", "CT"], ["TT", "TC"],
+    ["CN", "NN"], ["CN", "CT"],
+    ["NC", "TC"], ["NC", "NN"],
+    ["CT", "NT"],
+    ["TC", "TN"],
+  ],
+  etiquettes: {
+    NN: ["n₁", "n₂"], TN: ["t₁", "n₂"], NT: ["n₁", "t₂"], TT: ["t₁", "t₂"],
+    CN: ["c₁", "n₂"], NC: ["n₁", "c₂"], CT: ["c₁", "t₂"], TC: ["t₁", "c₂"],
+  },
+  initiaux: ["NN"],
+};
+
+/** Une exécution du protocole où le processus 1 demande l'entrée et ne l'obtient jamais : le processus 2 passe sans cesse devant. */
+const famine: TraceSaisie = {
+  prefixe: [["n₁", "n₂"], ["t₁", "n₂"], ["t₁", "t₂"]],
+  boucle: [["t₁", "c₂"], ["t₁", "n₂"], ["t₁", "t₂"]],
+};
+
+const brut: Chapitre = {
+  id: "verification",
+  titre: "La vérification de modèles",
+  resume: "Le model checking : étiquetage et points fixes pour la CTL, automates de Büchi pour la LTL, explosion des états, BDD, SPIN et NuSMV, et un exemple complet d'exclusion mutuelle.",
+  notions: [
+    { id: "histoire", nom: "Clarke, Emerson, Queille, Sifakis, prix Turing 2007" },
+    { id: "mc-def", nom: "Le problème : M ⊨ φ, vérifier plutôt que tester ou prouver" },
+    { id: "modelisation", nom: "Modéliser un système par une structure de Kripke" },
+    { id: "etiquetage", nom: "L'algorithme d'étiquetage de la CTL" },
+    { id: "points-fixes-mc", nom: "Points fixes : E[φ U ψ] (le plus petit), EG φ (le plus grand)" },
+    { id: "scc-eg", nom: "EG par composantes fortement connexes" },
+    { id: "complexite-ctl", nom: "Complexité de la CTL : O(|φ|·(|S|+|R|))" },
+    { id: "buchi", nom: "Automates de Büchi, mots infinis, acceptation" },
+    { id: "vardi-wolper", nom: "L'approche par automates de Vardi et Wolper (1986)" },
+    { id: "vacuite", nom: "Produit et test du vide : cycle acceptant accessible" },
+    { id: "contre-exemple", nom: "Contre-exemples et témoins : chemins et lassos" },
+    { id: "complexite-ltl", nom: "Complexité de la LTL : linéaire en M, exponentielle en φ" },
+    { id: "explosion", nom: "L'explosion du nombre d'états" },
+    { id: "bdd", nom: "Diagrammes de décision binaires et vérification symbolique" },
+    { id: "techniques", nom: "Ordre partiel, symétries, abstraction, vérification bornée" },
+    { id: "outils", nom: "SPIN, NuSMV et les autres outils" },
+    { id: "exemple", nom: "Exemple complet : l'exclusion mutuelle" },
+    { id: "limites", nom: "Ce que la vérification de modèles garantit, et ce qu'elle ne garantit pas" },
+  ],
+  sections: [
+    {
+      id: "principe",
+      titre: "Le principe",
+      blocs: [
+        {
+          b: "p",
+          t: "On a un **modèle** du système, une **spécification** écrite en logique temporelle, et l'on demande : le modèle satisfait-il la spécification ? Quand le modèle est une structure de Kripke finie et la spécification une formule φ de la CTL ou de la LTL, la réponse est calculée par un algorithme, **sans intervention humaine**, et, si elle est négative, accompagnée d'un **contre-exemple** : une exécution qui viole φ.",
+        },
+        {
+          b: "def",
+          titre: "vérification de modèles (model checking)",
+          t: "Étant donnés une structure de Kripke finie *M*, un état initial *s* et une formule φ, **vérifier** φ, c'est décider si *M*, *s* ⊨ φ. Pour la CTL, cela veut dire : φ est vraie à l'état *s*. Pour la LTL, cela veut dire : **tout** chemin de *M* issu de *s* satisfait φ. On dit que *M* ⊨ φ si cela vaut pour tous les états initiaux de *M*.",
+        },
+        {
+          b: "histoire",
+          titre: "Clarke, Emerson, Queille et Sifakis",
+          t: [
+            "L'origine du model checking (Clarke et Emerson, 1981 ; Queille et Sifakis, 1982) est racontée dans le chapitre « CTL : le temps arborescent ». Le terme **model checking** est celui de Clarke et Emerson ; l'algorithme d'étiquetage de la CTL est publié par Clarke, Emerson et Sistla en 1986, et l'approche par automates pour la LTL par Vardi et Wolper la même année.",
+            "Les trois chercheurs Clarke, Emerson et Sifakis reçoivent ensemble le **prix Turing 2007**, « pour leur rôle dans le développement de la vérification de modèles comme technologie de vérification très efficace, largement adoptée par les industries du matériel et du logiciel ». Pnueli, lui, avait reçu le prix Turing 1996 pour la logique temporelle elle-même (voir le chapitre « LTL : le temps linéaire »).",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Test", t: "On exécute le système sur **quelques** entrées et l'on regarde. Il trouve des fautes ; il n'en garantit pas l'absence. Dijkstra : le test peut montrer la présence de fautes, jamais leur absence." },
+            { titre: "Preuve", t: "On démontre à la main (ou avec un assistant de preuve) que le programme vérifie la spécification. Elle couvre tous les cas mais demande beaucoup d'effort humain." },
+            { titre: "Vérification de modèles", t: "On explore **tous** les comportements d'un modèle fini, automatiquement. Elle couvre tous les cas du modèle, et fournit un contre-exemple en cas d'échec ; elle est limitée par la taille du modèle." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "modeles",
+      titre: "Du système à la structure de Kripke",
+      blocs: [
+        {
+          b: "p",
+          t: "Un état de la structure est un **instantané complet** du système : la valeur de chaque variable, la position de chaque processus dans son code, le contenu des files de messages. Une transition est un pas d'exécution possible. Les propositions atomiques décrivent les états (« $c₁$ : le processus 1 est en section critique ») et l'étiquetage dit lesquelles sont vraies dans chaque état.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Nombre d'états", t: "Un système de *n* variables booléennes a au plus 2ⁿ états ; avec des entiers bornés, le produit des tailles des domaines. C'est la source de l'explosion (voir plus bas)." },
+            { titre: "Composition asynchrone (entrelacement)", t: "À chaque pas, **un seul** des processus avance : la structure est l'ensemble des états globaux, avec pour transitions les pas de chacun. Pour deux processus à *a* et *b* états locaux, il y a jusqu'à *a* × *b* états globaux. C'est le modèle de l'exemple de ce chapitre." },
+            { titre: "Composition synchrone", t: "Tous les processus avancent **en même temps** à chaque pas (horloge commune, circuits). Les transitions de la structure sont les tuples de pas locaux." },
+            { titre: "Totalité", t: "La relation doit être totale, comme le définit le chapitre « CTL : le temps arborescent »." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Le modèle est une **abstraction** du système réel : on a oublié des détails (les valeurs précises, le temps physique) pour garder ce qui importe à la propriété. La qualité de cette abstraction n'est pas vérifiée par l'outil ; c'est le talon d'Achille de la méthode (voir « Ce que la vérification garantit »).",
+        },
+      ],
+    },
+    {
+      id: "ctl-algo",
+      titre: "Vérifier une formule CTL : l'étiquetage",
+      blocs: [
+        {
+          b: "p",
+          t: "L'algorithme de Clarke, Emerson et Sistla (« Automatic verification of finite-state concurrent systems using temporal logic specifications », *ACM Transactions on Programming Languages and Systems* 8, 1986) calcule, pour chaque sous-formule ψ de φ, l'ensemble *sat*(ψ) des états où ψ est vraie, **de la plus petite sous-formule à la plus grande**, en étiquetant les états. À la fin, φ est vraie si tous les états initiaux sont dans *sat*(φ).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Atome, négation, conjonction", t: "*sat*($p$) = les états étiquetés par $p$ ; *sat*(¬ψ) = le complémentaire de *sat*(ψ) ; *sat*(ψ ∧ χ) = l'intersection." },
+            { titre: "EX ψ", t: "Les états qui ont **au moins un** successeur dans *sat*(ψ) : un pas en arrière sur les transitions." },
+            { titre: "$E[ψ U χ]$", t: "On part de *sat*(χ), puis on ajoute les états de *sat*(ψ) qui ont un successeur déjà obtenu, jusqu'à stabilisation : un parcours **en arrière** à partir de *sat*(χ), à travers les états de *sat*(ψ). C'est le **plus petit point fixe** de *Z* = *sat*(χ) ∪ (*sat*(ψ) ∩ *pré*(*Z*)), où *pré*(*Z*) est l'ensemble des états qui ont un successeur dans *Z*." },
+            { titre: "EG ψ", t: "On restreint la structure aux états de *sat*(ψ), on y cherche les composantes fortement connexes **non triviales** (une boucle ou plus d'un état), puis on garde tous les états de *sat*(ψ) qui peuvent les atteindre à l'intérieur de la restriction. C'est le **plus grand point fixe** de *Z* = *sat*(ψ) ∩ *pré*(*Z*)." },
+            { titre: "Les autres", t: "Tous les autres opérateurs se ramènent à ces trois par les dualités : $AX ψ ≡ ¬EX ¬ψ$, $AF ψ ≡ ¬EG ¬ψ$, $AG ψ ≡ ¬EF ¬ψ$, $A[ψ U χ] ≡ ¬E[¬χ U (¬ψ ∧ ¬χ)] ∧ ¬EG ¬χ$." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "complexité de l'étiquetage",
+          t: "La vérification d'une formule CTL φ sur une structure de *|S|* états et *|R|* transitions se fait en temps *O*(|φ| × (|*S*| + |*R*|)) : **linéaire** en la formule et en la structure.",
+          preuve: "Chaque sous-formule est traitée une fois (il y en a au plus |φ|). $EX$ se calcule en parcourant les transitions, en *O*(|*S*| + |*R*|). $E[ψ U χ]$ se calcule par un parcours en arrière à partir de *sat*(χ) où chaque transition est examinée une fois. $EG ψ$ se calcule en restreignant la structure puis en calculant les composantes fortement connexes par l'algorithme de Tarjan, en *O*(|*S*| + |*R*|), puis un parcours en arrière. Les opérateurs dérivés ne coûtent qu'un complément en *O*(|*S*|).",
+        },
+        {
+          b: "p",
+          t: "Voici le calcul en action sur un protocole d'exclusion mutuelle (l'exemple est repris plus bas). Les étapes de chaque point fixe s'affichent : les ensembles successifs, de l'ensemble de départ à la stabilisation.",
+        },
+        {
+          b: "ctl",
+          structure: exclusion,
+          formules: ["E[t1 U c1]", "EG ¬c1", "AF c1"],
+          titre: "Étiquetage sur le protocole d'exclusion mutuelle",
+          legende: "$E[t1 U c1]$ part de {CN, CT} (où $c1$ est vraie) et remonte vers les états où $t1$ est vraie et qui y mènent. $EG ¬c1$ part de tous les états, retire *CN* et *CT* (où $c1$ est vraie), puis constate que les autres états forment un ensemble stable. $AF c1$ est calculée par la dualité $¬EG ¬c1$ : elle est vraie seulement en *CN* et *CT*.",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi un plus petit et un plus grand point fixe",
+          t: "Pour atteindre un but, on commence **sans rien** et l'on ajoute des états qui s'en rapprochent : c'est un plus petit point fixe. Pour **rester** dans un ensemble, on commence **avec tout** et l'on retire les états qui n'ont pas de successeur dans l'ensemble : c'est un plus grand point fixe. Les deux itérations s'arrêtent après au plus *|S|* tours, car l'ensemble ne grandit (ou ne rétrécit) que de façon monotone. Le théorème de Knaster et Tarski garantit que ces limites existent et sont bien les extrémités des solutions de l'équation.",
+        },
+        {
+          b: "h",
+          t: "Témoins et contre-exemples",
+        },
+        {
+          b: "p",
+          t: "Quand la formule est de la forme $EF ψ$ ou $E[φ U ψ]$ et qu'elle est vraie, on peut exhiber un **témoin** : un chemin fini jusqu'à un état de $ψ$. Quand elle est de la forme $AG ψ$ et qu'elle est fausse, c'est un témoin de $EF ¬ψ$ : un **contre-exemple fini**, un chemin jusqu'à un état fautif. Pour $EG ψ$ vraie, ou $AF ψ$ fausse, le témoin est un **lasso** : un chemin fini suivi d'une boucle, qui reste dans *sat*(ψ) (ou *sat*(¬ψ)) pour toujours. C'est ainsi que les outils expliquent un échec à l'ingénieur.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Pour la CTL : un calcul d'ensembles d'états par sous-formule, avec trois opérateurs de base $EX$, $E[φ U ψ]$, $EG$ et des points fixes.",
+            "Temps *O*(|φ| × (|*S*| + |*R*|)) ; la formule intervient linéairement.",
+            "Le plus petit point fixe sert à **atteindre**, le plus grand à **rester**.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "ltl-algo",
+      titre: "Vérifier une formule LTL : les automates de Büchi",
+      blocs: [
+        {
+          b: "p",
+          t: "Pour la LTL, il n'y a pas de calcul d'ensembles d'états par sous-formule, car une formule LTL parle d'un chemin tout entier. La méthode de **Moshe Vardi** et **Pierre Wolper** (« An automata-theoretic approach to automatic program verification », *LICS* 1986) ramène la question à un problème sur des **automates** : on transforme la formule et le système en automates qui lisent des suites infinies, et l'on teste si un certain langage est vide. Lichtenstein et Pnueli (1985) avaient proposé auparavant un algorithme par tableaux de même complexité.",
+        },
+        {
+          b: "def",
+          titre: "automate de Büchi",
+          t: [
+            "Un **automate de Büchi** *A* = (*Q*, Σ, δ, *q*₀, *F*) est formé d'un ensemble fini d'états *Q*, d'un alphabet Σ (ici, les parties de l'ensemble AP des propositions), d'une relation de transition δ ⊆ *Q* × Σ × *Q*, d'un état initial *q*₀ et d'un ensemble *F* ⊆ *Q* d'**états acceptants**.",
+            "Un **calcul** de *A* sur un mot infini *w* = *a*₀ *a*₁ *a*₂ … est une suite d'états *q*₀, *q*₁, *q*₂, … avec (*q*ᵢ, *a*ᵢ, *q*ᵢ₊₁) ∈ δ. Il est **acceptant** si un état de *F* apparaît **infiniment souvent**. Le **langage** *L*(*A*) est l'ensemble des mots infinis qui ont un calcul acceptant. Büchi (1962) a introduit ces automates pour décider la logique monadique du second ordre sur les entiers.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "non déterminisme indispensable",
+          t: "Un automate de Büchi **déterministe** est strictement moins puissant que le non déterministe : le langage « il n'y a qu'un nombre fini d'instants où $p$ est fausse » (c'est $F G p$) est reconnu par un automate non déterministe à deux états, mais par aucun automate déterministe. C'est pourquoi la traduction de LTL en automates est non déterministe. On emploie aussi des automates de Büchi **généralisés**, avec plusieurs ensembles acceptants à visiter chacun infiniment souvent, un par sous-formule $U$ à tenir ; une construction standard les ramène à des automates simples.",
+        },
+        {
+          b: "h",
+          t: "Les quatre étapes",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Le modèle devient un automate** *A*ₘ : les états de *M* sont ses états (tous acceptants), et il lit, à chaque transition, l'étiquetage de l'état d'arrivée. Son langage est l'ensemble des traces des chemins de *M*.",
+            "**La négation de la formule devient un automate** *A*ₙ : on construit un automate dont le langage est l'ensemble des traces qui **violent** φ, c'est-à-dire qui satisfont $¬φ$. Ses états sont, en gros, des ensembles cohérents de sous-formules de $¬φ$, ce qui donne une taille en *2^O(|φ|)* ; chaque promesse $U$ ou $F$ donne un ensemble acceptant.",
+            "**Le produit** *A*ₘ × *A*ₙ lit en parallèle le chemin de *M* et la trace de *A*ₙ ; son langage est l'intersection : les chemins de *M* qui violent φ.",
+            "**Le test du vide** : *L*(*A*ₘ × *A*ₙ) = ∅ ssi *M* ⊨ φ. Si le langage n'est pas vide, un mot qui lui appartient est un **contre-exemple**.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "test du vide",
+          t: "Le langage d'un automate de Büchi est non vide si et seulement s'il existe un état acceptant, accessible depuis l'état initial, et accessible depuis lui-même par un chemin non vide (un **cycle acceptant accessible**). Le test se fait en temps linéaire en la taille de l'automate. Et si le langage est non vide, il contient un mot **ultimement périodique** *u v^ω*.",
+          preuve: "Si un calcul acceptant existe, il visite un état de $F$ infiniment souvent ; comme il y a un nombre fini d'états, il en visite un, $q$, une infinité de fois : $q$ est accessible depuis $q₀$ et depuis lui-même. Réciproquement, si $q ∈ F$ est accessible et sur un cycle, on suit un chemin de $q₀$ à $q$ puis on répète le cycle : c'est un calcul acceptant et le mot lu est de la forme préfixe puis boucle. Algorithmiquement, on calcule les composantes fortement connexes (algorithme de Tarjan) ou l'on emploie la **double recherche en profondeur** (*nested depth-first search*) de Courcoubetis, Vardi, Wolper et Yannakakis (1992), qui n'a besoin que de peu de mémoire.",
+        },
+        {
+          b: "rem",
+          titre: "le cas d'une propriété de sûreté",
+          t: "Pour une propriété de **sûreté** (voir le chapitre « LTL : le temps linéaire »), inutile de chercher un cycle : il suffit de trouver un état fautif accessible, par un parcours de la structure en temps linéaire en sa taille. Un parcours en largeur rend même le **plus court** contre-exemple. C'est ce que fait un outil quand on lui demande de vérifier un invariant.",
+        },
+        {
+          b: "ex",
+          titre: "l'automate de la négation d'une propriété de réponse",
+          t: [
+            "Pour vérifier $G(t₁ → F c₁)$ (« toute demande du processus 1 est suivie d'une entrée »), on construit l'automate de la négation, équivalente à $F(t₁ ∧ G ¬c₁)$ (« un jour le processus demande, puis n'entre plus jamais »). Cet automate a deux états : $q₀$ (initial) boucle sur toute lettre ; il passe à $q₁$ en lisant une lettre où $t₁$ est vraie et $c₁$ fausse ; $q₁$ (acceptant) boucle sur toute lettre où $c₁$ est fausse.",
+            "Le produit avec la structure de l'exemple d'exclusion mutuelle contient un cycle acceptant accessible (le processus 2 passe sans cesse devant le processus 1) : la propriété est violée, et la trace affichée dans l'exemple est le contre-exemple.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "complexité de la vérification LTL",
+          t: "La vérification d'une formule LTL φ sur une structure *M* se fait en temps *O*(|*M*| × 2^O(|φ|)) : **linéaire en la taille du modèle**, **exponentielle en celle de la formule**. Le problème est **PSPACE-complet** en la formule (Sistla et Clarke, 1985 : voir le chapitre « LTL : le temps linéaire »).",
+          preuve: "L'automate *A*ₙ a 2^O(|φ|) états ; le produit avec *A*ₘ en a au plus |*M*| × 2^O(|φ|) ; le test du vide est linéaire en cette taille. Pour l'espace, on ne construit pas le produit : on devine un chemin du produit état par état, ce qui ne demande qu'un espace polynomial (méthode « à la volée »).",
+        },
+        {
+          b: "trace",
+          trace: famine,
+          formules: ["G(t1 → F c1)", "G ¬(c1 ∧ c2)", "F(t1 ∧ G ¬c1)"],
+          titre: "Le contre-exemple fourni : un lasso",
+          legende: "Dans cette exécution, le processus 1 demande l'entrée à l'instant 1, et le processus 2 entre puis sort sans cesse. $G(t1 → F c1)$ est fausse (c'est la négation $F(t1 ∧ G ¬c1)$ qui est vraie), et l'exclusion mutuelle $G ¬(c1 ∧ c2)$ est respectée.",
+        },
+        {
+          b: "rem",
+          titre: "à la volée et en pratique",
+          t: "On n'a pas besoin de construire l'automate en entier : Gerth, Peled, Vardi et Wolper (« Simple on-the-fly automatic verification of linear temporal logic », 1995) construisent *A*ₙ et le produit **à la demande**, pendant la recherche du cycle, et s'arrêtent dès qu'un contre-exemple est trouvé. C'est la méthode de SPIN. Des constructions plus récentes passent par des automates alternants (Vardi, 1995) pour obtenir des automates plus petits.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "CTL", t: "Étiquetage par points fixes ; temps *O(|φ| × |M|)*. Contre-exemple : un chemin (ou un lasso) mais parfois un arbre. Ne dit pas l'équité (sauf CTL équitable)." },
+            { titre: "LTL", t: "Automate de Büchi, produit, test du vide ; temps *O(|M| × 2^|φ|)*. Contre-exemple : toujours un lasso. Exprime l'équité et les propriétés « finalement toujours »." },
+            { titre: "En pratique", t: "Les formules sont courtes (une dizaine d'opérateurs), de sorte que le facteur exponentiel est rarement un problème : l'obstacle est la taille du modèle." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "explosion",
+      titre: "L'explosion des états et comment la combattre",
+      blocs: [
+        {
+          b: "p",
+          t: "L'algorithme est linéaire en la taille de la structure, mais cette structure peut être **astronomique**. Un système de $n$ bits a *2ⁿ* états ; $k$ processus qui ont chacun $m$ états locaux en ont $m^k$ ; des files de messages, des compteurs, des tableaux multiplient encore. C'est le problème de l'**explosion combinatoire du nombre d'états** (state explosion). Une grande partie de la recherche en vérification a consisté à la contourner.",
+        },
+        {
+          b: "h",
+          t: "Les diagrammes de décision binaires",
+        },
+        {
+          b: "p",
+          t: "L'idée de la vérification **symbolique** (Burch, Clarke, McMillan, Dill et Hwang, « Symbolic model checking : 10²⁰ states and beyond », 1990 ; Kenneth McMillan, *Symbolic Model Checking*, 1993) est de ne pas représenter les états un par un, mais des **ensembles d'états** par leur fonction caractéristique, une fonction booléenne sur les variables d'état. On manipule alors ces fonctions par une structure de données compacte : le **diagramme de décision binaire** (BDD).",
+        },
+        {
+          b: "def",
+          titre: "diagramme de décision binaire ordonné et réduit (BDD)",
+          t: "Un **BDD** est un graphe orienté acyclique qui représente une fonction booléenne. Chaque nœud interne teste une variable ; il a deux fils, pour la valeur 0 et pour la valeur 1 ; les feuilles sont les constantes 0 et 1. Il est **ordonné** : les variables sont testées dans le même ordre sur tous les chemins ; **réduit** : on fusionne les sous-graphes identiques et l'on supprime tout nœud dont les deux fils sont égaux. Bryant (« Graph-based algorithms for Boolean function manipulation », 1986) a montré que, pour un ordre des variables fixé, la représentation réduite est **canonique** : deux fonctions égales ont le même BDD.",
+        },
+        {
+          b: "p",
+          t: "La canonicité fait que tester l'égalité de deux ensembles d'états (donc la stabilisation d'un point fixe) est immédiat. Les opérations booléennes sur les BDD se font en temps proportionnel au produit des tailles. Le pas « un pas en arrière » (*pré*) se calcule par une opération de quantification existentielle sur la relation de transition elle aussi représentée par un BDD.",
+        },
+        {
+          b: "piege",
+          titre: "la taille d'un BDD dépend de l'ordre des variables",
+          t: "La fonction *x₁ y₁ ∨ x₂ y₂ ∨ … ∨ xₙ yₙ* a un BDD de *2n + 2* nœuds avec l'ordre $x₁, y₁, x₂, y₂, …$ et un BDD de taille exponentielle (de l'ordre de *2^n+1*) avec l'ordre $x₁, …, xₙ, y₁, …, yₙ$. Trouver un ordre optimal est un problème NP-difficile (Bollig et Wegener, 1996), et certaines fonctions, comme la multiplication de deux entiers, ont des BDD exponentiels pour tout ordre (Bryant, 1991). Les BDD ne sauvent donc pas toujours le calcul.",
+        },
+        {
+          b: "h",
+          t: "Les autres techniques",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Réduction par ordres partiels", t: "Deux pas de processus **indépendants** (qui ne partagent aucune variable) donnent le même résultat dans les deux ordres : il suffit d'explorer un seul des entrelacements. Valmari (1989), Godefroid (1990), Peled (ensembles « ample », 1993). SPIN s'en sert." },
+            { titre: "Symétries", t: "Si le système a des processus interchangeables, on ne garde qu'un représentant par classe d'états équivalents par permutation (Emerson et Sistla ; Clarke, Filkorn et Jha ; Ip et Dill, 1993)." },
+            { titre: "Abstraction", t: "On remplace le système par un modèle plus petit qui en garde les comportements essentiels (Clarke, Grumberg et Long, 1994). Si une propriété universelle est vraie dans l'abstraction, elle l'est dans le système ; si l'abstraction donne un faux contre-exemple, on la raffine : c'est la boucle CEGAR (Clarke, Grumberg, Jha, Lu et Veith, 2000)." },
+            { titre: "Vérification bornée", t: "On déplie la relation de transition sur $k$ pas et l'on demande à un solveur SAT s'il existe un chemin de longueur $k$ violant la propriété (Biere, Cimatti, Clarke et Zhu, 1999). Elle trouve très bien les fautes, mais ne prouve l'absence de faute que si $k$ atteint une borne de complétude ; des variantes (k-induction, interpolation de McMillan, 2003, IC3 de Bradley, 2011) la rendent complète." },
+            { titre: "Raisonnement compositionnel", t: "On vérifie chaque composant séparément sous une hypothèse sur son environnement, puis on conclut sur l'ensemble (raisonnement « hypothèse-garantie »)." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "exemple",
+      titre: "Un exemple complet : l'exclusion mutuelle",
+      blocs: [
+        {
+          b: "p",
+          t: "Deux processus partagent une ressource qu'un seul à la fois peut utiliser : c'est la **section critique**. Chaque processus est dans l'une de trois phases : *N* (il fait autre chose), *T* (il demande à entrer), *C* (il est en section critique). Un processus passe de *N* à *T* quand il veut, de *T* à *C* si **l'autre n'est pas en *C***, et de *C* à *N*. À chaque pas, un seul des deux processus avance (entrelacement). Les états sont les couples de phases, notés *NN*, *TN*, …, sauf *CC*, qu'on ne peut pas atteindre : il y en a huit.",
+        },
+        {
+          b: "ctl",
+          structure: exclusion,
+          formules: ["AG ¬(c1 ∧ c2)", "EF c1", "AG(t1 → EF c1)", "AG(t1 → AF c1)", "AG EF n1"],
+          titre: "Le protocole, état par état",
+          legende: "Les propositions sont $n1, t1, c1$ pour le processus 1 et $n2, t2, c2$ pour le processus 2. On voit déjà que *CC* n'est jamais atteint (la sûreté), que $c1$ est atteignable depuis tout état, mais que $AG(t1 → AF c1)$ est fausse partout.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sûreté : $AG ¬(c1 ∧ c2)$", t: "Vraie dans tous les états : *CC* est inatteignable parce que la garde « l'autre n'est pas en *C* » interdit d'y entrer. On le vérifie en cherchant $EF(c1 ∧ c2)$, qui est fausse." },
+            { titre: "Atteignabilité : $EF c1$", t: "Vraie partout : depuis tout état, le processus 1 peut entrer un jour en section critique." },
+            { titre: "Possibilité de réponse : $AG(t1 → EF c1)$", t: "Vraie : quand le processus 1 demande, une exécution lui donne la section critique." },
+            { titre: "Réponse inévitable : $AG(t1 → AF c1)$", t: "**Fausse.** Depuis *TN* (le processus 1 demande), le processus 2 peut faire *N → T → C → N → T …* pour toujours ; le processus 1 reste en *T* et n'entre jamais. C'est la **famine**." },
+            { titre: "Pas d'impasse : $AG EF n1$", t: "Vraie : on peut toujours revenir à un état où le processus 1 est au repos (phase *N*) : aucune impasse." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La même propriété s'écrit en LTL : $G(t₁ → F c₁)$. L'outil de vérification LTL (voir plus haut) répond « fausse » et rend un contre-exemple, la trace en lasso du bloc précédent : le processus 1 demande, le processus 2 tourne dans sa boucle *T → C → N* sans arrêt. Un tel chemin est **injuste** : il n'est produit que par un ordonnanceur qui ne donne jamais la main au processus 1 quand il le pourrait.",
+        },
+        {
+          b: "p",
+          t: "On le répare de deux façons. La première est de **restreindre les chemins** : on suppose l'équité forte du processus 1 (voir le chapitre « LTL : le temps linéaire »), l'action « entrer » étant possible quand il demande et que l'autre n'est pas en section critique. La formule ci-dessous dit que, sous cette hypothèse, la famine disparaît. La seconde est de **changer le protocole** : par exemple ajouter une variable « tour » qui force l'alternance en cas de conflit (le protocole de Peterson, 1981, fait cela avec deux drapeaux et un tour). Le nouveau modèle a plus d'états, et l'on relance la vérification : c'est le cycle normal de la méthode, **modéliser, vérifier, lire le contre-exemple, corriger**.",
+        },
+        {
+          b: "formule",
+          f: "(G F (t₁ ∧ ¬c₂) → G F c₁) → G(t₁ → F c₁)",
+          l: "ltl",
+          legende: "Sous l'équité forte du processus 1, la propriété de réponse est vraie sur tous les chemins du modèle : un chemin où le processus 1 reste en attente passe infiniment souvent par *TN* ou *TT*, donc viole l'hypothèse d'équité.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le protocole naïf garantit la **sûreté** (exclusion mutuelle) mais pas la **vivacité** (absence de famine).",
+            "La vérification trouve la faute **et** produit l'exécution qui la montre : un chemin fini pour une sûreté, un lasso pour une vivacité.",
+            "Pour une vivacité, il faut souvent une hypothèse d'équité ; sans elle, les fausses alertes viennent d'ordonnanceurs injustes.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "outils",
+      titre: "Les outils, et ce que la méthode garantit",
+      blocs: [
+        {
+          b: "cartes",
+          items: [
+            { titre: "SPIN", t: "Écrit par Gerard Holzmann (Bell Labs). Modélise en **Promela** des processus qui communiquent par canaux et variables partagées ; vérifie des propriétés **LTL** par automates de Büchi à la volée, avec réduction par ordres partiels. Il a reçu le Software System Award de l'ACM en 2001." },
+            { titre: "NuSMV", t: "Réimplémentation (Cimatti, Clarke, Giunchiglia, Roveri, 1999) de SMV de McMillan (Carnegie Mellon, 1992). Les modèles sont des modules de variables à transitions déclarées ; vérifie des spécifications **CTL** et **LTL**, symboliquement avec des BDD, ou par vérification bornée avec un solveur SAT. Son successeur est nuXmv." },
+            { titre: "Autres", t: "TLC pour TLA+ (Lamport), UPPAAL (systèmes temporisés), PRISM (systèmes probabilistes), CBMC (programmes C), Java PathFinder. Les mêmes idées servent dans l'industrie du matériel : Intel a généralisé la vérification formelle de ses processeurs après le défaut de la division du Pentium (1994)." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Ce que la vérification garantit",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Elle garantit** : si le modèle satisfait la spécification, **toutes** ses exécutions la satisfont, sans exception de scénario ; si le modèle ne la satisfait pas, une exécution fautive est exhibée.",
+            "**Elle ne garantit pas** que le modèle représente fidèlement le système réel : une erreur de modélisation donne une preuve de la mauvaise chose.",
+            "**Elle ne garantit pas** que la spécification est celle qu'on voulait : une propriété trop faible, ou vide, est vérifiée sans que le système soit correct (voir la vacuité dans le chapitre « LTL : le temps linéaire »).",
+            "**Elle est limitée** aux systèmes à nombre d'états fini, ou rendus finis par abstraction ; les systèmes à états infinis demandent d'autres techniques (preuves, interprétation abstraite, vérification paramétrée).",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« vérifié » ne veut pas dire « correct »",
+          t: "Quand on dit qu'un protocole « a été vérifié », cela veut dire : un modèle précis du protocole satisfait des propriétés précises. L'enchaînement modèle → code → matériel reste à justifier. Le contre-exemple, lui, est toujours une information fiable : si l'outil exhibe une trace, on peut la rejouer sur le modèle.",
+        },
+      ],
+    },
+  ],
+  exercices: [] as Exercice[],
+};
+
+const exercices: Exercice[] = [
+  {
+    id: "ver01",
+    niveau: 1,
+    notions: ["histoire"],
+    type: "qcm",
+    question: "Qui a reçu le prix Turing 2007 pour le développement de la vérification de modèles ?",
+    options: [
+      { t: "Clarke, Emerson et Sifakis.", juste: true, pourquoi: "C'est exact : le prix Turing 2007 a couronné leur rôle dans la mise au point du model checking comme technique de vérification efficace." },
+      { t: "Pnueli seul.", pourquoi: "Pnueli a reçu le prix Turing 1996 pour l'introduction de la logique temporelle en informatique." },
+      { t: "Vardi et Wolper.", pourquoi: "Ils ont conçu l'approche par automates de Büchi pour la LTL (1986), mais ne sont pas les lauréats du prix Turing 2007." },
+      { t: "Bryant et McMillan.", pourquoi: "Ils ont introduit les BDD et la vérification symbolique, mais ils n'ont pas reçu ce prix." },
+    ],
+  },
+  {
+    id: "ver02",
+    niveau: 1,
+    notions: ["mc-def", "limites"],
+    type: "vraifaux",
+    affirmation: "Si un outil de vérification de modèles répond « la propriété est vraie », le système réel satisfait forcément la propriété.",
+    juste: false,
+    pourquoi: "L'outil vérifie un **modèle** du système : la propriété vaut pour le modèle, pas forcément pour le système réel, si le modèle l'omet ou le déforme. La méthode garantit la propriété sur tous les comportements du modèle, pas la fidélité du modèle.",
+  },
+  {
+    id: "ver03",
+    niveau: 1,
+    notions: ["modelisation", "explosion"],
+    type: "nombre",
+    question: "Un système n'a que 10 variables booléennes. Combien d'états peut-il avoir au maximum ?",
+    reponse: 1024,
+    pourquoi: "Chaque variable a deux valeurs, et chaque affectation donne un état : 2¹⁰ = 1024. Chaque variable ajoutée double ce nombre, d'où l'explosion.",
+  },
+  {
+    id: "ver04",
+    niveau: 2,
+    notions: ["explosion", "modelisation"],
+    type: "nombre",
+    question: "Trois processus indépendants ont chacun quatre états locaux. Combien l'état global peut-il prendre de valeurs dans la composition par entrelacement (en l'absence de contraintes) ?",
+    reponse: 64,
+    pourquoi: "Un état global est un triplet d'états locaux : 4 × 4 × 4 = 64. Avec $k$ processus de $m$ états, on obtient $m^k$.",
+  },
+  {
+    id: "ver05",
+    niveau: 2,
+    notions: ["mc-def", "exemple"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "AG ¬(c1 ∧ c2)",
+  },
+  {
+    id: "ver06",
+    niveau: 2,
+    notions: ["exemple", "etiquetage"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "EG ¬c1",
+  },
+  {
+    id: "ver07",
+    niveau: 2,
+    notions: ["exemple", "contre-exemple"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "AF c1",
+  },
+  {
+    id: "ver08",
+    niveau: 3,
+    notions: ["points-fixes-mc", "etiquetage"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "E[t1 U c1]",
+  },
+  {
+    id: "ver09",
+    niveau: 3,
+    notions: ["exemple", "contre-exemple"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "AG(t1 → AF c1)",
+  },
+  {
+    id: "ver10",
+    niveau: 3,
+    notions: ["exemple", "etiquetage"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "EX c1",
+  },
+  {
+    id: "ver11",
+    niveau: 4,
+    notions: ["exemple", "etiquetage"],
+    type: "ctl",
+    structure: exclusion,
+    formule: "E[¬c2 U c1]",
+  },
+  {
+    id: "ver12",
+    niveau: 3,
+    notions: ["points-fixes-mc"],
+    type: "nombre",
+    question: "Pour calculer $E[t1 U c1]$ dans le protocole d'exclusion mutuelle, on part de l'ensemble vide et l'on itère. Combien d'étapes **ajoutent** des états avant la stabilisation ? (La première étape ajoute *CN* et *CT*.)",
+    reponse: 3,
+    pourquoi: "{} → {CN, CT} → {TN, TT, CN, CT} → {TN, TT, CN, CT, TC} ; la quatrième itération ne change plus rien. Trois étapes ajoutent des états.",
+  },
+  {
+    id: "ver13",
+    niveau: 3,
+    notions: ["points-fixes-mc", "etiquetage", "scc-eg"],
+    type: "nombre",
+    question: "Pour calculer $EG ¬c1$ dans le protocole, on part de **tous** les états (huit) et l'on retire ceux qui ne conviennent pas. Combien d'états sont retirés en tout ?",
+    reponse: 2,
+    pourquoi: "Seuls *CN* et *CT* vérifient $c1$ et sont donc retirés ; les six autres forment un ensemble stable (chacun a un successeur dedans). L'ensemble final compte six états.",
+  },
+  {
+    id: "ver14",
+    niveau: 2,
+    notions: ["points-fixes-mc"],
+    type: "qcm",
+    question: "Quel type de point fixe sert à calculer $EG φ$ ?",
+    options: [
+      { t: "Le plus grand point fixe : on part de tous les états et l'on retire.", juste: true, pourquoi: "Pour **rester** dans $φ$ pour toujours, on part de tout et on retire les états sans successeur restant : l'itération décroît jusqu'à stabilisation." },
+      { t: "Le plus petit point fixe : on part de l'ensemble vide et l'on ajoute.", pourquoi: "C'est celui de $E[φ U ψ]$ et de $EF$, qui exigent d'**atteindre** un état ; l'ensemble vide est une solution de l'équation de $EG$ mais pas la bonne." },
+      { t: "Aucun : $EG$ se calcule directement.", pourquoi: "Faux : sa définition parle de chemins infinis, qu'on atteint par un point fixe." },
+      { t: "Les deux, alternativement.", pourquoi: "Seule une formule imbriquant des opérateurs de natures différentes demande les deux, pas $EG$ seul." },
+    ],
+  },
+  {
+    id: "ver15",
+    niveau: 3,
+    notions: ["scc-eg", "etiquetage"],
+    type: "qcm",
+    question: "Dans l'algorithme par composantes fortement connexes, quels états satisfont $EG φ$ ?",
+    options: [
+      { t: "Ceux de *sat*(φ) qui peuvent atteindre, en restant dans *sat*(φ), une composante fortement connexe non triviale de la structure restreinte à *sat*(φ).", juste: true, pourquoi: "Un chemin infini qui reste dans *sat*(φ) finit par rester dans une composante fortement connexe non triviale : on la repère, puis on recueille les états qui y mènent." },
+      { t: "Tous les états de *sat*(φ).", pourquoi: "Un état de *sat*(φ) dont les successeurs quittent *sat*(φ) n'a pas de chemin qui y reste pour toujours." },
+      { t: "Les états de *sat*(φ) qui n'ont aucun prédécesseur.", pourquoi: "Cela n'a aucun rapport avec l'existence d'un chemin infini." },
+      { t: "Les états qui n'appartiennent à aucun cycle.", pourquoi: "C'est l'inverse : un chemin infini dans une structure finie passe par un cycle." },
+    ],
+  },
+  {
+    id: "ver16",
+    niveau: 2,
+    notions: ["complexite-ctl"],
+    type: "qcm",
+    question: "Quel est le temps de la vérification d'une formule CTL φ sur une structure de *|S|* états et *|R|* transitions ?",
+    options: [
+      { t: "*O*(|φ| × (|*S*| + |*R*|))", juste: true, pourquoi: "C'est le théorème de Clarke, Emerson et Sistla (1986) : linéaire en la formule et en la structure." },
+      { t: "*O(2^|φ| × (|S| + |R|))*", pourquoi: "C'est la complexité de la vérification d'une formule LTL, par les automates de Büchi." },
+      { t: "*O(|S|^|φ|)*", pourquoi: "Aucun algorithme sérieux n'a cette forme ; l'étiquetage ne fait qu'un nombre linéaire de passes." },
+      { t: "*O(1)*", pourquoi: "Il faut au moins lire la structure." },
+    ],
+  },
+  {
+    id: "ver17",
+    niveau: 3,
+    notions: ["complexite-ltl", "vardi-wolper"],
+    type: "vraifaux",
+    affirmation: "La vérification d'une formule LTL sur une structure se fait en temps linéaire en la taille de la formule.",
+    juste: false,
+    pourquoi: "Elle est linéaire en la taille de la **structure**, mais exponentielle en celle de la formule (l'automate de la négation a *2^O(|φ|)* états), et PSPACE-complète en la formule (Sistla et Clarke, 1985).",
+  },
+  {
+    id: "ver18",
+    niveau: 2,
+    notions: ["buchi"],
+    type: "qcm",
+    question: "Quand dit-on qu'un calcul d'un automate de Büchi sur un mot infini est acceptant ?",
+    options: [
+      { t: "Quand il visite un état acceptant une infinité de fois.", juste: true, pourquoi: "C'est la condition d'acceptation de Büchi (1962), adaptée aux mots infinis, qui n'ont pas de dernier état." },
+      { t: "Quand il se termine dans un état acceptant.", pourquoi: "Un mot infini n'a pas de dernier état : cette condition (celle des automates finis ordinaires) n'a pas de sens ici." },
+      { t: "Quand il visite un état acceptant au moins une fois.", pourquoi: "Ce serait un langage de la forme « un jour » ; la condition de Büchi, plus forte, est « infiniment souvent »." },
+      { t: "Quand il ne visite jamais d'état acceptant.", pourquoi: "Cette condition définit un autre type d'acceptation (« co-Büchi »)." },
+    ],
+  },
+  {
+    id: "ver19",
+    niveau: 3,
+    notions: ["buchi"],
+    type: "vraifaux",
+    affirmation: "Les automates de Büchi déterministes reconnaissent les mêmes langages que les automates de Büchi non déterministes.",
+    juste: false,
+    pourquoi: "Le langage « un nombre fini d'instants où $p$ est fausse » (la formule $F G p$) est reconnu par un automate non déterministe à deux états, mais par aucun automate déterministe : c'est pourquoi la traduction de la LTL est non déterministe.",
+  },
+  {
+    id: "ver20",
+    niveau: 3,
+    notions: ["vardi-wolper", "vacuite", "histoire"],
+    type: "qcm",
+    question: "Dans l'approche de Vardi et Wolper, que fait-on pour vérifier que *M* ⊨ φ ?",
+    options: [
+      { t: "On construit un automate pour $¬φ$, on le multiplie par l'automate de *M* et l'on teste si le langage du produit est vide.", juste: true, pourquoi: "*M* ⊨ φ revient à dire qu'aucun chemin de *M* ne satisfait $¬φ$ : le produit doit avoir un langage vide. S'il ne l'est pas, un de ses mots est un contre-exemple." },
+      { t: "On construit un automate pour φ et l'on teste si *M* appartient à son langage.", pourquoi: "Cela testerait si une trace particulière satisfait φ ; or il faut une propriété de **tous** les chemins, donc la négation." },
+      { t: "On énumère tous les chemins de *M* et l'on évalue φ sur chacun.", pourquoi: "Il y en a une infinité et, même avec des lassos, un nombre exponentiel." },
+      { t: "On applique l'étiquetage des états comme pour la CTL.", pourquoi: "L'étiquetage suppose une formule d'état ; une formule LTL parle d'un chemin entier." },
+    ],
+  },
+  {
+    id: "ver21",
+    niveau: 3,
+    notions: ["vacuite", "contre-exemple"],
+    type: "qcm",
+    question: "Quelle forme a le contre-exemple fourni quand une propriété LTL de vivacité est violée ?",
+    options: [
+      { t: "Un lasso : un préfixe fini suivi d'une boucle répétée indéfiniment.", juste: true, pourquoi: "Le langage non vide d'un automate de Büchi contient un mot ultimement périodique, obtenu à partir d'un cycle acceptant accessible : préfixe jusqu'au cycle, puis le cycle." },
+      { t: "Un chemin fini qui se termine dans un état fautif.", pourquoi: "C'est le contre-exemple d'une propriété de **sûreté** ; une vivacité n'est jamais réfutée par un préfixe fini." },
+      { t: "Un arbre fini.", pourquoi: "Certains outils produisent des arbres pour des formules CTL avec alternance de quantificateurs, jamais pour la LTL." },
+      { t: "Une formule logique qui décrit l'erreur.", pourquoi: "L'outil rend une exécution concrète, que l'ingénieur peut rejouer." },
+    ],
+  },
+  {
+    id: "ver22",
+    niveau: 3,
+    notions: ["contre-exemple", "exemple", "limites"],
+    type: "trace",
+    trace: famine,
+    formule: "G(t1 → F c1)",
+    instant: 0,
+  },
+  {
+    id: "ver23",
+    niveau: 3,
+    notions: ["contre-exemple", "vacuite"],
+    type: "instants",
+    trace: famine,
+    formule: "t1 ∧ G ¬c1",
+  },
+  {
+    id: "ver24",
+    niveau: 3,
+    notions: ["exemple", "contre-exemple"],
+    type: "valide-ltl",
+    premisses: ["G F c1"],
+    formule: "G(t1 → F c1)",
+  },
+  {
+    id: "ver25",
+    niveau: 4,
+    notions: ["exemple", "vacuite"],
+    type: "valide-ltl",
+    premisses: ["G(t1 → F c1)", "G F t1"],
+    formule: "G F c1",
+  },
+  {
+    id: "ver26",
+    niveau: 2,
+    notions: ["explosion"],
+    type: "qcm",
+    question: "Qu'appelle-t-on l'explosion des états ?",
+    options: [
+      { t: "La croissance exponentielle du nombre d'états d'un modèle avec le nombre de variables ou de composants.", juste: true, pourquoi: "$n$ variables booléennes donnent *2ⁿ* états, $k$ processus de $m$ états locaux donnent $m^k$ états globaux : la taille du modèle explose, et avec elle le coût de la vérification." },
+      { t: "Une erreur de mémoire de l'outil.", pourquoi: "C'est une conséquence possible de l'explosion, pas sa définition." },
+      { t: "L'impossibilité de vérifier une formule de plus de dix opérateurs.", pourquoi: "La taille de la formule n'est pas en cause ici." },
+      { t: "Une boucle infinie dans l'algorithme.", pourquoi: "Les algorithmes de vérification terminent toujours sur un modèle fini." },
+    ],
+  },
+  {
+    id: "ver27",
+    niveau: 4,
+    notions: ["explosion", "bdd"],
+    type: "nombre",
+    question: "Un système a 20 variables booléennes. Combien d'états au maximum ? (Donne le nombre exact.)",
+    reponse: 1048576,
+    pourquoi: "2^20 = 1 048 576. Au-delà d'une cinquantaine de variables, énumérer les états un par un est hors de portée : d'où les représentations symboliques.",
+  },
+  {
+    id: "ver28",
+    niveau: 3,
+    notions: ["bdd"],
+    type: "qcm",
+    question: "Qu'est-ce qui rend les BDD utiles pour la vérification symbolique ?",
+    options: [
+      { t: "Un BDD réduit et ordonné est une représentation canonique d'une fonction booléenne, qui représente un ensemble d'états de façon compacte et rend le test d'égalité immédiat.", juste: true, pourquoi: "La canonicité (Bryant, 1986) permet de reconnaître qu'un point fixe a stabilisé en comparant deux BDD ; la compacité permet de représenter des ensembles de plus de 10²⁰ états." },
+      { t: "Ils garantissent une représentation de taille polynomiale quel que soit l'ordre des variables.", pourquoi: "Faux : la taille dépend fortement de l'ordre, et certaines fonctions (la multiplication) sont exponentielles pour tout ordre." },
+      { t: "Ils remplacent les automates de Büchi pour la LTL.", pourquoi: "Ils servent à représenter des ensembles d'états, non à transformer une formule temporelle." },
+      { t: "Ils évitent le calcul des points fixes.", pourquoi: "On les utilise précisément pour calculer des points fixes sur des ensembles représentés symboliquement." },
+    ],
+  },
+  {
+    id: "ver29",
+    niveau: 3,
+    notions: ["bdd"],
+    type: "vraifaux",
+    affirmation: "La taille du BDD d'une fonction booléenne ne dépend pas de l'ordre dans lequel on teste les variables.",
+    juste: false,
+    pourquoi: "La fonction *x₁ y₁ ∨ … ∨ xₙ yₙ* a un BDD de taille linéaire avec l'ordre $x₁, y₁, x₂, y₂, …$ mais de taille exponentielle avec l'ordre $x₁, …, xₙ, y₁, …, yₙ$. Trouver un bon ordre est un problème difficile.",
+  },
+  {
+    id: "ver30",
+    niveau: 3,
+    notions: ["techniques"],
+    type: "qcm",
+    question: "Sur quelle idée repose la réduction par ordres partiels ?",
+    options: [
+      { t: "Si deux pas sont indépendants, leur ordre d'exécution est sans effet sur la propriété : il suffit d'explorer un seul des entrelacements.", juste: true, pourquoi: "On évite ainsi d'explorer des permutations équivalentes de pas indépendants, ce qui réduit fortement le nombre d'états (Valmari, Godefroid, Peled)." },
+      { t: "On retire les états inatteignables du modèle avant la vérification.", pourquoi: "Cela ne concerne pas les ordres d'exécution ; les états inatteignables ne sont de toute façon pas explorés." },
+      { t: "On remplace chaque variable par un booléen.", pourquoi: "C'est une forme d'abstraction, pas une réduction par ordres partiels." },
+      { t: "On limite la profondeur de l'exploration à $k$ pas.", pourquoi: "C'est la vérification bornée, qui est une technique différente." },
+    ],
+  },
+  {
+    id: "ver31",
+    niveau: 4,
+    notions: ["techniques", "limites"],
+    type: "qcm",
+    question: "Que garantit une vérification bornée à $k$ pas (SAT) qui ne trouve aucune faute ?",
+    options: [
+      { t: "Qu'aucun contre-exemple de longueur au plus $k$ n'existe ; pas, en général, qu'il n'en existe aucun.", juste: true, pourquoi: "Elle déplie la relation de transition sur $k$ pas. Elle ne conclut que si $k$ atteint une borne de complétude, ou si on la complète par une induction (k-induction, IC3)." },
+      { t: "Que la propriété est vraie dans tout le modèle.", pourquoi: "Un contre-exemple plus long peut exister." },
+      { t: "Que le modèle est correct.", pourquoi: "La vérification ne dit rien de la fidélité du modèle." },
+      { t: "Que la propriété est vraie dans le système réel.", pourquoi: "Même difficulté, pour la même raison." },
+    ],
+  },
+  {
+    id: "ver32",
+    niveau: 2,
+    notions: ["outils"],
+    type: "qcm",
+    question: "Quelle description correspond à SPIN ?",
+    options: [
+      { t: "Un vérificateur de modèles de processus Promela qui vérifie des propriétés LTL par automates de Büchi à la volée.", juste: true, pourquoi: "SPIN est l'œuvre de Holzmann (Bell Labs) ; il a reçu le Software System Award de l'ACM en 2001." },
+      { t: "Un vérificateur symbolique à BDD qui accepte des spécifications CTL de McMillan.", pourquoi: "C'est SMV (et son héritier NuSMV), qui accepte aussi la LTL." },
+      { t: "Un assistant de preuve pour la logique d'ordre supérieur.", pourquoi: "SPIN est un outil de vérification de modèles, pas un assistant de preuve." },
+      { t: "Un solveur SAT.", pourquoi: "Le solveur SAT est un composant employé par d'autres outils (vérification bornée), pas SPIN." },
+    ],
+  },
+  {
+    id: "ver33",
+    niveau: 2,
+    notions: ["outils"],
+    type: "vraifaux",
+    affirmation: "NuSMV accepte des spécifications écrites en CTL et en LTL.",
+    juste: true,
+    pourquoi: "NuSMV, réimplémentation de SMV de McMillan, vérifie les deux sortes de spécifications, par méthodes symboliques (BDD) ou bornées (SAT).",
+  },
+  {
+    id: "ver34",
+    niveau: 3,
+    notions: ["exemple", "limites"],
+    type: "qcm",
+    question: "Dans le protocole d'exclusion mutuelle naïf, pourquoi $G(t₁ → F c₁)$ est-elle fausse alors que l'exclusion mutuelle est respectée ?",
+    options: [
+      { t: "Parce qu'une exécution où le processus 2 passe sans cesse devant le processus 1 existe : sans hypothèse d'équité, le processus 1 peut ne jamais entrer.", juste: true, pourquoi: "La garde « l'autre n'est pas en C » protège la sûreté, mais ne force personne à avancer : rien n'oblige l'ordonnanceur à donner la main au processus 1. On parle de famine." },
+      { t: "Parce que les deux processus peuvent être ensemble en section critique.", pourquoi: "C'est faux : l'état *CC* est inatteignable ; la sûreté est vérifiée." },
+      { t: "Parce que la structure n'est pas totale.", pourquoi: "Elle l'est : chaque état a un successeur." },
+      { t: "Parce que la formule est mal écrite en LTL.", pourquoi: "La formule exprime exactement « toute demande est suivie d'une entrée » ; c'est le protocole qui la viole." },
+    ],
+  },
+  {
+    id: "ver35",
+    niveau: 4,
+    notions: ["complexite-ctl", "complexite-ltl"],
+    type: "qcm",
+    question: "Quelle comparaison de la vérification de la CTL et de la LTL est exacte ?",
+    options: [
+      { t: "Les deux sont linéaires en la taille du modèle ; la CTL l'est aussi en la formule, la LTL est exponentielle en la formule.", juste: true, pourquoi: "C'est le résumé : *O(|φ| × |M|)* contre *O(2^|φ| × |M|)*. Mais les formules étant courtes, la taille du modèle est le vrai obstacle." },
+      { t: "La LTL est linéaire en la formule, la CTL est exponentielle.", pourquoi: "C'est l'inverse." },
+      { t: "Les deux sont exponentielles en la taille du modèle.", pourquoi: "Linéaire en la taille du modèle donné ; l'explosion vient de la construction du modèle à partir du système." },
+      { t: "Elles ont la même complexité exacte.", pourquoi: "La vérification de la CTL est P-complète ; celle de la LTL est PSPACE-complète en la formule." },
+    ],
+  },
+  {
+    id: "ver37",
+    niveau: 3,
+    notions: ["exemple", "contre-exemple"],
+    type: "trace",
+    trace: famine,
+    formule: "(G F (t1 ∧ ¬c2) → G F c1) → G(t1 → F c1)",
+    instant: 0,
+  },
+  {
+    id: "ver38",
+    niveau: 2,
+    notions: ["contre-exemple", "mc-def"],
+    type: "vraifaux",
+    affirmation: "Pour vérifier un invariant $G p$ sur une structure finie, il suffit de chercher un état accessible où $p$ est fausse.",
+    juste: true,
+    pourquoi: "Une exécution viole $G p$ exactement quand elle atteint un état où $p$ est fausse : un parcours de la structure à partir des états initiaux, en temps linéaire en sa taille, répond, et un parcours en largeur rend le plus court chemin fautif. Aucun cycle n'est à chercher, contrairement aux propriétés de vivacité.",
+  },
+  {
+    id: "ver36",
+    niveau: 4,
+    notions: ["mc-def", "contre-exemple", "limites"],
+    type: "vraifaux",
+    affirmation: "Un outil de vérification de modèles qui répond « fausse » exhibe en général une exécution du modèle qui viole la propriété.",
+    juste: true,
+    pourquoi: "C'est l'un des grands atouts de la méthode : un chemin fini pour une propriété de sûreté, un lasso pour une propriété de vivacité. On peut rejouer la trace pour comprendre et corriger la faute.",
+  },
+];
+
+brut.exercices = [...exercices].sort((a, b) => a.niveau - b.niveau).map((e) => ({ ...e, l: (e.type === "ctl" ? "ctl" : "ltl") as "ctl" | "ltl" }));
+
+export const verification: Chapitre = { ...brut, l: "ctl" };

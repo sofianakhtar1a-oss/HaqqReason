@@ -75,33 +75,33 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
 | A6 | Espace « Logique » branché partout (registre, accueil, accès, synchro, Premium, limites, créateur, plan du site) | 2 | 2 |
 | B1 | Clavier logique (doigt et clavier, raccourcis) | 2 | 2 |
 | B2 | Rendu coloré des formules, encadrés, pages de cours | 2 | 2 |
-| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 3,5 |
+| B3 | Composants interactifs (table de vérité, évaluateur, arbre, Kripke, preuve, arbre de réfutation, Venn, trace) | 4 | 4 |
 | B4 | Exercices : correction diagnostiquée, progression et points | 2 | 2 |
 | C1 | Logique propositionnelle classique | 9 | 9 |
 | C2 | Logique des prédicats (premier ordre, identité, fonctions) | 8 | 8 |
 | C3 | Métathéorie (systèmes de preuve, correction, complétude, compacité, décidabilité, Gödel, Löwenheim-Skolem) | 5 | 5 |
-| C4 | Syllogistique | 3 | 2,5 |
-| C5 | Logique arabe classique (manṭiq) | 2 | 1,5 |
+| C4 | Syllogistique | 3 | 3 |
+| C5 | Logique arabe classique (manṭiq) | 2 | 2 |
 | C6 | Second ordre et ordre supérieur | 3 | 3 |
-| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | 4 |
-| C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | 1,5 |
-| C9 | Logiques épistémique et doxastique | 3 | 1,5 |
-| C10 | Logique déontique | 2 | 1 |
-| C11 | Logique intuitionniste | 3 | 1,5 |
-| C12 | Logiques multivaluées (Łukasiewicz, Kleene, Bochvar, Gödel…) | 2 | |
-| C13 | Logique floue | 1,5 | |
-| C14 | Logiques paraconsistantes | 1,5 | |
-| C15 | Logiques de la pertinence | 1,5 | |
-| C16 | Logique libre | 1 | |
-| C17 | Logique dynamique | 1 | |
-| C18 | Logique conditionnelle | 1 | |
-| C19 | Méréologie formelle | 1 | |
-| C20 | Paradoxes et théories de la vérité | 1,5 | |
-| C21 | Logiques de description | 1 | |
-| C22 | Argumentation formelle | 1 | |
-| D1 | Tests automatisés (moteur et toutes les clés) | 3 | 2 |
-| D2 | Revue indépendante (sous-agent) et corrections | 3 | 2 |
-| D3 | Liste de couverture notion → exercices, sans trou | 2 | 1 |
+| C7 | Logiques modales aléthiques (K, T, B, S4, S5…) | 5 | 5 |
+| C8 | Logiques temporelles (Prior, LTL, CTL) | 3 | 3 |
+| C9 | Logiques épistémique et doxastique | 3 | 3 |
+| C10 | Logique déontique | 2 | 2 |
+| C11 | Logique intuitionniste | 3 | 3 |
+| C12 | Logiques multivaluées (Łukasiewicz, Kleene, Bochvar, Gödel…) | 2 | 2 |
+| C13 | Logique floue | 1,5 | 1,5 |
+| C14 | Logiques paraconsistantes | 1,5 | 1,5 |
+| C15 | Logiques de la pertinence | 1,5 | 1,5 |
+| C16 | Logique libre | 1 | 1 |
+| C17 | Logique dynamique | 1 | 1 |
+| C18 | Logique conditionnelle | 1 | 1 |
+| C19 | Méréologie formelle | 1 | 1 |
+| C20 | Paradoxes et théories de la vérité | 1,5 | 1,5 |
+| C21 | Logiques de description | 1 | 1 |
+| C22 | Argumentation formelle | 1 | 1 |
+| D1 | Tests automatisés (moteur et toutes les clés) | 3 | 3 |
+| D2 | Revue indépendante (sous-agent) et corrections | 3 | 3 |
+| D3 | Liste de couverture notion → exercices, sans trou | 2 | 2 |
 | D4 | Captures de chaque page (téléphone, grand écran, clair, sombre) et mise en ligne | 2 | 0,5 |
 
 ## Journal
@@ -157,3 +157,10 @@ dans `src/lib/logique-formelle/contenu/carte.ts`. 22 logiques en cinq familles :
   intuitionniste (6) ; relus : syllogistique, manṭiq, modale. En cours : relectures (temporelle, déontique,
   intuitionniste), rédaction de multivaluées, paraconsistantes, libre, argumentation, description, floue, pertinence,
   dynamique, conditionnelle, paradoxes, méréologie.
+- **12:56** — Toutes les logiques de la carte sont écrites (22 sur 22). Relus et contrôlés (clés écrites à la main
+  refaites une à une) : modale, syllogistique, épistémique, paraconsistantes ; relus : temporelle, déontique,
+  intuitionniste, manṭiq. Restent : le contrôle final des dix dernières logiques écrites et de quatre autres, puis la
+  mise en ligne logique par logique avec captures.
+- **13:22** — Les 22 logiques de la carte passent le vérificateur : 162 chapitres, 5848 exercices, 1904 notions, aucune
+  erreur, aucune notion sans au moins deux exercices. Contrôle final fait partout (clés écrites à la main refaites une à
+  une), dernières répétitions entre logiques voisines supprimées. Mise en ligne de tout ce qui restait.

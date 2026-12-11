@@ -1,0 +1,366 @@
+import type { Chapitre, Exercice } from "../types";
+
+type Niv = 1 | 2 | 3 | 4 | 5;
+type Cadre = { arguments: string[]; attaques: [string, string][] };
+type Sem = "complete" | "base" | "preferee" | "stable" | "semi-stable";
+const o = (t: string, pourquoi: string, juste = false) => (juste ? { t, pourquoi, juste: true } : { t, pourquoi });
+const qcm = (id: string, niveau: Niv, notions: string[], question: string, options: ReturnType<typeof o>[]): Exercice => ({ id, niveau, notions, type: "qcm", question, options });
+const vf = (id: string, niveau: Niv, notions: string[], affirmation: string, juste: boolean, pourquoi: string): Exercice => ({ id, niveau, notions, type: "vraifaux", affirmation, juste, pourquoi });
+const nb = (id: string, niveau: Niv, notions: string[], question: string, reponse: number, pourquoi: string): Exercice => ({ id, niveau, notions, type: "nombre", question, reponse, pourquoi });
+const cad = (args: string, att: string): Cadre => ({ arguments: args.split(""), attaques: att.split(" ").filter(Boolean).map((x) => [x[0], x[1]] as [string, string]) });
+const dg = (id: string, niveau: Niv, notions: string[], cadre: Cadre, semantique: Sem): Exercice => ({ id, niveau, notions, type: "dung", cadre, semantique });
+const ens = (id: string, niveau: Niv, notions: string[], cadre: Cadre, ensemble: string[]): Exercice => ({ id, niveau, notions, type: "ensemble", cadre, ensemble });
+const acc = (id: string, niveau: Niv, notions: string[], cadre: Cadre, argument: string, semantique: Sem, mode: "credule" | "sceptique"): Exercice => ({ id, niveau, notions, type: "acceptation", cadre, argument, semantique, mode });
+const eti = (id: string, niveau: Niv, notions: string[], cadre: Cadre, base = false): Exercice => ({ id, niveau, notions, type: "etiquetage", cadre, ...(base ? { semantique: "base" as const } : {}) });
+
+const chaine5 = cad("abcde", "ab bc cd de");
+const duo = cad("ab", "ab ba");
+const tri = cad("abc", "ab bc ca");
+const tri4 = cad("abcd", "ab bc ca");
+const auto = cad("ab", "aa ab");
+const flot = cad("abcd", "ab ba ac bc cd");
+const mix = cad("abcd", "ab ba bc cd dc");
+const pp = cad("abcd", "ab ac bb ca");
+const ideal = cad("abcd", "aa ab ba");
+const ex6 = cad("abcde", "ab ba bc cd de ec");
+
+export const extensions: Chapitre = {
+  id: "extensions",
+  titre: "Les extensions : complète, fondée, préférée, stable, semi-stable",
+  resume: "Les sémantiques de Dung et de Caminada : extension complète, fondée (plus petit point fixe), préférée, stable, semi-stable, idéale ; existence et unicité ; acceptation crédule et sceptique ; étiquetages in, out, undec ; complexité.",
+  notions: [
+    { id: "semantique", nom: "Sémantique d'extensions : l'idée" },
+    { id: "complete", nom: "Extension complète" },
+    { id: "fondee", nom: "Extension fondée (plus petit point fixe)" },
+    { id: "preferee", nom: "Extension préférée" },
+    { id: "stable", nom: "Extension stable" },
+    { id: "semi-stable", nom: "Extension semi-stable" },
+    { id: "ideale", nom: "Extension idéale et autres sémantiques" },
+    { id: "hierarchie", nom: "Liens entre les sémantiques" },
+    { id: "existence", nom: "Existence et unicité des extensions" },
+    { id: "acceptation", nom: "Acceptation crédule et sceptique" },
+    { id: "etiquetage", nom: "Étiquetages in, out, undec" },
+    { id: "complexite", nom: "Complexité du calcul" },
+  ],
+  sections: [
+    {
+      id: "idee",
+      titre: "Qu'est-ce qu'une sémantique ?",
+      blocs: [
+        {
+          b: "p",
+          t: "Le chapitre précédent a défini les ensembles admissibles. Mais il y en a souvent plusieurs, de tailles différentes, et le vide en est un. Une **sémantique d'extensions** est une manière de choisir, parmi les ensembles d'arguments, ceux qu'on tient pour **les positions raisonnables** du débat : ses **extensions**. Chaque sémantique répond à une attitude différente devant le désaccord.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Complète", t: "Se défendre, et prendre tout ce qu'on défend." },
+            { titre: "Fondée (grounded)", t: "La position la plus prudente : n'accepter que ce qui est inévitable. Une seule." },
+            { titre: "Préférée", t: "La position la plus audacieuse qu'on puisse défendre : admissible et maximale." },
+            { titre: "Stable", t: "Trancher complètement : tout argument est soit accepté, soit attaqué par la position." },
+            { titre: "Semi-stable", t: "Trancher autant que possible : couvrir (accepter ou attaquer) le plus d'arguments possible." },
+          ],
+        },
+      ],
+    },
+    {
+      id: "definitions",
+      titre: "Les cinq sémantiques de base",
+      blocs: [
+        {
+          b: "def",
+          titre: "extension complète",
+          t: "S est une **extension complète** si S est sans conflit et S = F(S) : il défend chacun de ses membres (admissible), **et** il contient tout ce qu'il défend. Dung (1995).",
+        },
+        {
+          b: "def",
+          titre: "extension fondée (de base, grounded)",
+          t: "L'**extension fondée** est le **plus petit** (pour l'inclusion) point fixe de F, c'est-à-dire la plus petite extension complète. On la calcule en partant de ∅ et en appliquant F jusqu'à stabilisation : ∅ ⊆ F(∅) ⊆ F(F(∅)) ⊆ … Pour un cadre fini, ce processus s'arrête en au plus autant d'étapes que d'arguments.",
+        },
+        {
+          b: "ex",
+          titre: "calculer l'extension fondée d'une chaîne de cinq arguments",
+          t: [
+            "Cadre a → b → c → d → e. F(∅) = {a} (le seul non attaqué). F({a}) = {a, c} (c est défendu : b est attaqué par a). F({a, c}) = {a, c, e}. F({a, c, e}) = {a, c, e} : point fixe.",
+            "L'extension fondée est {a, c, e} : on accepte a, on rejette b, on rétablit c, on rejette d, on rétablit e.",
+          ],
+        },
+        {
+          b: "dung",
+          cadre: chaine5,
+          semantiques: ["base", "complete"],
+          titre: "la chaîne de cinq arguments",
+          legende: "L'extension fondée se construit pas à pas. Ici elle est la seule extension, de toute sémantique.",
+        },
+        {
+          b: "def",
+          titre: "extension préférée",
+          t: "Une **extension préférée** est un ensemble admissible **maximal** pour l'inclusion : aucun ensemble admissible strictement plus grand ne le contient. Il y en a toujours au moins une (∅ est admissible, et tout admissible est contenu dans un maximal).",
+        },
+        {
+          b: "def",
+          titre: "extension stable",
+          t: "Une **extension stable** est un ensemble sans conflit qui **attaque tout argument qui n'en fait pas partie** : S ∪ S⁺ est l'ensemble de tous les arguments. Il n'y a pas d'argument indécis.",
+        },
+        {
+          b: "def",
+          titre: "extension semi-stable",
+          t: "Une **extension semi-stable** (Caminada, 2006 ; l'idée d'un ensemble maximal pour S ∪ S⁺ avait été explorée par Verheij, 1996) est un ensemble **admissible** S dont l'**étendue** S ∪ S⁺ (les arguments acceptés ou attaqués) est maximale pour l'inclusion parmi les ensembles admissibles. C'est une version affaiblie de la stabilité qui existe toujours.",
+        },
+        {
+          b: "dung",
+          cadre: flot,
+          titre: "des attaques mutuelles",
+          legende: "a et b se combattent et attaquent c, qui attaque d. L'extension fondée est vide : ni a, ni b n'est défendu contre l'autre. Mais d est accepté dans les deux extensions préférées {a, d} et {b, d}, car c est battu quoi qu'il arrive (voir plus bas l'argument flottant).",
+        },
+        {
+          b: "thm",
+          nom: "liens entre les sémantiques",
+          t: [
+            "Toute extension stable est semi-stable ; toute extension semi-stable est préférée ; toute extension préférée est complète ; toute extension complète est admissible.",
+            "L'extension fondée est contenue dans toute extension complète (elle est donc l'intersection de toutes les extensions complètes), et par suite dans toute extension préférée, semi-stable et stable.",
+            "S'il existe une extension stable, les extensions semi-stables sont exactement les stables.",
+          ],
+          preuve: "Soit S stable. Il est sans conflit et chaque argument b hors de S est attaqué par S ; donc tout attaquant de S est lui-même hors de S, donc attaqué par S : S défend chacun de ses membres, il est admissible (et complet, car un argument défendu par S ne peut être hors de S, sinon S l'attaquerait et ses attaquants seraient attaqués, ce qui contredit la défense). S est maximal : un admissible plus grand contiendrait un argument attaqué par S, donc ne serait pas sans conflit. Son étendue est l'ensemble de tous les arguments, maximale : S est semi-stable. Pour la dernière phrase : si une stable existe, l'étendue maximale est totale, et un admissible d'étendue totale est stable.",
+        },
+        {
+          b: "piege",
+          titre: "complète ne veut pas dire préférée",
+          t: "Dans l'attaque mutuelle a ↔ b, ∅ est une extension complète (ni a ni b n'est défendu par ∅), {a} et {b} le sont aussi, mais seuls {a} et {b} sont préférés. Et {a} est stable, mais l'extension fondée est ∅.",
+        },
+      ],
+    },
+    {
+      id: "existence",
+      titre: "Existence et unicité",
+      blocs: [
+        {
+          b: "p",
+          t: "Dans un cadre fini, seule l'extension stable peut **ne pas exister**. Les cartes ci-dessous résument ce qu'on peut attendre de chaque sémantique.",
+        },
+        {
+          b: "dung",
+          cadre: tri4,
+          titre: "un cycle impair : aucune extension stable",
+          legende: "Dans le cycle a → b → c → a, aucun sous-ensemble sans conflit n'attaque tout le reste : {a} laisse c de côté, par exemple. d, non attaqué, est dans toutes les extensions préférées, semi-stables, complètes et fondée ; il n'y a aucune extension stable.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Fondée", t: "Existe toujours ; unique." },
+            { titre: "Complète", t: "Existe toujours ; peut y en avoir plusieurs (a ↔ b : ∅, {a}, {b})." },
+            { titre: "Préférée", t: "Existe toujours ; plusieurs possibles." },
+            { titre: "Stable", t: "Peut ne pas exister (cycle impair, auto-attaque) ; plusieurs possibles." },
+            { titre: "Semi-stable", t: "Existe toujours en cadre fini ; coïncide avec les stables quand il y en a." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "cas où tout s'accorde",
+          t: [
+            "Si le cadre est **bien fondé** (aucune chaîne d'attaques infinie, en particulier tout cadre fini sans cycle), il a une unique extension complète : c'est l'extension fondée, qui est aussi préférée, semi-stable et stable.",
+            "Si un cadre fini n'a **aucun cycle d'attaque de longueur impaire** (l'auto-attaque est un cycle de longueur 1), il a au moins une extension stable, et ses extensions préférées sont exactement ses extensions stables.",
+          ],
+          preuve: "Le premier point se montre par récurrence sur le rang des arguments : les non attaqués sont dans toute extension complète, puis leurs cibles en sont exclues, puis les arguments dont tous les attaquants sont exclus y entrent, etc. ; tout argument est ainsi décidé, d'où une seule extension, stable. Le second point est un résultat de Dung (1995), admis ici.",
+        },
+        {
+          b: "ex",
+          titre: "fondée, préférée, semi-stable : deux exemples",
+          t: [
+            "Cadre a → a, a → b, b → a (et deux arguments libres c et d). L'extension fondée est {c, d} : b est attaqué par a, qui s'attaque lui-même, mais personne ne défend b. L'unique extension préférée est {b, c, d}, car b se défend contre a (b attaque a). La fondée est strictement plus petite : la prudence n'accepte pas b, l'audace l'accepte. L'extension idéale (voir plus bas) est ici {b, c, d}.",
+            "Cadre a → b, a → c, b → b, c → a (et d libre). Les extensions préférées sont {a, d} et {c, d} ; les semi-stables et les stables sont réduites à {a, d} : b n'est pas dans l'étendue de {c, d}, qui ne l'attaque pas, alors que {a, d} attaque b et c.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "extension idéale et autres sémantiques",
+          t: "L'**extension idéale** (Dung, Mancarella et Toni, 2007) est le plus grand ensemble admissible contenu dans l'intersection de toutes les extensions préférées : elle existe, elle est unique, elle contient l'extension fondée et elle est contenue dans toute extension préférée. On rencontre encore l'extension **naïve** (sans conflit maximale), la **sémantique CF2** (Baroni, Giacomin) qui traite mieux les cycles, et la sémantique **eager** (Caminada, 2007), plus audacieuse que l'idéale : le plus grand ensemble admissible contenu dans l'intersection des extensions semi-stables, ce qui donne fondée ⊆ idéale ⊆ eager.",
+        },
+      ],
+    },
+    {
+      id: "acceptation",
+      titre: "Accepter un argument",
+      blocs: [
+        {
+          b: "def",
+          titre: "acceptation crédule et sceptique",
+          t: [
+            "Pour une sémantique σ, un argument est **acceptable crédulement** (ou *crédule*) s'il appartient à **au moins une** extension, et **sceptiquement** s'il appartient à **toutes** les extensions.",
+            "Si σ n'a aucune extension (cas des stables), la condition « dans toutes » est vacuement vraie : par convention, tout argument est alors accepté sceptiquement, ce qui n'apprend rien. Pour la sémantique fondée, qui n'a qu'une extension, les deux notions coïncident.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le cadre flottant",
+          t: "Dans le cadre des attaques mutuelles vu plus haut (a ↔ b, a → c, b → c, c → d), en préférée : a, b et d sont acceptés crédulement ; seul d l'est sceptiquement. En fondée, rien n'est accepté : la prudence ne tranche pas entre a et b, et refuse donc aussi d. C'est un **argument flottant** : il est accepté dans chaque extension grâce à des défenseurs différents. Faut-il le conserver sceptiquement ? La sémantique préférée dit oui, la fondée non.",
+        },
+        {
+          b: "rem",
+          titre: "crédule ou sceptique ?",
+          t: "L'acceptation crédule est généreuse : on peut ainsi accepter à la fois a (dans une extension) et b (dans une autre), alors qu'ils s'attaquent. L'acceptation sceptique est prudente : on n'accepte que ce qui tient quelle que soit la position raisonnable. La crédulité sert à explorer, le scepticisme à décider. Le choix dépend de l'enjeu : en droit (relaxer en cas de doute), on voudra du scepticisme.",
+        },
+        {
+          b: "thm",
+          nom: "acceptation et inclusions",
+          t: [
+            "Un argument accepté sceptiquement en fondée l'est sceptiquement en préférée, et en semi-stable (l'inverse est faux : d dans le cadre flottant).",
+            "Un argument accepté crédulement en préférée l'est crédulement en admissible : il suffit qu'il appartienne à un ensemble admissible.",
+          ],
+          preuve: "La fondée est contenue dans toute extension complète, donc dans toute préférée. Pour le second point, une extension préférée est admissible ; réciproquement un admissible est contenu dans une préférée.",
+        },
+      ],
+    },
+    {
+      id: "etiquetages",
+      titre: "Les étiquetages de Caminada",
+      blocs: [
+        {
+          b: "def",
+          titre: "étiquetage",
+          t: "Un **étiquetage** (Jakobovits et Vermeir, 1999 ; Caminada, 2006) attribue à chaque argument l'une de trois étiquettes : **in** (accepté), **out** (rejeté) ou **undec** (indécis). Il est **complet** quand :",
+        },
+        {
+          b: "liste",
+          items: [
+            "un argument est **in** exactement quand tous ses attaquants sont **out** ;",
+            "un argument est **out** exactement quand l'un de ses attaquants est **in** ;",
+            "sinon, il est **undec** : aucun attaquant n'est in, mais certains ne sont pas out.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "extensions et étiquetages (Caminada 2006)",
+          t: [
+            "L'application qui associe à un étiquetage complet l'ensemble de ses arguments in est une bijection entre les étiquetages complets et les extensions complètes.",
+            "Fondée : l'étiquetage complet où in est minimal (et undec maximal). Préférée : in maximal. Stable : aucun undec. Semi-stable : undec minimal.",
+          ],
+          preuve: "Étant donnée une extension complète S, on met in sur S, out sur S⁺ et undec ailleurs. Réciproquement, les arguments in d'un étiquetage complet forment un ensemble sans conflit qui défend ses membres et contient ce qu'il défend. Pour deux étiquetages complets, in(L₁) ⊆ in(L₂) équivaut à out(L₁) ⊆ out(L₂) (car out est S⁺ et in se retrouve par la défense) : minimiser ou maximiser in revient donc à minimiser ou maximiser out, et undec évolue en sens inverse ; les caractérisations découlent alors de la bijection.",
+        },
+        {
+          b: "dung",
+          cadre: auto,
+          titre: "undec : l'argument qui s'attaque lui-même",
+          legende: "a s'attaque lui-même et attaque b. Dans l'unique étiquetage complet, a est undec : s'il était in, son attaquant, lui-même, serait in ; s'il était out, son attaquant devrait être in. b est aussi undec : son seul attaquant a n'est ni in ni out.",
+        },
+        {
+          b: "p",
+          t: "Pour calculer l'étiquetage fondé : on met in tout argument dont tous les attaquants sont out (au départ, ceux qui n'ont pas d'attaquant) ; on met out tout argument attaqué par un in ; on répète tant que quelque chose change ; ce qui reste est undec. Les étiquetages rendent aussi explicites les raisons du refus : une étiquette undec dit qu'on ne peut ni accepter ni rejeter, ce que la simple extension masquait.",
+        },
+      ],
+    },
+    {
+      id: "complexite",
+      titre: "Complexité du calcul",
+      blocs: [
+        {
+          b: "p",
+          t: "Les résultats suivants (Dimopoulos et Torres, 1996 ; Dunne et Bench-Capon, 2002 ; Dunne et Caminada, 2008) sont cités sans preuve pour un cadre fini donné explicitement.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Fondée", t: "Calculable en temps polynomial (point fixe en au plus autant d'itérations que d'arguments) ; l'acceptation sceptique en sémantique complète revient à appartenir à la fondée, donc elle est polynomiale aussi." },
+            { titre: "Admissible, complète, préférée : acceptation crédule", t: "NP-complet." },
+            { titre: "Préférée : acceptation sceptique", t: "Π₂ᴾ-complet, c'est-à-dire de la classe coNP avec un oracle NP." },
+            { titre: "Stable", t: "Décider l'existence d'une extension stable : NP-complet ; acceptation crédule : NP-complet ; acceptation sceptique : coNP-complet. Tester si un ensemble donné est stable : polynomial." },
+            { titre: "Semi-stable", t: "Acceptation crédule : Σ₂ᴾ-complet ; acceptation sceptique : Π₂ᴾ-complet." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Complète : sans conflit et S = F(S). Fondée : la plus petite complète (point fixe de F à partir de ∅), toujours unique.",
+            "Préférée : admissible maximale. Stable : sans conflit et attaque tout le reste. Semi-stable : admissible d'étendue maximale.",
+            "Stable ⊆ semi-stable ⊆ préférée ⊆ complète ; les stables peuvent manquer, les autres existent toujours.",
+            "Crédule : dans au moins une extension. Sceptique : dans toutes.",
+            "Étiquetage complet : in = tous les attaquants out ; out = un attaquant in ; sinon undec.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: ([
+    qcm("e1", 1, ["semantique"], "Qu'est-ce qu'une extension, dans une sémantique d'argumentation ?", [
+      o("Un ensemble d'arguments qu'on peut accepter ensemble, selon la sémantique.", "Chaque sémantique précise quels ensembles comptent.", true),
+      o("Un argument supplémentaire ajouté au cadre.", "Une extension ne modifie pas le cadre."),
+      o("Une attaque de plus.", "C'est un ensemble d'arguments, non une attaque."),
+    ]),
+    dg("e2", 1, ["fondee"], cad("abc", "ab bc"), "base"),
+    dg("e3", 1, ["preferee"], duo, "preferee"),
+    dg("e4", 1, ["stable"], duo, "stable"),
+    eti("e5", 1, ["etiquetage", "fondee"], cad("abc", "ab bc"), true),
+    vf("e6", 1, ["fondee", "existence"], "L'extension fondée existe toujours et est unique.", true, "C'est le plus petit point fixe de F, obtenu à partir de l'ensemble vide."),
+    acc("e7", 1, ["acceptation"], duo, "a", "preferee", "credule"),
+    dg("e8", 2, ["fondee"], chaine5, "base"),
+    dg("e9", 2, ["fondee"], flot, "base"),
+    dg("e10", 2, ["stable", "existence"], tri, "stable"),
+    dg("e11", 2, ["preferee"], flot, "preferee"),
+    dg("e12", 2, ["complete"], duo, "complete"),
+    acc("e13", 2, ["acceptation"], flot, "d", "preferee", "sceptique"),
+    acc("e14", 2, ["acceptation", "fondee"], flot, "d", "base", "credule"),
+    acc("e15", 2, ["acceptation"], duo, "a", "preferee", "sceptique"),
+    eti("e16", 2, ["etiquetage"], auto, true),
+    eti("e17", 2, ["etiquetage", "fondee"], tri4, true),
+    ens("e18", 2, ["complete", "preferee"], duo, []),
+    ens("e19", 2, ["complete"], mix, ["a"]),
+    qcm("e20", 2, ["existence", "stable"], "Pourquoi le cycle a → b → c → a n'a-t-il aucune extension stable ?", [
+      o("Aucun ensemble sans conflit n'attaque tous les autres arguments.", "{a} attaque b mais pas c ; la même chose vaut pour {b}, {c} ; deux arguments quelconques sont en conflit ou laissent un troisième.", true),
+      o("Parce que le cycle est de longueur 3.", "La longueur n'est en rien une explication ; il faut dire pourquoi aucun sans-conflit ne couvre tout."),
+      o("Parce que l'extension fondée est non vide.", "Elle est vide ici ; et cela n'empêcherait pas une stable."),
+    ]),
+    qcm("e21", 2, ["hierarchie"], "Quelle inclusion est correcte ?", [
+      o("Toute extension stable est préférée.", "Elle est admissible et maximale, comme on le montre par l'attaque de tout le reste.", true),
+      o("Toute extension préférée est stable.", "Faux : l'extension préférée {c, d} du cadre a → b, a → c, b → b, c → a n'est pas stable."),
+      o("Toute extension complète est préférée.", "Faux : ∅ est complète dans a ↔ b mais pas préférée."),
+    ]),
+    nb("e22", 2, ["fondee"], "Combien d'arguments compte l'extension fondée de la chaîne a → b → c → d → e ?", 3, "F(∅) = {a}, puis {a, c}, puis {a, c, e} : point fixe de trois arguments."),
+    vf("e45", 2, ["semantique"], "Deux sémantiques différentes peuvent donner des extensions différentes pour un même cadre.", true, "Dans a ↔ b, la fondée est vide alors que les préférées sont {a} et {b} : chaque sémantique traduit une attitude différente devant le désaccord."),
+    dg("e23", 3, ["semi-stable"], tri4, "semi-stable"),
+    dg("e24", 3, ["semi-stable", "stable"], pp, "semi-stable"),
+    dg("e25", 3, ["preferee"], pp, "preferee"),
+    dg("e26", 3, ["stable"], ex6, "stable"),
+    dg("e27", 3, ["fondee"], ideal, "base"),
+    dg("e28", 3, ["preferee", "ideale"], ideal, "preferee"),
+    { ...acc("e29", 3, ["acceptation", "stable"], tri4, "a", "stable", "sceptique"), explication: "Ce cadre n'a aucune extension stable : la condition « a appartient à toutes les extensions » est vacuement vraie, donc a est accepté sceptiquement en sémantique stable (convention du cours), alors qu'il n'est même pas accepté crédulement." } as Exercice,
+    acc("e30", 3, ["acceptation", "existence"], pp, "a", "preferee", "sceptique"),
+    acc("e31", 3, ["acceptation"], pp, "c", "preferee", "credule"),
+    eti("e32", 3, ["etiquetage", "complete"], flot),
+    ens("e33", 3, ["complete"], pp, ["a", "d"]),
+    ens("e34", 3, ["preferee", "stable"], pp, ["c", "d"]),
+    qcm("e35", 3, ["ideale", "hierarchie"], "Comment l'extension idéale se situe-t-elle ?", [
+      o("Entre la fondée et les préférées : elle contient la fondée et est contenue dans chaque préférée.", "C'est le plus grand admissible inclus dans l'intersection des préférées.", true),
+      o("Au-dessus de toutes les préférées.", "Elle est contenue dans chacune."),
+      o("Elle est toujours égale à la fondée.", "Dans a → a, a → b, b → a (avec c, d libres), la fondée est {c, d} mais l'idéale {b, c, d}."),
+    ]),
+    qcm("e36", 3, ["etiquetage"], "Dans un étiquetage complet, quand un argument est-il in ?", [
+      o("Quand tous ses attaquants sont out.", "C'est la première condition de Caminada.", true),
+      o("Quand aucun attaquant n'est in.", "Cela autorise aussi undec (un attaquant undec) ; il faut que tous soient out."),
+      o("Quand il a au moins un attaquant out.", "Un seul attaquant out ne suffit pas : les autres peuvent être in."),
+    ]),
+    vf("e37", 3, ["acceptation", "complete", "fondee"], "Un argument est accepté sceptiquement en sémantique complète exactement quand il appartient à l'extension fondée.", true, "L'extension fondée est la plus petite extension complète, donc l'intersection de toutes les extensions complètes : être dans toutes les complètes, c'est être dans la fondée."),
+    vf("e38", 3, ["existence", "semi-stable"], "En cadre fini, il existe toujours au moins une extension semi-stable.", true, "Il suffit de prendre un ensemble admissible dont l'étendue est maximale ; ∅ étant admissible, il en existe."),
+    vf("e39", 4, ["hierarchie", "stable"], "S'il existe au moins une extension stable, alors les extensions semi-stables sont exactement les extensions stables.", true, "L'étendue d'une stable est l'ensemble de tous les arguments : c'est le maximum possible, donc seules les stables atteignent ce maximum."),
+    vf("e40", 4, ["existence"], "Un cadre fini sans cycle d'attaque de longueur impaire a toujours au moins une extension stable.", true, "C'est un résultat de Dung (1995) pour les cadres finis sans cycle de longueur impaire."),
+    qcm("e41", 4, ["complexite"], "Quelle sémantique se calcule en temps polynomial ?", [
+      o("La sémantique fondée.", "Le point fixe de F se calcule par au plus autant d'itérations que d'arguments.", true),
+      o("La sémantique stable (existence).", "Décider l'existence d'une extension stable est NP-complet."),
+      o("La sémantique préférée (acceptation sceptique).", "Elle est Π₂ᴾ-complète."),
+    ]),
+    qcm("e42", 4, ["etiquetage", "fondee"], "Comment caractérise-t-on l'extension fondée avec les étiquetages ?", [
+      o("C'est l'étiquetage complet qui a le moins d'arguments in (et le plus d'undec).", "Il est minimal pour in ; il est unique.", true),
+      o("C'est l'étiquetage complet sans undec.", "Cela caractérise les extensions stables."),
+      o("C'est l'étiquetage complet qui a le plus d'arguments in.", "Cela caractérise les extensions préférées."),
+    ]),
+    qcm("e43", 5, ["acceptation", "fondee"], "Dans le cadre a ↔ b, a → c, b → c, c → d, d est accepté sceptiquement en préférée mais pas en fondée. Que montre cet exemple ?", [
+      o("Qu'un argument flottant est accepté dans chaque extension grâce à des défenseurs différents.", "c est battu soit par a, soit par b : d est défendu dans chaque cas, mais aucun défenseur n'est commun.", true),
+      o("Que la sémantique préférée est incohérente.", "Elle est correcte : elle admet simplement l'acceptation flottante."),
+      o("Que la fondée est trop généreuse.", "Au contraire : elle est la plus prudente."),
+    ]),
+    qcm("e44", 5, ["hierarchie", "complexite"], "Pourquoi tester qu'un ensemble donné est une extension stable est-il polynomial alors que décider qu'il en existe une est NP-complet ?", [
+      o("Vérifier qu'un ensemble est sans conflit et attaque tout le reste est un simple parcours ; en chercher un demande d'explorer des sous-ensembles.", "Vérifier est polynomial ; chercher demande d'explorer des sous-ensembles, et l'on ne sait pas faire mieux en général (sauf si P = NP).", true),
+      o("Parce que les stables sont toujours uniques.", "Il peut y en avoir plusieurs."),
+      o("Parce que l'extension fondée est polynomiale.", "Cela ne dit rien de la stabilité."),
+    ]),
+  ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
+};

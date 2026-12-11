@@ -1,0 +1,706 @@
+import type { Chapitre, ModeleSaisi } from "../types";
+
+/** Trois instants en ligne t1 < t2 < t3 (transitif), p vraie en t3, q en t2. */
+const ligne3: ModeleSaisi = {
+  mondes: ["t1", "t2", "t3"],
+  relations: { "": [["t1", "t2"], ["t1", "t3"], ["t2", "t3"]] },
+  valuation: { p: ["t3"], q: ["t2"] },
+};
+
+/** Deux instants t1 < t2 : p vraie en t2. Un temps où rien ne s'intercale (non dense). */
+const deux: ModeleSaisi = {
+  mondes: ["t1", "t2"],
+  relations: { "": [["t1", "t2"]] },
+  valuation: { p: ["t2"] },
+};
+
+/** Une bifurcation : x précède y et z, qui ne sont pas comparables. p vraie en y, q en z. */
+const fourche: ModeleSaisi = {
+  mondes: ["x", "y", "z"],
+  relations: { "": [["x", "y"], ["x", "z"]] },
+  valuation: { p: ["y"], q: ["z"] },
+};
+
+/** Une confluence : y et z précèdent tous deux w, qui se précède lui-même (le temps se rassemble, sans instant sans avenir). */
+const confluence: ModeleSaisi = {
+  mondes: ["x", "y", "z", "w"],
+  relations: { "": [["x", "y"], ["x", "z"], ["x", "w"], ["y", "w"], ["z", "w"], ["w", "w"]] },
+  valuation: { p: ["w"] },
+};
+
+/** Un seul instant qui se précède lui-même. */
+const boucle: ModeleSaisi = {
+  mondes: ["a"],
+  relations: { "": [["a", "a"]] },
+  valuation: { p: ["a"] },
+};
+
+/** Le cycle a → b → a sans boucle (deux instants, chacun précède l'autre, aucun ne se précède). */
+const cycle2: ModeleSaisi = {
+  mondes: ["a", "b"],
+  relations: { "": [["a", "b"], ["b", "a"]] },
+  valuation: { p: ["a"] },
+};
+
+/** Trois instants et une relation avec boucle sur le dernier : a < b < c, c < c, transitive. */
+const queueBoucle: ModeleSaisi = {
+  mondes: ["a", "b", "c"],
+  relations: { "": [["a", "b"], ["a", "c"], ["b", "c"], ["c", "c"]] },
+  valuation: { p: ["b"] },
+};
+
+/** Un entier et ses deux voisins : …, 1 < 2 < 3 (tronqué), p vraie en 1 et 3 : discrétion immédiate. */
+const discret: ModeleSaisi = {
+  mondes: ["1", "2", "3"],
+  relations: { "": [["1", "2"], ["1", "3"], ["2", "3"]] },
+  valuation: { p: ["1", "2"] },
+};
+
+export const cadres: Chapitre = {
+  id: "cadres",
+  titre: "Les propriétés du temps",
+  resume:
+    "Transitivité, sérialité, linéarité, densité, discrétion ; l'irréflexivité que la logique ne voit pas ; ℕ, ℤ, ℚ, ℝ ; correspondance, complétude de Kt4, des ordres linéaires, de ℚ et ℝ, et U et S (Burgess).",
+  notions: [
+    { id: "proprietes", nom: "Les propriétés d'un ordre du temps : transitif, irréflexif, linéaire, dense, discret, sans extrémité" },
+    { id: "nombres", nom: "Les modèles standard : ℕ, ℤ, ℚ, ℝ" },
+    { id: "correspondance", nom: "Correspondance entre axiomes temporels et propriétés des cadres" },
+    { id: "transitivite", nom: "Transitivité : G p → G G p" },
+    { id: "serialite", nom: "Temps sans fin et sans début : G p → F p, H p → P p" },
+    { id: "densite", nom: "Densité : F p → F F p" },
+    { id: "lineaire", nom: "Linéarité à droite et à gauche, ramification" },
+    { id: "confluence", nom: "Confluence : F G p → G F p" },
+    { id: "discretion", nom: "Discrétion : (p ∧ H p) → F H p" },
+    { id: "irreflexivite", nom: "L'irréflexivité n'est pas définissable ; la règle IRR de Gabbay" },
+    { id: "bonfonde", nom: "Bon ordre et axiome de Löb temporel" },
+    { id: "completude-kt4", nom: "Complétude de Kt4 et des logiques de Sahlqvist" },
+    { id: "completude-lin", nom: "Complétude des ordres linéaires, de ℚ et de ℝ" },
+    { id: "compacite", nom: "Non-compacité de ℕ : pas de complétude forte" },
+    { id: "us-burgess", nom: "Axiomatiser U et S : Burgess, Xu, Reynolds" },
+  ],
+  sections: [
+    {
+      id: "ordres",
+      titre: "Le vocabulaire des ordres du temps",
+      blocs: [
+        {
+          b: "p",
+          t: "Le chapitre « La logique des temps de Prior » a défini le système Kt, valide sur *tous* les cadres (T, <). Mais le temps réel a des propriétés : on ne revient pas dans le passé, deux événements sont comparables, etc. Chacune de ces propriétés est une condition sur la relation < ; chaque condition a une formule qui l'exprime, et chaque ensemble de formules ajoutées à Kt donne une logique plus riche. La méthode générale (la **correspondance**, entre un axiome et une propriété de cadre) est celle du chapitre « Axiomes et propriétés des cadres » de la logique modale, qu'on reprend avec les opérateurs de Prior.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Irréflexive", t: "Aucun instant n'est antérieur à lui-même : pas de t < t." },
+            { titre: "Transitive", t: "Si t < u et u < v, alors t < v. Le passé du passé est du passé." },
+            { titre: "Sans fin / sans début", t: "Tout instant a un instant postérieur (**sérialité à droite**) ; tout instant a un antérieur (**sérialité à gauche**)." },
+            { titre: "Linéaire", t: "Deux instants distincts sont toujours comparables. On distingue la linéarité **à droite** (le futur d'un instant n'a pas de fourche : deux futurs sont comparables) et **à gauche** (même chose pour le passé)." },
+            { titre: "Réflexive", t: "Tout instant se précède lui-même : des instants « épais », qui voient leur propre durée. $F$ et $P$ incluent alors le présent." },
+            { titre: "Dense", t: "Si t < u, il existe $v$ avec t < v < u (voir « Le temps en logique » pour l'intuition)." },
+            { titre: "Discret", t: "Tout instant qui a un postérieur en a un **immédiat** (rien entre eux), et symétriquement vers le passé." },
+            { titre: "Dirigé (confluent)", t: "Deux futurs d'un même instant ont un futur commun : les branches se rejoignent." },
+            { titre: "Bien fondé", t: "Il n'existe pas de suite infinie d'instants qui se précèdent en remontant dans le passé : ⋯ < t_3 < t_2 < t_1. ℕ l'est, ℤ ne l'est pas." },
+            { titre: "Complet (au sens de Dedekind)", t: "Tout ensemble d'instants non vide et majoré a une borne supérieure (voir « Le temps en logique »). Cette propriété n'est pas définissable par une formule de $F$ et de $P$." },
+          ],
+        },
+        {
+          b: "h",
+          t: "Les quatre ordres de référence",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "ℕ : 0, 1, 2, 3…", t: "Linéaire, discret, bien fondé. Il y a un premier instant, pas de dernier. C'est le temps d'un programme qui s'exécute pas à pas ; c'est celui de LTL." },
+            { titre: "ℤ : …, −1, 0, 1…", t: "Linéaire, discret, sans début ni fin, non bien fondé. Un temps sans origine, découpé en étapes." },
+            { titre: "ℚ : les rationnels", t: "Linéaire, dense, sans début ni fin, dénombrable, non complet. C'est le temps d'un modèle où tout peut se subdiviser, mais où une « limite » peut manquer." },
+            { titre: "ℝ : les réels", t: "Linéaire, dense, sans début ni fin, complet. C'est le temps du physicien, et le seul où une grandeur continue passe par toutes ses valeurs intermédiaires." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour ℕ, ℤ, ℚ et ℝ, on se demande quelle est la **logique** de l'ordre : l'ensemble des formules temporelles valides sur lui. C'est ce que ce chapitre établit, dans la mesure où les résultats sont sûrs, en commençant par les axiomes qui expriment chaque propriété. Les propriétés intuitives (dense, discret, continu, borné) ont été présentées dans « Le temps en logique » ; ce chapitre les écrit avec des quantificateurs et leur associe des axiomes.",
+        },
+      ],
+    },
+    {
+      id: "correspondance-temps",
+      titre: "Axiomes temporels et propriétés des cadres",
+      blocs: [
+        {
+          b: "p",
+          t: "Une formule **définit** une propriété d'ordre quand elle est valide sur un cadre si et seulement si le cadre a la propriété. Comme en logique modale, on trouve la propriété en prenant la **valuation minimale** : on rend vraie la variable exactement en l'instant où l'on en a besoin, et on regarde ce qu'exige la conclusion. Le temps a un trait de plus : chaque propriété s'exprime avec les opérateurs du futur, et aussi, symétriquement, avec ceux du passé. Les formules viennent par paires.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Transitivité", t: "$G p → G G p$, ou son duel $F F p → F p$. Son miroir $H p → H H p$ exprime la même propriété : la converse d'une relation transitive est transitive." },
+            { titre: "Réflexivité", t: "$G p → p$ : ce qui est vrai de tout l'avenir est vrai maintenant. Miroir : $H p → p$. Les instants sont alors « épais » : $F$ et $P$ incluent le présent, comme les modalités de Diodore." },
+            { titre: "Sans fin à droite", t: "$G p → F p$ : tout instant a un futur. Miroir (sans début) : $H p → P p$. On peut aussi écrire $F ⊤$ et $P ⊤$." },
+            { titre: "Densité", t: "$F p → F F p$. Miroir : $P p → P P p$." },
+            { titre: "Linéarité à droite", t: "$F p ∧ F q → F(p ∧ q) ∨ F(p ∧ F q) ∨ F(F p ∧ q)$. Miroir (à gauche) : $P p ∧ P q → P(p ∧ q) ∨ P(p ∧ P q) ∨ P(P p ∧ q)$." },
+            { titre: "Confluence (direction)", t: "$F G p → G F p$ : si un jour $p$ sera toujours vraie, alors à tout instant futur, $p$ reviendra. Miroir pour le passé : $P H p → H P p$." },
+            { titre: "Discrétion", t: "$(p ∧ H p) → F H p$ : tout instant a un successeur immédiat (et donc un futur : l'axiome impose aussi la sérialité à droite ; pour ne pas l'imposer, on écrit $F ⊤ ∧ p ∧ H p → F H p$). Miroir : $(p ∧ G p) → P G p$ : un prédécesseur immédiat." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Correspondance de la transitivité, de la sérialité, de la densité",
+          t: "Sur un cadre (T, <) : (a) $G p → G G p$ est valide si et seulement si < est transitive ; (b) $G p → F p$ est valide si et seulement si tout instant a un postérieur ; (c) $F p → F F p$ est valide si et seulement si, pour tous x < y, il existe $z$ avec x < z < y.",
+          preuve: [
+            "(a) Si < est transitive et que $G p$ est vraie en $x$, soit y > x et z > y ; alors z > x, donc $p$ est vraie en $z$ ; ainsi $G p$ est vraie en $y$, donc $G G p$ en $x$. Réciproquement, supposons x < y < z sans x < z. On prend V(p) = T privé de $z$. Alors $G p$ est vraie en $x$ si $z$ n'est pas un successeur de $x$, et $G G p$ est fausse en $x$ puisque $G p$ est fausse en $y$. La formule n'est pas valide sur ce cadre.",
+            "(b) Si tout instant a un postérieur $y$ et que $G p$ est vraie en $x$, $p$ est vraie en $y$, donc $F p$ l'est. Réciproquement, si $x$ n'a pas de postérieur, $G p$ est vraie par vacuité en $x$ et $F p$ y est fausse, quelle que soit la valuation.",
+            "(c) Si < est dense et que $F p$ est vraie en $x$ avec témoin $y$, on prend $z$ entre $x$ et $y$ : $F p$ est vraie en $z$, donc $F F p$ en $x$. Réciproquement, si x < y et rien ne s'intercale, on prend V(p) = {y} : $F p$ est vraie en $x$ et $F F p$ y est fausse, puisqu'elle demande un instant postérieur à un z > x dont $y$ serait postérieur.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: deux,
+          formules: ["F p", "F F p", "F p → F F p"],
+          titre: "Deux instants consécutifs : la densité échoue",
+          legende: "Aucun instant ne s'intercale entre t1 et t2. $F p$ est vraie en t1 (via t2) mais $F F p$ est fausse : il faudrait un $z$ entre t1 et t2 qui voie lui-même un $p$. L'axiome de densité n'est donc pas valide sur ce cadre.",
+        },
+        {
+          b: "thm",
+          nom: "Correspondance de la linéarité à droite et de la discrétion",
+          t: "(a) L'axiome de linéarité à droite est valide sur un cadre si et seulement si, pour tous x < y et x < z, on a y = z ou y < z ou z < y. (b) $(p ∧ H p) → F H p$ est valide sur un cadre si et seulement si tout instant $x$ a un postérieur $y$ tel que tout antérieur à $y$ soit égal à $x$ ou antérieur à $x$.",
+          preuve: [
+            "(a) Supposons la propriété et $F p ∧ F q$ vraie en $x$ : soit y > x avec $p$ et z > x avec $q$. Si y = z, $F(p ∧ q)$ est vraie en $x$. Si y < z, $F(p ∧ F q)$ est vraie (en $y$, $p$ et $F q$ via $z$). Si z < y, $F(F p ∧ q)$ l'est. Réciproquement, si y ≠ z sont incomparables, V(p) = {y} et V(q) = {z} rendent $F p ∧ F q$ vraie en $x$ et les trois disjoints faux.",
+            "(b) Avec la valuation minimale V(p) = {x} ∪ {w : w < x}, la formule $p ∧ H p$ est vraie en $x$. Si l'axiome est valide, $F H p$ y est vraie : il y a un y > x où $H p$ est vraie, soit un $y$ dont tous les antérieurs sont $x$ ou antérieurs à $x$. Réciproquement, un tel $y$ rend $F H p$ vraie dès que $p ∧ H p$ l'est en $x$.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: fourche,
+          formules: ["F p ∧ F q", "F(p ∧ q)", "F(p ∧ F q)", "F(F p ∧ q)"],
+          titre: "Une fourche : la linéarité à droite échoue",
+          legende: "L'instant x a deux futurs incomparables, y (où $p$) et z (où $q$). $F p ∧ F q$ est vraie en x, mais les trois façons de les ordonner sont fausses : y et z ne sont pas simultanés, et aucun ne précède l'autre. C'est la signature d'un temps ramifié vers l'avenir.",
+        },
+        {
+          b: "rem",
+          t: "Les axiomes de linéarité n'imposent pas la comparabilité de *deux instants quelconques*, mais seulement de deux futurs (ou deux passés) d'un même instant : la réunion disjointe de deux lignes les valide. Cela suffit pour le raisonnement : la logique ne change pas, parce qu'une formule n'évalue jamais un instant que sur son propre passé et son propre futur (voir la notion de sous-cadre engendré dans « Axiomes et propriétés des cadres »). Pour un ordre vraiment linéaire, on cumule les deux axiomes de linéarité avec la transitivité.",
+        },
+        {
+          b: "kripke",
+          modele: confluence,
+          formules: ["F G p", "G F p", "F G p → G F p"],
+          titre: "Un temps qui se rassemble",
+          legende: "L'instant x a trois futurs, y, z et w ; y et z précèdent tous deux w, qui se précède lui-même : les branches se rejoignent. $p$ n'est vraie qu'en w. $F G p$ est vraie en x (en w, $G p$ est vraie) et $G F p$ aussi : l'axiome de confluence est vérifié. Sans la jonction, un même instant pourrait avoir un futur où $p$ dure à jamais, et un autre où $p$ n'arrive plus. Remarque : w doit avoir un avenir. Un w sans successeur rendrait $F p$ fausse en w et l'axiome faux ; la confluence au sens strict impose en effet que tout instant qui en suit un autre ait lui-même un futur.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Chaque propriété d'ordre a un axiome et son miroir pour le passé ; avec les axiomes d'interaction de Kt, les paires sont démontrables l'une de l'autre.",
+            "Transitif : $G p → G G p$. Sans fin : $G p → F p$. Dense : $F p → F F p$. Linéaire à droite : F p ∧ F q → …. Confluent : $F G p → G F p$. Discret : $(p ∧ H p) → F H p$.",
+            "La méthode : la valuation minimale rend la prémisse vraie là où il faut, et la conclusion dit ce qui manque.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "limites",
+      titre: "Ce que le langage ne voit pas",
+      blocs: [
+        {
+          b: "p",
+          t: "Toutes les propriétés ne sont pas définissables. Pour l'irréflexivité, la raison est la même qu'en logique modale (voir « Axiomes et propriétés des cadres ») : un morphisme borné entre cadres préserve la validité des formules, et le cadre à deux instants a et b, avec a < b et b < a, irréflexif, a pour image le cadre à un instant qui se précède lui-même. En logique temporelle, le morphisme doit respecter la relation et sa converse, ce qui est le cas ici : le cycle est symétrique.",
+        },
+        {
+          b: "thm",
+          nom: "L'irréflexivité n'est pas définissable",
+          t: "Aucune formule de la logique de Prior n'est valide sur exactement les cadres irréflexifs.",
+          preuve: "Le cadre $C$ à deux instants $a, b$ avec a < b et b < a est irréflexif ; l'application qui envoie $a$ et $b$ sur l'unique instant du cadre à un seul instant qui se précède lui-même est un morphisme borné pour < et pour sa converse, et il est surjectif. Une formule valide sur $C$ est donc valide sur le cadre bouclé, qui n'est pas irréflexif. Aucune formule ne peut donc être valide sur tous les cadres irréflexifs et seulement eux.",
+        },
+        {
+          b: "p",
+          t: "Pour combler ce manque, **Gabbay** (1981) a ajouté une *règle*, non un axiome : si $⊢ (p ∧ H ¬p) → φ$, où $p$ n'apparaît pas dans $φ$, alors $⊢ φ$. C'est la **règle d'irréflexivité** (IRR). L'idée : $p ∧ H ¬p$ est satisfaisable en un instant d'un cadre irréflexif (on rend $p$ vraie en lui seulement : $p$ y est vraie et n'est vraie dans aucun instant antérieur, pas même lui-même). Si $φ$ découle de cela, $φ$ est valide sur les cadres irréflexifs. Le bouclé ne vérifie pas $p ∧ H ¬p$, car il est son propre antérieur : la règle exclut donc ce cadre. Kt4 avec IRR est complet pour les ordres partiels stricts.",
+        },
+        {
+          b: "h",
+          t: "ℚ et ℝ ont la même logique de Prior",
+        },
+        {
+          b: "p",
+          t: "Dans le langage de $F$ et $P$, aucune formule ne sépare ℚ de ℝ : la complétude de Dedekind n'est pas définissable, et les deux ordres ont exactement les mêmes formules valides. Ce n'est plus vrai avec $U$ et $S$, qui voient la complétude : voir plus bas « Axiomatiser U et S ».",
+        },
+        {
+          b: "h",
+          t: "Le bon ordre et l'axiome de Löb",
+        },
+        {
+          b: "p",
+          t: "L'axiome de Löb de la logique de la prouvabilité (voir « La logique de la prouvabilité ») a une version temporelle, qui dit qu'il n'y a pas de chaîne infinie.",
+        },
+        {
+          b: "thm",
+          nom: "Löb temporel et bon ordre",
+          t: "La formule $H(H p → p) → H p$ est valide sur un cadre si et seulement si < est transitive et ne comporte aucune suite infinie descendante ⋯ < x_3 < x_2 < x_1. La formule $G(G p → p) → G p$ l'est si et seulement si < est transitive et ne comporte aucune suite infinie ascendante.",
+          preuve: "C'est la correspondance de l'axiome de Löb de GL en logique modale, appliquée à la relation < lue à l'envers pour $H$ : le futur (resp. le passé) joue le rôle de l'accessibilité. Dans ℕ, la suite 0 < 1 < 2 < ⋯ est infinie ascendante, donc $G(G p → p) → G p$ n'est pas valide ; il n'y a pas de suite infinie descendante, donc $H(H p → p) → H p$ l'est.",
+        },
+        {
+          b: "rem",
+          t: "L'axiome de Löb n'est pas canonique, et la propriété qu'il exprime (l'absence de chaîne infinie) n'est pas du premier ordre : c'est une propriété du second ordre. C'est un exemple de formule temporelle qui sépare ℕ de ℤ : la formule $H(H p → p) → H p$ est valide sur ℕ et non sur ℤ.",
+        },
+        {
+          b: "thm",
+          nom: "Non-compacité de ℕ",
+          t: "Il n'existe aucune axiomatisation finitaire de la conséquence $Γ ⊨ φ$ sur ℕ : l'ensemble de formules Γ = {P^n ⊤ : n ≥ 1} est finiment satisfaisable sur ℕ, mais non satisfaisable.",
+          preuve: "P^n ⊤ est vraie en $x$ si et seulement si x ≥ n dans ℕ (il faut $n$ prédécesseurs successifs). Toute partie finie de Γ est satisfaite en un entier assez grand, mais aucun entier ne satisfait toutes les formules de Γ. La conséquence sur ℕ n'est donc pas compacte, alors qu'une relation de déduction s'appuie toujours sur un nombre fini de prémisses. On ne peut donc pas avoir de système de preuve **fortement complet** pour ℕ, c'est-à-dire tel que $Γ ⊨ φ$ implique $Γ ⊢ φ$.",
+        },
+      ],
+    },
+    {
+      id: "completude-section",
+      titre: "Complétude des principales logiques",
+      blocs: [
+        {
+          b: "p",
+          t: "On a maintenant les ingrédients pour les résultats de complétude. Le point de départ est que *tous les axiomes de la section précédente, sauf Löb, sont de la forme de Sahlqvist* : la valuation minimale suffit à trouver leur condition, et ils sont **canoniques**. Le modèle canonique d'un système qui les contient a donc un cadre qui satisfait la condition correspondante (voir « Correction, complétude, décidabilité » de la logique modale pour le théorème de Sahlqvist).",
+        },
+        {
+          b: "thm",
+          nom: "Complétude de Kt4 et de ses extensions de Sahlqvist",
+          t: "Soit Kt4 le système Kt plus $G p → G G p$. Il est correct et fortement complet par rapport à la classe des cadres transitifs. Plus généralement, si on ajoute à Kt un ensemble d'axiomes de Sahlqvist, le système obtenu est fortement complet pour la classe des cadres définis par les conditions correspondantes.",
+          preuve: "Le modèle canonique de Kt4 est celui de Kt (voir « La logique des temps de Prior »), dont la relation R_G est transitive : si R_G(Γ, Δ) et R_G(Δ, Θ) et $G φ ∈ Γ$, alors $G G φ ∈ Γ$ (par l'axiome), donc $G φ ∈ Δ$ et $φ ∈ Θ$ ; d'où R_G(Γ, Θ). La preuve de la transitivité est celle de la correspondance. La complétude suit du lemme de vérité.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Kt", t: "Tous les cadres. Complet, décidable, PSPACE-complet." },
+            { titre: "Kt4", t: "Cadres transitifs. Complet (Sahlqvist). Kt4 avec IRR est complet pour les ordres partiels stricts (Gabbay)." },
+            { titre: "Kt4 + linéarité à gauche seulement", t: "Les **temps ramifiés vers l'avenir** (arbres) : le passé de chaque instant est une ligne, l'avenir se divise. La linéarité à gauche (avec Kt4) les définit, et la logique est complète pour les cadres transitifs dont le passé de chaque instant est linéaire, dont les arbres sont les cas typiques." },
+            { titre: "Kt4 + linéarité à droite + à gauche", t: "Ordres **linéaires** : la logique de tous les ordres totaux stricts. La preuve construit un modèle canonique engendré par un point, transitif et connexe, dont les « grappes » d'instants indiscernables sont dépliées en chaînes (méthode du *bulldozing* de Segerberg)." },
+            { titre: "… + sans fin à droite et à gauche", t: "Ordres linéaires sans extrémités, comme ℤ, ℚ, ℝ." },
+            { titre: "… + densité", t: "Ordres linéaires denses sans extrémités : c'est la logique de ℚ, et aussi celle de ℝ (Bull 1968, Burgess 1984)." },
+            { titre: "… + discrétion à droite et à gauche", t: "Ordres linéaires discrets sans extrémités. Pour ℕ et ℤ eux-mêmes, il faut davantage que la discrétion : voir juste après." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour ℕ et ℤ, des axiomatisations faiblement complètes existent : elles sont dues à Segerberg (« Modal logics with linear alternative relations », *Theoria*, 1970) et exposées par Burgess (« Basic tense logic », dans le *Handbook of Philosophical Logic*, vol. II, 1984). Ce cours **ne les donne volontairement pas** : leurs axiomes (de type Dummett, et un axiome de Löb pour ℕ) sont délicats, la preuve de complétude passe par des méthodes fines (filtrations, modèles finis), et en recopier une version approximative serait pire que de renvoyer au texte de référence. Ce qu'on peut établir ici, c'est qu'elles ne peuvent être que faiblement complètes : on y démontre toute formule valide, mais la non-compacité de ℕ interdit la complétude forte.",
+        },
+        {
+          b: "h",
+          t: "Axiomatiser U et S",
+        },
+        {
+          b: "p",
+          t: "Avec les connecteurs de Kamp, la situation change : on dispose d'un langage assez riche pour exprimer, pour la première fois, la complétude de Dedekind. Burgess (1982) donne des axiomatisations de la logique de $U$ et $S$ sur des classes d'ordres linéaires. Celle de ℝ, qui demande un axiome de continuité, est due à Xu (1988), puis à Reynolds (1992), qui l'obtient sans la règle IRR. Les axiomes sont plus nombreux et plus délicats que ceux de Kt, parce que $U$ et $S$ sont binaires et que leurs lois mélangent passé et futur. Dans ce langage, ℚ et ℝ ne partagent plus la même logique.",
+        },
+        {
+          b: "rem",
+          t: "Ces logiques sont **décidables**. Pour ℕ, la décidabilité de la logique de $U$ et $S$ vient de celle de la théorie monadique du second ordre de ℕ (Büchi, 1962) ; pour ℚ, de celle de la théorie monadique de ℚ (Rabin, 1969) ; pour ℝ, la logique avec $U$ et $S$ est décidable (Burgess et Gurevich, 1985), alors que la théorie monadique complète de ℝ ne l'est pas. La complexité est élevée : la LTL sur ℕ est PSPACE-complète (voir « LTL : le temps linéaire »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Kt4 est complet pour les ordres transitifs ; avec les deux linéarités, pour les ordres linéaires ; avec la densité et l'absence d'extrémités, pour ℚ et ℝ.",
+            "L'irréflexivité n'est pas définissable ; on l'obtient avec la règle IRR de Gabbay.",
+            "Löb sépare ℕ de ℤ ; la complétude de Dedekind sépare ℝ de ℚ, mais seulement avec $U$ et $S$.",
+            "ℕ n'est pas compact : aucune axiomatisation ne le rend fortement complet.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    {
+      id: "c1",
+      niveau: 1,
+      notions: ["proprietes"],
+      type: "qcm",
+      question: "Que veut dire « le temps est dense » ?",
+      options: [
+        { t: "Entre deux instants quelconques, il y en a un troisième.", juste: true, pourquoi: "C'est la définition : aucun instant n'a de successeur immédiat." },
+        { t: "Tout instant a un successeur immédiat.", pourquoi: "C'est la discrétion." },
+        { t: "Deux instants distincts sont toujours comparables.", pourquoi: "C'est la linéarité." },
+        { t: "Il n'y a ni premier ni dernier instant.", pourquoi: "C'est l'absence d'extrémités, indépendante de la densité." },
+      ],
+    },
+    {
+      id: "c2",
+      niveau: 1,
+      notions: ["nombres"],
+      type: "qcm",
+      question: "Lequel de ces ordres est discret et possède un premier instant ?",
+      options: [
+        { t: "ℕ", juste: true, pourquoi: "0 est le premier entier, et chaque entier a un successeur immédiat." },
+        { t: "ℤ", pourquoi: "ℤ est discret, mais n'a pas de premier élément." },
+        { t: "ℚ", pourquoi: "ℚ est dense, sans premier élément." },
+        { t: "ℝ", pourquoi: "ℝ est dense, sans premier élément." },
+      ],
+    },
+    {
+      id: "c3",
+      niveau: 1,
+      notions: ["transitivite", "correspondance"],
+      type: "vraifaux",
+      affirmation: "La formule $G p → G G p$ est valide sur un cadre si et seulement si la relation est transitive.",
+      juste: true,
+      pourquoi: "C'est la correspondance de l'axiome 4 : si x < y < z sans x < z, la valuation « $p$ vraie partout sauf en $z$ » rend $G p$ vraie en $x$ et $G G p$ fausse.",
+    },
+    {
+      id: "c4",
+      niveau: 1,
+      notions: ["serialite"],
+      type: "qcm",
+      question: "Quelle propriété du temps exprime $G p → F p$ ?",
+      options: [
+        { t: "Tout instant a un instant postérieur : pas de fin.", juste: true, pourquoi: "Au dernier instant, $G p$ est vraie par vacuité et $F p$ fausse. L'axiome exclut ce cas." },
+        { t: "Tout instant a un instant antérieur.", pourquoi: "C'est l'axiome miroir $H p → P p$." },
+        { t: "Le temps est dense.", pourquoi: "C'est $F p → F F p$." },
+        { t: "Le temps est transitif.", pourquoi: "C'est $G p → G G p$." },
+      ],
+    },
+    {
+      id: "c5",
+      niveau: 1,
+      notions: ["proprietes", "transitivite"],
+      type: "cadre",
+      modele: ligne3,
+      proprietes: ["reflexif", "seriel", "transitif", "dense", "symetrique"],
+      consigne: "Trois instants en ligne : t1 < t2 < t3 (relation transitive). Coche les propriétés de la relation.",
+    },
+    {
+      id: "c6",
+      niveau: 1,
+      notions: ["densite", "proprietes"],
+      type: "cadre",
+      modele: deux,
+      proprietes: ["reflexif", "seriel", "transitif", "dense", "convergent"],
+      consigne: "Deux instants t1 < t2. Coche les propriétés de la relation.",
+    },
+    {
+      id: "c7",
+      niveau: 2,
+      notions: ["densite", "correspondance"],
+      type: "valide-modal",
+      formule: "F p → F F p",
+      systeme: "Kt4",
+      consigne: "La formule de densité $F p → F F p$ est-elle valide dans Kt4 (cadres transitifs) ? Sinon, construis un contre-modèle : un cadre transitif où elle échoue.",
+    },
+    {
+      id: "c8",
+      niveau: 2,
+      notions: ["serialite", "correspondance"],
+      type: "valide-modal",
+      formule: "G p → F p",
+      systeme: "Kt4",
+      consigne: "La transitivité suffit-elle à rendre valide $G p → F p$ ? Dis si la formule est valide dans Kt4 ; sinon, construis un contre-modèle (un cadre transitif).",
+    },
+    {
+      id: "c9",
+      niveau: 2,
+      notions: ["serialite", "correspondance"],
+      type: "vraifaux",
+      affirmation: "Sur un cadre où tout instant a un postérieur, $G p → F p$ est vraie sous toute valuation.",
+      juste: true,
+      pourquoi: "Si $G p$ est vraie en $x$ et que $x$ a un postérieur $y$, alors $p$ est vraie en $y$, donc $F p$ est vraie en $x$. C'est le sens facile de la correspondance.",
+    },
+    {
+      id: "c10",
+      niveau: 2,
+      notions: ["lineaire", "correspondance"],
+      type: "mondes",
+      modele: fourche,
+      formule: "F p ∧ F q",
+      consigne: "Dans la fourche x → y, x → z, avec $p$ en y et $q$ en z : en quels instants $F p ∧ F q$ est-elle vraie ?",
+    },
+    {
+      id: "c11",
+      niveau: 2,
+      notions: ["lineaire"],
+      type: "monde",
+      modele: fourche,
+      formule: "F(p ∧ q) ∨ F(p ∧ F q) ∨ F(F p ∧ q)",
+      monde: "x",
+      consigne: "Dans la fourche, l'axiome de linéarité à droite est-il vérifié en x ? (la conclusion est-elle vraie en x, la prémisse l'étant ?)",
+    },
+    {
+      id: "c12",
+      niveau: 2,
+      notions: ["proprietes", "lineaire"],
+      type: "qcm",
+      question: "Qu'est-ce qu'un temps ramifié vers l'avenir ?",
+      options: [
+        { t: "Un temps dont le passé de chaque instant est linéaire et dont l'avenir peut se diviser.", juste: true, pourquoi: "C'est un arbre : la linéarité à gauche est valide, la linéarité à droite non." },
+        { t: "Un temps où deux passés différents peuvent mener à un même présent.", pourquoi: "C'est un temps ramifié vers le passé (la linéarité à droite est valide, pas celle de gauche)." },
+        { t: "Un temps où tout instant précède tous les autres.", pourquoi: "C'est un temps circulaire." },
+        { t: "Un temps dont les instants ne sont pas comparables.", pourquoi: "C'est le cas extrême, sans structure : une antichaîne." },
+      ],
+    },
+    {
+      id: "c13",
+      niveau: 2,
+      notions: ["confluence", "correspondance"],
+      type: "cadre",
+      modele: confluence,
+      proprietes: ["reflexif", "seriel", "transitif", "dense", "convergent"],
+      consigne: "Les instants x, y, z, w, où y et z précèdent tous deux w, qui se précède lui-même. Coche les propriétés de la relation.",
+    },
+    {
+      id: "c14",
+      niveau: 2,
+      notions: ["irreflexivite", "proprietes"],
+      type: "vraifaux",
+      affirmation: "Il existe une formule temporelle valide sur exactement les cadres irréflexifs.",
+      juste: false,
+      pourquoi: "Un morphisme borné envoie le cycle à deux instants (a < b et b < a, irréflexif) sur l'instant unique qui se précède lui-même. Toute formule valide sur le cycle est donc valide sur le cadre bouclé : elle ne peut définir l'irréflexivité.",
+    },
+    {
+      id: "c34",
+      niveau: 2,
+      notions: ["nombres", "densite"],
+      type: "cadre",
+      modele: boucle,
+      proprietes: ["reflexif", "seriel", "transitif", "dense", "symetrique", "convergent"],
+      consigne: "Un seul instant qui se précède lui-même. Coche toutes les propriétés de la relation.",
+    },
+    {
+      id: "c37",
+      niveau: 2,
+      notions: ["correspondance", "proprietes"],
+      type: "qcm",
+      question: "Quelle formule est valide sur un cadre si et seulement si ses instants se précèdent eux-mêmes ?",
+      options: [
+        { t: "$G p → p$", juste: true, pourquoi: "Si x ne se précède pas lui-même, la valuation où $p$ est vraie partout sauf en x rend $G p$ vraie en x (car x n'est pas son propre successeur) et $p$ fausse ; réciproquement, si x se voit, $G p$ donne $p$ en x." },
+        { t: "$G p → G G p$", pourquoi: "C'est la transitivité." },
+        { t: "$G p → F p$", pourquoi: "C'est l'existence d'un futur." },
+        { t: "$p → G P p$", pourquoi: "Elle est valide sur tout cadre : c'est un axiome de Kt." },
+      ],
+    },
+    {
+      id: "c15",
+      niveau: 3,
+      notions: ["irreflexivite"],
+      type: "qcm",
+      question: "Que dit la règle IRR de Gabbay ?",
+      options: [
+        { t: "Si $⊢ (p ∧ H ¬p) → φ$, où $p$ n'apparaît pas dans $φ$, alors $⊢ φ$.", juste: true, pourquoi: "$p ∧ H ¬p$ ne peut pas être vraie en un instant qui se précède lui-même ; la règle exclut ces cadres et force l'irréflexivité." },
+        { t: "Si $⊢ φ$, alors $⊢ G φ$.", pourquoi: "C'est la règle de nécessitation, valide dans Kt." },
+        { t: "Si $⊢ φ → ψ$ et $⊢ φ$, alors $⊢ ψ$.", pourquoi: "C'est le modus ponens." },
+        { t: "Si $⊢ φ$, alors $⊢ p → φ$.", pourquoi: "Ce n'est pas une règle de Kt." },
+      ],
+    },
+    {
+      id: "c16",
+      niveau: 3,
+      notions: ["densite", "discretion"],
+      type: "qcm",
+      question: "Dans quel modèle l'axiome de densité $F p → F F p$ est-il vrai dans tous les instants et sous toute valuation ?",
+      options: [
+        { t: "Un cadre où tout x < y a un $z$ avec x < z < y, comme ℚ.", juste: true, pourquoi: "C'est la condition de la correspondance de la densité." },
+        { t: "Les entiers ℕ.", pourquoi: "Dans ℕ, 3 < 4 sans rien entre : $p$ vraie en 4 seulement réfute l'axiome en 3." },
+        { t: "Un cadre fini en ligne d'au moins deux instants.", pourquoi: "Deux instants consécutifs réfutent la densité." },
+        { t: "Aucun cadre.", pourquoi: "Les cadres denses existent : ℚ et ℝ." },
+      ],
+    },
+    {
+      id: "c17",
+      niveau: 3,
+      notions: ["discretion", "correspondance"],
+      type: "mondes",
+      modele: discret,
+      formule: "p ∧ H p",
+      consigne: "Dans les instants 1 < 2 < 3 avec $p$ vraie en 1 et 2 : en quels instants $p ∧ H p$ est-elle vraie ? C'est la prémisse de l'axiome de discrétion.",
+    },
+    {
+      id: "c18",
+      niveau: 3,
+      notions: ["bonfonde", "nombres"],
+      type: "qcm",
+      question: "Quelle formule est valide sur ℕ mais non sur ℤ ?",
+      options: [
+        { t: "$H(H p → p) → H p$", juste: true, pourquoi: "ℕ est bien fondé : aucune suite infinie descendante. Dans ℤ, la suite 0 > −1 > −2 > ⋯ réfute la formule." },
+        { t: "$G p → F p$", pourquoi: "Les deux ordres sont sans fin à droite : valide sur les deux." },
+        { t: "$F p → F F p$", pourquoi: "Aucun des deux n'est dense : non valide sur les deux." },
+        { t: "$G p → G G p$", pourquoi: "Les deux sont transitifs : valide sur les deux." },
+      ],
+    },
+    {
+      id: "c19",
+      niveau: 3,
+      notions: ["bonfonde"],
+      type: "vraifaux",
+      affirmation: "La formule $G(G p → p) → G p$ est valide sur ℕ.",
+      juste: false,
+      pourquoi: "Dans ℕ il y a une suite infinie ascendante 0 < 1 < 2 < ⋯. On prend V(p) = ∅ : $G p$ est fausse partout, donc $G p → p$ est vraie partout (fausse prémisse), donc $G(G p → p)$ est vraie en 0, alors que $G p$ est fausse.",
+    },
+    {
+      id: "c20",
+      niveau: 3,
+      notions: ["completude-kt4", "transitivite"],
+      type: "qcm",
+      question: "Pourquoi Kt4 est-il complet pour les cadres transitifs ?",
+      options: [
+        { t: "Parce que l'axiome $G p → G G p$ est de la forme de Sahlqvist : il est canonique, et le modèle canonique est donc transitif.", juste: true, pourquoi: "La transitivité de la relation canonique se vérifie directement à partir de l'axiome 4." },
+        { t: "Parce que tous les cadres sont transitifs.", pourquoi: "Faux : Kt n'impose rien, et il existe des cadres non transitifs." },
+        { t: "Parce que Kt4 est fini.", pourquoi: "Il n'a pas à l'être ; le modèle canonique est infini." },
+        { t: "Parce que Kt4 contient l'axiome de Löb.", pourquoi: "Kt4 ne contient pas Löb, qui n'est d'ailleurs pas canonique." },
+      ],
+    },
+    {
+      id: "c21",
+      niveau: 3,
+      notions: ["completude-lin", "nombres"],
+      type: "qcm",
+      question: "Dans le langage de $F$, $P$, $G$, $H$, que peut-on dire de ℚ et de ℝ ?",
+      options: [
+        { t: "Ils ont exactement les mêmes formules valides.", juste: true, pourquoi: "La complétude de Dedekind n'est pas définissable avec $F$ et $P$ : la logique de ℚ est celle de ℝ, celle de tous les ordres linéaires denses sans extrémités." },
+        { t: "Une formule valide sur ℝ ne l'est pas sur ℚ.", pourquoi: "Les deux logiques coïncident." },
+        { t: "ℚ est discret et ℝ est dense.", pourquoi: "Les deux sont denses." },
+        { t: "ℝ a une formule qui exprime la complétude.", pourquoi: "Pas dans ce langage ; avec $U$ et $S$, oui." },
+      ],
+    },
+    {
+      id: "c33",
+      niveau: 3,
+      notions: ["proprietes", "densite"],
+      type: "cadre",
+      modele: queueBoucle,
+      proprietes: ["reflexif", "seriel", "transitif", "dense"],
+      consigne: "Trois instants a < b < c et c se précède lui-même. La relation est transitive. Coche les propriétés qu'elle a. Attention : la densité demande, pour tous x < y, un instant strictement entre eux ; un instant qui se précède lui-même peut servir d'intermédiaire.",
+    },
+    {
+      id: "c35",
+      niveau: 3,
+      notions: ["completude-lin", "compacite"],
+      type: "vraifaux",
+      affirmation: "La logique de Prior (F, P) de ℚ est décidable.",
+      juste: true,
+      pourquoi: "ℚ est un ordre dénombrable, dont la théorie monadique du second ordre est décidable (Rabin, 1969) ; la logique de Prior de ℚ, qui s'y traduit, l'est donc aussi.",
+    },
+    {
+      id: "c38",
+      niveau: 3,
+      notions: ["lineaire", "completude-kt4"],
+      type: "qcm",
+      question: "Quelle logique obtient-on en ajoutant à Kt4 la seule linéarité à gauche ?",
+      options: [
+        { t: "La logique des temps ramifiés vers l'avenir : le passé de chaque instant est une ligne, l'avenir peut se diviser.", juste: true, pourquoi: "C'est le sens de la linéarité à gauche : deux passés d'un même instant sont comparables." },
+        { t: "La logique des ordres linéaires.", pourquoi: "Il faudrait aussi la linéarité à droite." },
+        { t: "La logique des temps denses.", pourquoi: "La densité est un autre axiome, $F p → F F p$." },
+        { t: "La logique des ordres bien fondés.", pourquoi: "Elle demande l'axiome de Löb, non canonique." },
+      ],
+    },
+    {
+      id: "c22",
+      niveau: 4,
+      notions: ["compacite"],
+      type: "qcm",
+      question: "Pourquoi n'existe-t-il pas de système de preuve fortement complet pour ℕ ?",
+      options: [
+        { t: "Parce que l'ensemble des formules P^n ⊤, pour n ≥ 1, est finiment satisfaisable sur ℕ mais non satisfaisable, donc la conséquence sur ℕ n'est pas compacte.", juste: true, pourquoi: "Toute déduction n'emploie qu'un nombre fini de prémisses ; la conséquence sur ℕ ne s'y réduit pas." },
+        { t: "Parce que ℕ est fini.", pourquoi: "ℕ est infini." },
+        { t: "Parce que la logique de ℕ est indécidable.", pourquoi: "Elle est décidable." },
+        { t: "Parce que ℕ n'est pas transitif.", pourquoi: "ℕ est transitif." },
+      ],
+    },
+    {
+      id: "c23",
+      niveau: 4,
+      notions: ["compacite", "completude-lin"],
+      type: "vraifaux",
+      affirmation: "La logique de ℕ est décidable, mais elle n'a pas de complétude forte.",
+      juste: true,
+      pourquoi: "La décidabilité vient de celle de la théorie monadique de ℕ (Büchi). L'absence de complétude forte vient de la non-compacité : Γ = {P^n ⊤} est finiment satisfaisable sans l'être.",
+    },
+    {
+      id: "c24",
+      niveau: 4,
+      notions: ["us-burgess"],
+      type: "qcm",
+      question: "Pourquoi faut-il $U$ et $S$ pour séparer ℝ de ℚ ?",
+      options: [
+        { t: "Parce qu'avec $U$ et $S$, on peut exprimer la complétude de Dedekind par une formule, ce qu'on ne peut pas faire avec $F$ et $P$.", juste: true, pourquoi: "C'est le sens de l'axiome de continuité des axiomatisations de ℝ (Burgess, Xu, Reynolds)." },
+        { t: "Parce que ℝ est discret.", pourquoi: "ℝ est dense." },
+        { t: "Parce que ℚ n'est pas ordonné.", pourquoi: "ℚ est totalement ordonné." },
+        { t: "Parce que $U$ et $S$ se réduisent à $F$ et $P$.", pourquoi: "Ils ne s'y réduisent pas : c'est le théorème de Kamp." },
+      ],
+    },
+    {
+      id: "c25",
+      niveau: 4,
+      notions: ["lineaire", "completude-lin"],
+      type: "vraifaux",
+      affirmation: "Les axiomes de linéarité à droite et à gauche imposent que deux instants quelconques soient comparables.",
+      juste: false,
+      pourquoi: "Ils ne parlent que des futurs d'un même instant et de ses passés. Deux lignes sans lien (réunion disjointe) les valident toutes deux, sans que leurs instants soient comparables. Cela n'a pas d'effet sur la logique, qui ne regarde que le passé et le futur d'un instant.",
+    },
+    {
+      id: "c26",
+      niveau: 4,
+      notions: ["confluence", "correspondance"],
+      type: "construire-kripke",
+      vraies: ["F G p"],
+      fausses: ["G F p"],
+      consigne: "Construis un modèle et un instant où $F G p$ est vraie et $G F p$ fausse. Ton modèle doit avoir des futurs qui ne se rejoignent pas : un futur où $p$ dure à jamais, un autre où elle n'arrive plus.",
+    },
+    {
+      id: "c27",
+      niveau: 4,
+      notions: ["discretion", "serialite"],
+      type: "qcm",
+      question: "Laquelle de ces formules force un temps à être sans fin et discret à droite ?",
+      options: [
+        { t: "$(p ∧ H p) → F H p$", juste: true, pourquoi: "Avec la valuation minimale $p$ vraie en $x$ et avant, la prémisse est vraie en $x$ ; la conclusion exige un successeur immédiat, donc un successeur." },
+        { t: "$F p → F F p$", pourquoi: "Elle exprime la densité, qui est l'opposé de la discrétion." },
+        { t: "$G p → G G p$", pourquoi: "Elle exprime la transitivité." },
+        { t: "$F p ∧ F q → F(p ∧ q)$", pourquoi: "Elle n'est valide que si tout futur est unique, ce qui est une propriété de fonction." },
+      ],
+    },
+    {
+      id: "c28",
+      niveau: 4,
+      notions: ["transitivite", "completude-kt4"],
+      type: "valide-modal",
+      formule: "G p → G G p",
+      systeme: "Kt4",
+      consigne: "Dans Kt4, peut-on trouver un instant où $G p$ est vraie et $G G p$ fausse ? Dis si $G p → G G p$ est valide dans Kt4 ; sinon, construis un contre-modèle.",
+      explication: "Si $G p$ est vraie en $x$ et qu'un successeur $y$ de $x$ avait $G p$ fausse, un successeur $z$ de $y$ n'aurait pas $p$ ; mais $z$ est aussi successeur de $x$ par transitivité, ce qui contredit $G p$ en $x$.",
+    },
+    {
+      id: "c36",
+      niveau: 4,
+      notions: ["us-burgess", "completude-lin"],
+      type: "vraifaux",
+      affirmation: "La logique de $U$ et $S$ sur les réels est décidable, bien que la théorie monadique du second ordre des réels, prise en entier, ne le soit pas.",
+      juste: true,
+      pourquoi: "C'est le résultat de Burgess et Gurevich (1985) : $U$ et $S$ n'atteignent qu'un fragment du premier ordre des réels, qu'on sait décider, alors que la quantification sur toutes les parties de ℝ rend la théorie complète indécidable.",
+    },
+    {
+      id: "c29",
+      niveau: 5,
+      notions: ["irreflexivite", "completude-kt4"],
+      type: "vraifaux",
+      affirmation: "Kt4 avec la règle IRR de Gabbay est complet pour les ordres partiels stricts (irréflexifs et transitifs).",
+      juste: true,
+      pourquoi: "C'est le résultat de Gabbay (1981) : IRR permet de refléter l'irréflexivité dans la preuve, ce que ni un axiome ni la transitivité seuls ne permettent.",
+    },
+    {
+      id: "c30",
+      niveau: 5,
+      notions: ["bonfonde", "compacite"],
+      type: "vraifaux",
+      affirmation: "La propriété exprimée par $H(H p → p) → H p$ (pas de suite infinie descendante) est définissable au premier ordre.",
+      juste: false,
+      pourquoi: "Par le théorème de compacité, un ordre bien fondé a des extensions élémentaires qui ne le sont pas (on adjoint une suite descendante). Cette propriété n'est donc pas du premier ordre, bien que la formule temporelle la définisse (comme propriété du second ordre).",
+    },
+    {
+      id: "c31",
+      niveau: 5,
+      notions: ["lineaire", "confluence"],
+      type: "mondes",
+      modele: confluence,
+      formule: "F G p ∧ G F p",
+      consigne: "Dans le temps qui se rassemble en w, en quels instants $F G p ∧ G F p$ est-elle vraie ? Pense au dernier instant.",
+    },
+    {
+      id: "c32",
+      niveau: 5,
+      notions: ["proprietes", "irreflexivite"],
+      type: "cadre",
+      modele: cycle2,
+      proprietes: ["reflexif", "seriel", "symetrique", "transitif", "dense", "euclidien"],
+      consigne: "Le cycle à deux instants a → b → a, sans boucle. Coche les propriétés de la relation.",
+    },
+  ],
+};

@@ -10,12 +10,48 @@ import { CHAPITRES as PROPOSITIONNELLE } from "./propositionnelle";
 import { CHAPITRES as PREDICATS } from "./predicats";
 import { CHAPITRES as METATHEORIE } from "./metatheorie";
 import { CHAPITRES as SECOND_ORDRE } from "./second-ordre";
+import { CHAPITRES as SYLLOGISTIQUE } from "./syllogistique";
+import { CHAPITRES as MANTIQ } from "./mantiq";
+import { CHAPITRES as MODALE } from "./modale";
+import { CHAPITRES as TEMPORELLE } from "./temporelle";
+import { CHAPITRES as EPISTEMIQUE } from "./epistemique";
+import { CHAPITRES as DEONTIQUE } from "./deontique";
+import { CHAPITRES as DYNAMIQUE } from "./dynamique";
+import { CHAPITRES as CONDITIONNELLE } from "./conditionnelle";
+import { CHAPITRES as DESCRIPTION } from "./description";
+import { CHAPITRES as INTUITIONNISTE } from "./intuitionniste";
+import { CHAPITRES as MULTIVALUEES } from "./multivaluees";
+import { CHAPITRES as FLOUE } from "./floue";
+import { CHAPITRES as PARACONSISTANTE } from "./paraconsistante";
+import { CHAPITRES as PERTINENCE } from "./pertinence";
+import { CHAPITRES as LIBRE } from "./libre";
+import { CHAPITRES as PARADOXES } from "./paradoxes";
+import { CHAPITRES as MEREOLOGIE } from "./mereologie";
+import { CHAPITRES as ARGUMENTATION } from "./argumentation";
 
 const CONTENUS: Record<string, Chapitre[]> = {
   propositionnelle: PROPOSITIONNELLE,
   predicats: PREDICATS,
   metatheorie: METATHEORIE,
   "second-ordre": SECOND_ORDRE,
+  syllogistique: SYLLOGISTIQUE,
+  mantiq: MANTIQ,
+  modale: MODALE,
+  temporelle: TEMPORELLE,
+  epistemique: EPISTEMIQUE,
+  deontique: DEONTIQUE,
+  dynamique: DYNAMIQUE,
+  conditionnelle: CONDITIONNELLE,
+  description: DESCRIPTION,
+  intuitionniste: INTUITIONNISTE,
+  multivaluees: MULTIVALUEES,
+  floue: FLOUE,
+  paraconsistante: PARACONSISTANTE,
+  pertinence: PERTINENCE,
+  libre: LIBRE,
+  paradoxes: PARADOXES,
+  mereologie: MEREOLOGIE,
+  argumentation: ARGUMENTATION,
 };
 
 export type ResumeChapitre = { id: string; titre: string; resume: string; redige: boolean; exercices: string[]; l?: LangageId };
