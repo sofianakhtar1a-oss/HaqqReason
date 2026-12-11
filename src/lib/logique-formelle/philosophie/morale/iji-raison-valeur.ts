@@ -1,0 +1,1148 @@
+import type { Chapitre } from "../../contenu/types";
+
+/** Une option de QCM : texte, explication, et si elle est la bonne. */
+const o = (t: string, pourquoi: string, juste?: boolean) => ({ t, pourquoi, ...(juste ? { juste: true } : {}) });
+
+export const ijiRaisonValeur: Chapitre = {
+  id: "iji-raison-valeur",
+  titre: "Al-Ījī : la raison ne fonde pas la valeur",
+  resume:
+    "Les arguments d'al-Ījī contre le ḥusn et le qubḥ rationnels au sens du mérite : le dilemme de la contrainte et de l'arbitraire, ses quatre objections, la filiation rāzienne, puis la critique de la valeur intrinsèque (séparabilité, mensonge, abrogation, « demain », accident), la position d'Abū al-Ḥusayn al-Baṣrī et la question de la rétribution.",
+  notions: [
+    { id: "cadre", nom: "L'enjeu : réfuter la valeur rationnelle ; la prémisse commune ; l'argument ilzāmī" },
+    { id: "dilemme", nom: "Le dilemme de la contrainte et de l'arbitraire : prépondérant, régression, motif" },
+    { id: "formalisation", nom: "La forme logique de l'argument : dilemme constructif et modus tollens" },
+    { id: "objections", nom: "Les quatre objections d'al-Ījī et leurs réponses" },
+    { id: "pouvoir", nom: "Existence et efficacité du pouvoir : le taklīf sans liberté muʿtazilite" },
+    { id: "portee", nom: "La portée réelle de l'argument : indépendance de l'agent, trois thèses à distinguer" },
+    { id: "razi", nom: "La filiation d'al-Rāzī et ce qu'al-Ījī n'adopte pas" },
+    { id: "positions", nom: "Les trois positions muʿtazilites selon al-Ījī et les pièges de la doxographie" },
+    { id: "separabilite", nom: "L'argument de la séparabilité et le mensonge pour sauver un prophète" },
+    { id: "abrogation", nom: "L'argument de l'abrogation et la voie ashʿarite commune" },
+    { id: "demain", nom: "L'argument « je mentirai demain » et ses limites" },
+    { id: "bilan-arguments", nom: "L'accident sur l'accident et le bilan des arguments contre la valeur intrinsèque" },
+    { id: "abu-husayn", nom: "Abū al-Ḥusayn al-Baṣrī : définition du qabīḥ, asymétrie, aspects ou intrinsèque" },
+    { id: "liberte-divine", nom: "Le second argument contre les aspects : la liberté du jugement divin" },
+    { id: "retribution", nom: "Motif contraignant, siège et agent, rétribution comme habitude" },
+  ],
+  sections: [
+    {
+      id: "argument-principal",
+      titre: "L'enjeu et l'argument principal",
+      blocs: [
+        {
+          b: "p",
+          t: "Le chapitre « Ḥusn et qubḥ : définitions et trois sens » a isolé le seul point en litige : au troisième sens (le mérite de louange et de récompense, de blâme et de châtiment), la valeur d'un acte vient-elle de la Loi, comme le soutiennent les ashʿarites, ou de l'acte lui-même, que la raison peut saisir, comme le soutiennent les muʿtazilites ? Reste à voir **comment** al-Ījī défend la première réponse. On suit ici ses arguments un par un : chacun est reconstruit en prémisses et en conclusion, avec les objections et les réponses des commentateurs, puis on dit ce qu'il prouve et ce qu'il ne prouve pas. La position adverse est résumée sous la forme où al-Ījī la rapporte, puis confrontée aux textes des muʿtazilites ; son exposé complet est dans « Les muʿtazilites : aspects et valeur objective ».",
+        },
+        {
+          b: "def",
+          titre: "la thèse d'al-Ījī",
+          t: [
+            "La raison pure, avant la Loi, ne peut attribuer **aucune valeur** aux actes humains : elle ne perçoit en eux aucune propriété ni aucun aspect qui les rendrait ḥasan ou qabīḥ au sens du mérite. Ce sont les injonctions divines qui confèrent la valeur.",
+            "Le texte central est dans les *Mawāqif* (p. 324, avec le commentaire d'al-Jurjānī, 8/205) ; une première version figure dans le *ʿUyūn al-kalām* (p. 28). La pagination est celle de l'édition utilisée par la thèse de référence.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Cette thèse n'est pas d'abord une construction : c'est une **réfutation**. L'argument d'al-Ījī contre les muʿtazilites vise leur ḥusn et leur qubḥ rationnels, et il s'appuie sur un argument principal qui sert aussi à situer sa position sur l'agir humain. C'est pourquoi le chapitre commence par lui : les autres arguments (valeur intrinsèque, aspects) en dépendent moins qu'ils ne le complètent.",
+        },
+        { b: "h", t: "Une prémisse que les deux écoles partagent" },
+        {
+          b: "def",
+          titre: "la prémisse commune (H)",
+          t: [
+            "**(H)** : un acte contraint n'est ni ḥasan ni qabīḥ. Les ashʿarites et les muʿtazilites l'admettent également.",
+            "Les muʿtazilites l'appliquent à une partie seulement des actes (celui d'un dormeur, d'un homme forcé) et affirment que l'homme produit librement ses actes en général. Al-Ījī soutient que **tous** les actes humains sont, en un sens à préciser, contraints.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le déplacement est habile : au lieu d'attaquer de front l'idée d'une valeur que la raison lit dans l'acte, on attaque ce que cette idée suppose, à savoir que l'agent soit l'auteur indépendant de son acte. Si l'agent ne l'est pas, (H) ruine la valeur rationnelle sans qu'il faille la discuter pour elle-même. Voici le squelette de l'argument, tel que les commentateurs le résument.",
+        },
+        {
+          b: "argument",
+          l: "prop",
+          premisses: ["s → r", "(p ∨ q) → ¬r", "p ∨ q"],
+          conclusion: "¬s",
+          legende: "Le squelette (version simplifiée). $p$ : l'acte est déterminé de façon nécessaire. $q$ : l'acte est arbitraire. $r$ : l'agent choisit librement son acte. $s$ : l'acte porte une valeur rationnelle. La première prémisse est (H) sous sa forme contraposée : sans choix libre, pas de valeur. La forme est valide (on déduit $¬r$ par le *modus ponens*, puis $¬s$ par le *modus tollens*) ; la discussion porte donc sur les prémisses.",
+        },
+        { b: "h", t: "L'argument complet : contrainte ou arbitraire" },
+        {
+          b: "p",
+          t: "Voici la version développée du *Mawāqif* (p. 324), dont chaque pas est numéroté pour que les objections puissent le désigner.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "L'acte de l'homme est, ou bien impossible à omettre, ou bien possible à omettre.",
+            "S'il est impossible à omettre, l'homme est contraint (*majbūr*).",
+            "S'il est possible à omettre, ou bien l'acte dépend d'un facteur prépondérant (*murajjiḥ*), ou bien il n'en dépend pas.",
+            "S'il n'en dépend pas, l'acte apparaît tantôt et n'apparaît pas d'autres fois, sans raison : il est arbitraire (*ittifāqī*, fortuit).",
+            "S'il en dépend, ce facteur ne peut pas venir de l'homme seul : il faudrait un autre facteur pour expliquer celui-là, et ainsi sans fin (régression à l'infini).",
+            "Le facteur vient donc d'ailleurs ; en dernier ressort, de la volonté divine, qui crée le motif dans le cœur de l'agent.",
+            "Ce facteur est ou bien nécessitant, ou bien non nécessitant.",
+            "S'il ne nécessite pas l'acte, faire et omettre restent également possibles : il faut un nouveau facteur, et la régression recommence.",
+            "Donc il est nécessitant : avec lui, l'acte est nécessaire.",
+            "Dans les deux cas (arbitraire ou nécessaire), l'homme n'a pas de choix véritable : il est contraint.",
+            "Conclusion : sans la Loi, les actes humains ne peuvent être ni ḥasan ni qabīḥ ; la valeur ne leur vient que de la Loi.",
+          ],
+        },
+        {
+          b: "p",
+          t: "On y reconnaît un dilemme à deux branches (arbitraire ou nécessaire), dont la seconde est elle-même étayée par une régression, et une prémisse tacite : tout acte contingent a besoin d'un déterminant pour exister plutôt que de ne pas exister. Sa forme exacte de dilemme constructif est donnée avec la formule d'al-Rāzī, plus bas.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ce qu'il faut accorder : (H)", t: "Un acte contraint n'a pas de valeur. Les deux écoles l'accordent ; l'enjeu est de savoir ce qui compte comme contrainte." },
+            { titre: "Ce qu'il faut accorder : le prépondérant", t: "Sans facteur qui fasse pencher la balance, un acte possible n'a pas lieu plutôt que de ne pas avoir lieu. Ce principe et la distinction entre prépondérant et motif sont étudiés dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (Métaphysique)." },
+            { titre: "Ce qu'il faut accorder : la régression", t: "Une suite sans fin de facteurs, dont chacun dépend du précédent, est impossible. Le débat sur cette impossibilité est dans le même chapitre de métaphysique." },
+            { titre: "Le pas décisif : de nécessaire à contraint", t: "Que l'acte devienne nécessaire avec le facteur ne suffit pas à ôter tout choix. C'est ce pas que les commentateurs défendent ou nuancent (voir les objections 2 et 4)." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Le dépôt rendu",
+          t: "Un homme rend un dépôt qu'il aurait pu garder. Qu'est-ce qui l'a fait préférer le rendre ? Si *rien*, sa décision est une coïncidence, et nul ne loue une coïncidence. S'il y a une raison (une conviction, une crainte, une affection), d'où vient-elle ? De lui ? Alors il faut une raison de cette raison, et la question se répète. Elle lui vient donc d'ailleurs. Et si cette raison ne suffit pas à emporter la décision, une autre est requise ; si elle suffit, la décision est nécessaire une fois la raison présente. Le dilemme est celui d'al-Ījī, transposé : coïncidence ou nécessité.",
+        },
+        {
+          b: "piege",
+          titre: "« Contraint » ne veut pas dire « forcé du dehors »",
+          t: "*Majbūr* ne désigne pas l'homme sous la menace d'un bourreau, mais l'agent qui n'a pas de choix véritable au sens fort, celui d'un pouvoir qui produit vraiment son acte. Les commentateurs montrent aussitôt que la thèse n'ôte pas tout choix à l'homme (voir la quatrième objection). Pour l'histoire du mot *jabr* et des positions sur la contrainte et le choix, voir « Contrainte et choix : positions et débats ottomans » (Philosophie de la nature).",
+        },
+        { b: "h", t: "Le statut dialectique de l'argument" },
+        {
+          b: "def",
+          titre: "argument ilzāmī (prémisse ilzāmiyya)",
+          t: "Dans l'art de la discussion, un argument **ilzāmī** est construit avec des prémisses que l'adversaire est tenu d'admettre, sans que celui qui argumente les tienne pour vraies en elles-mêmes (*ilzām* : imposer, mettre dans l'obligation). C'est un argument *ad hominem* au sens technique du jadal, et non l'attaque d'une personne : on retourne contre l'adversaire ce que ses propres principes lui imposent.",
+        },
+        {
+          b: "p",
+          t: "La thèse de référence note qu'il importe peu qu'al-Ījī adhère personnellement à la conclusion : il emploie l'argument pour réfuter, et c'est la pratique de l'école d'exposer les objections puis d'y répondre (voir « L'éthique du kalām : cadre, sources et auteurs »). Mais le statut compte pour ce qu'on peut en conclure. Al-Ījī traite le facteur déterminant (*dāʿī*) comme une prémisse ilzāmiyya : non vraie en soi, utile contre ceux qui l'acceptent, pour prouver une forme de contrainte qui suffit à nier la valeur rationnelle. Sur les coups permis dans une controverse et la différence avec un sophisme, voir « Débattre : l'art de la controverse » et « Les sophismes : les reconnaître, y répondre » (Argumentation formelle).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Thèse : avant la Loi, la raison ne perçoit dans les actes aucune valeur au sens du mérite.",
+            "Stratégie : ruiner l'indépendance de l'agent, car un acte contraint n'a de valeur pour personne (prémisse commune H).",
+            "Argument : un acte est nécessité ou arbitraire ; dans les deux cas, pas de choix véritable.",
+            "Statut : une réfutation dialectique, dont la prémisse du dāʿī est ilzāmiyya.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "objections",
+      titre: "Les quatre objections et les réponses",
+      blocs: [
+        {
+          b: "p",
+          t: "Al-Ījī soulève lui-même quatre objections contre son argument et y répond. Les réponses sont éclairées par ses trois commentateurs, al-Jurjānī, al-Kirmānī et al-Abharī, dont « L'éthique du kalām : cadre, sources et auteurs » donne les notices. Pour chaque objection, on la reconstruit en prémisses et conclusion, on rapporte la réponse, puis on dit ce que la réponse établit.",
+        },
+        { b: "h", t: "Première objection : l'expérience intime du choix" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Chacun sait de lui-même qu'il choisit, et distingue l'acte voulu de l'acte obligé.",
+            "Ce que chacun sait ainsi de lui-même est vrai.",
+            "Donc l'homme choisit réellement ses actes : la thèse de la contrainte est fausse.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Al-Ījī répond que ce que nous savons nécessairement est l'**existence du pouvoir** (*qudra*) et du choix, non que l'acte existe **par** ce pouvoir (*Mawāqif*, 325 ; Jurjānī, 8/206-207). Son commentateur précise : l'argument nie le second terme (l'existence de l'acte par le pouvoir et le choix du serviteur), non le premier (l'existence de ce pouvoir). Il ne peut donc pas contredire la connaissance intuitive.",
+        },
+        {
+          b: "def",
+          titre: "existence et efficacité du pouvoir",
+          t: "Deux choses se distinguent dans la réponse. **L'existence** du pouvoir et du choix en l'homme, connue nécessairement. Leur **efficacité** (*taʾthīr*), c'est-à-dire le fait qu'ils fassent exister l'acte, qui n'est pas connue nécessairement et qui est contestée. Les ashʿarites tiennent la première et nient la seconde.",
+        },
+        {
+          b: "p",
+          t: "La thèse relève que l'objection semble commettre une pétition de principe : l'existence d'un libre arbitre efficace est précisément ce qui est discuté, on ne peut donc pas la poser comme intuitive. La réponse a pourtant ses limites, et al-Abharī les marque : que le pouvoir du serviteur ne soit pas générateur de l'acte n'est pas évident, c'est discutable. Elle bloque donc l'objection (l'intuition n'atteste pas l'efficacité) sans prouver la thèse contraire.",
+        },
+        {
+          b: "rem",
+          titre: "Actes directs et actes engendrés",
+          t: "Les muʿtazilites admettent la **génération** (*tawlīd*) : l'acte secondaire qui résulte d'un acte direct, comme la flèche qui atteint la cible après le tir. Pour Ibn al-Malāḥimī (*al-Fāʾiq*), tout ce qui est engendré par l'acte de l'agent est son propre acte. Quand al-Abharī parle d'un pouvoir qui n'est pas « générateur », la thèse comprend qu'il vise les actes directs, centre de l'argument ; la génération ne change rien au débat.",
+        },
+        { b: "h", t: "Deuxième objection : le même argument vaudrait pour Dieu" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si tout acte exige, pour exister, un facteur prépondérant nécessitant, alors les actes de Dieu l'exigent aussi.",
+            "Les actes de Dieu sont des actes.",
+            "Donc Dieu serait contraint par un facteur qui le nécessite, ce que ni les ashʿarites ni les muʿtazilites n'admettent : ce serait la théorie de l'émanation des falāsifa, qui fait découler le monde de Dieu par nécessité.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Première réponse : une prémisse ilzāmiyya", t: "« Pas de prépondérant, donc arbitraire » est une prémisse adressée aux muʿtazilites ; al-Ījī ne l'accepte pas. Selon lui, l'emportement par le seul choix est possible : le fuyard devant un lion qui choisit l'une de deux routes, l'assoiffé qui prend l'une de deux coupes identiques (le même exemple est examiné dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »). Al-Abharī la dirige contre ceux qui exigent un motif déterminant, et al-Rāzī (*Arbaʿīn*) la rapporte à Abū al-Ḥusayn al-Baṣrī : pour lui, si le motif est également partagé l'acte est impossible, et s'il penche d'un côté il est nécessaire. La thèse observe que retirer cette prémisse n'invalide pas l'ensemble : d'autres démonstrations pourraient établir la même conclusion." },
+            { titre: "Seconde réponse : Dieu et la créature diffèrent", t: "Le déterminant de l'activité divine est éternel et n'a pas besoin d'un prépondérant : le besoin d'un déterminant tient, selon al-Ījī, à la contingence de l'agent créé et non à la seule possibilité. La régression ne peut donc pas se former pour Dieu. Al-Jurjānī répond à une objection plus sévère (avec un prépondérant éternel, l'acte est soit nécessaire, soit tantôt présent tantôt absent donc arbitraire) en optant pour la nécessité : le prépondérant est la volonté divine, qui subsiste dans l'essence de Dieu, à la différence de la volonté du serviteur." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Cette seconde réponse révèle le critère réel de la contrainte. Ce n'est pas la **nécessité** de l'acte, que Dieu partage, mais l'**origine** du facteur nécessitant : la volonté divine nécessite l'acte de Dieu sans qu'il soit contraint, puisqu'elle est son propre attribut ; le motif qui nécessite l'acte de l'homme lui vient d'un autre. C'est une lecture de l'argument qui le rend plus précis, mais aussi plus fragile : elle suppose qu'un facteur nécessitant *interne* à l'agent respecte sa liberté, et qu'un facteur *externe* la détruit, ce que l'on peut vouloir discuter.",
+        },
+        { b: "h", t: "Troisième objection : détruire la valeur rationnelle, c'est détruire la valeur légale" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si l'homme est contraint, il n'y a pas de taklīf véritable : on ne charge pas d'une obligation celui qui ne peut pas choisir.",
+            "Sans taklīf, la valeur légale (ḥasan = jugé tel par la Loi) n'est pas établie.",
+            "Donc la thèse d'al-Ījī détruit aussi la valeur légale, qui est la seule qu'il admet.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est une réduction à l'absurde adressée à l'ashʿarite : sa propre doctrine s'effondrerait. L'objection n'est pas propre aux muʿtazilites : Ibn Qayyim al-Jawziyya (*Miftāḥ dār al-saʿāda*, p. 919) la formule dans les mêmes termes, quand il écrit que, si l'acte est nécessaire ou arbitraire, la Loi ne saurait l'évaluer faute de taklīf. Al-Jurjānī la reçoit comme visant le ḥusn légal lié au taklīf : un serviteur contraint serait chargé de l'impossible (*taklīf mā lā yuṭāq*), ce que les ashʿarites jugent possible. La thèse note que la querelle porte donc moins sur la possibilité que sur l'existence réelle de tels cas, que ni les uns ni les autres ne soutiennent en bloc, même si les ashʿarites en admettent certains types (voir « Obligation et pouvoir ; rétribution »).",
+        },
+        {
+          b: "p",
+          t: "Voici la réponse d'al-Ījī. Il n'est pas nécessaire, dit-il, que le pouvoir de l'agent **affecte** le taklīf (*Mawāqif*, 325) : il suffit que l'acte soit du genre de ce qui relève du pouvoir de l'agent. Al-Jurjānī précise qu'il faut un pouvoir et un choix qui accompagnent l'acte, non un pouvoir efficace ; al-Abharī ajoute qu'il suffit que le serviteur chargé ait le pouvoir créé (*ḥādith*).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Chaîne muʿtazilite", t: "Le taklīf suppose la liberté de l'agent ; la liberté suppose l'efficacité de son pouvoir. Pas d'efficacité, pas de taklīf, donc pas de valeur légale." },
+            { titre: "Chaîne ashʿarite", t: "Le taklīf suppose l'existence d'un pouvoir créé (*ḥādith*) et d'un choix ; son efficacité n'est pas requise. La valeur légale est donc fondée malgré l'absence de liberté au sens muʿtazilite." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Les deux chaînes s'opposent sur un principe de responsabilité que les modernes appellent « devoir implique pouvoir » : les muʿtazilites le prennent dans une version forte (le pouvoir doit être efficace), les ashʿarites dans une version faible (le pouvoir doit exister). La réponse d'al-Ījī est donc cohérente, mais elle ne vaut qu'à l'intérieur du cadre ashʿarite. L'enjeu est la formule qui résume leur doctrine, *al-ḥasan mā ḥassanahu al-sharʿ* (« le ḥasan est ce que la Loi a jugé ḥasan »), dont la racine remonte peut-être à al-Bāqillānī (*al-Inṣāf*) : elle suppose une Loi qui s'adresse à des êtres chargés d'obligations.",
+        },
+        { b: "h", t: "Quatrième objection : prouver trop, ou trop peu" },
+        {
+          b: "p",
+          t: "Al-Ījī dit que l'homme est contraint, et il défend aussitôt son argument contre l'accusation de contrainte. Comment les deux tiennent-ils ensemble ? Sa réponse tient en une phrase de but : il veut montrer que le serviteur n'est pas **indépendant** dans ses actes sans un motif créé par Dieu, et cela suffit à réfuter le jugement rationnel (*Mawāqif*, 325). Il ajoute qu'il n'y a pas de différence, pour son propos, entre dire que Dieu crée l'acte dans l'homme, comme l'a dit « *al-Shaykh* » (dans les livres ashʿarites, ce titre désigne al-Ashʿarī), et dire qu'Il crée ce qui nécessite l'acte, comme l'affirment certains de ses partisans. Al-Jurjānī voit dans ceux-ci al-Juwaynī ; la thèse en doute, car al-Juwaynī reconnaissait au pouvoir créé une certaine efficacité.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Al-Kirmānī : nécessité conditionnelle", t: "Le facteur prépondérant pousse le serviteur à choisir l'acte ; cela ne contredit pas que l'acte soit choisi en lui-même. L'acte devient nécessaire à cause du facteur, mais c'est une nécessité conditionnelle, qui ne nie pas le choix essentiel (*dhātī*)." },
+            { titre: "Al-Abharī, première lecture", t: "Le facteur qui rend l'acte nécessaire peut être le motif que Dieu crée dans le cœur du serviteur, et cet acte nécessaire implique son choix : il est donc volontaire." },
+            { titre: "Al-Abharī, seconde lecture", t: "« Volontaire » ne signifie rien d'autre que « là où le choix l'emporte », même si c'est nécessairement. Tant que l'homme choisit, il n'est pas contraint, que son choix soit ou non nécessité par autre chose." },
+          ],
+        },
+        {
+          b: "p",
+          t: "On en tire la formule de la thèse : le serviteur n'est pas contraint, c'est son choix qui l'est. Cela ressemble à ce que la philosophie contemporaine appelle une position **compatibiliste** (la nécessité n'exclut pas toute liberté), avec une réserve : al-Ījī refuse le choix au sens fort d'une indépendance de l'agent, et c'est ce refus qui suffit à son but.",
+        },
+        {
+          b: "def",
+          titre: "les deux obstacles d'al-Kirmānī",
+          t: "Al-Kirmānī résume l'argument ainsi : l'adversaire dit que les actes ne sont ni ḥasan ni qabīḥ s'il y a **deux obstacles** : (1) la nécessité d'accomplir ou d'omettre ; (2) l'inefficacité du pouvoir de l'agent sur son acte (*tamakkun*). L'argument du motif prouve ces deux obstacles sans nier tout choix : il laisse le choix inhérent (*dhātī*), nécessaire pour éviter la compulsion, mais il nie le choix au sens large, plus fort, et cela suffit à réfuter le ḥusn et le qubḥ rationnels.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "O1 : l'intuition atteste l'existence du pouvoir, non son efficacité ; la réponse bloque l'objection sans prouver l'inefficacité.",
+            "O2 : le même raisonnement vaudrait pour Dieu ; réponse : prémisse ilzāmiyya, puis différence entre déterminant éternel interne et déterminant créé externe.",
+            "O3 : la valeur légale serait détruite aussi ; réponse : il suffit d'un pouvoir créé existant, son efficacité n'est pas requise.",
+            "O4 : l'argument dit trop ; réponse : il montre que l'homme n'est pas indépendant, et laisse un choix (dhātī) compatible avec la nécessité conditionnelle.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "origine-portee",
+      titre: "Origine rāzienne et portée de l'argument",
+      blocs: [
+        { b: "h", t: "Une version abrégée de l'argument d'al-Rāzī" },
+        {
+          b: "p",
+          t: "Al-Ījī n'invente pas son argument. Fakhr al-Dīn al-Rāzī (m. 606/1210) le formule dans l'*Arbaʿīn* (1/346-347) : les actes des serviteurs sont ou bien contraints, ou bien arbitraires ; donc, dans les deux cas, le ḥusn et le qubḥ rationnels sont invalides. C'est le schéma d'un **dilemme constructif**, que la logique propositionnelle étudie dans « Arguments valides et sophismes formels ».",
+        },
+        {
+          b: "argument",
+          l: "prop",
+          premisses: ["p ∨ q", "p → ¬r", "q → ¬r"],
+          conclusion: "¬r",
+          legende: "La formule d'al-Rāzī. $p$ : l'acte est contraint (nécessité). $q$ : l'acte est arbitraire. $r$ : l'acte porte une valeur rationnelle (ḥusn ou qubḥ). Les deux branches mènent à la même conclusion, et la disjonction est la première prémisse. L'adversaire peut nier cette dernière (il existe un troisième cas : le choix libre), ou l'une des implications ; (H) est la raison de la seconde et de la troisième.",
+        },
+        {
+          b: "p",
+          t: "Al-Rāzī avait fondé son argument sur un principe qu'on rattache à al-Ashʿarī : Dieu est le seul agent efficace. Il l'a ensuite déplacé vers la faculté volitive, en attachant le libre arbitre au même principe, et il en a fait un argument à plusieurs usages, dont la réfutation du ḥusn et du qubḥ rationnels. Il distingue deux sortes de motifs : les états qui naissent dans le cœur (idées, désirs, inclinations), qui n'initient pas l'acte à eux seuls, et le motif créé par Dieu, qui décide un côté de l'action. Ce dernier est lui-même universel (visiter un ami, qui enveloppe le choix des routes) ou particulier (mouvoir un doigt à tel instant, selon l'exemple d'al-Rāzī).",
+        },
+        {
+          b: "histoire",
+          titre: "Qui a dit que l'homme est contraint ?",
+          t: [
+            "Les premiers ashʿarites ne soutenaient pas que le serviteur fût contraint. Al-Bāqillānī (m. 403/1013, *al-Inṣāf*) écrit au contraire que le serviteur a une acquisition (*kasb*) et n'est pas *majbūr*. Le polémiste moderne al-Kawtharī en tire que dire le serviteur contraint n'est pas la position d'al-Ashʿarī, et que le premier à la lui attribuer est al-Rāzī.",
+            "Chez al-Rāzī, la contrainte est déclarée sans nier la responsabilité : le pouvoir contingent joint au motif spécifique rend l'acte nécessaire, mais, comme ce pouvoir et ce motif sont ceux du serviteur, c'est lui qui est l'agent véritable ; et tous les actes existent par la prédestination divine. Ce que la thèse retient d'une formule d'al-Rāzī : l'homme est contraint sous l'apparence d'un agent volontaire. Voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action » (Morale) et « La théorie de l'action humaine de Rāzī » (Philosophie de la nature).",
+          ],
+        },
+        { b: "h", t: "Ce qu'al-Ījī reprend, ce qu'il ne reprend pas" },
+        {
+          b: "p",
+          t: "L'argument d'al-Ījī est une version abrégée de celui d'al-Rāzī. Mais l'idée du facteur déterminant n'est pas, chez lui, embrassée de tout cœur : il la traite comme une prémisse *ilzāmiyya*, utile contre certains muʿtazilites, non comme sa doctrine. La différence de ton est la clef de la lecture : al-Rāzī défend le dāʿī parce qu'il le croit vrai ; al-Ījī s'en sert parce qu'il suffit pour réfuter.",
+        },
+        {
+          b: "p",
+          t: "La réception moderne a pourtant classé al-Ījī avec les ashʿarites les plus radicaux. Daniel Gimaret (*Théories de l'acte humain en théologie musulmane*, 1980, p. 160) résume sa doctrine ainsi : Dieu crée dans l'homme le pouvoir et la volonté, puis l'acte qui leur correspond. Pour y voir clair, la thèse invite à séparer trois affirmations.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "(A) Le pouvoir créé n'est pas efficace", t: "La position de l'ashʿarisme classique : l'homme a un pouvoir, mais ce n'est pas lui qui fait exister l'acte." },
+            { titre: "(B) Il n'y a pas de choix libre", t: "La position d'al-Rāzī : le choix est nécessité par le motif que Dieu crée." },
+            { titre: "(C) L'homme est le lieu de l'acte, non son agent", t: "Une formule qu'al-Ījī emploie en polémique (voir la dernière section) ; elle exprime (A) de manière provocante, sans être une doctrine du jabr." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Selon la thèse, al-Ījī soutient (A), mais pas (B) : il ne tient pas le choix pour une illusion, et il utilise l'argument de (B) comme une arme. D'où la **portée limitée** de l'argument : il sert à contester le jugement rationnel de valeur en montrant que l'homme n'est pas indépendant de son acte ; il ne prétend pas fonder une doctrine complète de la liberté, qui est discutée ailleurs (« Al-Ījī : kasb, motif et responsabilité », Philosophie de la nature).",
+        },
+        {
+          b: "piege",
+          titre: "Trois thèses, trois noms",
+          t: "Confondre (A), (B) et (C), c'est faire d'al-Ījī un déterministe radical, que ses textes ne soutiennent pas, ou au contraire effacer la vraie différence avec les muʿtazilites. Le point de désaccord avec eux est (A), non (B).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Formule d'al-Rāzī : contraint ou arbitraire, donc pas de ḥusn ni de qubḥ rationnels (dilemme constructif).",
+            "Al-Ījī reprend l'argument sous une forme abrégée, avec le dāʿī comme prémisse ilzāmiyya.",
+            "Les premiers ashʿarites niaient la contrainte (al-Bāqillānī) ; c'est al-Rāzī qui l'a fortement soutenue.",
+            "Al-Ījī soutient l'inefficacité du pouvoir créé (A), non l'absence de choix (B).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "positions",
+      titre: "Les positions muʿtazilites selon al-Ījī",
+      blocs: [
+        {
+          b: "p",
+          t: "Pour réfuter les muʿtazilites, al-Ījī commence par exposer leurs thèses. La méthode d'équité est la même que dans le chapitre voisin : présenter leurs arguments tels qu'il les formule, puis les confronter à leurs propres livres. On ne répète pas ici la théorie des aspects, étudiée dans « Les muʿtazilites : aspects et valeur objective » ; on dit ce qu'al-Ījī en retient.",
+        },
+        { b: "h", t: "Deux formulations de la position générale" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Dans les Mawāqif (324) : valeur par un aspect", t: "L'acte a un aspect (*wajh*) qui le rend ḥasan ou qabīḥ. Cet aspect se connaît de trois façons : par évidence (*ḍarūra* : le ḥusn de la vérité profitable, le qubḥ du mensonge nuisible) ; par spéculation (*naẓar* : le ḥusn de dire vrai même à ses dépens, le qubḥ de mentir même à son profit) ; par la Loi (pour les cas qu'aucun raisonnement n'atteint : l'exemple des deux jours de jeûne est dans « Ḥusn et qubḥ : définitions et trois sens »)." },
+            { titre: "Dans le Sharḥ Mukhtaṣar al-Muntahā (2/35) : valeur par soi", t: "Les actes sont ḥasan ou qabīḥ « par eux-mêmes » (*li-dhātihā*), non par des aspects ; la connaissance reste évidente, spéculative ou légale. Il faut donc distinguer la valeur **par soi** (intrinsèque) et la valeur **par aspects**, que le premier texte laisse se confondre." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "Les polémistes homogénéisent",
+          t: "Al-Ījī attribue parfois une seule position à toute l'école. Il n'est pas le seul : al-Āmidī (*Ghāyat al-marām*, 233) leur prête la valeur intrinsèque, tandis qu'al-Rāzī (*Maṭālib*, 3/338) leur prête des aspects. Une accusation globale (« les muʿtazilites disent que… ») est donc suspecte ; il faut chaque fois demander quel muʿtazilite, et quel texte.",
+        },
+        { b: "h", t: "Trois familles" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Les premiers muʿtazilites : valeur intrinsèque aux deux pôles", t: "Ḥusn et qubḥ sont intrinsèques à l'acte. C'est un objectivisme **fort**. Voir ci-dessous pour leur identité." },
+            { titre: "Abū al-Ḥusayn al-Baṣrī : qubḥ intrinsèque, ḥusn par défaut", t: "Seul le qubḥ est un attribut inhérent à l'acte. C'est un objectivisme **asymétrique**. Voir la section qui lui est consacrée." },
+            { titre: "Les jubbāʾites : valeur par aspects et considérations", t: "Pas de valeur intrinsèque ; ḥusn et qubḥ viennent d'aspects (*wujūh*) et de considérations (*iʿtibārāt*). C'est un objectivisme **relationnel**. Exemple d'al-Ījī : frapper un orphelin est ḥasan si c'est pour le corriger, qabīḥ si c'est pour le tourmenter ; le coup est l'acte, l'aspect (correction ou torture) fait la valeur. Les jubbāʾites sont Abū ʿAlī al-Jubbāʾī (m. 303/915) et ses disciples, dont son fils Abū Hāshim (m. 321/933)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "« Considérations » n'est pas « relatif à l'agent »",
+          t: "Chez les jubbāʾites, les aspects et considérations ne rendent pas la valeur relative à l'observateur ni changeante selon les personnes : l'aspect détermine **nécessairement** la valeur de l'acte. Ce qui n'est pas « réel », c'est la propriété qui la détermine : elle n'est pas une propriété inhérente qui accompagnerait l'acte en toute circonstance. Une propriété « réelle » au sens d'al-Ījī est celle qui appartient à l'acte dans tous les cas : mentir, s'il avait un qubḥ inhérent, serait qabīḥ partout.",
+        },
+        { b: "h", t: "Qui sont « les premiers muʿtazilites » ?" },
+        {
+          b: "p",
+          t: "Al-Ījī n'indique pas de noms. La thèse en propose, en insistant sur la rareté des sources : on ne sait des premiers muʿtazilites que ce qu'en disent des hérésiographes ou leurs adversaires. Le nom le plus sûr est celui d'**Abū al-Qāsim al-Kaʿbī** (m. 319/931), chef de l'école de Bagdad de son temps, dont la position est rapportée par ʿAbd al-Jabbār lui-même (m. 415/1025). Dans le *Sharḥ al-uṣūl al-khamsa* (309-310), celui-ci oppose les deux écoles : selon Bassora, le qabīḥ est qabīḥ par un aspect, comme l'injustice ; selon Abū al-Qāsim, il l'est par son attribut propre et par lui-même. Certains modernes y ajoutent Abū al-Hudhayl al-ʿAllāf et al-Naẓẓām, de Bassora, et Abū Jaʿfar al-Iskāfī, de Bagdad.",
+        },
+        {
+          b: "p",
+          t: "La conclusion historique est prudente. La valeur intrinsèque est restée la position de savants isolés, des deux écoles ; ʿAbd al-Jabbār, à la tête de l'école de Bassora, la critique. Al-Kaʿbī est le dernier grand représentant de l'école de Bagdad, dont la fondation est attribuée à Bishr b. al-Muʿtamir au début du IIIᵉ siècle de l'hégire : lui attribuer cette thèse, c'est donc viser une école de courte durée. Ni le « réalisme essentialiste » n'est la doctrine générale des muʿtazilites, ni l'argument d'al-Ījī n'est dirigé contre l'école de Bagdad en tant que telle : il vise des savants des deux écoles.",
+        },
+        { b: "h", t: "Deux autres réponses d'al-Ījī aux muʿtazilites" },
+        {
+          b: "p",
+          t: "Al-Ījī rejette d'abord une **connaissance nécessaire** que les muʿtazilites invoquent pour prouver que Dieu ne fait pas le qabīḥ : celui qui sait qu'un acte est qabīḥ et qui n'en a pas besoin s'en abstient certainement (*Sharḥ Mukhtaṣar*, 2/79). Il la refuse pour deux raisons : le savoir moral n'est pas intuitif (il vient de la Loi), et ḥusn et qubḥ, pris au sens des actes humains, ne s'appliquent pas aux actes divins. Les débats sur Dieu et le qabīḥ sont dans « Dieu, obligation et mensonge divin ».",
+        },
+        {
+          b: "p",
+          t: "Il oppose ensuite à tous les muʿtazilites, et aux jubbāʾites en particulier, un second argument. Le premier, tiré de la nature de la « demande » divine, est exposé dans « Les muʿtazilites : aspects et valeur objective ». Le voici, en prémisses et conclusion (*Sharḥ Mukhtaṣar*, 2/71).",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si les aspects fondent la valeur, les deux côtés d'un acte (le faire, l'omettre) ne sont pas égaux quant au jugement.",
+            "Si l'un des côtés l'emporte, juger selon l'autre serait qabīḥ, donc impossible pour Dieu.",
+            "Donc le jugement divin est nécessité par le côté prépondérant : sa liberté est niée, ce qui est faux.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Ce second argument suppose que Dieu *ne puisse pas* ordonner le contraire du côté prépondérant. Or tous reconnaissent que Dieu ne fait pas le qabīḥ ; ce qui diffère, ce sont les raisons : pour les ashʿarites, le qubḥ n'est pas concevable à l'égard de Dieu, pour les muʿtazilites il est exclu par sa justice et sa sagesse. L'école de Bassora, selon ʿAbd al-Jabbār (*al-Mughnī*, 6/128), admet même que Dieu a le *pouvoir* de faire le qabīḥ, et explique qu'Il ne le choisit jamais par sa science complète et sa suffisance. L'argument est donc faible contre elle : il n'atteint que ceux qui nient ce pouvoir.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Al-Ījī rapporte deux formulations muʿtazilites : valeur par un aspect (Mawāqif) et valeur par soi (Sharḥ Mukhtaṣar).",
+            "Trois familles : premiers muʿtazilites (intrinsèque), Abū al-Ḥusayn (qubḥ seul), jubbāʾites (aspects).",
+            "La valeur intrinsèque est une position minoritaire et ancienne, critiquée à Bassora même.",
+            "Second argument contre les aspects : il nierait la liberté du jugement divin ; faible contre ceux qui accordent à Dieu le pouvoir du qabīḥ.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "valeur-intrinseque",
+      titre: "Séparabilité, mensonge et abrogation",
+      blocs: [
+        {
+          b: "p",
+          t: "Contre les premiers muʿtazilites, al-Ījī dispose d'arguments qui ne touchent plus à la liberté mais à la **nature** de la valeur. Le schéma général de l'argument de la contingence est dans « Ḥusn et qubḥ : définitions et trois sens » ; on étudie ici la forme précise que lui donne al-Ījī. La notion de propriété essentielle (*dhātī*) y est définie par le critère de séparabilité : voir « Substance, accident, matière et forme » (Métaphysique).",
+        },
+        { b: "h", t: "L'argument de la séparabilité" },
+        {
+          b: "p",
+          t: "C'est l'argument principal de l'école ashʿarite contre la valeur intrinsèque, qu'al-Ījī adopte (*Mawāqif*, 325 ; *Sharḥ Mukhtaṣar*, 2/36). Il est explicite : si le qubḥ du mensonge était intrinsèque, il ne pourrait pas être conçu séparé de lui, car ce qui est essentiel à une chose ne s'en sépare pas ; or il l'est.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si le qubḥ du mensonge était intrinsèque (*dhātī*), il serait inséparable du mensonge, comme ce qui est essentiel à une chose ne se sépare pas d'elle.",
+            "Il existe des cas où mentir est ḥasan : mentir pour sauver la vie d'un prophète est même obligatoire, pour les deux écoles.",
+            "Donc le qubḥ n'est pas intrinsèque au mensonge.",
+          ],
+        },
+        {
+          b: "argument",
+          l: "prop",
+          premisses: ["p → q", "¬q"],
+          conclusion: "¬p",
+          legende: "Modus tollens. $p$ : le qubḥ est intrinsèque au mensonge. $q$ : le mensonge est qabīḥ en toute circonstance. La première prémisse dit que l'essentiel est constant ; la seconde est l'exemple du prophète. Attention au sens inverse : de la constance ($q$) on ne peut pas conclure l'essence ($p$) ; l'argument ne le fait pas.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi un prophète ? On suppose l'innocent poursuivi : dire la vérité reviendrait à aider le meurtrier d'un innocent, ce qui est intrinsèquement qabīḥ. L'infaillibilité étant essentielle à la prophétie pour les deux écoles, le cas est sans ambiguïté : l'accord des adversaires sur l'obligation de mentir est précisément ce qui fait la force de l'argument.",
+        },
+        {
+          b: "argument",
+          l: "po",
+          premisses: ["∀x(M(x) → Q(x))", "∃x(M(x) ∧ S(x) ∧ H(x))", "∀x ¬(Q(x) ∧ H(x))"],
+          conclusion: "⊥",
+          legende: "La reconstruction fine. $M(x)$ : x est un mensonge. $S(x)$ : x sauve la vie d'un prophète. $Q(x)$ : x est qabīḥ. $H(x)$ : x est ḥasan. La première prémisse est « mentir est toujours qabīḥ », la deuxième « mentir pour sauver un prophète est ḥasan », la troisième dit que ḥasan et qabīḥ s'excluent. Les trois ne peuvent pas être vraies ensemble. La troisième prémisse, tacite dans le texte, est celle que contestera al-Fanārī (section suivante).",
+        },
+        {
+          b: "p",
+          t: "Pour échapper à la contradiction, un muʿtazilite a deux issues. (a) Nier la première prémisse : mentir n'est pas toujours qabīḥ, ce qui est exactement ce que dit la théorie des aspects. (b) La garder et sauver le prophète autrement, par **l'insinuation** (*taʿrīḍ*) : une parole à double sens qui évite le mensonge strict, selon l'adage « l'allusion dispense du mensonge ». Al-Jurjānī réplique que si l'interrogateur pose sa question avec assez de précision, aucune insinuation n'est possible : le cas reste intact. Al-Ījī lui-même ne limite pas l'exemple au mensonge : d'autres actes sont tantôt ḥasan, tantôt qabīḥ selon les circonstances.",
+        },
+        {
+          b: "def",
+          titre: "taʿrīḍ (insinuation, restriction mentale)",
+          t: "Le **taʿrīḍ** est le fait de tenir un propos qui, pris à la lettre, est vrai ou équivoque, mais que l'auditeur comprendra autrement : on le rapproche de la restriction mentale de la casuistique chrétienne. L'adage cité en fait une porte de sortie légitime entre le mensonge et la vérité qui livre.",
+        },
+        {
+          b: "rem",
+          titre: "Un parallèle kantien",
+          t: "L'exemple a une cousine fameuse : l'homme à la porte, qui demande où se cache l'ami poursuivi. Emmanuel Kant défend l'interdiction du mensonge même alors, dans *Sur un prétendu droit de mentir par humanité* (1797), en réponse à une objection de Benjamin Constant. Le cas arabe et le cas kantien ont la même structure, avec des réponses opposées : al-Ījī conclut que la valeur varie, Kant que le devoir de véracité est absolu. Ce n'est pas une influence, seulement un rapprochement de problème ; voir « Déontologie et conséquentialisme » (Morale).",
+        },
+        { b: "h", t: "La voie de la plupart des ashʿarites" },
+        {
+          b: "p",
+          t: "Selon Ibn Qayyim (*Miftāḥ dār al-saʿāda*, 2/926), adversaire des ashʿarites, c'est la voie (*maslak*) de la plupart d'entre eux : al-Bāqillānī, al-Juwaynī, al-Rāzī. Si la valeur était intrinsèque, elle ne varierait pas selon les circonstances, les relations (*mutaʿalliq*) et le temps ; de plus, l'abrogation serait impossible, car ce qui est essentiel à une entité demeure tant que l'entité demeure. Al-Bāqillānī (*Tamhīd al-awāʾil*) raisonne de même : si un acte avait un dommage intrinsèque, il serait qabīḥ pour tous les agents et en tous lieux. Le « dommage » dont il parle est le pur dommage, synonyme d'injustice (*ẓulm*), que ʿAbd al-Jabbār définit comme tout dommage sans bénéfice, qui n'empêche pas un plus grand dommage et qui n'est pas mérité (*Sharḥ al-uṣūl al-khamsa*, 347 ; voir « Les muʿtazilites : aspects et valeur objective »).",
+        },
+        {
+          b: "p",
+          t: "En reprenant l'argument de la tradition, al-Ījī marque sa fidélité à l'école : son originalité est de choix et de formulation, non de doctrine. Il écarte ailleurs d'autres arguments de ses prédécesseurs et garde les plus défendables, comme le rappelle « L'éthique du kalām : cadre, sources et auteurs ».",
+        },
+        { b: "h", t: "L'argument de l'abrogation" },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Si ḥusn et qubḥ sont essentiels à l'acte, ils durent aussi longtemps que l'acte.",
+            "Or la Loi connaît l'abrogation (*naskh*) : un même acte passe du commandé au non commandé, ou à l'interdit, par décision de la Loi.",
+            "Donc la valeur n'est pas essentielle à l'acte.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Le naskh dans le Coran",
+          t: "« مَا نَنسَخْ مِنْ ءَايَةٍ أَوْ نُنسِهَا نَأْتِ بِخَيْرٍ مِّنْهَآ أَوْ مِثْلِهَآ أَلَمْ تَعْلَمْ أَنَّ ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ » (Coran 2:106). Traduction : « Tout verset que Nous abrogeons ou que Nous faisons oublier, Nous en apportons un meilleur ou un semblable. Ne sais-tu pas que Dieu est puissant sur toute chose ? » Un exemple classique est le changement de direction de la prière : d'abord vers Jérusalem, puis vers la Mosquée sacrée (Coran 2:142-150). L'acte matériel (se tourner vers Jérusalem) n'a pas changé ; son statut, si.",
+        },
+        {
+          b: "p",
+          t: "La portée de l'argument se mesure à l'adversaire. Les premiers muʿtazilites devraient dire qu'une valeur essentielle ne peut pas être abrogée. Mais les jubbāʾites admettent qu'un acte devienne ḥasan ou qabīḥ selon l'aspect qui s'y attache ou s'en détache, et que le naskh change les aspects (par exemple l'intérêt des fidèles) sans changer l'acte. L'argument ne les touche donc pas : al-Jurjānī le dit expressément à propos de l'argument voisin de « demain ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Séparabilité : si le qubḥ du mensonge était intrinsèque, il serait inséparable ; mentir pour sauver un prophète est ḥasan ; donc non intrinsèque (modus tollens).",
+            "La reconstruction fine exige trois prémisses : mentir est toujours qabīḥ ; mentir pour sauver un prophète est ḥasan ; ḥasan et qabīḥ s'excluent.",
+            "Issues muʿtazilites : nier la première (aspects), ou sauver le prophète par l'insinuation (réponse d'al-Jurjānī : une question précise la rend impossible).",
+            "Abrogation : une valeur essentielle ne pourrait pas être abrogée ; valable contre les premiers muʿtazilites, non contre les jubbāʾites.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "arguments-fragiles",
+      titre: "Deux arguments plus fragiles et le bilan",
+      blocs: [
+        { b: "h", t: "« Je mentirai demain »" },
+        {
+          b: "p",
+          t: "Le deuxième argument contre la valeur intrinsèque est une variante du Menteur (voir « Le Menteur et ses variantes », dans « Paradoxes et vérité »). Al-Ījī l'énonce dans son commentaire du *Muntahā* : si la valeur intrinsèque était vraie, elle conduirait à deux contradictoires vraies ensemble. La clarification est donnée par un homme qui dit : « Je mentirai demain. » La thèse reconstruit le raisonnement ainsi.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Supposons que dire vrai soit intrinsèquement ḥasan et mentir intrinsèquement qabīḥ.",
+            "Demain, l'homme ou bien ment, ou bien dit vrai.",
+            "S'il ment, il accomplit ce qu'il avait annoncé : son annonce devient vraie, et son acte réunit un mensonge (qabīḥ) et un dire vrai (ḥasan).",
+            "S'il dit vrai, il contredit son annonce : son annonce était fausse, et son acte réunit un dire vrai et un mensonge.",
+            "Dans les deux cas, ḥusn et qubḥ, qui s'excluent, sont attribués ensemble au même acte : contradiction.",
+            "Donc le dire vrai n'est pas intrinsèquement ḥasan, et le mensonge n'est pas toujours qabīḥ.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le texte d'al-Ījī est très elliptique et la reconstruction n'est pas la seule possible ; elle suffit pour voir l'ossature, celle d'un dilemme qui aboutit à une contradiction, comme l'argument de la contrainte. Al-Ījī n'y tient pas : il l'admet comme argument dans son commentaire du *Muntahā*, mais, dans les *Mawāqif*, il le prête aux ashʿarites en général sans s'y appuyer fortement, et il le critique ailleurs.",
+        },
+        {
+          b: "p",
+          t: "Deux critiques sont rapportées. Al-Fanārī (Ḥasan al-Fanārī, auteur du XVᵉ siècle ; à ne pas confondre avec le logicien Muḥammad b. Ḥamza al-Fanārī, de la même époque) objecte que les partisans de la valeur intrinsèque ne jugent pas impossible qu'un acte porte ḥusn et qubḥ à la fois, par deux attributs inhérents qui lui appartiennent comme genre ou comme attribut propre : l'acte de mentir peut être qabīḥ en tant que mensonge et ḥasan en tant que sauvetage. Il nie ainsi la troisième prémisse du schéma précédent, celle de l'exclusion. Al-Jurjānī maintient que l'argument reste valable contre les premiers muʿtazilites, mais qu'il est faible contre les jubbāʾites, qui admettent qu'une même chose soit ḥasan et qabīḥ selon les aspects.",
+        },
+        { b: "h", t: "L'accident sur l'accident" },
+        {
+          b: "p",
+          t: "Le troisième argument, tiré de la thèse ontologique « un accident ne subsiste pas sur un accident », est reconstruit en six prémisses et une conclusion, avec les critiques d'al-Ījī lui-même, d'al-Jurjānī et la défense d'al-Āmidī, dans « Substance, accident, matière et forme » (section « L'accident et le débat d'al-Ījī ») ; on ne le répète pas. Deux repères pour le lire dans ce chapitre. D'abord, la prémisse I (la valeur n'est pas identique à l'acte) se prouve par un argument de conception : on peut concevoir l'acte sans concevoir sa valeur, ce qui est la forme, appliquée à la pensée, du principe d'indiscernabilité des identiques. Ensuite, le résultat réel est que la valeur n'est pas **inhérente** à l'acte, non qu'elle n'est pas **essentielle** : la phrase finale de la thèse (« additionnels, non intrinsèques ») confond ces deux sens de « intrinsèque ».",
+        },
+        {
+          b: "p",
+          t: "Al-Ījī lui-même en tient la prémisse II (l'existence ontologique de la valeur) pour le point faible : la même preuve, appliquée à la contingence de l'acte, montrerait que la contingence n'est pas inhérente à l'acte. Al-Jurjānī attaque la prémisse V : qu'un accident ne puisse subsister sur un accident n'est pas démontré. Ces défauts font que l'argument est tenu pour faible.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La séparabilité : l'argument fort", t: "C'est l'argument principal et traditionnel de l'école. Il vise les premiers muʿtazilites ; il ne touche ni les jubbāʾites ni ceux qui acceptent qu'une valeur varie selon l'aspect." },
+            { titre: "« Je mentirai demain » : l'argument fort, mais à demi retenu", t: "Al-Ījī le soutient dans le commentaire du *Muntahā*, le prête aux ashʿarites dans les *Mawāqif*. Il dépend de l'exclusion entre ḥusn et qubḥ, que les partisans de l'intrinsèque peuvent contester." },
+            { titre: "L'accident sur l'accident : l'argument faible", t: "Al-Ījī le nomme faible en plusieurs endroits ; il repose sur deux prémisses (II et V) que l'on peut refuser. Al-Āmidī, au contraire, le défend." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "« Demain » : un dilemme qui réunit ḥusn et qubḥ sur un même acte ; al-Fanārī nie leur incompatibilité, al-Jurjānī limite la portée aux premiers muʿtazilites.",
+            "Accident : valide mais faible ; le résultat est la non-inhérence de la valeur, non sa non-essentialité.",
+            "Bilan : séparabilité (fort), « demain » (fort mais à demi retenu), accident (faible).",
+          ],
+        },
+      ],
+    },
+    {
+      id: "abu-husayn",
+      titre: "Abū al-Ḥusayn al-Baṣrī",
+      blocs: [
+        {
+          b: "def",
+          titre: "Abū al-Ḥusayn al-Baṣrī",
+          t: "Muḥammad b. ʿAlī, dit Abū al-Ḥusayn al-Baṣrī (m. 436/1044), disciple de ʿAbd al-Jabbār et figure indépendante de l'école de Bassora, est l'un des grands théoriciens de la théorie du droit (uṣūl al-fiqh). Son livre principal est *al-Muʿtamad fī uṣūl al-fiqh*. Il est rangé avec ʿAbd al-Jabbār parmi les muʿtazilites de Bassora ; son maître soutenait la théorie des aspects, ce qui rend vraisemblable qu'il l'ait suivi, mais la lecture d'al-Ījī est différente : voir plus bas.",
+        },
+        { b: "h", t: "La classification d'al-Ījī" },
+        {
+          b: "p",
+          t: "Selon al-Ījī, seul le qabīḥ a chez lui un attribut inhérent, non le ḥasan. Al-Kirmānī en tire que la position n'échappe pas à la valeur intrinsèque : dès qu'un des deux pôles est tiré de l'essence de l'acte, on parle encore de valeur intrinsèque, et la position retombe dans la première catégorie. Al-Jurjānī lit l'asymétrie ainsi : l'acte n'a pas besoin d'un attribut pour être ḥasan ; l'absence de l'attribut de qubḥ suffit. La valeur positive est par défaut, comme la santé est l'absence de maladie ; seul le qubḥ exige une propriété réelle.",
+        },
+        { b: "h", t: "Sa définition du qabīḥ" },
+        {
+          b: "def",
+          titre: "qabīḥ selon Abū al-Ḥusayn",
+          t: [
+            "Le **qabīḥ** est l'acte que l'agent n'est pas fondé à accomplir alors qu'il en a le pouvoir et la connaissance (*Muʿtamad*, 1/365). Le mot *mutamakkin* exprime la capacité : c'est la condition qui exclut l'acte contraint (Jurjānī, 8/205).",
+            "Al-Ījī la tient pour la meilleure définition muʿtazilite, et il en tire : l'auteur de l'acte mérite le blâme, donc l'acte a une propriété qui le rend blâmable.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le blâme suppose trois conditions : la **capacité**, la **connaissance** du qubḥ et l'**intention** de l'accomplir. L'ignorance et la coercition excusent. On y reconnaît les trois conditions de l'imputabilité que les juristes connaissent ; la logique déontique en étudie la face formelle dans « Les cinq qualifications ». En contrepartie, la définition du **ḥasan** est privative : ce qui n'a pas de propriété qui cause le blâme (*Muʿtamad*, 1/365).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Qabīḥ", t: "L'injustice, l'ignorance, le mensonge, la mécréance en sont les exemples d'Abū al-Ḥusayn. Le qubḥ est une propriété de l'acte." },
+            { titre: "Ḥasan préférable", t: "L'acte dont l'accomplissement est rationnellement préférable à l'omission : il possède une propriété de ḥusn. C'est le nécessaire (*wājib*)." },
+            { titre: "Ḥasan simplement permis", t: "L'acte qui n'est pas préférable à son omission : il est ḥasan par absence de la propriété de qubḥ. C'est le permis (*mubāḥ*)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces définitions, prises dans leur contexte (*Muʿtamad*, 1/365-371 et 1/868), s'appliquent aux actes légalement obligatoires et se transposent au rationnel : pour Abū al-Ḥusayn, le ḥusn et le qubḥ légaux et rationnels ont les mêmes définitions. Il ne limite pourtant pas la connaissance de ces propriétés à la Loi : la raison découvre par elle-même le statut de certains actes, la révélation celui des autres. C'est le modèle muʿtazilite de la complémentarité de la raison et de la révélation.",
+        },
+        { b: "h", t: "Aspects ou valeur intrinsèque ?" },
+        {
+          b: "p",
+          t: "La thèse examine si la propriété de qubḥ est inhérente à certaines actions chez lui, et elle trouve deux indices opposés.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "En faveur des aspects", t: "Il emploie le mot *wajh* : bénéficier des biens de la terre est rationnellement ḥasan s'il est dépourvu des aspects de qubḥ et des signes de dommage (*Muʿtamad*, 1/870). Les aspects de qubḥ font passer d'un ḥusn pur à un qubḥ. Mais l'indice est insuffisant : il ne précise pas la nature des aspects." },
+            { titre: "En faveur de l'intrinsèque", t: "Il écrit que mentir est qabīḥ quel que soit son aspect, même lié à des bénéfices ou préventif de dommages (*Muʿtamad*, 1/869-870) : un qubḥ inhérent et inchangeable. Cette citation soutient la lecture d'al-Ījī." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La conclusion nuancée de la thèse : al-Ījī est « apparemment précis » ; la position qu'il attribue à Abū al-Ḥusayn a des appuis dans le *Muʿtamad*, mais d'autres passages empêchent de la lui attribuer sans réserve. La position sur le mensonge rapproche Abū al-Ḥusayn de Kant (interdiction absolue du mensonge), sans qu'on puisse en dire plus. Elle le rend en tout cas la cible de l'argument de la séparabilité : le cas du prophète est précisément un cas où mentir est ḥasan.",
+        },
+        {
+          b: "rem",
+          titre: "Pourquoi al-Ījī n'a pas d'argument propre contre lui",
+          t: "Al-Ījī ne dirige aucun argument spécifique contre Abū al-Ḥusayn : réfuter les premiers muʿtazilites revient à prouver l'inexistence de toute propriété inhérente des actions qabīḥ en général. C'est une économie d'argumentation. Elle a un coût : si la valeur positive est par défaut, la réfutation devait montrer que *même* le qubḥ n'est pas inhérent, ce que seul le cas du prophète établit.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Abū al-Ḥusayn (m. 436/1044), disciple de ʿAbd al-Jabbār ; selon al-Ījī, seul le qubḥ est inhérent à l'acte.",
+            "Al-Kirmānī : un seul pôle intrinsèque suffit pour parler de valeur intrinsèque ; al-Jurjānī : le ḥusn est par défaut, comme la santé.",
+            "Définition du qabīḥ : l'acte que l'agent, capable et connaissant, n'a pas le droit d'accomplir ; trois conditions du blâme : capacité, connaissance, intention.",
+            "Le Muʿtamad fournit des indices pour les aspects et pour l'intrinsèque ; al-Ījī est « apparemment précis ».",
+          ],
+        },
+      ],
+    },
+    {
+      id: "retribution",
+      titre: "Motif contraignant, rétribution et bilan",
+      blocs: [
+        {
+          b: "rem",
+          titre: "Un ordre de dépendance",
+          t: "La question de la rétribution dépend de la réponse donnée à celle-ci : le bien et le mal sont-ils objectifs et connaissables par la raison ? Si oui, l'argument de la rétribution devient fort ; si non, il tombe. C'est pourquoi on l'aborde ici, à la fin du chapitre, et non avant.",
+        },
+        { b: "h", t: "Louange et blâme : le siège et l'agent" },
+        {
+          b: "p",
+          t: "L'argument du motif contraignant provoque une objection muʿtazilite sur la responsabilité (*Mawāqif*, 314) : sans agent indépendant, le taklīf et l'enseignement moral (*taʾdīb*) tombent, et la louange, le blâme, la récompense et la punition sont vains.",
+        },
+        {
+          b: "argument",
+          l: "prop",
+          premisses: ["¬p → ¬q", "¬q → ¬r", "r"],
+          conclusion: "p",
+          legende: "L'objection sur la responsabilité. $p$ : l'homme est un agent indépendant. $q$ : l'homme est responsable. $r$ : le taklīf, la louange, le blâme, la récompense et la punition ne sont pas vains. Sans agent indépendant, pas de responsabilité ; sans responsabilité, tout cela est vain ; or ce n'est pas vain. La forme est valide (un enchaînement de contraposées) : la discussion porte sur la première prémisse.",
+        },
+        {
+          b: "p",
+          t: "Al-Ījī ne répond qu'à la seconde partie de l'objection, l'inutilité de la louange et du blâme. Il dit que la louange et le blâme sont dus à l'homme comme **siège** (*maḥalliyya*) et non comme **agent** (*fāʿiliyya*) : on loue ou on blâme quelqu'un pour sa beauté ou sa laideur, sa solidité ou son défaut. Louer quelqu'un pour sa bonté, c'est le louer comme le lieu d'une qualité, comme on loue un beau visage. Al-Jurjānī (8/172) explique la similitude par l'inefficacité du pouvoir humain : ce pouvoir ne cause pas non plus la beauté physique.",
+        },
+        {
+          b: "p",
+          t: "On peut objecter qu'on ne loue pas un visage comme on loue un acte, car la beauté n'est pas liée à l'intention. Al-Kirmānī répond que l'acte humain diffère du mouvement d'une chose inanimée : il est joint (*muqārin*) au pouvoir créé et à l'acquisition (*kasb*). La thèse en conclut que cette réponse, si provocante soit-elle, n'est pas une preuve que la compulsion est maintenue : être le siège d'un acte, comme on est le siège de sa beauté, ne signifie pas qu'on n'ait pas de choix. Cette ambiguïté est reprise plus bas.",
+        },
+        { b: "h", t: "La rétribution comme habitude" },
+        {
+          b: "p",
+          t: "Les muʿtazilites tirent une conséquence de l'objectivité de la valeur : si les actes sont objectivement ḥasan ou qabīḥ, Dieu doit récompenser et punir, sous peine de contredire sa sagesse. L'Écriture, disent-ils, renforce la conclusion : Dieu a promis de punir ; ne pas punir serait mentir ; or le mensonge est rationnellement impossible pour Lui. Cette thèse est le troisième des cinq principes muʿtazilites, selon l'ordre de ʿAbd al-Jabbār : l'unicité (*tawḥīd*), la justice (*ʿadl*), la promesse et la menace (*al-waʿd wa-l-waʿīd*), la position intermédiaire (*al-manzila bayna l-manzilatayn*), l'ordre du bien et l'interdiction du mal (*al-amr bi-l-maʿrūf*).",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Dieu a annoncé qu'Il punirait les pécheurs.",
+            "Ne pas punir serait un mensonge.",
+            "Le mensonge est rationnellement impossible pour Dieu.",
+            "Donc Dieu punit nécessairement.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les ashʿarites répondent que la relation entre les actes et la rétribution est **habituelle** (*ʿādiyya*) : elle n'a pas d'implication rationnelle, comme on ne demande pas pourquoi Dieu a créé la combustion après le contact du feu plutôt qu'avant (*Mawāqif*, 314). La menace peut être restreinte ou pardonnée : on ne peut pas poser la valeur du pardon par la raison. Al-Ījī distingue la promesse, dont la rupture est un défaut, de la menace, dont l'inexécution est louable aux yeux des sages (*Mawāqif*, 387). Les débats sur la peine, le pardon et l'éternité sont étudiés dans « Obligation et pouvoir ; rétribution ».",
+        },
+        {
+          b: "def",
+          titre: "qiyās al-ghāʾib ʿalā l-shāhid",
+          t: "Le **qiyās al-ghāʾib ʿalā l-shāhid** est l'analogie qui juge l'invisible (*al-ghāʾib*, Dieu) d'après le visible (*al-shāhid*, les créatures). Les deux écoles se la reprochent. Selon la thèse, al-Ījī la commet quand il juge louable à l'égard de Dieu ce qui est louable entre humains (ne pas exécuter sa menace), ce que les ashʿarites reprochent aux muʿtazilites (al-Āmidī, *Abkār al-afkār*, 2/414). Sur l'analogie comme schéma d'argumentation et son sophisme, voir « Les schémas d'argumentation, un par un » (Argumentation formelle) ; sur le tamthīl, voir « Induction, analogie, absurde » (La logique arabe classique).",
+        },
+        { b: "h", t: "Bilan : ce que l'argument établit" },
+        {
+          b: "p",
+          t: "Al-Ījī justifie sa thèse par la différence de statut : Dieu est le créateur et le propriétaire, nous sommes créés et serviteurs. L'argument du motif contraignant n'est qu'un argument polémique, destiné à nier l'indépendance de l'homme. L'acquisition (*kasb*) ne le prive pas du choix : elle nie seulement l'efficacité de son pouvoir, sans toucher à sa responsabilité.",
+        },
+        {
+          b: "rem",
+          titre: "L'ambiguïté du kasb",
+          t: "L'ambiguïté vient de ce que le kasb exige un pouvoir créé, puis nie son efficacité. Si ce pouvoir n'a aucun effet, en quoi l'acquisition appartient-elle au serviteur ? La thèse propose qu'al-Ījī traite le choix humain comme un être de raison (*amr iʿtibārī*) : il peut alors exister sans concurrencer la toute-puissance, et la non-efficacité du pouvoir n'établit ni notre autonomie ni la ruine de notre responsabilité. Le détail est dans « Al-Ījī : kasb, motif et responsabilité » (Philosophie de la nature).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Contrainte ou arbitraire", t: "Vise tous les muʿtazilites par l'indépendance de l'agent. Valable seulement avec ses prémisses ilzāmiyya ; portée limitée." },
+            { titre: "Séparabilité, abrogation", t: "Visent les premiers muʿtazilites (valeur intrinsèque) ; faibles contre les jubbāʾites." },
+            { titre: "« Demain », accident", t: "Même cible ; argument à demi retenu, puis argument jugé faible par al-Ījī." },
+            { titre: "Liberté du jugement divin", t: "Vise les jubbāʾites ; faible contre ceux qui accordent à Dieu le pouvoir du qabīḥ." },
+            { titre: "Siège et agent, habitude", t: "Réponses aux objections sur la responsabilité et la rétribution ; elles dépendent de la réponse sur le ḥusn rationnel." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Louange et blâme visent l'homme comme siège de ses actes ; al-Kirmānī le distingue des choses inanimées par le pouvoir créé et le kasb.",
+            "La rétribution est une habitude divine pour les ashʿarites ; l'argument muʿtazilite dépend du ḥusn rationnel.",
+            "Le qiyās al-ghāʾib ʿalā l-shāhid est reproché aux deux écoles.",
+            "Le motif contraignant est un argument polémique ; l'ambiguïté du kasb reste le point sensible.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    // Niveau 1
+    {
+      id: "e01",
+      niveau: 1,
+      notions: ["cadre"],
+      type: "qcm",
+      question: "Que veut établir l'argument principal d'al-Ījī ?",
+      options: [
+        o("Que la raison seule, avant la Loi, ne peut attribuer aucune valeur aux actes au sens du mérite.", "C'est sa thèse centrale : la valeur vient de la Loi, non d'une propriété ou d'un aspect que la raison lirait dans l'acte.", true),
+        o("Que les actes n'ont aucune valeur, même après la Loi.", "Al-Ījī admet la valeur légale ; il la tient même pour la seule vraie valeur éthique des actes humains."),
+        o("Que la raison ne connaît ni la perfection ni la convenance.", "Il concède aux muʿtazilites que les deux premiers sens (perfection, convenance) sont connus par la raison."),
+        o("Que Dieu est soumis à une norme morale extérieure.", "C'est la thèse que les ashʿarites refusent."),
+      ],
+    },
+    {
+      id: "e02",
+      niveau: 1,
+      notions: ["cadre"],
+      type: "vraifaux",
+      affirmation: "Les ashʿarites et les muʿtazilites s'accordent pour dire qu'un acte contraint n'est ni ḥasan ni qabīḥ.",
+      juste: true,
+      pourquoi: "C'est la prémisse commune (H). Le désaccord porte sur l'étendue de la contrainte : les muʿtazilites la limitent à une partie des actes, al-Ījī l'étend à tous.",
+    },
+    {
+      id: "e03",
+      niveau: 1,
+      notions: ["objections"],
+      type: "nombre",
+      question: "Combien d'objections al-Ījī soulève-t-il lui-même contre son argument principal ?",
+      reponse: 4,
+      pourquoi: "Quatre : l'intuition du choix, la même conséquence pour les actes de Dieu, la destruction de la valeur légale, et la difficulté de défendre l'argument contre la compulsion.",
+    },
+    {
+      id: "e04",
+      niveau: 1,
+      notions: ["dilemme"],
+      type: "qcm",
+      question: "Quel mot arabe désigne, dans l'argument de la contrainte, le facteur qui fait pencher la balance en faveur de l'acte ?",
+      options: [
+        o("Murajjiḥ.", "C'est le facteur prépondérant, dont la nécessité est discutée dans l'argument.", true),
+        o("Majbūr.", "*Majbūr* est le contraint, c'est-à-dire l'agent sans choix véritable."),
+        o("Ittifāqī.", "*Ittifāqī* désigne l'acte arbitraire, fortuit, sans cause."),
+        o("Taʿrīḍ.", "Le *taʿrīḍ* est l'insinuation, un procédé qui permet d'éviter le mensonge."),
+      ],
+    },
+    {
+      id: "e05",
+      niveau: 1,
+      notions: ["positions"],
+      type: "nombre",
+      question: "En combien de positions al-Ījī divise-t-il les muʿtazilites sur la valeur ?",
+      reponse: 3,
+      pourquoi: "Trois : les premiers muʿtazilites (valeur intrinsèque), Abū al-Ḥusayn al-Baṣrī (qubḥ seul inhérent), les jubbāʾites (valeur par aspects et considérations).",
+    },
+    {
+      id: "e06",
+      niveau: 1,
+      notions: ["abu-husayn", "positions"],
+      type: "qcm",
+      question: "À qui al-Ījī attribue-t-il la thèse que seul le qubḥ possède un attribut inhérent, et non le ḥusn ?",
+      options: [
+        o("Abū al-Ḥusayn al-Baṣrī.", "C'est la position asymétrique qu'al-Ījī lui prête.", true),
+        o("Abū al-Qāsim al-Kaʿbī.", "Il tient la valeur intrinsèque aux deux pôles, ḥusn et qubḥ."),
+        o("Abū ʿAlī al-Jubbāʾī.", "Il refuse toute valeur intrinsèque et la rapporte aux aspects et aux considérations."),
+        o("Al-Bāqillānī.", "C'est un ashʿarite, adversaire de la valeur intrinsèque."),
+      ],
+    },
+    // Niveau 2
+    {
+      id: "e07",
+      niveau: 2,
+      notions: ["objections", "pouvoir"],
+      type: "qcm",
+      question: "Quelle objection dit : « tu détruis aussi la valeur légale, car un homme contraint ne peut être chargé d'une obligation » ?",
+      options: [
+        o("La troisième.", "Elle dit que nier la valeur rationnelle revient à nier la valeur légale, puisque le taklīf suppose un agent non contraint. La réponse : il suffit qu'existe le pouvoir créé, son efficacité n'est pas requise.", true),
+        o("La première.", "Elle invoque l'expérience intime du choix, non le taklīf."),
+        o("La deuxième.", "Elle étend l'argument aux actes de Dieu."),
+        o("La quatrième.", "Elle demande comment dire que l'homme est contraint et le défendre contre la contrainte."),
+      ],
+    },
+    {
+      id: "e08",
+      niveau: 2,
+      notions: ["formalisation"],
+      type: "validite",
+      premisses: ["p ∨ q", "p → ¬r", "q → ¬r"],
+      conclusion: "¬r",
+      consigne: "p : l'acte est contraint ; q : l'acte est arbitraire ; r : l'acte porte une valeur rationnelle. L'argument d'al-Rāzī est-il valide ?",
+    },
+    {
+      id: "e09",
+      niveau: 2,
+      notions: ["pouvoir"],
+      type: "qcm",
+      question: "Dans la réponse à la première objection, que sait-on nécessairement, selon al-Ījī ?",
+      options: [
+        o("L'existence du pouvoir et du choix en l'homme, non leur efficacité sur l'acte.", "Il distingue l'existence du pouvoir (connue nécessairement) de son efficacité (contestée). L'argument nie la seconde, non la première.", true),
+        o("L'efficacité du pouvoir de l'homme.", "C'est ce que nie al-Ījī, et la connaissance nécessaire ne la couvre pas."),
+        o("Que l'acte est créé par Dieu.", "C'est une thèse de doctrine, non un savoir nécessaire invoqué dans cette réponse."),
+        o("Que le choix de l'homme est une illusion.", "Il ne dit pas que le choix est une illusion : son argument n'est pas contraire à l'intuition du choix."),
+      ],
+    },
+    {
+      id: "e10",
+      niveau: 2,
+      notions: ["separabilite"],
+      type: "qcm",
+      question: "Dans l'argument de la séparabilité : (1) si le qubḥ du mensonge est essentiel, il ne se sépare pas de lui ; (2) ? ; (3) donc le qubḥ n'est pas essentiel. Quelle est la prémisse (2) ?",
+      options: [
+        o("Il existe des cas où mentir n'est pas qabīḥ, par exemple mentir pour sauver la vie d'un prophète.", "C'est la prémisse qui nie la conséquence de (1) : le qubḥ se sépare du mensonge dans ce cas, donc il n'est pas essentiel.", true),
+        o("Le mensonge est toujours qabīḥ.", "Cette prémisse mènerait à la conclusion inverse ; elle est précisément ce que le contre-exemple réfute."),
+        o("Dire la vérité est toujours ḥasan.", "Ce n'est pas la prémisse manquante : l'argument porte sur le qubḥ du mensonge."),
+        o("La Loi interdit le mensonge.", "Cela ne dit rien sur la constance du qubḥ dans toutes les circonstances."),
+      ],
+    },
+    {
+      id: "e11",
+      niveau: 2,
+      notions: ["dilemme", "cadre"],
+      type: "vraifaux",
+      affirmation: "Al-Ījī soutient que le facteur déterminant (dāʿī) est vrai en lui-même.",
+      juste: false,
+      pourquoi: "Il le traite comme une prémisse ilzāmiyya, utile contre les muʿtazilites qui l'acceptent, non comme une vérité qu'il endosse. Il admet même que le choix par la seule volonté est possible (le fuyard au carrefour, les deux coupes).",
+    },
+    {
+      id: "e12",
+      niveau: 2,
+      notions: ["positions"],
+      type: "qcm",
+      question: "« Frapper un orphelin est bon ou mauvais selon l'aspect (correction ou torture). » De quelle famille muʿtazilite est cet exemple chez al-Ījī ?",
+      options: [
+        o("Les jubbāʾites.", "Pour eux la valeur dépend d'un aspect ou d'une considération ; l'exemple de l'orphelin illustre l'aspect qui fait passer l'acte du ḥasan au qabīḥ.", true),
+        o("Les premiers muʿtazilites.", "Ils tiennent la valeur pour intrinsèque : le coup serait toujours qabīḥ, ou toujours ḥasan, en soi."),
+        o("Abū al-Ḥusayn al-Baṣrī.", "Sa position, selon al-Ījī, est celle d'un qubḥ intrinsèque et d'un ḥusn par défaut."),
+        o("Les ashʿarites.", "Ils nient la valeur avant la Loi et ne parlent pas d'aspects fondateurs."),
+      ],
+    },
+    {
+      id: "e13",
+      niveau: 2,
+      notions: ["razi"],
+      type: "vraifaux",
+      affirmation: "L'argument principal d'al-Ījī est une version abrégée de celui d'al-Rāzī.",
+      juste: true,
+      pourquoi: "Al-Rāzī (Arbaʿīn, 1/346-347) formule le dilemme « contraint ou arbitraire ». Al-Ījī le reprend en plus bref, en traitant le dāʿī comme une prémisse ilzāmiyya.",
+    },
+    {
+      id: "e14",
+      niveau: 2,
+      notions: ["abrogation"],
+      type: "qcm",
+      question: "Pourquoi l'abrogation (naskh) est-elle invoquée contre la valeur intrinsèque ?",
+      options: [
+        o("Si la valeur était essentielle à l'acte, elle durerait autant que l'acte ; or la Loi change le statut d'un même acte.", "L'essentiel ne peut pas disparaître tant que la chose demeure ; un acte dont le statut change ne porte donc pas sa valeur par essence.", true),
+        o("Parce que le naskh prouve que la Loi est imparfaite.", "Ce n'est pas l'argument, et les ashʿarites ne soutiennent pas cela."),
+        o("Parce que Dieu ne peut pas changer d'avis.", "L'argument porte sur la nature de la valeur, non sur les changements d'avis divins."),
+        o("Parce que le naskh est rejeté par les muʿtazilites.", "Ils l'admettent comme les ashʿarites ; ils l'expliquent par un changement d'aspects."),
+      ],
+    },
+    // Niveau 3
+    {
+      id: "e15",
+      niveau: 3,
+      notions: ["formalisation"],
+      type: "formaliser",
+      phrase: "Si l'acte est nécessité ou arbitraire, alors il ne porte pas de valeur rationnelle.",
+      dictionnaire: { p: "l'acte est nécessité", q: "l'acte est arbitraire", r: "l'acte porte une valeur rationnelle" },
+      attendue: "(p ∨ q) → ¬r",
+    },
+    {
+      id: "e16",
+      niveau: 3,
+      notions: ["formalisation"],
+      type: "validite",
+      premisses: ["p ∨ q", "p → ¬r"],
+      conclusion: "¬r",
+      consigne: "p : l'acte est contraint ; q : l'acte est arbitraire ; r : l'acte porte une valeur rationnelle. Que se passe-t-il si l'on oublie la seconde implication (q → ¬r) ? L'argument reste-t-il valide ?",
+    },
+    {
+      id: "e17",
+      niveau: 3,
+      notions: ["formalisation", "cadre"],
+      type: "validite",
+      premisses: ["s → r", "(p ∨ q) → ¬r", "p ∨ q"],
+      conclusion: "¬s",
+      consigne: "p : l'acte est nécessité ; q : l'acte est arbitraire ; r : l'agent choisit librement ; s : l'acte porte une valeur rationnelle. Le squelette de l'argument est-il valide ?",
+    },
+    {
+      id: "e18",
+      niveau: 3,
+      notions: ["separabilite"],
+      type: "validite",
+      premisses: ["p → q", "¬q"],
+      conclusion: "¬p",
+      consigne: "p : le qubḥ est intrinsèque au mensonge ; q : le mensonge est qabīḥ en toute circonstance.",
+    },
+    {
+      id: "e19",
+      niveau: 3,
+      notions: ["separabilite"],
+      type: "validite",
+      premisses: ["p → q", "q"],
+      conclusion: "p",
+      consigne: "p : le qubḥ est intrinsèque au mensonge ; q : le mensonge est qabīḥ en toute circonstance. De la constance du qubḥ, peut-on conclure qu'il est intrinsèque ?",
+    },
+    {
+      id: "e20",
+      niveau: 3,
+      notions: ["portee", "objections"],
+      type: "qcm",
+      question: "Selon al-Kirmānī, quels sont les deux obstacles que l'argument du motif prouve contre la valeur rationnelle ?",
+      options: [
+        o("La nécessité d'accomplir ou d'omettre l'acte, et l'inefficacité du pouvoir de l'agent sur son acte.", "C'est sa synthèse : les deux obstacles sont prouvés, sans que le choix inhérent (dhātī) soit nié.", true),
+        o("L'ignorance de l'agent et l'absence de Loi.", "Ce sont des conditions du blâme chez Abū al-Ḥusayn, non les deux obstacles de cette synthèse."),
+        o("Le caractère éternel de la Loi et la contingence du monde.", "Ce sont des thèses de doctrine, non les obstacles à la valeur rationnelle visés ici."),
+        o("L'absence de choix et l'absence de pouvoir.", "Al-Kirmānī précise au contraire que l'argument laisse un choix inhérent et l'existence d'un pouvoir créé."),
+      ],
+    },
+    {
+      id: "e21",
+      niveau: 3,
+      notions: ["abu-husayn"],
+      type: "vraifaux",
+      affirmation: "Selon la lecture d'al-Jurjānī, un acte n'a pas besoin d'un attribut pour être ḥasan chez Abū al-Ḥusayn : l'absence de l'attribut de qubḥ suffit.",
+      juste: true,
+      pourquoi: "Le ḥasan est par défaut ; seul le qubḥ exige une propriété réelle. D'où la définition privative : ce qui n'a pas de propriété qui cause le blâme.",
+    },
+    {
+      id: "e22",
+      niveau: 3,
+      notions: ["razi"],
+      type: "qcm",
+      question: "Qui al-Kawtharī désigne-t-il comme le premier à avoir attribué à al-Ashʿarī la thèse que le serviteur est contraint ?",
+      options: [
+        o("Fakhr al-Dīn al-Rāzī.", "Al-Kawtharī cite al-Bāqillānī, pour qui le serviteur a un kasb et n'est pas majbūr, et en conclut qu'al-Rāzī est le premier à l'avoir dit.", true),
+        o("Al-Bāqillānī.", "Au contraire, il affirme que le serviteur n'est pas contraint."),
+        o("Al-Juwaynī.", "La thèse doute même qu'il ait soutenu le motif nécessitant."),
+        o("ʿAbd al-Jabbār.", "C'est un muʿtazilite, adversaire de la contrainte."),
+      ],
+    },
+    {
+      id: "e23",
+      niveau: 3,
+      notions: ["pouvoir"],
+      type: "vraifaux",
+      affirmation: "Pour les ashʿarites, le taklīf exige que le pouvoir de l'agent soit efficace sur son acte.",
+      juste: false,
+      pourquoi: "C'est la thèse muʿtazilite (taklīf, liberté, efficacité du pouvoir). Pour les ashʿarites il suffit que l'agent possède un pouvoir créé et un choix qui accompagnent l'acte.",
+    },
+    // Niveau 4
+    {
+      id: "e24",
+      niveau: 4,
+      notions: ["demain"],
+      type: "qcm",
+      question: "Quelle prémisse de l'argument « je mentirai demain » al-Fanārī conteste-t-il ?",
+      options: [
+        o("Que ḥusn et qubḥ s'excluent : un acte peut porter les deux par deux attributs inhérents.", "Il soutient que le partisan de l'intrinsèque ne juge pas impossible qu'un acte soit qabīḥ en tant que mensonge et ḥasan en tant que sauvetage.", true),
+        o("Que l'homme dise « je mentirai demain ».", "L'hypothèse de départ n'est pas ce qu'il discute."),
+        o("Que le mensonge existe.", "Il ne nie pas l'existence du mensonge."),
+        o("Que Dieu connaisse l'avenir.", "La question n'est pas posée dans cet argument."),
+      ],
+    },
+    {
+      id: "e25",
+      niveau: 4,
+      notions: ["separabilite"],
+      type: "validite",
+      l: "po",
+      premisses: ["∀x(M(x) → Q(x))", "∀x ¬(Q(x) ∧ H(x))"],
+      conclusion: "¬∃x(M(x) ∧ S(x) ∧ H(x))",
+      consigne: "M(x) : x est un mensonge ; S(x) : x sauve la vie d'un prophète ; Q(x) : x est qabīḥ ; H(x) : x est ḥasan. Si mentir est toujours qabīḥ et si ḥasan et qabīḥ s'excluent, peut-il exister un mensonge ḥasan qui sauve un prophète ?",
+    },
+    {
+      id: "e26",
+      niveau: 4,
+      notions: ["bilan-arguments"],
+      type: "qcm",
+      question: "Quelle prémisse de l'argument de l'accident al-Jurjānī attaque-t-il ?",
+      options: [
+        o("La prémisse V : qu'un accident ne subsiste pas sur un autre accident n'est pas démontré.", "Il note que la preuve de l'impossibilité qu'un accident porte un accident n'a pas été faite.", true),
+        o("La prémisse I : la valeur est identique à l'acte.", "La prémisse I affirme au contraire la non-identité ; ce n'est pas elle qu'il attaque."),
+        o("La prémisse IV : les actes humains sont des accidents.", "La prémisse IV est un postulat concédé par les adversaires."),
+        o("La prémisse II : la valeur n'a pas d'existence ontologique.", "La prémisse II affirme que la valeur existe ; c'est le point faible dénoncé par al-Ījī lui-même."),
+      ],
+    },
+    {
+      id: "e27",
+      niveau: 4,
+      notions: ["bilan-arguments"],
+      type: "qcm",
+      question: "Quelle critique al-Ījī lui-même adresse-t-il à l'argument de l'accident sur l'accident ?",
+      options: [
+        o("La même preuve, appliquée à la contingence de l'acte, montrerait qu'elle n'est pas inhérente à l'acte.", "L'argument prouverait trop : être inhérent n'implique pas être un accident existant ; contingence et occurrence sont des considérations (iʿtibārāt).", true),
+        o("Il est invalide dans sa forme.", "La forme est valide ; le défaut est dans les prémisses."),
+        o("Il suppose que Dieu soit contraint.", "Ce n'est pas la critique d'al-Ījī."),
+        o("Il n'est pas ashʿarite.", "Il est au contraire présenté comme un argument ashʿarite, que défend al-Āmidī."),
+      ],
+    },
+    {
+      id: "e28",
+      niveau: 4,
+      notions: ["liberte-divine"],
+      type: "vraifaux",
+      affirmation: "Le second argument d'al-Ījī contre les aspects (la liberté du jugement divin) vaut contre ceux qui nient que Dieu ait le pouvoir d'ordonner le contraire du côté prépondérant, mais il est faible contre l'école de Bassora.",
+      juste: true,
+      pourquoi: "ʿAbd al-Jabbār admet que Dieu a le pouvoir de faire le qabīḥ ; Il ne le choisit pas à cause de sa science complète et de sa suffisance. La liberté divine est donc préservée à ses yeux.",
+    },
+    {
+      id: "e29",
+      niveau: 4,
+      notions: ["abrogation"],
+      type: "vraifaux",
+      affirmation: "L'argument de l'abrogation vaut aussi bien contre les jubbāʾites que contre les premiers muʿtazilites.",
+      juste: false,
+      pourquoi: "Les jubbāʾites admettent qu'un acte devienne ḥasan ou qabīḥ selon l'aspect qui s'y attache : le naskh change les aspects, non l'essence. Seuls les tenants d'une valeur essentielle sont atteints.",
+    },
+    {
+      id: "e30",
+      niveau: 4,
+      notions: ["demain"],
+      type: "qcm",
+      question: "Dans l'argument « je mentirai demain », que se passe-t-il, d'après la reconstruction, si demain l'homme dit vrai ?",
+      options: [
+        o("Il contredit son annonce : l'annonce était fausse, et son acte réunit un dire vrai et un mensonge.", "Dans les deux branches du dilemme, ḥusn et qubḥ se retrouvent attribués au même acte.", true),
+        o("Il accomplit son annonce : l'annonce devient vraie.", "C'est la branche où il ment demain : il réalise l'annonce, qui est alors vraie."),
+        o("Il n'y a aucune contradiction.", "L'argument vise justement à montrer une contradiction si la valeur était intrinsèque."),
+        o("Dieu l'en empêche.", "Le raisonnement ne fait pas intervenir Dieu."),
+      ],
+    },
+    {
+      id: "e31",
+      niveau: 4,
+      notions: ["objections"],
+      type: "qcm",
+      question: "À la deuxième objection (« le même argument vaudrait pour les actes de Dieu »), quelle est la seconde réponse d'al-Ījī ?",
+      options: [
+        o("Le déterminant de l'activité divine est éternel et n'a pas besoin d'un prépondérant : le besoin d'un déterminant tient à la contingence de l'agent créé.", "La régression ne peut donc pas se former pour Dieu, dont la volonté subsiste dans son essence.", true),
+        o("Dieu est soumis à une norme extérieure qui le détermine.", "C'est précisément ce que ni les ashʿarites ni les muʿtazilites n'admettent."),
+        o("L'argument ne s'applique à aucun acte, humain ou divin.", "Il s'applique, selon lui, aux actes humains."),
+        o("Le prépondérant n'existe pas.", "Al-Ījī garde la notion de prépondérant ; il refuse seulement le motif."),
+      ],
+    },
+    // Niveau 5
+    {
+      id: "e32",
+      niveau: 5,
+      notions: ["abu-husayn"],
+      type: "qcm",
+      question: "Pourquoi al-Ījī ne dirige-t-il aucun argument propre contre Abū al-Ḥusayn al-Baṣrī ?",
+      options: [
+        o("Réfuter les premiers muʿtazilites revient à prouver l'inexistence de toute propriété inhérente des actions qabīḥ.", "C'est l'économie d'argumentation, avec le risque que le cas du prophète soit seul à établir que même le qubḥ n'est pas inhérent.", true),
+        o("Parce qu'il est d'accord avec lui.", "Il le range avec ceux dont il réfute la position."),
+        o("Parce qu'il ne le connaît pas.", "Il le cite et loue sa définition."),
+        o("Parce qu'Abū al-Ḥusayn est un ashʿarite.", "C'est un muʿtazilite de Bassora."),
+      ],
+    },
+    {
+      id: "e33",
+      niveau: 5,
+      notions: ["portee"],
+      type: "qcm",
+      question: "Parmi les trois thèses (A) le pouvoir créé n'est pas efficace, (B) il n'y a pas de choix libre, (C) l'homme est lieu et non agent de l'acte, lesquelles la thèse de référence attribue-t-elle à al-Ījī ?",
+      options: [
+        o("(A) seulement : l'ashʿarisme classique ; (B) est la position d'al-Rāzī, (C) une formule polémique.", "Al-Ījī soutient l'inefficacité du pouvoir créé, mais pas l'absence de choix ; il utilise l'argument de (B) comme une arme.", true),
+        o("(A) et (B).", "(B) est la position d'al-Rāzī, qu'al-Ījī n'embrasse pas de tout cœur."),
+        o("(B) seulement.", "Il refuse de faire du motif nécessitant sa doctrine."),
+        o("Aucune des trois.", "Il soutient (A), qui est la position classique de l'école."),
+      ],
+    },
+    {
+      id: "e34",
+      niveau: 5,
+      notions: ["retribution"],
+      type: "qcm",
+      question: "Al-Ījī répond à l'objection sur l'inutilité de la louange et du blâme en distinguant le siège (maḥalliyya) de l'agent (fāʿiliyya). Quelle réplique d'al-Kirmānī prévient l'objection qu'on ne loue pas un visage comme un acte ?",
+      options: [
+        o("L'acte humain diffère du mouvement d'une chose inanimée : il est joint au pouvoir créé et à l'acquisition.", "Le kasb et le pouvoir créé distinguent l'acte humain de la beauté d'un visage ou du mouvement d'une pierre.", true),
+        o("La beauté est elle aussi un acte libre.", "La beauté physique n'est pas un acte, et ce n'est pas la thèse."),
+        o("On ne loue jamais personne pour ses actes.", "Au contraire : louange et blâme restent justifiés, comme dues à l'homme en tant que siège."),
+        o("La louange est une habitude sans valeur.", "L'habitude concerne la rétribution divine, non cette réplique."),
+      ],
+    },
+    {
+      id: "e35",
+      niveau: 5,
+      notions: ["retribution"],
+      type: "vraifaux",
+      affirmation: "L'argument muʿtazilite de la rétribution (Dieu doit punir parce que les actes sont objectivement qabīḥ) dépend de la thèse du ḥusn et du qubḥ rationnels.",
+      juste: true,
+      pourquoi: "Si les actes ne sont pas objectivement ḥasan ou qabīḥ, la rétribution n'est pas une implication rationnelle mais une habitude divine. La question dépend donc de la réponse donnée sur l'objectivité de la valeur.",
+    },
+    {
+      id: "e36",
+      niveau: 5,
+      notions: ["abu-husayn"],
+      type: "qcm",
+      question: "Abū al-Ḥusayn écrit que mentir est qabīḥ quel que soit son aspect, même lié à des bénéfices. Que soutient cette phrase ?",
+      options: [
+        o("La lecture d'al-Ījī : un qubḥ inhérent et inchangeable, au moins pour le mensonge.", "Un qubḥ qui ne dépend d'aucun aspect est un qubḥ intrinsèque ; c'est l'appui le plus net à la lecture d'al-Ījī.", true),
+        o("La théorie des aspects.", "Elle dirait au contraire que l'aspect peut changer la valeur du mensonge."),
+        o("La valeur légale seulement.", "La phrase parle de ce que la raison juge, non de la Loi."),
+        o("L'argument de l'abrogation.", "Elle ne parle pas du naskh."),
+      ],
+    },
+    {
+      id: "e37",
+      niveau: 5,
+      notions: ["liberte-divine"],
+      type: "qcm",
+      question: "Quelle conclusion le second argument d'al-Ījī contre les aspects tire-t-il, s'il est valide ?",
+      options: [
+        o("Le jugement divin serait nécessité par le côté prépondérant : sa liberté serait niée.", "Si l'un des côtés d'un acte l'emporte en valeur, juger selon l'autre serait qabīḥ, donc impossible pour Dieu : Dieu n'est plus libre de juger autrement.", true),
+        o("Dieu ne juge pas les actes.", "L'argument ne le dit pas : il part de ce que Dieu juge."),
+        o("Les aspects sont éternels.", "La conclusion ne concerne pas l'éternité des aspects."),
+        o("La Loi est inutile.", "Il ne parle pas de l'utilité de la Loi."),
+      ],
+    },
+    {
+      id: "e38",
+      niveau: 5,
+      notions: ["retribution"],
+      type: "qcm",
+      question: "Qu'est-ce que le qiyās al-ghāʾib ʿalā l-shāhid, et pourquoi est-il reproché aux deux écoles ?",
+      options: [
+        o("L'analogie qui juge l'invisible (Dieu) d'après le visible (les créatures) ; chaque école l'impute à l'autre.", "Les ashʿarites la reprochent aux muʿtazilites, et la thèse note qu'al-Ījī y tombe en jugeant louable pour Dieu ce qui l'est entre humains (ne pas exécuter sa menace).", true),
+        o("Une analogie qui juge le passé d'après le présent.", "Ce n'est pas le sens du terme en kalām."),
+        o("Une preuve par l'absurde.", "Le *qiyās al-khalf* est un autre raisonnement."),
+        o("Une règle de la grammaire arabe.", "Le terme est d'argumentation théologique."),
+      ],
+    },
+    {
+      id: "e39",
+      niveau: 5,
+      notions: ["pouvoir"],
+      type: "qcm",
+      question: "Que montre la seconde réponse à la deuxième objection (Dieu contraint ?) sur le critère de la contrainte ?",
+      options: [
+        o("Le critère n'est pas la nécessité de l'acte, mais l'origine, interne ou externe, du facteur nécessitant.", "La volonté divine nécessite les actes de Dieu sans le contraindre, car elle est son attribut ; le motif créé qui nécessite l'acte de l'homme lui vient d'un autre.", true),
+        o("Le critère est la nécessité de l'acte, quel que soit son facteur.", "Dieu serait alors contraint, ce que les deux écoles refusent."),
+        o("Le critère est l'ignorance de l'agent.", "L'ignorance est une condition du blâme chez Abū al-Ḥusayn, non le critère de la contrainte ici."),
+        o("Le critère est la volonté de la Loi.", "La Loi n'intervient pas dans cette réponse."),
+      ],
+    },
+  ],
+};

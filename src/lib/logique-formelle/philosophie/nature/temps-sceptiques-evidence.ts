@@ -1,0 +1,1108 @@
+import type { Chapitre } from "../../contenu/types";
+
+/** Une option de QCM : texte, explication, et si elle est la bonne. */
+const o = (t: string, pourquoi: string, juste?: boolean) => ({ t, pourquoi, ...(juste ? { juste: true } : {}) });
+
+export const tempsSceptiquesEvidence: Chapitre = {
+  id: "temps-sceptiques-evidence",
+  titre: "L'existence du temps selon Rāzī : sceptiques et évidence",
+  resume:
+    "Le temps existe-t-il, et comment le sait-on ? Les deux premiers chapitres du traité de Rāzī dans les Maṭālib : les positions possibles, les douze arguments de ceux qui nient le temps (régression, composition, nécessité de Dieu, mouvement, avant du non-être), puis les vingt et un arguments de l'évidence, les expériences de pensée d'Abū Bakr al-Rāzī (l'aveugle dans la maison, les cieux supprimés) et la critique du lien entre temps et mouvement céleste.",
+  notions: [
+    { id: "cadre", nom: "Le traité des Maṭālib : méthode de Rāzī, existence et quiddité, existence objective et mentale" },
+    { id: "positions", nom: "Les trois positions de Rāzī, les dix hypothèses d'Abū l-Barakāt, les cinq opinions d'Avicenne" },
+    { id: "sceptique", nom: "Le sceptique du faṣl 1 : parcimonie, charge de la preuve, dogmatisme négatif" },
+    { id: "regression", nom: "Le dilemme du temps et la régression (1.1 et 1.4)" },
+    { id: "composition", nom: "Parties, instants, continu et présent (1.2, 1.9 et l'aporie du présent)" },
+    { id: "dieu", nom: "Le temps menace-t-il l'unicité du Nécessaire ? (1.3 et 1.5 à 1.8)" },
+    { id: "mouvement", nom: "Le temps est-il lié au mouvement ? (1.10 et 1.11)" },
+    { id: "avant", nom: "L'avant du non-être (1.12)" },
+    { id: "evidence", nom: "L'évidence du temps : badīhī et ḍarūrī, tanbīh et burhān, le cercle de la preuve" },
+    { id: "dix", nom: "Les dix arguments positifs de l'évidence (2.1)" },
+    { id: "abu-bakr", nom: "Abū Bakr al-Rāzī : cinq éternels, Galien, temps absolu et temps relatif" },
+    { id: "experiences", nom: "Les expériences de pensée : maison obscure, cieux supprimés, sourd et aveugle" },
+    { id: "celeste", nom: "Temps et mouvement céleste : la théorie rivale et les onze arguments (2.2)" },
+    { id: "definition", nom: "La définition aristotélicienne du temps jugée circulaire" },
+  ],
+  sections: [
+    // ───────────────────────────── 1
+    {
+      id: "matalib",
+      titre: "Rāzī et les Maṭālib : la question et sa méthode",
+      blocs: [
+        {
+          b: "p",
+          t: "Le temps existe-t-il ? La question paraît absurde : nous vivons dans le temps, nous le comptons, nous nous y repérons. Pourtant, l'une des enquêtes les plus fouillées de la philosophie médiévale en arabe commence par la poser sérieusement. Elle se trouve dans les *Maṭālib al-ʿāliya* (« Les hautes questions »), l'une des dernières œuvres de Fakhr al-Dīn al-Rāzī. Son long traité sur le temps (volume 5, pages 9 à 49 de l'édition qu'utilise Peter Adamson) consacre ses trois premiers chapitres, les *fuṣūl* (singulier **faṣl**), à l'existence du temps.",
+        },
+        {
+          b: "p",
+          t: "Ce chapitre suit l'étude que Peter Adamson a donnée de ce passage. Il traite les deux premiers *fuṣūl* : ce que disent ceux qui nient le temps, puis ceux qui jugent son existence évidente. Le troisième, qui cherche à la prouver, a son propre chapitre : « L'existence du temps selon Rāzī : les preuves et leur critique ».",
+        },
+        {
+          b: "histoire",
+          titre: "Fakhr al-Dīn al-Rāzī",
+          t: [
+            "Fakhr al-Dīn Muḥammad ibn ʿUmar al-Rāzī (Rayy 1149 - Hérat 1210) est un théologien (**mutakallim**) de l'école ashʿarite, commentateur du Coran (*Mafātīḥ al-ghayb*) et auteur de sommes de théologie et de philosophie : *al-Mabāḥith al-mashriqiyya*, *al-Muḥaṣṣal*, *al-Mulakhkhaṣ*, et les *Maṭālib*. Ses traités sur l'éternité du monde sont énumérés dans « Création du monde : ḥudūth et qidam ».",
+            "Les philosophes le lisent peu. Son style est très dialectique, et il est difficile de savoir ce qu'il pense lui-même. Il remonte souvent jusqu'à Aristote tout en dialoguant avec Avicenne et avec les autres théologiens philosophes, et beaucoup de ses œuvres manquent d'éditions critiques ou de traductions. Adamson soutient pourtant qu'un philosophe analytique y trouverait une mine d'arguments subtils.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "méthode exhaustive",
+          t: "Rāzī examine **toutes** les positions possibles sur une question, expose les arguments et les contre-arguments de chacune, et ne dit pas toujours laquelle il retient. Cette manière de procéder explique deux traits du traité : il donne la parole à une thèse qui paraît à peine soutenable (le temps n'existe pas), et il laisse parfois des arguments sans réponse.",
+        },
+        { b: "h", t: "Deux questions, comme chez Aristote" },
+        {
+          b: "p",
+          t: "Avant de définir le temps, Aristote demande s'il fait partie des choses qui existent ou de celles qui n'existent pas, puis quelle est sa nature (*Physique*, IV, 10, 217b31-32). Avicenne reprend ce plan dans le *Shifāʾ* (la « Guérison »), et Rāzī le suit : l'**existence** du temps d'abord, sa **quiddité** (māhiyya, ce qu'il est) ensuite. Ce chapitre ne parle que de l'existence. Les théories sur la quiddité sont étudiées dans « Le compte platonicien du temps chez Rāzī ».",
+        },
+        { b: "h", t: "Existence objective et existence mentale" },
+        {
+          b: "def",
+          titre: "wujūd khārijī et wujūd dhihnī",
+          t: [
+            "**Wujūd khārijī** (existence extérieure), ou existence **fī l-aʿyān** (« parmi les réalités individuelles »), est l'existence dans le monde, indépendante de la pensée. Adamson la rend par « objectivement ».",
+            "**Wujūd dhihnī** est l'existence dans l'esprit ou dans l'imagination : celle d'un concept, d'une chose qu'on se représente. Sur cette distinction, voir « L'être, l'existence et l'essence » (domaine « Métaphysique »).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Toute la discussion porte sur la première. Un temps qui n'existerait que dans l'esprit ne ferait pas difficulté, et même le sceptique du premier chapitre ne semble pas vouloir le nier. La question de Rāzī est donc double. **Première question** : le temps existe-t-il objectivement, et non seulement dans l'esprit ? **Seconde question**, s'il existe : le sait-on immédiatement, ou faut-il le prouver ?",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Faṣl 1 : non", t: "Le temps n'existe pas objectivement. Douze arguments de ceux qui le nient." },
+            { titre: "Faṣl 2 : oui, et c'est évident", t: "Il existe et on le sait sans preuve. Vingt et un arguments, dont les expériences de pensée d'Abū Bakr al-Rāzī." },
+            { titre: "Faṣl 3 : oui, et cela se prouve", t: "Il existe, mais il faut le démontrer. Quatre preuves tentées, que Rāzī critique." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Ce que ce chapitre ne refait pas",
+          t: "Le versant formel du temps (passé, futur, instants, McTaggart, Prior) est traité dans la logique « Logiques temporelles », en particulier le chapitre « Le temps en logique ». Ici on étudie des arguments de métaphysique et de physique, qu'on formalise en prémisses et conclusion quand cela éclaire. L'éternité ou le commencement du monde relèvent de « Création du monde : ḥudūth et qidam ».",
+        },
+      ],
+    },
+    // ───────────────────────────── 2
+    {
+      id: "positions",
+      titre: "Les positions sur le temps",
+      blocs: [
+        {
+          b: "p",
+          t: "Rāzī répartit les réponses possibles à la question de l'existence en trois grandes positions. Les cartes du premier chapitre en donnent le plan ; reste à comprendre pourquoi la première, la plus étonnante, figure dans le traité.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Le temps n'existe pas", t: "Position des négateurs, examinée au faṣl 1. Elle est discutée avec moins de détail que les deux autres." },
+            { titre: "2. Il existe, et c'est évident", t: "Position nommée d'Abū Bakr al-Rāzī (*Maṭālib*, V, p. 21) : démontrer l'existence du temps serait inutile, et toute démonstration tournerait en rond." },
+            { titre: "3. Il existe, et cela se prouve", t: "Position d'Avicenne et d'autres : c'est une voie moyenne, qui rejette le scepticisme sur l'existence objective mais exige une preuve. Quatre preuves sont examinées au faṣl 3." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pourquoi donner la parole à ceux qui nient le temps ? Deux raisons. D'abord, la méthode exhaustive : si Rāzī supposait l'existence du temps pour demander seulement comment elle devient connue, l'enquête serait incomplète. Ensuite, le sceptique n'est pas aussi radical qu'il y paraît : il admet que des choses se succèdent ou durent. Ce qu'il refuse, c'est qu'il faille poser, en plus d'elles, une troisième réalité, le temps, pour rendre compte de cette succession et de cette durée.",
+        },
+        { b: "h", t: "Une carte plus fine : les dix hypothèses d'Abū l-Barakāt" },
+        {
+          b: "p",
+          t: "Abū l-Barakāt al-Baghdādī (XIIᵉ siècle), dont Rāzī connaît le *Kitāb al-Muʿtabar*, dresse (tome 3, p. 36) la liste des positions possibles sur le temps. Les voici, dans son ordre.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Un mot sans signification.",
+            "Un objet de la sensation : le mouvement.",
+            "Un objet de l'intellect : la mesure du mouvement.",
+            "Une substance.",
+            "Un accident.",
+            "Ni substance ni accident.",
+            "Un existant.",
+            "Un inexistant.",
+            "Un existant « en entier ».",
+            "Un inexistant « en entier ».",
+          ],
+        },
+        {
+          b: "p",
+          t: "Quelques-unes se rattachent à des noms : la mesure du mouvement est la définition d'Aristote, la substance est la thèse d'Abū Bakr al-Rāzī. Le sens exact des deux dernières (le temps « en entier » existant ou inexistant) n'est pas éclairci par l'étude d'Adamson, et on ne s'y risque pas ici.",
+        },
+        { b: "h", t: "Les cinq opinions d'Avicenne" },
+        {
+          b: "p",
+          t: "Rāzī construit son propre plan à partir de celui d'Avicenne, qui passe en revue, dans la *Physique* du *Shifāʾ* (II, 10, section 1), les opinions des gens sur le temps. Les sections suivantes indiquent où chacune est traitée.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "(a) Il n'existe pas", t: "Examinée en II, 10, 2-4 : les énigmes sceptiques sur le passé, le futur et le présent." },
+            { titre: "(b) Il n'existe que par la faculté estimative", t: "II, 10, 5 : une existence seulement dans le wahm, la faculté qui projette des représentations dans l'esprit." },
+            { titre: "(c) Il est une relation entre des choses", t: "II, 10, 6, puis réfutée en II, 10, 10 : le temps ne serait qu'un rapport entre une chose et une autre." },
+            { titre: "(d) Il est une substance", t: "Le temps aurait une réalité propre, substantielle." },
+            { titre: "(e) Il est une substance subsistant par soi", t: "II, 10, 7 : thèse que Rāzī attribue à Abū Bakr al-Rāzī. Avicenne y voit un temps si nécessaire qu'il n'aurait besoin d'aucune preuve. L'existence objective est traitée en II, 10, 8." },
+          ],
+        },
+        {
+          b: "def",
+          titre: "wahm (faculté estimative)",
+          t: "Dans la psychologie d'Avicenne, le **wahm** est la faculté qui saisit dans le sensible des significations non sensibles (l'hostilité du loup pour le mouton, par exemple) et qui produit des croyances que l'on ne peut s'empêcher d'avoir, même quand elles sont fausses. Pour les facultés de l'âme, voir « Âme et volonté dans la tradition islamique » (domaine « Philosophie de l'esprit »). Dans la discussion du temps, « n'exister que par le wahm » veut dire : n'être qu'une illusion tenace de l'esprit.",
+        },
+        {
+          b: "p",
+          t: "Avicenne présente d'ailleurs l'existence dans le wahm comme la suite naturelle des énigmes sceptiques : ces énigmes semblent ruiner l'existence du temps, mais on ne peut s'empêcher de croire qu'il existe, d'où l'idée qu'il existerait seulement dans l'estimation (II, 10, 5). Cela explique que Rāzī ne sépare pas, dans son premier chapitre, « le temps n'existe pas » et « le temps n'existe que dans l'esprit » : pour un lecteur d'Avicenne, la seconde position est la face psychologique de la première.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Rāzī distingue trois positions : le temps n'existe pas ; il existe et c'est évident ; il existe et se prouve.",
+            "Abū l-Barakāt en distingue dix, Avicenne cinq. Les cartes diffèrent, mais la discussion porte toujours sur la même question : le temps est-il une réalité à part entière ?",
+            "Une existence « dans le wahm » n'est pas une existence objective.",
+          ],
+        },
+      ],
+    },
+    // ───────────────────────────── 3
+    {
+      id: "douze",
+      titre: "Les douze arguments des négateurs (faṣl 1)",
+      blocs: [
+        {
+          b: "p",
+          t: "Le premier faṣl rapporte douze arguments de ceux qui nient l'existence du temps. Dans d'autres œuvres de Rāzī, la liste est plus courte : cinq arguments négatifs dans les *Mabāḥith* (p. 755-761), deux dans la *Risāla Kamāliyya* (p. 67). Les numéros 1.1 à 1.12 ci-dessous sont ceux du plan qu'Adamson donne en annexe de son étude.",
+        },
+        {
+          b: "rem",
+          titre: "Ce qui est rapporté et ce qui est reconstitué",
+          t: "Adamson ne commente en détail qu'une partie de ces arguments. Pour les autres (1.2, 1.3, 1.9), on ne dispose que d'une ligne du plan. Les reconstructions proposées plus bas sont alors présentées comme des lectures vraisemblables, dont le détail est à vérifier dans le texte des *Maṭālib*.",
+        },
+        { b: "h", t: "Ce que nie vraiment le sceptique" },
+        {
+          b: "p",
+          t: "Le sceptique de Rāzī ne nie ni le changement ni la durée. Il distingue deux manières, pour une chose, d'être durable, et soutient qu'aucune des deux n'exige un temps.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Durer par succession", t: "Les unités de la chose existent l'une après l'autre : chacune existe après une non-existence, puis cesse d'exister après avoir existé. C'est le cas des réalités originées successives (ḥādith, mutaʿāqib)." },
+            { titre: "Durer par persistance", t: "L'être de la chose persiste constamment, en elle-même (*bi-aʿyānihā*). C'est le cas des réalités éternelles dans leur être objectif (azalī, « sans commencement »)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Pour le sceptique, le temps n'est rien de plus que ceci : certains existants sont éternels, d'autres sont originés, successifs et consécutifs. Dire d'une chose qu'elle est « avant » une autre ou « éternelle » lui est permis ; ce sont des propriétés temporelles des choses. Il nie seulement qu'il existe, au-dessus d'elles, une entité appelée temps. Voilà le **principe de parcimonie** qui guide tout le faṣl : on ne multiplie pas les entités sans nécessité, et si l'on peut décrire l'avant et l'après sans entité « temps », on ne doit pas la poser.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Régression et dilemme", t: "1.1 et 1.4 : le temps ne peut être ni successif ni continu ; le cadre qui ordonne les événements aurait lui-même besoin d'un cadre." },
+            { titre: "Parties, instants, continu", t: "1.2 et 1.9 : un tout fait de parties qui n'existent pas, ou d'instants sans durée ; un continu ou un discontinu, aucun ne convient. S'y ajoute l'aporie classique du présent." },
+            { titre: "Le Nécessaire et le temps", t: "1.3 et 1.5 à 1.8 : Dieu est antérieur au monde et éternel ; si cela exige le temps, Dieu dépend de lui ; si le temps existait, il serait nécessaire à son tour." },
+            { titre: "Le temps et le mouvement", t: "1.10 et 1.11 : concomitant du mouvement, ou non ; mesure du mouvement, or le mouvement n'existe pas objectivement." },
+            { titre: "L'avant du non-être", t: "1.12 : l'« avant » est une propriété d'un inexistant, et ce qui est propriété d'un inexistant n'existe pas." },
+          ],
+        },
+        { b: "h", t: "1.1 : ni continu ni successif" },
+        {
+          b: "p",
+          t: "Le premier argument applique au temps lui-même la distinction ci-dessus. Il ne peut persister d'un seul tenant : alors tout serait simultané, et aujourd'hui serait le même temps que le jour du déluge. Il ne peut non plus être successif, c'est-à-dire fait de parties éphémères qui existent puis cessent : il faudrait un temps d'ordre supérieur pour rendre compte de la succession de ces parties, puis un autre pour celui-là, et ainsi à l'infini.",
+        },
+        {
+          b: "argument",
+          premisses: ["e → (c ∨ s)", "c → a", "s → a", "¬a"],
+          conclusion: "¬e",
+          legende: "L'argument 1.1. $e$ : « le temps existe » ; $c$ : « le temps est continu (il persiste d'un seul tenant) » ; $s$ : « le temps est successif » ; $a$ : « une absurdité s'ensuit » (si $c$, tout est simultané ; si $s$, il y a régression à l'infini). Un dilemme dont les deux branches mènent à l'absurde, suivi d'un modus tollens.",
+        },
+        {
+          b: "def",
+          titre: "le dilemme du temps",
+          t: "Ce schéma revient dans tout le faṣl. **Soit** les parties du temps se produisent à un moment : un autre temps est alors nécessaire pour rendre compte de leur occurrence, et la régression commence. **Soit** elles ne se produisent à aucun moment : il n'y a plus d'écoulement, un seul temps subsiste et tout a lieu en lui, simultanément. C'est un fil rouge pour lire les arguments suivants. La régression qui guette toute série d'instants datés par d'autres instants est celle de McTaggart : voir « Le temps en logique » (logique « Logiques temporelles »).",
+        },
+        { b: "h", t: "1.4 : le cadre (ẓarf) et sa régression" },
+        {
+          b: "p",
+          t: "Supposons qu'hier tu aies marché et qu'aujourd'hui tu lises. Pour dire que la marche précède la lecture, le partisan du temps invoque un **cadre** (**ẓarf**) qui fournit une base à l'antériorité et à la postériorité : ce serait le temps. Mais le temps existait hier et existe aujourd'hui : n'a-t-il pas besoin, lui aussi, d'un cadre d'ordre supérieur ? Si oui, c'est une régression. Si non, alors la marche et la lecture n'en ont pas besoin non plus, et le temps est superflu.",
+        },
+        {
+          b: "argument",
+          premisses: ["c → a", "¬c → s", "¬a"],
+          conclusion: "s",
+          legende: "L'argument 1.4. $c$ : « le temps a besoin d'un cadre temporel d'ordre supérieur » ; $a$ : « il y a une régression à l'infini » ; $s$ : « on peut se passer du temps pour rendre compte de l'avant et de l'après ». Si $c$, alors $a$ ; sinon $s$ ; or $¬a$ ; donc $¬c$, donc $s$.",
+        },
+        {
+          b: "p",
+          t: "Une échappatoire consiste à « poser des temps infinis qui se contiennent les uns les autres » : chaque temps serait le cadre du précédent, sans fin. Le sceptique y oppose deux objections. D'abord, une infinité de temps seraient présents maintenant, ce qui est absurde. Ensuite, l'ensemble des temps d'hier est antérieur à l'ensemble des temps d'aujourd'hui : il faut donc, de nouveau, un temps d'ordre supérieur pour fonder cette antériorité entre ensembles. Cette stratégie qui rassemble tous les termes d'une série en un agrégat rappelle la preuve avicennienne de l'existence du Nécessaire, qui raisonne sur l'ensemble des contingents (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire », domaine « Métaphysique »).",
+        },
+        { b: "h", t: "1.2 et 1.9 : des parties qui n'existent pas, ou des instants sans durée" },
+        {
+          b: "p",
+          t: "D'après le plan d'Adamson, l'argument 1.2 dit que l'existence du temps ne peut venir de l'existence de ses parties, car cela mènerait soit à l'atome, soit à des parties inexistantes. On peut le reconstituer ainsi : (1) le temps est un tout composé de parties ; (2) ses parties dernières sont des instants indivisibles (des « atomes de temps ») ou des parties qui n'existent pas, passé et futur ; (3) un tout fait d'instants sans durée n'a pas de durée, et un tout fait de parties inexistantes n'existe pas. L'argument 1.9 en est le pendant : le temps serait une quantité continue ou discontinue, et aucune des deux n'est possible. Continu, il se diviserait sans fin, donc en parties inexistantes ou en infini actuel. Discontinu, il serait fait d'instants atomiques.",
+        },
+        {
+          b: "p",
+          t: "L'enjeu est ancien. Les mutakallimūn atomistes admettaient des instants indivisibles (Maïmonide le rapporte dans le *Guide des égarés*, I, 73), alors que les aristotéliciens tenaient le temps pour continu. Un article de Jon McGinnis (*The Modern Schoolman*, 2003) étudie ce débat entre temps discret et temps continu dans la pensée islamique médiévale. Pour l'atomisme et la divisibilité sans fin, voir « Atomes et divisibilité sans fin » (logique « Méréologie ») ; pour le temps linéaire, dense ou discret, « Les propriétés du temps » (logique « Logiques temporelles ») ; pour le vocabulaire du continu, « Lexique de la nature, du continu et de l'infini ».",
+        },
+        {
+          b: "h",
+          t: "L'aporie du présent (dans les *Mabāḥith* et la *Risāla Kamāliyya*)",
+        },
+        {
+          b: "p",
+          t: "Les deux autres œuvres de Rāzī donnent une forme plus simple de ces difficultés, héritée d'Aristote (*Physique*, IV, 10, 217b33-218a3) : une partie du temps a été et n'est plus, une autre sera et n'est pas encore ; or ce qui est composé de non-existants ne peut avoir part à l'existence. Seul reste le présent. Mais le présent est divisible ou indivisible.",
+        },
+        {
+          b: "argument",
+          premisses: ["e → (d ∨ i)", "d → a", "i → b", "¬a", "¬b"],
+          conclusion: "¬e",
+          legende: "L'aporie du présent. $e$ : « le temps existe (seul son présent existerait) » ; $d$ : « le présent est divisible » ; $i$ : « le présent est indivisible » ; $a$ : « le présent a alors un passé et un futur, donc n'est plus présent » ; $b$ : « le présent n'a alors aucune durée, or le temps est durée, donc ce n'est pas du temps ». Les deux cas sont écartés, donc $¬e$.",
+        },
+        { b: "h", t: "1.3 : ni originé ni éternel" },
+        {
+          b: "p",
+          t: "Le plan se borne à dire que le temps ne peut être ni généré ni éternel. La lecture la plus naturelle est la suivante. S'il était originé (ḥādith), il y aurait eu un temps où il n'existait pas, donc un temps avant le temps. S'il était éternel (azalī), il serait nécessaire, et Dieu ne serait plus le seul nécessaire (voir 1.7 plus bas). Dans les deux cas, contradiction. La question de savoir si le monde est créé dans le temps ou avec le temps, et non dans un temps déjà là, est discutée par Augustin (*La Cité de Dieu*, XI, 6), Philopon et al-Ghazālī : voir « Création du monde : ḥudūth et qidam ».",
+        },
+        { b: "h", t: "1.5 à 1.8 : le temps menace-t-il l'unicité du Nécessaire ?" },
+        {
+          b: "p",
+          t: "Les trois arguments suivants s'appuient sur la thèse avicennienne selon laquelle un seul existant est nécessaire par soi, Dieu, et rien d'autre ne peut l'être. Rāzī accepte cette thèse, même s'il doute de la preuve d'Avicenne (voir Mayer, *La critique de Rāzī*). Il prend donc ces arguments au sérieux : l'existence du temps compromettrait le statut de Dieu comme unique Existence nécessaire. Ils ont une portée apologétique évidente, car l'unicité du Nécessaire est la forme philosophique de l'unicité divine (tawḥīd).",
+        },
+        {
+          b: "p",
+          t: "**1.5.** Dieu est antérieur aux « événements de chaque jour » (*ḥawādith yawmiyya*, p. 13). Cette antériorité exige-t-elle le temps ? Si oui, Dieu dépend du temps et n'est pas nécessaire par soi. Si non, le temps n'est pas requis pour l'antériorité en général : j'ai existé avant mes enfants sans avoir besoin d'une troisième chose.",
+        },
+        {
+          b: "argument",
+          premisses: ["p → d", "¬p → s", "¬d"],
+          conclusion: "s",
+          legende: "L'argument 1.5. $p$ : « l'antériorité de Dieu sur les événements requiert le temps » ; $d$ : « Dieu dépend du temps, donc n'est pas nécessaire par soi » ; $s$ : « le temps est superflu pour rendre compte de l'antériorité ». Rāzī accepte $¬d$ : on conclut $¬p$, puis $s$.",
+        },
+        {
+          b: "p",
+          t: "**1.6** (p. 14) applique le même raisonnement à l'éternité de Dieu : soit Dieu a besoin du temps pour être éternel, et sa nécessité est compromise ; soit il n'en a pas besoin, et le temps est superflu pour expliquer les propriétés temporelles des choses.",
+        },
+        {
+          b: "p",
+          t: "**1.7** (p. 15-16) change de cible : si le temps existait, il serait nécessaire. Raison : le temps, comme ensemble et en chacune de ses parties, dépend de ses parties, qui sont transitoires, donc contingentes. Un contingent commence d'exister après n'avoir pas existé. Mais le temps ne peut exister après n'avoir pas existé : il y aurait eu un temps où le temps n'était pas encore, ce qui est contradictoire. Donc, s'il existe, il est nécessaire. Cet argument pose **deux menaces** : une contradiction interne (le temps serait à la fois contingent et nécessaire), et une atteinte à l'unicité de Dieu (il y aurait deux nécessaires).",
+        },
+        {
+          b: "argument",
+          premisses: ["e → (c ∨ n)", "c → x", "¬x", "n → u", "¬u"],
+          conclusion: "¬e",
+          legende: "L'argument 1.7. $e$ : « le temps existe » ; $c$ : « le temps est contingent » ; $x$ : « il y aurait un temps avant le temps (contradiction) » ; $n$ : « le temps est nécessaire » ; $u$ : « Dieu n'est plus l'unique nécessaire ». Rāzī accepte $¬x$ et $¬u$.",
+        },
+        {
+          b: "p",
+          t: "**1.8** (p. 15-16) présente, d'après Adamson, une autre manière de dire que le temps serait nécessaire. Le plan indique seulement que l'existence d'une chose originée après non-existence serait nécessaire ; le détail du raisonnement n'est pas rapporté, et on ne le reconstruit pas ici.",
+        },
+        {
+          b: "piege",
+          titre: "Contradiction ou absurdité ?",
+          t: "Les arguments 1.6 et 1.7 ne dérivent pas toujours une contradiction logique. Adamson les range pourtant parmi les **réductions à l'absurde**, parce que leurs conclusions implicites (Dieu n'est pas nécessaire, Dieu n'est pas unique dans sa nécessité) sont tenues pour inacceptables par ceux à qui l'on s'adresse. L'absurdité est ici théologique autant que logique.",
+        },
+        { b: "h", t: "1.10 et 1.11 : le temps et le mouvement" },
+        {
+          b: "p",
+          t: "Avec 1.10 apparaît la conception aristotélicienne du temps comme **concomitant du mouvement** (lāḥiq, au pluriel *lawāḥiq*, p. 17). Le sceptique raisonne par dilemme : si le temps existe, il est ou n'est pas un tel concomitant. Dans le premier cas, ce qui ne bouge pas est hors du temps. Or Dieu a des caractères temporels (il existe avant ce qu'il crée) sans se mouvoir, et la non-existence précède aussi l'existence des choses créées sans bouger. Dieu est même *munazzah* (exempt) de mouvement : lui en attribuer serait une erreur de catégorie. Dans le second cas, on ne sait plus concevoir le temps, car nous ne concevons l'avant et l'après que par le mouvement. Conclusion de Rāzī pour le sceptique : « les deux voies sont fausses, donc l'affirmation de son existence est fausse (bāṭil) ».",
+        },
+        {
+          b: "argument",
+          premisses: ["(e ∧ m) → a", "(e ∧ ¬m) → b", "¬a", "¬b"],
+          conclusion: "¬e",
+          legende: "L'argument 1.10. $e$ : « le temps existe » ; $m$ : « le temps est un concomitant du mouvement » ; $a$ : « Dieu et la non-existence, immobiles, seraient hors du temps alors qu'ils précèdent le monde » ; $b$ : « on ne saurait plus concevoir l'avant et l'après ». Les deux branches de $m ∨ ¬m$ sont fermées.",
+        },
+        {
+          b: "p",
+          t: "Adamson y voit une version d'une objection ancienne contre le lien du temps et du mouvement : des choses immobiles et immuables, comme le centre du monde, tombent pourtant sous le temps. Mais il note aussi la ressource de l'adversaire : on peut soutenir que le temps est un concomitant du mouvement, parce que nous ne concevons l'avant et l'après que grâce à lui.",
+        },
+        {
+          b: "p",
+          t: "L'argument 1.11 traite le cas particulier où le temps serait la **mesure du mouvement** (définition d'Aristote). Alors le temps n'a pas d'existence objective, car le mouvement n'en a pas. On invoque d'ordinaire que le mouvement, passage d'un état à un autre, n'est jamais présent tout entier ; l'étude ne détaille pas ce point. Adamson remarque que Rāzī n'oppose ici que l'autorité d'Aristote pour accepter la définition (p. 18-19), ce qui surprend chez un auteur si attentif aux arguments.",
+        },
+        {
+          b: "argument",
+          premisses: ["e → m", "m → x", "¬x"],
+          conclusion: "¬e",
+          legende: "L'argument 1.11. $e$ : « le temps existe objectivement » ; $m$ : « le temps est la mesure du mouvement » ; $x$ : « le mouvement existe objectivement ». La conclusion passe par la définition d'Aristote ($e → m$), seule prémisse que Rāzī étaye par une autorité.",
+        },
+        {
+          b: "p",
+          t: "Pour la même question vue de la logique (le trilemme d'Averroès, l'horloge absolue, et l'argument de Rāzī sur la quiddité du temps), voir « Le temps en logique ».",
+        },
+        { b: "h", t: "1.12 : l'avant du non-être" },
+        {
+          b: "p",
+          t: "Dernier argument : les choses originées sont précédées par leur non-existence ; la non-existence est « avant » ce qui est originé. L'avant-composition (*qabliyya*) est donc une propriété d'un inexistant ; or une propriété d'un inexistant n'existe pas ; donc l'avant-composition n'existe pas, et le temps non plus. Adamson trouve l'argument ingénieux mais peu convaincant : l'avant appartient aussi à ce qui existe, par exemple Dieu, comme les arguments précédents l'ont admis. Pour la question de savoir ce qui rend vraies les propositions sur ce qui n'est pas, voir « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai »).",
+        },
+        { b: "h", t: "Que valent ces arguments ?" },
+        {
+          b: "p",
+          t: "Rāzī conclut le faṣl en disant que ces arguments sont « bons et puissants » (p. 19). La remarque surprend, puisqu'il soutiendra que le temps existe. Elle veut probablement dire qu'ils posent un défi sérieux à ceux qui l'affirment. Adamson distingue deux usages possibles du faṣl.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Une charge de la preuve", t: "Le sceptique n'affirme rien : il demande une preuve, et déclare que, faute de démonstration, la position par défaut est de rejeter l'existence objective du temps. Les faṣl 2 et 3 sont deux réponses à ce défi : l'immédiateté, ou la preuve." },
+            { titre: "Un dogmatisme négatif", t: "Certains arguments vont plus loin : ils concluent que l'existence du temps est fausse (bāṭil), comme en 1.10, où les deux hypothèses mènent à l'absurde. Dans les débats sur le scepticisme ancien, on appelle cela une affirmation **dogmatique négative** : on affirme que c'est faux, au lieu de suspendre son jugement." },
+          ],
+        },
+        {
+          b: "p",
+          t: "La différence compte : le sceptique qui suspend son jugement n'a rien à démontrer, celui qui déclare le temps incohérent doit tenir ses réductions à l'absurde. Voir « Scepticisme, doute et relativisme » (domaine « Théorie de la connaissance ») pour le sens ancien du scepticisme, « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » pour celui de Rāzī, et « Réfuter et répondre aux objections » (logique « Argumentation formelle ») pour la réduction à l'absurde et la charge de la preuve. Adamson note enfin que Rāzī ne ressent pas le besoin de montrer que ces arguments échouent.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le sceptique de Rāzī admet les choses qui durent ou se succèdent ; il nie une troisième réalité, le temps, qu'il juge superflue (parcimonie).",
+            "Les arguments se regroupent : régression et dilemme (1.1, 1.4), parties et instants (1.2, 1.9), nécessité de Dieu (1.3, 1.5-1.8), mouvement (1.10, 1.11), avant du non-être (1.12).",
+            "Les arguments sur le Nécessaire s'appuient sur une thèse qu'Avicenne et Rāzī partagent : il n'y a qu'un seul nécessaire par soi.",
+            "Le faṣl joue deux rôles : charge de la preuve pour les partisans du temps, et dogmatisme négatif par réductions à l'absurde.",
+          ],
+        },
+      ],
+    },
+    // ───────────────────────────── 4
+    {
+      id: "evidence",
+      titre: "Les vingt et un arguments de l'évidence (faṣl 2)",
+      blocs: [
+        {
+          b: "p",
+          t: "Le deuxième faṣl est consacré à l'**immédiateté épistémique** du temps : l'existence du temps serait connue sans preuve. Rāzī y aligne vingt et un arguments et les laisse sans réponse. Il dit à la fin que le chapitre était un **taqrīr** (un exposé, une confirmation de la position), et ne paraît pas pressé de l'évaluer. Le faṣl est aussi consacré à une critique : celle d'une théorie rivale qui lierait le temps au mouvement céleste. Les deux fonctions se retrouvent dans son plan.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "2.1 — Dix arguments positifs", t: "Le temps est évident par lui-même : toutes sortes de notions courantes le présupposent. Le premier est l'expérience de pensée de la maison obscure, étudiée dans la section suivante." },
+            { titre: "2.2 — Onze arguments contre le lien avec le mouvement céleste", t: "Rāzī marque la transition ainsi : la connaissance du temps étant établie comme immédiate, la durée ne peut être affirmée sur la base du mouvement de la sphère ni d'aucun attribut du mouvement. Les arguments de 2.2 sont étudiés dans la dernière section." },
+          ],
+        },
+        { b: "h", t: "L'évidence : nécessaire, immédiate et pourtant discutée" },
+        {
+          b: "def",
+          titre: "badīhī, ḍarūrī et naẓarī",
+          t: [
+            "Une connaissance **badīhī** (immédiate) ou **ḍarūrī** (nécessaire) s'impose à l'esprit sans preuve. Une connaissance **naẓarī** (réflexive) ou **istidlālī** (par inférence) s'acquiert par raisonnement. La distinction générale est faite dans « Concept et jugement » (logique « La logique arabe classique (manṭiq) »).",
+            "Ce que Rāzī ajoute ici, c'est l'**application** de la distinction à l'existence du temps. Il distingue deux groupes (p. 21) : ceux qui tiennent la connaissance de l'existence de la durée (**mudda**) pour immédiate et nécessaire, dont Muḥammad ibn Zakariyyāʾ al-Rāzī, c'est-à-dire Abū Bakr ; et ceux qui la tiennent pour établie par une preuve.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le vocabulaire de la « connaissance nécessaire » (ḍarūrī) est celui du kalām. Il indique que des notions comme la simultanéité nous sont imposées, plutôt qu'atteintes par un raisonnement indirect. On l'a vu en logique : « Un jugement nécessaire n'a pas besoin de preuve » ; reste à montrer que le jugement « le temps existe » en est un.",
+        },
+        {
+          b: "p",
+          t: "Selon Abū Bakr, démontrer l'existence du temps est même impossible, car toute démonstration serait circulaire. Voici son raisonnement, reconstitué.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Démontrer une chose, c'est l'inférer de ce qui lui est antérieur ou plus connu.",
+            "Le temps est antérieur, ontologiquement ou conceptuellement, à tout ce qui pourrait servir de prémisse : le mouvement, les sphères.",
+            "Toute prétendue preuve de l'existence du temps présuppose donc le temps.",
+            "Donc le temps ne se prouve pas : il est connu immédiatement.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est un **argument par le cercle** (pétition de principe retournée contre la preuve). La force de cette position est qu'elle explique pourquoi toutes les preuves tentées semblent présupposer ce qu'elles veulent établir, comme on le verra dans le chapitre suivant, où Rāzī reprend cette objection contre Avicenne.",
+        },
+        { b: "h", t: "Tanbīh et burhān" },
+        {
+          b: "def",
+          titre: "tanbīh et burhān",
+          t: "Un **burhān** est une preuve : elle fait passer de prémisses connues à une conclusion qu'on ignorait. Un **tanbīh** est un rappel, une « admonition » : il attire l'attention sur une connaissance déjà là sans l'établir. Les vingt et un arguments du faṣl 2 ne prétendent pas prouver l'existence du temps, mais « attirer l'attention » sur son évidence. Le parallèle est exact avec les admonitions sur le lieu, étudiées dans « Le lieu selon Rāzī : les théories et leur défense ».",
+        },
+        {
+          b: "piege",
+          titre: "Immédiat ne veut pas dire infaillible",
+          t: "Qu'une connaissance soit immédiate ne garantit pas qu'elle soit vraie. Dans le faṣl 2, Rāzī invoque à plusieurs reprises les « intuitions innées » (*al-fiṭra al-aṣliyya*, en 2.2.2, 2.2.9 et 2.2.10) : c'est peut-être pour signaler que la position d'Abū Bakr repose exclusivement de telles croyances, qu'un avicennien pourrait attribuer au wahm. L'objection d'Avicenne se retrouve plus bas.",
+        },
+        { b: "h", t: "Qui parle dans le faṣl 2 ?" },
+        {
+          b: "p",
+          t: "Rāzī dit que les arguments du faṣl viennent d'Abū Bakr et de gens qui pensent comme lui. Mais il est très improbable qu'Abū Bakr ait donné ces vingt et un arguments séparément et sous cette forme : Rāzī a probablement fait beaucoup de travail pour construire un plaidoyer. En même temps, il est bien informé, car il conserve ailleurs dans les *Maṭālib* (volume 4, p. 401-419) des passages d'Abū Bakr qu'on ne connaît que par lui (voir les études de Rashed sur Abū Bakr et le kalām, et sur Abū Bakr et la prophétie). Le faṣl 2 est donc un témoin précieux et suspect à la fois.",
+        },
+        { b: "h", t: "2.1 : les dix arguments positifs" },
+        {
+          b: "p",
+          t: "Voici les dix arguments de la première série, tels que le plan d'Adamson les résume. Ils sont reconstitués à partir de ce plan : leur détail est à vérifier dans les *Maṭālib* (p. 21-26). Le premier, la maison obscure, est étudié plus bas.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "2.1.2 — Éternel ou créé", t: "Tout est éternel ou créé, et dans les deux cas le temps est présupposé : « éternel » veut dire sans commencement, « créé » avoir un commencement, et « commencement » est une notion temporelle." },
+            { titre: "2.1.3 — Avant, simultané", t: "On comprend immédiatement le temps par des notions comme « avant » ou « en même temps »." },
+            { titre: "2.1.4 — Le mouvement", t: "Comprendre un mouvement, c'est penser un avant et un après : on comprend donc le temps en comprenant le mouvement." },
+            { titre: "2.1.5 — Les définitions de ḥudūth et de qidam", t: "Ces deux termes se définissent par la présence ou l'absence d'un commencement : le temps est présupposé par leurs définitions (ḥudūth : venue à l'existence après la non-existence ; qidam : existence sans commencement)." },
+            { titre: "2.1.6 — Les divisions du temps", t: "Année, mois, jour, heure : les noms de ces divisions renvoient au temps qu'ils divisent. Ils le présupposent plutôt qu'ils ne le font exister." },
+            { titre: "2.1.7 — Plus long, plus court", t: "Nous comparons naturellement des durées en longueur. Le point sert aussi à écarter l'existence mentale seule : on compare des durées réelles." },
+            { titre: "2.1.8 — Consécutivité et trois temps", t: "La notion de consécutivité, celles de passé, de futur et de présent, présupposent le temps." },
+            { titre: "2.1.9 — Départs et arrivées", t: "Savoir que deux mouvements commencent ou finissent ensemble, ou que l'un commence avant l'autre, est une connaissance nécessaire qui présuppose le temps." },
+            { titre: "2.1.10 — Vitesses différentes", t: "Savoir qu'un mouvement est plus lent qu'un autre est aussi une connaissance nécessaire qui présuppose le temps." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces arguments ont une forme commune : une notion qu'on prétend comprendre sans effort (commencement, simultanéité, plus lent) ne peut s'expliquer qu'en parlant du temps. Ils suivent donc la même méthode que l'argument du cercle. Pour la notion d'ordre et de durée dans le langage, voir aussi « Le temps dans la langue » (logique « Logiques temporelles »).",
+        },
+        { b: "h", t: "2.1.9 et 2.1.10 : une énigme" },
+        {
+          b: "p",
+          t: "Ces deux derniers arguments méritent l'attention, car ils annoncent la preuve d'Avicenne du faṣl 3. Avicenne prétend prouver l'existence du temps à partir de mouvements qui commencent à des moments différents ou ont des vitesses différentes ; Rāzī en tire ici que cette existence est immédiate, sans besoin de preuve.",
+        },
+        {
+          b: "argument",
+          premisses: ["s → n", "n → (p ∨ q)", "(p ∨ q) → t", "s"],
+          conclusion: "t",
+          legende: "Le schéma de 2.1.9 et 2.1.10. $s$ : « deux mouvements commencent ensemble, ou l'un est plus lent » ; $n$ : « nous le savons de manière nécessaire » ; $p$, $q$ : « la notion de simultanéité, ou de plus grande lenteur, ne se définit qu'avec « en même temps » ou « en moins de temps » » ; $t$ : « le temps est connu de manière nécessaire ».",
+        },
+        {
+          b: "p",
+          t: "L'énigme est la suivante : pourquoi la réflexion sur les mêmes scénarios aboutirait-elle, au faṣl 2, à l'immédiateté du temps, et, au faṣl 3, à une preuve ? Rāzī ne commente pas ses arguments dans le faṣl 2, et on ne peut donc être sûr de sa réponse. Une piste d'Adamson : Rāzī anticipe peut-être l'objection avicennienne selon laquelle cette prétendue « connaissance nécessaire » n'est que l'œuvre du wahm. Il ne suffit pas, dirait Avicenne, que nous pensions inévitablement au temps pour comparer des mouvements : il faut montrer que ce concept a une base dans la réalité. Rāzī retournera cette réponse contre Avicenne lui-même, au faṣl 3.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Abū Bakr tient l'existence du temps pour immédiate (badīhī, ḍarūrī), et toute preuve pour circulaire.",
+            "Les vingt et un arguments sont des tanbīhāt (rappels), non des preuves ; Rāzī les expose sans les évaluer.",
+            "2.1 : dix arguments positifs (notions qui présupposent le temps) ; 2.2 : onze arguments contre l'identification du temps au mouvement céleste.",
+            "Le faṣl 2 est une reconstruction de Rāzī, sur la base de textes d'Abū Bakr dont certains ne nous sont connus que par lui.",
+          ],
+        },
+      ],
+    },
+    // ───────────────────────────── 5
+    {
+      id: "abu-bakr",
+      titre: "Abū Bakr al-Rāzī et ses expériences de pensée",
+      blocs: [
+        {
+          b: "histoire",
+          titre: "Abū Bakr Muḥammad ibn Zakariyyāʾ al-Rāzī",
+          t: [
+            "Médecin et philosophe de Rayy, connu en Occident sous le nom de Rhazès, mort vers 925. Son œuvre philosophique est en grande partie perdue ; on la connaît par des fragments (les *Rasāʾil falsafiyya*, éditées par Paul Kraus) et par des adversaires, comme les ismaéliens Abū Ḥātim al-Rāzī (Xᵉ siècle) et Nāṣir-e Khusraw (XIᵉ siècle).",
+            "Ne le confonds pas avec Fakhr al-Dīn al-Rāzī, de deux siècles plus jeune, qui le cite. Il est, pour la théologie, une figure de contradicteur : sa théorie des cinq éternels contredit la création du monde. Il n'en est pas moins un penseur rigoureux, et le faṣl 2 le montre à son meilleur.",
+          ],
+        },
+        { b: "h", t: "Les cinq éternels" },
+        {
+          b: "p",
+          t: "La théorie d'Abū Bakr, que les ouvrages ultérieurs qualifient d'« infâme », pose cinq principes éternels. Ce qui nous intéresse ici est la place du temps dans cette liste.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Le Créateur.",
+            "L'Âme universelle.",
+            "La matière première.",
+            "L'espace absolu.",
+            "Le temps absolu (dahr, mudda).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le temps absolu est pour lui une substance éternelle, étendue, subsistant par soi (*jawhar qāʾim bi-dhātihi*) et sans cause ; il est aussi **épistémiquement fondamental** : on le connaît sans preuve. Pour l'espace absolu, voir « Le lieu selon Rāzī : les théories et leur défense » ; pour l'analyse de la substance qu'est ce temps, « Le compte platonicien du temps chez Rāzī » ; pour le conflit avec le ḥudūth, « Création du monde : ḥudūth et qidam ». Avicenne mentionne cette thèse sans nommer son auteur (*Shifāʾ*, *Physique*, II, 10, 1 et 7, où il dit que la nécessité de l'existence du temps est telle qu'elle n'a pas besoin de preuve) ; c'est Rāzī qui identifie Abū Bakr. Les *Rasāʾil falsafiyya* la confirment (p. 193, 198, 266, 269).",
+        },
+        { b: "h", t: "Galien et la circularité de la définition d'Aristote" },
+        {
+          b: "p",
+          t: "Adamson suppose que la position d'Abū Bakr est née d'un dialogue avec un traité perdu de Galien (IIᵉ siècle), *Sur la démonstration*. Abū Bakr écrit en effet, dans ses *Doutes sur Galien* (*Kitāb al-Shukūk ʿalā Jālīnūs*, p. 8), que Galien appelait le temps une « substance » (jawhar). Il n'est pas sûr que Galien l'ait affirmé tel quel, car cette idée n'est attachée à son nom que dans des sources arabes. En revanche, on sait que Galien contestait la définition d'Aristote.",
+        },
+        {
+          b: "def",
+          titre: "la définition circulaire du temps",
+          t: [
+            "Aristote définit le temps comme le « nombre du mouvement selon l'avant et l'après » (*Physique*, IV, 11, 219b1-2). Selon Galien, tel que Thémistius le rapporte (*In Phys.*, p. 149), les mots « avant et après » ne peuvent signifier ici que l'antériorité et la postériorité **temporelles**. La définition suppose donc ce qu'elle veut définir : le temps est « défini par lui-même ».",
+          ],
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Aristote définit le temps comme le nombre du mouvement selon l'avant et l'après.",
+            "L'avant et l'après dont il s'agit sont des relations temporelles.",
+            "Définir le temps par l'avant et l'après temporels est donc circulaire.",
+            "Donc le temps ne se définit pas par autre chose : il est premier.",
+          ],
+        },
+        {
+          b: "p",
+          t: "C'est exactement la faute que la logique arabe appelle **dawr** (cercle) : le définissant ne doit pas contenir le défini. Pour cette règle et ses cas, voir « La définition » (logique « La logique arabe classique (manṭiq) »). Le raisonnement montre aussi que Galien et Abū Bakr tirent de la circularité une conséquence épistémique (le temps est premier pour la connaissance), puis, pour Abū Bakr, métaphysique (il est un principe subsistant).",
+        },
+        { b: "h", t: "Temps absolu et temps relatif" },
+        {
+          b: "def",
+          titre: "temps absolu et temps relatif (Abū Bakr)",
+          t: [
+            "Pour Abū Bakr, on connaît l'avant et l'après **par le temps**, et non l'inverse (*Rasāʾil*, p. 195 et 200).",
+            "Le **temps absolu** (dahr, mudda) est la réalité première, indépendante du mouvement. Le **temps relatif** désigne les mesures partielles, jour ou mois, qu'on obtient à l'aide de mouvements comme la course apparente du soleil. Ce temps relatif dépend du mouvement qui lui sert d'étalon (*Rasāʾil*, p. 198 ; *Maṭālib* 2.1.6, p. 24).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "classer deux notions",
+          t: "« Le jour » est un temps relatif : on le mesure par un tour du soleil. « La durée » qui s'écoule pendant ce tour est le temps absolu. Mesurer le jour et faire exister la durée sont deux choses distinctes.",
+        },
+        { b: "h", t: "Les expériences de pensée" },
+        {
+          b: "p",
+          t: "Abū Bakr soutient sa thèse par des expériences de pensée. Leur point commun : supprimer la perception du mouvement, et voir si la perception du temps demeure. Rāzī les rapporte au début du faṣl 2 et au début de sa seconde série.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "2.1.1 — La maison obscure", t: "Imagine un homme qui ignore tout du ciel et des astres, aveugle, assis dans une maison sombre, qui décide de ne pas bouger, de ne pas cligner des yeux, de ne pas respirer. Il perçoit pourtant la durée comme un écoulement qui ne s'arrête pas. Il sait aussitôt que le temps écoulé du début de la matinée à la mi-matinée est la moitié de celui qui va du début de la matinée à midi. Sa connaissance ne dépend donc pas de celle du mouvement du ciel." },
+            { titre: "Les cieux supprimés", t: "Si les cieux disparaissaient soudain, le temps continuerait-il à s'écouler ? Abū Bakr aurait posé la question à des gens ordinaires, qui répondaient oui (*Rasāʾil*, p. 264 ; cf. p. 199). On peut donc faire dépendre le temps du ciel seulement si l'on juge que le temps cesserait avec lui." },
+            { titre: "2.2.1 — Le sourd et aveugle de naissance", t: "Un homme né sourd et aveugle, qui n'a jamais eu conscience du soleil ni des étoiles, et qui s'applique à retenir son souffle et ses clignements, perçoit encore le passage du temps. Rāzī le combine avec la maison obscure et la disparition des cieux." },
+            { titre: "2.2.8 — L'intervalle d'avant la restauration", t: "Si Dieu détruisait les cieux au jour du jugement dernier et attendait avant de les restaurer, le temps passerait dans l'intervalle, qui pourrait être plus court ou plus long. Les gens en général le reconnaîtraient. Ce n'est qu'une hypothèse sur ce que Dieu pourrait faire : l'argument ne dit pas que cela adviendra." },
+          ],
+        },
+        {
+          b: "argument",
+          premisses: ["p → c", "¬c"],
+          conclusion: "¬p",
+          legende: "L'expérience des cieux supprimés. $p$ : « le temps dépend du mouvement du ciel » ; $c$ : « le temps cesserait avec le ciel ». Tout le monde juge que le temps continuerait ($¬c$) ; donc $¬p$. La forme est la même que l'argument du vide pour le lieu : retirer le corps, l'espace demeure.",
+        },
+        { b: "h", t: "Que montrent-elles ?" },
+        {
+          b: "p",
+          t: "La réponse la plus évidente, dans le contexte, est celle-ci : l'existence **objective** du temps est saisie immédiatement, et non à travers le mouvement. Dans la maison obscure, l'homme compare même des quantités de temps (une durée est la moitié d'une autre) sans les mouvements que ces durées pourraient mesurer. Cela s'accorde avec la thèse d'Abū Bakr : le temps est antérieur à tout mouvement pour la connaissance.",
+        },
+        {
+          b: "p",
+          t: "Il y a pourtant un détail intrigant. Dans les trois scénarios, la privation sensorielle écarte surtout la conscience du mouvement du soleil, de la lune et des étoiles, c'est-à-dire du mouvement **céleste**, et non d'un mouvement quelconque. Abū Bakr ne proposerait donc pas (ou pas seulement) un argument positif en faveur de l'immédiateté du temps, mais une critique d'une théorie rivale qui lierait le temps au mouvement céleste : c'est l'objet de la dernière section de ce chapitre. Rāzī a placé l'expérience de la maison au début d'une série d'arguments généraux ; sa place légitime est dans la seconde série.",
+        },
+        {
+          b: "p",
+          t: "On rapproche cette expérience de l'« homme volant » d'Avicenne, privé de toute sensation sauf de soi. La principale différence est que l'homme d'Abū Bakr peut encore toucher le sol, ce qui suffit à son but : le toucher ne lui donne pas accès au mouvement. Il y a aussi une expérience du même type chez Abū Bakr, selon Nāṣir-e Khusraw : une personne assise dans une maison ni chaude ni froide n'aurait aucune conscience de la température, ce qui prouverait qu'on ne tire pas de plaisir de son état naturel mais seulement du retour perceptible à cet état (*Rasāʾil*, p. 151-152). Cette ressemblance, et le fait que la seconde expérience (les cieux supprimés) soit rattachée à Abū Bakr par d'autres sources, est un bon indice que la maison obscure est de lui.",
+        },
+        {
+          b: "piege",
+          titre: "Le sondage des gens ordinaires",
+          t: "Faire appel au jugement de tout le monde, c'est faire appel au sens commun, qui peut se tromper. Un avicennien dirait que l'accord des gens ordinaires est l'œuvre du wahm : une croyance tenace, non une preuve. Rāzī le sait, et c'est pourquoi les vingt et un arguments sont donnés comme des rappels et non comme une démonstration.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Abū Bakr est un philosophe sérieux ; sa thèse sur le temps découle d'une critique de la définition d'Aristote, qu'il juge circulaire (dawr), à la suite de Galien.",
+            "Temps absolu : réalité première et indépendante ; temps relatif : mesure partielle, dépendante d'un mouvement étalon.",
+            "Les expériences de pensée suppriment la perception du mouvement et laissent celle du temps ; elles visent surtout le mouvement céleste.",
+          ],
+        },
+      ],
+    },
+    // ───────────────────────────── 6
+    {
+      id: "celeste",
+      titre: "Temps et mouvement céleste",
+      blocs: [
+        {
+          b: "p",
+          t: "La seconde moitié du faṣl 2 (arguments 2.2) conteste que le temps puisse être affirmé sur la base du mouvement de la sphère, ou d'un attribut quelconque de ce mouvement. Il faut d'abord comprendre quelle théorie est visée.",
+        },
+        { b: "h", t: "La théorie rivale" },
+        {
+          b: "p",
+          t: "Selon cette théorie, le temps est le **nombre du mouvement de la dernière sphère céleste**, la sphère extérieure, la plus rapide, qui sert de référence pour comparer tous les autres mouvements. On en trouve la trace dans le *Timée* de Platon, où le temps naît avec le ciel, et chez Alexandre d'Aphrodise (IIᵉ-IIIᵉ siècle), dans son *Sur le temps*. Aristote examine lui-même cette possibilité (*Physique*, IV, 14, 223b18-23). Alexandre voulait prévenir une objection : divers mouvements auraient des temps non coordonnés. Sa réponse : la sphère extérieure est la mesure de tous les autres.",
+        },
+        {
+          b: "p",
+          t: "Abū Bakr, d'après Nāṣir-e Khusraw (*Rasāʾil*, p. 166-167), avait déjà rejeté l'idée que le temps soit le nombre des mouvements du corps : des choses en mouvement ne pourraient se mouvoir en même temps avec des nombres différents.",
+        },
+        {
+          b: "argument",
+          premisses: ["(t ∧ s) → u", "s", "¬u"],
+          conclusion: "¬t",
+          legende: "L'objection d'Abū Bakr. $t$ : « le temps est le nombre du mouvement de chaque chose » ; $s$ : « plusieurs choses se meuvent en même temps avec des nombres différents » ; $u$ : « il y aurait plusieurs temps simultanés (absurde) ». C'est un modus tollens : le temps est une réalité unique, qui n'est pas le nombre d'un mouvement. Pour Abū Bakr, c'est une substance étendue et éternelle.",
+        },
+        {
+          b: "p",
+          t: "Le trilemme d'Averroès, étudié dans « Le temps en logique », porte sur le même nœud : un temps unique et objectif exige une horloge absolue, et la tradition l'a cherchée dans la révolution du ciel. Les arguments 2.2 attaquent précisément cette recherche.",
+        },
+        { b: "h", t: "Les onze arguments (2.2)" },
+        {
+          b: "p",
+          t: "Le plan d'Adamson les résume en une ligne chacun. Les reformulations ci-dessous reconstituent le raisonnement probable ; ce sont des lectures, que le texte des *Maṭālib* (p. 26-32) permettrait de préciser. Les arguments 2.2.1 et 2.2.8 sont déjà présentés avec les expériences de pensée.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "2.2.2 — La direction", t: "Le mouvement, passage d'un état à un autre, n'a aucune priorité intrinsèque : rien n'en fait un mouvement « de A vers B » plutôt que « de B vers A ». Pour dire lequel vient avant, il faut le temps. Le temps est donc présupposé par la direction." },
+            { titre: "2.2.3 — Un temps toujours là, un mouvement douteux", t: "Il est évident que le temps a toujours existé ; il est douteux que le mouvement céleste ait toujours existé. Donc les deux ne sont pas identiques. Voir la remarque plus bas." },
+            { titre: "2.2.4 — Plusieurs mouvements, un seul temps", t: "Il y a plusieurs sphères et plusieurs mouvements célestes, mais un seul temps. C'est une objection à la thèse d'Alexandre : le temps ne peut être identifié au mouvement de l'une d'elles." },
+            { titre: "2.2.5 — Rapide ou lent", t: "Le mouvement peut être plus ou moins rapide ; le temps ne le peut pas. On peut comparer deux mouvements en vitesse, mais on ne dira pas d'un jour qu'il s'écoule « plus vite » que le suivant dans le même cadre." },
+            { titre: "2.2.6 — Plusieurs mondes", t: "Même si l'on suppose plusieurs mondes, donc plusieurs cieux, il n'y a pas pour autant plusieurs temps." },
+            { titre: "2.2.7 — À quel moment ?", t: "Le mouvement a lieu à tel moment, et rien ne se produit « à lui-même ». Le moment est donc distinct du mouvement." },
+            { titre: "2.2.9 — Comprendre le mouvement", t: "Notre compréhension du mouvement présuppose une compréhension antérieure du temps. Rāzī décrit, hors du ciel et des étoiles, une chose qui passe et s'écoule, « comme de l'eau qui coule, ou comme un fil placé contre la pointe d'une épée et tiré ensuite : il passe sur le tranchant partie par partie ». L'image vient d'Abū l-Barakāt (*Muʿtabar*, II, p. 78-79)." },
+            { titre: "2.2.10 — L'univers aurait pu exister avant", t: "On dit que l'univers aurait pu exister avant d'exister : cela suppose du temps avant tout mouvement, ou du moins la possibilité de ce temps. C'est la forme que prend, ici, l'objection de l'« avant » qu'on retrouve dans le débat sur la création : voir « Création du monde : ḥudūth et qidam »." },
+            { titre: "2.2.11 — Commencer", t: "Un mouvement peut commencer sans mouvement antérieur ; le début d'une durée, lui, suppose une durée antérieure. Donc durée et mouvement ne sont pas identiques." },
+          ],
+        },
+        { b: "h", t: "Une inférence à surveiller : 2.2.3" },
+        {
+          b: "def",
+          titre: "loi de Leibniz",
+          t: "Si deux choses sont identiques, tout ce qui est vrai de l'une est vrai de l'autre (**indiscernabilité des identiques**). Contraposée, elle permet de conclure à la distinction de deux choses dès qu'on trouve une propriété qui appartient à l'une et pas à l'autre.",
+        },
+        {
+          b: "p",
+          t: "L'argument 2.2.3 s'appuie sur ce principe : le temps a toujours existé (évident), le mouvement céleste peut ne pas avoir toujours existé. Remarque du cours, et non d'Adamson : tout dépend de la **nature de la propriété** invoquée. Si la différence est dans les choses (le temps ne pourrait pas ne pas avoir existé, le mouvement le pourrait), l'inférence tient. Si elle est seulement dans ce que nous savons (« évident » pour l'un, « douteux » pour l'autre), elle est fragile : on risque le sophisme du masqué, qui conclut de ce que je ne connais pas telle chose sous tel nom à ce que ce sont deux choses différentes.",
+        },
+        {
+          b: "piege",
+          titre: "Le masqué",
+          t: "« Je connais ma mère ; je ne connais pas cette personne masquée ; donc la personne masquée n'est pas ma mère. » C'est faux, parce que « être connu de moi » n'est pas une propriété des personnes, mais de ma manière de les saisir. Les propriétés épistémiques ne permettent pas, à elles seules, de conclure à la distinction des choses. L'argument 2.2.3 est donc solide si on le lit comme un contraste modal, et douteux si on le lit comme un contraste de connaissance.",
+        },
+        { b: "h", t: "Les mesures du temps ne le font pas exister" },
+        {
+          b: "p",
+          t: "La remarque finale du faṣl 2 tire la leçon : si le temps n'est pas le mouvement, il n'est aucun des attributs du mouvement. Les mesures du temps (le jour, l'année) ne **créent** pas le temps ; elles le **divisent**. C'est la distinction d'Abū Bakr entre temps absolu et temps relatif.",
+        },
+        {
+          b: "p",
+          t: "Abū l-Barakāt avait déjà retourné le lien (*Muʿtabar*, II, p. 73). Ceux qui disent que celui qui est inconscient du mouvement est inconscient du temps se trompent : c'est l'inverse. Être conscient d'un mouvement, c'est penser un avant et un après dans l'intervalle, et cet avant-après appliqué n'est autre que le temps. Le mouvement suppose le temps, et non le contraire.",
+        },
+        {
+          b: "p",
+          t: "Le Coran lie plusieurs fois le calcul du temps aux astres :",
+        },
+        {
+          b: "p",
+          t: "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءً وَٱلْقَمَرَ نُورًا وَقَدَّرَهُۥ مَنَازِلَ لِتَعْلَمُوا۟ عَدَدَ ٱلسِّنِينَ وَٱلْحِسَابَ مَا خَلَقَ ٱللَّهُ ذَٰلِكَ إِلَّا بِٱلْحَقِّ يُفَصِّلُ ٱلْءَايَٰتِ لِقَوْمٍ يَعْلَمُونَ (10:5) : « C'est Lui qui a fait du soleil une clarté et de la lune une lumière, et qui en a déterminé les phases, afin que vous sachiez le nombre des années et le calcul. Dieu n'a créé cela qu'avec vérité. Il expose les signes pour des gens qui savent. »",
+        },
+        {
+          b: "rem",
+          titre: "Un rapprochement, non une thèse de Rāzī",
+          t: "Le verset parle du **compte** des années, non de ce qu'est la durée. Il se laisse lire dans la ligne de la distinction d'Abū Bakr : les astres fournissent un étalon pour mesurer et diviser le temps (le temps relatif), sans que la durée même se réduise à leur mouvement. Ce rapprochement est proposé ici pour le cours ; ni Adamson ni Rāzī ne le font dans les passages étudiés.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "La théorie rivale : le temps est le nombre du mouvement de la sphère extérieure (Alexandre d'Aphrodise ; Aristote en examine la possibilité).",
+            "Les onze arguments (2.2) montrent que le temps est unique, sans vitesse, présupposé par la direction, le moment, le début ; ils concluent que durée et mouvement ne sont pas identiques.",
+            "L'argument 2.2.3 est solide s'il oppose ce que les choses sont, fragile s'il oppose seulement ce que nous en savons.",
+            "Les mesures (jour, année) divisent le temps, elles ne le créent pas.",
+          ],
+        },
+      ],
+    },
+    // ───────────────────────────── 7
+    {
+      id: "bilan",
+      titre: "Bilan et renvois",
+      blocs: [
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ce que le faṣl 1 apprend", t: "Qu'on peut décrire une réalité faite de choses éternelles et de choses successives sans poser le temps, et que les partisans du temps ont une charge de la preuve." },
+            { titre: "Ce que le faṣl 2 apprend", t: "Qu'une série de notions courantes (commencement, simultanéité, plus lent) présuppose le temps, et que les expériences d'Abū Bakr visent surtout le mouvement céleste." },
+            { titre: "Ce que Rāzī ne tranche pas", t: "Aucun des deux faṣl ne se conclut par un verdict. Le traité cartographie le terrain ; une préférence apparaît seulement au faṣl 3, pour l'argument traditionnel du kalām." },
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Question double : le temps existe-t-il objectivement ? Est-ce évident ou à prouver ?",
+            "Douze arguments sceptiques, tenus pour « bons et puissants » mais non réfutés ; vingt et un arguments d'évidence, donnés comme rappels et non réfutés non plus.",
+            "L'apport théologique est double : l'unicité du Nécessaire se défend jusque dans la question du temps (1.5 à 1.8), et le rapport de Dieu au temps devient un problème à part entière, repris dans « Le compte platonicien du temps chez Rāzī ».",
+            "Pour la suite : « L'existence du temps selon Rāzī : les preuves et leur critique » (faṣl 3) ; « Le compte platonicien du temps chez Rāzī » (la quiddité) ; « Le temps en logique » pour le versant formel.",
+          ],
+        },
+      ],
+    },
+  ],
+  exercices: [
+    {
+      id: "e01",
+      niveau: 1,
+      notions: ["cadre"],
+      type: "qcm",
+      question: "Dans quelle œuvre Rāzī consacre-t-il le long traité sur le temps qu'étudie Adamson ?",
+      options: [
+        o("Les *Maṭālib al-ʿāliya*", "C'est le traité du volume 5 (p. 9-49), dont les trois premiers chapitres portent sur l'existence du temps.", true),
+        o("Le *Mafātīḥ al-ghayb*", "C'est son commentaire du Coran, non le traité philosophique étudié ici."),
+        o("Le *Shifāʾ*", "C'est l'œuvre d'Avicenne, que Rāzī suit et discute."),
+        o("Le *Kitāb al-Muʿtabar*", "C'est l'œuvre d'Abū l-Barakāt al-Baghdādī, citée par Rāzī."),
+      ],
+    },
+    {
+      id: "e02",
+      niveau: 1,
+      notions: ["cadre", "positions"],
+      type: "vraifaux",
+      affirmation: "Rāzī traite d'abord de la quiddité du temps, puis de son existence.",
+      juste: false,
+      pourquoi: "Il suit Aristote et Avicenne : l'existence d'abord (trois fuṣūl), la quiddité ensuite.",
+    },
+    {
+      id: "e03",
+      niveau: 1,
+      notions: ["evidence", "dix"],
+      type: "nombre",
+      question: "Combien d'arguments Rāzī aligne-t-il, au faṣl 2, en faveur de l'évidence du temps ?",
+      reponse: 21,
+      pourquoi: "Dix arguments positifs (2.1) et onze contre le lien avec le mouvement céleste (2.2) : vingt et un.",
+    },
+    {
+      id: "e04",
+      niveau: 1,
+      notions: ["sceptique"],
+      type: "qcm",
+      question: "Que nie le sceptique du faṣl 1 ?",
+      options: [
+        o("Qu'il faille poser une troisième réalité, le temps, en plus des choses qui durent ou se succèdent", "C'est le cœur de sa position : il admet que des choses durent ou se succèdent, mais pas une entité supplémentaire.", true),
+        o("Que des choses puissent se succéder", "Il l'admet : certaines réalités sont originées, successives et consécutives."),
+        o("Que Dieu soit nécessaire par soi", "Il s'en sert, au contraire, comme d'une prémisse acceptée (1.5 à 1.8)."),
+        o("Que l'on puisse parler d'« avant » et d'« après »", "Il le permet, comme propriétés des choses (Dieu est « avant »)."),
+      ],
+    },
+    {
+      id: "e05",
+      niveau: 1,
+      notions: ["cadre", "sceptique"],
+      type: "vraifaux",
+      affirmation: "Pour le sceptique du faṣl 1, le temps n'existe même pas dans l'esprit.",
+      juste: false,
+      pourquoi: "Le sceptique vise l'existence objective (fī l-aʿyān). Il peut accorder une existence mentale (dhihnī), comme 1.11 le laisse ouvert ; ce sont les faṣl 2 et 3 qui veulent établir l'existence objective.",
+    },
+    {
+      id: "e06",
+      niveau: 1,
+      notions: ["evidence", "abu-bakr"],
+      type: "qcm",
+      question: "Qui est nommé par Rāzī comme défenseur de l'évidence du temps ?",
+      options: [
+        o("Abū Bakr al-Rāzī", "Rāzī le nomme (*Maṭālib*, V, p. 21) et Avicenne rapporte sa thèse sans le nommer.", true),
+        o("Avicenne", "Avicenne tient que le temps se prouve (faṣl 3)."),
+        o("Le sceptique du faṣl 1", "Il nie l'existence objective du temps."),
+        o("Alexandre d'Aphrodise", "Il défend le temps comme nombre du mouvement de la sphère extérieure, thèse que critique Abū Bakr."),
+      ],
+    },
+    {
+      id: "e07",
+      niveau: 1,
+      notions: ["evidence", "dix"],
+      type: "vraifaux",
+      affirmation: "Les vingt et un arguments du faṣl 2 prétendent démontrer l'existence du temps.",
+      juste: false,
+      pourquoi: "Ce sont des tanbīhāt, des rappels qui attirent l'attention sur une évidence ; Rāzī les expose sans les évaluer, et la thèse même est que le temps ne se prouve pas.",
+    },
+    {
+      id: "e08",
+      niveau: 2,
+      notions: ["regression"],
+      type: "formaliser",
+      phrase: "Si le temps existe, alors il est continu ou successif.",
+      dictionnaire: { e: "le temps existe", c: "le temps est continu", s: "le temps est successif" },
+      attendue: "e → (c ∨ s)",
+      explication: "Le « si… alors » est une implication, dont le conséquent est la disjonction des deux manières d'être durable.",
+    },
+    {
+      id: "e09",
+      niveau: 2,
+      notions: ["regression", "sceptique"],
+      type: "validite",
+      consigne: "Argument 1.1. e : « le temps existe » ; c : « il est continu » ; s : « il est successif » ; a : « une absurdité s'ensuit ». Le raisonnement est-il valide ?",
+      premisses: ["e → (c ∨ s)", "c → a", "s → a", "¬a"],
+      conclusion: "¬e",
+      explication: "Si le temps existait, il serait continu ou successif ; chaque branche mène à l'absurde ; or l'absurde est exclu : le temps n'existe pas. C'est un dilemme suivi d'un modus tollens. La validité ne dit pas que les prémisses sont vraies : on peut contester que « continu » entraîne la simultanéité de tout.",
+    },
+    {
+      id: "e10",
+      niveau: 2,
+      notions: ["regression"],
+      type: "validite",
+      consigne: "Un lecteur n'écarte que la branche continue : e → (c ∨ s), c → a, ¬a. Peut-il conclure ¬e ?",
+      premisses: ["e → (c ∨ s)", "c → a", "¬a"],
+      conclusion: "¬e",
+      explication: "Non : il reste la branche successive. Avec e vrai, c faux, s vrai et a faux, les trois prémisses sont vraies et la conclusion fausse. C'est pourquoi le sceptique doit fermer les deux branches, la seconde par la régression à l'infini.",
+    },
+    {
+      id: "e11",
+      niveau: 2,
+      notions: ["regression"],
+      type: "vraifaux",
+      affirmation: "Dans l'argument 1.4, si le temps n'avait besoin d'aucun temps d'ordre supérieur pour exister hier et aujourd'hui, la marche et la lecture pourraient en faire autant, selon le sceptique.",
+      juste: true,
+      pourquoi: "C'est le point du dilemme : soit le temps demande un cadre d'ordre supérieur (régression), soit il s'en passe, et alors les événements peuvent s'en passer aussi, ce qui rend le temps superflu.",
+    },
+    {
+      id: "e12",
+      niveau: 2,
+      notions: ["positions"],
+      type: "qcm",
+      question: "Parmi les cinq opinions d'Avicenne (*Shifāʾ*, Physique II, 10, 1), laquelle Rāzī attribue-t-il à Abū Bakr al-Rāzī ?",
+      options: [
+        o("Le temps est une substance subsistant par soi", "Thèse de II, 10, 7, qui va de pair avec l'idée que l'existence du temps n'a pas besoin de preuve.", true),
+        o("Le temps n'existe pas", "C'est la première opinion, celle des négateurs, examinée au faṣl 1."),
+        o("Le temps n'existe que par la faculté estimative", "C'est la deuxième opinion, qu'Avicenne tient pour la conséquence naturelle des énigmes sceptiques."),
+        o("Le temps est une relation entre des choses", "C'est la troisième opinion, réfutée par Avicenne en II, 10, 10."),
+      ],
+    },
+    {
+      id: "e13",
+      niveau: 2,
+      notions: ["sceptique", "mouvement"],
+      type: "vraifaux",
+      affirmation: "Quand Rāzī écrit que les arguments sceptiques sont « bons et puissants », il adopte la conclusion du sceptique.",
+      juste: false,
+      pourquoi: "Il soutiendra lui-même que le temps existe. La remarque veut dire que ces arguments posent un défi réel à ceux qui affirment le temps.",
+    },
+    {
+      id: "e14",
+      niveau: 2,
+      notions: ["experiences"],
+      type: "qcm",
+      question: "Dans l'expérience de la maison obscure (2.1.1), qu'est-ce qu'on supprime, et qu'est-ce qui demeure ?",
+      options: [
+        o("On supprime la perception du mouvement ; demeure la perception de la durée", "L'homme est aveugle, immobile, sans respirer ni cligner : il ne perçoit aucun mouvement, mais il perçoit l'écoulement et compare des durées.", true),
+        o("On supprime la perception de la durée ; demeure celle du mouvement", "C'est l'inverse de ce que montre l'expérience."),
+        o("On supprime la mémoire ; demeure la perception du mouvement", "Il n'est pas question de mémoire dans l'expérience."),
+        o("On supprime Dieu ; demeure l'espace", "L'expérience porte sur la perception, non sur Dieu ni sur l'espace."),
+      ],
+    },
+    {
+      id: "e15",
+      niveau: 2,
+      notions: ["positions", "composition"],
+      type: "qcm",
+      question: "Pourquoi Rāzī peut-il traiter ensemble « le temps n'existe pas » et « le temps n'existe que dans l'esprit » ?",
+      options: [
+        o("Avicenne présente l'existence dans le wahm comme la suite naturelle des énigmes sceptiques", "Le wahm est source de croyances fausses mais irrésistibles : n'exister que dans le wahm, c'est n'exister qu'en apparence.", true),
+        o("Parce que le temps n'a, pour Rāzī, aucune existence mentale", "Au contraire : le sceptique laisse ouverte l'existence mentale."),
+        o("Parce que Rāzī est lui-même sceptique", "Il soutiendra que le temps existe objectivement."),
+        o("Parce que Aristote les confond", "Aristote pose l'aporie, il ne parle pas de wahm."),
+      ],
+    },
+    {
+      id: "e16",
+      niveau: 3,
+      notions: ["composition"],
+      type: "qcm",
+      question: "Que montrent les arguments 1.2 et 1.9 (dans la lecture proposée) ?",
+      options: [
+        o("Le temps, composé de parties, serait fait d'instants sans durée ou de parties qui n'existent pas ; continu ou discontinu, il est impossible", "C'est le résumé du plan d'Adamson : atome ou parties inexistantes ; quantité continue ou discontinue.", true),
+        o("Le temps est nécessaire parce qu'il est éternel", "C'est un argument du groupe sur le Nécessaire (1.7), non de la composition."),
+        o("Le temps est une substance étendue", "C'est la thèse d'Abū Bakr, que Rāzī rapporte au faṣl 2."),
+        o("Le temps est la mesure du mouvement", "C'est le sujet de 1.11."),
+      ],
+    },
+    {
+      id: "e17",
+      niveau: 3,
+      notions: ["composition"],
+      type: "validite",
+      consigne: "L'aporie du présent. e : « le temps existe » ; d : « le présent est divisible » ; i : « il est indivisible » ; a : « le présent aurait un passé et un futur » ; b : « le présent n'aurait aucune durée ». Valide ?",
+      premisses: ["e → (d ∨ i)", "d → a", "i → b", "¬a", "¬b"],
+      conclusion: "¬e",
+      explication: "Si le temps existait, son présent serait divisible ou indivisible ; chaque cas mène à une conséquence inacceptable ; donc le temps n'existe pas. La validité est celle d'un dilemme constructif suivi d'un modus tollens ; on peut contester « d → a » ou « i → b ».",
+    },
+    {
+      id: "e18",
+      niveau: 3,
+      notions: ["dieu"],
+      type: "validite",
+      consigne: "Argument 1.5. p : « l'antériorité de Dieu sur les événements requiert le temps » ; d : « Dieu dépend du temps » ; s : « le temps est superflu pour rendre compte de l'antériorité ». Valide ?",
+      premisses: ["p → d", "¬p → s", "¬d"],
+      conclusion: "s",
+      explication: "De p → d et ¬d on tire ¬p (modus tollens) ; de ¬p → s on tire s. Rāzī accepte ¬d : Dieu ne dépend de rien.",
+    },
+    {
+      id: "e19",
+      niveau: 3,
+      notions: ["dieu", "regression"],
+      type: "qcm",
+      question: "Quelle est la parenté entre la stratégie des « temps infinis qui se contiennent » (1.4) et la preuve d'Avicenne de l'existence du Nécessaire ?",
+      options: [
+        o("Les deux raisonnent sur l'agrégat d'une série entière", "La réponse à la régression rassemble tous les temps en un ensemble ; la preuve d'Avicenne raisonne sur l'ensemble des contingents.", true),
+        o("Les deux concluent à l'existence de Dieu", "Seule la preuve d'Avicenne le fait ; la stratégie d'agrégation sert ici à sauver le temps."),
+        o("Les deux nient l'infini", "Les temps infinis emboîtés sont précisément proposés, puis réfutés."),
+        o("Les deux sont des preuves par l'expérience", "Ce sont des raisonnements abstraits."),
+      ],
+    },
+    {
+      id: "e20",
+      niveau: 3,
+      notions: ["dieu", "sceptique"],
+      type: "vraifaux",
+      affirmation: "Les arguments 1.5 à 1.8 s'appuient sur une thèse qu'Avicenne et Rāzī partagent : Dieu seul est nécessaire par soi.",
+      juste: true,
+      pourquoi: "Rāzī doute de la preuve d'Avicenne de cette thèse, mais il l'accepte ; c'est pourquoi il prend ces arguments au sérieux.",
+    },
+    {
+      id: "e21",
+      niveau: 3,
+      notions: ["mouvement"],
+      type: "formaliser",
+      phrase: "Si le temps existe et qu'il est un concomitant du mouvement, alors une absurdité s'ensuit.",
+      dictionnaire: { e: "le temps existe", m: "le temps est un concomitant du mouvement", a: "une absurdité s'ensuit" },
+      attendue: "(e ∧ m) → a",
+      explication: "Les deux conditions sont réunies par « et » dans l'antécédent. La formule est équivalente à e → (m → a).",
+    },
+    {
+      id: "e22",
+      niveau: 3,
+      notions: ["mouvement", "sceptique"],
+      type: "validite",
+      consigne: "Argument 1.10. e : « le temps existe » ; m : « il est un concomitant du mouvement » ; a et b : les deux absurdités. Valide ?",
+      premisses: ["(e ∧ m) → a", "(e ∧ ¬m) → b", "¬a", "¬b"],
+      conclusion: "¬e",
+      explication: "Supposons e. Si m, alors a ; si ¬m, alors b ; or ni a ni b : contradiction. Donc ¬e. Rāzī écrit : « les deux voies sont fausses, donc l'affirmation de son existence est fausse » : c'est un dogmatisme négatif.",
+    },
+    {
+      id: "e23",
+      niveau: 3,
+      notions: ["mouvement", "dix"],
+      type: "qcm",
+      question: "Qu'est-ce qui étonne Adamson dans l'argument 1.11 (temps comme mesure du mouvement) ?",
+      options: [
+        o("Rāzī n'oppose que l'autorité d'Aristote pour accepter la définition", "Adamson juge la chose surprenante chez un auteur si attentif aux arguments.", true),
+        o("Rāzī y fait appel à un verset du Coran", "Rien de tel dans l'étude d'Adamson."),
+        o("Rāzī y réfute entièrement le sceptique", "Il laisse l'argument sans réponse."),
+        o("Rāzī y soutient que le mouvement existe objectivement", "C'est précisément ce que le sceptique nie."),
+      ],
+    },
+    {
+      id: "e24",
+      niveau: 3,
+      notions: ["avant"],
+      type: "qcm",
+      question: "Quelle critique Adamson adresse-t-il à l'argument 1.12 ?",
+      options: [
+        o("L'« avant » appartient aussi à des choses qui existent, comme Dieu, donc n'est pas seulement la propriété d'un inexistant", "C'est la critique d'Adamson, qui juge l'argument ingénieux mais peu convaincant.", true),
+        o("Il confond la non-existence et l'existence mentale", "Ce n'est pas la critique faite."),
+        o("Il suppose que le temps est nécessaire", "C'est le fait de 1.7, non de 1.12."),
+        o("Il est valide mais sans conclusion", "Adamson ne dit pas cela."),
+      ],
+    },
+    {
+      id: "e24b",
+      niveau: 3,
+      notions: ["avant", "sceptique"],
+      type: "vraifaux",
+      affirmation: "Dans l'argument 1.12, le sceptique soutient que l'avant-composition est une propriété d'un inexistant et que, par conséquent, elle n'existe pas.",
+      juste: true,
+      pourquoi: "Les choses originées sont précédées par leur non-existence ; l'« avant » serait donc propriété d'un non-existant, et une propriété d'un non-existant n'existe pas. Adamson juge l'argument peu convaincant, mais tel est son énoncé.",
+    },
+    {
+      id: "e25",
+      niveau: 3,
+      notions: ["sceptique"],
+      type: "qcm",
+      question: "Qu'appelle-t-on, dans les débats sur le scepticisme ancien, un dogmatisme négatif, à propos de 1.10 ?",
+      options: [
+        o("Affirmer que l'existence du temps est fausse, au lieu de suspendre son jugement", "Rāzī écrit pour le sceptique que l'affirmation de l'existence du temps est fausse (bāṭil).", true),
+        o("Refuser de répondre à l'objection", "Ce serait une suspension du jugement, non une affirmation."),
+        o("Exiger une preuve pour toute thèse", "C'est la charge de la preuve, moins forte qu'un dogmatisme."),
+        o("Affirmer que le temps est évident", "C'est la thèse d'Abū Bakr, dogmatique mais positive."),
+      ],
+    },
+    {
+      id: "e26",
+      niveau: 4,
+      notions: ["dieu", "mouvement"],
+      type: "validite",
+      consigne: "Argument 1.7. e : « le temps existe » ; c : « il est contingent » ; x : « il y aurait un temps avant le temps » ; n : « il est nécessaire » ; u : « Dieu n'est plus l'unique nécessaire ». On retire la prémisse ¬u : e → (c ∨ n), c → x, ¬x, n → u. Peut-on encore conclure ¬e ?",
+      premisses: ["e → (c ∨ n)", "c → x", "¬x", "n → u"],
+      conclusion: "¬e",
+      explication: "Non : avec e vrai, c faux, n vrai, u vrai, x faux, les quatre prémisses sont vraies et ¬e fausse. La conclusion exige la prémisse que Dieu reste l'unique nécessaire (¬u), que Rāzī accepte, et que le sceptique tire de la thèse d'Avicenne.",
+    },
+    {
+      id: "e27",
+      niveau: 4,
+      notions: ["definition", "abu-bakr"],
+      type: "qcm",
+      question: "Pourquoi Galien et Abū Bakr jugent-ils circulaire la définition d'Aristote (« nombre du mouvement selon l'avant et l'après ») ?",
+      options: [
+        o("L'« avant et après » de la définition ne peut être qu'un avant et après temporels", "Définir le temps par des relations temporelles, c'est présupposer le défini : faute de dawr.", true),
+        o("Elle suppose que le mouvement n'existe pas", "Ce n'est pas l'objection."),
+        o("Elle est trop large : elle s'applique aussi à l'espace", "Ce n'est pas l'objection rapportée."),
+        o("Elle suppose l'éternité du monde", "Elle est discutée à propos de la création, non ici."),
+      ],
+    },
+    {
+      id: "e28",
+      niveau: 4,
+      notions: ["definition", "evidence"],
+      type: "vraifaux",
+      affirmation: "Pour Galien, selon Thémistius, la circularité de la définition montre que le temps ne peut se définir par autre chose.",
+      juste: true,
+      pourquoi: "Le temps est « défini par lui-même » : on ne peut le définir qu'en le supposant. Abū Bakr en tire que le temps est premier, pour la connaissance et, chez lui, pour l'être.",
+    },
+    {
+      id: "e29",
+      niveau: 4,
+      notions: ["experiences", "celeste"],
+      type: "validite",
+      consigne: "L'objection d'Abū Bakr à la thèse « le temps est le nombre du mouvement de chaque chose ». t : cette thèse ; s : « plusieurs choses se meuvent en même temps avec des nombres différents » ; u : « il y aurait plusieurs temps simultanés ». Valide ?",
+      premisses: ["(t ∧ s) → u", "s", "¬u"],
+      conclusion: "¬t",
+      explication: "Si t était vraie, avec s on aurait u ; or u est exclu (il n'y a qu'un temps) ; donc ¬t. C'est un modus tollens.",
+    },
+    {
+      id: "e30",
+      niveau: 4,
+      notions: ["celeste", "experiences"],
+      type: "qcm",
+      question: "Pourquoi les expériences de pensée d'Abū Bakr visent-elles surtout le mouvement céleste ?",
+      options: [
+        o("Parce qu'elles critiquent une théorie rivale qui lie le temps au mouvement de la sphère extérieure", "Dans les trois scénarios, c'est la conscience du mouvement du soleil, de la lune et des étoiles qui est écartée.", true),
+        o("Parce qu'Abū Bakr tenait le ciel pour éternel", "Ce n'est pas le point : il s'agit de la théorie du temps comme nombre du mouvement céleste."),
+        o("Parce qu'Abū Bakr niait tout mouvement", "Il admet les mouvements ; il nie qu'ils fondent le temps."),
+        o("Parce que le ciel est immobile pour Aristote", "Pour Aristote, le ciel est en mouvement circulaire éternel."),
+      ],
+    },
+    {
+      id: "e31",
+      niveau: 4,
+      notions: ["abu-bakr", "evidence"],
+      type: "qcm",
+      question: "Classe « un jour » et « la durée qui s'écoule pendant ce jour » dans la distinction d'Abū Bakr.",
+      options: [
+        o("Le jour est un temps relatif ; la durée est le temps absolu", "Le jour se mesure par un mouvement étalon (le soleil) ; la durée est la réalité première.", true),
+        o("Le jour est le temps absolu ; la durée est le temps relatif", "C'est l'inverse : le jour dépend du mouvement qui le mesure."),
+        o("Les deux sont des temps relatifs", "La durée n'est pas mesurée : c'est ce qui est mesuré."),
+        o("Les deux sont des temps absolus", "Le jour dépend d'un étalon : il est relatif."),
+      ],
+    },
+    {
+      id: "e32",
+      niveau: 5,
+      notions: ["evidence", "dix"],
+      type: "qcm",
+      question: "Quelle est l'énigme des arguments 2.1.9-2.1.10 ?",
+      options: [
+        o("Les mêmes scénarios, mouvements simultanés ou vitesses différentes, servent à montrer au faṣl 2 que le temps est évident, au faṣl 3 qu'il se prouve", "Rāzī ne tranche pas ; Adamson suggère qu'il anticipe l'objection avicennienne du wahm.", true),
+        o("Rāzī y emploie un argument sans prémisses", "L'énigme est autre."),
+        o("Ils contredisent l'argument 1.1", "Ils portent sur la connaissance du temps, non sur sa régression."),
+        o("Ils sont tirés du Coran", "Ils sont tirés de la réflexion sur le mouvement."),
+      ],
+    },
+    {
+      id: "e33",
+      niveau: 5,
+      notions: ["celeste"],
+      type: "qcm",
+      question: "L'argument 2.2.3 conclut que le temps et le mouvement céleste sont différents, parce que le premier a évidemment toujours existé et le second pas nécessairement. Quelle réserve le cours formule-t-il ?",
+      options: [
+        o("Si la différence est seulement de connaissance (« évident », « douteux »), l'inférence risque le sophisme du masqué", "Un contraste épistémique ne suffit pas à distinguer deux choses ; un contraste modal (pourrait ne pas avoir existé) suffit.", true),
+        o("La loi de Leibniz est fausse", "Le principe est tenu pour valable ; la réserve porte sur la nature de la propriété invoquée."),
+        o("Le mouvement céleste est le temps", "Ce n'est pas la réserve."),
+        o("L'argument est circulaire", "Aucune circularité n'est relevée."),
+      ],
+    },
+    {
+      id: "e34",
+      niveau: 5,
+      notions: ["celeste", "evidence"],
+      type: "vraifaux",
+      affirmation: "Pour Abū Bakr, la mesure du temps (le jour, l'année) fait exister le temps.",
+      juste: false,
+      pourquoi: "Les mesures divisent le temps sans le créer : c'est la leçon de la remarque finale du faṣl 2 et de la distinction entre temps absolu et temps relatif.",
+    },
+  ],
+};
