@@ -478,7 +478,7 @@ export const autres: Chapitre = {
       niveau: 2,
       notions: ["awla", "tamthil"],
       type: "qcm",
-      question: "Dans le verset « فَلَا تَقُل لَّهُمَا أُفٍّ » (sourate al-Isrāʾ, 17:23), « Ne leur dis pas “Fi !” », pourquoi parle-t-on de raisonnement a fortiori ?",
+      question: "Dans le verset « Ne leur dis pas “Fi !” » (sourate al-Isrāʾ, 17:23), pourquoi parle-t-on de raisonnement a fortiori ?",
       options: [
         { t: "Parce que frapper un parent offense plus que le mot « Fi ! » : l'interdiction vaut à plus forte raison.", juste: true, pourquoi: "La ʿilla (l'offense) est plus forte dans le farʿ que dans l'aṣl." },
         { t: "Parce que le verset énumère tous les cas.", pourquoi: "Ce serait une induction complète." },

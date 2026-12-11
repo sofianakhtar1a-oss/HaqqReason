@@ -560,7 +560,7 @@ export const refutabiliteDemarcation: Chapitre = {
         {
           b: "histoire",
           titre: "Pierre Duhem (1861-1916)",
-          t: "Physicien, philosophe et historien des sciences français. *La théorie physique, son objet, sa structure* (1906 ; réédité en 1914 avec des appendices) est son livre de philosophie des sciences le plus lu. Duhem y défend une conception de la théorie comme classification économique des lois expérimentales plutôt que comme explication de la réalité cachée (voir « Qu'est-ce que l'épistémologie ? », section sur le réalisme et l'instrumentalisme), et y expose l'argument qu'on nomme aujourd'hui sa thèse.",
+          t: "Physicien, philosophe et historien des sciences français. *La théorie physique, son objet, sa structure* (1906 ; réédité en 1914 avec des appendices) est son livre de philosophie des sciences le plus lu. Duhem y défend une conception de la théorie comme classification économique des lois expérimentales plutôt que comme explication de la réalité cachée (voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section sur le réalisme et l'instrumentalisme), et y expose l'argument qu'on nomme aujourd'hui sa thèse.",
         },
         {
           b: "def",
@@ -575,6 +575,10 @@ export const refutabiliteDemarcation: Chapitre = {
           t: "Duhem illustre la situation par une comparaison : le physicien ressemble au médecin qui doit juger du fonctionnement d'un organisme entier à partir de ses effets, non à l'horloger qui démonte la montre pièce à pièce. Le physicien ne peut pas « démonter » son dispositif en dehors de l'expérience pour contrôler chaque hypothèse séparément. À la question « laquelle faut-il changer ? », la logique ne répond pas : Duhem renvoie au **bon sens** du physicien, jugement qu'on ne peut réduire à une règle, ce qui fait de lui un adversaire de toute méthode purement algorithmique.",
         },
         {
+          b: "p",
+          t: "On appelle parfois cette thèse **holisme épistémologique** : le physicien qui rejette l'hypothèse litigieuse suppose implicitement exactes toutes les autres. Duhem ajoute que certaines hypothèses fondamentales fonctionnent comme des **définitions** que nul fait ne contredit, et qu'il est difficile de savoir à l'avance lesquelles (la frontière entre l'analytique et le synthétique est incertaine) ; une proposition indépendante de l'expérience peut ainsi être mise en cause indirectement. Prudence d'attribution : l'idée que certaines hypothèses ne sont que des définitions est celle de Le Roy, de Milhaud et de Poincaré (le conventionnalisme), non de Duhem lui-même, qui la discute. La forme générale, « on ne sait pas quelle prémisse est fausse », se retrouve dans la logique (voir « Réfuter et répondre aux objections »).",
+        },
+        {
           b: "h",
           t: "La forme logique",
         },
@@ -586,7 +590,7 @@ export const refutabiliteDemarcation: Chapitre = {
           b: "argument",
           premisses: ["(p ∧ q ∧ s) → r", "¬r"],
           conclusion: "¬p ∨ ¬q ∨ ¬s",
-          legende: "Valide : au moins une des trois hypothèses est fausse. C'est tout ce que dit le modus tollens appliqué à une conjonction. (Pour le cas à une seule auxiliaire, voir « Faillibilisme et histoire des réfutations ».)",
+          legende: "Valide : au moins une des trois hypothèses est fausse. C'est tout ce que dit le modus tollens appliqué à une conjonction.",
         },
         {
           b: "argument",
@@ -630,7 +634,11 @@ export const refutabiliteDemarcation: Chapitre = {
         },
         {
           b: "p",
-          t: "On parle de la **thèse de Duhem-Quine** pour l'ensemble (le nom, qui date du milieu du XXe siècle, fait de deux auteurs aux positions distinctes une même thèse). Les conséquences de ce holisme pour l'épistémologie normative sont discutées dans « Qu'est-ce que l'épistémologie ? » à propos de l'épistémologie naturalisée.",
+          t: "Quine étend le holisme à tout le savoir : les conclusions d'une expérience dépendent aussi de la logique, des mathématiques et du sens commun, et il est impossible de dresser à l'avance la liste de toutes les prémisses d'une expérience. Le sens commun est lui-même révisable : la simultanéité de deux événements éloignés, évidente pour lui, a été modifiée par Einstein. Popper en tire une conséquence qu'il admet (*Conjectures et réfutations*) : savoir quel constituant incriminer est affaire de supposition. Pour Hösle, on falsifie rarement des axiomes isolés, mais des théorèmes, c'est-à-dire des conséquences de l'ensemble. L'**expérience cruciale**, qui trancherait seule entre deux théories, est donc impossible en toute rigueur.",
+        },
+        {
+          b: "p",
+          t: "On parle de la **thèse de Duhem-Quine** pour l'ensemble (le nom, qui date du milieu du XXe siècle, fait de deux auteurs aux positions distinctes une même thèse). Les conséquences de ce holisme pour l'épistémologie normative sont discutées dans « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » à propos de l'épistémologie naturalisée.",
         },
         {
           b: "h",
@@ -648,9 +656,21 @@ export const refutabiliteDemarcation: Chapitre = {
           b: "ex",
           titre: "Des exemples classiques",
           t: [
-            "La chute verticale d'une pierre lâchée du haut d'une tour s'accorde avec la rotation de la Terre comme avec son immobilité (voir « Induction, abduction, confirmation et probabilité », section « Une pierre tombe au pied de la tour »). Duhem note de même que des théories contradictoires sur le mouvement apparent du Soleil ont été bâties à partir des mêmes observations.",
+            "La chute verticale d'une pierre lâchée du haut d'une tour s'accorde avec la rotation de la Terre comme avec son immobilité (voir « Faillibilisme et histoire des réfutations », section « Un même fait, deux théories : la chute de la pierre »). Duhem note de même que des théories contradictoires sur le mouvement apparent du Soleil ont été bâties à partir des mêmes observations.",
             "La mécanique de Newton ne distingue pas un univers au repos d'un univers animé d'un mouvement rectiligne uniforme : les lois, et toutes les observations qu'on en tire, sont les mêmes. On a là deux « systèmes du monde » incompatibles, empiriquement équivalents.",
           ],
+        },
+        {
+          b: "def",
+          titre: "fait pratique, fait théorique (Duhem)",
+          t: [
+            "Entre ce que l'on constate et le résultat de l'expérience tel que le physicien le formule s'intercale une élaboration intellectuelle complexe (*La théorie physique*, 1906). Duhem distingue le **fait pratique**, l'énoncé d'observation aux contours vagues, décrit « à peu près », et le **fait théorique**, exactement défini. Aucune adéquation stricte n'existe entre eux : un même fait pratique peut correspondre à une infinité de faits théoriques logiquement incompatibles, d'où la sous-détermination de la théorie par l'observation. Panis y voit une disparité distincte de celle entre sensations et énoncés d'observation.",
+            "La relation est aussi **réciproque** : un énoncé théorique (« tel fil est traversé par un courant de tant d'ampères ») renvoie à une infinité d'observations possibles, non à un fait unique. Le rapport entre observation et théorie est donc de **plusieurs à plusieurs**.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Deux illustrations de cette sous-détermination. Les astronomes anciens « sauvent les apparences » par des suppositions sans garantie de vérité, comme le dit déjà saint Thomas dans son commentaire du *Traité du ciel* d'Aristote. Quine (*La poursuite de la vérité*, 1990) oppose un espace infini à corps rigides et un espace sphérique fini où les corps rétrécissent vers le bord : tous deux s'accordent avec toute observation possible, mais l'un contient un terme théorique (le « centre de l'espace ») sans équivalent chez l'autre.",
         },
         {
           b: "rem",
@@ -659,7 +679,7 @@ export const refutabiliteDemarcation: Chapitre = {
         },
         {
           b: "p",
-          t: "La sous-détermination est l'un des arguments classiques contre la **thèse épistémique** du réalisme scientifique (les théories donnent accès à la constitution du monde) : voir « Qu'est-ce que l'épistémologie ? », section sur le réalisme et l'instrumentalisme.",
+          t: "La sous-détermination est l'un des arguments classiques contre la **thèse épistémique** du réalisme scientifique (les théories donnent accès à la constitution du monde) : voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section sur le réalisme et l'instrumentalisme.",
         },
         {
           b: "h",
@@ -689,7 +709,7 @@ export const refutabiliteDemarcation: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Limite 2 : une expérience ne réfute presque jamais une théorie isolée", t: "Faire tomber une bille suppose la mécanique de la chute, mais aussi l'optique qui permet de la voir. Toute expérience met en jeu un réseau de théories. Réponse de Riopel : considérer la science comme un ensemble, ce qui revient à accepter le holisme." },
-            { titre: "Limite 3 : on n'est jamais certain de la validité d'une expérience", t: "Toute expérience repose sur la confiance dans les instruments et le protocole : la réfutation elle-même repose sur une **conjecture** (qu'on peut se fier à l'expérience). Riopel y voit la limite la plus profonde ; le constructivisme la reprend pour nier la possibilité de relations objectives (voir « Qu'est-ce que l'épistémologie ? », section sur le constructivisme)." },
+            { titre: "Limite 3 : on n'est jamais certain de la validité d'une expérience", t: "Toute expérience repose sur la confiance dans les instruments et le protocole : la réfutation elle-même repose sur une **conjecture** (qu'on peut se fier à l'expérience). Riopel y voit la limite la plus profonde ; le constructivisme la reprend pour nier la possibilité de relations objectives (voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section sur le constructivisme)." },
           ],
         },
         {
@@ -898,7 +918,7 @@ export const refutabiliteDemarcation: Chapitre = {
         },
         {
           b: "p",
-          t: "**Réponse de Panis** : on applique le critère aux objections elles-mêmes. Une position n'est écartée que par des objections qui ne rencontrent **elles-mêmes aucune objection** actuelle. L'objection est évaluée comme une position, par le même critère. Le doute que Lakatos soulève ne se perd donc pas : il est intégré à la procédure (la question d'un point d'arrêt à ce retour est celle du trilemme, traitée dans « Justifier une thèse »).",
+          t: "**Réponse de Panis** : on applique le critère aux objections elles-mêmes. Une position n'est écartée que par des objections qui ne rencontrent **elles-mêmes aucune objection** actuelle. L'objection est évaluée comme une position, par le même critère. Le doute que Lakatos soulève ne se perd donc pas : il est intégré à la procédure (la question d'un point d'arrêt à ce retour est celle du trilemme, traitée dans « Justifier une thèse : de la preuve à la démonstration dialectique »).",
         },
         {
           b: "ex",
@@ -947,7 +967,7 @@ export const refutabiliteDemarcation: Chapitre = {
         },
         {
           b: "p",
-          t: "**Réponse de Panis** : ajouter une hypothèse ad hoc revient à **modifier la position**, qui n'est plus la même. La position augmentée n'est pas la position d'origine sauvée, c'est une autre position, que l'on juge à son tour. Ainsi la théorie chimique qui rendra compte de la spécialisation des cellules n'est pas celle qui ne le peut pas, même à prémisses identiques, puisqu'elles diffèrent par ce dont elles rendent compte. Alain Boyer exprime la même idée : toute modification du contenu empirique est la construction d'un nouveau système, à juger sur son avancée cognitive. On retrouve la règle du chapitre de logique : la position modifiée est une autre position, qui seule répond (voir « Justifier une thèse », « ce qui n'est pas une réplique »).",
+          t: "**Réponse de Panis** : ajouter une hypothèse ad hoc revient à **modifier la position**, qui n'est plus la même. La position augmentée n'est pas la position d'origine sauvée, c'est une autre position, que l'on juge à son tour. Ainsi la théorie chimique qui rendra compte de la spécialisation des cellules n'est pas celle qui ne le peut pas, même à prémisses identiques, puisqu'elles diffèrent par ce dont elles rendent compte. Alain Boyer exprime la même idée : toute modification du contenu empirique est la construction d'un nouveau système, à juger sur son avancée cognitive. On retrouve la règle du chapitre de logique : la position modifiée est une autre position, qui seule répond (voir « Justifier une thèse : de la preuve à la démonstration dialectique », « ce qui n'est pas une réplique »).",
         },
         {
           b: "cartes",
@@ -1306,15 +1326,15 @@ export const refutabiliteDemarcation: Chapitre = {
         },
         {
           b: "p",
-          t: "وَقَالُوا۟ لَن يَدْخُلَ ٱلْجَنَّةَ إِلَّا مَن كَانَ هُودًا أَوْ نَصَٰرَىٰ تِلْكَ أَمَانِيُّهُمْ قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ إِن كُنتُمْ صَٰدِقِينَ (2:111) : « Ils ont dit : Nul n'entrera au Paradis, sinon celui qui est juif ou chrétien. Telles sont leurs chimères. Dis : Apportez votre preuve, si vous êtes véridiques. » Le verset répond à une prétention d'exclusivité ; ce qui compte ici est l'exigence de **preuve** (*burhān*), qui vaut pour toute prétention, y compris celle des croyants. Elle rejoint le critère de Panis : l'absence de justification est une objection.",
+          t: "« Ils ont dit : Nul n'entrera au Paradis, sinon celui qui est juif ou chrétien. Telles sont leurs chimères. Dis : Apportez votre preuve, si vous êtes véridiques. » (2:111 ; texte arabe dans « Débattre : l'art de la controverse »). Le verset répond à une prétention d'exclusivité ; ce qui compte ici est l'exigence de **preuve** (*burhān*), qui vaut pour toute prétention, y compris celle des croyants. Elle rejoint le critère de Panis : l'absence de justification est une objection.",
         },
         {
           b: "p",
-          t: "أَفَلَا يَتَدَبَّرُونَ ٱلْقُرْءَانَ وَلَوْ كَانَ مِنْ عِندِ غَيْرِ ٱللَّهِ لَوَجَدُوا۟ فِيهِ ٱخْتِلَٰفًا كَثِيرًا (4:82) : « Ne méditent-ils donc pas le Coran ? S'il provenait d'un autre qu'Allah, ils y trouveraient certes beaucoup de contradictions. » Le verset propose un **test de cohérence interne**, c'est la première des quatre épreuves de Popper. Ce n'est pas un test expérimental, et sa force dépend de ce qu'on appelle contradiction. La tradition, dès Ibn Qutayba (*Taʾwīl mushkil al-Qurʾān*, IXe siècle), a distingué les contradictions de simples tensions apparentes, ce que l'*uṣūl al-fiqh* nomme le *taʿāruḍ* (conflit apparent entre textes) et qu'il traite par des méthodes de conciliation. Une objection sérieuse demeure : la cohérence n'est pas la vérité ; un texte peut être cohérent et faux.",
+          t: "« Ne méditent-ils donc pas le Coran ? S'il provenait d'un autre qu'Allah, ils y trouveraient certes beaucoup de contradictions. » (4:82 ; texte arabe dans « Témoignage, miracle et preuves de la prophétie en islam »). Le verset propose un **test de cohérence interne**, c'est la première des quatre épreuves de Popper. Ce n'est pas un test expérimental, et sa force dépend de ce qu'on appelle contradiction : la tradition distingue les contradictions de simples tensions apparentes (le *taʿāruḍ* de l'*uṣūl al-fiqh*, traité par des méthodes de conciliation). Une objection sérieuse demeure : la cohérence n'est pas la vérité ; un texte peut être cohérent et faux.",
         },
         {
           b: "p",
-          t: "وَإِن كُنتُمْ فِى رَيْبٍ مِّمَّا نَزَّلْنَا عَلَىٰ عَبْدِنَا فَأْتُوا۟ بِسُورَةٍ مِّن مِّثْلِهِۦ وَٱدْعُوا۟ شُهَدَآءَكُم مِّن دُونِ ٱللَّهِ إِن كُنتُمْ صَٰدِقِينَ (2:23) : « Si vous êtes dans le doute au sujet de ce que Nous avons fait descendre sur Notre serviteur, apportez une sourate semblable, et appelez vos témoins en dehors d'Allah, si vous êtes véridiques. » Ce **défi** (*taḥaddī*) énonce publiquement une condition d'échec : c'est ce que Popper demande à tout auteur, dire à l'avance quels faits il tiendrait pour une réfutation. Deux difficultés, que la littérature de l'*iʿjāz* (al-Bāqillānī, *Iʿjāz al-Qurʾān* ; ʿAbd al-Qāhir al-Jurjānī, *Dalāʾil al-iʿjāz*) a discutées : que signifie « semblable » ? et comment juge-t-on qu'un essai l'est ou non ? Elles décident de ce que serait un contre-exemple. Elles divisent d'ailleurs les théologiens sur le lieu de l'inimitabilité (le texte lui-même, ou, selon la thèse de la *ṣarfa* attribuée à al-Naẓẓām, le fait que Dieu détourne les hommes de l'égaler). Du point de vue de la logique de Popper, l'échec des tentatives *corrobore* la thèse sans la prouver, et il faut examiner de près les attestations historiques sur lesquelles s'appuie ce constat : voir « Témoignage, miracle et preuves de la prophétie en islam » (domaine « Théorie de la connaissance »), qui traite de la circularité.",
+          t: "« Si vous êtes dans le doute au sujet de ce que Nous avons fait descendre sur Notre serviteur, apportez une sourate semblable, et appelez vos témoins en dehors d'Allah, si vous êtes véridiques. » (2:23 ; texte arabe, sens de « semblable » et discussions sur l'inimitabilité dans « Témoignage, miracle et preuves de la prophétie en islam »). Ce **défi** énonce publiquement une condition d'échec : c'est ce que Popper demande à tout auteur, dire à l'avance quels faits il tiendrait pour une réfutation. Du point de vue de Popper, l'échec des tentatives *corrobore* la thèse sans la prouver, et il faut examiner de près les attestations historiques sur lesquelles s'appuie ce constat, qui traite aussi de la circularité.",
         },
         {
           b: "cartes",
@@ -1502,9 +1522,9 @@ export const refutabiliteDemarcation: Chapitre = {
     },
     {
       id: "r22", niveau: 3, notions: ["limites"], type: "nombre",
-      question: "Combien d'interactions fondamentales (électromagnétique, forte, faible, gravitationnelle) la physique quantique ne parvient-elle pas à unifier en une théorie commune des champs ?",
+      question: "Combien d'interactions fondamentales la physique distingue-t-elle (électromagnétique, forte, faible, gravitationnelle), dont la gravitation n'est pas incorporée à la théorie quantique des champs ?",
       reponse: 4,
-      pourquoi: "Quatre : l'énumération de Panis comporte quatre interactions bien qu'il écrive « trois » ; la gravitation n'est pas incorporée au cadre de la théorie quantique des champs.",
+      pourquoi: "Quatre : électromagnétique, forte, faible et gravitationnelle ; seule la gravitation n'est pas incorporée au cadre de la théorie quantique des champs.",
     },
     {
       id: "r23", niveau: 3, notions: ["panis"], type: "qcm",

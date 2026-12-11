@@ -65,20 +65,7 @@ export const mutazilitesAspects: Chapitre = {
         { b: "h", t: "Trois positions muʿtazilites, selon al-Ījī" },
         {
           b: "p",
-          t: "Al-Ījī ne traite pas les muʿtazilites comme un bloc. Il distingue trois manières de rattacher la valeur à l'acte. C'est le cadre où se place la théorie des aspects, et la raison pour laquelle on ne peut réfuter « le » réalisme muʿtazilite d'un seul coup.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "1. La valeur est intrinsèque à l'acte", t: "Position attribuée aux premiers muʿtazilites et, en particulier, à l'école de Bagdad d'Abū l-Qāsim al-Kaʿbī (m. 319/931). Selon la formule que ʿAbd al-Jabbār lui prête pour la rejeter, l'acte est qabīḥ par son attribut propre et à cause de lui-même, alors que les Basriens le disent qabīḥ à cause d'un aspect comme l'injustice. Des études modernes la rattachent aussi à d'autres anciens, comme Abū l-Hudhayl, al-Naẓẓām ou al-Iskāfī." },
-            { titre: "2. Un attribut inhérent au seul qabīḥ", t: "Position attribuée à Abū l-Ḥusayn al-Baṣrī : le mauvais a une propriété réelle qui le rend tel, mais le bon n'en a pas besoin. Al-Ījī ne lui adresse pas d'argument particulier : réfuter l'existence d'une propriété inhérente aux actes qabīḥ en général suffit." },
-            { titre: "3. La valeur résulte d'aspects et de considérations", t: "Position des jubbāʾites, que al-Ījī appelle la position principale de l'école de Bassora. C'est l'objet de ce chapitre." },
-          ],
-        },
-        {
-          b: "histoire",
-          titre: "Pourquoi cette discussion est stratégique",
-          t: "La théorie des aspects est la position principale de l'école de Bassora et l'adversaire principal de l'ashʿarisme tardif. Son étude a, de plus, une conséquence de méthode : parce que al-Ījī et al-Rāzī la réfutent, on ne peut juger leurs arguments sans savoir ce qu'elle dit vraiment. Selon la thèse de référence sur al-Ījī, la position des jubbāʾites, telle que ʿAbd al-Jabbār la présente, est la plus forte et la plus profonde des trois ; al-Ījī pourrait même accepter, comme hors du litige, une bonne part de ce que ʿAbd al-Jabbār appelle aspects rationnels (voir la dernière section).",
+          t: "Al-Ījī ne traite pas les muʿtazilites comme un bloc : il distingue la valeur intrinsèque à l'acte (premiers muʿtazilites, dont l'école de Bagdad d'al-Kaʿbī), un attribut inhérent au seul qabīḥ (Abū l-Ḥusayn al-Baṣrī) et la valeur par aspects et considérations, qui est la position principale de Bassora et l'objet de ce chapitre. Les trois familles sont présentées, avec leurs sources, dans « Al-Ījī : la raison ne fonde pas la valeur », section « Les positions muʿtazilites selon al-Ījī ». La théorie des aspects est l'adversaire principal de l'ashʿarisme tardif : on ne peut juger les arguments d'al-Ījī et d'al-Rāzī sans savoir ce qu'elle dit vraiment, et al-Ījī pourrait accepter comme hors du litige une bonne part de ce que ʿAbd al-Jabbār appelle aspects rationnels (voir la dernière section).",
         },
         {
           b: "retenir",
@@ -431,7 +418,7 @@ export const mutazilitesAspects: Chapitre = {
         {
           b: "ex",
           titre: "Mentir pour sauver un prophète",
-          t: "Pour les jubbāʾites, mentir pour sauver un prophète est ḥasan : le mensonge y prévient un dommage plus grand. Pour ceux qui tiennent le qubḥ du mensonge pour essentiel, au contraire, il est toujours qabīḥ. Le contraste est exactement celui des propriétés réelle et d'aspect de la section précédente. On y reconnaît aussi un cas classique de la philosophie morale (Kant, *Sur un prétendu droit de mentir par humanité*, 1797) : pour le philosophe de Königsberg, mentir est toujours mal, même devant un assassin ; ʿAbd al-Jabbār, qui raisonne par aspects, répond autrement.",
+          t: "Pour les jubbāʾites, mentir pour sauver un prophète est ḥasan : le mensonge y prévient un dommage plus grand. Pour ceux qui tiennent le qubḥ du mensonge pour essentiel, au contraire, il est toujours qabīḥ. Le contraste est exactement celui des propriétés réelle et d'aspect de la section précédente. La séparabilité du qubḥ et du mensonge, et le parallèle kantien, sont étudiés dans « Al-Ījī : la raison ne fonde pas la valeur ».",
         },
         {
           b: "rem",
@@ -599,11 +586,6 @@ export const mutazilitesAspects: Chapitre = {
           ],
         },
         {
-          b: "piege",
-          titre: "Une coquille de traduction",
-          t: "Dans la citation de ʿAbd al-Jabbār, la phrase « la nécessité (ḥusn) » est une coquille : il faut lire : nous savons le ḥusn du premier terme (le bénéfice) et le qubḥ du second (le dommage). Le sens est justement que le bénéfice est ḥasan et le dommage qabīḥ.",
-        },
-        {
           b: "retenir",
           t: [
             "L'intellect découvre les aspects, il ne crée pas la valeur ; trois niveaux : nécessaire, spéculatif, légal.",
@@ -656,15 +638,6 @@ export const mutazilitesAspects: Chapitre = {
           b: "p",
           t: "Al-Rāzī le résume ainsi, ce qui donne la manière dont un ashʿarite présente son adversaire (*Nihāyat al-ʿuqūl*) : le mauvais est mauvais en vertu de quelque chose qui lui revient, et la raison connaît cet aspect, de façon autonome ou non.",
         },
-        { b: "h", t: "Trois variantes" },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Le réalisme de l'essence (Bagdad)", t: "La valeur est un attribut réel dans l'essence de l'acte, indépendant des circonstances de l'agent et des conséquences. Mentir et tuer sont mauvais et interdits absolument. C'est la position que critiquent à la fois ʿAbd al-Jabbār et les ashʿarites." },
-            { titre: "Le réalisme des aspects (jubbāʾites)", t: "La valeur dépend de l'aspect sous lequel l'acte est accompli. Infliger la douleur n'est mauvais que s'il n'entraîne ni plus grand bénéfice ni évitement d'un plus grand mal. C'est la branche la plus répandue." },
-            { titre: "Le réalisme asymétrique (Abū l-Ḥusayn)", t: "Une propriété réelle explique le seul qabīḥ ; le ḥasan s'explique par l'absence de qubḥ." },
-          ],
-        },
         {
           b: "rem",
           titre: "Aspect et concept : une lecture à la manière de Moore",
@@ -685,7 +658,6 @@ export const mutazilitesAspects: Chapitre = {
           t: [
             "Hourani rapproche ʿAbd al-Jabbār de l'intuitionnisme de Ross ; le parallèle vaut pour l'intuition des principes, non pour la structure ni pour la finalité.",
             "Le réalisme muʿtazilite affirme des valeurs réelles, indépendantes de tout jugement, connues comme des faits.",
-            "Trois variantes : essence (Bagdad), aspects (jubbāʾites), attribut du seul qabīḥ (Abū l-Ḥusayn).",
             "Les principes valent aussi pour Dieu : de là ses obligations.",
           ],
         },
@@ -719,10 +691,14 @@ export const mutazilitesAspects: Chapitre = {
           b: "p",
           t: "La forme est celle d'un *modus tollens* sur « si la valeur vient d'un aspect, alors la demande s'attache par intermédiaire » : on réfute l'antécédent en niant le conséquent. La thèse de référence note que l'argument « semble assez philosophique et difficile » ; sa prémisse la plus fragile est la troisième.",
         },
-        { b: "h", t: "Les deux réponses d'al-Taftāzānī" },
+        { b: "h", t: "Deux objections d'al-Taftāzānī" },
         {
           b: "p",
-          t: "Al-Taftāzānī (m. 792/1390), commentateur de ce passage, fait deux remarques. La première porte sur la portée : l'argument vaut contre tous les muʿtazilites, car affirmer que le ḥusn et le qubḥ sont la conséquence rationnelle de la demande exclut toute autre cause (attributs, aspects). La thèse y objecte que contre la valeur par attributs intrinsèques l'argument ne tient pas : il vise donc surtout les jubbāʾites.",
+          t: "La première objection d'al-Taftāzānī porte sur la logique de l'attachement : un attachement est une relation, qui suppose l'existence de ses deux termes. Or la demande divine est éternelle et l'acte humain temporel ; donc, ou bien la demande est contingente, ou bien l'acte est éternel. Les ashʿarites répondent en distinguant deux sortes d'attachement, l'un éternel et l'autre contingent : la parole éternelle de Dieu a des attachements contingents à des objets contingents, qui apparaissent quand les objets existent. La thèse de référence ne juge pas cette objection sérieuse. (Pour la parole divine éternelle, voir « Langage, pensée, cognition et traduction ».)",
+        },
+        {
+          b: "p",
+          t: "Al-Taftāzānī (m. 792/1390), commentateur de ce passage, fait ensuite deux remarques sur l'argument lui-même. La première porte sur la portée : l'argument vaut contre tous les muʿtazilites, car affirmer que le ḥusn et le qubḥ sont la conséquence rationnelle de la demande exclut toute autre cause (attributs, aspects). La thèse y objecte que contre la valeur par attributs intrinsèques l'argument ne tient pas : il vise donc surtout les jubbāʾites.",
         },
         {
           b: "p",
@@ -757,15 +733,6 @@ export const mutazilitesAspects: Chapitre = {
           t: "L'argument ashʿarite classique contre les muʿtazilites partisans de la valeur intrinsèque, ceux de Bagdad, est simple : ce qui change ne peut être intrinsèque. Il s'ajoute, chez al-Ījī, un argument du menteur, qui vise aussi Abū l-Ḥusayn al-Baṣrī (voir « Al-Ījī : la raison ne fonde pas la valeur »).",
         },
         {
-          b: "liste",
-          num: true,
-          items: [
-            "Une qualité intrinsèque ne change pas.",
-            "La valeur de « dire » une phrase change selon les circonstances (le mensonge qui sauve une vie).",
-            "Donc la valeur n'est pas intrinsèque.",
-          ],
-        },
-        {
           b: "rem",
           titre: "Cet argument ne touche pas la théorie des aspects",
           t: "Les jubbāʾites ne disent pas que la valeur est intrinsèque à l'acte : ils disent qu'elle est liée de façon nécessaire à ses aspects. Que la valeur change avec les circonstances n'est donc pas une objection pour eux, c'est leur thèse. Ce qui ne change pas, c'est la règle qui relie l'aspect à la valeur. L'argument est efficace contre le réalisme de l'essence ; il l'est beaucoup moins contre le réalisme des aspects. C'est la raison pour laquelle les ashʿarites cherchent d'autres arguments contre celui-ci.",
@@ -776,20 +743,8 @@ export const mutazilitesAspects: Chapitre = {
           t: "Ashʿarites et muʿtazilites s'accordent sur un point : Dieu ne fait pas d'acte qabīḥ. Mais ils ne s'accordent pas sur la raison, et c'est la ligne de partage de tout ce qui suit sur Dieu.",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Ashʿarites", t: "Le qubḥ est inconcevable pour Dieu : le qabīḥ est ce que la Loi interdit, et Dieu n'est pas soumis à une loi. Il n'y a donc, pour Lui, pas de qabīḥ à ne pas faire." },
-            { titre: "Muʿtazilites", t: "Dieu pourrait le faire, mais ne le fait pas, à cause de sa justice et de sa sagesse. Dieu a le pouvoir sur le qabīḥ : il y renonce, non par impuissance." },
-          ],
-        },
-        {
           b: "p",
-          t: "Le deuxième argument d'al-Ījī, tiré de la liberté de Dieu, suppose que les muʿtazilites nient que Dieu ait le pouvoir de commander le contraire du côté prépondérant. Selon la thèse de référence, c'est une limite : la position de Bassora est que Dieu *a* ce pouvoir. L'idée contraire, que le pouvoir de Dieu ne porte pas sur le qabīḥ, est celle d'al-Naẓẓām et de ses partisans, que ʿAbd al-Jabbār critique (*Sharḥ al-uṣūl al-khamsa*) ; elle est donc minoritaire. L'argument vise ainsi un adversaire que la doctrine de Bassora ne reconnaît pas pour sien.",
-        },
-        {
-          b: "piege",
-          titre: "Une inversion probable dans une source",
-          t: "Une note résume ce point en attribuant « Dieu a bien pouvoir sur le qabīḥ » à al-Jāḥiẓ et à al-Naẓẓām. C'est vraisemblablement une inversion de traduction : al-Naẓẓām est connu pour soutenir que Dieu n'a pas ce pouvoir. On suit ici l'état des textes de ʿAbd al-Jabbār.",
+          t: "Les raisons des deux camps (le qubḥ inapplicable à Dieu pour les ashʿarites ; le qabīḥ possible mais écarté par la justice et la sagesse pour les muʿtazilites) sont comparées dans « Dieu, obligation et mensonge divin », section « Dieu et le qabīḥ : un même énoncé, deux raisons ». Une conséquence touche la théorie des aspects : le second argument d'al-Ījī, tiré de la liberté de Dieu, suppose que les muʿtazilites nient que Dieu ait le pouvoir de commander le contraire du côté prépondérant. Or Bassora accorde ce pouvoir à Dieu ; seul al-Naẓẓām et ses partisans le lui refusent, et ʿAbd al-Jabbār les critique. L'argument vise donc un adversaire que la doctrine de Bassora ne reconnaît pas pour sien (voir « Al-Ījī : la raison ne fonde pas la valeur »).",
         },
         { b: "h", t: "Deux versets que chaque camp lit à sa manière" },
         {
@@ -802,7 +757,7 @@ export const mutazilitesAspects: Chapitre = {
         },
         {
           b: "p",
-          t: "« لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ » (Coran 21:23). Traduction : « Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés. » Du côté ashʿarite, on s'en sert pour dire que Dieu n'est tenu à rien. Du côté muʿtazilite, on peut répondre que ne pas être interrogé n'est pas faire n'importe quoi : ce que Dieu fait est juste, et c'est pourquoi nul n'a à Lui demander de comptes.",
+          t: "Coran 21:23 : « Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés. » (Le texte arabe est donné dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ».) Du côté ashʿarite, on s'en sert pour dire que Dieu n'est tenu à rien. Du côté muʿtazilite, on peut répondre que ne pas être interrogé n'est pas faire n'importe quoi : ce que Dieu fait est juste, et c'est pourquoi nul n'a à Lui demander de comptes.",
         },
         {
           b: "rem",

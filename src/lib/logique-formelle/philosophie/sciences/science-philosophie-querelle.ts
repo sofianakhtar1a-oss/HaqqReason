@@ -31,7 +31,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Beaucoup de chercheurs en sciences de la nature tiennent la philosophie, et surtout la philosophie des sciences, pour un détour sans profit. Beaucoup de philosophes, de leur côté, connaissent mal l'état réel des sciences dont ils parlent. Ce chapitre examine cette querelle en quatre temps : l'accusation d'inutilité et ses réponses ; l'histoire de la séparation des sciences et de la philosophie ; le scientisme et son contraire ; ce que la philosophie apporte, de fait, aux pratiques scientifiques. Les définitions de l'épistémologie et de la philosophie des sciences sont dans le chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » ; elles ne sont pas reprises ici.",
+          t: "Beaucoup de chercheurs en sciences de la nature tiennent la philosophie, et surtout la philosophie des sciences, pour un détour sans profit. Beaucoup de philosophes, de leur côté, connaissent mal l'état réel des sciences dont ils parlent. Ce chapitre examine cette querelle en quatre temps : l'accusation d'inutilité et ses réponses ; l'histoire de la séparation des sciences et de la philosophie ; le scientisme et son contraire ; ce que la philosophie apporte, de fait, aux pratiques scientifiques. Les définitions de l'épistémologie et de la philosophie des sciences sont dans le chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » ; elles ne sont pas reprises ici. Le chapitre s'appuie sur un essai de synthèse qui plaide pour l'utilité de la philosophie des sciences ; il y est désigné par « le texte étudié », ses thèses sont présentées comme des thèses d'auteur, et ses erreurs sont corrigées au passage.",
         },
         {
           b: "histoire",
@@ -153,7 +153,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
           b: "def",
           titre: "Le progrès et l'inutilité : l'argument de Krauss et de Houston",
           t: [
-            "Krauss soutient aussi que la philosophie des sciences n'a aucun impact sur la physique : les philosophes ont raison de se sentir menacés, écrit-il en 2012 en reprenant une plaisanterie prêtée à Woody Allen, parce que la science progresse et que la philosophie non. Le mathématicien Kevin Houston (*How to Think Like a Mathematician*, 2009) tire une conclusion voisine : les mathématiques progressent parce qu'on y prouve les énoncés, alors que les philosophes débattent encore des questions que se posaient les Grecs.",
+            "Krauss soutient aussi que la philosophie des sciences n'a aucun impact sur la physique. Il reprend en 2012 une plaisanterie prêtée à Woody Allen (ceux qui ne savent pas faire, enseignent), puis ajoute que les philosophes ont raison de se sentir menacés, parce que la science progresse et que la philosophie non. Le mathématicien Kevin Houston (*How to Think Like a Mathematician*, 2009) tire une conclusion voisine : les mathématiques progressent parce qu'on y prouve les énoncés, alors que les philosophes débattent encore des questions que se posaient les Grecs.",
           ],
         },
         {
@@ -173,11 +173,11 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         {
           b: "def",
           titre: "Hawking et Mlodinow : « la philosophie est morte »",
-          t: "Dans *The Grand Design* (2010), Stephen Hawking et Leonard Mlodinow ouvrent en déclarant la philosophie morte faute d'avoir suivi les développements de la physique moderne. Le livre développe ensuite une doctrine de l'objectivité des modèles (le *model-dependent realism*), c'est-à-dire de la philosophie. C'est un cas d'auto-application : la déclaration d'inutilité est suivie d'une prise de position philosophique.",
+          t: "Dans *The Grand Design* (2010), Stephen Hawking et Leonard Mlodinow déclarent dès le premier chapitre la philosophie morte, faute d'avoir suivi les développements de la physique moderne. Le livre développe ensuite une doctrine de l'objectivité des modèles (le *model-dependent realism*), c'est-à-dire de la philosophie. C'est un cas d'auto-application : la déclaration d'inutilité est suivie d'une prise de position philosophique.",
         },
         {
           b: "p",
-          t: "Le même mépris se retrouve dans la vulgarisation : Neil deGrasse Tyson, astrophysicien et animateur, a jugé en 2014, dans un entretien de podcast, que la philosophie pouvait rendre les gens moins productifs en les enfermant dans des questions sans fin. C'est une remarque de ton, non un argument ; elle appelle la même réponse d'auto-application (juger de la productivité d'une pratique est une question de méthode et de valeur). Les mêmes propos, de Hawking à Krauss, motivent l'objectif de ce chapitre et du suivant : répondre au mépris par des cas précis.",
+          t: "Le même mépris se retrouve dans la vulgarisation : Neil deGrasse Tyson, astrophysicien et animateur, a laissé entendre en 2014, dans un entretien de podcast, que s'attarder sur des questions philosophiques sans fin pouvait nuire à la productivité. C'est une remarque de ton, non un argument ; elle appelle la même réponse d'auto-application (juger de la productivité d'une pratique est une question de méthode et de valeur). Les mêmes propos, de Hawking à Krauss, motivent l'objectif de ce chapitre : répondre au mépris par des cas précis.",
         },
         {
           b: "retenir",
@@ -207,7 +207,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Où classer qui ?", t: "Weinberg relève de la première et de la troisième (superflue, parfois nuisible quand une doctrine survit à son utilité). Krauss relève surtout de la première et de la deuxième. La thèse « préscientifique » (voir plus bas) est la troisième, indexée sur le temps : la philosophie était utile quand la science n'existait pas, elle fait obstacle depuis." },
+            { titre: "Où classer qui ?", t: "Weinberg relève de la première et de la troisième (superflue, parfois nuisible quand une doctrine survit à son utilité). Krauss relève surtout de la première et de la deuxième. La thèse « préscientifique » (voir plus bas) mêle la première et la troisième en les indexant sur le temps : la philosophie était utile quand la science n'existait pas, elle fait obstacle depuis." },
             { titre: "Pourquoi les distinguer", t: "Les réponses ne sont pas les mêmes. Contre la première, on montre des services rendus ; contre la deuxième, on montre que la frontière est poreuse ; contre la troisième, on montre que les doctrines nuisibles sont elles-mêmes critiquées de l'intérieur par la philosophie." },
           ],
         },
@@ -225,7 +225,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Selon cette version, la philosophie était utile quand il n'y avait pas de science ; maintenant qu'il y en a, elle est redondante, par arrogance et par méthodologie insulaire. Elle prolonge la loi des trois états d'Auguste Comte (voir le chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants ») : l'état métaphysique est transitoire, l'état positif lui succède. L'objection est double. La loi des trois états est elle-même une thèse philosophique, une philosophie de l'histoire. Et les sciences n'ont pas supprimé les questions de méthode, de fondement et de valeur : elles les ont rendues plus pressantes.",
+          t: "Selon cette version, la philosophie était utile quand il n'y avait pas de science ; maintenant qu'il y en a, elle est devenue superflue, voire un obstacle, par arrogance et par méthodologie insulaire. Elle prolonge la loi des trois états d'Auguste Comte (voir le chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants ») : l'état métaphysique est transitoire, l'état positif lui succède. L'objection est double. La loi des trois états est elle-même une thèse philosophique, une philosophie de l'histoire. Et les sciences n'ont pas supprimé les questions de méthode, de fondement et de valeur : elles les ont rendues plus pressantes.",
         },
         {
           b: "h",
@@ -245,7 +245,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
             { titre: "1. L'auto-application", t: "« La philosophie est inutile » est une thèse sur la valeur d'un savoir et sur la bonne méthode : c'est une thèse philosophique. La contester ou la défendre, c'est déjà philosopher. L'argument se met en forme dans l'encadré qui suit." },
             { titre: "2. L'échantillon et les contre-exemples", t: "Un décompte de grands noms qu'on a connus ne prouve pas qu'aucun physicien n'a été aidé : voir les cartes de la section précédente. Les philosophies implicites des physiciens (le réalisme qu'ils pratiquent, leurs critères de simplicité) sont reprises dans le chapitre « Crise scientifique, formation philosophique et enseignement des sciences »." },
             { titre: "3. Le biais de sélection", t: "Dès qu'une question reçoit une méthode précise, on la range parmi les sciences et on cesse de l'appeler philosophique : la psychologie, la logique formelle, la sociologie se sont détachées ainsi. Comparer une science à un domaine défini par ce qui reste ouvert donne mécaniquement l'avantage à la première." },
-            { titre: "4. Les concepts précèdent l'expérience", t: "Objection : la vérité scientifique ne vient que de l'expérimentation, donc la philosophie est dispensable. Réponse : l'expérimentation suppose des concepts, des hypothèses, des choix de méthode qui ne sont pas empiriques ; on ne teste que ce qu'on a d'abord formulé. Confondre la méthode du test et l'ensemble de la connaissance est un réductionnisme de l'épistémè. Voir aussi l'observation chargée de théorie dans « Faillibilisme et histoire des réfutations »." },
+            { titre: "4. Les concepts précèdent l'expérience", t: "Objection : la vérité scientifique ne vient que de l'expérimentation, donc la philosophie est dispensable. Réponse : l'expérimentation suppose des concepts, des hypothèses, des choix de méthode qui ne sont pas empiriques ; on ne teste que ce qu'on a d'abord formulé. Confondre la méthode du test et l'ensemble de la connaissance est un réductionnisme de la méthode. Voir aussi l'observation chargée de théorie dans « Faillibilisme et histoire des réfutations »." },
             { titre: "5. Une autre fonction", t: "La fonction de la philosophie des sciences n'est pas de faire avancer la physique à la façon d'un laboratoire, mais de clarifier concepts et justifications : l'induction, la mesure en mécanique quantique, la démarcation. Elle peut aussi, on le verra plus loin, servir plus directement." },
             { titre: "6. Une comparaison trompeuse", t: "Comparer à la mathématique, où l'on prouve, oublie que les philosophes argumentent sans démontrer au sens formel, et que cette différence de méthode n'est pas une différence de valeur." },
           ],
@@ -283,7 +283,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "En juin 2014, le physicien Sean Carroll publie sur son blog un billet intitulé « Physicists Should Stop Saying Silly Things about Philosophy ». Il y critique précisément les propos de Krauss, de Weinberg et de Hawking, et soutient que les physiciens font de la philosophie sans le savoir, que certains problèmes de physique (mesure quantique, flèche du temps) bénéficient du travail des philosophes, et que dénigrer la discipline revient à n'en voir que la caricature. Ce billet est parfois attribué à Krauss par erreur ; il est de Carroll, et dirigé contre lui.",
+          t: "En juin 2014, le physicien Sean Carroll publie sur son blog un billet intitulé « Physicists Should Stop Saying Silly Things about Philosophy ». Il y critique le dédain que des physiciens connus affichent envers la philosophie, et soutient que les physiciens font de la philosophie sans le savoir, que certains problèmes de physique (mesure quantique, flèche du temps) bénéficient du travail des philosophes, et que dénigrer la discipline revient à n'en voir que la caricature. Ce billet est parfois attribué à Krauss par erreur ; il est de Carroll.",
         },
         {
           b: "rem",
@@ -329,7 +329,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Ce récit contient une part de vérité, mais il demande des nuances de fait. Le tableau suivant les donne discipline par discipline. Une précision de chronologie évite d'abord des dates contradictoires : la source étudiée situe l'émancipation tantôt au XVIe siècle, tantôt au XVIIe, et la philosophie des sciences au XIXe et au XXe. On retiendra que la « révolution scientifique » se situe entre 1543 (le *De revolutionibus* de Copernic et l'anatomie de Vésale) et 1687 (les *Principia* de Newton) ; que l'autonomie des disciplines est un processus graduel, qui s'étale du XVIIe au XXe siècle selon les sciences ; et que la philosophie des sciences comme réflexion instituée vient après.",
+          t: "Ce récit contient une part de vérité, mais il demande des nuances de fait. Les cartes suivantes les donnent discipline par discipline. Une précision de chronologie évite d'abord des dates contradictoires : la source étudiée situe l'émancipation tantôt au XVIe siècle, tantôt au XVIIe, et la philosophie des sciences au XIXe et au XXe. On retiendra que la « révolution scientifique » se situe entre 1543 (le *De revolutionibus* de Copernic et l'anatomie de Vésale) et 1687 (les *Principia* de Newton) ; que l'autonomie des disciplines est un processus graduel, qui s'étale du XVIIe au XXe siècle selon les sciences ; et que la philosophie des sciences comme réflexion instituée vient après.",
         },
         {
           b: "cartes",
@@ -354,7 +354,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
           b: "histoire",
           titre: "En terre d'islam : la philosophie comme cadre, les sciences comme métiers",
           t: [
-            "Dans la civilisation classique de l'islam, la falsafa (la philosophie) couvre l'ensemble des sciences rationnelles, appelées aussi « sciences des Anciens » (*ʿulūm al-awāʾil*). Al-Fārābī (début du Xe siècle) les classe dans son *Iḥṣāʾ al-ʿulūm* (« Dénombrement des sciences »). Ibn Sīnā réunit dans son *Shifāʾ* la logique, la physique, les mathématiques et la métaphysique sous une même sagesse (*ḥikma*).",
+            "Dans la civilisation classique de l'islam, la falsafa (la philosophie) couvre l'ensemble des sciences rationnelles, appelées aussi « sciences des Anciens » (*ʿulūm al-awāʾil*). Al-Fārābī (Xe siècle) les classe dans son *Iḥṣāʾ al-ʿulūm* (« Dénombrement des sciences »). Ibn Sīnā réunit dans son *Shifāʾ* la logique, la physique, les mathématiques et la métaphysique sous une même sagesse (*ḥikma*).",
             "Mais la pratique des sciences est déjà spécialisée : la médecine d'al-Rāzī (*al-Ḥāwī*) et d'Ibn Sīnā (*al-Qānūn*), l'optique d'Ibn al-Haytham (*Kitāb al-Manāẓir*, vers 1020, avec une méthode expérimentale), qui critique aussi Ptolémée dans ses *Doutes sur Ptolémée*. Chacune a ses critères propres.",
             "La tradition tire déjà une ligne de partage : al-Ghazālī (m. 1111), dans l'*Iḥyāʾ ʿulūm al-dīn*, compte la médecine et l'arithmétique parmi les devoirs collectifs (*farḍ kifāya*), c'est-à-dire que la communauté doit disposer de gens qui les maîtrisent. Dans le *Tahāfut al-falāsifa* (vers 1095), il examine vingt thèses des falāsifa : les sciences de calcul n'en sont pas l'objet, mais certaines thèses métaphysiques (l'éternité du monde, la science divine limitée aux universaux, la négation de la résurrection des corps) font selon lui sortir de la foi. C'est une version médiévale du partage entre ce que la démonstration scientifique établit et ce que la métaphysique prétend en son nom.",
           ],
@@ -664,7 +664,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Weinberg illustre le glissement, avec honnêteté : à la fin de *Les trois premières minutes* (1977), il écrit que plus l'univers semble compréhensible, plus il semble aussi sans but. C'est une interprétation de ce que la physique montre, non un résultat de physique. Il ajoute aussitôt que l'effort pour comprendre l'univers donne à la vie humaine un peu de la dignité de la tragédie : une réflexion de sagesse, non de laboratoire.",
+          t: "Weinberg illustre le glissement, avec honnêteté : à la fin de *Les trois premières minutes* (1977), il écrit que plus l'univers semble compréhensible, plus il semble aussi sans but. C'est une interprétation de ce que la physique montre, non un résultat de physique. Il ajoute aussitôt que l'effort pour comprendre l'univers donne à la vie humaine un peu de la grâce de la tragédie : une réflexion de sagesse, non de laboratoire.",
         },
         {
           b: "h",
@@ -907,7 +907,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Le billet « Physicists Should Stop Saying Silly Things about Philosophy » (juin 2014, blog *Preposterous Universe*) est de Sean Carroll, non de Krauss comme le texte étudié le dit par erreur ; il critique justement Krauss, Weinberg et Hawking. Deux difficultés demeurent, qu'aucun cas isolé ne lève. Le **contrefactuel** : sans la contribution philosophique, la découverte aurait-elle eu lieu ? Et l'**attribution** : s'agit-il d'un apport de la philosophie en tant que discipline, ou d'un travail philosophique accompli par des scientifiques ?",
+          t: "Le billet « Physicists Should Stop Saying Silly Things about Philosophy » (juin 2014, blog *Preposterous Universe*) est de Sean Carroll, non de Krauss comme le texte étudié le dit par erreur ; il défend la philosophie contre le dédain de physiciens connus. Deux difficultés demeurent, qu'aucun cas isolé ne lève. Le **contrefactuel** : sans la contribution philosophique, la découverte aurait-elle eu lieu ? Et l'**attribution** : s'agit-il d'un apport de la philosophie en tant que discipline, ou d'un travail philosophique accompli par des scientifiques ?",
         },
         {
           b: "h",
@@ -1087,7 +1087,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       id: "e37", niveau: 2, notions: ["reponses", "inutilite"], type: "vraifaux",
       affirmation: "Le billet « Physicists Should Stop Saying Silly Things about Philosophy » (2014) est de Lawrence Krauss.",
       juste: false,
-      pourquoi: "Faux : il est de Sean Carroll, et il critique justement Krauss, Weinberg et Hawking. Comme pour la phrase prêtée à Feynman, une attribution se vérifie avant d'être reprise.",
+      pourquoi: "Faux : il est de Sean Carroll, qui y défend la philosophie contre le dédain de physiciens connus. Comme pour la phrase prêtée à Feynman, une attribution se vérifie avant d'être reprise.",
     },
     {
       id: "e18", niveau: 3, notions: ["inutilite", "reponses"], type: "validite",
@@ -1138,7 +1138,7 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       id: "e24", niveau: 3, notions: ["positions"], type: "qcm",
       question: "À quelle thèse correspond « la philosophie était utile quand il n'y avait pas de science ; maintenant elle fait obstacle » ?",
       options: [
-        o("À la thèse « nuisible », indexée sur le temps (la thèse préscientifique)", "Oui : c'est la troisième thèse, qui prolonge la loi des trois états de Comte.", true),
+        o("À la thèse « nuisible », dans sa version indexée sur le temps (la thèse préscientifique)", "Oui : la philosophie y est dite obstacle (thèse nuisible) depuis l'apparition de la science ; cette version prolonge la loi des trois états de Comte.", true),
         o("À la thèse « séparée »", "Cette thèse demande de séparer les domaines sans reproche de nuisance.", false),
         o("À la thèse « superflue » uniquement", "Elle ajoute que la philosophie fait obstacle, ce qui dépasse « superflue ».", false),
       ],
@@ -1160,8 +1160,8 @@ export const sciencePhilosophieQuerelle: Chapitre = {
       pourquoi: "La recension de Chomsky date de 1959 (le livre de Skinner, *Verbal Behavior*, de 1957). Elle fait partie des révisions critiques qui ont ouvert la voie au cognitivisme.",
     },
     {
-      id: "e38", niveau: 3, notions: ["inutilite", "scientisme"], type: "qcm",
-      question: "Qui soutient que « le bien-être des êtres conscients dépend de faits que la science peut établir » ?",
+      id: "e38", niveau: 3, notions: ["reactions"], type: "qcm",
+      question: "Quel auteur soutient que la science peut répondre à des questions morales, parce que le bien-être des êtres conscients dépend de faits du monde ?",
       options: [
         o("Sam Harris (*The Moral Landscape*, 2010)", "Oui : il soutient que la science peut répondre à des questions morales, thèse que l'objection de Hume (de l'être au devoir-être) met en difficulté.", true),
         o("Steven Weinberg", "Weinberg juge que la philosophie n'a pas aidé la physique d'après-guerre ; ce n'est pas sa thèse.", false),
@@ -1171,12 +1171,12 @@ export const sciencePhilosophieQuerelle: Chapitre = {
     },
     {
       id: "e39", niveau: 3, notions: ["reactions"], type: "qcm",
-      question: "Un philosophe qui bâtit un système fermé, d'allure rigoureuse, pour résister aux sciences relève de quel rapport entre philosophie et science ?",
+      question: "Quel rapport à la science la formule de synthèse du chapitre assigne-t-elle à la philosophie « à présent », après le surplomb, la domination, l'imitation et l'ignorance ?",
       options: [
-        o("L'imitation (la forteresse)", "Oui : il copie la rigueur des sciences tout en se réfugiant dans des entités hors de portée de leur contrôle.", true),
-        o("Le surplomb", "Le surplomb fait de la philosophie la science des sciences, au-dessus des autres ; il ne cherche pas à leur résister par un système.", false),
-        o("L'apprentissage", "L'apprentissage consiste à s'instruire des sciences, ce que le système fermé évite.", false),
-        o("L'ignorance (le repli)", "Le repli évite les sciences en se tournant vers les valeurs ou la littérature, sans bâtir de système rigoureux.", false),
+        o("L'apprentissage : s'instruire des sciences sans renoncer à son ambition intellectuelle", "Oui : c'est le cinquième rapport, celui que le chapitre retient comme programme.", true),
+        o("Le surplomb : rester la science des sciences", "C'est l'attitude ancienne que la formule écarte : elle place la philosophie au-dessus des sciences.", false),
+        o("La domination : gouverner les sciences", "C'est une attitude passée de la philosophie, que la formule laisse derrière elle.", false),
+        o("L'ignorance : éviter les sciences pour ne pas en dépendre", "C'est le repli, déjà épuisé ; il coupe la philosophie des sciences au lieu de l'en instruire.", false),
       ],
     },
     {

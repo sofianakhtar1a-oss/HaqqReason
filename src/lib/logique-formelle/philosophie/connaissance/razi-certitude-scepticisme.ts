@@ -102,11 +102,11 @@ export const raziCertitudeScepticisme: Chapitre = {
         {
           b: "def",
           titre: "fiṭra",
-          t: "La **fiṭra** est la nature primordiale selon laquelle Dieu a créé les êtres humains, notamment leur aptitude native à reconnaître le vrai et leur Créateur. Le Coran la nomme à propos de la religion droite : فِطْرَتَ ٱللَّهِ ٱلَّتِى فَطَرَ ٱلنَّاسَ عَلَيْهَا (30:30), « la nature primordiale d'Allah, sur laquelle Il a créé les gens ». La tradition prophétique en parle aussi : tout enfant naît sur la fiṭra, et ce sont ses parents qui le détournent (al-Bukhārī, Livre des funérailles ; Muslim, Livre du destin, n° 2658).",
+          t: "La **fiṭra** est la nature primordiale selon laquelle Dieu a créé les êtres humains, notamment leur aptitude native à reconnaître le vrai et leur Créateur. Le Coran la nomme à propos de la religion droite : « la nature primordiale d'Allah, sur laquelle Il a créé les gens » (30:30 ; le texte arabe du verset est donné dans « Dialectes, familles de langues et étymologie (linguistique) », domaine « Philosophie du langage »). La tradition prophétique en parle aussi : tout enfant naît sur la fiṭra, et ce sont ses parents qui le détournent (al-Bukhārī, Livre des funérailles ; Muslim, Livre du destin, n° 2658).",
         },
         {
           b: "p",
-          t: "Le contenu de la fiṭra est discuté. Certains exégètes y lisent l'islam lui-même ; d'autres, la reconnaissance innée du Créateur ; d'autres encore, seulement l'aptitude à connaître le vrai et à le choisir. On l'a rapprochée du récit du pacte primordial : أَلَسْتُ بِرَبِّكُمْ قَالُوا۟ بَلَىٰ (7:172), « Ne suis-Je pas votre Seigneur ? Ils dirent : Si, nous en témoignons. » La fiṭra ne contredit pas la définition de Rāzī, elle la prolonge : la disposition innée de l'intellect et la nature primordiale désignent, vues de deux côtés, la capacité naturelle que la connaissance actualise. Rāzī s'y appuie, on le verra, quand les preuves discursives ne suffisent plus. Le rapprochement avec le *sensus divinitatis* de Calvin est fait dans le chapitre « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance ».",
+          t: "Le contenu de la fiṭra est discuté. Certains exégètes y lisent l'islam lui-même ; d'autres, la reconnaissance innée du Créateur ; d'autres encore, seulement l'aptitude à connaître le vrai et à le choisir. On l'a rapprochée du récit du pacte primordial : « Ne suis-Je pas votre Seigneur ? Ils dirent : Si, nous en témoignons. » (7:172 ; texte arabe dans « L'être, l'existence et l'essence », domaine « Métaphysique »). La fiṭra ne contredit pas la définition de Rāzī, elle la prolonge : la disposition innée de l'intellect et la nature primordiale désignent, vues de deux côtés, la capacité naturelle que la connaissance actualise. Rāzī s'y appuie, on le verra, quand les preuves discursives ne suffisent plus. Le rapprochement avec le *sensus divinitatis* de Calvin est fait dans le chapitre « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance ».",
         },
         {
           b: "retenir",
@@ -129,7 +129,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Le Coran invite lui-même à regarder et à réfléchir : أَوَلَمْ يَنظُرُوا۟ فِى مَلَكُوتِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا خَلَقَ ٱللَّهُ (7:185), « N'ont-ils pas considéré le royaume des cieux et de la terre, et tout ce qu'Allah a créé ? » ; et, des croyants, وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ (3:191), « et qui méditent sur la création des cieux et de la terre ». Les théologiens y voient l'appel scripturaire à la voie rationnelle.",
+          t: "Le Coran invite lui-même à regarder et à réfléchir : أَوَلَمْ يَنظُرُوا۟ فِى مَلَكُوتِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَمَا خَلَقَ ٱللَّهُ (7:185), « N'ont-ils pas considéré le royaume des cieux et de la terre, et tout ce qu'Allah a créé ? » ; et, des croyants, « et qui méditent sur la création des cieux et de la terre » (3:191). Les théologiens y voient l'appel scripturaire à la voie rationnelle.",
         },
         { b: "h", t: "Pourquoi le naẓar est obligatoire" },
         {
@@ -157,7 +157,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Une difficulté demeure, que les théologiens connaissent. Les ashʿarites tiennent que l'obligation ne vient que de la Loi : وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبْعَثَ رَسُولًا (17:15), « Nous ne châtions pas avant d'avoir envoyé un messager ». Or la Loi ne peut obliger à connaître Dieu que si l'on comprend déjà quelque chose de qui parle. La question est discutée sous le nom de « première obligation » ; nos sources ne la détaillent pas. Ce qu'elles montrent, c'est le partage de la raison : elle connaît les vérités **métaphysiques** (le monde a un créateur, Dieu existe, la prophétie est possible), jamais les vérités **morales**, qui relèvent de la révélation (Shihadeh, d'après Rāzī, *Tafsīr*, et al-Baghdādī, *Uṣūl al-dīn*). Le langage moral ne désignerait aucune propriété réelle des actes dans le monde extérieur : la bonté et la méchanceté n'ont pas de réalité objective.",
+          t: "Une difficulté demeure, que les théologiens connaissent. Les ashʿarites tiennent que l'obligation ne vient que de la Loi : « Nous ne châtions pas avant d'avoir envoyé un messager » (17:15). Or la Loi ne peut obliger à connaître Dieu que si l'on comprend déjà quelque chose de qui parle. La question est discutée sous le nom de « première obligation » ; nos sources ne la détaillent pas. Ce qu'elles montrent, c'est le partage de la raison : elle connaît les vérités **métaphysiques** (le monde a un créateur, Dieu existe, la prophétie est possible), jamais les vérités **morales**, qui relèvent de la révélation (Shihadeh, d'après Rāzī, *Tafsīr*, et al-Baghdādī, *Uṣūl al-dīn*). Le langage moral ne désignerait aucune propriété réelle des actes dans le monde extérieur : la bonté et la méchanceté n'ont pas de réalité objective.",
         },
         {
           b: "rem",
@@ -276,7 +276,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         { b: "h", t: "L'expérience de pensée d'Avicenne et la réponse de Rāzī" },
         {
           b: "p",
-          t: "Le cadre est la querelle sur la connaissance morale. Les muʿtazilites divisent les vérités éthiques en **immédiates** (*ḍarūrī*, *badīhī*) et **acquises** (*kasbī*, *naẓarī* ou *istidlālī*). Pour les secondes, Rāzī leur reproche d'user d'arguments *ad hominem* (*ilzām* : contraindre l'adversaire par ses propres positions) et de prétendues preuves (*mā jarā majrā l-istidlālāt*). Les deux dernières sections du livre III des *Maṭālib* exposent puis réfutent leur épistémologie éthique ; ce qui suit en retient le versant épistémologique (voir « Nécessaire (ḍarūrī) et acquis » dans « Concept et jugement »).",
+          t: "Le cadre est la querelle sur la connaissance morale. Les muʿtazilites divisent les vérités éthiques en **immédiates** (*ḍarūrī*, *badīhī*) et **acquises** (*kasbī*, *naẓarī* ou *istidlālī*). Pour les secondes, Rāzī leur reproche d'user d'arguments *ad hominem* (*ilzām* : contraindre l'adversaire par ses propres positions) et de prétendues preuves (*mā jarā majrā l-istidlālāt*). Les deux dernières sections du livre III des *Maṭālib* exposent puis réfutent leur épistémologie éthique ; ce qui suit en retient le versant épistémologique (voir la section « Nécessaire et acquis » du chapitre « Concept et jugement »).",
         },
         {
           b: "p",
@@ -284,7 +284,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Cet argument servait aux muʿtazilites à établir l'évidence des vérités morales. La réponse de la *Nihāya* (f. 201b) est plus poussée que celle des critiques antérieurs. Elle comporte trois temps : l'agent peut choisir de mentir dans la situation imaginée ; l'examen de soi montre que « mentir est mauvais » est une croyance conventionnelle ; et surtout, l'argument est faux par nature.",
+          t: "Cet argument servait aux muʿtazilites à établir l'évidence des vérités morales. La réponse de la *Nihāya* (f. 201b) est plus poussée que celle des critiques antérieurs. Elle se déroule en quatre temps.",
         },
         {
           b: "liste",
@@ -328,7 +328,7 @@ export const raziCertitudeScepticisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Adamson conclut son étude du lieu sur une thèse d'ensemble : pour Rāzī, ces intuitions offrent **la seule base**, ou peut-être la meilleure disponible à la raison humaine, pour une théorie adéquate du lieu, quelles que soient les doutes qui subsistent. L'appel à l'évidence immédiate n'est donc pas dogmatique, mais **méthodologique** : il dit où l'on commence, non que tout ce qu'on y trouve soit infaillible. Il s'applique de la même manière à l'existence du temps (*Maṭālib*, p. 49 selon Adamson ; voir « L'existence du temps selon Rāzī : sceptiques et évidence »), et c'est ce que prépare sa réponse au wahm. Adamson rapproche en note cette attitude de celle du philosophe américain Alvin Plantinga.",
+          t: "Adamson conclut son étude du lieu sur une thèse d'ensemble : pour Rāzī, ces intuitions offrent **la seule base**, ou peut-être la meilleure disponible à la raison humaine, pour une théorie adéquate du lieu, quels que soient les doutes qui subsistent. L'appel à l'évidence immédiate n'est donc pas dogmatique, mais **méthodologique** : il dit où l'on commence, non que tout ce qu'on y trouve soit infaillible. Il s'applique de la même manière à l'existence du temps (*Maṭālib*, p. 49 selon Adamson ; voir « L'existence du temps selon Rāzī : sceptiques et évidence »), et c'est ce que prépare sa réponse au wahm. Adamson rapproche en note cette attitude de celle du philosophe américain Alvin Plantinga.",
         },
         {
           b: "def",
@@ -347,7 +347,7 @@ export const raziCertitudeScepticisme: Chapitre = {
           items: [
             { titre: "Ce qui rapproche", t: "Une croyance tenue sans argument préalable, que l'on juge rationnelle ; l'obligation de désarmer les objections quand elles sont soulevées ; le refus de réduire la rationalité à ce qui se démontre." },
             { titre: "Ce qui sépare", t: "L'objet (Dieu chez Plantinga ; l'espace et le temps dans le passage de Rāzī) ; le cadre (Plantinga élabore une théorie de la « garantie », liée au bon fonctionnement des facultés ; Rāzī raisonne dans le cadre aristotélicien des prémisses premières) ; et surtout le sort final : Rāzī, on le verra, remet en cause les évidences dans le *Dhamm*." },
-            { titre: "L'objection à Plantinga", t: "On objecte que n'importe quelle croyance pourrait alors se dire basique (c'est l'objection de la Grande Citrouille, du nom de la fête imaginaire de la bande dessinée *Peanuts*). Plantinga répond que le critère de la basicalité se tire des cas paradigmatiques admis par une communauté, non d'un critère général : la réponse a ses propres difficultés." },
+            { titre: "L'objection à Plantinga", t: "On objecte que n'importe quelle croyance pourrait alors se dire basique (c'est l'objection de la Grande Citrouille, du nom d'un personnage imaginaire de la bande dessinée *Peanuts*, que Linus attend chaque année). Plantinga répond que le critère de la basicalité se tire des cas paradigmatiques admis par une communauté, non d'un critère général : la réponse a ses propres difficultés." },
             { titre: "Ce que cela apporte à la théologie islamique", t: "Rāzī ne tient pas la croyance en Dieu pour basique dans ces textes : il la fonde sur le naẓar. Mais il connaît l'appel à la fiṭra, et la combinaison d'un point de départ naturel et d'un travail de réponse aux objections donne un modèle de ce que serait une épistémologie religieuse qui ne dispense pas de raisonner." },
           ],
         },
@@ -811,7 +811,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         {
           b: "liste",
           items: [
-            "**Tanzīh** (la transcendance : écarter de Dieu ce qui convient aux créatures) : « Allah est le Riche, et vous êtes les pauvres » (47:38) et « Rien n'est semblable à Lui » (42:11), dont les arguments sont analysés dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » ; et قُلْ هُوَ ٱللَّهُ أَحَدٌ (112:1), « Dis : Il est Allah, Unique. »",
+            "**Tanzīh** (la transcendance : écarter de Dieu ce qui convient aux créatures) : « Allah est le Riche, et vous êtes les pauvres » (47:38) et « Rien n'est semblable à Lui » (42:11), dont les arguments sont analysés dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » ; et « Dis : Il est Allah, Unique. » (112:1)",
             "**Ithbāt** (l'affirmation des attributs) : ٱلرَّحْمَٰنُ عَلَى ٱلْعَرْشِ ٱسْتَوَىٰ (20:5), « Le Tout-Miséricordieux s'est établi sur le Trône » ; يَخَافُونَ رَبَّهُم مِّن فَوْقِهِمْ وَيَفْعَلُونَ مَا يُؤْمَرُونَ (16:50), « Ils craignent leur Seigneur, qui est au-dessus d'eux, et font ce qu'on leur ordonne » ; إِلَيْهِ يَصْعَدُ ٱلْكَلِمُ ٱلطَّيِّبُ وَٱلْعَمَلُ ٱلصَّٰلِحُ يَرْفَعُهُۥ (35:10), « Vers Lui monte la bonne parole, et l'œuvre pieuse, Il l'élève ».",
             "**Tout vient de Dieu** : قُلْ كُلٌّ مِّنْ عِندِ ٱللَّهِ (4:78), « Dis : tout vient d'Allah. »",
             "**Mais le mal vient de toi** : مَّآ أَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ ٱللَّهِ وَمَآ أَصَابَكَ مِن سَيِّئَةٍ فَمِن نَّفْسِكَ (4:79), « Tout bien qui t'atteint vient d'Allah, et tout mal qui t'atteint vient de toi-même. »",
@@ -870,7 +870,7 @@ export const raziCertitudeScepticisme: Chapitre = {
           b: "histoire",
           titre: "Le testament de Rāzī (Waṣiyya)",
           t: [
-            "Dicté sur son lit de mort peu avant sa mort (606/1210), le testament (*Waṣiyya*) déclare, dans la traduction de Tony Street, que Rāzī a essayé les méthodes du kalām et de la falsafa sans y trouver le profit qu'il a trouvé dans le grand Qur'an, qui appelle à attribuer toute grandeur à Dieu et empêche de se perdre dans les objections. Son authenticité est discutée.",
+            "Dicté sur son lit de mort (606/1210), le testament (*Waṣiyya*) déclare, dans la traduction de Tony Street, que Rāzī a essayé les méthodes du kalām et de la falsafa sans y trouver le profit qu'il a trouvé dans le grand Qur'an, qui appelle à attribuer toute grandeur à Dieu et empêche de se perdre dans les objections. Son authenticité est discutée.",
             "Dans les *Maṭālib* (I, 236), il écrit que quiconque abandonne l'obstination et fait l'expérience de ce qu'il a vécu verra que la vérité est ce qu'il a dit. Ibn Taymiyya (*Nubuwwāt*, 52-53 ; *Dar' taʿāruḍ al-ʿaql wa-l-naql*, I, 159-160) mêle ces deux énoncés et la conclusion du *Dhamm* en une citation composite, qui durcit le scepticisme de Rāzī : à contrôler avant de s'y fier.",
           ],
         },
@@ -897,11 +897,11 @@ export const raziCertitudeScepticisme: Chapitre = {
         { b: "h", t: "Réception de l'épistémologie de Rāzī" },
         {
           b: "p",
-          t: "Jusqu'où cette épistémologie a-t-elle été discutée ? Shihadeh en trouve des traces chez al-Ījī (*Mawāqif*, I, 138-140). Elle a eu un effet profond sur les polémiques d'**Ibn Taymiyya** (661/1263-728/1328), qui soutient souvent que les falāsifa et les mutakallimūn ne peuvent atteindre que la présomption (*ẓann*), non la certitude ; mais, pour lui, on ne doit jamais se contenter de moins que cette dernière en théologie (*Dar' taʿāruḍ al-ʿaql wa-l-naql*, I, 159 ; traduction partielle de Yahya Michot). Il retourne l'aveu de Rāzī contre le kalām, sans en accepter la conséquence probabiliste.",
+          t: "Jusqu'où cette épistémologie a-t-elle été discutée ? Shihadeh en trouve des traces chez al-Ījī (*Mawāqif*, I, 138-140). Elle a eu un effet profond sur les polémiques d'**Ibn Taymiyya** (661/1263-728/1328), qui soutient souvent que les falāsifa et les mutakallimūn ne peuvent atteindre que la présomption (*ẓann*), non la certitude ; mais, pour lui, on ne doit jamais se contenter de moins que cette dernière en théologie (*Dar' taʿāruḍ al-ʿaql wa-l-naql*, I, 159). Il retourne l'aveu de Rāzī contre le kalām, sans en accepter la conséquence probabiliste.",
         },
         {
           b: "p",
-          t: "Une autre ligne de réception porte sur la douleur. Rāzī affirme la réalité de la douleur comme perception simple, primaire et immédiate, contre Ibn Sīnā pour qui le mal est un non-être. Cette critique a eu une postérité : selon Mullā Ṣadrā (Ṣadr al-Dīn al-Shīrāzī, mort vers 1640 ; *al-Ḥikma al-mutaʿāliya*, VII), al-Dawwānī (m. 908/1502) affirmait que la réalité de la douleur contredit l'idée que le mal est inexistant ; Ṣadrā défend la définition d'Ibn Sīnā (percevoir le désagréable) et soutient que la douleur est néanmoins irréelle, parce qu'elle est un cas de **connaissance par présence** (*ʿilm ḥuḍūrī*) dont l'objet est irréel. Cette chaîne relève de la morale : voir « Rāzī : plaisir, douleur et pessimisme ».",
+          t: "Une autre ligne de réception porte sur la douleur. Rāzī affirme la réalité de la douleur comme perception simple, primaire et immédiate, contre Ibn Sīnā pour qui le mal est un non-être. Cette critique a eu une postérité : selon Mullā Ṣadrā (Ṣadr al-Dīn al-Shīrāzī, m. 1050/1640 selon Shihadeh ; *al-Ḥikma al-mutaʿāliya*, VII), al-Dawwānī (m. 908/1502) affirmait que la réalité de la douleur contredit l'idée que le mal est inexistant ; Ṣadrā défend la définition d'Ibn Sīnā (percevoir le désagréable) et soutient que la douleur est néanmoins irréelle, parce qu'elle est un cas de **connaissance par présence** (*ʿilm ḥuḍūrī*) dont l'objet est irréel. Cette chaîne relève de la morale : voir « Rāzī : plaisir, douleur et pessimisme ».",
         },
         { b: "h", t: "Comment lire Rāzī" },
         {
@@ -995,7 +995,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         o("La méthode du Qur'an : renoncer à l'exploration profonde, inférer le Seigneur des corps et proclamer sa grandeur sans détails", "C'est la ṭarīqat al-Qur'ān du Dhamm, 42-43.", true),
         o("La suspension du jugement sur toute question théologique", "Rāzī ne conclut pas à la suspension totale : la différence est de degré."),
         o("La spéculation détaillée sur chaque attribut divin", "C'est la méthode qu'il abandonne, après l'avoir pratiquée."),
-        o("L'imitation (taqlīd) d'un maître", "Elle n'est pas présentée comme solution ; l'imitateur n'est que sauvé de peu."),
+        o("L'imitation (taqlīd) d'un maître", "L'imitateur est dans un état de bien-être (salāma), mais le Dhamm ne présente pas l'imitation comme la solution."),
       ],
     },
     {
@@ -1118,7 +1118,7 @@ export const raziCertitudeScepticisme: Chapitre = {
       niveau: 3,
       notions: ["dhamm"],
       type: "validite",
-      consigne: "Même situation. Peut-on en conclure que **les deux** jeux de prémisses évidentes sont faux (c'est le pas de « une évidence est fausse » à « toutes les preuves sont viciées ») ?",
+      consigne: "Deux arguments aux conclusions opposées ne peuvent être sains tous deux. $p$ : « les prémisses évidentes du premier sont vraies » ; $q$ : « celles du second le sont ». Peut-on en conclure que **les deux** jeux de prémisses évidentes sont faux (c'est le pas de « une évidence est fausse » à « toutes les preuves sont viciées ») ?",
       premisses: ["¬(p ∧ q)"],
       conclusion: "¬p ∧ ¬q",
     },
@@ -1141,7 +1141,7 @@ export const raziCertitudeScepticisme: Chapitre = {
         o("Le jugement en cause est aussi convaincant que n'importe quel principe immédiatement évident, et il faut de tels principes pour argumenter", "Sans principes non démontrés, aucun argument ne démarre : c'est la régression des premiers principes.", true),
         o("Douter des évidences compromet la distinction même entre intellect et estimation", "C'est un argument d'auto-sapement : le sceptique a besoin de la distinction qu'il met en péril."),
         o("Le jugement discuté est un exemple de connaissance immédiate et primaire", "C'est une désignation de cas exemplaire, non un argument de régression."),
-        o("Aucune des trois", "La première réponse est bien de ce type."),
+        o("Aucune des trois", "La réponse de la parité est bien de ce type."),
       ],
     },
     {
@@ -1215,8 +1215,8 @@ export const raziCertitudeScepticisme: Chapitre = {
       niveau: 4,
       notions: ["these"],
       type: "validite",
-      consigne: "$p$ : « la certitude est impossible en métaphysique » (thèse) ; $q$ : « il faut suspendre le jugement » (recommandation). La thèse suffit-elle à établir la recommandation ?",
-      premisses: ["p"],
+      consigne: "$p$ : « la certitude est impossible en métaphysique » (thèse) ; $q$ : « il faut suspendre le jugement » (recommandation) ; $r$ : « on ne doit adhérer qu'à ce qui est certain ». Si l'on ajoute la prémisse $r$ (que Rāzī refuse) et le principe « si la certitude est impossible et qu'on ne doit adhérer qu'au certain, il faut suspendre », la recommandation suit-elle ?",
+      premisses: ["p", "r", "(p ∧ r) → q"],
       conclusion: "q",
     },
     {
@@ -1233,9 +1233,9 @@ export const raziCertitudeScepticisme: Chapitre = {
       niveau: 4,
       notions: ["dhamm"],
       type: "formaliser",
-      phrase: "Si une démonstration est apodictique, alors ses prémisses sont apodictiques et sa forme est valide.",
+      phrase: "Si les prémisses d'une démonstration sont apodictiques et que sa forme est valide, alors elle est apodictique.",
       dictionnaire: { p: "la démonstration est apodictique", q: "ses prémisses sont apodictiques", r: "sa forme est valide" },
-      attendue: "p → (q ∧ r)",
+      attendue: "(q ∧ r) → p",
     },
     {
       id: "e30",

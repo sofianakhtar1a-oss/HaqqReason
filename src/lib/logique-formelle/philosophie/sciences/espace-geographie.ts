@@ -38,7 +38,7 @@ export const espaceGeographie: Chapitre = {
         },
         {
           b: "p",
-          t: "La matière vient de trois sources : le cours d'épistémologie de l'espace d'un géographe, H. Regnauld, en master ; l'article de Milton Santos publié dans le numéro 102 (1984) de la *Revue internationale des sciences sociales* (Unesco) ; et, dans le même numéro, l'article de G. B. Benko, « La science régionale : trente ans d'évolution ». Ces deux derniers prolongent les chapitres « Les sciences sociales sont-elles des sciences ? » et « Savoir et pouvoir : marchandisation, idéologie, discours ».",
+          t: "La matière vient de trois sources : le cours d'épistémologie de l'espace d'un géographe, H. Regnauld, en master ; l'article de Milton Santos publié dans le numéro 102 (1984) de la *Revue internationale des sciences sociales* (Unesco) ; et, dans le même numéro, l'article de G. B. Benko, « La science régionale : trente ans d'évolution ». Ces deux derniers prolongent les chapitres « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » et « Savoir et pouvoir : marchandisation, idéologie, discours ».",
         },
         {
           b: "cartes",
@@ -247,7 +247,7 @@ export const espaceGeographie: Chapitre = {
         { b: "h", t: "Une grille de lecture d'une discipline" },
         {
           b: "p",
-          t: "Le cours propose cinq constats pour lire une discipline : A, des **discours** et des débats ; B, des **connaissances** produites par le terrain ou le laboratoire ; C, une **science** reconnue par des publications ; D, des **acteurs** de l'aménagement ; E, une **institution** historique. Il les met en correspondance avec les exigences de Bruno Latour dans *Politiques de la nature* (1999), détaillées dans « Les sciences sociales sont-elles des sciences ? » : B correspond à la perplexité, A et C à la discussion, E à la mise en institution. Il rappelle aussi la critique de Poincaré, de Canguilhem et de Hottois : le terrain et l'aménagement ne se font pas en laboratoire. La grille de Foucault (élève de Canguilhem) la complète en y ajoutant les rapports de force, dus à la concurrence pour des moyens insuffisants.",
+          t: "Le cours propose cinq constats pour lire une discipline : A, des **discours** et des débats ; B, des **connaissances** produites par le terrain ou le laboratoire ; C, une **science** reconnue par des publications ; D, des **acteurs** de l'aménagement ; E, une **institution** historique. Il les met en correspondance avec les exigences de Bruno Latour dans *Politiques de la nature* (1999), détaillées dans « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » : B correspond à la perplexité, A et C à la discussion, E à la mise en institution. Il rappelle aussi la critique de Poincaré, de Canguilhem et de Hottois : le terrain et l'aménagement ne se font pas en laboratoire. La grille de Foucault (élève de Canguilhem) la complète en y ajoutant les rapports de force, dus à la concurrence pour des moyens insuffisants.",
         },
         {
           b: "cartes",
@@ -504,7 +504,7 @@ export const espaceGeographie: Chapitre = {
         {
           b: "piege",
           titre: "Démocratiser le débat, pas la preuve",
-          t: "Il faut séparer deux choses. Démocratiser le **débat** (qui décide de ce qu'on étudie, de ce qu'on fait des résultats, de qui est informé) est légitime. Démocratiser la **preuve** ne l'est pas : une démonstration ne se vote pas, et la vérité d'un résultat ne dépend pas du nombre de ceux qui l'acceptent. Pour les formes d'une science en démocratie, voir « Les sciences sociales sont-elles des sciences ? » (section sur Latour).",
+          t: "Il faut séparer deux choses. Démocratiser le **débat** (qui décide de ce qu'on étudie, de ce qu'on fait des résultats, de qui est informé) est légitime. Démocratiser la **preuve** ne l'est pas : une démonstration ne se vote pas, et la vérité d'un résultat ne dépend pas du nombre de ceux qui l'acceptent. Pour les formes d'une science en démocratie, voir « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » (section sur Latour).",
         },
         {
           b: "retenir",
@@ -760,7 +760,7 @@ export const espaceGeographie: Chapitre = {
         },
         {
           b: "p",
-          t: "Santos rattache ce passage à la « grande transformation » de Karl Polanyi (*La grande transformation*, 1944), le passage à une économie de marché autorégulée ; pour les formes d'intégration économique de Polanyi, voir « Les sciences sociales sont-elles des sciences ? » (section sur les trois phases de l'humanité).",
+          t: "Santos rattache ce passage à la « grande transformation » de Karl Polanyi (*La grande transformation*, 1944), le passage à une économie de marché autorégulée ; pour les formes d'intégration économique de Polanyi, voir « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » (section sur les trois phases de l'humanité).",
         },
         { b: "h", t: "Revoir les postulats" },
         {
@@ -820,7 +820,7 @@ export const espaceGeographie: Chapitre = {
         {
           b: "rem",
           titre: "La technique n'est pas neutre dans ses effets (apologétique)",
-          t: "Santos montre que des techniques utilisées partout sans égard aux systèmes locaux de ressources créent des distorsions et des inégalités, et imposent à chaque lieu des combinaisons particulières. Le problème est de reconnaître l'effet de ces superpositions sur chaque société. Une technique n'a donc pas les mêmes effets partout : ce qu'elle produit dépend du milieu récepteur. L'argument sert à l'éthique de la technique (voir « Les sciences sociales sont-elles des sciences ? », section sur la technoscience) : on ne peut pas juger un instrument sans le milieu où il est employé, y compris dans les débats de société où la tradition islamique est interrogée sur la technique.",
+          t: "Santos montre que des techniques utilisées partout sans égard aux systèmes locaux de ressources créent des distorsions et des inégalités, et imposent à chaque lieu des combinaisons particulières. Le problème est de reconnaître l'effet de ces superpositions sur chaque société. Une technique n'a donc pas les mêmes effets partout : ce qu'elle produit dépend du milieu récepteur. L'argument sert à l'éthique de la technique (voir « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société », section sur la technoscience) : on ne peut pas juger un instrument sans le milieu où il est employé, y compris dans les débats de société où la tradition islamique est interrogée sur la technique.",
         },
         { b: "h", t: "Une géographie globale" },
         {
@@ -1065,7 +1065,7 @@ export const espaceGeographie: Chapitre = {
         {
           b: "rem",
           titre: "Ce que la loi des trois états suppose (apologétique)",
-          t: "La loi des trois états classe la pensée religieuse comme une étape dépassée de l'esprit humain. C'est une thèse historique à examiner, non un résultat : elle repose sur un schéma d'évolution qui n'est pas démontré, et l'on peut citer des sciences qui se développent dans des cadres religieux (l'astronomie et les mathématiques de la civilisation islamique classique, pour l'orientation de la prière et le calendrier, par exemple). Le chapitre « Les sciences sociales sont-elles des sciences ? » discute ce schéma avec Gellner, Frazer et Polanyi.",
+          t: "La loi des trois états classe la pensée religieuse comme une étape dépassée de l'esprit humain. C'est une thèse historique à examiner, non un résultat : elle repose sur un schéma d'évolution qui n'est pas démontré, et l'on peut citer des sciences qui se développent dans des cadres religieux (l'astronomie et les mathématiques de la civilisation islamique classique, pour l'orientation de la prière et le calendrier, par exemple). Le chapitre « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » discute ce schéma avec Gellner, Frazer et Polanyi.",
         },
         { b: "h", t: "Analyste ou décideur ?" },
         {

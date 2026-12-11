@@ -52,15 +52,9 @@ export const faillibilisme: Chapitre = {
           b: "def",
           titre: "réfuter",
           t: [
-            "**Réfuter** une thèse, c'est établir qu'elle est fausse (ou, plus modestement, qu'elle est incompatible avec ce qu'on tient pour établi). La forme la plus simple en science est le *modus tollens* : si la théorie $p$ implique l'observation $q$, et que l'on observe que $q$ est faux, alors $p$ est fausse. Karl Popper (*Logik der Forschung*, 1934 ; *La logique de la découverte scientifique*) en fait le critère des théories scientifiques : elles doivent pouvoir être réfutées par l'expérience.",
+            "**Réfuter** une thèse, c'est établir qu'elle est fausse (ou, plus modestement, qu'elle est incompatible avec ce qu'on tient pour établi). La forme la plus simple en science est le *modus tollens* : si la théorie $p$ implique l'observation $q$, et que l'on observe que $q$ est faux, alors $p$ est fausse. Karl Popper (*Logik der Forschung*, 1934 ; *La logique de la découverte scientifique*) en fait le critère des théories scientifiques : elles doivent pouvoir être réfutées par l'expérience (forme du *modus tollens* : voir « Arguments valides et sophismes formels » ; ce qu'il laisse intact, la question de savoir quelle partie d'un système est réfutée, est traité dans « Réfutabilité, démarcation et critique de la falsification »).",
             "Le terme demande trois précisions. On peut réfuter une **thèse** (montrer qu'elle est fausse), un **argument** (montrer qu'il est invalide, ou qu'il a une prémisse fausse, sans que sa conclusion soit pour autant fausse) ou une **personne** (l'attaque *ad hominem*, qui ne réfute rien de ce que la personne a dit).",
           ],
-        },
-        {
-          b: "argument",
-          premisses: ["p → q", "¬q"],
-          conclusion: "¬p",
-          legende: "Le modus tollens, forme logique de la réfutation : $p$ est la théorie, $q$ une conséquence observable. Voir le chapitre « Arguments valides et sophismes formels » de la logique « Logique propositionnelle ». Il laisse intacte la question de savoir *quelle* partie d'un système est réfutée : c'est le problème de Duhem et de Quine, traité plus loin et dans le chapitre « Réfutabilité, démarcation et critique de la falsification ».",
         },
         {
           b: "rem",
@@ -126,7 +120,7 @@ export const faillibilisme: Chapitre = {
         {
           b: "rem",
           titre: "Ce que l'argument ne dit pas",
-          t: "Ce raisonnement est un argument **par l'histoire**, c'est-à-dire une induction à partir de cas passés ; sa force et ses limites (objection de la généralisation abusive, induction pessimiste) sont examinées dans la sixième section. Panis le retient comme **cause** de la prise de conscience du faillibilisme, non comme sa preuve : la preuve vient de l'examen des procédures de justification (voir le chapitre de logique « Justifier une thèse »).",
+          t: "Ce raisonnement est un argument **par l'histoire**, c'est-à-dire une induction à partir de cas passés ; sa force et ses limites (objection de la généralisation abusive, induction pessimiste) sont examinées dans la sixième section. Panis le retient comme **cause** de la prise de conscience du faillibilisme, non comme sa preuve : la preuve vient de l'examen des procédures de justification (voir le chapitre de logique « Justifier une thèse : de la preuve à la démonstration dialectique »).",
         },
         {
           b: "h",
@@ -147,7 +141,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "L'image d'une théorie parfaite, balayée d'un coup par Einstein, est fausse. La théorie de Newton connaissait des difficultés bien avant 1905. Elles sont un bon modèle de ce que le chapitre « Justifier une thèse » appelle un **problème** : une difficulté que rencontre une position.",
+          t: "L'image d'une théorie parfaite, balayée d'un coup par Einstein, est fausse. La théorie de Newton connaissait des difficultés bien avant 1905. Elles sont un bon modèle de ce que le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » appelle un **problème** : une difficulté que rencontre une position.",
         },
         {
           b: "cartes",
@@ -175,7 +169,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Popper rapporte qu'Einstein tenait sa propre théorie pour l'approximation d'une théorie meilleure, qu'il ne regardait pas comme le dernier mot ; il le dit aussi de Newton. La réalité est nuancée : en 1914, dans ses lettres à Zangger et à Besso, il se montre presque certain de la justesse de la relativité générale, et en 1921 il y voit une étape vers une théorie unitaire ; à Born, il écrit que sa théorie a « une allure donquichottesque ». Il n'y a pas d'attitude uniforme, même chez un seul savant, et l'interprétation de ces citations vient en grande partie de l'historien Jean Eisenstaedt (*Einstein et la relativité générale*, 2002).",
+          t: "Popper rapporte qu'Einstein tenait sa propre théorie pour l'approximation d'une théorie meilleure, qu'il ne regardait pas comme le dernier mot ; il le dit aussi de Newton. La réalité est nuancée : selon les moments, Einstein se montre très confiant dans la justesse de la relativité générale ou la considère comme une étape vers une théorie plus vaste. Il n'y a pas d'attitude uniforme, même chez un seul savant, et cette lecture vient en grande partie de l'historien Jean Eisenstaedt (*Einstein et la relativité générale*, 2002).",
         },
         {
           b: "h",
@@ -418,7 +412,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Panis cite cette position pour illustrer **ce à quoi mène l'absence de validité** : une coordination par la force ou la persuasion. La réponse du faillibiliste tient en une distinction : de « aucune raison n'est *absolument* contraignante » on ne peut pas conclure « il n'y a *aucune* raison de préférer une théorie à une autre » (voir le chapitre « La prétention à la validité et à l'universalité » et le chapitre « Scepticisme, doute et relativisme » du domaine « Théorie de la connaissance », et, pour le critère de préférence, « Justifier une thèse »).",
+          t: "Panis cite cette position pour illustrer **ce à quoi mène l'absence de validité** : une coordination par la force ou la persuasion. La réponse du faillibiliste tient en une distinction : de « aucune raison n'est *absolument* contraignante » on ne peut pas conclure « il n'y a *aucune* raison de préférer une théorie à une autre » (voir le chapitre « La prétention à la validité et à l'universalité » et le chapitre « Scepticisme, doute et relativisme » du domaine « Théorie de la connaissance », et, pour le critère de préférence, « Justifier une thèse : de la preuve à la démonstration dialectique »).",
         },
         {
           b: "rem",
@@ -532,7 +526,7 @@ export const faillibilisme: Chapitre = {
         {
           b: "ex",
           titre: "Les plaques d'éclipse de 1919",
-          t: "Pour tester la relativité générale, on a mesuré la déviation de la lumière des étoiles par le Soleil lors de l'éclipse totale du 29 mai 1919 (expéditions de Sobral, au Brésil, et de l'île de Principe, dirigées par Arthur Eddington et Frank Dyson). Les mesures sur plaques photographiques exigent de corriger des déplacements de plaques, des effets d'aberration et de réfraction, des erreurs systématiques : l'observation est inséparable de théories de l'instrument et du milieu (Eisenstaedt, *Einstein et la relativité générale*).",
+          t: "Pour tester la relativité générale, on a mesuré la déviation de la lumière des étoiles par le Soleil lors de l'éclipse totale du 29 mai 1919 (expéditions de Sobral, au Brésil, et de l'île de Principe, organisées sous la direction de Frank Dyson et d'Arthur Eddington, ce dernier se trouvant à Principe). Les mesures sur plaques photographiques exigent de corriger des déplacements de plaques, des effets d'aberration et de réfraction, des erreurs systématiques : l'observation est inséparable de théories de l'instrument et du milieu (Eisenstaedt, *Einstein et la relativité générale*).",
         },
         {
           b: "h",
@@ -562,7 +556,7 @@ export const faillibilisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Peirce : le poêle noir", t: "Voir un poêle et le juger noir, c'est comparer la sensation à une idée familière tirée d'objets noirs : c'est, dit Peirce (fragment 403), fabriquer une petite théorie pour expliquer ce qu'on voit." },
+            { titre: "Peirce : le poêle noir", t: "Voir un poêle et le juger noir, c'est comparer la sensation à une idée familière tirée d'objets noirs : c'est, dit Peirce, fabriquer une petite théorie pour expliquer ce qu'on voit." },
             { titre: "Popper : des données interprétées", t: "Les « données » de l'expérience sont toujours des interprétations à la lumière de théories : elles sont conjecturales, comme les théories elles-mêmes." },
             { titre: "Kuhn : voir, c'est avoir appris", t: "Ce que voit un sujet dépend de ce qu'il regarde *et* de son expérience antérieure ; sans apprentissage, c'est, selon la formule de William James, « une confusion bourdonnante et foisonnante »." },
             { titre: "Lakatos : théorie contre théorie", t: "Le conflit ne se joue pas entre une théorie et des faits mais entre une théorie explicative et une théorie interprétative qui fournit les faits ; elles peuvent être du même niveau (*Histoire et méthodologie des sciences*)." },
@@ -898,17 +892,11 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Pierre Duhem (*La théorie physique*, 1906) fournit deux observations décisives. La première porte sur la **portée d'une réfutation**. Une théorie $p$ ne prédit rien seule : elle le fait avec des hypothèses auxiliaires $q$ (sur l'instrument, le milieu, les conditions initiales). Si la prédiction $r$ est fausse, ce n'est donc pas $p$ qui est réfutée, mais le système.",
-        },
-        {
-          b: "argument",
-          premisses: ["(p ∧ q) → r", "¬r"],
-          conclusion: "¬p ∨ ¬q",
-          legende: "Ce que la prédiction manquée établit : *au moins une* des deux hypothèses est fausse. La conclusion « ¬p » seule n'en découle pas (essaie-la dans l'exercice). Voir le chapitre « Réfutabilité, démarcation et critique de la falsification ».",
+          t: "Deux limites logiques pèsent sur l'expérience cruciale. La première, due à Duhem : une prédiction manquée réfute un système d'hypothèses, non une hypothèse isolée (voir « Réfutabilité, démarcation et critique de la falsification », section sur Duhem-Quine). La seconde porte sur la **preuve par élimination**.",
         },
         {
           b: "p",
-          t: "La seconde porte sur la **preuve par élimination**. En géométrie, de deux théorèmes contradictoires, il n'y a pas de troisième : réfuter l'un prouve l'autre. En physique, deux hypothèses ne forment jamais un dilemme aussi rigoureux, parce qu'on ne peut dresser la liste complète des hypothèses possibles. Exemple : la lumière est-elle faite de corpuscules ou d'ondes ? Léon Foucault (1850) mesure que la lumière va plus vite dans l'air que dans l'eau, ce qu'on tient alors pour la réfutation des corpuscules de Newton ; mais la physique quantique a montré une troisième possibilité, un comportement qui n'est ni purement corpusculaire ni purement ondulatoire.",
+          t: "En géométrie, de deux théorèmes contradictoires, il n'y a pas de troisième : réfuter l'un prouve l'autre. En physique, deux hypothèses ne forment jamais un dilemme aussi rigoureux, parce qu'on ne peut dresser la liste complète des hypothèses possibles. Exemple : la lumière est-elle faite de corpuscules ou d'ondes ? Léon Foucault (1850) mesure que la lumière va plus vite dans l'air que dans l'eau, ce qu'on tient alors pour la réfutation des corpuscules de Newton ; mais la physique quantique a montré une troisième possibilité, un comportement qui n'est ni purement corpusculaire ni purement ondulatoire.",
         },
         {
           b: "argument",
@@ -918,7 +906,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Cette faiblesse touche aussi la **preuve apagogique** (par l'absurde) : la conclusion « ou bien P ou bien non-P » est une alternative contradictoire, mais « non-P » reste négative et laisse place à une multitude de possibilités parfois incompatibles. Une alternative de deux positions *positives* (P1 ou P2) existe rarement, car la réfutation d'une position laisse en général plusieurs solutions. Voir les chapitres « Justifier une thèse » (preuve indirecte, contradictoires et contraires) et « Réfutabilité, démarcation et critique de la falsification ».",
+          t: "Cette faiblesse touche aussi la **preuve apagogique** (par l'absurde) : la conclusion « ou bien P ou bien non-P » est une alternative contradictoire, mais « non-P » reste négative et laisse place à une multitude de possibilités parfois incompatibles. Une alternative de deux positions *positives* (P1 ou P2) existe rarement, car la réfutation d'une position laisse en général plusieurs solutions. Voir « Justifier une thèse : de la preuve à la démonstration dialectique » (preuve indirecte, contradictoires et contraires).",
         },
         {
           b: "h",
@@ -926,7 +914,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "La **preuve réflexive** (voir « Justifier une thèse ») échappe au trilemme et constitue une vraie procédure de preuve ; elle s'emploie dans plusieurs disciplines. Un exemple se trouve en physique, avec l'autocontradiction pragmatique : c'est le **principe anthropique faible**.",
+          t: "La **preuve réflexive** (voir « Justifier une thèse : de la preuve à la démonstration dialectique ») échappe au trilemme et constitue une vraie procédure de preuve ; elle s'emploie dans plusieurs disciplines. Un exemple se trouve en physique, avec l'autocontradiction pragmatique : c'est le **principe anthropique faible**.",
         },
         {
           b: "def",
@@ -1054,7 +1042,7 @@ export const faillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "وَيَسْـَٔلُونَكَ عَنِ ٱلرُّوحِ قُلِ ٱلرُّوحُ مِنْ أَمْرِ رَبِّى وَمَآ أُوتِيتُم مِّنَ ٱلْعِلْمِ إِلَّا قَلِيلًا (17:85) : « Ils t'interrogent sur l'esprit (*al-rūḥ*). Dis : l'esprit relève de l'ordre de mon Seigneur ; et il ne vous a été donné de science que peu. » Le verset répond à une question précise ; les commentateurs y lisent aussi un rappel général de la limite du savoir humain.",
+          t: "« Ils t'interrogent sur l'esprit (*al-rūḥ*). Dis : l'esprit relève de l'ordre de mon Seigneur ; et il ne vous a été donné de science que peu » (17:85 ; texte arabe dans « Âme, corps et dualisme »). Le verset répond à une question précise ; les commentateurs y lisent aussi un rappel général de la limite du savoir humain.",
         },
         {
           b: "p",

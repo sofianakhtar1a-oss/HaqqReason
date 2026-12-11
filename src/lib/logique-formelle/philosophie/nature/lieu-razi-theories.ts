@@ -284,7 +284,7 @@ export const lieuRaziTheories: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans la Physique (IV, 2), Aristote passe en revue ce que le lieu pourrait être, hors de sa propre définition : la **forme**, la **matière**, ou l'**extension** (*diastēma*). Il associe les deux dernières à Platon. Dans le *Timée*, l'espace, la *chōra*, est le réceptacle où naissent les corps, images des Formes reçues dans ce réceptacle. Aristote en retient que Platon fait du lieu l'extension de la grandeur du corps, c'est-à-dire sa matière, au point de dire que « la matière et l'espace sont la même chose » (209b11-12).",
+          t: "Dans la Physique (IV, 2), Aristote passe en revue ce que le lieu pourrait être, hors de sa propre définition : la **forme**, la **matière**, ou l'**extension** (*diastèma*). Il associe les deux dernières à Platon. Dans le *Timée*, l'espace, la *khôra*, est le réceptacle où naissent les corps, images des Formes reçues dans ce réceptacle. Aristote en retient que Platon fait du lieu l'extension de la grandeur du corps, c'est-à-dire sa matière, au point de dire que « la matière et l'espace sont la même chose » (209b11-12).",
         },
         {
           b: "p",
@@ -292,7 +292,7 @@ export const lieuRaziTheories: Chapitre = {
         },
         {
           b: "rem",
-          t: "Faut-il traduire *chōra* par « espace » ? B. Morison (*On Location*) note que ce n'est pas évident ; Adamson le fait ici pour souligner le lien avec la position de Rāzī.",
+          t: "Faut-il traduire *khôra* par « espace » ? B. Morison (*On Location*) note que ce n'est pas évident ; Adamson le fait ici pour souligner le lien avec la position de Rāzī.",
         },
         {
           b: "h",

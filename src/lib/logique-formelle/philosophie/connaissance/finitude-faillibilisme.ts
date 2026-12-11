@@ -31,7 +31,7 @@ export const finitudeFaillibilisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Peut-on posséder une proposition dont la vérité serait à l'abri de toute révision, quels que soient les progrès futurs de la connaissance ? Ce chapitre expose la réponse négative que défend Sylvain Panis dans *La démonstration dialectique* (thèse, Paris I, 2007) sous le nom de **finitude cognitive**, la situe par rapport à la tradition et à ses adversaires, et en examine les arguments, le vocabulaire, les objections et les enjeux. Il s'appuie sur une thèse précise et la discute ; il ne la tient pas pour acquise.",
+          t: "Peut-on posséder une proposition dont la vérité serait à l'abri de toute révision, quels que soient les progrès futurs de la connaissance ? Ce chapitre expose la réponse négative que défend Sylvain Panis dans *La démonstration dialectique* (thèse de philosophie, Paris I) sous le nom de **finitude cognitive**, la situe par rapport à la tradition et à ses adversaires, et en examine les arguments, le vocabulaire, les objections et les enjeux. Il s'appuie sur une thèse précise et la discute ; il ne la tient pas pour acquise.",
         },
         {
           b: "p",
@@ -73,7 +73,7 @@ export const finitudeFaillibilisme: Chapitre = {
             { titre: "Fichte", t: "La *Doctrine de la science* (à partir de 1794 ; version dite *nova methodo*, 1796-1799) veut déduire tout le savoir d'un principe premier, fondement ultime de la science." },
             { titre: "Berthelot et les savants du XIXe siècle", t: "Marcellin Berthelot (*Les origines de l'alchimie*, 1885) figure chez Panis parmi les chimistes et physiciens qui croyaient que la science donnait des explications définitives." },
             { titre: "Les mathématiciens", t: "Leurs déductions passaient pour le reflet d'un monde de vérités absolues : la mathématique était le modèle même de la certitude." },
-            { titre: "Kant", t: "Dans la préface de la seconde édition de la *Critique de la raison pure* (1787), il tient la cosmologie et la mécanique newtoniennes pour entièrement certaines ; les mathématiques sont pour lui le modèle de la connaissance apodictique." },
+            { titre: "Kant", t: "Dans la préface de la seconde édition de la *Critique de la raison pure* (1787), les mathématiques et la physique sont les deux sciences qui ont trouvé la voie sûre de la science ; les mathématiques sont pour lui le modèle de la connaissance apodictique, et ses *Premiers principes métaphysiques de la science de la nature* (1786) visent à asseoir la physique newtonienne sur des principes a priori." },
           ],
         },
         {
@@ -93,7 +93,7 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "def",
           titre: "validité universelle, fondement absolu",
-          t: "Une proposition **universellement valide** (absolument fondée) est acceptable par tout être rationnel, en tout lieu et en tout temps. Le **fondement absolu** qui la soutiendrait est une procédure capable, non seulement de sortir du trilemme de Münchhausen, mais de déterminer tous les points de vue rationnels possibles, présents et à venir. La question traitée plus loin est de savoir si ce concept garde un rôle dans un contexte de finitude.",
+          t: "Une proposition **universellement valide** est acceptable par tout être rationnel, en tout lieu et en tout temps ; elle est **absolument fondée** quand on peut établir avec certitude qu'elle l'est. Le **fondement absolu** qui permettrait de l'établir est une procédure capable, non seulement de sortir du trilemme de Münchhausen, mais de déterminer tous les points de vue rationnels possibles, présents et à venir. La question traitée plus loin est de savoir si ce concept garde un rôle dans un contexte de finitude.",
         },
         {
           b: "piege",
@@ -108,7 +108,7 @@ export const finitudeFaillibilisme: Chapitre = {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
           t: [
-            "La limitation du savoir des créatures est un thème coranique, mais d'un autre ordre que la finitude de Panis. Les anges, interrogés, répondent : سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ (2:32), « Gloire à Toi ! Nous n'avons de savoir que ce que Tu nous as enseigné ; c'est Toi l'Omniscient, le Sage. » Le verset dit que le savoir de la créature est reçu et limité ; il ne dit pas que chacune de ses propositions est révisable.",
+            "La limitation du savoir des créatures est un thème coranique, mais d'un autre ordre que la finitude de Panis. Les anges, interrogés sur les noms, disent : قَالُوا۟ سُبْحَٰنَكَ لَا عِلْمَ لَنَآ إِلَّا مَا عَلَّمْتَنَآ إِنَّكَ أَنتَ ٱلْعَلِيمُ ٱلْحَكِيمُ (2:32), « Ils dirent : Gloire à Toi ! Nous n'avons de savoir que ce que Tu nous as enseigné ; c'est Toi l'Omniscient, le Sage. » Le verset dit que le savoir de la créature est reçu et limité ; il ne dit pas que chacune de ses propositions est révisable.",
             "La distinction compte pour l'apologète : l'affirmation de la dépendance du savoir créé à l'égard de Dieu (théologique) ne se confond pas avec la thèse épistémologique, qui porte sur l'absence de procédure de fondation absolue pour les propositions humaines. On peut accepter la première sans la seconde, et la seconde sans en faire un argument contre une foi qui prétend s'appuyer sur d'autres sources (voir le chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). Le chapitre « Scepticisme, doute et relativisme » discute, de son côté, de ce qui sépare ce constat du scepticisme.",
           ],
         },
@@ -162,7 +162,7 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "rem",
           titre: "Les arguments venus de l'Antiquité",
-          t: "Les arguments sceptiques grecs (relativité des perceptions, modes d'Agrippa) fournissent une bonne partie des raisons formelles. Panis les reprend en les passant à l'épreuve de l'examen des procédures de preuve, sans en adopter toutes les conclusions : voir le chapitre « Scepticisme, doute et relativisme ». Pour sa critique du trilemme lui-même, le chapitre de logique « Justifier une thèse » est la référence.",
+          t: "Les arguments sceptiques grecs (relativité des perceptions, modes d'Agrippa) fournissent une bonne partie des raisons formelles. Panis les reprend en les passant à l'épreuve de l'examen des procédures de preuve, sans en adopter toutes les conclusions : voir le chapitre « Scepticisme, doute et relativisme ». Pour sa critique du trilemme lui-même, le chapitre de logique « Justifier une thèse : de la preuve à la démonstration dialectique » est la référence.",
         },
         {
           b: "cartes",
@@ -194,7 +194,7 @@ export const finitudeFaillibilisme: Chapitre = {
           b: "liste",
           num: true,
           items: [
-            "Une proposition **absolument fondée** est acceptable par tout être rationnel, en tout lieu et en tout temps.",
+            "Une proposition **absolument fondée** est une proposition dont on peut établir qu'elle est acceptable par tout être rationnel, en tout lieu et en tout temps.",
             "Il faudrait donc une procédure qui non seulement sorte du trilemme (se fonde elle-même), mais détermine **tous** les points de vue rationnels possibles, ceux d'aujourd'hui comme ceux de demain : un point de vue omniscient.",
             "Aucune des procédures connues (preuve empirique, déduction, preuve réflexive, discussion rationnelle) n'accède à un tel point de vue.",
             "Donc, dans l'état actuel des connaissances, aucune proposition n'est absolument fondée : rien ne garantit que ce que l'on tient pour fondé ne sera pas remis en cause demain, ni que ce que l'on tient pour faux ne sera pas tenu pour vrai.",
@@ -209,7 +209,7 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "piege",
           titre: "Échapper au trilemme n'est pas fonder absolument",
-          t: "Plusieurs procédures s'autofondent et sortent ainsi du trilemme (voir « Justifier une thèse »). Mais s'autofonder n'est pas déterminer tous les points de vue à venir. La finitude ne dit donc pas que toute justification échoue : elle dit que même les justifications réussies sont *relatives à l'état actuel des positions connues*.",
+          t: "Plusieurs procédures s'autofondent et sortent ainsi du trilemme (voir « Justifier une thèse : de la preuve à la démonstration dialectique »). Mais s'autofonder n'est pas déterminer tous les points de vue à venir. La finitude ne dit donc pas que toute justification échoue : elle dit que même les justifications réussies sont *relatives à l'état actuel des positions connues*.",
         },
         { b: "h", t: "Les procédures passées en revue" },
         {
@@ -228,7 +228,7 @@ export const finitudeFaillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Même une proposition qui semble relever de l'intuition pure, comme « mon frère jumeau aura le même âge que moi dans dix ans », n'est acceptable que dans un cadre précis (référentiels inertiels identiques) depuis la relativité restreinte (voir le chapitre « Justifier une thèse » pour le détail). Hilary Putnam (« The Logic of Quantum Mechanics », 1975) soutient même que la logique classique et la géométrie sont faillibles. Cette position est discutée : ce n'est pas l'avis de tous les logiciens, et elle n'est qu'une des manières d'illustrer la finitude.",
+          t: "Même une proposition qui semble relever de l'intuition pure, comme « mon frère jumeau aura le même âge que moi dans dix ans », n'est acceptable que dans un cadre précis (référentiels inertiels identiques) depuis la relativité restreinte (voir le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » pour le détail). Hilary Putnam (« The Logic of Quantum Mechanics », 1975) soutient même que la logique classique et la géométrie sont faillibles. Cette position est discutée : ce n'est pas l'avis de tous les logiciens, et elle n'est qu'une des manières d'illustrer la finitude.",
         },
         { b: "h", t: "La charge de la preuve" },
         {
@@ -238,7 +238,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "Faut-il compléter par un exposé des causes ?" },
         {
           b: "p",
-          t: "Kant observe que la preuve apagogique peut produire la certitude, mais non la vue des sources de la vérité : elle est davantage un expédient (*Critique de la raison pure*, A 789 / B 817, déjà discutée dans « Justifier une thèse »). Ne faudrait-il pas, en ce cas, expliquer la finitude par ses causes : la physiologie du cerveau, les obstacles du langage, le milieu social, l'inconscient, la tradition (Nicholas Rescher en dresse un inventaire dans *The Limits of Science*, 1984, et *Ignorance*, 2009) ? Panis répond non, pour trois raisons.",
+          t: "Kant observe que la preuve apagogique peut produire la certitude, mais non la vue des sources de la vérité : elle est davantage un expédient (*Critique de la raison pure*, A 789 / B 817, déjà discutée dans « Justifier une thèse : de la preuve à la démonstration dialectique »). Ne faudrait-il pas, en ce cas, expliquer la finitude par ses causes : la physiologie du cerveau, les obstacles du langage, le milieu social, l'inconscient, la tradition (Nicholas Rescher en dresse un inventaire dans *The Limits of Science*, 1984, et *Ignorance*, 2009) ? Panis répond non, pour trois raisons.",
         },
         {
           b: "cartes",
@@ -290,7 +290,7 @@ export const finitudeFaillibilisme: Chapitre = {
           b: "def",
           titre: "faillibilisme",
           t: [
-            "Le **faillibilisme** (de l'anglais *fallibilism*, mot de Charles S. Peirce, qui le forge dans les années 1890) est la thèse que toute connaissance, même la mieux établie, est révisable, et qu'on peut avoir des raisons de croire sans certitude absolue. Peirce écrit que n'importe quelle proposition scientifique est susceptible d'être réfutée et rejetée à bref délai, et que nous sommes si loin de pouvoir conclure qu'une théorie est la vérité même que nous ne comprenons pas ce que cela voudrait dire.",
+            "Le **faillibilisme** (de l'anglais *fallibilism*, mot de Charles S. Peirce, qui le forge dans les années 1890) est la thèse que toute connaissance, même la mieux établie, est révisable, et qu'on peut avoir des raisons de croire sans certitude absolue. Peirce soutient que nous n'atteignons jamais de connaissance infaillible et que toute proposition scientifique reste exposée à la réfutation.",
             "On l'oppose à l'**infaillibilisme** (le savoir exige la certitude, et il y a des certitudes) et au **scepticisme** (on ne sait rien). Il existe une lecture plus existentielle du faillibilisme : on ne peut ni figer le réel dans une connaissance théorique achevée, ni s'extraire de sa condition d'être existant, c'est-à-dire situé.",
           ],
         },
@@ -298,7 +298,7 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Absolument fondée", t: "Acceptable par tout être rationnel, partout et toujours. Statut qu'aucune proposition ne possède aujourd'hui." },
+            { titre: "Absolument fondée", t: "On peut établir qu'elle est acceptable par tout être rationnel, partout et toujours. Statut qu'aucune proposition ne possède aujourd'hui." },
             { titre: "Faillible", t: "Non absolument fondée, mais non réfutée : par exemple « dans la géométrie euclidienne, la somme des angles d'un triangle vaut 180° »." },
             { titre: "Réfutée", t: "Contredite par des faits ou des positions mieux établies : on la rejette." },
           ],
@@ -315,7 +315,7 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "rem",
           titre: "Faillible n'est pas faux",
-          t: "« Susceptible d'être réfuté » n'exclut pas « susceptible de ne jamais l'être ». Si l'on ne sait pas si une proposition sera réfutée, on laisse ouverte la possibilité qu'elle ne le soit jamais. La finitude n'implique donc pas qu'on ne possède aucune proposition universellement acceptable : elle dit seulement qu'on n'a pas la certitude d'en posséder.",
+          t: "« Susceptible d'être réfuté » n'exclut pas « susceptible de ne jamais l'être ». Si l'on ne sait pas si une proposition sera réfutée, on laisse ouverte la possibilité qu'elle ne le soit jamais. Voir plus bas « Ce que la finitude n'est pas ».",
         },
         { b: "h", t: "Dire la finitude sans la contredire" },
         {
@@ -363,10 +363,10 @@ export const finitudeFaillibilisme: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Pas la faillibilité humaine", t: "On se trompe par négligence, par fatigue : c'est une faillibilité psychologique. La finitude n'en procède pas ; elle tient à l'incapacité de principe des procédures de preuve, même pour des sujets idéalement compétents. Elle s'appliquerait aussi aux ordinateurs les plus performants." },
-            { titre: "Pas le trilemme de Münchhausen", t: "On peut échapper au trilemme (voir « Justifier une thèse ») sans que cela garantisse une fondation absolue : le scepticisme qui se fonde sur lui n'est donc pas pertinent." },
+            { titre: "Pas le trilemme de Münchhausen", t: "On peut échapper au trilemme (voir « Justifier une thèse : de la preuve à la démonstration dialectique ») sans que cela garantisse une fondation absolue : le scepticisme qui se fonde sur lui n'est donc pas pertinent." },
             { titre: "Pas un scepticisme de l'induction", t: "Le scepticisme de Hume sur les raisonnements risqués (*Enquête sur l'entendement humain*, sections IV et V : l'induction n'a pas de fondement rationnel) est un cas de finitude parmi d'autres. Voir le chapitre « Induction, abduction, confirmation et probabilité »." },
             { titre: "Pas la négation de la certitude", t: "Elle laisse de côté la certitude subjective (l'intime conviction, qui peut persister malgré les preuves). Elle ne nie pas non plus la certitude objective *limitée* : on peut être certain que, compte tenu de l'état actuel des connaissances, la somme des angles d'un triangle vaut deux droits dans la géométrie euclidienne." },
-            { titre: "Pas la négation de l'universalité", t: "Elle ne dit pas qu'on ne possède aucune proposition universellement acceptable : peut-être en possède-t-on, mais sans pouvoir déterminer lesquelles." },
+            { titre: "Pas la négation de l'universalité", t: "Elle ne dit pas qu'on ne possède aucune proposition universellement acceptable : peut-être en possède-t-on, mais sans pouvoir déterminer lesquelles (on ne pourrait soutenir le contraire qu'avec une preuve absolue)." },
             { titre: "Pas l'égalité des positions", t: "Le relativisme déclare toutes les positions équivalentes. La finitude le refuse : voir « Les arguments en faveur du faillibilisme » et, pour la hiérarchie des positions, « L'acceptabilité rationnelle : vraisemblance et critère de préférence »." },
           ],
         },
@@ -400,7 +400,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "Le dilemme" },
         {
           b: "p",
-          t: "Si toute proposition est aujourd'hui finie, la proposition « Toute proposition est aujourd'hui finie » doit s'appliquer à elle-même. Ou bien elle est finie : elle n'est alors qu'une hypothèse, qu'on peut ignorer, ce qui contredit la prétention à s'imposer qu'elle émet. Ou bien elle n'est pas finie : elle est donc une exception à son propre contenu, qu'elle contredit. Dans les deux cas, l'affirmation de la finitude nie et présuppose à la fois la prétention à la validité. C'est la version, pour la théorie de la connaissance, de l'objection classique au scepticisme : le sceptique affirme ce qu'il nie. La forme logique et la première réponse de Panis sont dans le chapitre « Justifier une thèse ». Voici le même dilemme, en forme constructive.",
+          t: "Si toute proposition est aujourd'hui finie, la proposition « Toute proposition est aujourd'hui finie » doit s'appliquer à elle-même. Ou bien elle est finie : elle n'est alors qu'une hypothèse, qu'on peut ignorer, ce qui contredit la prétention à s'imposer qu'elle émet. Ou bien elle n'est pas finie : elle est donc une exception à son propre contenu, qu'elle contredit. Dans les deux cas, l'affirmation de la finitude nie et présuppose à la fois la prétention à la validité. C'est la version, pour la théorie de la connaissance, de l'objection classique au scepticisme : le sceptique affirme ce qu'il nie. La forme logique et la première réponse de Panis sont dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique ». Voici le même dilemme, en forme constructive.",
         },
         {
           b: "argument",
@@ -416,8 +416,8 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Apel", t: "Pour Karl-Otto Apel (« La question d'une fondation ultime de la raison », 1975), le principe du faillibilisme (critique virtuellement universelle) et celui d'une fondation suffisante du doute par l'évidence doivent être consistants ; l'auto-application du faillibilisme reproduit, selon la lecture de Panis, un paradoxe de type Menteur." },
-            { titre: "Putnam", t: "Le relativisme total est incohérent : si tous les points de vue se valent, pourquoi pas celui qui le dit faux ? (voir « Justifier une thèse », section sur les écueils)." },
+            { titre: "Apel", t: "Pour Karl-Otto Apel (« La question d'une fondation ultime de la raison »), le principe du faillibilisme (critique virtuellement universelle) et celui d'une fondation suffisante du doute par l'évidence doivent être consistants ; l'auto-application du faillibilisme reproduit, selon la lecture de Panis, un paradoxe de type Menteur." },
+            { titre: "Putnam", t: "Le relativisme total est incohérent : si tous les points de vue se valent, pourquoi pas celui qui le dit faux ? (voir « Justifier une thèse : de la preuve à la démonstration dialectique », section sur les écueils)." },
             { titre: "Rorty", t: "Comment surmonter l'autorité sans prétendre à l'autorité ? C'est le problème de l'ironiste, qui doute de son propre vocabulaire sans pouvoir l'étayer par des arguments." },
           ],
         },
@@ -450,7 +450,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "Solution 2 : perfectible plutôt que réfuté" },
         {
           b: "p",
-          t: "Une proposition peut être finie non parce qu'elle est fausse, mais parce qu'elle manque d'éléments (incomplète ou insuffisante : voir « Faillibilisme et histoire des réfutations »). On peut alors reformuler la thèse : « Toute proposition est aujourd'hui ou réfutable ou **perfectible**. » Cette formule est elle-même perfectible sans contradiction, comme le note Vittorio Hösle (*L'idéalisme objectif*, 1987, p. 101-102) : on peut en améliorer les notions de « réfutation » ou de « perfectibilité » sans la rejeter.",
+          t: "Une proposition peut être finie non parce qu'elle est fausse, mais parce qu'elle manque d'éléments (incomplète ou insuffisante : voir « Faillibilisme et histoire des réfutations »). On peut alors reformuler la thèse : « Toute proposition est aujourd'hui ou réfutable ou **perfectible**. » Cette formule est elle-même perfectible sans contradiction, comme le note Vittorio Hösle (1987) : on peut en améliorer les notions de « réfutation » ou de « perfectibilité » sans la rejeter.",
         },
         {
           b: "p",
@@ -560,7 +560,7 @@ export const finitudeFaillibilisme: Chapitre = {
         },
         {
           b: "rem",
-          t: "Mill ajoute trois autres raisons : l'opinion étouffée peut contenir une part de vérité ; la vérité même, jamais contestée, devient préjugé ; elle perd son sens vivant. Cette dernière thèse est reprise dans le chapitre « Savoir, croyance, vérité : définir la connaissance » (section sur la connaissance et le préjugé). On garde ici l'argument de l'infaillibilité, le plus directement lié à la finitude.",
+          t: "Mill ajoute trois autres raisons : l'opinion étouffée peut contenir une part de vérité ; la vérité même, jamais contestée, devient préjugé ; elle perd son sens vivant. Cette dernière thèse est reprise dans le chapitre « Savoir, croyance, vérité : définir la connaissance » (section « Doxa et épistèmè : l'échelle des degrés du connaître »). On garde ici l'argument de l'infaillibilité, le plus directement lié à la finitude.",
         },
         { b: "h", t: "Normes publiques et société ouverte" },
         {
@@ -575,12 +575,12 @@ export const finitudeFaillibilisme: Chapitre = {
         {
           b: "rem",
           titre: "Ce que l'argument ne dit pas",
-          t: "Le droit de critiquer ne se coupe pas en tranches : si l'on interdit la critique du vrai par respect, on ne peut plus dénoncer le faux établi par la même procédure. Le doute légitime porte sur la **méthode de justification**, non sur la mémoire des victimes. Il ne signifie pas que la thèse négationniste soit « meilleure » ou aussi bonne que la thèse établie : le critère de préférence (voir « L'acceptabilité rationnelle ») classe les positions, et celle-ci est, dans l'état des connaissances, sans commune mesure avec celles de ses contradicteurs. La finitude ne justifie pas le négationnisme ; elle empêche seulement qu'on le combatte par l'interdiction de principe plutôt que par les raisons.",
+          t: "Le droit de critiquer ne se coupe pas en tranches : si l'on interdit la critique du vrai par respect, on ne peut plus dénoncer le faux établi par la même procédure. Le doute légitime porte sur la **méthode de justification**, non sur la mémoire des victimes. Il ne signifie pas que la thèse négationniste soit « meilleure » ou aussi bonne que la thèse établie : le critère de préférence (voir « L'acceptabilité rationnelle : vraisemblance et critère de préférence ») classe les positions, et celle-ci est, dans l'état des connaissances, sans commune mesure avec celles de ses contradicteurs. La finitude ne justifie pas le négationnisme ; elle empêche seulement qu'on le combatte par l'interdiction de principe plutôt que par les raisons.",
         },
         { b: "h", t: "Un faillibilisme devenu ordinaire" },
         {
           b: "p",
-          t: "Panis note que ce faillibilisme est entré dans la philosophie même. Thomas Kuhn constate qu'il n'y a plus guère de philosophes des sciences qui cherchent encore des critères absolus pour la vérification des théories (*La structure des révolutions scientifiques*, 1962, postface de 1970). Jürgen Habermas affirme que la philosophie doit faire sienne à la fois la vision faillibiliste que les sciences empiriques ont d'elles-mêmes et leur rationalité procédurale (*La pensée postmétaphysique*, 1988). Jean Grondin écrit que la philosophie, jaillissant de la finitude humaine, doit s'aviser de sa propre finitude (*L'universalité de l'herméneutique*, 1991).",
+          t: "Panis note que ce faillibilisme est entré dans la philosophie même. Thomas Kuhn constate qu'il n'y a plus guère de philosophes des sciences qui cherchent encore des critères absolus pour la vérification des théories (*La structure des révolutions scientifiques*, 1962, postface de 1969). Jürgen Habermas affirme que la philosophie doit faire sienne à la fois la vision faillibiliste que les sciences empiriques ont d'elles-mêmes et leur rationalité procédurale (*La pensée postmétaphysique*, 1988). Jean Grondin écrit que la philosophie, jaillissant de la finitude humaine, doit s'aviser de sa propre finitude (*L'universalité de l'herméneutique*, 1993).",
         },
         {
           b: "def",
@@ -594,7 +594,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "La vie ordinaire et l'action" },
         {
           b: "p",
-          t: "Le fait de la finitude est admis depuis toujours dans la vie quotidienne : chacun reconnaît plus ou moins implicitement que ses habitudes ne sont pas absolument fondées et que rien ne garantit qu'elles ne seront pas remises en cause demain. Hume fait dire à Philon, dans les *Dialogues sur la religion naturelle* (1779, première partie), que chacun, même dans la vie commune, est contraint d'avoir plus ou moins de cette philosophie sceptique : un scepticisme mitigé est au fond de la vie commune.",
+          t: "Le fait de la finitude est admis depuis toujours dans la vie quotidienne : chacun reconnaît plus ou moins implicitement que ses habitudes ne sont pas absolument fondées et que rien ne garantit qu'elles ne seront pas remises en cause demain. Hume fait dire à Philon, dans les *Dialogues sur la religion naturelle* (1779), que chacun, même dans la vie commune, est contraint d'avoir plus ou moins de cette philosophie sceptique : un scepticisme mitigé est au fond de la vie commune.",
         },
         {
           b: "liste",
@@ -618,7 +618,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "Le métaphysicien est faillible aussi" },
         {
           b: "p",
-          t: "Dans son *Vocabulaire de métaphysique moderne* (2004), Jean Alphonse remarque que l'effort d'intellection du métaphysicien est, comme tout autre, faillible. Il poursuit, sur un ton polémique, en comparant à un sectarisme de « nantis » du dire-vrai ceux qui, au nom des logiques scientistes, invoqueraient les erreurs accumulées au cours des siècles pour contester à la métaphysique tout pouvoir de produire du sens. Retenons, en laissant de côté la polémique, la symétrie qu'impose la finitude : si les erreurs du passé de la métaphysique prouvent sa faillibilité, celles de la science du passé prouvent la sienne ; la faillibilité est partagée, et nul ne peut en faire une arme exclusive contre l'autre.",
+          t: "Dans son *Vocabulaire de métaphysique moderne*, Jean Alphonse remarque que l'effort d'intellection du métaphysicien est, comme tout autre, faillible. Il poursuit, sur un ton polémique, en comparant à un sectarisme de « nantis » du dire-vrai ceux qui, au nom des logiques scientistes, invoqueraient les erreurs accumulées au cours des siècles pour contester à la métaphysique tout pouvoir de produire du sens. Retenons, en laissant de côté la polémique, la symétrie qu'impose la finitude : si les erreurs du passé de la métaphysique prouvent sa faillibilité, celles de la science du passé prouvent la sienne ; la faillibilité est partagée, et nul ne peut en faire une arme exclusive contre l'autre.",
         },
         {
           b: "retenir",
@@ -652,7 +652,7 @@ export const finitudeFaillibilisme: Chapitre = {
         { b: "h", t: "On ne renonce pas à une prétention immanente par décision" },
         {
           b: "p",
-          t: "Il y a plus. La prétention à l'universalité est immanente à toute prédication assertive (voir « La prétention à la validité et à l'universalité » pour l'argument). Or on ne peut renoncer à un présupposé immanent par un simple acte de volonté. Le critère de préférence ne la supprime pas : il la **suspend** dans le cadre de la démonstration. Panis la compare au désir d'immortalité (on ne peut le satisfaire, mais on ne peut non plus s'en libérer tout à fait) et à la propension de la raison pure à une métaphysique non critique : Kant écrit dans les *Prolégomènes* (AK IV, 351) que nous ne pouvons nous abstenir de rechercher les choses en soi, car l'expérience ne satisfait jamais pleinement la raison.",
+          t: "Il y a plus. La prétention à l'universalité est immanente à toute prédication assertive (voir « La prétention à la validité et à l'universalité » pour l'argument). Or on ne peut renoncer à un présupposé immanent par un simple acte de volonté. Le critère de préférence ne la supprime pas : il la **suspend** dans le cadre de la démonstration. Panis la compare au désir d'immortalité (on ne peut le satisfaire, mais on ne peut non plus s'en libérer tout à fait) et à la propension de la raison pure à une métaphysique non critique : Kant écrit dans les *Prolégomènes à toute métaphysique future* (1783) que nous ne pouvons nous abstenir de rechercher les choses en soi, car l'expérience ne satisfait jamais pleinement la raison.",
         },
         {
           b: "argument",
@@ -667,7 +667,7 @@ export const finitudeFaillibilisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Il en tire une thèse : c'est le concept de validité universelle qui permet de définir la finitude et la faillibilité. Parce que nos capacités ne nous permettent pas de satisfaire à ses exigences, nous déclarons le savoir révisable. Cet écart correspond à l'usage *spéculatif* de « vrai » (voir, pour les deux usages, le chapitre « Justifier une thèse »).",
+          t: "Il en tire une thèse : c'est le concept de validité universelle qui permet de définir la finitude et la faillibilité. Parce que nos capacités ne nous permettent pas de satisfaire à ses exigences, nous déclarons le savoir révisable. Cet écart correspond à l'usage *spéculatif* de « vrai » (voir, pour les deux usages, le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique »).",
         },
         {
           b: "piege",
@@ -692,7 +692,7 @@ export const finitudeFaillibilisme: Chapitre = {
           b: "rem",
           titre: "Ce que le débat apporte à la théologie islamique",
           t: [
-            "Le Coran énonce, dans l'histoire de Yūsuf, un principe de hiérarchie du savoir : فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَآءِ أَخِيهِ ثُمَّ ٱسْتَخْرَجَهَا مِن وِعَآءِ أَخِيهِ كَذَٰلِكَ كِدْنَا لِيُوسُفَ مَا كَانَ لِيَأْخُذَ أَخَاهُ فِى دِينِ ٱلْمَلِكِ إِلَّآ أَن يَشَآءَ ٱللَّهُ نَرْفَعُ دَرَجَٰتٍ مَّن نَّشَآءُ وَفَوْقَ كُلِّ ذِى عِلْمٍ عَلِيمٌ (12:76), « Il commença par leurs sacs avant le sac de son frère, puis il la sortit du sac de son frère. Ainsi avons-Nous inspiré à Yūsuf une ruse : il ne pouvait retenir son frère selon la loi du roi, à moins que Dieu ne le veuille. Nous élevons en degrés qui Nous voulons ; et au-dessus de tout détenteur de science il y a un Très-Savant. »",
+            "Le Coran énonce, dans l'histoire de Yūsuf, un principe de hiérarchie du savoir : فَبَدَأَ بِأَوْعِيَتِهِمْ قَبْلَ وِعَآءِ أَخِيهِ ثُمَّ ٱسْتَخْرَجَهَا مِن وِعَآءِ أَخِيهِ كَذَٰلِكَ كِدْنَا لِيُوسُفَ مَا كَانَ لِيَأْخُذَ أَخَاهُ فِى دِينِ ٱلْمَلِكِ إِلَّآ أَن يَشَآءَ ٱللَّهُ نَرْفَعُ دَرَجَٰتٍ مَّن نَّشَآءُ وَفَوْقَ كُلِّ ذِى عِلْمٍ عَلِيمٌ (12:76), « Il commença par leurs sacs avant le sac de son frère, puis il la sortit du sac de son frère. Ainsi avons-Nous machiné pour Yūsuf une ruse : il ne pouvait retenir son frère selon la loi du roi, à moins que Dieu ne le veuille. Nous élevons en degrés qui Nous voulons ; et au-dessus de tout détenteur de science il y a un Très-Savant. »",
             "Le verset concerne d'abord le récit, et la phrase finale n'est pas une thèse d'épistémologie. Des exégètes y lisent pourtant un principe général : aucun savant n'est le dernier. On peut y voir, sans forcer, un écho de l'idée régulatrice : la science humaine n'est jamais la dernière instance, et le chercheur peut tendre vers un savoir toujours plus complet sans se croire arrivé. C'est un rapprochement du chapitre, non une doctrine de Panis.",
           ],
         },
@@ -797,7 +797,7 @@ export const finitudeFaillibilisme: Chapitre = {
       options: [
         o("Aux défenseurs de la validité universelle, qui doivent proposer une procédure de fondation absolue", "Si la finitude est l'absence de fondement absolu, seule une telle procédure la réfute ; en attendant, le savoir est fini.", true),
         o("Aux partisans de la finitude, qui doivent prouver l'impossibilité éternelle d'un fondement absolu", "Ils ne soutiennent pas cela : leur thèse est indexée sur l'état actuel des connaissances.", false),
-        o("À personne : la question ne se pose pas", "La charge de la preuve détermine qui doit proposer quoi.", false),
+        o("À personne : la question ne se pose pas", "Si la finitude se définit comme absence de fondement absolu, la charge de la preuve incombe à celui qui prétend en avoir un.", false),
       ],
     },
     {
@@ -811,8 +811,8 @@ export const finitudeFaillibilisme: Chapitre = {
       question: "Pourquoi la finitude cognitive ne se réduit-elle pas à la faillibilité humaine ?",
       options: [
         o("Parce qu'elle tient à l'incapacité de principe des procédures, même pour des sujets idéalement compétents", "Elle s'appliquerait même à un ordinateur performant : ce ne sont pas nos négligences qui la causent.", true),
-        o("Parce que les humains ne se trompent jamais", "C'est faux : les erreurs existent, mais elles ne sont pas la source de la finitude.", false),
-        o("Parce que la finitude ne concerne que les machines", "Elle concerne toutes les propositions.", false),
+        o("Parce que la finitude disparaîtrait si l'on corrigeait toutes les erreurs des savants", "Non : même sans aucune erreur d'inattention ou de calcul, aucune procédure ne garantit l'acceptation universelle.", false),
+        o("Parce qu'elle ne concerne que les propositions des sciences expérimentales", "Elle concerne toutes les propositions, y compris celles des mathématiques.", false),
       ],
     },
     {
@@ -826,7 +826,7 @@ export const finitudeFaillibilisme: Chapitre = {
       question: "Dans le dilemme de la finitude, que se passe-t-il si la thèse « Toute proposition est finie » est elle-même finie ?",
       options: [
         o("Elle n'est qu'une hypothèse qu'on peut ignorer", "C'est la première branche : elle perd sa prétention à s'imposer.", true),
-        o("Elle contredit son contenu", "C'est la seconde branche : elle vaut si elle n'est pas finie.", false),
+        o("Elle contredit son contenu", "C'est la seconde branche du dilemme, qui suppose au contraire qu'elle n'est pas finie.", false),
         o("Elle devient absolument fondée", "Au contraire : être finie, c'est ne pas l'être.", false),
       ],
     },
@@ -838,7 +838,7 @@ export const finitudeFaillibilisme: Chapitre = {
     },
     {
       id: "e14", niveau: 3, notions: ["finitude-def", "vocabulaire"], type: "formaliser",
-      phrase: "Une proposition peut être finie sans être réfutée.",
+      phrase: "Cette proposition est finie sans être réfutée.",
       dictionnaire: { p: "la proposition est finie", q: "la proposition est réfutée" },
       attendue: "p ∧ ¬q",
     },
@@ -850,7 +850,7 @@ export const finitudeFaillibilisme: Chapitre = {
     {
       id: "e16", niveau: 3, notions: ["resolution"], type: "validite",
       premisses: ["b → a", "¬a"], conclusion: "¬b",
-      consigne: "La thèse se contredit seulement si « non absolument fondé » signifie « équivalent à toute autre position » ; or ce n'est pas ce sens-là. Peut-on conclure qu'elle ne se contredit pas ?",
+      consigne: "La thèse se contredit seulement si « non absolument fondé » signifie « équivalent à toute autre position ». Admettons qu'on ne l'entende pas en ce sens. Peut-on conclure qu'elle ne se contredit pas ?",
     },
     {
       id: "e17", niveau: 3, notions: ["perfectibilite"], type: "qcm",
@@ -866,7 +866,7 @@ export const finitudeFaillibilisme: Chapitre = {
       question: "Pourquoi la réponse irrationaliste (Feyerabend, Rorty) échoue-t-elle selon Panis ?",
       options: [
         o("Elle retombe dans la seconde branche du dilemme et ne rend pas compte du fait que la finitude a été établie rationnellement", "Affirmée sans prétention à la validité, la thèse n'est qu'une hypothèse ; or elle a des raisons.", true),
-        o("Parce que Feyerabend n'a jamais écrit sur le sujet", "Faux : le passage cité est de *Adieu la raison*.", false),
+        o("Parce qu'elle revient à poser un fondement absolu de la raison", "Au contraire : elle retire à la thèse sa prétention à la validité et ne pose aucun fondement.", false),
         o("Parce qu'elle prouve la finitude absolue", "Elle ne la prouve pas : elle la présente comme dispositif rhétorique.", false),
       ],
     },
@@ -939,7 +939,7 @@ export const finitudeFaillibilisme: Chapitre = {
     },
     {
       id: "e28", niveau: 5, notions: ["dilemme", "resolution"], type: "qcm",
-      question: "Sur quel présupposé précis repose la seconde branche du dilemme selon Panis ?",
+      question: "Sur quel présupposé repose, selon Panis, l'idée que la thèse de la finitude se contredit elle-même ?",
       options: [
         o("Que « non absolument fondé » signifie « équivalent à toute autre position »", "Avec ce sens, la thèse admet sa contradictoire et se supprime ; avec « rationnellement acceptable aujourd'hui », non.", true),
         o("Que la finitude est un principe a priori", "Panis la présente comme un fait contingent et non comme un principe a priori.", false),

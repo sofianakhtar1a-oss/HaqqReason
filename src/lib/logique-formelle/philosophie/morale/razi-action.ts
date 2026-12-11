@@ -33,7 +33,7 @@ export const raziAction: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Fakhr al-Dīn al-Rāzī (544/1149-606/1210) est l'un des théologiens les plus lus, les plus commentés et les plus discutés de l'islam sunnite. Ce chapitre ouvre une série de six sur son éthique, d'après l'étude d'Ayman Shihadeh, *The Teleological Ethics of Fakhr al-Dīn al-Rāzī* (Leyde, Brill, 2006). Il fait trois choses : il présente l'homme et l'œuvre, il pose la thèse et le plan de la série, puis il expose la théorie de l'action (motif, plaisir, calcul) sur laquelle son éthique repose. Les cinq chapitres suivants sont annoncés dans la section « Deux éthiques, une thèse » ; on ne les développe pas ici.",
+          t: "Fakhr al-Dīn al-Rāzī (544/1150-606/1210) est l'un des théologiens les plus lus, les plus commentés et les plus discutés de l'islam sunnite. Ce chapitre ouvre une série de six sur son éthique, d'après l'étude d'Ayman Shihadeh, *The Teleological Ethics of Fakhr al-Dīn al-Rāzī* (Leyde, Brill, 2006). Il fait trois choses : il présente l'homme et l'œuvre, il pose la thèse et le plan de la série, puis il expose la théorie de l'action (motif, plaisir, calcul) sur laquelle son éthique repose. Les cinq chapitres suivants sont annoncés dans la section « Deux éthiques, une thèse » ; on ne les développe pas ici.",
         },
         {
           b: "p",
@@ -43,7 +43,7 @@ export const raziAction: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Nom et naissance", t: "Abū ʿAbd Allāh Muḥammad b. ʿUmar, dit Fakhr al-Dīn (« gloire de la religion »), al-Rāzī, c'est-à-dire de Rayy, grande ville de Perse proche de l'actuelle Téhéran. Il naît à Rayy en 544/1149, fils de son prédicateur principal (*khaṭīb*) : d'où le surnom d'Ibn Khaṭīb al-Rayy, ou simplement Ibn al-Khaṭīb." },
+            { titre: "Nom et naissance", t: "Abū ʿAbd Allāh Muḥammad b. ʿUmar, dit Fakhr al-Dīn (« gloire de la religion »), al-Rāzī, c'est-à-dire de Rayy, grande ville de Perse proche de l'actuelle Téhéran. Il naît à Rayy en 544/1150, fils de son prédicateur principal (*khaṭīb*) : d'où le surnom d'Ibn Khaṭīb al-Rayy, ou simplement Ibn al-Khaṭīb." },
             { titre: "Le père, premier maître", t: "Ḍiyāʾ al-Dīn (m. 559/1164), shāfiʿite et ashʿarite de premier plan, lui enseigne le kalām et le fiqh. Rāzī débute donc comme un ashʿarite très traditionnel, ce que montrent ses premiers livres." },
             { titre: "La chaîne ashʿarite", t: "Rāzī se rattache lui-même à al-Ashʿarī par une chaîne de maîtres : son père, Abū l-Qāsim al-Anṣārī, al-Juwaynī, Abū Isḥāq al-Isfarāʾīnī, Abū l-Ḥasan al-Bāhilī, puis al-Ashʿarī. Il présente de même une chaîne juridique shāfiʿite qui commence par son père. Ces chaînes disent l'appartenance revendiquée à une école plus que des leçons effectivement reçues de chaque maillon." },
             { titre: "Après la mort du père", t: "Il étudie auprès de Kamāl al-Dīn al-Simnānī, de Simnān, non loin de Rayy, puis de Majd al-Dīn al-Jīlī, de Marāgha en Azerbaïdjan, philosophe-théologien célèbre alors, élève de Muḥammad b. Yaḥyā al-Naysābūrī (m. 548/1153), lui-même élève d'al-Ghazālī (m. 505/1111). On rapporte qu'il poursuit ensuite seul l'étude des sciences philosophiques." },
@@ -88,7 +88,7 @@ export const raziAction: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Rāzī naît à Rayy en 544/1149 d'un père prédicateur, shāfiʿite et ashʿarite, et meurt à Harāt en 606/1210.",
+            "Rāzī naît à Rayy en 544/1150 d'un père prédicateur, shāfiʿite et ashʿarite, et meurt à Harāt en 606/1210.",
             "Il s'attache lui-même à la chaîne d'al-Ashʿarī par son père, puis étudie auprès d'élèves d'al-Ghazālī et se forme seul à la philosophie.",
             "Il sert tour à tour les Ghourides et les Khwārazm-shāh, et enseigne à Harāt dans une école bâtie pour lui.",
             "Sa renommée de débatteur (*Munāẓarāt*) lui vaut l'hostilité des Karrāmiyya, jusqu'à l'émeute de Fīrūzkūh.",
@@ -111,7 +111,7 @@ export const raziAction: Chapitre = {
           items: [
             { titre: "Phase 1 : l'ashʿarisme classique strict", t: "Ses premiers livres de kalām (*Uṣūl al-dīn*, *al-Ishāra*) reprennent la doctrine de l'école, avec ses maîtres, ses formules et son vocabulaire. L'ouvrage de droit *al-Maḥṣūl* date aussi de cette période." },
             { titre: "Phase 2 : la logique, puis la falsafa", t: "Dans la *Nihāyat al-ʿuqūl*, il introduit la logique aristotélicienne dans le kalām, tout en proclamant que le but reste apologétique : défendre le credo orthodoxe. Puis il adopte pleinement l'éclectisme de son temps et écrit sur la falsafa, la logique, la médecine et l'occulte. Il appelle ses livres de cette veine œuvres de *ḥikma* (sagesse, philosophie), par opposition à ses livres de *kalām*." },
-            { titre: "Phase 3 : le retour au kalām et la synthèse", t: "Il revient à l'écriture de kalām, mais en fondant peu à peu le kalām et la falsafa en une théologie philosophique. C'est la phase des grandes sommes (*al-Muḥaṣṣal*, *al-Arbaʿīn*, *al-Maṭālib al-ʿāliya*) et du commentaire coranique." },
+            { titre: "Phase 3 : le retour au kalām et la synthèse", t: "Il revient à l'écriture de kalām, mais en fondant peu à peu le kalām et la falsafa en une théologie philosophique. C'est la phase des grandes sommes (*al-Arbaʿīn*, *al-Maṭālib al-ʿāliya*) et du commentaire coranique." },
           ],
         },
         {
@@ -150,7 +150,7 @@ export const raziAction: Chapitre = {
             { titre: "*Munāẓarāt fī bilād mā warāʾ al-nahr* et *Iʿtiqādāt firaq al-muslimīn wa-l-mushrikīn*", t: "Les *Munāẓarāt* (vers 582/1186) rapportent ses débats en Transoxiane. Les *Iʿtiqādāt* (« Les croyances des sectes des musulmans et des polythéistes ») sont une courte hérésiographie qui, après la section sur la falsafa, se conclut par l'affirmation de l'orthodoxie de l'auteur." },
             { titre: "*Manāqib al-Imām al-Shāfiʿī*", t: "« Les mérites de l'imam al-Shāfiʿī » (597/1201) : défense du shāfiʿisme contre les critiques des ḥanafites." },
             { titre: "*al-Jabr wa-l-qadar*", t: "« La contrainte et le décret » : un traité tardif sur le destin et le choix humain, avec des preuves rationnelles, scripturaires et traditionnelles. L'édition le publie comme neuvième livre des *Maṭālib*, mais Shihadeh montre qu'il en est distinct (style, plan initial, manuscrits, mention séparée chez les biographes sous le titre *al-Qaḍāʾ wa-l-qadar*). C'est la source majeure de sa théorie du destin." },
-            { titre: "*al-Tafsīr al-kabīr* (*Mafātīḥ al-ghayb*)", t: "« Les Clés de l'invisible » : le commentaire coranique monumental, commencé vers 595/1199, dont les parties tardives sont écrites vers 601-603/1205-1207. Rāzī en est bien l'auteur : l'idée qu'un élève l'aurait achevé semble sans fondement, selon Shihadeh. Un commentaire plus bref, *Asrār al-tanzīl wa-anwār al-taʾwīl*, existe aussi." },
+            { titre: "*al-Tafsīr al-kabīr* (*Mafātīḥ al-ghayb*)", t: "« Les Clés de l'invisible » : le commentaire coranique monumental, commencé vers 595/1199, dont les parties tardives sont écrites vers 601-603/1204-1207. Rāzī en est bien l'auteur : l'idée qu'un élève l'aurait achevé semble sans fondement, selon Shihadeh. Un commentaire plus bref, *Asrār al-tanzīl wa-anwār al-taʾwīl*, existe aussi." },
             { titre: "*al-Maṭālib al-ʿāliya min al-ʿilm al-ilāhī*", t: "« Les Hautes visées de la science divine » : son œuvre philosophique et théologique la plus longue et à bien des égards la plus intéressante. Les livres 1 et 2 sont datés de 603/1207, les livres 3 à 7 de 605/1208-1209 ; le livre 8 est inachevé et non daté." },
             { titre: "*Risālat Dhamm ladhdhāt al-dunyā*", t: "« Épître du blâme des plaisirs de ce monde » (604/1208), court écrit éthique de la fin de sa vie, étudié dans « Rāzī : plaisir, douleur et pessimisme »." },
           ],
@@ -251,7 +251,7 @@ export const raziAction: Chapitre = {
         },
         {
           b: "p",
-          t: "**Conclusion** : conséquentialisme et perfectionnisme sont deux versions d'une seule éthique **téléologique**, et non deux théories séparées. Mais Shihadeh fait une réserve de taille : au niveau normatif, le lien entre l'éthique de l'action et celle du caractère reste peu développé chez Rāzī ; c'est au niveau métaéthique que l'unité est claire. Les définitions de ces trois mots, et la différence avec la déontologie et l'éthique du commandement divin, sont données dans « L'éthique du kalām : cadre, sources et auteurs » (section « Typologie ») ; celle de la distinction entre métaéthique et éthique normative, dans « Qu'est-ce que la philosophie morale ? ». On ne les redéfinit pas.",
+          t: "**Conclusion** : conséquentialisme et perfectionnisme sont deux versions d'une seule éthique **téléologique**, et non deux théories séparées. Mais Shihadeh fait une réserve de taille : au niveau normatif, le lien entre l'éthique de l'action et celle du caractère reste peu développé chez Rāzī ; c'est au niveau métaéthique que l'unité est claire. Les définitions de ces trois mots, et la différence avec la déontologie et l'éthique du commandement divin, sont données dans « L'éthique du kalām : cadre, sources et auteurs » (section « Typologie des théories éthiques du kalām ») ; celle de la distinction entre métaéthique et éthique normative, dans « Qu'est-ce que la philosophie morale ? ». On ne les redéfinit pas.",
         },
         {
           b: "rem",
@@ -271,7 +271,7 @@ export const raziAction: Chapitre = {
         { b: "h", t: "Le plan de l'ouvrage et de la série" },
         {
           b: "p",
-          t: "Le livre de Shihadeh est en quatre parties, suivies d'une annexe : l'édition critique de l'épître *Dhamm ladhdhāt al-dunyā*. La série du site le suit, en y ajoutant un chapitre d'ouverture, celui-ci.",
+          t: "Le livre de Shihadeh a quatre chapitres, suivis d'une annexe : l'édition critique de l'épître *Dhamm ladhdhāt al-dunyā*. La série du site le suit, en y ajoutant un chapitre d'ouverture, celui-ci.",
         },
         {
           b: "cartes",
@@ -318,6 +318,11 @@ export const raziAction: Chapitre = {
           b: "p",
           t: "Pour les autres objections de Rāzī (le doigt qui bouge pendant qu'on réfléchit, le dormeur qui se retourne) et les facteurs qui, selon lui, déterminent ce qui nous vient à l'esprit, voir « Âme et volonté dans la tradition islamique » (Philosophie de l'esprit), section « Volonté et motif ». On ne les reprend pas ici ; on retient ce qui sert l'éthique.",
         },
+        {
+          b: "rem",
+          titre: "Motif et prépondérant",
+          t: "Le motif n'est pas le *murajjiḥ* (le facteur quelconque qui fait pencher un possible vers l'existence) : c'est la forme que ce facteur prend chez un agent connaissant. Le principe général du prépondérant est exposé dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (Métaphysique) ; ici on ne garde que le motif au service de l'éthique.",
+        },
         { b: "h", t: "Un jugement de préférence" },
         {
           b: "p",
@@ -336,20 +341,7 @@ export const raziAction: Chapitre = {
         },
         {
           b: "p",
-          t: "Rāzī en tire un argument (*Maṭālib*, III, 17-18, dans une section qui établit que seules la conviction et la présomption ont un effet de motivation).",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Le but est la cause finale : le bénéfice désiré lui-même.",
-            "Le motif est la connaissance ou la croyance de ce bénéfice.",
-            "Dire « l'acte est bon, ou bénéfique, en soi, donc c'est son motif » est une façon de parler imagée : un acte bénéfique n'est jamais cause de ce qu'on l'accomplisse.",
-          ],
-        },
-        {
-          b: "p",
-          t: "**Conclusion** : ce qui fait de quelqu'un un agent (*fāʿiliyya*), c'est la connaissance qu'il a du bénéfice ; ce n'est pas le bénéfice lui-même. Même la promesse et la menace de Dieu ne motivent pas en tant que telles : elles motivent par la connaissance des avantages et des dommages de l'au-delà qu'elles annoncent.",
+          t: "Rāzī en tire un argument (*Maṭālib*, III, 17-18, dans une section qui établit que seules la conviction et la présomption ont un effet de motivation) : dire « l'acte est bon, ou bénéfique, en soi, donc c'est son motif » est une façon de parler imagée, car un acte bénéfique n'est jamais cause de ce qu'on l'accomplisse. **Conclusion** : ce qui fait de quelqu'un un agent (*fāʿiliyya*), c'est la connaissance qu'il a du bénéfice ; ce n'est pas le bénéfice lui-même. Même la promesse et la menace de Dieu ne motivent pas en tant que telles : elles motivent par la connaissance des avantages et des dommages de l'au-delà qu'elles annoncent.",
         },
         {
           b: "ex",
@@ -565,7 +557,7 @@ export const raziAction: Chapitre = {
         },
         {
           b: "p",
-          t: "On peut écrire la différence entre les positions en termes de conditions. Notons $p$ « le pouvoir est présent », $q$ « le motif est présent », $r$ « l'acte se produit ». Pour Rāzī, $(p ∧ q) → r$ (le pouvoir et le motif suffisent) et $r → q$ (le motif est nécessaire) : l'acte a lieu exactement quand ils sont réunis. Pour Ibn al-Malāḥimī, seul $r → q$ vaut : le motif est nécessaire sans suffire. Pour ʿAbd al-Jabbār, ni l'un ni l'autre ne vaut en général.",
+          t: "On peut écrire la différence entre les positions en termes de conditions. Notons $p$ « le pouvoir est présent », $q$ « le motif est présent », $r$ « l'acte se produit ». Pour Rāzī, $(p ∧ q) → r$ (le pouvoir et le motif suffisent) et $r → q$ (le motif est nécessaire) : l'acte a lieu dès que le pouvoir et le motif sont réunis, et jamais sans motif. Pour Ibn al-Malāḥimī, seul $r → q$ vaut : le motif est nécessaire sans suffire. Pour ʿAbd al-Jabbār, ni l'un ni l'autre ne vaut en général.",
         },
         { b: "h", t: "L'action vaine (*ʿabath*)" },
         {
@@ -652,7 +644,7 @@ export const raziAction: Chapitre = {
         { b: "h", t: "L'ouvrage de référence" },
         {
           b: "p",
-          t: "Ayman Shihadeh, *The Teleological Ethics of Fakhr al-Dīn al-Rāzī* (Leyde et Boston, Brill, 2006, collection « Islamic Philosophy, Theology and Science », vol. 64), issu d'une thèse soutenue à Oxford en 2002, est l'étude de référence sur la métaéthique et l'éthique de Rāzī. Il établit que sa théorie éthique est téléologique : conséquentialiste pour l'action, perfectionniste pour le caractère. Il complète la thèse sur al-Ījī, que le chapitre « L'éthique du kalām : cadre, sources et auteurs » présente. L'ouvrage comprend quatre chapitres (action ; éthique de l'action ; vertu et prophétie ; pessimisme tardif), une annexe (l'édition critique de l'épître) et une bibliographie.",
+          t: "Ayman Shihadeh, *The Teleological Ethics of Fakhr al-Dīn al-Rāzī* (Leyde et Boston, Brill, 2006, collection « Islamic Philosophy, Theology and Science », vol. 64), issu d'une thèse d'Oxford, est l'étude de référence sur la métaéthique et l'éthique de Rāzī. Il établit que sa théorie éthique est téléologique : conséquentialiste pour l'action, perfectionniste pour le caractère. Il complète la thèse sur al-Ījī, que le chapitre « L'éthique du kalām : cadre, sources et auteurs » présente. L'ouvrage comprend quatre chapitres (action ; éthique de l'action ; vertu et prophétie ; pessimisme tardif), une annexe (l'édition critique de l'épître) et une bibliographie.",
         },
         { b: "h", t: "Éditions des œuvres de Rāzī citées" },
         {
@@ -666,7 +658,7 @@ export const raziAction: Chapitre = {
             { titre: "Muʿtazilites", t: "ʿAbd al-Jabbār (m. 415/1025), *al-Mughnī fī abwāb al-tawḥīd wa-l-ʿadl* : la somme de la théologie muʿtazilite de Bassora (le vol. XX traite de l'imamat). Abū l-Ḥusayn al-Baṣrī (m. 436/1044), *al-Muʿtamad fī uṣūl al-fiqh*. Ibn al-Malāḥimī (m. 536/1141), *al-Muʿtamad fī uṣūl al-dīn*." },
             { titre: "Ashʿarites", t: "Al-Juwaynī (m. 478/1085) : *al-Irshād* et *al-Shāmil* (kalām), *al-Burhān* (uṣūl al-fiqh), *al-ʿAqīda al-Niẓāmiyya* (credo). Al-Ghazālī (m. 505/1111) : *al-Iqtiṣād fī l-iʿtiqād* (kalām), *Iḥyāʾ ʿulūm al-dīn* (la grande somme de vie spirituelle), *al-Mustaṣfā* (uṣūl al-fiqh), *Tahāfut al-falāsifa* (critique des philosophes), *Miʿyār al-ʿilm* (logique), *al-Munqidh min al-ḍalāl* (récit de son itinéraire). Al-Āmidī (m. 631/1233), *al-Iḥkām fī uṣūl al-aḥkām* (droit). Al-Shahrastānī (m. 548/1153), *Nihāyat al-iqdām fī ʿilm al-kalām* et *al-Milal wa-l-niḥal* (les sectes et les doctrines)." },
             { titre: "Philosophes", t: "Ibn Sīnā (m. 428/1037) : *al-Shifāʾ* (parties de métaphysique et de logique), *al-Najāt*, *al-Ishārāt wa-l-tanbīhāt*, *al-Adwiya al-qalbiyya*. Al-Fārābī (m. 339/950) : *Ārāʾ ahl al-madīna al-fāḍila* (« Les opinions des habitants de la cité vertueuse »), *Kitāb al-Burhān*. Abū Bakr al-Rāzī : *Rasāʾil falsafiyya*, *al-Shukūk ʿalā Jālīnūs* (« Doutes sur Galien »), *al-Ṭibb al-rūḥānī* (« La médecine spirituelle »). Miskawayh (m. 421/1030) : *Tahdhīb al-akhlāq* (traité d'éthique), *fī l-ladhdhāt wa-l-ālām* (sur les plaisirs et les douleurs). Maïmonide (m. 601/1204), *Guide des égarés*. Ibn Rushd (m. 595/1198) : *Faṣl al-maqāl*, *Tafsīr mā baʿd al-ṭabīʿa*." },
-            { titre: "Moralistes, juristes, critiques", t: "Al-Jāḥiẓ (m. 255/869), écrits sur l'imamat et l'art du kalām. Al-Māwardī (m. 450/1058), *Adab al-dunyā wa-l-dīn* (éthique pratique). Al-Rāghib al-Iṣfahānī (début du XIe siècle), *al-Dharīʿa ilā makārim al-sharīʿa* (éthique). Al-Ṭūfī (m. 716/1316), *Dar' al-qawl al-qabīḥ bi-l-taḥsīn wa-l-taqbīḥ* (compendium de l'éthique du kalām, édité par Shihadeh). Ibn Taymiyya (m. 728/1328) : *Dar' taʿāruḍ al-ʿaql wa-l-naql*, *Minhāj al-sunna*, *Majmūʿ al-fatāwā*. Al-Ījī (m. 756/1355), *al-Mawāqif*." },
+            { titre: "Moralistes, juristes, critiques", t: "Al-Jāḥiẓ (m. 255/869), écrits sur l'imamat et l'art du kalām. Al-Māwardī (m. 450/1058), *Adab al-dunyā wa-l-dīn* (éthique pratique). Al-Rāghib al-Iṣfahānī (m. vers 502/1108), *al-Dharīʿa ilā makārim al-sharīʿa* (éthique). Al-Ṭūfī (m. 716/1316), *Dar' al-qawl al-qabīḥ bi-l-taḥsīn wa-l-taqbīḥ* (compendium de l'éthique du kalām, édité par Shihadeh). Ibn Taymiyya (m. 728/1328) : *Dar' taʿāruḍ al-ʿaql wa-l-naql*, *Minhāj al-sunna*, *Majmūʿ al-fatāwā*. Al-Ījī (m. 756/1355), *al-Mawāqif*." },
             { titre: "Auteurs anciens et poètes", t: "Ptolémée, *Almageste* ; Platon, *République* ; Aristote, *Éthique à Nicomaque* et *Métaphysique* ; Galien, *De placitis Hippocratis et Platonis* ; Sextus Empiricus, *Esquisses pyrrhoniennes*. Abū l-ʿAlāʾ al-Maʿarrī, *Saqṭ al-zand* (poèmes) ; Sanāʾī, *Ḥadīqat al-ḥaqīqa* (poème mystique persan)." },
           ],
         },
@@ -690,7 +682,7 @@ export const raziAction: Chapitre = {
             { titre: "Muʿtazilites", t: "L'école de Bagdad (dont al-Kaʿbī et al-Khayyāṭ) et celle de Bassora (dont les Jubbāʾites, ʿAbd al-Jabbār, Abū l-Ḥusayn, Ibn al-Malāḥimī). S'y ajoutent des figures plus anciennes (Muʿammar, al-Naẓẓām, al-Aṣamm, al-Jāḥiẓ) et al-Sharīf al-Murtaḍā, muʿtazilite chiite." },
             { titre: "Ashʿarites et sunnites", t: "Al-Ashʿarī, al-Bāqillānī, Ibn Fūrak, al-Isfarāʾīnī, al-Juwaynī, al-Shahrastānī, al-Ghazālī, et le juriste al-Shāfiʿī dont Rāzī suit l'école. Plus tard : al-Ījī, Quṭb al-Dīn al-Shīrāzī, al-Tahānawī, qui citent ou discutent Rāzī." },
             { titre: "Philosophes", t: "Aristote, Platon, Euclide, Galien, Ptolémée, Philopon, Carnéade et la Nouvelle Académie, Sextus ; al-Fārābī, Ibn Sīnā, Ibn Rushd, Abū Bakr al-Rāzī, Maïmonide, Miskawayh, Abū l-Barakāt al-Baghdādī, les Ikhwān al-Ṣafāʾ, al-Tawḥīdī ; les poètes al-Maʿarrī et Sanāʾī ; le néoplatonisme." },
-            { titre: "Sectes et groupes", t: "Les Karrāmiyya (anthropomorphistes) ; les Jahmites, disciples de Jahm b. Ṣafwān, adeptes de la contrainte ; les Khawārij ; les Zaydites et les chiites en général, dont les Ismaéliens ; les soufis ; les Brahmanes (*barāhima*), qui nient la prophétie au nom de la raison ; les dualistes ; les *ḥisbāniyya*, nom qu'on donne à certains sceptiques et que Rāzī rapproche du mot *ḥisbān* (conjecture)." },
+            { titre: "Sectes et groupes", t: "Les Karrāmiyya (anthropomorphistes) ; les Jahmites, disciples de Jahm b. Ṣafwān, adeptes de la contrainte ; les Khawārij ; les Zaydites et les chiites en général, dont les Ismaéliens ; les soufis ; les Brahmanes (*barāhima*), qui nient la prophétie au nom de la raison ; les dualistes ; les *ḥisbāniyya*, nom que Rāzī donne à certains sceptiques." },
           ],
         },
         {
@@ -711,7 +703,7 @@ export const raziAction: Chapitre = {
       niveau: 1,
       notions: ["vie"],
       type: "vraifaux",
-      affirmation: "Rāzī naît à Rayy en 544/1149 et son premier maître en kalām est son père, prédicateur shāfiʿite et ashʿarite.",
+      affirmation: "Rāzī naît à Rayy en 544/1150 et son premier maître en kalām est son père, prédicateur shāfiʿite et ashʿarite.",
       juste: true,
       pourquoi: "Son père Ḍiyāʾ al-Dīn (m. 559/1164), prédicateur principal de Rayy, est son premier maître en kalām et en fiqh ; c'est pourquoi on appelle Rāzī « Ibn Khaṭīb al-Rayy ».",
     },
@@ -840,7 +832,7 @@ export const raziAction: Chapitre = {
         o("La prévention d'un dommage.", "Le bénéfice (b) de la classification : on y échappe à la maladie.", true),
         o("Le plaisir réel et immédiat.", "Le remède n'apporte aucun plaisir immédiat ; il est même amer."),
         o("La prévention de ce qui entrave un bénéfice.", "Ce serait le cas si la maladie bloquait un gain futur ; ici c'est la maladie elle-même qu'on évite."),
-        o("La négation d'un dommage réel.", "Ce n'est pas un type de la classification."),
+        o("La négation d'un bénéfice.", "C'est un type de dommage, non de bénéfice : c'est ce qu'on évite."),
       ],
     },
     {
@@ -861,6 +853,15 @@ export const raziAction: Chapitre = {
       affirmation: "Une présomption fondée sur plusieurs récits motive plus faiblement qu'une présomption fondée sur un seul informateur.",
       juste: false,
       pourquoi: "C'est l'inverse : un seul informateur motive moins que plusieurs récits, et ceux-ci moins que d'avoir assisté soi-même à l'événement.",
+    },
+    {
+      id: "e39",
+      niveau: 3,
+      notions: ["benefices"],
+      type: "vraifaux",
+      affirmation: "Pour Rāzī, s'attendre à un dommage est un motif plus fort que s'attendre à la négation d'un bénéfice égal.",
+      juste: true,
+      pourquoi: "Les trois types de dommage n'ont pas la même force : le dommage réel pèse plus que la simple perte d'un bénéfice de même grandeur.",
     },
     {
       id: "e13",
@@ -978,7 +979,7 @@ export const raziAction: Chapitre = {
       niveau: 4,
       notions: ["hedonisme"],
       type: "qcm",
-      question: "Que reproche-t-on classiquement à l'hédonisme psychologique, qui vaut pour Rāzī ?",
+      question: "Que reproche-t-on classiquement à l'hédonisme psychologique, objection qui vise aussi Rāzī ?",
       options: [
         o("De confondre la motivation (ce qui fait agir) et la justification (ce qu'il faut faire).", "La thèse décrit ce qu'on cherche, non ce qu'on doit chercher ; Rāzī n'en tire une règle qu'en définissant le bien par ce qui est recherché.", true),
         o("D'être une thèse normative.", "Elle est descriptive ; l'hédonisme éthique est la thèse normative."),
@@ -1017,8 +1018,8 @@ export const raziAction: Chapitre = {
       options: [
         o("Il l'étend à toute action humaine, alors que les muʿtazilites n'y voyaient qu'un cas extrême.", "Une fois le motif prépondérant présent, l'acte a lieu par nécessité.", true),
         o("Il la rejette comme inconcevable.", "Il la garde et la généralise."),
-        o("Il la réserve à l'action divine.", "Il affirme au contraire que Dieu n'a pas de motif ni de volonté au sens ordinaire."),
-        o("Il la limite aux actes du sommeil.", "Il explique les actes du dormeur par des imaginations motivantes, non par l'iljāʾ."),
+        o("Il la réserve à l'action divine.", "Il l'étend au contraire à toute action humaine."),
+        o("Il la limite à quelques actes extrêmes.", "C'est la position des muʿtazilites ; Rāzī la généralise."),
       ],
     },
     {
@@ -1044,7 +1045,7 @@ export const raziAction: Chapitre = {
         o("L'obéissance, la désobéissance et leurs suites dans l'au-delà font partie du destin, et il n'y a pas de terme où les injustices seraient compensées au sens muʿtazilite.", "C'est sa réponse, avec l'illustration des mauvaises journées sans fin.", true),
         o("Les prophètes sont envoyés pour que l'homme puisse échapper au destin.", "Ce serait nier le destin."),
         o("L'homme est libre de s'écarter du motif prépondérant.", "C'est la thèse muʿtazilite qu'il réfute."),
-        o("Les peines de l'au-delà ne sont pas réelles.", "Il les tient pour réelles, et même infiniment variées."),
+        o("Les peines de l'au-delà ne sont pas réelles.", "Il les tient pour réelles."),
       ],
     },
     {
@@ -1059,7 +1060,7 @@ export const raziAction: Chapitre = {
     {
       id: "e30",
       niveau: 4,
-      notions: ["calcul", "benefices"],
+      notions: ["calcul"],
       type: "formaliser",
       phrase: "Si l'acte est purement désavantageux, ou si ses avantages et ses inconvénients se valent, alors l'agent n'agit pas.",
       dictionnaire: { p: "l'acte est purement désavantageux", q: "ses avantages et ses inconvénients se valent", r: "l'agent agit" },
@@ -1074,7 +1075,7 @@ export const raziAction: Chapitre = {
       question: "Que suggère le doute de Madelung sur le désaccord entre Abū l-Ḥusayn et Ibn al-Malāḥimī ?",
       options: [
         o("Que le récit de ce désaccord par Rāzī peut être forcé : il sert son propre schéma plus qu'il ne reflète des positions réellement opposées.", "Ibn al-Malāḥimī ne relève pas ce point dans son *Muʿtamad*, et l'on doit lire Rāzī avec prudence.", true),
-        o("Qu'Abū l-Ḥusayn a écrit un traité sur le motif.", "C'est ʿAbd al-Jabbār qui a consacré un livre au motif, perdu."),
+        o("Qu'Abū l-Ḥusayn a écrit un traité sur le motif.", "Rien dans le passage ne l'indique."),
         o("Que Rāzī a inventé Ibn al-Malāḥimī.", "Ibn al-Malāḥimī est un auteur réel (m. 536/1141)."),
         o("Que le motif ne joue aucun rôle chez les muʿtazilites.", "Il y joue un rôle central, quoique différent chez chacun."),
       ],

@@ -546,7 +546,7 @@ export const validitePredication: Chapitre = {
           b: "ex",
           titre: "une hypothèse dans le Coran",
           t: [
-            "Le Coran emploie le raisonnement par hypothèse comme argument : « لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا فَسُبْحَٰنَ ٱللَّهِ رَبِّ ٱلْعَرْشِ عَمَّا يَصِفُونَ » (sourate al-Anbiyāʾ, 21:22).",
+            "Le Coran emploie le raisonnement par hypothèse comme argument (sourate al-Anbiyāʾ, 21:22 ; le texte arabe est dans le chapitre « Les propositions » de la logique « La logique arabe classique (manṭiq) »).",
             "Traduction : « S'il y avait, en eux (le ciel et la terre), d'autres divinités que Dieu, tous deux seraient certes corrompus. Gloire à Dieu, Seigneur du Trône, au-dessus de ce qu'ils décrivent. »",
             "L'antécédent (« s'il y avait d'autres divinités ») n'est pas affirmé : il est **supposé** pour en tirer une conséquence, ce que marque la particule *law* (« si », qui énonce l'irréel). Ce qui est affirmé et évaluable, c'est le **lien** entre les deux. Voir le chapitre « Les propositions » (logique « La logique arabe classique (manṭiq) »), qui traite ce verset comme conditionnelle.",
           ],

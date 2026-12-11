@@ -144,7 +144,7 @@ export const kalamCadre: Chapitre = {
           items: [
             {
               titre: "Les muʿtazilites",
-              t: "École rationaliste, qui défend l'unicité et la justice de Dieu. Elle retient cinq principes : l'unicité (*tawḥīd*), la justice (*ʿadl*), la promesse et la menace (*al-waʿd wa-l-waʿīd*), la position intermédiaire du grand pécheur (*al-manzila bayna l-manzilatayn*), l'ordre du convenable et l'interdiction du blâmable. Deux branches : **Bassora** (Abū ʿAlī al-Jubbāʾī, m. 303/915 ; son fils Abū Hāshim, m. 321/933 ; ʿAbd al-Jabbār, m. 415/1025), la plus répandue et la plus visée par al-Ījī ; **Bagdad** (Abū l-Qāsim al-Kaʿbī, m. 319/931).",
+              t: "École rationaliste, qui défend l'unicité et la justice de Dieu. Elle retient cinq principes : l'unicité (*tawḥīd*), la justice (*ʿadl*), la promesse et la menace (*al-waʿd wa-l-waʿīd*), la position intermédiaire du grand pécheur (*al-manzila bayna l-manzilatayn*), l'ordre du bien et l'interdiction du blâmable (*al-amr bi-l-maʿrūf wa-l-nahy ʿan al-munkar*). Deux branches : **Bassora** (Abū ʿAlī al-Jubbāʾī, m. 303/915 ; son fils Abū Hāshim, m. 321/933 ; ʿAbd al-Jabbār, m. 415/1025), la plus répandue et la plus visée par al-Ījī ; **Bagdad** (Abū l-Qāsim al-Kaʿbī, m. 319/931).",
             },
             {
               titre: "Les ashʿarites",
@@ -215,8 +215,8 @@ export const kalamCadre: Chapitre = {
         },
         {
           b: "piege",
-          titre: "« La science de la monnaie » : une erreur de traduction",
-          t: "Le français de la thèse (traduit de l'anglais) parle d'une « science de la monnaie ». C'est une confusion due à la polysémie d'un mot : *ʿilm al-waḍʿ* est la science de l'**imposition** (*waḍʿ*) des termes à leurs sens, c'est-à-dire de l'origine conventionnelle du sens des mots, et non une science de la monnaie.",
+          titre: "*ʿIlm al-waḍʿ* n'est pas une « science de la monnaie »",
+          t: "Une traduction approximative parle parfois d'une « science de la monnaie ». C'est une confusion due à la polysémie du mot : *ʿilm al-waḍʿ* est la science de l'**imposition** (*waḍʿ*) des termes à leurs sens, c'est-à-dire de l'origine conventionnelle du sens des mots, et non une science de la monnaie.",
         },
         {
           b: "rem",
@@ -255,7 +255,7 @@ export const kalamCadre: Chapitre = {
           b: "retenir",
           t: [
             "Al-Ījī (né après 680/1281, m. en prison en 756/1355) : juge de l'état final de l'école ashʿarite, auteur des *Mawāqif*.",
-            "Ses œuvres : kalām, uṣūl al-fiqh, éthique philosophique (*Akhlāq*), rhétorique, *waḍʿ* (et non « monnaie »), art de la discussion, exégèse.",
+            "Ses œuvres : kalām, uṣūl al-fiqh, éthique philosophique (*Akhlāq*), rhétorique, *waḍʿ* (l'imposition des mots, non la « monnaie »), art de la discussion, exégèse.",
             "Commentateurs : al-Jurjānī (imprimé), al-Kirmānī et al-Abharī (manuscrits).",
             "Sa méthode : exposer l'adversaire, le réfuter, conclure ; sans oublier ses arguments polémiques.",
           ],
@@ -291,7 +291,7 @@ export const kalamCadre: Chapitre = {
         },
         {
           b: "p",
-          t: "Plusieurs thèses de Hourani sont discutées. Il suppose que le débat des théologiens sur la source du droit est né de celui des juristes. Il cherche l'origine des idées muʿtazilites dans le zoroastrisme, le manichéisme, le christianisme et la philosophie grecque, mais reconnaît lui-même qu'aucune de ces sources ne peut être établie par une preuve décisive. Il rapproche enfin l'éthique de ʿAbd al-Jabbār de l'**intuitionnisme britannique**, en particulier de W. D. Ross (obligations *prima facie* connues par intuition) : l'analogie est instructive, mais fragile, car pour ʿAbd al-Jabbār l'obligation est liée à la louange et au blâme de l'agent et à la justice divine, non à la seule intuition. Elle est reprise en détail dans « Les muʿtazilites : aspects et valeur objective » ; le parallèle de vocabulaire avec Ross est étudié dans « Ḥusn et qubḥ : définitions et trois sens ».",
+          t: "Plusieurs thèses de Hourani sont discutées. Il suppose que le débat des théologiens sur la source du droit est né de celui des juristes. Il cherche l'origine des idées muʿtazilites dans le zoroastrisme, le manichéisme, le christianisme et la philosophie grecque, mais reconnaît lui-même qu'aucune de ces sources ne peut être établie par une preuve décisive. Il rapproche enfin l'éthique de ʿAbd al-Jabbār de l'**intuitionnisme britannique**, en particulier de W. D. Ross (obligations *prima facie* connues par intuition) : l'analogie, sa force et ses limites sont examinées dans « Les muʿtazilites : aspects et valeur objective » ; le parallèle de vocabulaire avec Ross est étudié dans « Ḥusn et qubḥ : définitions et trois sens ».",
         },
         {
           b: "p",
@@ -414,7 +414,7 @@ export const kalamCadre: Chapitre = {
         },
         {
           b: "p",
-          t: "La troisième prémisse est celle que les muʿtazilites contestent : pour eux, les valeurs ne sont pas des décrets variables mais des propriétés nécessaires des actes, que Dieu lui-même ne peut changer. Le raisonnement ashʿarite est ainsi un raisonnement de **métaphysique** avant d'être un raisonnement de morale. La version plus détaillée de cet argument de la contingence est dans « Ḥusn et qubḥ : définitions et trois sens », et sa discussion dans « Al-Ījī : la raison ne fonde pas la valeur ».",
+          t: "La troisième prémisse est celle que les muʿtazilites contestent : pour eux, les valeurs ne sont pas des décrets variables mais des propriétés nécessaires des actes, que Dieu lui-même ne peut changer. Le raisonnement ashʿarite est ainsi un raisonnement de **métaphysique** avant d'être un raisonnement de morale. La version déroulée ici est celle de référence : on y renvoie depuis « Ḥusn et qubḥ : définitions et trois sens », et sa discussion se trouve dans « Al-Ījī : la raison ne fonde pas la valeur ».",
         },
         { b: "h", t: "Un vocabulaire de désignation" },
         {
@@ -653,7 +653,7 @@ export const kalamCadre: Chapitre = {
       type: "nombre",
       question: "Combien de principes fondamentaux (uṣūl) les muʿtazilites retiennent-ils ?",
       reponse: 5,
-      pourquoi: "L'unicité, la justice, la promesse et la menace, la position intermédiaire, l'ordre du convenable et l'interdiction du blâmable.",
+      pourquoi: "L'unicité, la justice, la promesse et la menace, la position intermédiaire, l'ordre du bien et l'interdiction du blâmable.",
     },
     {
       id: "e07",
@@ -705,7 +705,7 @@ export const kalamCadre: Chapitre = {
       niveau: 2,
       notions: ["iji"],
       type: "qcm",
-      question: "Que désigne le *ʿilm al-waḍʿ*, que la thèse traduit par erreur « science de la monnaie » ?",
+      question: "Que désigne le *ʿilm al-waḍʿ*, que l'on traduit parfois à tort par « science de la monnaie » ?",
       options: [
         o("La science de l'imposition des termes à leurs sens.", "Le *waḍʿ* est l'imposition conventionnelle d'un mot à un sens.", true),
         o("La science du poids et des mesures.", "C'est une confusion avec un autre emploi du mot dans la langue courante."),
@@ -966,7 +966,7 @@ export const kalamCadre: Chapitre = {
       niveau: 5,
       notions: ["sources"],
       type: "qcm",
-      question: "Quel est le titre exact du livre d'Ali-Reza Bhojani (Routledge, 2015), que la source traduit à tort « Moral Relationism and Sharīʿa » ?",
+      question: "Quel est le titre exact du livre d'Ali-Reza Bhojani (Routledge, 2015), que l'on cite parfois à tort sous le titre « Moral Relationism and Sharīʿa » ?",
       options: [
         o("*Moral Rationalism and Sharīʿa: Independent Rationality in Modern Shīʿī Uṣūl al-Fiqh*.", "Il s'agit de rationalisme moral, non de relationisme, et de la théorie du droit chiite.", true),
         o("*Moral Relativism and Sharīʿa*.", "Le mot « relativism » est aussi une erreur."),

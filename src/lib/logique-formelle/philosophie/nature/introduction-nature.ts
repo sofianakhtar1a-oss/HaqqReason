@@ -110,7 +110,7 @@ export const introductionNature: Chapitre = {
         },
         {
           b: "p",
-          t: "On lit d'ordinaire Parménide pour sa « voie de la vérité », qui fonde la logique de l'être. Maurice Sachot attire l'attention sur la seconde partie, la doxa, et y voit un modèle de la nature qui fait de Parménide l'un des fondateurs de l'épistémologie et de la science. Sa lecture est une interprétation, non un consensus : elle est exposée ici avec ses arguments, sans l'imposer. Les numéros de fragments sont ceux de Sachot.",
+          t: "On lit d'ordinaire Parménide pour sa « voie de la vérité », qui fonde la logique de l'être. Maurice Sachot attire l'attention sur la seconde partie, la doxa, et y voit un modèle de la nature qui fait de Parménide l'un des fondateurs de l'épistémologie et de la science. Sa lecture est une interprétation, non un consensus : elle est exposée ici avec ses arguments, sans l'imposer. Les numéros de fragments sont ceux de Sachot. Ce que Sachot tire de la voie de la vérité (règles de la pensée, principe d'existence, contraires permanents) est exposé dans « Les sources du savoir : perception, raison, a priori et innéité » et « Introduction à la métaphysique et son histoire » ; on ne suit ici que sa lecture de la doxa.",
         },
         {
           b: "def",
@@ -192,7 +192,7 @@ export const introductionNature: Chapitre = {
           titre: "nature naturante, nature naturée",
           t: [
             "La **nature naturante** (*natura naturans*) est la nature comme principe producteur : ce qui produit. La **nature naturée** (*natura naturata*) est la nature comme ensemble des choses produites.",
-            "Spinoza en fait une pièce maîtresse (*Éthique*, I, proposition 29, scolie) : la nature naturante est Dieu comme cause libre, la nature naturée est l'ensemble de ses modes.",
+            "Spinoza en fait une pièce maîtresse (*Éthique*, I, proposition 29, scolie), dont « Nécessaire, possible, cause et Dieu comme Être nécessaire » donne la lecture.",
           ],
         },
         {
@@ -202,7 +202,7 @@ export const introductionNature: Chapitre = {
         {
           b: "piege",
           titre: "Deus sive Natura",
-          t: "Spinoza identifie Dieu et la Nature (*Deus sive Natura*, « Dieu, c'est-à-dire la Nature », *Éthique*, IV, préface). C'est un panthéisme (ou un monisme) : Dieu n'est pas distinct du monde. La théologie islamique soutient l'inverse : le monde est créé (ḥādith) par un Créateur absolument distinct, *tanzīh* (la transcendance) écartant toute assimilation du Créateur et de la créature. Retiens la confrontation de ces deux conceptions : la première fait de la nature un tout autosuffisant, la seconde la rend dépendante.",
+          t: "Spinoza identifie Dieu et la Nature (*Deus sive Natura*) : c'est un panthéisme, ou un monisme (voir « Nécessaire, possible, cause et Dieu comme Être nécessaire »). La théologie islamique soutient l'inverse : le monde est créé (ḥādith) par un Créateur absolument distinct, *tanzīh* (la transcendance) écartant toute assimilation du Créateur et de la créature. Retiens la confrontation de ces deux conceptions : la première fait de la nature un tout autosuffisant, la seconde la rend dépendante.",
         },
         {
           b: "h",
@@ -223,7 +223,7 @@ export const introductionNature: Chapitre = {
         {
           b: "rem",
           titre: "Et le miracle ?",
-          t: "Le miracle est le cas d'école. La théologie islamique l'appelle muʿjiza et le définit comme une rupture de l'habitude (*khāriq li-l-ʿāda*) accordée à un prophète pour attester sa mission ; il se distingue du prodige. Selon l'ashʿarisme, Dieu crée directement tout événement, qu'il soit habituel ou non : le miracle n'est pas une « violation » de lois qui n'existaient pas comme causes efficientes, mais le changement de l'habitude que Dieu suit. Les falāsifa raisonnent autrement. Ces débats sont repris dans « Causalité naturelle et divine, occasionnalisme » ; la preuve de la prophétie par le miracle est traitée dans « Témoignage, miracle et preuves de la prophétie en islam ».",
+          t: "Le miracle est le cas d'école. La théologie islamique l'appelle muʿjiza ; sa définition et son rôle de preuve de la prophétie sont traités dans « Témoignage, miracle et preuves de la prophétie en islam ». Sa place dans la causalité (selon l'ashʿarisme, Dieu crée directement tout événement, habituel ou non ; les falāsifa raisonnent autrement) est discutée dans « Causalité naturelle et divine, occasionnalisme ».",
         },
       ],
     },
@@ -377,7 +377,7 @@ export const introductionNature: Chapitre = {
         },
         {
           b: "p",
-          t: "Certains physiciens refusent la question et pratiquent l'attitude instrumentaliste (« tais-toi et calcule ») : on utilise la théorie parce qu'elle réussit. Dire que la mécanique quantique est « incomplète » est une position : c'est le sens de l'article d'Einstein, Podolsky et Rosen (1935), qui jugeait qu'une description complète ne pouvait se passer de variables supplémentaires. La question de la mesure est donc fondamentalement philosophique.",
+          t: "Les interprétations rivales (Bohm, Everett, Copenhague, QBisme), l'attitude instrumentaliste (« tais-toi et calcule ») et la discussion entre Einstein et Bohr, à laquelle l'article d'Einstein, Podolsky et Rosen (1935) a donné son tour le plus vif, sont étudiées dans « Crise scientifique, formation philosophique et enseignement des sciences » et « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants ». Retiens que la question de la mesure est fondamentalement philosophique.",
         },
         {
           b: "h",
@@ -385,21 +385,20 @@ export const introductionNature: Chapitre = {
         },
         {
           b: "p",
-          t: "Newton fonde sa mécanique (*Principia*, 1687, scolie des définitions) sur un espace et un temps **absolus**. Leibniz, dans sa correspondance avec Clarke (1715-1716), soutient que l'espace n'est que l'ordre des coexistences. Ce débat, dont les chapitres de la section « espace » reprennent le détail, a un prolongement contemporain.",
-        },
-        {
-          b: "def",
-          titre: "substantivalisme, relationnisme",
-          t: "Le **substantivalisme** soutient que l'espace (ou l'espace-temps) est une entité en soi (Newton). Le **relationnisme** soutient qu'il dépend de la matière et des événements (Leibniz). Les découvertes de la physique modifient les termes du débat sans l'éteindre.",
+          t: "Newton fonde sa mécanique (*Principia*, 1687, scolie des définitions) sur un espace et un temps **absolus**. Leibniz, dans sa correspondance avec Clarke (1715-1716), soutient que l'espace n'est que l'ordre des coexistences. Ce débat a un prolongement contemporain.",
         },
         {
           b: "p",
-          t: "Ernst Mach, dans *La mécanique* (1883), soutient que l'inertie d'un corps est déterminée par la distribution de la matière dans l'univers ; Einstein, qui nomme cette idée « principe de Mach » (1918), s'en sert comme guide pour construire la relativité générale, puis juge qu'elle n'est pas pleinement réalisée dans sa théorie. C'est un cas où une conviction philosophique oriente une théorie. Autre conviction d'Einstein, le déterminisme (« Dieu ne joue pas aux dés », écrit-il à Born en 1926), qui guide ses critiques de la mécanique quantique. Le physicien fait ainsi de la philosophie sans le savoir.",
+          t: "Le **substantivalisme** (l'espace, ou l'espace-temps, est une entité en soi : Newton) et le **relationnisme** (il dépend de la matière et des événements : Leibniz) sont exposés dans « Du cosmos médiéval à Newton et Leibniz ». Les découvertes de la physique modifient les termes du débat sans l'éteindre.",
+        },
+        {
+          b: "p",
+          t: "Ernst Mach, dans *La mécanique* (1883), soutient que l'inertie d'un corps est déterminée par la distribution de la matière dans l'univers ; Einstein, qui nomme cette idée « principe de Mach » (1918), s'en sert comme guide pour construire la relativité générale, puis juge qu'elle n'est pas pleinement réalisée dans sa théorie. C'est un cas où une conviction philosophique oriente une théorie : le physicien fait de la philosophie sans le savoir (voir « Crise scientifique, formation philosophique et enseignement des sciences »).",
         },
         {
           b: "histoire",
           titre: "Newton, la gravité et « hypotheses non fingo »",
-          t: "Dans le scolie général des *Principia* (édition de 1713), Newton refuse de proposer une hypothèse sur la *cause* de la gravité : « je ne feins pas d'hypothèses ». Leibniz y voit une qualité occulte, une action à distance sans explication. Enseigner la gravitation comme une propriété intrinsèque de la matière, sans cette histoire, présente la science comme un système rigide de vérités absolues. Einstein la reformule comme courbure de l'espace-temps. Un modèle dépasse le cadre du précédent : celui de Newton dépasse le cadre aristotélicien, celui d'Einstein (relativité restreinte 1905, générale 1915) dépasse l'absolu newtonien.",
+          t: "Dans le scolie général des *Principia* (édition de 1713), Newton refuse de proposer une hypothèse sur la *cause* de la gravité (voir « Histoire des sciences de la Terre et méthodes de la linguistique »). Leibniz y voit une qualité occulte, une action à distance sans explication. Enseigner la gravitation comme une propriété intrinsèque de la matière, sans cette histoire, présente la science comme un système rigide de vérités absolues. Einstein la reformule comme courbure de l'espace-temps. Un modèle dépasse le cadre du précédent : celui de Newton dépasse le cadre aristotélicien, celui d'Einstein (relativité restreinte 1905, générale 1915) dépasse l'absolu newtonien.",
         },
         {
           b: "h",
@@ -415,7 +414,7 @@ export const introductionNature: Chapitre = {
         },
         {
           b: "p",
-          t: "Le médecin Jean Hamburger a tiré de la physique contemporaine un argument qui touche directement l'apologétique et le sens de la vie.",
+          t: "Le médecin Jean Hamburger a tiré de la physique contemporaine un argument qui touche directement l'apologétique et le sens de la vie. Il ne faut pas le confondre avec l'argument du même auteur sur la greffe et l'avalanche, examiné dans « Expérimentation, réductionnisme, systèmes et métascience ».",
         },
         {
           b: "liste",
@@ -460,13 +459,13 @@ export const introductionNature: Chapitre = {
           b: "def",
           titre: "entropie, négentropie",
           t: [
-            "En thermodynamique statistique (Boltzmann), l'**entropie** mesure le désordre d'un système. Un système isolé tend vers l'entropie maximale.",
-            "La **négentropie** est son contraire : le degré d'organisation. Le physicien Léon Brillouin (*Science and Information Theory*, 1956) rattache l'information à la négentropie : plus un système est organisé, plus il « contient » d'information.",
+            "L'**entropie** mesure le désordre d'un système isolé, qui tend vers l'entropie maximale ; la **négentropie** est son contraire apparent, le degré d'organisation (définitions et mise en garde sur les deux entropies : « Expérimentation, réductionnisme, systèmes et métascience »).",
+            "Le physicien Léon Brillouin (*Science and Information Theory*, 1956) rattache l'information à la négentropie : plus un système est organisé, plus il « contient » d'information (voir « Neurosciences cognitives et alternatives au cognitivisme »).",
           ],
         },
         {
           b: "p",
-          t: "Norbert Wiener (*Cybernétique*, 1948) en tire une idée du vivant : les organismes vivants sont des messages, des formes provisoires qui résistent au chaos grâce au **métabolisme**, le flux de matière et d'énergie qui les traverse, et à l'**homéostasie**, le maintien de leur équilibre interne. Le vivant maintient sa forme contre la croissance de l'entropie en dépensant de l'énergie.",
+          t: "Norbert Wiener (*Cybernétique*, 1948) en tire une idée du vivant, que « Neurosciences cognitives et alternatives au cognitivisme » développe : les organismes vivants sont des messages, des formes provisoires qui résistent au chaos grâce au **métabolisme**, le flux de matière et d'énergie qui les traverse, et à l'**homéostasie**, le maintien de leur équilibre interne.",
         },
         {
           b: "rem",
@@ -479,7 +478,7 @@ export const introductionNature: Chapitre = {
         {
           b: "def",
           titre: "chaos déterministe",
-          t: "Un système est **non linéaire** quand l'effet n'est pas proportionnel à la cause. Il est **chaotique** quand une différence minime au départ produit à terme un écart énorme (sensibilité aux conditions initiales, mise en évidence par Lorenz en 1963) : le système obéit à des lois déterministes, mais reste imprévisible à long terme.",
+          t: "Un système est **non linéaire** quand l'effet n'est pas proportionnel à la cause. Il est **chaotique** quand il est déterministe et pourtant imprévisible à long terme, parce qu'une différence minime au départ produit un écart énorme (sensibilité aux conditions initiales, mise en évidence par Lorenz en 1963) ; voir « Expérimentation, réductionnisme, systèmes et métascience ».",
         },
         {
           b: "piege",
@@ -504,7 +503,7 @@ export const introductionNature: Chapitre = {
         },
         {
           b: "p",
-          t: "Daniel Andler pose la question du **niveau d'émergence** de la pensée : neuronal, glial, subcellulaire, mésoscopique, quantique ? Les courants électriques du cerveau, par exemple, sont des flux d'électrons, objets quantiques. Pour que le niveau quantique compte, il faudrait que les effets quantiques survivent à l'environnement chaud et humide du cerveau. Or la **décohérence** est le processus par lequel un système quantique en interaction avec son environnement perd ses effets quantiques observables ; il est ensuite décrit par la mécanique statistique.",
+          t: "Daniel Andler pose la question du **niveau d'émergence** de la pensée : neuronal, glial, subcellulaire, mésoscopique, quantique ? Pour que le niveau quantique compte, il faudrait que les effets quantiques survivent à l'environnement chaud et humide du cerveau ; l'objection de la **décohérence**, qui les fait disparaître, est examinée dans « Neurosciences cognitives et alternatives au cognitivisme ».",
         },
         {
           b: "p",

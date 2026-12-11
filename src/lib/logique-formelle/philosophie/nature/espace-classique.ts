@@ -44,9 +44,8 @@ export const espaceClassique: Chapitre = {
           ],
         },
         {
-          b: "def",
-          titre: "lieu naturel",
-          t: "Chaque élément a un **lieu naturel** vers lequel il tend quand on l'en écarte : la terre vers le centre du monde, l'eau juste au-dessus, puis l'air, puis le feu vers la périphérie sublunaire. La **pesanteur** n'est donc pas, à ce stade, une force qui attire : c'est la tendance d'un corps lourd à rejoindre son lieu naturel. Elle fournit même un argument de la rotondité : tout retombant vers le centre, la Terre forme une masse arrondie autour de lui. Un manuscrit médiéval conservé à Rennes, copié et enluminé par Thomas de Maubeuge et étudié par Sophie Cassagnes-Brouquet (2003), l'illustre : Terre ronde dans un univers limité, la chute des corps en étant, d'après l'interprétation proposée, la preuve.",
+          b: "p",
+          t: "Le **lieu naturel** d'Aristote, défini dans « L'espace : une problématique, de la Grèce à Lucrèce », ordonne les éléments : la terre vers le centre du monde, l'eau juste au-dessus, puis l'air, puis le feu vers la périphérie sublunaire. La **pesanteur** n'est donc pas, à ce stade, une force qui attire : c'est la tendance d'un corps lourd à rejoindre son lieu naturel. Elle fournit même un argument de la rotondité : tout retombant vers le centre, la Terre forme une masse arrondie autour de lui. Une illustration de manuscrit médiéval, étudiée par Sophie Cassagnes-Brouquet (2003), en donne une image : Terre ronde dans un univers limité, la chute des corps en étant, d'après l'interprétation proposée, la preuve.",
         },
         {
           b: "p",
@@ -69,7 +68,7 @@ export const espaceClassique: Chapitre = {
         { b: "h", t: "La Terre ronde : un savoir des lettrés" },
         {
           b: "p",
-          t: "Il circule l'idée que le Moyen Âge aurait cru la Terre plate. C'est une légende tenace, de formation tardive. Ératosthène (IIIe siècle avant notre ère) avait mesuré la circonférence terrestre en comparant l'ombre d'un même bâton à Syène et à Alexandrie ; Aristote tirait la rondeur de la forme de l'ombre de la Terre sur la Lune lors des éclipses et du changement des étoiles visibles selon la latitude ; Ptolémée la tenait pour acquise. Au Moyen Âge, Bède le Vénérable (VIIIe siècle), Sacrobosco dans son *De sphaera* (vers 1230, manuel de l'université pendant des siècles) et Thomas d'Aquin l'admettent. Ce qui se discute, ce sont d'autres questions : l'existence d'une terre habitée de l'autre côté (les antipodes), et la part de l'eau.",
+          t: "Il circule l'idée que le Moyen Âge aurait cru la Terre plate. C'est une légende tenace, de formation tardive. Les Grecs avaient établi la rotondité et mesuré la Terre (voir « L'espace : une problématique, de la Grèce à Lucrèce » et « Histoire des sciences de la Terre et méthodes de la linguistique »), et Ptolémée la tenait pour acquise. Au Moyen Âge, Bède le Vénérable (VIIIe siècle), Sacrobosco dans son *De sphaera* (vers 1230, manuel de l'université pendant des siècles) et Thomas d'Aquin l'admettent. Ce qui se discute, ce sont d'autres questions : l'existence d'une terre habitée de l'autre côté (les antipodes), et la part de l'eau.",
         },
         {
           b: "piege",
@@ -78,7 +77,7 @@ export const espaceClassique: Chapitre = {
         },
         {
           b: "p",
-          t: "Une remarque d'épistémologie, à ce propos. Une mesure faite en un seul lieu ne donne pas la forme de la Terre ; il faut **comparer deux lieux** (Syène et Alexandrie). La connaissance de l'espace terrestre est ainsi **relationnelle** et partielle par construction : le vrai y dépend d'une comparaison entre des positions. Cela gêne une philosophie qui voudrait un vrai indépendant du lieu où l'on se trouve. Mais attention à ne pas conclure d'un « oubli » de la rotondité jusqu'à Magellan (premier tour du monde, 1519-1522, achevé après sa mort) : l'oubli n'a pas eu lieu chez les savants, et le voyage de Magellan a surtout démontré qu'on pouvait faire le tour et rendu cette mesure possible.",
+          t: "Attention à ne pas conclure d'un « oubli » de la rotondité jusqu'à Magellan (premier tour du monde, 1519-1522, achevé après sa mort) : l'oubli n'a pas eu lieu chez les savants, et le voyage de Magellan a surtout démontré qu'on pouvait faire le tour. Quant à la manière dont la rotondité se connaît, par comparaison de deux lieux, elle est expliquée dans « L'espace : une problématique, de la Grèce à Lucrèce » (« Mesurer, c'est comparer des lieux »).",
         },
         { b: "h", t: "Un espace hiérarchisé : centre, périphérie, verticale" },
         {
@@ -106,11 +105,7 @@ export const espaceClassique: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ",
-        },
-        {
-          b: "p",
-          t: "« Celui qui a créé sept cieux superposés. Tu ne vois, dans la création du Tout-Miséricordieux, aucune disproportion. Ramène donc ton regard : y vois-tu une faille ? » (Coran 67:3)",
+          t: "« Celui qui a créé sept cieux superposés. Tu ne vois, dans la création du Tout-Miséricordieux, aucune disproportion. Ramène donc ton regard : y vois-tu une faille ? » (Coran 67:3 ; texte arabe dans « Expérimentation, réductionnisme, systèmes et métascience »)",
         },
         {
           b: "p",
@@ -131,7 +126,7 @@ export const espaceClassique: Chapitre = {
         { b: "h", t: "Le voyage : la valeur de l'itinéraire" },
         {
           b: "p",
-          t: "Si l'espace médiéval est un espace à centre, la valeur du **déplacement** y est-elle nécessairement négative ? Une thèse historique soutient que non : le Moyen Âge réévalue le mouvement. Le **pèlerinage** mène au salut ; la **Quête** (littérature du Graal) fait de la route une épreuve et une élévation ; le voyage peut être un **apprentissage** (Michaud-Fréjaville, 1996) ou un simple **plaisir** (Deluz, 1987) ; la périphérie cesse d'être nécessairement inférieure au centre, et parcourir le monde peut améliorer l'être plutôt que le corrompre. Le voyage de Léon de Rozmital, noble bohémien qui parcourt l'Europe au milieu du XVe siècle, en offre un exemple. L'espace devient ainsi un **réceptacle d'itinéraires spirituels** : l'immobilité du centre perd de sa primauté.",
+          t: "Si l'espace médiéval est un espace à centre, la valeur du **déplacement** y est-elle nécessairement négative ? Une thèse historique soutient que non : le Moyen Âge réévalue le mouvement. Le **pèlerinage** mène au salut ; la **Quête** (littérature du Graal) fait de la route une épreuve et une élévation ; le voyage peut être un **apprentissage** (thèse de Françoise Michaud-Fréjaville) ou un simple **plaisir** (thèse de Christiane Deluz) ; la périphérie cesse d'être nécessairement inférieure au centre, et parcourir le monde peut améliorer l'être plutôt que le corrompre. Le voyage de Léon de Rozmital, noble bohémien qui parcourt l'Europe au milieu du XVe siècle, en offre un exemple. L'espace devient ainsi un **réceptacle d'itinéraires spirituels** : l'immobilité du centre perd de sa primauté.",
         },
         {
           b: "p",
@@ -149,7 +144,6 @@ export const espaceClassique: Chapitre = {
             "Les lettrés savent la Terre ronde ; la carte en T exprime une hiérarchie sacrée, non une mesure.",
             "La physique des éléments (qualités chaud/froid, sec/humide) et la pesanteur comme retour au lieu naturel sont aristotéliciennes.",
             "Le voyage (pèlerinage, Quête, riḥla) devient une valeur qui relativise la primauté du centre.",
-            "La rotondité de la Terre se connaît en comparant deux lieux : le savoir de l'espace est relationnel.",
           ],
         },
       ],
@@ -262,7 +256,7 @@ export const espaceClassique: Chapitre = {
         {
           b: "histoire",
           titre: "Oresme et la mesure du mouvement",
-          t: "Nicolas Oresme (vers 1320-1382), évêque de Lisieux (et non de Bayeux), représente dans son *Traité des configurations des qualités et des mouvements* (vers 1350) la vitesse par une figure géométrique : l'aire sous la courbe donne l'espace parcouru. Il démontre ainsi la règle, formulée auparavant par les « calculateurs » d'Oxford (Merton College) : un mouvement uniformément accéléré parcourt la même distance qu'un mouvement uniforme dont la vitesse est la moyenne des vitesses. La vitesse se comprend dès lors comme un rapport de la distance au temps. Ni Ockham, ni Buridan, ni Albert de Saxe, ni Oresme n'ont fondé la physique mathématique : ils ont donné des **moyens de mesurer le mouvement**. Ce faisant, ils naturalisent l'espace : ce n'est plus le lieu où la perfection se manifeste ou se perd, mais le milieu où le temps mesure le mouvement, avec les techniques de la géométrie.",
+          t: "Nicolas Oresme (vers 1320-1382), évêque de Lisieux, représente dans son *Traité des configurations des qualités et des mouvements* la vitesse par une figure géométrique : l'aire sous la courbe donne l'espace parcouru (la règle de Merton et sa démonstration sont dans « Histoire des sciences de la Terre et méthodes de la linguistique »). Oresme et ses contemporains donnent des **moyens de mesurer le mouvement**. Ce faisant, ils naturalisent l'espace : ce n'est plus le lieu où la perfection se manifeste ou se perd, mais le milieu où le temps mesure le mouvement, avec les techniques de la géométrie.",
         },
         {
           b: "retenir",
@@ -314,7 +308,7 @@ export const espaceClassique: Chapitre = {
           b: "def",
           titre: "système de Copernic",
           t: [
-            "Nicolas Copernic (1473-1543) publie à Nuremberg, l'année de sa mort, le *De revolutionibus orbium coelestium* (1543, le titre s'écrit bien ainsi, « orbium »). Le **Soleil**, près du centre du monde, est entouré par la **sphère fixe des étoiles**, très éloignée ; les planètes tournent en cercles autour de lui ; la Lune seule tourne autour de la Terre. La Terre est une planète : elle tourne sur elle-même en un jour et parcourt son orbite en un an.",
+            "Nicolas Copernic (1473-1543) publie à Nuremberg, l'année de sa mort, le *De revolutionibus orbium coelestium* (1543). Le **Soleil**, près du centre du monde, est entouré par la **sphère fixe des étoiles**, très éloignée ; les planètes tournent en cercles autour de lui ; la Lune seule tourne autour de la Terre. La Terre est une planète : elle tourne sur elle-même en un jour et parcourt son orbite en un an.",
             "Le modèle résout **qualitativement** la rétrogradation de Mars (c'est un effet de perspective : la Terre, plus rapide, dépasse Mars) et la proximité de Mercure et Vénus (leurs orbites sont à l'intérieur de celle de la Terre). Il fixe l'ordre et les distances relatives des planètes, que les modèles ptoléméens laissaient arbitraires.",
           ],
         },
@@ -345,12 +339,12 @@ export const espaceClassique: Chapitre = {
             { titre: "Tycho Brahé", t: "La nova de 1572 et la comète de 1577 se produisent au-delà de la Lune : le ciel change, et les sphères ne peuvent être solides (les comètes les traverseraient). Il dresse des observations d'une précision inédite." },
             { titre: "Kepler", t: "Avec les données de Tycho, il établit que les orbites sont des **ellipses** et énonce ses lois (les deux premières dans l'*Astronomia nova*, 1609 ; la troisième dans l'*Harmonices mundi*, 1619)." },
             { titre: "Galilée", t: "La lunette (1609-1610) montre des montagnes sur la Lune, des satellites autour de Jupiter, les phases de Vénus, une multitude d'étoiles invisibles à l'œil nu (*Sidereus nuncius*, 1610) : un instrument, et un argument de persuasion. Son *Dialogue sur les deux grands systèmes du monde* (1632) mène au procès de 1633." },
-            { titre: "Newton, 1687", t: "Les *Principia* démontrent que les lois de Kepler résultent d'une force de gravitation en raison inverse du carré de la distance. La date « vers 1700 » est inexacte : c'est 1687." },
+            { titre: "Newton, 1687", t: "Les *Principia* démontrent que les lois de Kepler résultent d'une force de gravitation en raison inverse du carré de la distance." },
           ],
         },
         {
           b: "p",
-          t: "En 1616, la Congrégation de l'Index suspend le *De revolutionibus* jusqu'à correction. L'enjeu théologique n'était pas seulement la lettre de passages bibliques : c'était la question de savoir à qui revient le dernier mot quand une doctrine physique paraît s'opposer à un texte, question qui concerne aussi la tradition de l'islam (interprétation allégorique, *taʾwīl*).",
+          t: "La mise à l'Index du *De revolutionibus* en 1616 est racontée dans « Histoire des sciences de la Terre et méthodes de la linguistique ». L'enjeu théologique était de savoir à qui revient le dernier mot quand une doctrine physique paraît s'opposer à un texte, question qui concerne aussi la tradition de l'islam (interprétation allégorique, *taʾwīl*).",
         },
         {
           b: "rem",
@@ -361,11 +355,7 @@ export const espaceClassique: Chapitre = {
         },
         {
           b: "p",
-          t: "وَهُوَ ٱلَّذِى خَلَقَ ٱلَّيْلَ وَٱلنَّهَارَ وَٱلشَّمْسَ وَٱلْقَمَرَ كُلٌّ فِى فَلَكٍ يَسْبَحُونَ",
-        },
-        {
-          b: "p",
-          t: "« C'est Lui qui a créé la nuit et le jour, le soleil et la lune ; chacun voguant dans une orbite. » (Coran 21:33)",
+          t: "« C'est Lui qui a créé la nuit et le jour, le soleil et la lune ; chacun voguant dans une orbite. » (Coran 21:33 ; texte arabe dans « Paradigmes, incommensurabilité et choix des théories »)",
         },
         {
           b: "p",
@@ -394,7 +384,7 @@ export const espaceClassique: Chapitre = {
         {
           b: "def",
           titre: "infini privatif, indéfini, infini actuel",
-          t: "Il faut distinguer. L'**infini actuel** est celui d'un être complet qui n'a aucune limite : pour la tradition monothéiste, Dieu seul. L'**infini potentiel** est celui d'un processus qu'on peut poursuivre sans fin (ajouter un nombre à un nombre). L'**infini privatif** de Nicolas de Cues (ou l'« indéfini » de Descartes) est celui d'un monde dont on ne peut assigner de limites, sans qu'il soit l'infini de Dieu. Aristote n'admettait qu'un infini potentiel (*Physique*, III).",
+          t: "Il faut distinguer. L'**infini privatif** de Nicolas de Cues (ou l'« indéfini » de Descartes) est celui d'un monde dont on ne peut assigner de limites, sans qu'il soit l'infini de Dieu. L'infini actuel (d'un être complet, Dieu seul pour la tradition monothéiste) et l'infini potentiel (d'un processus qu'on peut poursuivre sans fin), que seul Aristote admettait, sont expliqués dans « L'espace : une problématique, de la Grèce à Lucrèce ».",
         },
         { b: "h", t: "Nicolas de Cues : ni centre ni circonférence" },
         {
@@ -446,7 +436,7 @@ export const espaceClassique: Chapitre = {
         {
           b: "histoire",
           titre: "Bruno, 1600",
-          t: "Bruno est brûlé à Rome, au Campo de' Fiori, le 17 février 1600 (et non en 1610). Arrêté à Venise en 1592, il fut jugé pendant huit ans par l'Inquisition romaine. Les motifs sont multiples : opinions sur la Trinité, la divinité du Christ, l'âme, la magie, et la pluralité des mondes. La cosmologie n'est qu'un aspect d'un procès théologique ; on ne peut pas faire de lui un « martyr de la science » sans simplification.",
+          t: "Bruno est brûlé à Rome, au Campo de' Fiori, le 17 février 1600. Arrêté à Venise en 1592, il fut jugé pendant huit ans par l'Inquisition romaine. Les motifs sont multiples : opinions sur la Trinité, la divinité du Christ, l'âme, la magie, et la pluralité des mondes. La cosmologie n'est qu'un aspect d'un procès théologique ; on ne peut pas faire de lui un « martyr de la science » sans simplification.",
         },
         { b: "h", t: "Kepler : un monde fini" },
         {
@@ -484,7 +474,7 @@ export const espaceClassique: Chapitre = {
             "Cues (1440) : centre et circonférence vont de pair ; le monde ne peut être conçu comme fini ; pas de hiérarchie des lieux ; l'infini actuel est réservé à Dieu.",
             "Bruno (1584) : l'espace est infini parce que l'esprit peut toujours l'étendre ; l'argument a la structure de celui d'Anselme ; le centre est une illusion de point de vue.",
             "Kepler : monde fini (cavité des étoiles, diamètres, infini non mesurable) ; argument valide mais non solide ; précurseur d'Olbers.",
-            "Galilée : prudence, l'infini excède l'intellect fini. Bruno est brûlé en 1600, non en 1610.",
+            "Galilée : prudence, l'infini excède l'intellect fini. Bruno est brûlé en 1600.",
           ],
         },
       ],
@@ -558,7 +548,7 @@ export const espaceClassique: Chapitre = {
         { b: "h", t: "Divisibilité à l'infini" },
         {
           b: "p",
-          t: "Descartes (II, 20) soutient qu'il n'y a pas d'atomes insécables, et l'argument est théologique : même si l'on supposait que Dieu a fait une particule si petite qu'aucune créature ne puisse la diviser, il ne pourrait pas lui retirer son propre pouvoir de la diviser. Aucun corps n'est donc indivisible *en soi*.",
+          t: "Descartes (II, 20) soutient qu'il n'y a pas d'atomes insécables, et l'argument est théologique : même si l'on supposait que Dieu a fait une particule si petite qu'aucune créature ne puisse la diviser, il ne pourrait pas lui retirer son propre pouvoir de la diviser. Aucun corps n'est donc indivisible *en soi* : l'atome insécable, que l'atomisme antique et une ligne pensée comme suite de points contigus supposaient, est disqualifié (Newton, plus tard, dira de même qu'il n'y a rien d'insécable, mais qu'il y a des points ; voir plus bas « Ligne, mouvement et fluxions »).",
         },
         {
           b: "liste",
@@ -688,12 +678,12 @@ export const espaceClassique: Chapitre = {
         {
           b: "piege",
           titre: "Newton n'est pas relationniste",
-          t: "On entend dire que Newton, par la gravitation sans support matériel, aurait abandonné la conception mécaniste de l'espace pour une conception fondée sur les relations de mouvements, que Leibniz aurait développée. C'est inexact. Newton défend un espace **absolu**, indépendant des corps ; ce que Leibniz développera est précisément la thèse contraire. Ce que Newton abandonne, c'est le mécanisme cartésien (explication par contact) au profit d'une force à distance dont il ne cherche pas la cause : « je ne feins pas d'hypothèses » (*Scolie général*, 1713 ; voir « La philosophie de la nature : questions, histoire, courants »). Dans sa lettre à Bentley (1692-1693), il juge « absurde » qu'un corps agisse sur un autre à distance sans intermédiaire : il n'attribue pas la gravité à une propriété essentielle de la matière.",
+          t: "On entend dire que Newton, par la gravitation sans support matériel, aurait abandonné la conception mécaniste de l'espace pour une conception fondée sur les relations de mouvements, que Leibniz aurait développée. C'est inexact. Newton défend un espace **absolu**, indépendant des corps ; ce que Leibniz développera est précisément la thèse contraire. Ce que Newton abandonne, c'est le mécanisme cartésien (explication par contact) au profit d'une force à distance dont il ne cherche pas la cause : « je ne feins pas d'hypothèses » (*Scolie général*, 1713 ; voir « La philosophie de la nature : questions, histoire, courants »). Sa lettre à Bentley sur l'action à distance est commentée dans « Histoire des sciences de la Terre et méthodes de la linguistique ».",
         },
         { b: "h", t: "Ligne, mouvement et fluxions" },
         {
           b: "p",
-          t: "L'espace newtonien est aussi un outil mathématique. Dans la tradition d'Euclide, une ligne est une succession de points et un mouvement une suite de positions. Newton pense l'inverse : une ligne est le **trajet** d'un point en mouvement, et les quantités mathématiques sont engendrées par un mouvement continu. Sa méthode des **fluxions** (vers 1665-1671) calcule la vitesse d'une grandeur qui varie et, de la vitesse, l'espace parcouru. Dans les *Principia*, il préfère à la considération d'infiniment petits actuels la méthode des « premières et dernières raisons », proche des limites. Le calcul infinitésimal est inventé indépendamment par Leibniz, qui publie le sien en 1684, d'où la querelle de priorité. Pour la philosophie de l'espace, l'essentiel est qu'un mouvement, une ligne, une trajectoire sont **réels sans être matériels** : le tracé matériel d'une figure n'est que la représentation corporelle de ce qui était déjà dans l'espace.",
+          t: "L'espace newtonien est aussi un outil mathématique. Deux conceptions de la ligne s'opposent : un **ensemble de points** contigus (la tradition d'Euclide et de l'atomisme) ou le **trajet** d'un point en mouvement (Newton). Pour Newton, les quantités mathématiques sont engendrées par un mouvement continu ; sa méthode des fluxions, la querelle avec Leibniz et le statut des infinitésimaux sont exposés dans « Histoire des sciences de la Terre et méthodes de la linguistique » (la pomme de Newton y est traitée comme une légende sans valeur de preuve). Pour la philosophie de l'espace, l'essentiel est qu'un mouvement, une ligne, une trajectoire sont **réels sans être matériels** : le tracé matériel d'une figure n'est que la représentation corporelle de ce qui était déjà dans l'espace.",
         },
         { b: "h", t: "Dieu, la nature et l'explication" },
         {
@@ -1160,7 +1150,7 @@ export const espaceClassique: Chapitre = {
       type: "nombre",
       question: "En quelle année Newton publie-t-il les *Principia*, qui justifient les lois de Kepler par la gravitation ?",
       reponse: 1687,
-      pourquoi: "Les *Principia* paraissent en 1687 ; la date « vers 1700 » n'est qu'approximative.",
+      pourquoi: "Les *Principia* paraissent en 1687.",
     },
     // ───────────── niveau 3
     {

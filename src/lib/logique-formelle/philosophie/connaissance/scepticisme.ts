@@ -104,7 +104,7 @@ export const scepticisme: Chapitre = {
         {
           b: "histoire",
           titre: "Un paradoxe de la philosophie",
-          t: "La philosophie est la discipline qui a formulé le doute (les sophistes, le pyrrhonisme), et pourtant des prétentions absolutistes y subsistent. Le projet de **fondation ultime** (*Letztbegründung*) en est le cas le plus net : il s'agit de montrer par la preuve réflexive qu'un principe est indépassable. Il est défendu par Karl-Otto Apel et Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985) pour la pragmatique transcendantale, et sous d'autres formes par Dieter Wandschneider et Vittorio Hösle. Panis le range parmi les positions concurrentes à examiner, non parmi les réfutations acquises. La preuve réflexive est traitée dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ».",
+          t: "La philosophie est la discipline qui a formulé le doute (les sophistes, le pyrrhonisme), et pourtant des prétentions absolutistes y subsistent. Le projet de **fondation ultime** (*Letztbegründung*) en est le cas le plus net : il s'agit de montrer par la preuve réflexive qu'un principe est indépassable. Il est défendu par Karl-Otto Apel pour la pragmatique transcendantale et par Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985), et sous d'autres formes par Dieter Wandschneider et Vittorio Hösle. Panis le range parmi les positions concurrentes à examiner, non parmi les réfutations acquises. La preuve réflexive est traitée dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ».",
         },
         {
           b: "rem",
@@ -134,7 +134,7 @@ export const scepticisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Le doute sceptique (Pyrrhon, Sextus)", t: "Suspension du jugement avec recherche continuelle. Il n'adopte aucun dogme, ni positif ni négatif. Il ne renonce pas à chercher : un vocabulaire qui fait de la zététique un renoncement à chercher dit le contraire du sens grec." },
+            { titre: "Le doute sceptique (Pyrrhon, Sextus)", t: "Suspension du jugement avec recherche continuelle. Il n'adopte aucun dogme, ni positif ni négatif. Il ne renonce pas à chercher." },
             { titre: "Le doute mitigé (Hume)", t: "Dans l'*Enquête sur l'entendement humain* (XII), Hume oppose au pyrrhonisme excessif un **scepticisme mitigé** (ou « philosophie académique ») : prudence, modestie, et limitation de l'enquête aux sujets proportionnés à l'entendement et à la vie commune." },
             { titre: "Le doute méthodique (Descartes)", t: "Dans les *Méditations métaphysiques* (1641), le doute est un **instrument** : on met tout en question pour atteindre un fondement inébranlable. Descartes dit lui-même qu'il n'imite pas les sceptiques, qui ne doutent que pour douter (*Discours de la méthode*, III)." },
             { titre: "Le doute obsessionnel (Freud)", t: "Dans la névrose obsessionnelle (*Remarques sur un cas de névrose obsessionnelle*, le cas de l'« Homme aux rats », 1909), le doute est un symptôme : il ronge des actes quotidiens (avoir fermé la porte, avoir dit ce qu'il ne fallait pas) sans qu'aucune raison nouvelle ne le nourrisse, et aucune raison ne le guérit. Il n'est ni une thèse, ni une méthode." },
@@ -162,7 +162,7 @@ export const scepticisme: Chapitre = {
         {
           b: "rem",
           titre: "Panis et le doute généralisé : un dilemme",
-          t: "Un reproche fait au faillibilisme historique est qu'il généralise le doute : « toute proposition est douteuse ». La thèse est elle-même une proposition, donc elle est ou bien douteuse (elle se relativise, ce qui laisse ouverte l'existence de propositions incontestables), ou bien soustraite arbitrairement au doute (c'est un doute dogmatique). Dans les deux cas, le doute généralisé est inconsistant. C'est la forme même du dilemme de la finitude, reprise ici ; voir « Finitude cognitive et faillibilisme » et, pour la forme de l'argument, « Justifier une thèse : de la preuve à la démonstration dialectique ».",
+          t: "Un reproche fait au faillibilisme historique est qu'il généralise le doute : « toute proposition est douteuse ». Appliquée à elle-même, cette thèse se relativise ou devient un doute dogmatique : c'est le dilemme de la finitude, exposé dans « Finitude cognitive et faillibilisme » et, pour la forme de l'argument, « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         { b: "h", t: "Doute réel et doute de papier" },
         {
@@ -170,7 +170,7 @@ export const scepticisme: Chapitre = {
           titre: "doute réel et doute de papier",
           t: [
             "Un **doute réel** a une raison concrète, souvent venue de l'extérieur et par surprise : la clé n'est pas là où on l'avait laissée, un résultat inattendu contredit la théorie. Un **doute de papier** est un doute qu'on écrit ou qu'on décrète sans le ressentir : on ne le produit pas à volonté, car douter n'est pas aussi facile que mentir.",
-            "Charles S. Peirce en fait un principe dans « Quelques conséquences de quatre incapacités » (1868) : ne pas feindre en philosophie de douter de ce dont on ne doute pas dans son cœur, et il juge que le doute initial universel de Descartes est une tromperie sur soi (*Collected Papers*, 5.264-265) ; écrire sur une feuille qu'on doute n'est pas douter (5.416). Dans le même esprit, Thomas Reid raillait les doutes qui ne survivent pas à la sortie du cabinet du philosophe.",
+            "Charles S. Peirce en fait un principe dans « Quelques conséquences de quatre incapacités » (1868) : ne pas feindre en philosophie de douter de ce dont on ne doute pas dans son cœur, et il juge que le doute initial universel de Descartes est une tromperie sur soi (*Collected Papers*, 5.264-265) ; écrire sur une feuille qu'on doute n'est pas douter. Dans le même esprit, Thomas Reid raillait les doutes qui ne survivent pas à la sortie du cabinet du philosophe.",
           ],
         },
         {
@@ -189,14 +189,14 @@ export const scepticisme: Chapitre = {
         },
         {
           b: "rem",
-          t: "La troisième variante des scénarios, la déficience physiologique, est parfois rattachée à une lecture de l'Ancien Testament où l'homme serait conçu faillible cognitivement ; Panis la rapproche de Francis Bacon (*Du progrès et de la promotion des savoirs*). Le Coran dit, à propos de l'âme : وَمَآ أُوتِيتُم مِّنَ ٱلْعِلْمِ إِلَّا قَلِيلًا (17:85), « et il ne vous a été donné de la science que peu ». C'est l'affirmation d'une limite du savoir humain ; ce n'est pas un scepticisme, puisque le verset ne dit pas que le peu donné est incertain.",
+          t: "La troisième variante des scénarios, la déficience physiologique, est parfois rattachée à une lecture de l'Ancien Testament où l'homme serait conçu faillible cognitivement ; Panis la rapproche de Francis Bacon (*Du progrès et de la promotion des savoirs*). Le Coran dit, à propos de l'âme (17:85, texte arabe dans le chapitre « Âme, corps et dualisme ») : « et il ne vous a été donné de la science que peu ». C'est l'affirmation d'une limite du savoir humain ; ce n'est pas un scepticisme, puisque le verset ne dit pas que le peu donné est incertain.",
         },
         { b: "h", t: "Ce que la finitude n'est pas" },
         {
           b: "cartes",
           items: [
-            { titre: "Ce n'est pas la thèse que tout est faux", t: "Ni que la vérité n'existe pas. De même, ce n'est pas le scepticisme selon lequel il est impossible de posséder la moindre proposition universellement acceptable : on ne pourrait le défendre qu'avec une preuve absolue. Il faut distinguer « on ne sait pas lesquelles sont universelles » de « il n'y en a aucune »." },
-            { titre: "Ce n'est pas un principe a priori", t: "Karl Popper et Hans Albert (*Traktat über kritische Vernunft*, 1968) tiennent qu'un criticisme conséquent implique le faillibilisme face à toute instance ; Habermas (*Connaissance et intérêt*) qu'on ne peut identifier a priori une conception sûrement définitive. Un tel « principe de finitude » ou « faillibilité a priori » est autocontradictoire : savoir qu'on ne peut rien savoir." },
+            { titre: "Ce n'est pas la thèse que tout est faux", t: "Ni que la vérité n'existe pas. La négation de toute proposition universellement acceptable est aussi exclue : voir « Finitude cognitive et faillibilisme »." },
+            { titre: "Ce n'est pas un principe a priori", t: "Hans Albert (*Traktat über kritische Vernunft*, 1968), dans la ligne de Popper, tient qu'un criticisme conséquent implique le faillibilisme face à toute instance ; Habermas (*Connaissance et intérêt*) qu'on ne peut identifier a priori une conception sûrement définitive. Un tel « principe de finitude » ou « faillibilité a priori » est autocontradictoire : savoir qu'on ne peut rien savoir." },
             { titre: "C'est un fait contingent", t: "La finitude dépend de l'état des procédures de preuve : c'est un constat historique, que de futures procédures pourraient démentir. Voir « Finitude cognitive et faillibilisme »." },
           ],
         },
@@ -248,7 +248,7 @@ export const scepticisme: Chapitre = {
         { b: "h", t: "L'argument d'Unger et de Stroud" },
         {
           b: "p",
-          t: "Les scénarios ne servent pas qu'à produire un vertige. Peter Unger (« A Defense of Skepticism », *Philosophical Review*, 1971 ; *Ignorance*, 1975) et Barry Stroud (*The Significance of Philosophical Scepticism*, 1984) en tirent un argument précis. Pour savoir que P, il faut avoir exclu toutes les possibilités incompatibles avec P (toutes les objections possibles) ; or on ne peut les exclure toutes, car il faudrait les connaître toutes, décider de leur vérité (régression à l'infini), et certaines (le Malin Génie, l'inexistence du monde extérieur) paraissent irréfutables ; donc on ne sait pas P. Panis le cite d'après Keith DeRose (« Solving the Skeptical Problem », 1995) et Pascale Tiercelin (*Le doute en question*, 2005). L'argument de l'exclusion s'écrit :",
+          t: "Les scénarios ne servent pas qu'à produire un vertige. Peter Unger (« A Defense of Skepticism », *Philosophical Review*, 1971 ; *Ignorance*, 1975) et Barry Stroud (*The Significance of Philosophical Scepticism*, 1984) en tirent un argument précis. Pour savoir que P, il faut avoir exclu toutes les possibilités incompatibles avec P (toutes les objections possibles) ; or on ne peut les exclure toutes, car il faudrait les connaître toutes, décider de leur vérité (régression à l'infini), et certaines (le Malin Génie, l'inexistence du monde extérieur) paraissent irréfutables ; donc on ne sait pas P. Panis le cite d'après Keith DeRose (« Solving the Skeptical Problem », 1995) et Claudine Tiercelin (*Le doute en question*, 2005). L'argument de l'exclusion s'écrit :",
         },
         {
           b: "liste",
@@ -333,7 +333,7 @@ export const scepticisme: Chapitre = {
         { b: "h", t: "Moore : « voici une main »" },
         {
           b: "p",
-          t: "George Edward Moore (1873-1958) oppose aux sceptiques le **sens commun** dans « A Defence of Common Sense » (1925) et « Proof of an External World » (1939). Il y tient pour certain qu'il existe des corps, qu'il a un corps, que la Terre existe depuis bien plus de cent ans, et il en donne une « preuve » en levant la main : voici une main, voici l'autre ; donc il existe au moins deux choses extérieures à moi.",
+          t: "George Edward Moore (1873-1958) oppose aux sceptiques le **sens commun** dans « A Defence of Common Sense » (1925) et « Proof of an External World » (1939). Il y tient pour certain qu'il existe des corps, qu'il a un corps, que la Terre existait depuis longtemps avant sa naissance, et il en donne une « preuve » en levant la main : voici une main, voici l'autre ; donc il existe au moins deux choses extérieures à moi.",
         },
         {
           b: "argument",
@@ -371,7 +371,7 @@ export const scepticisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Argument de l'action (apraxie)", t: "Suspendre tout jugement paralyse. Celui qui douterait que l'objet précieux soit dans le tiroir l'ouvrirait et le refermerait sans fin, dans une activité fébrile ; et l'indécision est parfois une prise de position (ne rien faire devant un noyé, c'est opter pour sa mort). James le dit : « ne pas être pour » équivaut parfois à « être contre ». Réponse antique : le pyrrhonien suit les apparences et les usages (guide de la nature, contrainte des affections, tradition des lois et des coutumes, enseignement des arts : *Esquisses*, I, 23-24) sans y adhérer comme à des vérités." },
+            { titre: "Argument de l'action (apraxie)", t: "Suspendre tout jugement paralyse. Celui qui douterait que l'objet précieux soit dans le tiroir l'ouvrirait et le refermerait sans fin, dans une activité fébrile ; et l'indécision est parfois une prise de position (ne rien faire devant un noyé, c'est opter pour sa mort). James le note : devant certaines options, ne pas choisir revient à choisir contre. Réponse antique : le pyrrhonien suit les apparences et les usages (guide de la nature, contrainte des affections, tradition des lois et des coutumes, enseignement des arts : *Esquisses*, I, 23-24) sans y adhérer comme à des vérités." },
             { titre: "Argument de l'enracinement", t: "Certaines croyances sont psychophysiologiquement impossibles à rejeter (« c'est une main », « la Terre existe depuis plus de cent ans ») : qui prétend en suspendre le jugement ne le suspend pas réellement, et il est inutile de discuter avec qui les nie, puisqu'il rejetterait n'importe quoi. On ne les révoque que dans des circonstances très particulières (un accident). La limite : l'impossibilité psychologique de douter dit ce que nous ne pouvons pas ne pas croire, non ce que nous savons. Hume l'avait déjà dit." },
             { titre: "Argument logique", t: "Douter présuppose des croyances : un langage, des principes logiques, des règles de communication. Le remettre en cause l'invaliderait et le rendrait inintelligible ; ces croyances sont indubitables." },
           ],
@@ -426,7 +426,7 @@ export const scepticisme: Chapitre = {
         {
           b: "def",
           titre: "relativisme",
-          t: "Le **relativisme** est la thèse que la vérité, la justification ou la rationalité ne valent que relativement à un cadre (une culture, un langage, une époque, un paradigme, un individu) et qu'aucun cadre n'est meilleur qu'un autre. Il se distingue du **perspectivisme** (chaque point de vue est partiel, mais on peut les multiplier : voir « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance ») et du **pluralisme** (plusieurs positions légitimes, mais certaines préférables : voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »). Protagoras en est l'ancêtre (« l'homme est la mesure de toutes choses »), et Platon lui oppose dès le *Théétète* l'argument de l'autoréfutation (chapitre « Introduction… », même renvoi).",
+          t: "Le **relativisme** est la thèse que la vérité, la justification ou la rationalité ne valent que relativement à un cadre (une culture, un langage, une époque, un paradigme, un individu) et qu'aucun cadre n'est meilleur qu'un autre. Il se distingue du **perspectivisme** (chaque point de vue est partiel, mais on peut les multiplier : voir « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance ») et du **pluralisme** (plusieurs positions légitimes, mais certaines préférables : voir « Les grands courants : rationalisme, empirisme, kantisme, constructivisme, phénoménologie »). Protagoras en est l'ancêtre (« l'homme est la mesure de toutes choses »), et Platon lui oppose dès le *Théétète* l'argument de l'autoréfutation (voir le chapitre « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance »).",
         },
         {
           b: "liste",
@@ -448,7 +448,7 @@ export const scepticisme: Chapitre = {
         { b: "h", t: "Le relativisme en éducation : l'argument de Forquin" },
         {
           b: "p",
-          t: "Jean-Claude Forquin (*Revue française de pédagogie*, 1991) soutient qu'une éducation en contexte multiculturel ne peut échapper au « principe de préférence et de légitimation » sans se détruire elle-même. Le raisonnement : éduquer, c'est favoriser certaines postures (la rencontre, l'ouverture, le respect, le souci, l'écoute, l'interaction, la communication) plutôt que d'autres ; donc éduquer suppose un principe de préférence ; or le relativisme interdit toute préférence légitime ; donc un éducateur relativiste se contredit, par autodestruction pragmatique. Un relativisme conséquent justifierait en outre un fatalisme éthique face aux propos racistes, complotistes ou négationnistes et face aux injustices sociales.",
+          t: "Jean-Claude Forquin (« Justification de l'enseignement et relativisme culturel », *Revue française de pédagogie*, n° 97, 1991) soutient qu'une éducation en contexte multiculturel ne peut échapper au « principe de préférence et de légitimation » sans se détruire elle-même. Le raisonnement : éduquer, c'est favoriser certaines postures (la rencontre, l'ouverture, le respect, le souci, l'écoute, l'interaction, la communication) plutôt que d'autres ; donc éduquer suppose un principe de préférence ; or le relativisme interdit toute préférence légitime ; donc un éducateur relativiste se contredit, par autodestruction pragmatique. Un relativisme conséquent justifierait en outre un fatalisme éthique face aux propos racistes, complotistes ou négationnistes et face aux injustices sociales.",
         },
         {
           b: "p",
@@ -500,7 +500,7 @@ export const scepticisme: Chapitre = {
         { b: "h", t: "Du local au total : Hume et les preuves du monde" },
         {
           b: "p",
-          t: "Hume a une autre arme contre les inférences qui dépassent l'expérience, qui nous concerne ici : peut-on conclure d'observations locales à une cause de l'ensemble ? Dans les *Dialogues sur la religion naturelle* (posthume, 1779), Philon objecte à Cléanthe, notamment dans la partie II, que nous n'avons l'expérience que d'un monde et que rien ne nous autorise à étendre aux origines de l'univers les lois de ses parties. Et, dans la partie IX, que la chaîne des causes contingentes, expliquée terme à terme, n'appelle pas une cause de l'ensemble. Kant formulera des critiques voisines contre la preuve cosmologique. La conclusion à une surnature à partir de quelques inférences locales paraît alors aberrante : c'est ce qu'on peut appeler la critique du perspectivisme appliqué aux preuves de l'existence de Dieu.",
+          t: "Hume a une autre arme contre les inférences qui dépassent l'expérience, qui nous concerne ici : peut-on conclure d'observations locales à une cause de l'ensemble ? Dans les *Dialogues sur la religion naturelle* (posthume, 1779), Philon objecte à Cléanthe, notamment dans la partie II, que nous n'avons l'expérience que d'un monde et que rien ne nous autorise à étendre aux origines de l'univers les lois de ses parties. Et, dans la partie IX, à l'argument cosmologique de Déméa, on objecte que la chaîne des causes contingentes, expliquée terme à terme, n'appelle pas une cause de l'ensemble. Kant formulera des critiques voisines contre la preuve cosmologique. La conclusion à une surnature à partir de quelques inférences locales paraît alors aberrante : c'est ce qu'on peut appeler la critique du perspectivisme appliqué aux preuves de l'existence de Dieu.",
         },
         {
           b: "rem",
@@ -581,7 +581,7 @@ export const scepticisme: Chapitre = {
             "Si A et B sont équivalentes, aucune n'est meilleure que l'autre.",
             "On ne peut accepter à la fois deux positions concurrentes (non-contradiction).",
             "Donc ni A ni B n'est acceptable : la seule position acceptable est « aucune des positions concurrentes connues n'est rationnellement acceptable ».",
-            "D'où l'attitude pyrrhonienne : les positions sont **indécidables** (*anepikritos*, *Esquisses*, I, 14 et 88), on ne prend parti pour aucune : suspension du jugement.",
+            "D'où l'attitude pyrrhonienne : les positions sont **indécidables** (*anepikritos*, « impossible à trancher » : Sextus emploie le mot à propos des désaccords), on ne prend parti pour aucune : suspension du jugement.",
           ],
         },
         {
@@ -592,7 +592,7 @@ export const scepticisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Deux précisions. D'abord, les positions équivalentes de Panis sont toutes **problématiques** : chacune a au moins un problème que l'autre résout. C'est ce qui la distingue de l'indécidabilité du critère de falsification de Popper, où aucune théorie n'est falsifiée sans qu'on sache laquelle préférer (*La connaissance objective*, 1979, p. 58). Seule la découverte d'une troisième position meilleure peut sortir de l'impasse. Ensuite, si un choix s'impose malgré tout, la seule solution est ce que Quine appelle l'**attitude sectaire** (*La poursuite de la vérité*, 1990, p. 140-141) : choisir à partir de critères non plus rationnels mais subjectifs (intuitions, promesse de résolutions futures, facilité d'application). Elle s'oppose à l'**attitude œcuménique**, qui accueille les rivales équivalentes. Une telle situation reste exceptionnelle. Elle n'est d'ailleurs pas inutile : les meilleurs arguments du *Dialogue sur les deux grands systèmes du monde* de Galilée (1632) n'établissent au plus qu'une équivalence entre les systèmes de Ptolémée et de Copernic, ce qui était déjà un progrès considérable ; John Watkins (*Science and Scepticism*, 1984) dit que les parties de cricket finissent parfois sur des matchs nuls, ce qui n'en fait pas un jeu futile.",
+          t: "Deux précisions. D'abord, les positions équivalentes de Panis sont toutes **problématiques** : chacune a au moins un problème que l'autre résout. C'est ce qui la distingue de l'indécidabilité du critère de falsification de Popper, où aucune théorie n'est falsifiée sans qu'on sache laquelle préférer (*La connaissance objective*, 1972). Seule la découverte d'une troisième position meilleure peut sortir de l'impasse. Ensuite, si un choix s'impose malgré tout, la seule solution est ce que Quine appelle l'**attitude sectaire** (*La poursuite de la vérité*, 1990) : choisir à partir de critères non plus rationnels mais subjectifs (intuitions, promesse de résolutions futures, facilité d'application). Elle s'oppose à l'**attitude œcuménique**, qui accueille les rivales équivalentes. Une telle situation reste exceptionnelle. Elle n'est d'ailleurs pas inutile : les meilleurs arguments du *Dialogue sur les deux grands systèmes du monde* de Galilée (1632) n'établissent au plus qu'une équivalence entre les systèmes de Ptolémée et de Copernic, ce qui était déjà un progrès considérable ; John Watkins (*Science and Scepticism*, 1984) dit que les parties de cricket finissent parfois sur des matchs nuls, ce qui n'en fait pas un jeu futile.",
         },
         { b: "h", t: "Douter et chercher l'assurance" },
         {
@@ -709,7 +709,7 @@ export const scepticisme: Chapitre = {
       options: [
         o("Je doute que ma clé soit dans le tiroir, parce que je l'ai trouvé vide ce matin", "Il a une raison concrète, venue de l'extérieur : c'est un doute réel.", true),
         o("Je décide, pour la méthode, de douter de tout ce que j'ai appris", "Un doute décrété, sans raison propre, est un doute de papier."),
-        o("J'écris sur une feuille que je doute de l'existence du monde", "Écrire qu'on doute n'est pas douter (Peirce, *Collected Papers*, 5.416)."),
+        o("J'écris sur une feuille que je doute de l'existence du monde", "Écrire qu'on doute n'est pas douter (Peirce)."),
         o("Je feins de douter de mes sens pour mettre un adversaire à l'épreuve", "Feindre n'est pas douter."),
       ],
     },
@@ -881,7 +881,7 @@ export const scepticisme: Chapitre = {
       niveau: 4,
       notions: ["moore"],
       type: "qcm",
-      question: "Pourquoi l'argument logique tiré de Wittgenstein n'est-il pas une fondation absolue ?",
+      question: "Pourquoi l'argument logique (le doute présuppose un langage, des principes logiques, des règles de communication) n'établit-il pas une fondation absolue ?",
       options: [
         o("Parce qu'il montre seulement qu'on ne peut pas suspendre certaines croyances sous peine d'invalider le doute lui-même", "Il établit une impossibilité de suspendre, non que ces croyances soient absolument fondées.", true),
         o("Parce qu'il prouve que ces croyances sont fausses", "Il ne dit rien de leur fausseté."),
@@ -947,7 +947,7 @@ export const scepticisme: Chapitre = {
         o("Tout ce que j'ai observé a une cause ; donc l'univers entier a une cause de même nature", "On étend à l'ensemble ce qu'on a vu des parties : c'est ce que visent les *Dialogues*.", true),
         o("Toute chose est contingente ; ce qui est contingent demande une raison suffisante ; donc l'ensemble des choses contingentes demande une raison suffisante", "C'est l'analyse conceptuelle de la contingence, qui ne repose pas sur une généralisation de l'expérience (mais qui doit encore justifier le principe de raison suffisante)."),
         o("Un triangle a trois côtés ; donc un polygone à trois côtés est un triangle", "C'est une analyse de définition, sans lien avec l'extrapolation."),
-        o("Aucun corbeau observé n'est blanc ; donc tous les corbeaux sont noirs", "C'est bien une induction, mais elle ne va pas du local au total au sens de l'objection : elle généralise sur une espèce."),
+        o("Tous les hommes sont mortels ; Socrate est un homme ; donc Socrate est mortel", "C'est une déduction : elle n'étend rien de l'observé au non observé."),
       ],
     },
     {

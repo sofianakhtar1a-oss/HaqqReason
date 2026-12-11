@@ -48,11 +48,6 @@ export const raziContreRealisme: Chapitre = {
             { titre: "Ce que Rāzī met à la place", t: "Une théorie conséquentialiste de la valeur, où « bon » et « mauvais » se disent, pour l'agent, de ce qui procure du plaisir ou y mène, et de ce qui cause de la douleur. Ce changement de fondation l'oblige à reprendre toute la dialectique contre le réalisme : il ne peut plus se contenter des arguments de ses prédécesseurs, qui servaient une autre thèse." },
           ],
         },
-        {
-          b: "rem",
-          titre: "Un ashʿarite qui n'est pas volontariste",
-          t: "Rāzī conclut comme ses maîtres sur un point capital : aucun jugement éthique cognitif ne peut porter sur Dieu, qui n'est tenu à rien. Mais il y arrive par un autre chemin. Les ashʿarites anciens y arrivaient par l'anti-réalisme et le volontarisme ; lui, par l'anti-réalisme et le conséquentialisme (voir la section sur Dieu et l'éthique, plus bas).",
-        },
         { b: "h", t: "Deux adversaires, donc deux critiques" },
         {
           b: "p",
@@ -60,13 +55,13 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Or, à l'époque de Rāzī, les Bagdadiens ont disparu ; les Basriens ont encore des disciples, qui se réclament d'Abū Hāshim al-Jubbāʾī ou d'Abū l-Ḥusayn al-Baṣrī (Rāzī le note dans son *Iʿtiqādāt firaq al-muslimīn*). Ces Basriens ont plus à dire sur la **connaissance** de la morale que sur sa **nature** : tout en refusant de définir la valeur par un attribut métaphysique du genre « essence », ils maintiennent qu'elle a une réalité objective, indépendante de la perception de l'esprit. Les objections classiques leur paraissent donc hors de propos, puisqu'elles visent une ontologie qu'ils ne professent pas. Rāzī va par conséquent inventer deux critiques nouvelles.",
+          t: "Or, à l'époque de Rāzī, les Bagdadiens ont disparu ; les Basriens ont encore des disciples, qui se réclament d'Abū Hāshim al-Jubbāʾī ou d'Abū l-Ḥusayn al-Baṣrī (Rāzī le note dans son *Iʿtiqādāt firaq al-muslimīn*). Ces Basriens ont plus à dire sur la **connaissance** de la morale que sur sa **nature** : tout en refusant de définir la valeur par un attribut métaphysique du genre « essence », ils maintiennent qu'elle a une réalité objective, indépendante de la perception de l'esprit. Les objections classiques leur paraissent donc hors de propos, puisqu'elles visent une ontologie qu'ils ne professent pas. Rāzī va par conséquent développer deux lignes de critique nouvelles, métaphysique puis épistémologique ; la critique sémantique et l'éthique divine viendront ensuite.",
         },
         {
           b: "cartes",
           items: [
             { titre: "Critique métaphysique", t: "La valeur est-elle un attribut réel, qu'on puisse identifier dans l'acte ou dans l'agent ? Rāzī soutient que non : on ne trouve aucun signe de la valeur hors du jugement de l'agent (deuxième section)." },
-            { titre: "Critique épistémologique", t: "À supposer que la valeur soit objective, comment la connaît-on, et est-ce évident ? Rāzī est, selon Shihadeh, le premier à la mener de façon développée (troisième section)." },
+            { titre: "Critique épistémologique", t: "À supposer que la valeur soit objective, comment la connaît-on, et est-ce évident ? Rāzī est, selon Shihadeh, sans doute le premier à la mener de façon développée (troisième section)." },
             { titre: "Critique sémantique", t: "Que signifient « bon » et « mauvais » dans la bouche des muʿtazilites ? Avant de se demander si un jugement est évident, il faut savoir de quoi il parle. C'est le déplacement décisif de sa maturité (quatrième section)." },
             { titre: "Éthique divine", t: "Les actes de Dieu sont-ils soumis à une norme, à un motif, à une fin ? Le véritable enjeu du kalām de Rāzī (cinquième à huitième sections)." },
           ],
@@ -82,7 +77,7 @@ export const raziContreRealisme: Chapitre = {
         {
           b: "piege",
           titre: "Ni muʿtazilite, ni volontariste",
-          t: "Il est tentant de ranger Rāzī dans l'un des deux camps de la question « la valeur est-elle réelle ou décrétée ? ». Il n'est dans aucun : contre le réalisme, il tient que la valeur n'est pas un attribut réel de l'acte ; contre le volontarisme, il tient qu'elle ne se réduit pas à un décret de Dieu. Lire ses arguments contre les muʿtazilites comme s'ils servaient le volontarisme, c'est se tromper de cible, et c'est ce que ses prédécesseurs faisaient parfois.",
+          t: "Il est tentant de ranger Rāzī dans l'un des deux camps de la question « la valeur est-elle réelle ou décrétée ? ». Il n'est dans aucun : contre le réalisme, il tient que la valeur n'est pas un attribut réel de l'acte ; contre le volontarisme, il tient qu'elle ne se réduit pas à un décret de Dieu. Lire ses arguments contre les muʿtazilites comme s'ils servaient le volontarisme, c'est se tromper de cible, et c'est ce que ses prédécesseurs faisaient parfois. Sur un point capital, pourtant, il conclut comme ses maîtres : Dieu n'est tenu à rien ; mais il y arrive par un autre chemin (section « Dieu et l'éthique : ni obligation, ni motif »).",
         },
         {
           b: "retenir",
@@ -122,7 +117,7 @@ export const raziContreRealisme: Chapitre = {
         { b: "h", t: "La réponse muʿtazilite : des aspects, non des essences" },
         {
           b: "p",
-          t: "Les muʿtazilites répondent que l'argument ne les concerne pas. Ils ne disent pas que le bien est bon par essence ni que le mal est mauvais par essence ; ils disent que le bien est bon et le mal mauvais **en raison d'aspects** (*wujūh*, sg. *wajh*) qui accompagnent l'acte. Le meurtre est mauvais non parce qu'il est un meurtre, mais parce qu'il est une douleur infligée sans faute antérieure qui la justifie et sans compensation (*ʿiwaḍ*) ultérieure. Plusieurs aspects se combinent, et il suffit que l'un manque pour que la valeur change. La mise à mort légale d'un coupable échappe donc à la règle : elle châtie une faute, et l'aspect de l'injustice lui manque. Le détail de la théorie est dans « Les muʿtazilites : aspects et valeur objective ».",
+          t: "Les muʿtazilites répondent que l'argument ne les concerne pas : pour eux, le bien et le mal tiennent non à l'essence de l'acte, mais à des **aspects** (*wujūh*, sg. *wajh*) qui l'accompagnent, et la mise à mort légale d'un coupable échappe à la règle parce qu'elle châtie une faute (la théorie est exposée dans « Les muʿtazilites : aspects et valeur objective »).",
         },
         {
           b: "p",
@@ -141,7 +136,7 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Le parallèle est limpide. Le médicament n'est pas requis en soi : il est requis ce jour-là, par ce malade, dans ces circonstances. De même, un acte n'est pas mauvais en soi : il est mauvais dans la combinaison de ses circonstances. Les muʿtazilites disent alors : « Ce qui rend le meurtre mauvais n'est pas son seul caractère de meurtre ; c'est la combinaison de plusieurs choses (une douleur survenant sans faute préalable ni compensation ultérieure), et ainsi de toutes les choses bonnes et mauvaises. » La notion d'aspect est donc parfaitement concevable : c'est la notion de cause complète, appliquée aux actes.",
+          t: "Le parallèle est limpide. Le médicament n'est pas requis en soi : il est requis ce jour-là, par ce malade, dans ces circonstances. De même, un acte n'est pas mauvais en soi : il est mauvais dans la combinaison de ses circonstances. Les muʿtazilites disent alors : « Ce qui rend le meurtre mauvais n'est pas son seul caractère de meurtre ; c'est la combinaison de plusieurs choses (une douleur survenant sans faute préalable ni compensation ultérieure, *ʿiwaḍ*), et ainsi de toutes les choses bonnes et mauvaises. » La notion d'aspect est donc parfaitement concevable : c'est la notion de cause complète, appliquée aux actes.",
         },
         { b: "h", t: "Le verdict : un argument mal ajusté" },
         {
@@ -223,7 +218,7 @@ export const raziContreRealisme: Chapitre = {
         {
           b: "def",
           titre: "mensonge (kadhib) et énoncé (khabar)",
-          t: "Le **khabar** est l'énoncé qui rapporte un état de choses et peut être vrai ou faux ; le **kadhib** (mensonge, fausseté) est l'énoncé contraire au fait. Rāzī reprend cette définition, commune aux deux écoles.",
+          t: "Le **khabar** est l'énoncé qui rapporte un état de choses et peut être vrai ou faux ; le **kadhib** (mensonge, fausseté) est l'énoncé contraire au fait. Rāzī reprend cette définition courante.",
         },
         {
           b: "liste",
@@ -240,7 +235,7 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Deux objections possibles. La première (examinée dans la *Nihāya*) : le discours exprime le **jugement mental** du locuteur, et c'est lui, à proprement parler, le mensonge. Rāzī répond par un dilemme. Si ce jugement mental est une croyance contraire à la vérité, c'est de l'**ignorance** (*jahl*), non un mensonge : le menteur, lui, sait la vérité et la dissimule. Si l'on entend l'énoncé dans l'âme (*kalām nafsī*, la parole intérieure), les muʿtazilites rejettent cette notion, parce qu'elle sert à la doctrine ashʿarite de l'incréation du Coran.",
+          t: "Deux objections possibles. La première (examinée dans la *Nihāya*) : le discours exprime le **jugement mental** du locuteur, et c'est lui, à proprement parler, le mensonge. Rāzī répond par un dilemme. Si ce jugement mental est une croyance contraire à la vérité, c'est de l'**ignorance** (*jahl*), non un mensonge : le menteur, lui, sait la vérité et la dissimule. Si l'on entend l'énoncé dans l'âme (*kalām nafsī*, la parole intérieure : le sens que le locuteur a en lui, distinct des sons ; sa théorie générale est dans « Langage, pensée, cognition et traduction »), les muʿtazilites rejettent cette notion, parce qu'elle sert à la doctrine ashʿarite de l'incréation du Coran.",
         },
         {
           b: "p",
@@ -273,7 +268,7 @@ export const raziContreRealisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Rāzī accorde à ses adversaires le bénéfice du doute : si la valeur n'est pas un attribut qu'on puisse montrer, peut-être est-elle néanmoins connue, et c'est cette connaissance qui fonde leur réalisme. Il comprend que la théorie muʿtazilite est contestée de la façon la plus sérieuse sur le terrain de la connaissance, et les deux dernières sections du livre III des *Maṭālib* (III, 341-358) exposent puis réfutent l'épistémologie éthique de ses adversaires. Les muʿtazilites y distinguent des vérités éthiques connues **immédiatement** (*ḍarūrī*) et d'autres connues par acquisition (*kasbī*) ou par inférence (*istidlālī*). Pour les secondes, ils s'appuient sur des arguments *ad hominem* (*ilzām*) et des preuves prétendues, que Rāzī écarte d'un mot : ils sont trop faibles pour qu'il vaille la peine de les rapporter. Reste la discussion sur l'immédiat.",
+          t: "Rāzī accorde à ses adversaires le bénéfice du doute : si la valeur n'est pas un attribut qu'on puisse montrer, peut-être est-elle néanmoins connue, et c'est cette connaissance qui fonde leur réalisme. Il comprend que la théorie muʿtazilite est contestée de la façon la plus sérieuse sur le terrain de la connaissance, et les deux dernières sections du livre III des *Maṭālib* (III, 341-358) exposent puis réfutent l'épistémologie éthique de ses adversaires. Les muʿtazilites y distinguent (voir « Les muʿtazilites : aspects et valeur objective ») des vérités éthiques connues **immédiatement** (*ḍarūrī*) et d'autres connues par acquisition (*kasbī*) ou par inférence (*istidlālī*). Pour les secondes, ils s'appuient sur des arguments *ad hominem* (*ilzām*) et des preuves prétendues, que Rāzī écarte d'un mot : ils sont trop faibles pour qu'il vaille la peine de les rapporter. Reste la discussion sur l'immédiat.",
         },
         { b: "h", t: "Quatre évidences" },
         {
@@ -309,16 +304,16 @@ export const raziContreRealisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Le jeune Rāzī : nier l'immédiat", t: "Dans *Uṣūl al-dīn*, *al-Ishāra*, *al-Maḥṣūl* et la *Nihāya* (folio 201b), il suit la stratégie ashʿarite traditionnelle : nier que les jugements éthiques soient un savoir immédiat. L'affirmation que l'agent choisira nécessairement la vérité n'est pas démontrée ; il est concevable qu'il choisisse le mensonge, et rien ne prouve le contraire. Dans *Uṣūl al-dīn* (folio 264), il va jusqu'à dire que la préoccupation principale doit être de réfuter cette revendication." },
-            { titre: "L'emprunt avicennien : le saut mental", t: "On peut, selon Ibn Sīnā, distinguer une connaissance immédiate d'une croyance conventionnelle par un saut mental : on se figure dépouillé de toutes les dispositions et opinions acquises. On constate alors qu'on ne peut douter que « deux est plus grand qu'un » (un principe premier, *awwalī*), mais qu'on douterait aisément de « mentir est mauvais », simple proposition largement admise (*qaḍiyya mashhūra*). Le jeune Rāzī s'en sert, semble-t-il, par l'intermédiaire d'al-Ghazālī (sur la distinction des prémisses certaines et des prémisses admises, voir « Les cinq arts », dans « La logique arabe classique (manṭiq) »)." },
-            { titre: "La Nihāya : l'expérience est impossible", t: "Les muʿtazilites retournent l'épreuve : même libéré, par hypothèse, des conventions et des inclinations égocentriques, on choisirait de dire vrai. Rāzī va plus loin que tous ses prédécesseurs : il ne se contente pas de dire qu'on pourrait choisir de mentir ; il explique pourquoi l'expérience échoue. Depuis notre naissance, nous avons entendu que la vérité est bonne et le mensonge mauvais ; ces dispositions se sont enracinées au point de survivre à notre simple supposition de les écarter. Supposer qu'on est libre de ses habitudes n'est pas l'être : on éprouve le premier cas, alors que la preuve réclamerait le second." },
+            { titre: "Les premières œuvres : nier l'immédiat", t: "Dans *Uṣūl al-dīn*, *al-Ishāra*, *al-Maḥṣūl* et la *Nihāya* (folio 201b), il suit la stratégie ashʿarite traditionnelle : nier que les jugements éthiques soient un savoir immédiat. L'affirmation que l'agent choisira nécessairement la vérité n'est pas démontrée ; il est concevable qu'il choisisse le mensonge, et rien ne prouve le contraire. Dans *Uṣūl al-dīn* (folio 264), il va jusqu'à dire que la préoccupation principale doit être de réfuter cette revendication." },
+            { titre: "L'emprunt avicennien : le saut mental", t: "On peut, selon Ibn Sīnā, distinguer une connaissance immédiate d'une croyance conventionnelle par un saut mental : on se figure dépouillé de toutes les dispositions et opinions acquises. On constate alors qu'on ne peut douter que « deux est plus grand qu'un » (un principe premier, *awwalī*), mais qu'on douterait aisément de « mentir est mauvais », simple proposition largement admise (*qaḍiyya mashhūra*). Rāzī s'en sert d'abord, semble-t-il, par l'intermédiaire d'al-Ghazālī (sur la distinction des prémisses certaines et des prémisses admises, voir « Les cinq arts », dans « La logique arabe classique (manṭiq) »)." },
+            { titre: "La Nihāya : l'expérience est impossible", t: "Les muʿtazilites retournent l'épreuve : même libéré, par hypothèse, des conventions et des inclinations égocentriques, on choisirait de dire vrai. Rāzī va plus loin que ses prédécesseurs : il ne se contente pas de dire qu'on pourrait choisir de mentir et que l'énoncé « mentir est mauvais » n'est qu'une croyance conventionnelle ; il explique pourquoi l'expérience échoue. Depuis notre naissance, nous avons entendu que la vérité est bonne et le mensonge mauvais ; ces dispositions se sont enracinées au point de survivre à notre simple supposition de les écarter. Supposer qu'on est libre de ses habitudes n'est pas l'être : on éprouve le premier cas, alors que la preuve réclamerait le second." },
             { titre: "Le Sharḥ ʿUyūn al-ḥikma : le test avicennien aussi", t: "Dans cet ouvrage très tardif, Rāzī qualifie le test d'Ibn Sīnā d'argument très faible : les coutumes et les traits de caractère peuvent rendre certaines croyances communes aussi indubitables en nous que la connaissance a priori, et l'on peut examiner des exemples des deux sortes sans noter aucune différence de certitude personnelle. Shihadeh rattache ce pas à l'évolution de l'épistémologie de Rāzī en général, qui mène à un scepticisme modéré vers la fin de sa carrière (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme », domaine « Théorie de la connaissance »)." },
           ],
         },
         {
           b: "rem",
-          titre: "L'argument tourne contre ceux qui l'avaient emprunté",
-          t: "Il est instructif qu'une même idée serve à Rāzī, d'abord, à contester les évidences muʿtazilites (par le test d'Ibn Sīnā) et, ensuite, à contester le test lui-même. Ce qu'il retient est plus général : l'introspection ne suffit pas à distinguer ce qu'on sait de ce qu'on a appris à croire. C'est un argument sceptique contre toute prétention à une évidence morale, mais aussi contre toute prétention à distinguer sûrement les vérités a priori des opinions reçues.",
+          titre: "Du test avicennien à son abandon",
+          t: "Il est instructif que Rāzī ait d'abord employé le test d'Ibn Sīnā contre les évidences muʿtazilites, puis l'ait récusé lui-même. Ce qu'il retient est plus général : l'introspection ne suffit pas à distinguer ce qu'on sait de ce qu'on a appris à croire. C'est un argument sceptique contre toute prétention à une évidence morale, mais aussi contre toute prétention à distinguer sûrement les vérités a priori des opinions reçues.",
         },
         { b: "h", t: "Le tournant de la maturité : accepter l'évidence, contester le sens" },
         {
@@ -327,7 +322,7 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "def",
-          titre: "évidence d'un énoncé et explication de sa vérité",
+          titre: "évidence (badīha) d'un énoncé et explication de sa vérité",
           t: "L'**évidence** d'un énoncé tient à la manière dont on le connaît : sans intermédiaire, par la seule présence de ses termes dans l'esprit. L'**explication de sa vérité** tient à ce qui fait qu'il est vrai. On peut accorder la première et discuter la seconde : « l'injustice est mauvaise » est vrai, tout le monde le sait, mais pourquoi l'est-il ? En soi, par la nature de l'injustice ? Ou à cause des dommages qu'elle entraîne ? Cette seconde question est celle du fondement de la vérité (voir, dans les vérifacteurs, « Ce qui rend vrai »).",
         },
         { b: "h", t: "Le désaccord raisonnable" },
@@ -364,7 +359,7 @@ export const raziContreRealisme: Chapitre = {
           b: "retenir",
           t: [
             "Quatre évidences muʿtazilites : remercier le bienfaiteur, la brique et le lanceur, l'aveugle dans le désert, la véracité ; la dernière est étayée par l'expérience de pensée de la parité des conséquences.",
-            "Le jeune Rāzī nie que ces jugements soient immédiats ; il écarte aussi le test avicennien du saut mental, puis le rejette dans le *Sharḥ ʿUyūn al-ḥikma*.",
+            "Dans ses premières œuvres, Rāzī nie que ces jugements soient immédiats et s'aide du test avicennien du saut mental ; il rejette ce test dans le *Sharḥ ʿUyūn al-ḥikma*.",
             "Dans la *Nihāya*, il explique pourquoi l'expérience échoue : on ne peut supposer l'oubli de ses habitudes sans les conserver.",
             "À maturité, il accepte l'évidence de certains jugements et attaque ce qu'ils signifient : une chose est qu'un énoncé soit évident, une autre ce qui le rend vrai.",
             "Au désaccord invoqué contre l'évidence, Abū l-Ḥusayn répond par l'assentiment de la multitude ; Rāzī retourne l'argument : l'usage commun de « bon » et « mauvais » désigne bénéfice et préjudice.",
@@ -404,7 +399,7 @@ export const raziContreRealisme: Chapitre = {
           l: "prop",
           premisses: ["p → (q₁ ∨ q₂ ∨ q₃ ∨ q₄ ∨ q₅)", "¬q₁", "¬q₂", "¬q₃", "¬q₄", "¬q₅"],
           conclusion: "¬p",
-          legende: "L'élimination des cinq lectures. $p$ : la définition d'Abū l-Ḥusayn est intelligible. $q₁$ à $q₅$ : chacun des cinq sens possibles du mot lahu, retenu comme sens à la fois visé, pertinent, non tautologique et intelligible. La première prémisse affirme que, si la définition est intelligible, un de ces sens est le bon. Les cinq autres prémisses les écartent. La forme est valide ; la discussion porte sur l'exhaustivité de la liste (y a-t-il un sixième sens ?) et sur le détail de chaque élimination.",
+          legende: "L'élimination des cinq lectures. $p$ : la définition d'Abū l-Ḥusayn est intelligible. $q₁$ à $q₅$ : la lecture n° 1 à n° 5 de *lahu* (permission, capacité, attribut, tautologie, prohibition rationnelle) donne à la définition un sens acceptable. La première prémisse affirme que, si la définition est intelligible, l'une de ces lectures est la bonne. Les cinq autres prémisses les écartent. La forme est valide ; la discussion porte sur l'exhaustivité de la liste (y a-t-il un sixième sens ?) et sur le détail de chaque élimination.",
         },
         {
           b: "p",
@@ -433,14 +428,14 @@ export const raziContreRealisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "(a) Le sens lexical", t: "Ce qui est vrai et réel (*thābit*). Ce n'est pas ce qu'on veut dire en parlant de mériter un blâme." },
+            { titre: "(a) Le sens lexical", t: "Ce qui est vrai et réel (*thābit*). Ce n'est pas ce qu'on veut dire en parlant de mériter un blâme : sens écarté." },
             { titre: "(b) L'usage ordinaire (ʿurf)", t: "La croyance correcte et l'énoncé véridique. En ce sens, « mériter le blâme » voudrait dire quelque chose comme « le blâme est approprié » : on définit la bonté par la bonté, et on retombe dans le cercle." },
-            { titre: "(c) L'usage légal (ʿurf al-sharʿ)", t: "Toute circonstance de l'agent qui rend bon pour lui de produire un acte. Même défaut : le sens légal est celui d'une qualité de bonté." },
+            { titre: "(c) L'usage légal (ʿurf al-sharʿ)", t: "Toute circonstance de l'agent qui rend bon pour lui de produire un acte. Ce n'est pas non plus ce qu'on entend par « mériter » dans les définitions muʿtazilites : sens écarté." },
           ],
         },
         {
           b: "p",
-          t: "Les sens (a) et (c) ne peuvent pas convenir ; avec (b), la bonté est définie par la bonté, et Abū l-Ḥusayn retombe dans la circularité. La notion de mérite chez les ashʿarites est étudiée dans « Ḥusn et qubḥ : définitions et trois sens » ; sa face juridique (le mérite du châtiment) dans « Les cinq qualifications », en logique déontique.",
+          t: "Les sens (a) et (c) ne peuvent pas être ceux de « mériter » dans les définitions muʿtazilites ; si l'on retient (b), la bonté est définie par la bonté, et Abū l-Ḥusayn retombe dans la circularité. La notion de mérite chez les ashʿarites est étudiée dans « Ḥusn et qubḥ : définitions et trois sens » ; sa face juridique (le mérite du châtiment) dans « Les cinq qualifications », en logique déontique.",
         },
         {
           b: "rem",
@@ -461,7 +456,7 @@ export const raziContreRealisme: Chapitre = {
           l: "prop",
           premisses: ["p ∨ q", "p → r", "q → ¬s"],
           conclusion: "r ∨ ¬s",
-          legende: "Le dilemme du concept préalable. $p$ : les muʿtazilites entendent par « bon » et « mauvais » le bénéfice et le dommage. $q$ : ils entendent autre chose. $r$ : leur jugement évident est un jugement sur des concepts évidents mais subjectifs (bénéfice, dommage pour soi), ce qui n'est pas le réalisme. $s$ : le sens réaliste est conçu. Dans le premier cas, l'évidence est sauvée, mais le réalisme est perdu ; dans le second, le réalisme est préservé, mais son concept manque. Dans les deux cas, le réalisme évident est perdu. La forme est celle du dilemme constructif (voir « Arguments valides et sophismes formels »).",
+          legende: "Le dilemme du concept préalable. $p$ : les muʿtazilites entendent par « bon » et « mauvais » le bénéfice et le dommage. $q$ : ils entendent autre chose. $r$ : leur jugement évident porte sur des concepts subjectifs (bénéfice, dommage pour soi), ce qui n'est pas le réalisme. $s$ : le sens réaliste est conçu. Dans le premier cas, l'évidence est sauvée, mais le réalisme est perdu ; dans le second, le réalisme est préservé, mais son concept manque. Dans les deux cas, on ne garde pas à la fois le réalisme et l'évidence. La forme est celle du dilemme constructif (voir « Arguments valides et sophismes formels »).",
         },
         {
           b: "p",
@@ -494,7 +489,7 @@ export const raziContreRealisme: Chapitre = {
         { b: "h", t: "Les conditions de la douleur légitime" },
         {
           b: "p",
-          t: "Il cite la définition d'Abū l-Ḥusayn (dans un ouvrage que l'édition des *Maṭālib* nomme *Ghurar al-adilla*, avec une variante de titre ; *Maṭālib*, III, 353 ; cf. ʿAbd al-Jabbār, *al-Mughnī*, 13, 298, et Margaretha Heemskerk, *Suffering in Muʿtazilite Theology*). Selon « nos maîtres », une douleur devient **bonne** si elle remplit certaines conditions. En voici la liste, telle que Rāzī la rapporte ; la sixième est la plus difficile.",
+          t: "Il cite la définition d'Abū l-Ḥusayn (dans un ouvrage que l'édition des *Maṭālib* nomme *Ghurar al-adilla*, avec une variante de titre ; *Maṭālib*, III, 353 ; cf. ʿAbd al-Jabbār, *al-Mughnī*, 13, 298, et Margaretha Heemskerk, *Suffering in Muʿtazilite Theology*). Selon « nos maîtres », une douleur devient **bonne** si elle remplit certaines conditions. En voici la liste, telle que Rāzī la rapporte.",
         },
         {
           b: "liste",
@@ -510,7 +505,7 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Si la douleur remplit l'une de ces conditions, elle est bonne ; si aucune n'est remplie, c'est une injustice. L'injustice est donc restreinte aux dommages **immérités**, qui ne mènent pas à un bénéfice prépondérant, etc. Un commentaire de Shihadeh précise que la troisième condition concerne le dommage qu'on s'inflige à soi-même, les autres le dommage dirigé vers autrui. Un exemple de la sixième : celui qui expose un nourrisson à la neige. La douleur du froid est soit créée immédiatement par Dieu, soit engendrée par le froid de la neige ; mais la responsabilité en revient à l'agent humain, tandis que la préservation divine de l'habitat naturel reste bonne.",
+          t: "Si la douleur remplit l'une de ces conditions, elle est bonne ; si aucune n'est remplie, c'est une injustice. L'injustice est donc restreinte aux dommages **immérités**, qui ne mènent pas à un bénéfice prépondérant, etc. Selon Shihadeh, la cinquième condition semble viser le dommage dirigé vers autrui, la troisième celui qu'on s'inflige à soi-même. Un exemple de la sixième : celui qui expose un nourrisson à la neige. La douleur du froid est soit créée immédiatement par Dieu, soit engendrée par le froid de la neige ; mais la responsabilité en revient à l'agent humain, tandis que la préservation divine de l'habitat naturel reste bonne.",
         },
         { b: "h", t: "L'argument de la dépendance du dérivé" },
         {
@@ -525,13 +520,8 @@ export const raziContreRealisme: Chapitre = {
           legende: "La dépendance du dérivé. $p$ : la connaissance de l'essence de l'injustice (le principe) est discursive. $q$ : la connaissance que l'injustice est mauvaise (le dérivé) est immédiate. La première prémisse est la règle sur laquelle s'accordent les théologiens ; la seconde est établie par la complexité de la définition. La forme est celle du *modus ponens*. Le débat porte sur la seconde prémisse : faut-il avoir toute la définition pour avoir le concept ?",
         },
         {
-          b: "def",
-          titre: "évidence (badīha) d'un énoncé",
-          t: "Un énoncé est **évident par lui-même** quand il suffit que les deux concepts, sujet et prédicat, soient présents à l'esprit pour que sa vérité s'ensuive immédiatement, sans moyen terme syllogistique. Si l'un des deux concepts manque, aucun énoncé qui les unit ne peut être évident par lui-même.",
-        },
-        {
           b: "p",
-          t: "La conséquence est que le muʿtazilite dirait en réalité : « L'injustice, dont je ne sais pas ce que c'est, est évidente par elle-même et mauvaise. » C'est une réduction à l'absurde : on ne peut qualifier d'évident un attribut d'une chose dont on n'a pas le concept.",
+          t: "Un énoncé évident par lui-même n'exige que la présence à l'esprit de ses deux concepts, sujet et prédicat, sans moyen terme syllogistique ; si l'un des deux manque, aucun énoncé qui les unit ne peut l'être. La conséquence est que le muʿtazilite dirait en réalité : « L'injustice, dont je ne sais pas ce que c'est, est évidente par elle-même et mauvaise. » C'est une réduction à l'absurde : on ne peut qualifier d'évident un attribut d'une chose dont on n'a pas le concept.",
         },
         {
           b: "p",
@@ -596,7 +586,7 @@ export const raziContreRealisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Cette position coïncide avec la doctrine centrale de l'ashʿarisme : aucun jugement éthique cognitif ne peut porter sur Dieu, qui n'est soumis à aucune obligation d'accomplir, d'omettre, de commander ou d'interdire. Mais les fondements diffèrent.",
+          t: "Cette position coïncide avec la doctrine centrale de l'ashʿarisme : aucun jugement éthique cognitif ne peut porter sur Dieu, qui n'est soumis à aucune obligation d'accomplir, d'omettre, de commander ou d'interdire. Mais les fondements diffèrent (voir aussi « Ḥusn et qubḥ : définitions et trois sens » pour le volontarisme).",
         },
         {
           b: "cartes",
@@ -736,14 +726,10 @@ export const raziContreRealisme: Chapitre = {
           b: "p",
           t: "Les muʿtazilites ont élaboré des doctrines très développées sur la bonté des actes de Dieu : la création, l'obligation faite aux hommes (*taklīf*), la récompense et le châtiment de l'au-delà. Ils les tiennent pour compréhensibles. Rāzī les attaque par un éventail d'arguments : sceptiques, analogiques, paraboliques, *ad hominem* (*ilzām*). Les ashʿarites classiques s'en servaient déjà, de même que les falāsifa, notamment Abū Bakr al-Rāzī et Ibn Sīnā. Quelques exemples suffisent à voir la méthode ; les arguments *ilzāmī* sont définis dans « Al-Ījī : la raison ne fonde pas la valeur ».",
         },
-        { b: "h", t: "Un précédent : les trois frères d'al-Ashʿarī" },
+        { b: "h", t: "Un précédent : les trois frères" },
         {
-          b: "histoire",
-          titre: "Le débat d'al-Ashʿarī et d'al-Jubbāʾī",
-          t: [
-            "L'exemple le plus connu de ce genre d'argument est celui que l'on attribue à al-Ashʿarī contre son maître Abū ʿAlī al-Jubbāʾī : l'histoire de trois frères morts, l'un croyant et obéissant, l'autre impie, le troisième enfant mort avant l'âge de la responsabilité. Selon la version la plus répandue, al-Jubbāʾī donne au premier un haut rang dans le paradis, au deuxième l'enfer, et au troisième ni récompense ni peine ; al-Ashʿarī demande alors pourquoi Dieu n'a pas élevé l'enfant au rang du croyant, ce qui eût été meilleur pour lui, et la réponse, qui invoque le fait que Dieu savait que l'enfant, devenu adulte, aurait désobéi, est retournée contre al-Jubbāʾī par l'impie, qui demande pourquoi Dieu ne l'a pas fait mourir enfant.",
-            "Les rapporteurs varient sur les détails de l'histoire, et Shihadeh annonce lui-même une étude à part sur ce débat et sur l'usage qu'en fait Rāzī : on retient ici l'esprit de l'argument, qui oblige l'adversaire à appliquer à Dieu ses propres principes (le meilleur pour chacun, l'*aṣlaḥ*, voir « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) »).",
-          ],
+          b: "p",
+          t: "L'exemple le plus connu de ce genre d'argument est le dialogue prêté à al-Ashʿarī et à son maître al-Jubbāʾī sur trois frères morts (un croyant, un impie, un enfant) : il oblige l'adversaire à appliquer à Dieu ses propres principes, ceux du meilleur pour chacun (*aṣlaḥ*). Le récit, ses variantes et les réponses muʿtazilites sont dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) » ; Rāzī le rapporte dans les *Maṭālib* (III, 326), et Shihadeh annonce une étude à part sur l'usage qu'il en fait.",
         },
         { b: "h", t: "La bienfaisance divine : l'argument du plaisir et du besoin" },
         {
@@ -771,7 +757,7 @@ export const raziContreRealisme: Chapitre = {
           l: "prop",
           premisses: ["p", "p → q", "q → r"],
           conclusion: "r",
-          legende: "L'argument de la vanité du taklīf. $p$ : le taklīf est pénible pour l'homme, inutile à Dieu et non nécessaire au bien humain. $q$ : le taklīf est vain (*ʿabath*). $r$ : le taklīf est mauvais. La deuxième prémisse applique la définition de la vanité (un acte sans utilité) ; la troisième est le principe muʿtazilite qu'un acte vain est mauvais (Oliver Leaman a étudié la notion d'inutilité chez ʿAbd al-Jabbār). L'argument est valide, et il est *ad hominem* : il n'engage Rāzī que par les principes de l'adversaire.",
+          legende: "L'argument de la vanité du taklīf. $p$ : le taklīf est pénible pour l'homme, inutile à Dieu et non nécessaire au bien humain. $q$ : le taklīf est vain (*ʿabath*). $r$ : le taklīf est mauvais. La deuxième prémisse applique la définition de la vanité (un acte sans utilité) ; la troisième est le principe muʿtazilite qu'un acte vain est mauvais. L'argument est valide, et il est *ad hominem* : il n'engage Rāzī que par les principes de l'adversaire.",
         },
         {
           b: "p",
@@ -785,12 +771,12 @@ export const raziContreRealisme: Chapitre = {
         { b: "h", t: "La parabole du nageur : Abū Bakr al-Rāzī et al-Kaʿbī" },
         {
           b: "p",
-          t: "Parmi les arguments analogiques, Rāzī cite un débat entre Abū Bakr al-Rāzī (Rhazès, médecin et philosophe, m. 313/925 ou 320/932 selon les sources) et Abū l-Qāsim al-Kaʿbī al-Balkhī (m. 319/931), muʿtazilite de Bagdad, qui n'aurait pas su répondre aux arguments sur la théodicée et la justice divine (*Maṭālib*, III, 318-320 et IV, 419).",
+          t: "Parmi les arguments analogiques, Rāzī cite un débat entre Abū Bakr al-Rāzī (Rhazès, médecin et philosophe, m. vers 313/925 selon la datation la plus courante) et Abū l-Qāsim al-Kaʿbī al-Balkhī (m. 319/931), muʿtazilite de Bagdad, qui n'aurait pas su répondre aux arguments sur la théodicée et la justice divine (*Maṭālib*, III, 318-320 et IV, 419).",
         },
         {
           b: "ex",
           titre: "Le père et le fleuve",
-          t: "Abū Bakr al-Rāzī raconte qu'un père apprend à nager à son fils, puis l'oblige à traverser un fleuve, sachant que son fils choisira d'abandonner la nage au milieu du fleuve et de se noyer : le père est inconsidéré envers le bien-être de son fils. Al-Kaʿbī répond que l'analogie correcte est celle d'un père de nombreux fils, à qui il commande de traverser pour que chacun atteigne un bénéfice, sachant que seuls certains se noieront. Abū Bakr réplique que cette analogie ne vaut pour Dieu et les hommes que si trois conditions sont remplies : (1) le père n'est pas responsable de leur besoin initial de ce bénéfice ; (2) s'il sait avec certitude qui se noiera, il ne peut pas l'exclure du commandement ; (3) il ignore qu'il y aura globalement plus de dommage que de bénéfice, puisque seule une minorité traversera sauve. Or Dieu est responsable des besoins, connaît d'avance, et connaît le bilan : l'analogie échoue.",
+          t: "Abū Bakr al-Rāzī raconte qu'un père apprend à nager à son fils, puis l'oblige à traverser un fleuve, sachant que son fils choisira d'abandonner la nage au milieu du fleuve et de se noyer : le père est inconsidéré envers le bien-être de son fils. Al-Kaʿbī semble répondre que l'analogie correcte est celle d'un père de nombreux fils, à qui il commande de traverser pour que chacun atteigne un bénéfice, sachant que seuls certains se noieront. Abū Bakr réplique que cette analogie ne vaut pour Dieu et les hommes que si trois conditions sont remplies : (1) le père n'est pas responsable de leur besoin initial de ce bénéfice ; (2) s'il sait avec certitude qui se noiera, il ne peut pas l'exclure du commandement ; (3) il ignore qu'il y aura globalement plus de dommage que de bénéfice, puisque seule une minorité traversera sauve. Or Dieu est responsable des besoins, connaît d'avance, et connaît le bilan : l'analogie échoue.",
         },
         {
           b: "p",
@@ -799,13 +785,13 @@ export const raziContreRealisme: Chapitre = {
         { b: "h", t: "La véracité de Dieu sans qubḥ du mensonge" },
         {
           b: "p",
-          t: "Ayant rejeté l'objectivisme, les ashʿarites devaient aborder un problème crucial : prouver que Dieu est véridique et que la Révélation ne contient pas de mensonge, **sans** faire appel à l'autorité de la Révélation elle-même, ce qui serait circulaire et fidéiste, deux positions qu'aucun théologien musulman sérieux, avant l'époque moderne, n'accepterait. Il semblerait, comme le disent les muʿtazilites, qu'il faille admettre que mentir est intrinsèquement mauvais (ʿAbd al-Jabbār, *al-Mughnī*, 6/1, 67). Les ashʿarites classiques ont tenté une preuve non éthique. Les arguments d'al-Ījī sur ce même problème, et la discussion du miracle, sont dans « Dieu, obligation et mensonge divin » ; on suit ici le parcours de Rāzī.",
+          t: "Ayant rejeté l'objectivisme, les ashʿarites devaient aborder un problème crucial : prouver que Dieu est véridique et que la Révélation ne contient pas de mensonge, **sans** faire appel à l'autorité de la Révélation elle-même, ce qui serait circulaire. Il semblerait, comme le disent les muʿtazilites, qu'il faille admettre que mentir est intrinsèquement mauvais (ʿAbd al-Jabbār, *al-Mughnī*, 6/1, 67). Les ashʿarites classiques ont tenté une preuve non éthique. Les arguments d'al-Ījī sur ce même problème, et la discussion du miracle, sont dans « Dieu, obligation et mensonge divin » ; on suit ici le parcours de Rāzī.",
         },
         {
           b: "cartes",
           items: [
             { titre: "Bāqillānī et le premier Rāzī : un attribut de l'essence", t: "Le mensonge est inconcevable pour Dieu, non à cause de sa malice (*qubḥ*), mais parce qu'il Lui est impossible, par des preuves rationnelles ; la véracité est un attribut de son essence (al-Bāqillānī, *al-Tamhīd*). Rāzī le dit dans *Uṣūl al-dīn* (folio 268) : « bon » et « mauvais » sont des attributs des actes, tandis que la parole de Dieu est un attribut de son essence, prééternel, qui n'est attribué ni à la bonté ni à la malice." },
-            { titre: "Isfarāʾīnī et Rāzī : la parole intérieure", t: "Le discours intérieur (*kalām nafsī*) se rapporte à une chose conformément à la connaissance qu'on en a : il ne peut donc contenir de mensonge (argument qu'on rattache à Abū Isḥāq al-Isfarāʾīnī, et que reprend al-Juwaynī). Rāzī le reprend dans la *Nihāya* (folios 134b-136a) et le *Muḥaṣṣal* (434)." },
+            { titre: "Isfarāʾīnī et Rāzī : la parole intérieure", t: "Le discours intérieur (*kalām nafsī*, déjà vu plus haut) se rapporte à une chose conformément à la connaissance qu'on en a : il ne peut donc contenir de mensonge (argument qu'on rattache à Abū Isḥāq al-Isfarāʾīnī). Rāzī le cite dans la *Nihāya* (folios 134b-136a) et le *Muḥaṣṣal* (434)." },
             { titre: "Le Rāzī de la maturité : l'imperfection", t: "Le mensonge est une imperfection (*naqṣ*), et l'imperfection est inconcevable en Dieu. C'est la solution qu'il adopte dans ses œuvres tardives (*Muḥaṣṣal*, 434 ; *Tafsīr*, 3, 143 ; *Maṭālib*, 8, 99-100)." },
           ],
         },
@@ -843,7 +829,7 @@ export const raziContreRealisme: Chapitre = {
           t: [
             "Contre la bienfaisance divine, Rāzī argue que tout bénéfice suppose un besoin préalable, que le besoin est un dommage, et que le plaisir est proportionné au besoin : par les principes muʿtazilites, la création est donc vaine et mauvaise (argument *ilzāmī*).",
             "Contre le taklīf : pénible, inutile à Dieu, non nécessaire au bien humain, il est vain, donc mauvais selon les muʿtazilites. La parabole du nageur d'Abū Bakr al-Rāzī et al-Kaʿbī pose les conditions de l'analogie père-fils-Dieu ; l'inégalité des chances achève le raisonnement.",
-            "Véracité de Dieu : Bāqillānī et le premier Rāzī (attribut de l'essence), Isfarāʾīnī et Juwaynī (parole intérieure conforme au savoir), Rāzī tardif (le mensonge est une imperfection).",
+            "Véracité de Dieu : Bāqillānī et le premier Rāzī (attribut de l'essence), Isfarāʾīnī (parole intérieure conforme au savoir), Rāzī tardif (le mensonge est une imperfection).",
             "Le mensonge peut être verbal sans être intérieur : le lien entre savoir et énoncé ne tient que par la certitude inductive, que Rāzī distingue de la possibilité en droit.",
             "Juwaynī refuse l'argument de l'imperfection, qu'il juge objectiviste ; Rāzī l'adopte : le mensonge est une imperfection de l'essence, sans être intrinsèquement mauvais comme acte. Transition vers le perfectionnisme.",
           ],
@@ -863,7 +849,7 @@ export const raziContreRealisme: Chapitre = {
         o("Établir que « bon » et « mauvais » désignent strictement le commandement et l'interdiction de la Loi (le volontarisme).", "C'est le but positif des ashʿarites classiques. Rāzī le remplace par une théorie conséquentialiste de la valeur.", true),
         o("Réfuter que les termes de valeur désignent des attributs réels des actes.", "C'est le but négatif, que Rāzī conserve : il reste l'adversaire du réalisme muʿtazilite."),
         o("Soutenir que Dieu n'est soumis à aucune obligation.", "Rāzī le soutient aussi, mais par un autre fondement que le volontarisme."),
-        o("Reconnaître que la raison connaît la convenance à la nature.", "Les écoles s'accordent sur ce point ; ce n'est pas l'objet de la préoccupation que Rāzī abandonne."),
+        o("Admettre que le rationalisme éthique s'applique à Dieu comme aux hommes.", "Rāzī refuse tout jugement éthique cognitif sur Dieu ; ce n'est pas ce qu'il abandonne de la tradition ashʿarite."),
       ],
     },
     {
@@ -919,7 +905,7 @@ export const raziContreRealisme: Chapitre = {
       options: [
         o("Parce qu'agir pour un but, c'est chercher à se perfectionner par lui, ce qui suppose une imperfection, alors que Dieu est absolument parfait.", "C'est l'argument de la perfection divine.", true),
         o("Parce que tout but est mauvais.", "Rāzī ne dit pas que les buts sont mauvais ; il dit qu'agir pour un but est inconcevable en Dieu."),
-        o("Parce que Dieu ignore les conséquences de ses actes.", "Dieu est omniscient pour tous ; ce n'est pas la raison de l'argument."),
+        o("Parce que Dieu ignore les conséquences de ses actes.", "L'argument ne met pas en cause la science de Dieu ; il porte sur la perfection."),
         o("Parce que la Révélation l'interdit.", "L'argument est rationnel ; un recours à la Révélation serait d'ailleurs circulaire."),
       ],
     },
@@ -988,7 +974,7 @@ export const raziContreRealisme: Chapitre = {
       type: "vraifaux",
       affirmation: "Dans ses œuvres tardives (*Maṭālib*, *Sharḥ ʿUyūn al-ḥikma*), Rāzī refuse encore de reconnaître qu'un jugement moral puisse être immédiatement évident.",
       juste: false,
-      pourquoi: "C'est la stratégie de ses œuvres de jeunesse. À maturité, il admet que la connaissance de la bonté ou de la malice de certains actes soit immédiate, et il attaque ce que ces jugements signifient.",
+      pourquoi: "C'est la stratégie de ses premières œuvres. Plus tard, il admet que la connaissance de la bonté ou de la malice de certains actes soit immédiate, et il attaque ce que ces jugements signifient.",
     },
     {
       id: "e13",
@@ -997,7 +983,7 @@ export const raziContreRealisme: Chapitre = {
       type: "qcm",
       question: "Dans la carte de Rāzī (*Maṭālib*, III, 289), qui s'accorde sur le rationalisme éthique ?",
       options: [
-        o("Les muʿtazilites et les karrāmiyya.", "Ils tiennent que la raison juge du bon et du mauvais ; Rāzī lui-même l'accepte pour les hommes seulement.", true),
+        o("Les muʿtazilites et les karrāmiyya.", "Ils tiennent que la raison juge du bon et du mauvais, pour les hommes comme pour Dieu ; Rāzī ne l'admet, pour les hommes seulement, qu'au sens conséquentialiste.", true),
         o("Les falāsifa et les déterministes.", "Ils s'accordent, au contraire, sur la négation du rationalisme éthique."),
         o("Les ashʿarites classiques seulement.", "Ils nient le rationalisme éthique."),
         o("Rāzī pour tous les actes, divins et humains.", "Il l'applique aux hommes, au sens conséquentialiste, non à Dieu."),
@@ -1290,7 +1276,7 @@ export const raziContreRealisme: Chapitre = {
       question: "Quelle distinction permet à Rāzī de dire que le mensonge est une imperfection de Dieu sans être, comme acte, intrinsèquement mauvais ?",
       options: [
         o("La distinction entre le mauvais (*qabīḥ*), qui se dit d'un acte, et l'imparfait (*nāqiṣ*), qui se dit d'une essence.", "Le mensonge impliquerait une imperfection de l'essence de l'agent, sans que l'acte soit intrinsèquement mauvais : c'est la solution perfectionniste.", true),
-        o("La distinction entre le bon et l'utile.", "Elle sépare, chez ʿAbd al-Jabbār, le jugement moral du bénéfice ; ce n'est pas celle qui sert ici."),
+        o("La distinction entre le bon et l'utile.", "Elle ne sert pas ici : l'argument oppose un acte (le mensonge) à une essence (celle de Dieu), non le bon à l'utile."),
         o("La distinction entre parole verbale et parole intérieure.", "Elle intervient dans l'argument d'Isfarāʾīnī, non dans le passage à l'imperfection."),
         o("La distinction entre obligation et permission.", "Elle ne règle pas la question de la véracité divine."),
       ],

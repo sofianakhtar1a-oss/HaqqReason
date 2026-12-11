@@ -31,7 +31,7 @@ export const explicationHolismeValeurs: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Un sociologue qui construit un questionnaire, un historien qui reconstitue les raisons d'un acteur, un économiste qui modélise un marché ne font pas seulement des gestes de métier. Chacun suppose, sans toujours le dire, que la société est faite de telle manière (des individus, des groupes, des structures), qu'on peut la connaître de telle manière (en observant, en comprenant, en mesurant) et que certaines valeurs orientent ou non la recherche. Ce chapitre examine ces choix de fond. Il s'appuie surtout sur le numéro de la *Revue internationale des sciences sociales* (Unesco, vol. XXXVI, n° 4, 1984) consacré à l'épistémologie des sciences sociales : les articles d'Ernest Gellner, de Stefan Nowak, d'Emérita Quito et de Philippe Braillard y fournissent le fil, que complètent des auteurs plus anciens (Dilthey, Weber, Popper, Hempel, Merton…).",
+          t: "Un sociologue qui construit un questionnaire, un historien qui reconstitue les raisons d'un acteur, un économiste qui modélise un marché ne font pas seulement des gestes de métier. Chacun suppose, sans toujours le dire, que la société est faite de telle manière (des individus, des groupes, des structures), qu'on peut la connaître de telle manière (en observant, en comprenant, en mesurant) et que certaines valeurs orientent ou non la recherche. Aucune méthode (enquête par questionnaire, observation participante, étude de documents) n'est philosophiquement neutre : chacune suppose une certaine idée de ce qu'est la réalité sociale et de la manière de la connaître, et c'est la thèse de Nowak. Ce chapitre examine ces choix de fond. Il s'appuie surtout sur le numéro de la *Revue internationale des sciences sociales* (Unesco, vol. XXXVI, n° 4, 1984) consacré à l'épistémologie des sciences sociales : les articles d'Ernest Gellner, de Stefan Nowak, d'Emérita Quito et de Philippe Braillard y fournissent le fil, que complètent des auteurs plus anciens (Dilthey, Weber, Popper, Hempel, Merton…).",
         },
         {
           b: "def",
@@ -139,6 +139,14 @@ export const explicationHolismeValeurs: Chapitre = {
           titre: "Weber : sociologie compréhensive",
           t: "Pour Max Weber (1864-1920), la sociologie est la science qui veut comprendre par interprétation l'activité sociale, celle que l'acteur lie à un sens visé, et par là expliquer causalement son cours (*Économie et société*, publiée après sa mort, 1921-1922). Il y emploie des **types idéaux**, constructions conceptuelles volontairement épurées (le bureaucrate, l'entrepreneur capitaliste) qui servent de mesure aux cas réels. Il exige une double adéquation : *adéquation de sens* (l'interprétation est cohérente comme enchaînement de motifs) et *adéquation causale* (elle correspond à ce qui se passe effectivement, avec une fréquence qu'on peut établir).",
         },
+        {
+          b: "def",
+          titre: "idéaltype (type idéal), empathie, béhaviorisme",
+          t: [
+            "L'**idéaltype** de Weber (« L'objectivité de la connaissance dans les sciences et la politique sociales », 1904) est un tableau de pensée obtenu en accentuant unilatéralement certains traits d'une multitude de phénomènes isolés ; on ne le rencontre nulle part tel quel dans la réalité, et il ne vaut ni comme description ni comme modèle à imiter : il sert d'étalon pour mesurer l'écart des cas réels.",
+            "L'**empathie** est le fait de se mettre à la place d'autrui, de ressentir ce qu'il ressent ; ce n'est qu'un moyen possible du *Verstehen*, qui exige en outre l'interprétation du sens visé et la vérification causale. Le **béhaviorisme** (Watson, Skinner) n'étudie que les conduites observables et rejette le recours aux états mentaux internes : c'est le pôle opposé au *Verstehen* dans la dimension observationniste.",
+          ],
+        },
         { b: "h", t: "Expliquer par des lois : le modèle de Hempel" },
         {
           b: "def",
@@ -224,7 +232,7 @@ export const explicationHolismeValeurs: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Ernest Gellner (1925-1995, anthropologue et philosophe, professeur à la London School of Economics puis à Cambridge) pose dans « Le statut scientifique des sciences sociales » (1984) une question de fond : existe-t-il un argument qui démontre que l'étude de l'homme ne saurait être une science, ou ne l'être qu'en un sens radicalement différent ? Il en recense huit et les examine. Sa définition même de la « science » par ses conditions sociales est traitée dans le chapitre « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » ; on s'en tient ici aux huit objections.",
+          t: "Ernest Gellner (1925-1995, anthropologue et philosophe) pose dans « Le statut scientifique des sciences sociales » (1984) une question de fond : existe-t-il un argument qui démontre que l'étude de l'homme ne saurait être une science, ou ne l'être qu'en un sens radicalement différent ? Il en recense huit et les examine. Sa définition même de la « science » par ses conditions sociales est traitée dans le chapitre « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » ; on s'en tient ici aux huit objections.",
         },
         { b: "h", t: "Naturalisme et antinaturalisme" },
         {
@@ -252,22 +260,11 @@ export const explicationHolismeValeurs: Chapitre = {
         { b: "h", t: "L'argument de la signification" },
         {
           b: "p",
-          t: "C'est le plus riche philosophiquement. Il vient de Peter Winch (*The Idea of a Social Science*, 1958) et de Louch (*Explanation and Human Action*, 1966). Les significations proviennent de la « réserve sémantique » d'une culture ; une généralisation causale dont un maillon serait une classe d'actions est donc sans validité, et les comparaisons entre sociétés sont absurdes faute de mesure commune. Gellner le reconstruit ainsi.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Les liens causaux de la nature sont indépendants des significations culturelles. (prémisse 1)",
-            "Les actions se définissent par leur signification. (prémisse 2)",
-            "Les significations sont propres à une culture. (prémisse 3)",
-            "Les classes d'actions ne recoupent donc aucune catégorie naturelle. (de 2 et 3)",
-            "Aucune loi causale ne peut relier des classes d'actions : on ne peut que comprendre de l'intérieur. (conclusion)",
-          ],
+          t: "C'est le plus riche philosophiquement. Il vient de Peter Winch (*The Idea of a Social Science*, 1958) et de Louch (*Explanation and Human Action*, 1966). Les significations proviennent de la « réserve sémantique » d'une culture ; une généralisation causale dont un maillon serait une classe d'actions est donc sans validité, et les comparaisons entre sociétés sont absurdes faute de mesure commune. La reconstruction de l'argument (prémisse cachée sur les catégories naturelles) et la réfutation de Gellner (l'argument interdit seulement d'identifier les événements par leurs significations, non de supposer un déterminisme sous-jacent ; comparaison du spectateur de film) sont exposées dans « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société ».",
         },
         {
           b: "p",
-          t: "Les réponses viennent de Robin Horton (« Professor Winch on safari »), de Percy Cohen (1968) et de Gellner (« The new idealism », 1973). Sa propre réfutation, la plus originale, tient en une distinction : l'argument établit seulement l'impossibilité d'**identifier les événements par leurs significations**, non l'absence de déterminisme physique. Comparaison de Gellner : le spectateur d'un film sait que la suite est déterminée par les bobines, même si l'intrigue donne l'impression de choix. Les connexions significatives, qui donnent sens à l'histoire, seraient alors un épiphénomène. Nous ne savons pas que notre vie est ainsi, nous espérons que non, mais l'argument de la signification ne prouve pas qu'elle ne l'est pas.",
+          t: "Les autres réponses viennent de Robin Horton (« Professor Winch on safari »), de Percy Cohen (1968) et de Gellner (« The new idealism », 1973). Si la réfutation de Gellner est juste, les connexions significatives qui donnent sens à l'histoire seraient un épiphénomène : nous ne savons pas que notre vie est ainsi, et l'argument de la signification ne prouve pas qu'elle ne l'est pas.",
         },
         {
           b: "rem",
@@ -527,7 +524,7 @@ export const explicationHolismeValeurs: Chapitre = {
         },
         {
           b: "rem",
-          t: "Nowak souligne que la méthodologie marxiste est un cas différent : elle pose des questions marxistes avec des concepts spéciaux fondés sur une vision marxiste de la réalité. Ni l'harmonie ni le conflit ne sont vrais a priori ; le choix dépend du secteur étudié (voir la section sur les modèles ontologiques). Les dangers de l'explication par la fonction sont étudiés dans « Théorie explicative et taxinomie ».",
+          t: "Nowak souligne que la méthodologie marxiste est un cas différent : elle pose des questions marxistes avec des concepts spéciaux fondés sur une vision marxiste de la réalité. Ni l'harmonie ni le conflit ne sont vrais a priori ; le choix dépend du secteur étudié (voir la section sur les modèles ontologiques). Les dangers de l'explication par la fonction sont étudiés dans « Théorie explicative et taxinomie : l'exemple des relations internationales ».",
         },
       ],
     },

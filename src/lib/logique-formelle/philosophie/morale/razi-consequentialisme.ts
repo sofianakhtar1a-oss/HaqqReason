@@ -68,7 +68,7 @@ export const raziConsequentialisme: Chapitre = {
           b: "def",
           titre: "jawr, ʿadl, ḥikma : le sens lexical non moral",
           t: [
-            "Selon al-Ashʿarī (m. vers 324/935), rapporté par Ibn Fūrak (m. 406/1015) dans le *Mujarrad maqālāt al-Ashʿarī*, **jawr** (injustice, déviation) ne signifie pas « mauvais » : c'est, en langue, s'écarter de la norme et de la mesure établie, qu'il y ait obligation ou non. La flèche qui *dévie* (*jāra*) de la cible commet un jawr au sens propre, bien qu'elle n'obéisse à aucune obligation.",
+            "Selon al-Ashʿarī (m. vers 324/936), rapporté par Ibn Fūrak (m. 406/1015) dans le *Mujarrad maqālāt al-Ashʿarī*, **jawr** (injustice, déviation) ne signifie pas « mauvais » : c'est, en langue, s'écarter de la norme et de la mesure établie, qu'il y ait obligation ou non. La flèche qui *dévie* (*jāra*) de la cible commet un jawr au sens propre, bien qu'elle n'obéisse à aucune obligation.",
             "**ʿAdl** (justice) est de même l'équilibre (*iʿtidāl*) et la rectitude (*istiwāʾ*) en toute chose, sans excès ni défaut. Abū Isḥāq al-Isfarāʾinī (m. 418/1027) va plus loin : la justice est de mettre chaque chose à sa juste place, et c'est le sens fondamental de ḥusn ; l'injustice est de la mettre ailleurs, sens fondamental de qubḥ.",
           ],
         },
@@ -104,7 +104,7 @@ export const raziConsequentialisme: Chapitre = {
           b: "liste",
           num: true,
           items: [
-            "Si « avantageux » signifiait « sage », la qualité s'appliquerait à tout sujet par relation : ce qui est sage pour x serait avantageux pour x (les qualités relatives, *iḍāfāt wa-nisab*, se transmettent ainsi).",
+            "Si « avantageux » signifiait « sage », tout ce qui est sage serait avantageux pour l'agent ou pour celui qui en est l'objet (« avantageux » est une qualité relative, *iḍāfa*, qui dit un rapport à un sujet).",
             "Or la corruption des corps par la maladie, le mal, la mort, la torture dans le feu, avec leurs douleurs et leurs dommages, relève de ce qui est vrai, sage et correct, et n'est ni avantageuse ni plus avantageuse pour l'agent ou pour celui qui en est l'objet.",
             "Donc « avantageux » et « sage, correct, vrai » ne sont pas équivalents.",
           ],
@@ -121,14 +121,13 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Le volontarisme légal : les formules des anciens" },
         {
           b: "p",
-          t: "La théorie du commandement divin des ashʿarites et son argument contrefactuel (si Dieu avait ordonné le mensonge, il serait bon) sont présentés dans « Ḥusn et qubḥ : définitions et trois sens ». On ne retient ici que les formules des anciens, qui serviront de point de départ à Rāzī.",
+          t: "La théorie du commandement divin des ashʿarites, son argument contrefactuel (si Dieu avait ordonné le mensonge, il serait bon, selon al-Ashʿarī) et les thèses d'al-Bāqillānī sont présentés dans « Ḥusn et qubḥ : définitions et trois sens ». On ne retient ici que deux formules d'anciens, qui serviront de point de départ à Rāzī.",
         },
         {
           b: "cartes",
           items: [
             { titre: "Ibn Fūrak", t: "Le mauvais est mauvais en vertu de la **relation de l'interdiction de Dieu à son égard** (*taʿalluq nahy Allāh ʿanhu*). Dire que notre acquisition (*kasb*) est « bien faite par nous » revient à dire qu'elle est commandée par Dieu." },
             { titre: "Al-Juwaynī", t: "Dans *al-Irshād*, « bon » est ce dont la Loi présente l'éloge pour celui qui l'accomplit, « obligatoire » ce dont elle présente un commandement catégorique. Le bon n'est pas une qualité surajoutée à l'acte que la Loi ferait connaître : c'est cette présentation même." },
-            { titre: "Al-Ashʿarī", t: "Dans *al-Lumaʿ*, la plupart des mensonges sont mauvais non en soi mais parce que Dieu les interdit ; si Dieu en décidait autrement, mentir serait bon et obligatoire." },
           ],
         },
         {
@@ -158,7 +157,7 @@ export const raziConsequentialisme: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Al-Juwaynī (m. 478/1085)", t: "Dans une œuvre tardive, *al-ʿAqīda al-Niẓāmiyya*, il lie la valeur au bénéfice et au dommage." },
-            { titre: "Al-Rāghib al-Iṣfahānī", t: "Moraliste dont la date de mort est incertaine (au tournant des Vᵉ-VIᵉ/XIᵉ-XIIᵉ siècles) ; dans *al-Dharīʿa ilā makārim al-sharīʿa*, nul acte n'est bon en soi." },
+            { titre: "Al-Rāghib al-Iṣfahānī", t: "Moraliste dont la date de mort est incertaine (entre le début du Vᵉ/XIᵉ et le début du VIᵉ/XIIᵉ siècle) ; dans *al-Dharīʿa ilā makārim al-sharīʿa*, nul acte n'est bon en soi." },
             { titre: "Al-Ghazālī (m. 505/1111)", t: "Dans *al-Iqtiṣād fī l-iʿtiqād*, la bonté n'a pas d'autre sens que l'accord avec le but de l'agent." },
             { titre: "Réception", t: "Influence limitée sur le kalām ultérieur ; le volontarisme classique reste dominant jusqu'à Rāzī." },
           ],
@@ -179,7 +178,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le passage ne mentionne plus la définition légale. Shihadeh note que l'article classique de George Hourani sur la critique ashʿarite de l'éthique muʿtazilite porte sur l'*Irshād*, non sur la *Niẓāmiyya* : la tendance téléologique d'al-Juwaynī est donc restée dans l'ombre. Pour son autre texte, le sens naturel de ḥusn, voir « Ḥusn et qubḥ : définitions et trois sens ».",
+          t: "Le passage ne mentionne plus la définition légale. Selon Shihadeh, les études classiques de la critique ashʿarite de l'éthique muʿtazilite s'appuient surtout sur l'*Irshād*, non sur la *Niẓāmiyya* : la tendance téléologique d'al-Juwaynī est donc restée dans l'ombre. Pour son autre texte, le sens naturel de ḥusn, voir « Ḥusn et qubḥ : définitions et trois sens ».",
         },
         { b: "h", t: "Al-Rāghib al-Iṣfahānī : les falāsifa et les soufis" },
         {
@@ -215,7 +214,7 @@ export const raziConsequentialisme: Chapitre = {
           t: [
             "(a) Ce qui s'accorde à un but, proche ou lointain.",
             "(b) Ce qui s'accorde à un but dans l'au-delà, que la Loi a tenu pour bon (encouragé et promis de récompenser) : c'est le sens technique des ashʿarites.",
-            "(c) Un sens technique relatif à Dieu : « l'acte de Dieu est bon », quel qu'il soit, bien que Dieu n'ait aucun but, car l'acte n'entraîne pour Lui aucune conséquence ni aucun blâme : Il agit dans son royaume, sans associé. Al-Ghazālī donne ensuite la définition ashʿarite de la sagesse : la perfection de la science et de l'action.",
+            "(c) Un sens technique relatif à Dieu : « l'acte de Dieu est bon », quel qu'il soit, bien que Dieu n'ait aucun but, car l'acte n'entraîne pour Lui aucune conséquence ni aucun blâme : Il agit dans son royaume, sans associé.",
           ],
         },
         {
@@ -230,11 +229,11 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Réception : un volontarisme qui résiste" },
         {
           b: "p",
-          t: "Le conséquentialisme d'al-Ghazālī n'a que peu influencé le kalām ultérieur. Le volontarisme classique est défendu par al-Shahrastānī (m. 548/1153, *Nihāyat al-aqdām*) et par le jeune Rāzī lui-même. Dans son *Uṣūl al-dīn*, ce dernier écrit, en substance, que rien n'est bon en soi ni dans sa catégorie : bonté, malveillance, obligation, interdiction, recommandation, déconseil et permission dépendent des paroles du Législateur ; le bon est ce dont la Loi fait l'éloge, le mauvais ce dont elle fait le blâme.",
+          t: "Le conséquentialisme d'al-Ghazālī n'a que peu influencé le kalām ultérieur. Le volontarisme classique est défendu par al-Shahrastānī (m. 548/1153, *Nihāyat al-iqdām*) et par le jeune Rāzī lui-même. Dans son *Uṣūl al-dīn*, ce dernier écrit, en substance, que rien n'est bon en soi ni dans sa catégorie : bonté, malveillance, obligation, interdiction, recommandation, déconseil et permission dépendent des paroles du Législateur ; le bon est ce dont la Loi fait l'éloge, le mauvais ce dont elle fait le blâme.",
         },
         {
           b: "p",
-          t: "Ce passage a une portée philosophique au-delà du droit : les **cinq statuts** (wājib, mandūb, mubāḥ, makrūh, ḥarām), étudiés comme système de normes dans « Les cinq qualifications » (logique déontique), reçoivent ici une thèse métaéthique : ce sont des jugements du Législateur, non des propriétés des actes. Jusqu'à Rāzī, l'éthique déontologique reste dominante chez les muʿtazilites comme chez les ashʿarites.",
+          t: "Ce passage a une portée philosophique au-delà du droit : les **cinq statuts** (wājib, mandūb, mubāḥ, makrūh, ḥarām), étudiés comme système de normes dans « Les cinq qualifications » (logique « Logique déontique »), reçoivent ici une thèse métaéthique : ce sont des jugements du Législateur, non des propriétés des actes. Jusqu'à Rāzī, l'éthique déontologique reste dominante chez les muʿtazilites comme chez les ashʿarites.",
         },
         {
           b: "retenir",
@@ -260,7 +259,7 @@ export const raziConsequentialisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "(a) Convenance à la disposition", t: "*Mulāʾama* ou *munāfara* par rapport à la disposition naturelle (*ṭabʿ*). Sens **rationnel** (*ʿaqlī*) : la valeur est l'accord de l'objet avec ce que l'agent aime ou fuit. Chez Rāzī, c'est l'éthique de l'**action** : le subjectivisme (section « Théorie de la valeur de Rāzī »)." },
+            { titre: "(a) Convenance à la disposition", t: "*Mulāʾama* ou *munāfara* par rapport à la disposition naturelle (*ṭabʿ*). Sens **rationnel** (*ʿaqlī*) : la valeur est l'accord de l'objet avec ce que l'agent aime ou fuit. Chez Rāzī, c'est l'éthique de l'**action** : le subjectivisme (section « La théorie de la valeur de Rāzī »)." },
             { titre: "(b) Perfection et imperfection", t: "Attribut de perfection (*kamāl*) ou d'imperfection (*naqṣ*). Sens **rationnel**. C'est le **perfectionnisme** de Rāzī, traité dans « Rāzī perfectionniste : vertu, perfection et prophétie »." },
             { titre: "(c) Récompense, punition, éloge, blâme", t: "Ce qui entraîne récompense ou punition (*thawāb*, *ʿiqāb*), éloge ou blâme (*madḥ*, *dhamm*). Sens **légal** (*sharʿī*) pour les ashʿarites, par opposition aux muʿtazilites pour qui il est rationnel. C'est la **position légale**, qui garde la normativité de la Loi." },
           ],
@@ -295,7 +294,7 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Concevoir et affirmer" },
         {
           b: "p",
-          t: "Une objection muʿtazilite s'appuie sur la théorie de la connaissance. Si la bonté et la malveillance n'étaient pas connues par la raison, nous ne pourrions pas les connaître après la Loi, car l'affirmation (*taṣdīq*) d'un jugement suppose la conception (*taṣawwur*) de ses termes ; donc la base du ḥusn et du qubḥ est connue par la raison. La distinction entre *taṣawwur* et *taṣdīq* est présentée dans « Concept et jugement » (logique arabe).",
+          t: "Une objection muʿtazilite s'appuie sur la théorie de la connaissance. Si la bonté et la malveillance n'étaient pas connues par la raison, nous ne pourrions pas les connaître après la Loi, car l'affirmation (*taṣdīq*) d'un jugement suppose la conception (*taṣawwur*) de ses termes ; donc la base du ḥusn et du qubḥ est connue par la raison. La distinction entre *taṣawwur* et *taṣdīq* est présentée dans « Concept et jugement » (logique « La logique arabe classique (manṭiq) »).",
         },
         {
           b: "p",
@@ -405,36 +404,15 @@ export const raziConsequentialisme: Chapitre = {
           b: "p",
           t: "Un déplacement s'opère entre les premières œuvres et les dernières. Dans l'*Ishāra*, la valeur est affaire de **but** (*gharaḍ*) : un état extérieur que l'on atteint ou que l'on attend. Avec sa théorie psychologique de l'action, le Rāzī tardif abandonne ce critère et définit la valeur par l'accord ou le désaccord avec la **disposition** (*ṭabʿ*) : *Nihāya*, fol. 195a ; *Muḥaṣṣal* ; *Arbaʿīn*, 246, où il note que nous savons en nous que certaines choses sont agréables à notre disposition, d'autres désagréables, le plaisir et ce qui y mène étant agréables, la douleur et ce qui y mène désagréables. Le passage du but au **motif** (*dāʿī*) est celui de la théorie du motif, exposée dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action » ; ce qui compte ici est que la valeur devient une affaire de psychologie : ce que l'agent perçoit en lui comme attrait ou répulsion.",
         },
-        { b: "h", t: "Pourquoi le plaisir et la douleur : l'arrêt de la régression" },
+        { b: "h", t: "Plaisir et douleur, fins dernières : un rappel" },
         {
           b: "p",
-          t: "Rāzī ne se contente pas de poser le plaisir et la douleur comme bases de la valeur : il les démontre. L'argument (*Maṭālib*, 3, 348) est un argument d'arrêt de régression, dont « Ḥusn et qubḥ : définitions et trois sens » donne la forme abrégée ; voici son développement.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Nous savons immédiatement que nous recherchons certaines choses et en repoussons d'autres.",
-            "Ces inclinations dépendent d'autres inclinations, ou non.",
-            "Si elles en dépendent toujours, on a une régression infinie ou un cercle, tous deux inconcevables.",
-            "Donc il y a une chose recherchée en soi, et une autre haïe en soi.",
-            "Après examen, rien n'est recherché en soi hors le plaisir et la joie (ou la prévention de la douleur et du chagrin) ; rien n'est haï en soi hors la douleur et le chagrin (ou la prévention du plaisir et de la joie).",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "Un argument en deux étages",
-          t: "Les quatre premiers temps établissent seulement qu'il existe des fins dernières, par le schéma aristotélicien de l'arrêt de la régression (la fin désirée pour elle-même, *Éthique à Nicomaque*, I, 1-2). Le cinquième temps est une **enquête** par élimination (« après examen ») : il affirme que le plaisir et la douleur sont les seules fins dernières, et cette affirmation, que la tradition aristotélicienne ne partageait pas (Aristote tient le bonheur, non le plaisir, pour la fin), est le vrai enjeu de l'hédonisme de Rāzī. Les critiques de l'hédonisme (le plaisir seul est-il désiré pour lui-même ?) s'appliquent donc au cinquième temps, non au schéma.",
-        },
-        { b: "h", t: "Quel plaisir ? Un hédonisme hiérarchisé" },
-        {
-          b: "p",
-          t: "Le mot « plaisir » (*ladhdha*) se restreint souvent au plaisir physique. Quand Rāzī pose plaisir et douleur comme bases des attitudes morales, il vise le plaisir et la douleur en général, quel qu'en soit le type. Il nomme **joie** (*surūr*) le plaisir non physique, **chagrin** (*ghamm*) la douleur non physique. Lequel l'emporte, plaisir ou joie ? Cela varie d'âme à âme : certaines préfèrent le plaisir corporel, d'autres la joie (*Maṭālib*, 3, 24). L'hédonisme de Rāzī n'est donc pas grossier : il admet une hiérarchie des plaisirs. La nature du plaisir, la thèse du soulagement et le pessimisme qui en résulte sont étudiés dans « Rāzī : plaisir, douleur et pessimisme ».",
+          t: "La thèse que le plaisir et la joie sont seuls recherchés en eux-mêmes, la douleur et le chagrin seuls fuis en eux-mêmes, est exposée dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action » ; sa forme par arrêt de la régression (*Maṭālib*), dans « Ḥusn et qubḥ : définitions et trois sens ». On n'en retient que ce qui sert la théorie de la valeur : la régression établit seulement qu'il existe des fins dernières, et c'est l'examen par élimination qui affirme qu'il n'y en a que deux, de sorte que les critiques de l'hédonisme visent ce dernier pas. Plaisir et douleur s'entendent au sens large (joie et chagrin non physiques compris) ; ce qui l'emporte, du plaisir corporel ou de la joie, varie d'âme à âme (*Maṭālib*, 3, 24) : cet hédonisme admet une hiérarchie des plaisirs. La nature du plaisir, la thèse du soulagement et le pessimisme qui en résulte sont étudiés dans « Rāzī : plaisir, douleur et pessimisme ».",
         },
         { b: "h", t: "Les degrés de la valeur" },
         {
           b: "p",
-          t: "Si la valeur est un bilan de bénéfices et de dommages, elle a des degrés. Rāzī applique ici les mêmes facteurs et les mêmes divisions que pour la motivation : du côté du dommage, le dommage propre, la privation d'un bénéfice, la suppression de ce qui prévient le dommage ; du côté du bénéfice, le bénéfice propre, la prévention d'un dommage, la suppression de ce qui prévient le bénéfice.",
+          t: "Si la valeur est un bilan de bénéfices et de dommages, elle a des degrés : les trois types de dommage et les trois types de bénéfice, qui servent déjà au calcul des motifs, s'appliquent ici tels quels (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »).",
         },
         {
           b: "ex",
@@ -466,7 +444,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Il va plus loin avec un argument qui accepte l'évidence pour la retourner (*Maṭālib*, 3, 347). Si « la bienfaisance est bonne » signifie qu'elle est appréciée par la disposition et désirée par l'âme, car elle cause des bénéfices, alors c'est vrai et connu immédiatement. Si « la faute est mauvaise » signifie qu'elle est haïe de la disposition, cause de douleurs et de chagrins, de même. Donc bonté et malveillance s'interprètent (*mufassar*) par bénéfice, dommage, avantage, désavantage ; elles ne sont pas des propriétés intrinsèques. L'accord général des hommes n'est pas une preuve d'intrinsécalité. Le détail de la critique de l'évidence morale revient à « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
+          t: "Il va plus loin : il accepte l'évidence pour la retourner (*Maṭālib*, 3, 347). Si « bon » et « mauvais » signifient bénéfice et dommage pour soi, les jugements moraux évidents sont vrais et immédiats, mais subjectifs ; si les muʿtazilites veulent dire autre chose, ce sens n'est même pas conçu. Cet argument du concept préalable est exposé dans « Rāzī contre le réalisme muʿtazilite et éthique divine », qui traite le détail de la critique de l'évidence morale.",
         },
         {
           b: "def",
@@ -478,12 +456,12 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Les rapprochements modernes sont l'**émotivisme** (A. J. Ayer, *Language, Truth and Logic*, 1936 ; C. L. Stevenson, *Ethics and Language*, 1944) et le **prescriptivisme** (R. M. Hare, *The Language of Morals*, 1952). Les cinq arts (démonstration, dialectique, rhétorique, poétique, sophistique) et la place des prémisses « célèbres » sont présentés dans « Les cinq arts » (logique arabe) ; les théories modernes dans « Métaéthique, valeurs et faits ». Shihadeh note un trait propre à Rāzī : il prend cette thèse plus au sérieux qu'Ibn Sīnā lui-même. Il cite le *Shifāʾ* (partie sur la démonstration) : si le chercheur de savoir dit « ceci est noble, cela vil », sache qu'il est confus. Puis il reproche à Ibn Sīnā d'user lui-même de cette prémisse rhétorique dans une discussion scientifique : le principe du « plus noble d'abord » dans la théorie de l'émanation (*Sharḥ al-Ishārāt*, 2, 50). La rhétorique a ses lieux, mais non la science objective.",
+          t: "Les rapprochements modernes sont l'**émotivisme** (A. J. Ayer, *Language, Truth and Logic*, 1936 ; C. L. Stevenson, *Ethics and Language*, 1944) et le **prescriptivisme** (R. M. Hare, *The Language of Morals*, 1952). Les cinq arts (démonstration, dialectique, rhétorique, poétique, sophistique) et la place des prémisses « célèbres » sont présentés dans « Les cinq arts » (logique « La logique arabe classique (manṭiq) ») ; les théories modernes dans « Métaéthique, valeurs et faits ». Shihadeh note un trait propre à Rāzī : il prend cette thèse plus au sérieux qu'Ibn Sīnā lui-même. Il cite le *Shifāʾ* (partie sur la démonstration) : si le chercheur de savoir dit « ceci est noble, cela vil », sache qu'il est confus. Puis il reproche à Ibn Sīnā d'user lui-même de cette prémisse rhétorique dans une discussion scientifique : le principe du « plus noble d'abord » dans la théorie de l'émanation (*Sharḥ al-Ishārāt*, 2, 50). La rhétorique a ses lieux, mais non la science objective.",
         },
         {
           b: "piege",
           titre: "« Émotiviste » : une étiquette à manier avec soin",
-          t: "Shihadeh qualifie la théorie de Rāzī d'émotionniste et de non cognitiviste : les énoncés moraux expriment des inclinations non rationnelles, et « le mensonge est mauvais » signifie « je déteste le mensonge » ou « il m'est répulsif ». Mais il faut distinguer deux lectures de « je déteste le mensonge ». Si l'énoncé *rapporte* mon aversion, il est vrai ou faux : c'est un subjectivisme, et il est cognitiviste. S'il l'*exprime*, il n'est ni vrai ni faux : c'est l'émotivisme. Les textes de Rāzī, qui parlent de « bon pour » et de « signifier », penchent vers la première lecture ; ceux qui parlent de persuasion et de rhétorique, vers la seconde. D'autres étiquettes accompagnent celle-là : subjectivisme, égoïsme (psychologique et éthique), hédonisme.",
+          t: "Shihadeh qualifie la théorie de Rāzī d'émotiviste et de non cognitiviste : les énoncés moraux expriment des inclinations non rationnelles, et « le mensonge est mauvais » signifie « je déteste le mensonge » ou « il m'est répulsif ». Mais il faut distinguer deux lectures de « je déteste le mensonge ». Si l'énoncé *rapporte* mon aversion, il est vrai ou faux : c'est un subjectivisme, et il est cognitiviste. S'il l'*exprime*, il n'est ni vrai ni faux : c'est l'émotivisme. Les textes de Rāzī, qui parlent de « bon pour » et de « signifier », penchent vers la première lecture ; ceux qui parlent de persuasion et de rhétorique, vers la seconde. D'autres étiquettes accompagnent celle-là : subjectivisme, égoïsme (psychologique et éthique), hédonisme.",
         },
         { b: "h", t: "Pour Dieu : aucune valeur rationnelle" },
         {
@@ -508,7 +486,7 @@ export const raziConsequentialisme: Chapitre = {
           t: [
             "Pour Rāzī, ḥusn et qubḥ = bénéfice et dommage (bonté d'un acte = ce qui mène à un bénéfice prépondérant) ; même chose pour khayr, maṣlaḥa, sharr, mafsada.",
             "La valeur passe du but (*gharaḍ*) à l'accord avec la disposition (*ṭabʿ*) quand Rāzī adopte sa psychologie du motif.",
-            "Preuve : toute inclination dépendant d'une autre mène à une régression ; il y a donc des fins dernières ; après examen, ce sont le plaisir et la joie (et leurs contraires).",
+            "Le plaisir et la joie (et leurs contraires) sont les fins dernières (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action ») : la régression établit qu'il y a des fins dernières, l'élimination qu'il n'y en a que deux.",
             "Le « rationalisme » de Rāzī ne dit que ceci : les valeurs sont perçues par l'esprit, non fixées par la Loi. Il n'est ni cognitiviste ni réaliste au sens muʿtazilite.",
             "Avec Ibn Sīnā : « le mensonge est mauvais » est une mashhūra, et les prédicats de valeur sont rhétoriques (khaṭābī).",
             "Pour Dieu, qui n'éprouve ni plaisir ni douleur, il n'y a pas de ḥusn ni de qubḥ rationnels.",
@@ -548,12 +526,12 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Les mutakallimūn précédents traitaient la réflexion comme une forme d'action à laquelle s'applique un jugement, celui d'obligation (*wujūb*). L'explication courante est la suivante : connaître Dieu est obligatoire et ne s'atteint que par la réflexion ; or ce qui est la base d'une obligation catégorique et relève de la capacité de l'obligé est obligatoire. C'est l'application d'un principe des *uṣūl al-fiqh* : ce sans quoi l'obligatoire ne s'accomplit pas est lui-même obligatoire (*mā lā yatimmu l-wājib illā bihi fa-huwa wājib*). Rāzī suit la logique du principe, mais déplace le fondement : c'est le commandement de la Révélation qui rend la connaissance de Dieu obligatoire, et la réflexion par ricochet.",
+          t: "Les mutakallimūn précédents traitaient la réflexion comme une forme d'action à laquelle s'applique un jugement, celui d'obligation (*wujūb*). L'explication courante est la suivante : connaître Dieu est obligatoire et ne s'atteint que par la réflexion ; or ce sans quoi un devoir catégorique, à la portée de l'obligé, ne peut s'accomplir est lui-même obligatoire. C'est l'application d'un principe des *uṣūl al-fiqh* : ce sans quoi l'obligatoire ne s'accomplit pas est lui-même obligatoire (*mā lā yatimmu l-wājib illā bihi fa-huwa wājib*). Rāzī suit la logique du principe, mais déplace le fondement : c'est le commandement de la Révélation qui rend la connaissance de Dieu obligatoire, et la réflexion par ricochet.",
         },
         {
           b: "piege",
           titre: "Une difficulté pour l'apologétique",
-          t: "Si l'obligation de réfléchir ne vient que de la Révélation, comment fonder la Révélation par la réflexion ? Un adversaire dira qu'on n'est pas obligé de s'enquérir de la prophétie avant d'y croire. Une réponse possible, dans le cadre de la théorie de Rāzī (c'est une reconstruction, non une citation), passe par la prudence : la crainte d'un dommage éventuel (la punition de l'au-delà annoncée par le prophète) rend l'examen rationnellement nécessaire, sans qu'il faille un devoir moral préalable. C'est précisément la notion d'obligation prudentielle étudiée ci-dessous. Sur la place de la certitude dans l'apologétique de Rāzī, voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » (domaine « Philosophie de la connaissance »).",
+          t: "Si l'obligation de réfléchir ne vient que de la Révélation, comment fonder la Révélation par la réflexion ? Un adversaire dira qu'on n'est pas obligé de s'enquérir de la prophétie avant d'y croire. Une réponse possible, dans le cadre de la théorie de Rāzī (c'est une reconstruction, non une citation), passe par la prudence : la crainte d'un dommage éventuel (la punition de l'au-delà annoncée par le prophète) rend l'examen rationnellement nécessaire, sans qu'il faille un devoir moral préalable. C'est précisément la notion d'obligation prudentielle étudiée ci-dessous. Sur la place de la certitude dans l'apologétique de Rāzī, voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » (domaine « Théorie de la connaissance »).",
         },
         { b: "h", t: "Le wājib prudentiel" },
         {
@@ -566,7 +544,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Hourani ajoute une remarque de fond : toute théorie dans laquelle l'obligation est entièrement liée à l'intérêt de l'agent substitue à l'obligation un concept différent. Une obligation prudentielle n'est pas une obligation morale ; elle ressemble à l'**impératif hypothétique** de Kant (« si tu veux la fin, veux les moyens », *Fondements de la métaphysique des mœurs*, 1785), qu'il distingue de l'impératif catégorique : voir « Déontologie et conséquentialisme ». Le « devoir » de Rāzī est de la seconde sorte : on doit éviter la punition *si l'on veut éviter la douleur*, et tout agent le veut.",
+          t: "Hourani ajoute une remarque de fond : toute théorie dans laquelle l'obligation est entièrement liée à l'intérêt de l'agent substitue à l'obligation un concept différent. Une obligation prudentielle n'est pas une obligation morale ; elle ressemble à l'**impératif hypothétique** de Kant (*Fondements de la métaphysique des mœurs*, 1785), que « Déontologie et conséquentialisme » distingue de l'impératif catégorique. Le « devoir » de Rāzī est du premier type, celui qui vaut sous condition d'une fin : on doit éviter la punition *si l'on veut éviter la douleur*, et tout agent le veut.",
         },
         { b: "h", t: "De l'égoïsme psychologique à l'égoïsme éthique" },
         {
@@ -584,7 +562,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Rāzī juge superflu de justifier cette norme prudentielle. La critique évidente, que Shihadeh formule, est celle de l'inférence de l'être au devoir-être : de « chacun cherche son plaisir » à « chacun doit le chercher ». Hume la dénonce dans le *Traité de la nature humaine* (1739-1740, III, 1, 1) ; Moore y voit, dans les *Principia Ethica* (1903), une forme de la « question ouverte ». Rāzī n'en voit pas le problème parce qu'il tient le devoir pour connu immédiatement : ce n'est pas une inférence, c'est une évidence que l'argument explicite. Une seconde critique, plus ancienne, vise l'égoïsme psychologique lui-même : si l'on appelle « intérêt » tout ce que l'on désire, la thèse devient tautologique (Joseph Butler, *Fifteen Sermons*, 1726, distingue l'amour de soi des passions particulières).",
+          t: "Rāzī juge superflu de justifier cette norme prudentielle. La critique évidente, que Shihadeh formule, est celle de l'inférence de l'être au devoir-être : de « chacun cherche son plaisir » à « chacun doit le chercher ». Hume la dénonce dans le *Traité de la nature humaine* (1739-1740, III, 1, 1) ; Moore y voit, dans les *Principia Ethica* (1903), une forme de la « question ouverte ». Rāzī n'en voit pas le problème parce qu'il tient le devoir pour connu immédiatement : ce n'est pas une inférence, c'est une évidence que l'argument explicite.",
         },
         { b: "h", t: "L'au-delà domine le calcul" },
         {
@@ -603,7 +581,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Le premier objectif est le **minimum prudentiel** : minimiser la douleur est plus crucial que maximiser le plaisir. Cette asymétrie, que défendent aussi certains utilitaristes dits négatifs (Karl Popper l'a soutenue dans *La société ouverte et ses ennemis*, 1945), est ici fondée sur la gravité du châtiment.",
+          t: "Le premier de ces deux buts, éviter la punition, est le **minimum prudentiel** : minimiser la douleur est plus crucial que maximiser le plaisir. Cette asymétrie, que défendent aussi certains utilitaristes dits négatifs (voir « Déontologie et conséquentialisme »), est ici fondée sur la gravité du châtiment.",
         },
         {
           b: "rem",
@@ -627,7 +605,7 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Un cas d'école : mentir pour sauver le Prophète" },
         {
           b: "p",
-          t: "Un homme cache le Prophète d'une foule qui veut le tuer ; interrogé, il doit mentir. Le cas est classique (voir « Al-Ījī : la raison ne fonde pas la valeur » pour son usage par al-Ījī). Rāzī le traite dans la *Nihāya* (fol. 197a-b ; voir aussi al-Shahrastānī, *Nihāyat al-aqdām*, 372). Il demande aux muʿtazilites si mentir pour sauver le Prophète est bon ou, selon eux, mauvais. Sa réponse : l'homme **doit** mentir, pour deux raisons.",
+          t: "Un homme cache le Prophète d'une foule qui veut le tuer ; interrogé, il doit mentir. Le cas est classique (voir « Al-Ījī : la raison ne fonde pas la valeur » pour son usage par al-Ījī). Rāzī le traite dans la *Nihāya* (fol. 197a-b ; voir aussi al-Shahrastānī, *Nihāyat al-iqdām*, 372). Il demande aux muʿtazilites si mentir pour sauver le Prophète est bon ou, selon eux, mauvais. Sa réponse : l'homme **doit** mentir, pour deux raisons.",
         },
         {
           b: "cartes",
@@ -638,7 +616,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Face à cela, ʿAbd al-Jabbār (*al-Mughnī*, 6/1, 342) soutient que même là mentir est toujours mauvais : il faut recourir à l'insinuation (*taʿrīḍ*) ; voir aussi Hourani, *Islamic Rationalism* (1971), 78. Le cas fonctionne comme **contre-exemple** à la thèse de la malveillance intrinsèque du mensonge.",
+          t: "Face à cela, ʿAbd al-Jabbār (*al-Mughnī*, 6/1, 342) soutient que même là mentir est toujours mauvais : il faut recourir à l'insinuation (*taʿrīḍ*) ; voir aussi Hourani, *Islamic Rationalism* (1971), 78. Le cas fonctionne comme **contre-exemple** à la thèse de la malveillance intrinsèque du mensonge, sous une prémisse tacite : ce qu'il est obligatoire de faire n'est pas mauvais en soi.",
         },
         {
           b: "argument",
@@ -675,7 +653,7 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Le cadre : sources de la Loi et qiyās" },
         {
           b: "p",
-          t: "Selon al-Ghazālī (*al-Mustaṣfā*, 1, 311-313), les sources de la normativité sont le Coran, le ḥadīth, le consensus (*ijmāʿ*) et l'analogie (*qiyās*). Le **qiyās** consiste à chercher une cause légale (*ʿilla sharʿiyya*) dans un cas tranché par un texte, puis à étendre la décision aux cas qui partagent cet aspect : le vin est interdit, la cause (l'ivresse) se retrouve dans d'autres boissons, l'interdiction s'étend. Al-Ghazālī admet en outre un fondement plus général, tiré inductivement des écritures : les **objectifs** (*maqāṣid*) de la Loi.",
+          t: "Les sources classiques de la Loi sont le Coran, la sunna (le ḥadīth) et le consensus (*ijmāʿ*), auxquels s'ajoute l'analogie (*qiyās*). Le **qiyās** consiste à chercher une cause légale (*ʿilla sharʿiyya*) dans un cas tranché par un texte, puis à étendre la décision aux cas qui partagent cet aspect : le vin est interdit, la cause (l'ivresse) se retrouve dans d'autres boissons, l'interdiction s'étend. Al-Ghazālī (*al-Mustaṣfā*, 1, 311-313) admet en outre un fondement plus général, tiré inductivement des écritures : les **objectifs** (*maqāṣid*) de la Loi, au nombre de cinq.",
         },
         {
           b: "cartes",
@@ -689,7 +667,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour qu'un cours d'action fonde une décision sur cette base, al-Ghazālī pose trois conditions : il doit être **nécessaire** (*ḍarūrī*) à la préservation d'un de ces cinq objectifs ; **universel** (*kullī*) (sauver la communauté face à une armée envahissante, non quelques personnes) ; **certain** (*qaṭʿī*). Les besoins (*ḥāja*), les améliorations (*taḥsīnāt*) et les embellissements (*tazyīnāt*) sont à part.",
+          t: "Pour qu'un cours d'action fonde une décision sur cette base, al-Ghazālī pose trois conditions : il doit être **nécessaire** (*ḍarūrī*) à la préservation d'un de ces cinq objectifs ; **universel** (*kullī*) (sauver la communauté face à une armée envahissante, non quelques personnes ; son cas du bouclier humain est présenté dans « Déontologie et conséquentialisme ») ; **certain** (*qaṭʿī*). Les besoins (*ḥāja*), les améliorations (*taḥsīnāt*) et les embellissements (*tazyīnāt*) sont à part.",
         },
         {
           b: "def",
@@ -735,7 +713,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Le Législateur reconnaît (*iʿtabara*) certaines formes de convenance et en annule (*alghā*) d'autres : la convenance seule ne suffit donc pas, mais lorsqu'elle est reconnue, elle devient une cause. Le lien avec les cinq statuts (les « cinq qualifications », voir le chapitre de ce nom en logique déontique) est direct : bénéfices et dommages sont ce qui, pour Rāzī, rend raison du statut que la Loi donne à chaque acte.",
+          t: "Le Législateur reconnaît (*iʿtabara*) certaines formes de convenance et en annule (*alghā*) d'autres : la convenance seule ne suffit donc pas, mais lorsqu'elle est reconnue, elle devient une cause. Le lien avec les cinq statuts (voir « Les cinq qualifications », logique « Logique déontique ») est direct : bénéfices et dommages sont ce qui, pour Rāzī, rend raison du statut que la Loi donne à chaque acte.",
         },
         { b: "h", t: "L'état originel : permission du bénéfice, prohibition du dommage" },
         {
@@ -753,7 +731,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Les preuves sont scripturaires et rationnelles. Un verset sur la création : « هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا » — « C'est Lui qui a créé pour vous tout ce qui est sur la terre » (Coran, 2:29, début). Un verset sur les bonnes choses : « يَسْـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمْ قُلْ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ » — « Ils t'interrogent sur ce qui leur est permis. Dis : Les bonnes choses vous sont permises » (Coran, 5:4, début). Un hadith sur le dommage : « لَا ضَرَرَ وَلَا ضِرَارَ » — « Pas de préjudice subi ni infligé » (Ibn Māja, n° 2340 ; repris par al-Nawawī dans ses *Quarante hadiths*, n° 32). Dans les recueils, la formule est généralement rapportée sans l'ajout « en islam » que certains textes lui font. Précision de Shihadeh : le premier verset parle de la création, non du commandement divin ; il sert donc d'indice, non de preuve directe.",
+          t: "Les preuves sont scripturaires et rationnelles. Un verset sur la création : « هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا » — « C'est Lui qui a créé pour vous tout ce qui est sur la terre » (Coran, 2:29, début). Un verset sur les bonnes choses : « يَسْـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمْ قُلْ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ » — « Ils t'interrogent sur ce qui leur est permis. Dis : Les bonnes choses vous sont permises » (Coran, 5:4, début). Un hadith sur le dommage : « لَا ضَرَرَ وَلَا ضِرَارَ » — « Pas de préjudice subi ni infligé » (Ibn Māja, n° 2340 ; repris par al-Nawawī dans ses *Quarante hadiths*, n° 32). Précision de Shihadeh : le premier verset parle de la création, non du commandement divin ; il sert donc d'indice, non de preuve directe.",
         },
         {
           b: "ex",
@@ -860,21 +838,35 @@ export const raziConsequentialisme: Chapitre = {
           titre: "motif de besoin et motif de bienfaisance",
           t: [
             "Le **motif de besoin** (*dāʿī al-ḥāja*) consiste à chercher à apporter à soi le bien et le bénéfice.",
-            "Le **motif de sagesse** ou de **bienfaisance** (*dāʿī al-ḥikma* ou *dāʿī al-iḥsān*) consiste à chercher à apporter du bien aux autres (ʿAbd al-Jabbār, *al-Mughnī*, 14, 24 et 14, 38). Il suppose que l'agent peut agir purement pour autrui, sans intérêt propre, ce qui serait de l'objectivisme moral. Rāzī n'admet que le premier.",
+            "Le **motif de sagesse** ou de **bienfaisance** (*dāʿī al-ḥikma* ou *dāʿī al-iḥsān*) consiste à chercher à apporter du bien aux autres (ʿAbd al-Jabbār, *al-Mughnī*, 14, 24 et 14, 38). Il suppose que l'agent peut agir purement pour autrui, sans intérêt propre. Rāzī n'admet que le premier.",
           ],
+        },
+        {
+          b: "p",
+          t: "Pourquoi écarter le motif de bienfaisance ? L'argument de Rāzī (*Maṭālib*, 3, 70) met la charge de la preuve sur l'adversaire.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Dans le monde observable (*al-shāhid*), tous les motifs qu'on constate sont des motifs de besoin : l'agent y trouve son compte.",
+            "On n'a jamais établi qu'il existe dans l'observable un motif de pure bienfaisance, indépendant de tout besoin.",
+            "Donc ce prétendu motif n'est pas prouvé ; et l'on ne peut le supposer ailleurs, notamment chez Dieu, par une analogie de l'observable à l'inobservable (*al-ghāʾib*).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Un argument par l'absence de preuve",
+          t: "Celui qui affirme un motif de pure bienfaisance doit en exhiber un cas. Les muʿtazilites en exhibent plusieurs (celui qui rend un dépôt à contrecœur, celui qui sauve un inconnu) ; Rāzī répond que chacun s'explique autrement, ce qui est l'objet des quatre contre-exemples ci-dessous. Ce qu'il en tire pour Dieu est dans « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
         },
         {
           b: "p",
           t: "Shihadeh y distingue deux stations dans la contestation de la thèse muʿtazilite : la première, **métaphysique** (la valeur est-elle intrinsèque ?) ; la seconde, **motivationnelle** (la connaissance des valeurs peut-elle motiver ?). Rāzī répond sur les deux terrains. La seconde question est celle de l'internalisme et de l'externalisme en métaéthique, présentée dans « Métaéthique, valeurs et faits ». L'éthique divine, où le motif de besoin ne peut s'appliquer à Dieu, est traitée dans « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
         },
-        {
-          b: "p",
-          t: "C'est dans ce contexte (*Maṭālib*, 3, 66) que Rāzī réaffirme, avec sa formule du bénéfice prépondérant, la théorie de la valeur exposée plus haut : elle sert de prémisse à toutes ses réponses.",
-        },
         { b: "h", t: "Les quatre contre-exemples muʿtazilites et leurs réponses" },
         {
           b: "p",
-          t: "Les muʿtazilites opposent à la réduction de la valeur à l'intérêt quatre contre-exemples, où un acte est jugé mauvais bien qu'il profite à l'agent, ou bon bien qu'il lui nuise. Ils reposent sur la forme d'une réfutation d'une **analyse réductive** (bon = bénéfique) par des cas où les deux notions se séparent ; c'est la structure de l'argument de la « question ouverte » de Moore (voir « Métaéthique, valeurs et faits »). Les sources sont les *Maṭālib*, 3, 66-67, la *Nihāya* (fol. 199a), le *Maḥṣūl* (1/1, 169) et le *Tafsīr* (16, 222).",
+          t: "Les muʿtazilites opposent à la réduction de la valeur à l'intérêt quatre contre-exemples, où un acte est jugé mauvais bien qu'il profite à l'agent, ou bon bien qu'il lui nuise. Ils reposent sur la forme d'une réfutation d'une **analyse réductive** (bon = bénéfique) par des cas où les deux notions se séparent ; c'est la structure de l'argument de la « question ouverte » de Moore (voir « Métaéthique, valeurs et faits »). Rāzī y réaffirme, avec sa formule du bénéfice prépondérant (*Maṭālib*, 3, 66), la théorie de la valeur exposée plus haut : elle sert de prémisse à toutes ses réponses. Les sources sont les *Maṭālib*, 3, 66-67, la *Nihāya* (fol. 199a), le *Maḥṣūl* (1/1, 169) et le *Tafsīr* (16, 222).",
         },
         { b: "h", t: "Premier exemple : le malfaiteur" },
         {
@@ -956,7 +948,7 @@ export const raziConsequentialisme: Chapitre = {
         {
           b: "piege",
           titre: "L'égoïsme psychologique rendu tautologique",
-          t: "L'objection classique à cette stratégie est que, si l'on appelle « intérêt » tout ce que l'agent désire (y compris la disparition de sa peine de voir souffrir autrui), la thèse devient vraie par définition et ne dit plus rien. Pour qu'elle soit informative, il faut qu'« intérêt » ait un sens indépendant du désir ; à quoi Rāzī répond en ancrant le motif dans le plaisir et la douleur de l'agent, qu'il tient pour des états identifiables.",
+          t: "L'objection classique à cette stratégie, qu'on trouve chez Joseph Butler (*Fifteen Sermons*, 1726, qui distingue l'amour de soi des passions particulières), est que, si l'on appelle « intérêt » tout ce que l'agent désire (y compris la disparition de sa peine de voir souffrir autrui), la thèse devient vraie par définition et ne dit plus rien. Pour qu'elle soit informative, il faut qu'« intérêt » ait un sens indépendant du désir ; à quoi Rāzī répond en ancrant le motif dans le plaisir et la douleur de l'agent, qu'il tient pour des états identifiables.",
         },
         {
           b: "rem",
@@ -966,12 +958,12 @@ export const raziConsequentialisme: Chapitre = {
         { b: "h", t: "Ce que montrent ces réponses" },
         {
           b: "p",
-          t: "Trois lignes de partage éclairent l'ensemble. Le **déontologisme** tient que la valeur de l'acte lui est propre, quelles qu'en soient les suites ; le **conséquentialisme** qu'elle tient à ses effets ; le **volontarisme théologique** qu'elle tient au commandement divin (voir « Déontologie et conséquentialisme »). Rāzī passe du volontarisme ashʿarite au conséquentialisme, et ses réponses aux contre-exemples sont toutes conséquentialistes : prudence individuelle, ordre social, bien-être humain, utilité de la bienfaisance. Aucune ne fait appel à une propriété de l'acte. Ce qui reste commun avec le volontarisme est que la valeur n'est jamais **intrinsèque**.",
+          t: "Rāzī passe ainsi du volontarisme ashʿarite au conséquentialisme (sur ces familles de théories, voir « Déontologie et conséquentialisme »), et ses réponses aux contre-exemples sont toutes conséquentialistes : prudence individuelle, ordre social, bien-être humain, utilité de la bienfaisance. Aucune ne fait appel à une propriété de l'acte. Ce qui reste commun avec le volontarisme est que la valeur n'est jamais **intrinsèque**.",
         },
         {
           b: "retenir",
           t: [
-            "L'objection muʿtazilite de l'altruisme : on agirait parfois uniquement pour autrui, donc on connaîtrait des devoirs par la raison ; Rāzī ne reconnaît que le motif de besoin.",
+            "L'objection muʿtazilite de l'altruisme : on agirait parfois uniquement pour autrui, donc on connaîtrait des devoirs par la raison ; Rāzī ne reconnaît que le motif de besoin, faute de cas observé de pure bienfaisance.",
             "Réponses aux quatre cas : le malfaiteur (prudence), le poème (ordre social, vertus, dignité des vertueux), le menteur (bien-être humain), l'aveugle (utilité de l'incitation, convention).",
             "Sympathie générique : voir souffrir autrui fait souffrir ; le père, le maître, l'homme généreux agissent pour eux-mêmes ; seul Dieu agit par pure faveur.",
             "Objection de la tautologie : si « intérêt » = « ce qu'on désire », l'égoïsme psychologique ne dit plus rien.",
@@ -992,14 +984,14 @@ export const raziConsequentialisme: Chapitre = {
     ]),
     vf("e03", 1, ["volontarisme"], "Pour Ibn Fūrak, le mauvais est mauvais en vertu de la relation de l'interdiction de Dieu à son égard.", true, "C'est sa formule du volontarisme : la valeur est constituée par le commandement ou l'interdiction divins."),
     nb("e04", 1, ["trois-def"], "Combien de définitions de ḥusn et de qubḥ Rāzī distingue-t-il dans le *Muḥaṣṣal* ?", 3, "Trois : convenance à la disposition, perfection ou imperfection, mérite de récompense ou de punition (et d'éloge ou de blâme)."),
-    vf("e05", 1, ["altruisme"], "Pour Rāzī, le père qui fait du bien à son enfant agit uniquement pour le bien de l'enfant : c'est de l'altruisme pur.", false, "Selon les *Lawāmiʿ*, le père agit pour supprimer la douleur que lui causerait le mal de l'enfant ; seul Dieu agit par pure faveur."),
+    vf("e05", 1, ["altruisme"], "Pour Rāzī, le père qui fait du bien à son enfant agit uniquement pour le bien de l'enfant : c'est de l'altruisme pur.", false, "Pour Rāzī, le père agit parce que son cœur souffrirait du mal de l'enfant : il y va de son propre soulagement. Seul Dieu agit par pure faveur."),
     qcm("e06", 1, ["valeur"], "Pour Rāzī, que signifient ḥusn et qubḥ dans la théorie de la valeur de l'action ?", [
       o("Bénéfice (manfaʿa) et dommage (maḍarra).", "C'est sa définition : il n'y a pas d'autre sens à bonté et malveillance (*Maṭālib*, 3, 291).", true),
       o("Une propriété essentielle de l'acte, connue immédiatement.", "C'est la thèse muʿtazilite, que Rāzī conteste."),
       o("Uniquement ce que la Loi permet ou interdit.", "C'est le sens légal, qu'il garde pour la normativité de la Loi mais qui n'est pas sa théorie de la valeur."),
       o("La perfection de l'âme.", "C'est une autre normativité, perfectionniste, traitée dans un autre chapitre."),
     ]),
-    vf("e07", 1, ["contre-exemples"], "Pour Rāzī, un menteur qui profite de son mensonge ne le juge pas mauvais.", false, "Il le sait mauvais, car permettre le mensonge nuirait au bien-être humain, et, en retour, à lui-même."),
+    vf("e07", 1, ["contre-exemples"], "Pour Rāzī, un menteur qui profite de son mensonge ne le juge pas mauvais.", false, "Il le sait mauvais, car juger le mensonge bon nuirait au bien-être humain, y compris au sien."),
     // Niveau 2
     qcm("e08", 2, ["subj-ash"], "Quelle est la fonction de l'argument d'al-Ashʿarī selon lequel « avantageux » n'équivaut pas à « sage » ?", [
       o("Sauver la sagesse divine devant le mal du monde sans obliger Dieu à faire le meilleur.", "La maladie, la mort sont sages sans être avantageuses pour celui qui les subit.", true),
@@ -1036,7 +1028,7 @@ export const raziConsequentialisme: Chapitre = {
     qcm("e15", 2, ["maslaha"], "Lequel de ces biens n'est pas l'un des cinq objectifs (maqāṣid) de la Loi cités par al-Ghazālī ?", [
       o("La préservation de l'intellect.", "Il en fait partie."),
       o("La préservation de la descendance.", "Il en fait partie."),
-      o("La préservation de la renommée.", "Elle ne figure pas parmi les cinq : religion, âme, intellect, descendance, biens.", true),
+      o("La préservation de l'ordre politique.", "Elle ne figure pas parmi les cinq : religion, âme, intellect, descendance, biens.", true),
       o("La préservation des biens.", "Il en fait partie."),
     ]),
     vf("e16", 2, ["obligation"], "L'obligation prudentielle de Rāzī ressemble à un impératif hypothétique plutôt qu'à un impératif catégorique.", true, "On doit éviter la punition à condition de vouloir éviter la douleur ; l'obligation est liée entièrement à l'intérêt de l'agent."),
@@ -1089,7 +1081,7 @@ export const raziConsequentialisme: Chapitre = {
     ]),
     qcm("e25", 3, ["altruisme"], "Que sont, pour Rāzī, le motif de besoin et le motif de bienfaisance ?", [
       o("Il n'admet que le motif de bienfaisance.", "C'est l'inverse : il ne reconnaît que le motif de besoin."),
-      o("Il n'admet que le motif de besoin ; le motif de bienfaisance supposerait de pouvoir agir purement pour autrui.", "Le second serait de l'objectivisme moral ; Rāzī l'écarte pour l'homme.", true),
+      o("Il n'admet que le motif de besoin ; le motif de bienfaisance supposerait de pouvoir agir purement pour autrui.", "Rāzī ne trouve dans l'observable aucun cas établi de pure bienfaisance, indépendante de tout besoin de l'agent.", true),
       o("Il les admet tous les deux pour les humains.", "Il ne reconnaît que le premier."),
       o("Il les rejette tous deux.", "Le motif de besoin est au cœur de sa psychologie."),
     ]),
@@ -1124,11 +1116,11 @@ export const raziConsequentialisme: Chapitre = {
       o("Elle est circulaire ; Rāzī répond qu'elle est démontrable par la logique formelle.", "Il ne prétend pas la démontrer formellement."),
       o("Elle est invalide ; Rāzī l'abandonne.", "Il la maintient, comme fondement de son égoïsme éthique."),
     ]),
-    qcm("e30", 4, ["valeur"], "Dans l'argument de Rāzī sur l'arrêt de la régression des inclinations, quelle étape porte la thèse proprement hédoniste ?", [
-      o("L'affirmation que nous recherchons certaines choses et en repoussons d'autres.", "C'est un constat immédiat, accepté de tous."),
-      o("L'affirmation qu'une régression ou un cercle d'inclinations est impossible.", "Elle établit seulement qu'il y a des fins dernières."),
-      o("L'examen concluant que rien n'est recherché en soi hors le plaisir et la joie.", "C'est là que se joue l'hédonisme : Aristote, par exemple, tenait le bonheur pour la fin.", true),
-      o("La conclusion qu'il existe une chose recherchée en soi.", "Elle ne dit pas laquelle."),
+    qcm("e30", 4, ["valeur"], "Dans l'argument de Rāzī pour faire du plaisir et de la douleur les fins dernières, quelle partie porte la thèse proprement hédoniste, et non seulement l'existence de fins dernières ?", [
+      o("Le constat que nous recherchons certaines choses et en repoussons d'autres.", "C'est un constat immédiat, accepté de tous."),
+      o("L'impossibilité d'une régression infinie ou d'un cercle d'inclinations.", "Elle établit seulement qu'il y a des fins dernières, sans dire lesquelles."),
+      o("L'examen par élimination concluant que rien n'est recherché en soi hors le plaisir et la joie.", "C'est là que se joue l'hédonisme : Aristote, par exemple, tenait le bonheur, non le plaisir, pour la fin.", true),
+      o("La conclusion qu'il existe au moins une chose recherchée en soi.", "Elle ne dit pas laquelle."),
     ]),
     qcm("e31", 4, ["statut"], "« Le mensonge est mauvais » signifie, selon Shihadeh, « je déteste le mensonge ». Quelle distinction faut-il faire ?", [
       o("Aucune : subjectivisme et émotivisme sont synonymes.", "Rapporter un sentiment est vrai ou faux ; l'exprimer n'est ni l'un ni l'autre."),
@@ -1165,7 +1157,7 @@ export const raziConsequentialisme: Chapitre = {
       o("Rāzī invoque l'ordre social, les vertus comme remparts et la dignité des vertueux.", "Ce sont ses trois motifs."),
       o("Les motifs sont non déontologiques : la malveillance du blasphème n'a rien d'intrinsèque.", "Le poème est jugé mauvais pour ses conséquences."),
       o("Rāzī mobilise la prudence eschatologique pour expliquer le jugement du croyant.", "C'est faux : Shihadeh note qu'il ne l'aborde pas, malgré sa pertinence.", true),
-      o("L'exemple contraste avec l'ashʿarisme classique, pour lequel le blasphème est mauvais parce que Dieu l'interdit.", "Telle est bien l'opposition."),
+      o("Le poème plaît à la nature, et pourtant l'esprit le juge mauvais : c'est le contre-exemple que Rāzī doit expliquer.", "Tel est bien le contre-exemple muʿtazilite."),
     ]),
   ],
 };

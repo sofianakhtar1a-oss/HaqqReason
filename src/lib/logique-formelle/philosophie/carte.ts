@@ -12,7 +12,7 @@ export const FAMILLES_PHILO: { id: FamillePhilosophie; titre: string; texte: str
   { id: "langage-esprit", titre: "Le langage et l'esprit", texte: "Comment les mots se rapportent au monde, et ce qu'est un esprit qui pense, perçoit et veut." },
   { id: "connaissance", titre: "La connaissance et les sciences", texte: "Ce que veut dire savoir, et comment les sciences établissent ce qu'elles avancent." },
   { id: "morale", titre: "Le bien et le devoir", texte: "Les grandes théories morales, et la question de savoir ce qui fonde le bien et le mal." },
-  { id: "etre", titre: "L'être et la nature", texte: "Les notions premières de la métaphysique, le lieu, le temps, la création et la liberté." },
+  { id: "etre", titre: "L'être et la nature", texte: "Les notions premières de la métaphysique, l'identité, le lieu, le temps, la création et la liberté." },
 ];
 
 const c = (id: string, titre: string, resume: string): ChapitrePrevu => ({ id, titre, resume });
@@ -156,7 +156,30 @@ export const CARTE_PHILO: LogiquePrevue[] = [
       c("etre-existence", "L'être, l'existence et l'essence", "Distinction être/étant/exister, essence et quiddité, existence en soi et manifestée, néant, êtres de raison, entités immuables, ontologie et vocabulaire dérivé."),
       c("substance-accident", "Substance, accident, matière et forme", "Substance, subsistance, hypostase, accident et sa subsistance, matière et forme, puissance et acte, entéléchie, relation, statut ontologique de l'étendue, éphémérité des accidents."),
       c("identite-parties", "Identité, individuation, universaux, parties et touts", "Individuation chez Avicenne et Rāzī, haeccéité, mêmeté et ipséité, universaux, parties et touts, composition, inhérence, unité et multiplicité, ontologie du kalām (Falling to Pieces)."),
-      c("necessaire-dieu", "Nécessaire, possible, cause et Dieu comme Être nécessaire", "Modalités (wājib, mumkin), aséité et abaléité, principe de raison et prépondérant, causalité, régression infinie, Dieu et l'Absolu, infini, attributs, immanence et transcendance."),
+      c("necessaire-dieu", "Nécessaire, possible, cause et Dieu comme Être nécessaire","Modalités (wājib, mumkin), aséité et abaléité, principe de raison et prépondérant, causalité, régression infinie, Dieu et l'Absolu, infini, attributs, immanence et transcendance."),
+    ],
+  },
+  {
+    id: "identite",
+    titre: "Philosophie de l'identité",
+    accroche: "Être le même : une chose qui change, une personne qui vieillit, un peuple, un texte, et ce que la logique et la théologie en disent.",
+    glyphe: "≡",
+    famille: "etre",
+    langage: "po",
+    chapitres: [
+      c("notions-histoire", "Qu'est-ce que l'identité ? Notions, distinctions et histoire", "Identité numérique et qualitative, identité et ressemblance, type et occurrence, le même et l'autre ; les sens du « même » chez Aristote ; histoire du problème, d'Héraclite et Parménide aux débats contemporains ; vocabulaire arabe (huwiyya, ʿayn, ghayr, mithl) ; carte des questions du domaine."),
+      c("logique-identite", "La logique de l'identité : loi de Leibniz et indiscernables", "Réflexivité, symétrie, transitivité ; indiscernabilité des identiques et identité des indiscernables ; les sphères de Black ; substitutivité et contextes opaques (le sophisme de l'homme masqué) ; l'identité est-elle définissable ; Wittgenstein et l'élimination de l'identité ; compter avec l'identité."),
+      c("necessite-reference", "Identité, nécessité et référence : de Frege à Kripke", "L'énigme de Frege (a = a et a = b), sens et dénotation ; la nécessité de l'identité (Barcan, Marcus, Kripke) ; désignateurs rigides ; identités nécessaires a posteriori ; identité contingente (Gibbard) ; identité à travers les mondes possibles et théorie des contreparties (Lewis) ; essentialisme de l'origine."),
+      c("relative-floue-criteres", "Identité relative, identité floue et critères d'identité", "« Le même quoi ? » : thèse sortale (Wiggins) ; identité relative (Geach) et ses critiques ; critères d'identité (Frege, Quine, Lowe) ; peut-il y avoir des objets flous ? (Evans) ; le problème des multiples (Unger, Geach, Lewis) ; vague et sorite."),
+      c("changement-persistance", "Changer et durer : persistance, navire de Thésée et constitution", "Le problème du changement (Héraclite, Parménide, Aristote) ; le navire de Thésée (Plutarque, Hobbes) ; l'argument de la croissance ; endurantisme, perdurantisme et théorie des étapes ; propriétés intrinsèques temporaires (Lewis) ; essentialisme méréologique (Chisholm) ; la statue et l'argile, Dion et Théon, Tib et Tibbles."),
+      c("kalam-falsafa", "Le même et l'autre dans le kalām et la falsafa", "Huwiyya, ʿayn et ghayr ; la définition ashʿarite de l'altérité ; semblables, différents et contraires (mithlān, khilāfān, ḍiddān) ; l'accident ne dure pas deux instants et le renouvellement des semblables ; la persistance (baqāʾ) ; le retour du non-existant (iʿādat al-maʿdūm) ; l'individuation chez Avicenne ; le mouvement substantiel de Mullā Ṣadrā."),
+      c("personne-criteres", "L'identité personnelle : mémoire, corps, cerveau, animal", "Locke (personne, conscience, le prince et le savetier) ; les objections de Butler et de Reid ; Hume et le faisceau ; la continuité psychologique (Shoemaker, quasi-souvenir) ; critères corporel et cérébral ; l'animalisme (Olson, van Inwagen) et les penseurs en trop ; la vue de la constitution (Baker) ; échanges de corps et l'expérience de Williams."),
+      c("parfit-survie", "Parfit : fission, téléportation et ce qui compte", "Le téléporteur, la fission et la fusion ; le réductionnisme de Parfit et la relation R ; « l'identité n'est pas ce qui compte » ; le plus proche continuateur (Nozick) ; l'argument de la duplication (Williams) ; conséquences pour la prudence, la responsabilité et la mort ; objections (Johnston, Lewis, non-réductionnisme)."),
+      c("soi-recit-reconnaissance", "Le soi : récit, reconnaissance et non-soi", "Idem et ipse (Ricœur) ; identité narrative (MacIntyre, Schechtman) et ses critiques (Galen Strawson) ; le soi minimal ; les théories du non-soi (bouddhisme, Hume, Metzinger, Dennett) ; la reconnaissance (Hegel, Honneth, Taylor) ; le soi dans la pensée islamique (nafs, rūḥ, l'homme volant d'Avicenne, le « moi » chez Rāzī)."),
+      c("resurrection", "Mort, résurrection et identité : le même ou un semblable ?", "Le problème de la survie ; la résurrection corporelle (maʿād) entre falāsifa et théologiens (al-Ghazālī, vingtième question du Tahāfut) ; l'objection du mangeur et du mangé ; les parties originelles ; le retour du non-existant ; « leurs semblables » et l'objection de la réplique ; débats chrétiens (van Inwagen, Zimmerman) ; l'âme comme porteuse de l'identité."),
+      c("identites-collectives", "Identités collectives : groupes, nations, cultures, religions", "Qu'est-ce qu'un groupe (ontologie sociale, Searle) ; l'identité d'une nation dans le temps (Renan) ; la ʿaṣabiyya chez Ibn Khaldūn ; essentialisme et constructivisme ; identités multiples (Sen, Maalouf) ; reconnaissance et politique de l'identité (Taylor, Appiah) ; critiques (Brubaker et Cooper) ; identité religieuse et umma."),
+      c("types-oeuvres-textes", "L'identité des types : mots, textes, œuvres", "Type et occurrence (Peirce) ; l'identité d'un mot, d'une phrase, d'un texte à travers ses copies et ses variantes ; transmission par la lettre et par le sens (riwāya bi-l-maʿnā) ; œuvres autographiques et allographiques (Goodman) ; faux et indiscernables (Danto) ; l'identité d'une langue et d'une institution."),
+      c("theologie-unicite", "Identité et théologie : unicité, attributs, Trinité", "Simplicité divine et identité des attributs à l'essence (falāsifa, muʿtazilites) ; « ni Lui ni autre que Lui » (ashʿarites) ; le problème logique de la Trinité et la transitivité de l'identité ; les réponses (trinitarisme latin et social, identité relative, constitution) et les critiques islamiques (al-Bāqillānī, ʿAbd al-Jabbār, Ibn Taymiyya, al-Qarāfī) ; l'incarnation et le « est » d'identité."),
     ],
   },
   {

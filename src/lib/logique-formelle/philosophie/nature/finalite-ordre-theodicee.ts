@@ -55,7 +55,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "Aristote ajoute deux remarques. La première : l'art imite la nature, et l'on y reconnaît la finalité sans peine ; si l'art de bâtir un navire était dans le bois, il ferait par nature ce qu'il fait par art. La seconde, capitale : il est absurde de croire qu'il n'y a pas de fin sous prétexte qu'on ne voit pas ce qui meut délibérer (*Physique*, II, 8, 199b). La finalité aristotélicienne est donc **immanente** : elle est dans la nature des êtres, comme leur tendance à devenir ce qu'ils sont, et elle ne suppose ni plan ni artisan.",
+          t: "Aristote ajoute deux remarques. La première : l'art imite la nature, et l'on y reconnaît la finalité sans peine ; si l'art de bâtir un navire était dans le bois, il ferait par nature ce qu'il fait par art. La seconde, capitale : il est absurde de croire qu'il n'y a pas de fin sous prétexte qu'on ne voit pas l'agent délibérer (*Physique*, II, 8, 199b). La finalité aristotélicienne est donc **immanente** : elle est dans la nature des êtres, comme leur tendance à devenir ce qu'ils sont, et elle ne suppose ni plan ni artisan.",
         },
         {
           b: "piege",
@@ -109,7 +109,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         { b: "h", t: "Les fins dans l'agir divin : l'enjeu, sans le débat" },
         {
           b: "p",
-          t: "Le kalām a mené sur la finalité une discussion qui n'est pas celle de la physique : Dieu agit-il **en vue** d'un but ? Pour les muʿtazilites, Dieu agit pour des buts éthiques, et c'est le *ḥusn* de l'acte qui motive. Pour les ashʿarites, la valeur suit l'acte de Dieu et non l'inverse : une action est bonne parce que Dieu la fait. Taftāzānī (*Sharḥ al-Maqāṣid*, IV, 296) note que, chez eux, la finalité est subordonnée au *ḥusn* et au *qubḥ*. Les arguments d'al-Ījī (*Mawāqif*) contre la finalité divine, tirés de la perfection, de l'omnipotence et de la frivolité (*ʿabath*), sont étudiés dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) » ; on ne les redit pas.",
+          t: "Le kalām a mené sur la finalité une discussion qui n'est pas celle de la physique : Dieu agit-il **en vue** d'un but ? Pour les muʿtazilites, Dieu agit pour des buts éthiques, et c'est le *ḥusn* de l'acte qui motive. Pour les ashʿarites, la valeur suit l'acte de Dieu et non l'inverse : une action est bonne parce que Dieu la fait. Taftāzānī (*Sharḥ al-Maqāṣid*) note que, chez eux, la finalité est subordonnée au *ḥusn* et au *qubḥ*. Les arguments d'al-Ījī (*Mawāqif*) contre la finalité divine, tirés de la perfection, de l'omnipotence et de la frivolité (*ʿabath*), sont étudiés dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) » ; on ne les redit pas.",
         },
         {
           b: "p",
@@ -281,7 +281,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ (67:3-4) : « Lui qui a créé sept cieux superposés. Tu ne vois dans la création du Tout-Miséricordieux aucune disproportion. Regarde encore : y vois-tu quelque faille ? Puis regarde encore, à deux reprises : ton regard te reviendra humilié et épuisé. »",
+          t: "« Lui qui a créé sept cieux superposés. Tu ne vois dans la création du Tout-Miséricordieux aucune disproportion. Regarde encore : y vois-tu quelque faille ? Puis regarde encore, à deux reprises : ton regard te reviendra humilié et épuisé. » (Coran 67:3-4 ; texte arabe dans « Expérimentation, réductionnisme, systèmes et métascience »)",
         },
         {
           b: "p",
@@ -293,7 +293,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَٰمًا وَقُعُودًا وَعَلَىٰ جُنُوبِهِمْ وَيَتَفَكَّرُونَ فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ رَبَّنَا مَا خَلَقْتَ هَٰذَا بَٰطِلًا سُبْحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ (3:191) : « Ceux qui invoquent Dieu debout, assis, couchés sur le côté, et qui méditent sur la création des cieux et de la terre : “Notre Seigneur, Tu n'as pas créé cela en vain. Gloire à Toi ! Garde-nous du châtiment du Feu.” »",
+          t: "« Ceux qui invoquent Dieu debout, assis, couchés sur le côté, et qui méditent sur la création des cieux et de la terre : “Notre Seigneur, Tu n'as pas créé cela en vain. Gloire à Toi ! Garde-nous du châtiment du Feu.” » (Coran 3:191 ; texte arabe dans « Attention, mémoire, apprentissage et états de conscience »)",
         },
         {
           b: "def",
@@ -315,7 +315,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "Les objections sont de deux ordres. Scientifique : des biologistes (Kenneth Miller, Allen Orr) montrent que des systèmes dits irréductibles ont des précurseurs fonctionnels et que des pièces peuvent changer de fonction (exaptation). Épistémique : l'argument infère un dessein de l'**échec supposé** des explications naturelles, c'est-à-dire d'une ignorance, ce qui est un argument du « Dieu des lacunes » ; et rien ne prouve, disent les critiques, que la science puisse se prononcer sur la finalité. Aux États-Unis, la décision *Kitzmiller v. Dover Area School District* (20 décembre 2005, juge John Jones) refuse au dessein intelligent le statut de théorie scientifique et d'enseignement de sciences dans les écoles publiques. Pour l'apologète, il faut signaler que l'argument probabiliste est contesté, et qu'il est plus faible que les voies d'Averroès, qui portent sur l'ordre en général.",
+          t: "Les objections sont de deux ordres. Scientifique : des biologistes (Kenneth Miller, Allen Orr) montrent que des systèmes dits irréductibles ont des précurseurs fonctionnels et que des pièces peuvent changer de fonction (exaptation). Épistémique : l'argument infère un dessein de l'**échec supposé** des explications naturelles, c'est-à-dire d'une ignorance, ce qui est un argument du « Dieu des lacunes » ; et rien ne prouve, disent les critiques, que la science puisse se prononcer sur la finalité. Les procès américains sur le créationnisme et le dessein intelligent (Arkansas, 1982 ; Dover, 2005) sont exposés dans « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société ». Pour l'apologète, il faut signaler que l'argument probabiliste est contesté, et qu'il est plus faible que les voies d'Averroès, qui portent sur l'ordre en général.",
         },
         {
           b: "retenir",
@@ -580,7 +580,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Le mal comme privation (Augustin)", t: "Dans les *Confessions* (VII) et l'*Enchiridion*, Augustin (354-430) soutient que le mal n'est pas une substance, mais une **privation du bien** (*privatio boni*), comme la cécité est privation de vue. Tout ce qui existe, en tant qu'il existe, est bon. La thèse se retrouvera chez Ibn Sīnā, chez Leibniz et chez beaucoup d'autres." },
-            { titre: "Le libre arbitre", t: "Dieu a créé des êtres libres, capables d'aimer et donc capables de refuser ; le mal moral vient d'eux. Augustin (*Du libre arbitre*) et Plantinga (*The Free Will Defense*, 1974)." },
+            { titre: "Le libre arbitre", t: "Dieu a créé des êtres libres, capables d'aimer et donc capables de refuser ; le mal moral vient d'eux. Augustin (*Du libre arbitre*) et Plantinga (*God, Freedom and Evil*, 1974)." },
             { titre: "La formation de l'âme (Irénée, Hick)", t: "Le monde est un lieu de croissance morale et spirituelle : le mal et la souffrance sont les conditions où des êtres libres deviennent ce qu'ils sont. Irénée de Lyon (IIe siècle) puis John Hick (*Evil and the God of Love*, 1966), qui oppose cette théodicée « irénéenne » à celle d'Augustin." },
             { titre: "Le meilleur des mondes possibles", t: "Le monde actuel, malgré ses maux, est le meilleur ensemble possible (Leibniz, al-Ghazālī, Ibn Sīnā ; voir la section suivante)." },
             { titre: "L'épreuve (*ibtilāʾ*)", t: "Dans le Coran, la vie est une épreuve : le mal et le bien en sont les modalités, et l'on est jugé sur la réponse que l'on y donne." },
@@ -589,11 +589,11 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَوٰةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ (67:2) : « Lui qui a créé la mort et la vie pour vous éprouver, afin de voir lequel de vous est le meilleur en œuvre. Il est le Puissant, le Pardonneur. »",
+          t: "« Lui qui a créé la mort et la vie pour vous éprouver, afin de voir lequel de vous est le meilleur en œuvre. Il est le Puissant, le Pardonneur. » (Coran 67:2 ; texte arabe dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) »)",
         },
         {
           b: "p",
-          t: "كُلُّ نَفْسٍ ذَآئِقَةُ ٱلْمَوْتِ وَنَبْلُوكُم بِٱلشَّرِّ وَٱلْخَيْرِ فِتْنَةً وَإِلَيْنَا تُرْجَعُونَ (21:35) : « Toute âme goûtera la mort. Nous vous éprouvons par le mal et par le bien, comme une mise à l'épreuve, et c'est vers Nous que vous serez ramenés. »",
+          t: "« Toute âme goûtera la mort. Nous vous éprouvons par le mal et par le bien, comme une mise à l'épreuve, et c'est vers Nous que vous serez ramenés. » (Coran 21:35 ; texte arabe dans « Les propositions »)",
         },
         {
           b: "p",
@@ -673,7 +673,7 @@ export const finaliteOrdreTheodicee: Chapitre = {
         },
         {
           b: "p",
-          t: "La lecture est discutée sur un point : al-Ghazālī, ashʿarite, refuse par ailleurs que Dieu ait des obligations (*Al-Iqtiṣād fī l-iʿtiqād*). Y a-t-il contradiction à dire que Dieu n'est tenu à rien et que ce monde est le meilleur ? Pas nécessairement : la thèse peut être **factuelle** et non déontique. Ce monde est le meilleur non parce que Dieu *devait* le faire, mais parce que sa perfection, sa science et sa générosité le font agir ainsi. L'écart avec les muʿtazilites reste net : eux font de l'*aṣlaḥ* un devoir de Dieu, le débat étant traité dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) ». L'écart avec Leibniz l'est aussi : chez Leibniz, le meilleur est choisi parmi des mondes compossibles dans l'entendement divin ; chez al-Ghazālī, la perfection de l'acte découle des attributs divins, sans appareil de compossibilité.",
+          t: "La lecture est discutée sur un point : al-Ghazālī, ashʿarite, refuse par ailleurs que Dieu ait des obligations (*Al-Iqtiṣād fī l-iʿtiqād*). Y a-t-il contradiction à dire que Dieu n'est tenu à rien et que ce monde est le meilleur ? Pas nécessairement : la thèse peut être **factuelle** et non déontique. Ce monde est le meilleur non parce que Dieu *devait* le faire, mais parce que sa perfection, sa science et sa générosité le font agir ainsi. L'écart avec les muʿtazilites reste net : eux font de l'*aṣlaḥ* un devoir de Dieu, le débat étant traité dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) ». L'écart avec Leibniz l'est aussi : chez Leibniz, le meilleur est choisi parmi des mondes compossibles dans l'entendement divin ; chez al-Ghazālī, la perfection de l'acte découle des attributs divins, sans appareil de compossibilité. Une conséquence épistémique apparaît chez Fakhr al-Dīn al-Rāzī : si l'on prend ce monde pour le meilleur, on conçoit pourtant d'autres mondes plus ou moins avantageux pour les hommes, et rien ne permet de juger tel bien humain, la prophétie par exemple, nécessaire plutôt que simplement meilleur ; l'argument est exposé dans « Rāzī perfectionniste : vertu, perfection et prophétie ».",
         },
         { b: "h", t: "Ibn Sīnā : le bien par essence, le mal par accident" },
         {

@@ -72,7 +72,7 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
         {
           b: "rem",
           titre: "Une posture d'école",
-          t: "Al-Ījī suit sur ce point la position authentique d'al-Ashʿarī (m. 324/935), fondateur de l'école, et non celle des ashʿarites tardifs qui défendent l'efficacité du pouvoir ou lui retirent son caractère existentiel. Il n'écrit pas « moi » : il présente la doctrine de l'école, puis répond aux objections. La source parle de « son maître al-Ashʿarī » ; c'est inexact au sens strict, quatre siècles les séparent. Il s'agit du maître de son école.",
+          t: "Al-Ījī suit sur ce point la position authentique d'al-Ashʿarī (m. 324/935), fondateur de l'école, et non celle des ashʿarites tardifs qui défendent l'efficacité du pouvoir ou lui retirent son caractère existentiel. Il n'écrit pas « moi » : il présente la doctrine de l'école, puis répond aux objections. Il s'agit du maître de son école, non de son maître au sens strict : quatre siècles les séparent.",
         },
         { b: "h", t: "L'accusation croisée" },
         {
@@ -244,14 +244,8 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
         },
         { b: "h", t: "Établir « créer exige de connaître »" },
         {
-          b: "liste",
-          num: true,
-          items: [
-            "La quantité d'un acte (plus petite ou plus grande) est une parmi des possibles.",
-            "Qu'elle soit telle et pas autre vient de l'intention, c'est-à-dire du choix.",
-            "Le choix exige la connaissance de ce qu'on choisit.",
-            "Donc produire un acte avec ses détails exige de connaître ces détails.",
-          ],
+          b: "p",
+          t: "Le raisonnement tient en quatre pas : la quantité d'un acte, plus petite ou plus grande, est une parmi des possibles ; qu'elle soit telle et non autre vient de l'intention, c'est-à-dire du choix ; le choix exige la connaissance de ce qu'on choisit ; donc produire un acte avec ses détails exige de connaître ces détails. Les trois premiers pas sont exposés dans « Âme et volonté dans la tradition islamique » (section « Volonté et motif »).",
         },
         {
           b: "p",
@@ -450,11 +444,10 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
           b: "p",
           t: "L'argument est une réduction à l'absurde de la thèse muʿtazilite par le principe du prépondérant et le refus de la régression. Il sert d'abord à contester l'autonomie : sa version morale, avec le dilemme « contraint ou arbitraire », est dans « Al-Ījī : la raison ne fonde pas la valeur ».",
         },
-        { b: "h", t: "Le dāʿī : sens et généalogie" },
+        { b: "h", t: "Le motif : généalogie" },
         {
-          b: "def",
-          titre: "dāʿī (motif)",
-          t: "*Dāʿī* est le nom d'agent de *daʿā*, appeler : selon Ibn Fāris (m. 395/1004, *Muʿjam maqāyīs al-lugha*), faire que quelque chose incline vers soi. En théologie, le **motif** est ce qui appelle l'agent à agir ou à s'abstenir, par exemple ce qui fait pencher le mouvement de la main de Zayd plutôt que son omission. On traduit parfois par « volonté décisive », ce qui est une manière de désigner le motif qui emporte la décision.",
+          b: "p",
+          t: "Le motif (*dāʿī*) est défini, avec son étymologie et ses degrés, dans « Âme et volonté dans la tradition islamique » (section « Volonté et motif ») ; on retient ici seulement qu'il est ce qui fait pencher l'agent vers l'acte plutôt que vers son omission. On le traduit parfois par « volonté décisive », qui désigne le motif emportant la décision.",
         },
         {
           b: "p",
@@ -466,36 +459,22 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
           t: "La théorie d'al-Rāzī est étudiée dans « La théorie de l'action humaine de Rāzī » ; voici seulement ce que la lecture d'al-Ījī exige. Le principe d'al-Ashʿarī dont il part est : Dieu est le seul agent efficace. Il l'étend à la volonté. Le motif est créé par Dieu dans le cœur du serviteur, et l'acte s'ensuit. Sa formule : *al-insān majbūr fī ṣūrat mukhtār*, « l'homme est contraint sous l'apparence de celui qui choisit » (*Maṭālib*, 9/25 ; traduction de Shihadeh, *The Teleological Ethics of Fakhr al-Dīn al-Rāzī*, Brill, 2006).",
         },
         {
-          b: "liste",
-          num: true,
-          items: [
-            "Tout possible qui existe a besoin d'une cause qui fait prévaloir son existence sur sa non-existence (al-Taftāzānī, *Sharḥ al-Maqāṣid*, 1/481).",
-            "Les actes humains sont des possibles (tous en conviennent).",
-            "Donc ils ont besoin d'une cause efficiente : ici, le motif complet.",
-            "Admettre un acte sans motif suffisant reviendrait à admettre un possible sans cause, et ruinerait la preuve de l'existence de Dieu par le besoin du possible (al-Jurjānī, *Sharḥ*, 8/167 ; al-Kirmānī).",
-          ],
+          b: "p",
+          t: "Rāzī y joint un argument de forme modale : tout possible qui existe a besoin d'une cause qui fait prévaloir son existence sur sa non-existence (al-Taftāzānī, *Sharḥ al-Maqāṣid*, 1/481) ; les actes humains sont des possibles ; ils ont donc une cause efficiente, ici le motif complet ; admettre un acte sans motif suffisant reviendrait à admettre un possible sans cause, et ruinerait la preuve de l'existence de Dieu par le besoin du possible (al-Jurjānī, *Sharḥ*, 8/167 ; al-Kirmānī). Le principe du prépondérant est exposé dans « Nécessaire, possible, cause et Dieu comme Être nécessaire ».",
         },
         {
           b: "rem",
           titre: "Contraint, mais responsable",
           t: "Al-Rāzī tient les deux : le pouvoir contingent, joint au motif spécifique, rend l'acte nécessaire ; Dieu crée l'un et l'autre ; l'homme est pourtant le véritable agent, puisque la cause efficiente est son pouvoir et son motif ; et tous les actes existent par la prédestination (*Maṭālib*, 3/73). La prémisse « l'acte est à lui parce que pouvoir et motif sont en lui » ne suffit pas à fonder la responsabilité si l'homme ne choisit pas ses causes : c'est l'objection moderne de la conséquence (Peter van Inwagen, *An Essay on Free Will*, 1983) : ce qui suit nécessairement de causes qui ne dépendent pas de nous ne dépend pas de nous non plus. Elle est reprise, avec le compatibilisme, dans « Contrainte et choix : positions et débats ottomans ».",
         },
-        { b: "h", t: "Deux sortes de motifs, l'universel et le particulier" },
-        {
-          b: "cartes",
-          items: [
-            { titre: "(a) Les états du cœur", t: "Idées, désirs, inclinations. Ils naissent dans le cœur, ne sont pas créés immédiatement par Dieu, et ne nécessitent pas l'acte à eux seuls." },
-            { titre: "(b) Le motif décisif", t: "Créé directement par Dieu, il tranche un côté de l'acte. Les états originés du cœur culminent en lui (*Maṭālib*, 3/61). Seul ce motif nécessite." },
-          ],
-        },
         {
           b: "p",
-          t: "On distingue encore le motif **universel** (*kullī*), qui engendre nécessairement des motifs particuliers, et le motif **particulier** (*juzʾī*). Le désir de rendre visite à un ami engendre les motifs particuliers de choisir la route et les moyens. Mais un motif particulier peut naître seul : mouvoir un doigt à tel instant, selon telle mesure (*Maṭālib*, 3/62). Le schéma est : états du cœur, puis motif décisif créé par Dieu, puis acte nécessaire.",
+          t: "La distinction de Rāzī entre les états du cœur, qui ne nécessitent pas l'acte à eux seuls, et le motif décisif créé par Dieu, qui seul nécessite, est exposée dans « La théorie de l'action humaine de Rāzī », section « La régression des volontés ».",
         },
         { b: "h", t: "Ce qu'al-Ījī refuse : la volonté sans motif" },
         {
           b: "p",
-          t: "Al-Jurjānī (*Sharḥ*, 8/171) précise le but d'al-Ījī : réfuter l'**autonomie** (*istiqlāl*) du serviteur, non défendre le jabr. Il emploie deux voies : l'inefficacité du pouvoir créé, authentiquement ashʿarite, et l'argument du motif, emprunté à Rāzī et employé « pour la discussion » (*jadalan*). Le texte même le montre : al-Ījī admet que la volonté peut faire pencher sans bénéfice prépondérant ni inclination. Il en donne deux exemples, celui de l'homme qui fuit un lion et choisit l'une de deux routes, et celui de l'assoiffé devant deux coupes rigoureusement identiques (*Mawāqif*, p. 149). Les cas d'indifférence parfaite, leurs parallèles chez Aristote, al-Ghazālī et Buridan, et la distinction entre prépondérance sans motif et prépondérance sans prépondérant, sont exposés dans « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « L'indifférence » ; ne les répète pas. Notons seulement la note de la source : le texte français parle d'un fuyard devant un lion, alors que la tradition cite les deux routes égales ; le détail est à contrôler dans les *Mawāqif*.",
+          t: "Al-Jurjānī (*Sharḥ*, 8/171) précise le but d'al-Ījī : réfuter l'**autonomie** (*istiqlāl*) du serviteur, non défendre le jabr. Il emploie deux voies : l'inefficacité du pouvoir créé, authentiquement ashʿarite, et l'argument du motif, emprunté à Rāzī et employé « pour la discussion » (*jadalan*). Le texte même le montre : al-Ījī admet que la volonté peut faire pencher sans bénéfice prépondérant ni inclination. Il en donne deux exemples, celui de l'homme qui fuit un lion et trouve deux routes égales, et celui de l'assoiffé devant deux coupes rigoureusement identiques (*Mawāqif*, p. 149). Les cas d'indifférence parfaite, leurs parallèles chez Aristote, al-Ghazālī et Buridan, et la distinction entre prépondérance sans motif et prépondérance sans prépondérant, sont exposés dans « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « L'indifférence », qu'on ne reprend pas ici.",
         },
         {
           b: "p",
@@ -522,7 +501,7 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
           b: "retenir",
           t: [
             "Argument du motif : l'acte exige un prépondérant ; il ne vient pas de l'homme (régression) ; donc de Dieu, et l'acte devient nécessaire.",
-            "Rāzī : le motif décisif est créé par Dieu ; états du cœur d'une part, motif décisif de l'autre ; universel et particulier.",
+            "Rāzī : le motif décisif est créé par Dieu et rend l'acte nécessaire ; la théorie complète est dans le chapitre qui lui est consacré.",
             "Al-Ījī l'emploie pour la discussion ; il garde le prépondérant, refuse le motif, et accepte la volonté sans motif.",
             "Objection d'al-Jurjānī : deux volontés égales ; réponse : une volonté unique à plusieurs attachements, êtres de raison.",
           ],
@@ -818,7 +797,7 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
       options: [
         o("La distinction entre mouvement volontaire et involontaire, créés l'un et l'autre par Dieu.", "Dans le premier l'agent use de son pouvoir et de son choix.", true),
         o("L'analogie du potier.", "C'est une image de Ghazālī."),
-        o("Le régression des motifs.", "C'est un argument contre l'autonomie."),
+        o("La régression des motifs.", "C'est un argument contre l'autonomie."),
         o("L'atomisme.", "Il sert à l'argument du détail."),
       ],
     },
@@ -913,8 +892,9 @@ export const ijiKasbMotifResponsabilite: Chapitre = {
     },
     {
       id: "e32", niveau: 5, notions: ["science", "responsabilite"], type: "validite",
-      premisses: ["p → q", "q → r", "¬r"], conclusion: "¬p",
-      consigne: "Soit p : Dieu crée mes actes sans que je les choisisse ; q : je suis contraint ; r : je suis responsable. Si p entraîne q, si q entraîne r, et que r est faux, la conclusion que p est faux suit-elle ? (Forme proposée, à juger.)",
+      premisses: ["p → q", "q → r", "p"], conclusion: "r",
+      consigne: "Soit p : Dieu crée mes actes sans que je les choisisse ; q : je suis contraint ; r : je ne suis pas responsable. Si p entraîne q, si q entraîne r, et que p est vrai, la conclusion r suit-elle ?",
+      explication: "Valide : deux modus ponens successifs. La forme ne dit rien de la vérité des prémisses ; c'est la seconde (la contrainte exclut la responsabilité) que les compatibilistes et les ashʿarites tardifs contestent.",
     },
     {
       id: "e33", niveau: 5, notions: ["juwayni", "variantes"], type: "qcm",

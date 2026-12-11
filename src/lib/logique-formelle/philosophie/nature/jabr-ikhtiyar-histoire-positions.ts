@@ -86,12 +86,12 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
           b: "rem",
           titre: "Les textes qui disent que tout vient de Dieu",
           t: [
-            "« وَٱللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ » (Coran 37:96). Traduction : « C'est Dieu qui vous a créés, ainsi que ce que vous faites. »",
+            "« C'est Dieu qui vous a créés, ainsi que ce que vous faites » (Coran 37:96 ; texte arabe dans « Dieu, pouvoir et volonté chez al-Ījī »).",
             "« إِنَّا كُلَّ شَىْءٍ خَلَقْنَٰهُ بِقَدَرٍ » (Coran 54:49). Traduction : « Nous avons créé toute chose avec mesure (*qadar*). »",
-            "« وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ إِنَّ ٱللَّهَ كَانَ عَلِيمًا حَكِيمًا » (Coran 76:30). Traduction : « Vous ne voulez que ce que Dieu veut. Dieu est certes savant et sage. »",
+            "« Vous ne voulez que ce que Dieu veut. Dieu est certes savant et sage » (Coran 76:30 ; texte arabe dans « Dieu, pouvoir et volonté chez al-Ījī »).",
             "« قُلِ ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ وَهُوَ ٱلْوَٰحِدُ ٱلْقَهَّٰرُ » (Coran 13:16, fin du verset). Traduction : « Dis : Dieu est le créateur de toute chose, et Il est l'Unique, le Dominateur suprême. »",
-            "« وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ ٱللَّهَ رَمَىٰ » (Coran 8:17, extrait). Traduction : « Ce n'est pas toi qui as lancé quand tu as lancé, mais Dieu a lancé. »",
-            "« فَيُضِلُّ ٱللَّهُ مَن يَشَآءُ وَيَهْدِى مَن يَشَآءُ » (Coran 14:4, extrait). Traduction : « Dieu égare qui Il veut et guide qui Il veut. »",
+            "« Ce n'est pas toi qui as lancé quand tu as lancé, mais Dieu a lancé » (Coran 8:17, extrait ; texte arabe dans « La contradiction »).",
+            "« Dieu égare qui Il veut et guide qui Il veut » (Coran 14:4, extrait ; texte arabe dans « La langue, fait social et historique (linguistique) »).",
           ],
         },
         {
@@ -103,9 +103,9 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
           titre: "Les textes qui disent que l'homme répond de ses actes",
           t: [
             "« وَقُلِ ٱلْحَقُّ مِن رَّبِّكُمْ فَمَن شَآءَ فَلْيُؤْمِن وَمَن شَآءَ فَلْيَكْفُرْ » (Coran 18:29, début du verset). Traduction : « Dis : La vérité vient de votre Seigneur : que celui qui veut croie, et que celui qui veut mécroie. »",
-            "« مَّنْ عَمِلَ صَٰلِحًا فَلِنَفْسِهِۦ وَمَنْ أَسَآءَ فَعَلَيْهَا وَمَا رَبُّكَ بِظَلَّٰمٍ لِّلْعَبِيدِ » (Coran 41:46). Traduction : « Quiconque fait le bien, c'est pour lui-même ; quiconque fait le mal, c'est à son détriment. Ton Seigneur n'est jamais injuste envers les serviteurs. »",
+            "« Quiconque fait le bien, c'est pour lui-même ; quiconque fait le mal, c'est à son détriment. Ton Seigneur n'est jamais injuste envers les serviteurs » (Coran 41:46 ; texte arabe dans « Finalité, sagesse et justice divines ; le meilleur (aṣlaḥ) »).",
             "« وَأَن لَّيْسَ لِلْإِنسَٰنِ إِلَّا مَا سَعَىٰ » (Coran 53:39). Traduction : « L'homme n'a que le fruit de son effort. »",
-            "« لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ » (Coran 2:286, début du verset). Traduction : « Dieu n'impose à personne que selon sa capacité : à elle ce qu'elle a acquis, contre elle ce qu'elle a acquis. »",
+            "« Dieu n'impose à personne que selon sa capacité : à elle ce qu'elle a acquis, contre elle ce qu'elle a acquis » (Coran 2:286, début du verset ; texte arabe dans « Obligation et pouvoir ; rétribution »).",
             "« كُلُّ نَفْسٍۭ بِمَا كَسَبَتْ رَهِينَةٌ » (Coran 74:38). Traduction : « Chaque personne est otage de ce qu'elle a acquis. »",
           ],
         },
@@ -113,8 +113,8 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
           b: "rem",
           titre: "Un verset qui met les deux registres côte à côte",
           t: [
-            "« قُلْ كُلٌّ مِّنْ عِندِ ٱللَّهِ » (Coran 4:78, extrait). Traduction : « Dis : Tout vient de Dieu. »",
-            "« مَّآ أَصَابَكَ مِنْ حَسَنَةٍ فَمِنَ ٱللَّهِ وَمَآ أَصَابَكَ مِن سَيِّئَةٍ فَمِن نَّفْسِكَ » (Coran 4:79, début du verset). Traduction : « Tout ce qui t'atteint de bien vient de Dieu, et tout ce qui t'atteint de mal vient de toi-même. »",
+            "« Dis : Tout vient de Dieu » (Coran 4:78, extrait ; texte arabe dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »).",
+            "« Tout ce qui t'atteint de bien vient de Dieu, et tout ce qui t'atteint de mal vient de toi-même » (Coran 4:79, début du verset ; texte arabe dans le même chapitre).",
             "Les deux versets se suivent, et chacun semble contredire l'autre. Les commentateurs les accordent en distinguant deux sens de « venir de » : tout *existe* par la création de Dieu (4:78), mais le mal moral est *imputable* à l'homme, qui l'a mérité par ses actes (4:79). Cette distinction entre ce qui vient de Dieu par création et ce qui vient de l'homme par imputation est le germe de la théorie de l'acquisition.",
           ],
         },
@@ -186,7 +186,7 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
         },
         {
           b: "p",
-          t: "À ce raisonnement les jabrites joignent la volonté universelle de Dieu (Coran 76:30), sa science éternelle de tous les actes (section 6) et sa souveraineté : Dieu n'est pas soumis à une norme extérieure qui l'obligerait à ne pas punir ce qu'il crée. Le verset لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ (Coran 21:23), « Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés », sert d'appui : la justice de Dieu n'est pas mesurée à la nôtre.",
+          t: "À ce raisonnement les jabrites joignent la volonté universelle de Dieu (Coran 76:30), sa science éternelle de tous les actes (section 6) et sa souveraineté : Dieu n'est pas soumis à une norme extérieure qui l'obligerait à ne pas punir ce qu'il crée. Le verset « Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés » (Coran 21:23 ; texte arabe dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ») sert d'appui : la justice de Dieu n'est pas mesurée à la nôtre.",
         },
         {
           b: "p",
@@ -218,11 +218,11 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour les versets qui semblent dire le contraire, les muʿtazilites proposent des lectures. Le verset 37:96, « Dieu vous a créés, ainsi que ce que vous faites », suit la phrase « Adorez-vous ce que vous sculptez ? » (قَالَ أَتَعْبُدُونَ مَا تَنْحِتُونَ, Coran 37:95) ; ils comprennent « ce que vous faites » comme les objets que les idolâtres sculptent, et non comme leurs actes. Le verset 76:30 parle, selon eux, de la volonté de Dieu de laisser à l'homme le pouvoir de vouloir, non d'une volonté qui produirait elle-même chaque acte. Leurs adversaires répondent que la lecture « ce que vous faites » au sens de l'acte (*mā maṣdariyya*) est la plus naturelle.",
+          t: "Pour les versets qui semblent dire le contraire, les muʿtazilites proposent des lectures. Le verset 37:96, « Dieu vous a créés, ainsi que ce que vous faites », suit la phrase « Adorez-vous ce que vous sculptez ? » (Coran 37:95) ; ils comprennent « ce que vous faites » comme les objets que les idolâtres sculptent, et non comme leurs actes. Le verset 76:30 parle, selon eux, de la volonté de Dieu de laisser à l'homme le pouvoir de vouloir, non d'une volonté qui produirait elle-même chaque acte. Leurs adversaires répondent que la lecture « ce que vous faites » au sens de l'acte (*mā maṣdariyya*) est la plus naturelle.",
         },
         {
           b: "p",
-          t: "Les objections viennent surtout des sunnites. **(a) L'unicité de la création** : si l'homme produit ses actes, il y a des créateurs en dehors de Dieu, ce que contredit قُلِ ٱللَّهُ خَٰلِقُ كُلِّ شَىْءٍ وَهُوَ ٱلْوَٰحِدُ ٱلْقَهَّٰرُ (Coran 13:16) ; les adversaires comparaient cette position au dualisme des mages. **(b) L'argument du détail** : créer un acte suppose d'en connaître le détail, or celui qui marche ne connaît pas le nombre ni la nature de ses mouvements élémentaires. **(c) L'obstruction mutuelle** (*tamānuʿ*) : si l'homme veut un acte que Dieu ne veut pas, l'un des deux vouloirs l'emporte, et l'autre est impuissant. **(d) La prescience** : si Dieu sait que Zayd ne croira pas, Zayd peut-il croire (section 6) ?",
+          t: "Les objections viennent surtout des sunnites. **(a) L'unicité de la création** : si l'homme produit ses actes, il y a des créateurs en dehors de Dieu, ce que contredit le verset « Dieu est le créateur de toute chose » (Coran 13:16, cité plus haut) ; les adversaires comparaient cette position au dualisme des mages. **(b) L'argument du détail** : créer un acte suppose d'en connaître le détail, or celui qui marche ne connaît pas le nombre ni la nature de ses mouvements élémentaires. **(c) L'obstruction mutuelle** (*tamānuʿ*) : si l'homme veut un acte que Dieu ne veut pas, l'un des deux vouloirs l'emporte, et l'autre est impuissant. **(d) La prescience** : si Dieu sait que Zayd ne croira pas, Zayd peut-il croire (section 6) ?",
         },
         {
           b: "rem",
@@ -355,17 +355,7 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
         { b: "h", t: "L'argument du motif" },
         {
           b: "p",
-          t: "L'argument qui conduit à cette position est celui du **motif** (*dāʿī*), que Rāzī emploie dans plusieurs œuvres et que ses lecteurs ottomans prennent pour cible. Son examen complet (la régression des motifs, la volonté décisive, le déterminisme psychologique) est dans « La théorie de l'action humaine de Rāzī » ; voici seulement la forme qu'il faut avoir en tête pour lire les Ottomans.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "L'acte exige une volonté, et la volonté exige un motif qui surgit dans le cœur.",
-            "Quand le pouvoir et le motif sont réunis, l'acte est nécessaire ; sans motif, il est impossible.",
-            "Le motif est créé par Dieu, et l'homme n'a aucun choix sur sa création (sinon il faudrait un autre motif à ce choix, et l'on irait à l'infini).",
-            "Donc l'homme n'a pas non plus de choix réel de l'acte : il est « contraint sous la forme de celui qui choisit ».",
-          ],
+          t: "L'argument qui conduit à cette position est celui du **motif** (*dāʿī*), que Rāzī emploie dans plusieurs œuvres et que ses lecteurs ottomans prennent pour cible. Son examen complet (la régression des motifs, la volonté décisive, le déterminisme psychologique) est dans « La théorie de l'action humaine de Rāzī ». Pour lire les Ottomans, il suffit d'en retenir la forme : le motif, créé par Dieu, rend l'acte nécessaire dès qu'il est présent avec le pouvoir, et l'homme n'a aucun choix sur sa création, car il faudrait sinon un autre motif à ce choix, et ainsi de suite à l'infini ; il est donc « contraint sous la forme de celui qui choisit ».",
         },
         {
           b: "p",
@@ -436,7 +426,7 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
         },
         {
           b: "p",
-          t: "Leur décision d'écrire sur la seule question du *qaḍāʾ* et du *qadar* a entraîné une nette augmentation des écrits ultérieurs dans l'État ottoman. La liste de l'héritage comprend, entre autres, al-Bayāḍī (m. 1098/1687 ; l'étude donne par endroits 1097) dans *Ishārāt al-marām*, ʿAbd al-Raḥīm Shaykhzāde dans *Naẓm al-farāʾid wa-jamʿ al-fawāʾid*, puis, au XVIIIe siècle, Muḥammad b. Walī al-Qirshahrī al-Izmirī, Muḥammad Asʿad Efendi, Dāwūd al-Qārṣī et Abū Saʿīd al-Khādimī.",
+          t: "Leur décision d'écrire sur la seule question du *qaḍāʾ* et du *qadar* a entraîné une nette augmentation des écrits ultérieurs dans l'État ottoman. La liste de l'héritage comprend, entre autres, al-Bayāḍī (m. 1098/1687) dans *Ishārāt al-marām*, ʿAbd al-Raḥīm Shaykhzāde dans *Naẓm al-farāʾid wa-jamʿ al-fawāʾid*, puis, au XVIIIe siècle, Muḥammad b. Walī al-Qirshahrī al-Izmirī, Muḥammad Asʿad Efendi, Dāwūd al-Qārṣī et Abū Saʿīd al-Khādimī.",
         },
         { b: "h", t: "Le milieu intellectuel" },
         {
@@ -693,7 +683,7 @@ export const jabrIkhtiyarHistoirePositions: Chapitre = {
           b: "cartes",
           items: [
             { titre: "L'ouverture de la fatwa d'Abū l-Suʿūd", t: "Elle commence par juger le partisan du *jabr* absolu qui l'invoque pour justifier ses péchés (voir section 4) : cela suppose que la question circulait et qu'une enquête formelle devait être adressée au mufti en chef." },
-            { titre: "La poésie", t: "Ibn Kemāl cite et critique des quatrains persans d'ʿUmar al-Khayyām (m. vers 1131 ; l'étude donne 515/1121, date que les sources usuelles contredisent), des vers de Jalāl al-Dīn al-Rūmī (m. 672/1273) et de Ḥāfiẓ al-Shīrāzī (m. 792/1390), qui affirment l'inévitabilité du péché ou le déterminisme. Bahāʾ al-Dīn Zāde rejette aussi ceux d'al-Khayyām. La question circulait donc hors des cercles de spécialistes." },
+            { titre: "La poésie", t: "Ibn Kemāl cite et critique des quatrains persans d'ʿUmar al-Khayyām (m. vers 1131), des vers de Jalāl al-Dīn al-Rūmī (m. 672/1273) et de Ḥāfiẓ al-Shīrāzī (m. 792/1390), qui affirment l'inévitabilité du péché ou le déterminisme. Bahāʾ al-Dīn Zāde rejette aussi ceux d'al-Khayyām. La question circulait donc hors des cercles de spécialistes." },
             { titre: "Les commandes du sultan", t: "Les gloses sur les *Quatre introductions* sont souvent composées sur ordre du sultan ou lui sont dédiées." },
             { titre: "Le jabr, « abîme »", t: "Dans *al-Maʿālim fī l-kalām*, Ṭāshköprīzāde ajoute, aux quatre pages réservées à la question, une conclusion qui qualifie le *jabr* d'abîme qui mine les fondements mêmes de la Loi, dont toute la structure repose sur la responsabilité (*taklīf*)." },
           ],

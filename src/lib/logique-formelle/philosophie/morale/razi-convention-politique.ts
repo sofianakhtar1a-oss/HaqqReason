@@ -41,13 +41,8 @@ export const raziConventionPolitique: Chapitre = {
         },
         { b: "h", t: "Deux sens de « égoïsme », et l'étiquette de Shihadeh" },
         {
-          b: "def",
-          titre: "Égoïsme psychologique",
-          t: "Thèse **descriptive** : tout agent n'agit que pour obtenir un plaisir ou éviter une douleur pour lui-même ; même quand il aide autrui, c'est parce que cette aide lui profite d'une manière ou d'une autre. À distinguer de l'**égoïsme éthique**, thèse **normative** : chacun *doit* poursuivre son propre intérêt. La première décrit les motifs, la seconde prescrit une conduite.",
-        },
-        {
           b: "p",
-          t: "Rāzī tient la première thèse. Il l'écrit presque en toutes lettres dans son épître sur le blâme des plaisirs : l'agent humain ne cherche à procurer un bénéfice aux autres qu'à la condition que cela lui en apporte un à lui (*Dhamm ladhdhāt al-dunyā*, p. 17 de l'édition). Mais cela ne revient pas à recommander l'égoïsme : il s'agit d'expliquer pourquoi l'on agit, non de dire ce qu'on doit faire.",
+          t: "Rāzī tient l'**égoïsme psychologique**, thèse *descriptive* sur les motifs (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »), et non l'**égoïsme éthique**, thèse *normative* sur ce qu'on doit faire, dont le passage de l'un à l'autre est discuté dans « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa ». Il l'écrit presque en toutes lettres dans son épître sur le blâme des plaisirs : l'agent humain ne cherche à procurer un bénéfice aux autres qu'à la condition que cela lui en apporte un à lui (*Dhamm ladhdhāt al-dunyā*, p. 17 de l'édition). Il s'agit d'expliquer pourquoi l'on agit, non de recommander l'égoïsme.",
         },
         {
           b: "def",
@@ -71,29 +66,10 @@ export const raziConventionPolitique: Chapitre = {
             "Rāzī demande ce qui rend ce jugement raisonnable de son point de vue : non pas un sens inné du devoir, mais le calcul de ce que lui coûterait un monde où tout le monde mentirait. La réponse complète vient dans la section suivante.",
           ],
         },
-        { b: "h", t: "Pourquoi la solution altruiste est écartée : l'argument du besoin" },
+        { b: "h", t: "Pourquoi la solution altruiste est écartée" },
         {
           b: "p",
-          t: "Les muʿtazilites admettaient, à côté du motif de **besoin** (*dāʿiyat al-ḥāja*, chercher son propre bien), un motif de **bienfaisance** (*dāʿiyat al-iḥsān*, chercher le bien d'autrui sans arrière-pensée), qui découle de la sagesse de l'agent. Rāzī ne reconnaît que le premier. Son argument, dans les *Maṭālib* (III, 70), est le suivant.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Dans le monde observable (*al-shāhid*), tous les motifs qu'on constate sont des motifs de besoin : l'agent y trouve son compte.",
-            "On n'a jamais établi qu'il existe dans l'observable un motif de pure bienfaisance, indépendant de tout besoin.",
-            "Donc ce prétendu motif n'est pas prouvé ; et l'on ne peut le supposer ailleurs, notamment chez Dieu, par une analogie de l'observable à l'inobservable (*al-ghāʾib*).",
-          ],
-        },
-        {
-          b: "rem",
-          titre: "Un argument par l'absence de preuve",
-          t: "C'est un argument qui met la charge de la preuve sur l'adversaire : celui qui affirme un motif de pure bienfaisance doit en exhiber un cas. Les muʿtazilites répondent qu'ils en exhibent plusieurs (celui qui rend un dépôt à contrecœur, celui qui sauve un inconnu) ; Rāzī répond que chacun de ces cas s'explique autrement, ce qui est précisément l'objet de la suite. Ce qu'il en tire pour Dieu est dans « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
-        },
-        { b: "h", t: "Le cas limite : sympathie et pitié" },
-        {
-          b: "p",
-          t: "Reste le cas d'un homme qui n'a jamais reçu d'éducation morale et rencontre un aveugle mourant dans le désert. Rāzī écrit, dans la *Nihāya* (f. 200a), que s'il secourt, c'est que la souffrance de l'autre produit en lui, par une **sympathie générique** (celle qu'on éprouve pour un être de même nature), une douleur qu'il veut faire cesser. Sans cette douleur, il n'aurait aucun motif de préférer l'effort du sauvetage à l'abstention : sauver est pénible, ce qui dissuade. Cette explication est celle des ashʿarites classiques ; elle est elle-même égocentrique, puisque l'agent se soulage. Ses développements (la pitié du père, du maître, du généreux) sont dans « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa ». Ce chapitre-ci traite de l'homme qui *a* reçu une éducation morale : il s'agit de savoir d'où viennent les normes qu'il a reçues.",
+          t: "Rāzī ne reconnaît que le motif de besoin : un motif de pure bienfaisance n'a, dit-il, jamais été prouvé dans l'observable, et l'on ne peut l'étendre à Dieu par analogie. La définition des deux motifs, l'argument et le cas limite de l'aveugle mourant dans le désert (et la sympathie générique par laquelle les ashʿarites l'expliquent) sont dans « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa » ; leur portée pour Dieu, dans « Rāzī contre le réalisme muʿtazilite et éthique divine ». Il reste ici à expliquer, sans motif altruiste, d'où viennent les normes que reçoit l'homme éduqué.",
         },
         {
           b: "retenir",
@@ -101,7 +77,7 @@ export const raziConventionPolitique: Chapitre = {
             "L'**égoïsme psychologique** (description des motifs) n'est pas l'**égoïsme éthique** (prescription) : Rāzī soutient le premier.",
             "« Conséquentialisme égocentrique » : normes jugées à leurs conséquences, agent mû par son seul bénéfice.",
             "Difficulté : pourquoi accepter des normes altruistes qui brident l'intérêt immédiat ?",
-            "Rāzī refuse le motif de pure bienfaisance : dans l'observable, on ne constate que des motifs de besoin ; même la sympathie est un soulagement de soi.",
+            "Rāzī ne reconnaît que le motif de besoin (voir le chapitre conséquentialiste) : les normes altruistes doivent s'expliquer sans motif altruiste.",
           ],
         },
       ],
@@ -159,7 +135,7 @@ export const raziConventionPolitique: Chapitre = {
         { b: "h", t: "Le texte des Maṭālib : sécurité et bienfaisance" },
         {
           b: "p",
-          t: "Les *Maṭālib* (III, 349) donnent le même raisonnement en termes de sécurité. Le malfaiteur sait que s'il tenait la faute pour bonne, il admettrait que d'autres puissent lui nuire : il n'aurait plus de sûreté pour sa personne, ses biens, sa famille. Il juge donc la faute mauvaise, comme le mensonge. Quant au jugement qui tient pour bonnes la bienfaisance et l'aide aux pauvres, il est bon lui aussi, parce qu'il ouvre des portes de bien : la norme profite à celui qui la respecte quand c'est lui qui, un jour, aurait besoin d'aide.",
+          t: "Les *Maṭālib* (III, 349) donnent le même raisonnement en termes de sécurité (la réponse au malfaiteur est aussi exposée dans « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »). Ce que le texte ajoute ici, c'est le cas des normes positives : le jugement qui tient pour bonnes la bienfaisance et l'aide aux pauvres est bon lui aussi, parce qu'il ouvre des portes de bien et profite à celui qui un jour aurait besoin d'aide.",
         },
         {
           b: "rem",
@@ -192,7 +168,7 @@ export const raziConventionPolitique: Chapitre = {
         {
           b: "rem",
           titre: "Le lien avec la logique des prémisses",
-          t: "La tradition logique distingue les prémisses premières ou évidentes (*awwaliyyāt*) des prémisses simplement admises, bien connues (*mashhūrāt*), qui tirent leur force de l'accord de tous ou de la plupart ; la théorie de ces prémisses est dans « Les cinq arts » (logique arabe classique) et son origine grecque dans « La dialectique d'Aristote : endoxe, problème, instruments ». Rāzī range les jugements moraux dans la seconde classe, et l'oubli de la convention est précisément ce qui fait prendre pour une première ce qui est seulement admise. L'examen de l'objection muʿtazilite, selon laquelle ces évidences sont bien premières, est dans « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
+          t: "La tradition logique distingue les prémisses premières ou évidentes (*awwaliyyāt*) des prémisses simplement admises (*mashhūrāt*), qui tirent leur force de l'accord de tous ou de la plupart : voir « Les cinq arts » et, pour l'origine grecque, « La dialectique d'Aristote : endoxe, problème, instruments ». Rāzī range les jugements moraux dans la seconde classe (voir « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »), et l'oubli de la convention est le mécanisme qui fait prendre pour une première ce qui est seulement admise. L'objection muʿtazilite, selon laquelle ces évidences sont bien premières, est examinée dans « Rāzī contre le réalisme muʿtazilite et éthique divine ».",
         },
         {
           b: "histoire",
@@ -240,8 +216,7 @@ export const raziConventionPolitique: Chapitre = {
           items: [
             "À l'état primaire (décrit dans le *Dhamm*), chacun poursuit sans limite son intérêt, et chacun est menacé par tous : sa vie, sa liberté, son bien-être, sa propriété, ses intérêts sont exposés au risque d'être sapés par les autres.",
             "La raison juge que cette insécurité est pire que la limitation de ses propres gains : même l'occasion de gagner aux dépens des autres ne la compense pas. Rāzī tient la raison pour plus encline à la prudence qu'à la quête du plaisir.",
-            "Donc tous consentent à un ensemble de normes qui borne leur liberté et définit le cadre de la sécurité de chacun : c'est la convention normative.",
-            "Pour que cet ordre dure, tous ou la plupart, y compris soi-même, doivent y adhérer.",
+            "Donc tous consentent à un ensemble de normes qui borne leur liberté et définit le cadre de la sécurité de chacun : c'est la convention normative, qui ne dure que si tous ou la plupart y adhèrent, soi-même compris.",
           ],
         },
         {
@@ -271,7 +246,7 @@ export const raziConventionPolitique: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le *Dhamm ladhdhāt al-dunyā* (« Blâme des plaisirs de ce monde ») est une courte épître tardive de Rāzī dont la structure est ternaire : les plaisirs sensoriels, les plaisirs imaginatifs, les plaisirs intellectuels. Le premier et le dernier sont traités dans « Rāzī : plaisir, douleur et pessimisme » ; la seconde section, qui touche à la vie sociale, est étudiée ici parce qu'elle donne la psychologie sur laquelle repose tout ce qui précède.",
+          t: "Le *Dhamm ladhdhāt al-dunyā* (« Blâme des plaisirs de ce monde ») est une courte épître tardive de Rāzī dont la structure est ternaire : les plaisirs sensoriels, les plaisirs imaginatifs, les plaisirs intellectuels. Le premier est traité dans « Rāzī : plaisir, douleur et pessimisme » et le dernier dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » ; la seconde section, qui touche à la vie sociale, est étudiée ici parce qu'elle donne la psychologie sur laquelle repose tout ce qui précède.",
         },
         {
           b: "def",
@@ -451,7 +426,7 @@ export const raziConventionPolitique: Chapitre = {
           b: "argument",
           premisses: ["p ∨ q", "p → r", "q → r"],
           conclusion: "r",
-          legende: "$p$ : l'homme s'implique dans la vie sociale ; $q$ : il s'isole ; $r$ : il subit de grands dommages. Argument valide, de même forme que le raisonnement par cas de la section précédente. Tout repose sur l'exhaustivité de la disjonction et sur la vérité des deux conditionnelles : l'alternative est entre deux souffrances.",
+          legende: "$p$ : l'homme s'implique dans la vie sociale ; $q$ : il s'isole ; $r$ : il subit de grands dommages. Argument valide, de même forme que le raisonnement par cas de la section sur les plaisirs du pouvoir. Tout repose sur l'exhaustivité de la disjonction et sur la vérité des deux conditionnelles : l'alternative est entre deux souffrances.",
         },
         {
           b: "p",
@@ -472,11 +447,11 @@ export const raziConventionPolitique: Chapitre = {
         { b: "h", t: "La fin du Dhamm : un texte sincère, mais pas un désespoir" },
         {
           b: "p",
-          t: "La suite de l'épître (le plaisir intellectuel, section 3) et sa conclusion sont traitées dans « Rāzī : plaisir, douleur et pessimisme » ; on ne retient ici que le statut du texte. La conclusion du *Dhamm* (p. 42-43) dit que les plaisirs sensoriels sont vils, les imaginatifs abjects et les intellectuels hors d'atteinte, et souhaite que l'on soit resté dans la non-existence primordiale. L'épître cite un poème, que la tradition prête à Rāzī, dont le premier vers joue, d'après Shihadeh, sur le mot « terme » (*nihāya*) qui ouvre les titres de la *Nihāyat al-ʿuqūl* de Rāzī et de la *Nihāyat al-aqdām* d'al-Shahrastānī (m. 548/1153), et dont le sens général est que tout ce qu'on a retiré d'une vie de recherche n'est que collecte de citations et de dits (*qīl wa-qāl*). Un quatrain persan qu'on lui attribue, où il parle de ses « soixante-douze ans », est suspect : Rāzī est mort à soixante-deux ans.",
+          t: "La troisième section de l'épître (le plaisir intellectuel) est traitée dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme », et la sincérité du pessimisme dans « Rāzī : plaisir, douleur et pessimisme » ; on ne retient ici que le statut de la conclusion. La conclusion du *Dhamm* (p. 42-43) dit que les plaisirs sensoriels sont vils, les imaginatifs abjects et les intellectuels hors d'atteinte, et souhaite que l'on soit resté dans la non-existence primordiale. L'épître cite un poème, que la tradition prête à Rāzī, dont le premier vers joue, d'après Shihadeh, sur le mot « terme » (*nihāya*) qui ouvre les titres de la *Nihāyat al-ʿuqūl* de Rāzī et de la *Nihāyat al-iqdām* d'al-Shahrastānī (m. 548/1153), et dont le sens général est que tout ce qu'on a retiré d'une vie de recherche n'est que collecte de citations et de dits (*qīl wa-qāl*). Un quatrain persan qu'on lui attribue, où il parle de ses « soixante-douze ans », est suspect : Rāzī est mort à soixante-deux ans.",
         },
         {
           b: "p",
-          t: "Shihadeh juge ce texte l'énoncé le plus explicitement pessimiste de Rāzī, l'un des plus extrêmes de la prose arabe médiévale, sincère, écrit dans l'un de ses derniers ouvrages et très cité. Mais ce pessimisme est celui du monde sensible, non un désespoir : Rāzī a trouvé refuge dans la discipline spirituelle et la guidance du Coran, et ce que le *Dhamm* exprime est un sentiment d'aliénation totale (*waḥsha*, étrangeté) dans ce monde. Le scepticisme qu'on y rencontre est traité dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » (Théorie de la connaissance).",
+          t: "Shihadeh juge ce texte l'énoncé le plus explicitement pessimiste de Rāzī, l'un des plus extrêmes de la prose arabe médiévale, sincère, écrit dans l'un de ses derniers ouvrages et très cité. Mais ce pessimisme est celui du monde sensible, non un désespoir : Rāzī a trouvé refuge dans la discipline spirituelle et la guidance du Coran, et ce que le *Dhamm* exprime est un sentiment d'aliénation totale (*waḥsha*, étrangeté) dans ce monde. Le scepticisme qu'on y rencontre est traité dans le chapitre de la théorie de la connaissance cité plus haut.",
         },
         {
           b: "retenir",
@@ -571,7 +546,7 @@ export const raziConventionPolitique: Chapitre = {
           b: "argument",
           premisses: ["(p ∧ q) → r", "p", "q"],
           conclusion: "r",
-          legende: "$p$ : seul un imām peut prévenir ce dommage ; $q$ : prévenir ce dommage est obligatoire ; $r$ : nommer l'imām est obligatoire. La forme est valide (modus ponens). La force de l'argument est dans ses prémisses : $p$ est donné comme une connaissance immédiate, $q$ est la thèse du devoir de prévention, et la première prémisse est la transmission de l'obligation au moyen nécessaire. La logique des obligations est étudiée dans « Obligation, permission, interdiction ».",
+          legende: "$p$ : seul un imām peut prévenir ce dommage ; $q$ : prévenir ce dommage est obligatoire ; $r$ : nommer l'imām est obligatoire. La forme est valide (modus ponens). La force de l'argument est dans ses prémisses : $p$ est donné comme une connaissance immédiate, $q$ est la thèse du devoir de prévention, et la conditionnelle est la transmission de l'obligation au moyen nécessaire. La logique des obligations est étudiée dans « Obligation, permission, interdiction ».",
         },
         {
           b: "p",
@@ -608,7 +583,7 @@ export const raziConventionPolitique: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Khawārij", t: "L'imamat n'est jamais obligatoire." },
-            { titre: "Abū Bakr al-Aṣamm (muʿtazilite)", t: "L'imamat n'est obligatoire qu'en temps de discorde (*fitna*), pour imposer l'ordre. Il est mort au début du IIIe/IXe siècle ; Shihadeh donne 225/840, date qui paraît erronée." },
+            { titre: "Abū Bakr al-Aṣamm (muʿtazilite)", t: "L'imamat n'est obligatoire qu'en temps de discorde (*fitna*), pour imposer l'ordre. Il est mort vers 200/816." },
             { titre: "Chiites duodécimains", t: "Dieu est moralement tenu d'établir l'imamat pour le bien de l'humanité." },
             { titre: "Sunnites, la plupart des muʿtazilites et les zaydites", t: "L'imamat est obligatoire par des preuves légales (*adilla sharʿiyya*), en général le consensus (*ijmāʿ*). Rāzī accepte cette position dans ses premiers ouvrages de kalām." },
             { titre: "Muʿtazilites « rationalistes »", t: "La raison seule, sans l'aide de la révélation, rend l'imamat obligatoire : al-Jāḥiẓ (m. 255/869), Abū l-Ḥusayn al-Khayyāṭ (m. vers 300/913), Abū l-Qāsim al-Kaʿbī, Abū l-Ḥusayn al-Baṣrī (m. 436/1044) et leurs partisans. Ils fondent l'obligation sur la nécessité prudentielle d'un dirigeant capable d'imposer l'ordre. Shihadeh n'a pas trouvé de mention directe de cette thèse chez al-Khayyāṭ ni chez al-Kaʿbī avant Rāzī." },
@@ -618,9 +593,8 @@ export const raziConventionPolitique: Chapitre = {
           b: "ex",
           titre: "Un verset qu'invoque le débat sur l'autorité",
           t: [
-            "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَطِيعُوا۟ ٱللَّهَ وَأَطِيعُوا۟ ٱلرَّسُولَ وَأُو۟لِى ٱلْأَمْرِ مِنكُمْ (sourate al-Nisāʾ, 4:59)",
-            "Traduction : « Ô vous qui croyez ! Obéissez à Dieu, obéissez au Messager et à ceux qui détiennent l'autorité parmi vous. »",
-            "Ce verset est l'un des textes que l'on invoque quand on cherche un fondement scripturaire à l'obéissance due à l'autorité ; Shihadeh ne le cite pas dans ce passage, et on ne lui prête pas ici de lecture particulière de Rāzī. Il illustre la position de ceux qui fondent l'imamat sur les textes et le consensus, par opposition à ceux qui le fondent sur la raison seule.",
+            "« Ô vous qui croyez ! Obéissez à Dieu, obéissez au Messager et à ceux qui détiennent l'autorité parmi vous. » (sourate al-Nisāʾ, 4:59)",
+            "Ce verset est l'un des textes que l'on invoque quand on cherche un fondement scripturaire à l'obéissance due à l'autorité : il illustre la position de ceux qui fondent l'imamat sur les textes et le consensus, par opposition à ceux qui le fondent sur la raison seule. Le texte arabe et la discussion du verset sont dans le chapitre « Épistémologie du droit et interdisciplinarité » (domaine des sciences).",
           ],
         },
         { b: "h", t: "Le contrat de fidélité (bayʿa) comme seule cause de l'imamat" },
@@ -689,7 +663,7 @@ export const raziConventionPolitique: Chapitre = {
         { b: "h", t: "Ghazālī : le fondement par la loi, non par la prudence" },
         {
           b: "p",
-          t: "Dans *al-Iqtiṣād fī l-iʿtiqād* (p. 234-237), al-Ghazālī soutient une position comparable, avec une différence cruciale. Il fait valoir qu'un but (*maqṣūd*) du Législateur est la préservation de l'« ordre de la religion » (*niẓām al-dīn*). Cela n'est possible que par l'« ordre du monde » (*niẓām al-dunyā*), réalisable par l'installation d'un dirigeant reconnu : cette installation est donc une « nécessité de la loi » (*min ḍarūriyyāt al-sharʿ*). C'est une application du principe de l'intérêt qu'aucun texte n'appuie directement (*maṣlaḥa mursala*, voir « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »), et elle repose en dernière analyse sur des preuves tirées de l'Écriture.",
+          t: "Dans *al-Iqtiṣād fī l-iʿtiqād* (p. 234-237), al-Ghazālī soutient une position comparable, avec une différence cruciale. Il fait valoir qu'un but (*maqṣūd*) du Législateur est la préservation de l'« ordre de la religion » (*niẓām al-dīn*). Cela n'est possible que par l'« ordre du monde » (*niẓām al-dunyā*), réalisable par l'installation d'un dirigeant reconnu : cette installation est donc une « nécessité de la loi » (*min ḍarūriyyāt al-sharʿ*). C'est une application du principe de l'intérêt qu'aucun texte n'appuie directement (*maṣlaḥa mursala*, voir « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »), mais, selon Shihadeh, cette ligne d'argument repose en dernière analyse sur des preuves tirées de l'Écriture.",
         },
         {
           b: "cartes",
@@ -724,7 +698,7 @@ export const raziConventionPolitique: Chapitre = {
         {
           b: "rem",
           titre: "Un rapprochement avec Hobbes, et ses limites",
-          t: "Shihadeh parle d'une politique « hobbesienne ». Les points communs sont réels : un état primaire dangereux, des individus qui ne se fient qu'à leur intérêt, la recherche de la sécurité, un souverain fort accepté par prudence. Les différences comptent aussi : Rāzī ne construit pas de théorie systématique du contrat, il pense dans le cadre du kalām, il adjoint à la prudence une loi révélée dissuasive, et il fait de la bayʿa la cause de l'imamat dans le cadre sunnite. On gardera le rapprochement comme un éclairage, non comme une identité.",
+          t: "Shihadeh parle d'une politique « hobbesienne ». Les points communs sont réels : un état primaire dangereux, des individus qui ne se fient qu'à leur intérêt, la recherche de la sécurité, un souverain fort accepté par prudence. Les différences comptent aussi : Rāzī ne construit pas de théorie systématique du contrat, il pense dans le cadre du kalām, il adjoint à la prudence une loi révélée dissuasive, et il fait de la bayʿa la cause de l'imamat dans le cadre sunnite. On gardera le rapprochement comme un éclairage, non comme une identité. La théorie générale du contrat social (Hobbes, Locke, Rousseau, Rawls) est dans « Justice, droits, responsabilité et éthique appliquée ».",
         },
         {
           b: "retenir",
@@ -926,8 +900,8 @@ export const raziConventionPolitique: Chapitre = {
       niveau: 2,
       notions: ["convention"],
       type: "vraifaux",
-      affirmation: "Dans les textes de Rāzī sur la convention, *ijmāʿ* ne désigne jamais que le consensus technique des juristes.",
-      juste: false,
+      affirmation: "Dans les textes de Rāzī sur la convention, *ijmāʿ* peut désigner l'accord diffus d'une société, et pas seulement le consensus technique des juristes.",
+      juste: true,
       pourquoi: "Il emploie *ajmaʿa* et *ijmāʿ* pour l'accord diffus d'une société, aux côtés d'*iṣṭalaḥa* et de *tawāḍaʿa* ; le sens technique est un autre emploi du mot.",
     },
     {
@@ -956,7 +930,7 @@ export const raziConventionPolitique: Chapitre = {
       type: "validite",
       premisses: ["p → q", "q → r"],
       conclusion: "r → p",
-      consigne: "Mêmes lettres que précédemment. Peut-on conclure, de ces deux prémisses, que ce que je déteste suppose que j'aie admis la faute ?",
+      consigne: "$p$ : j'admets la faute comme bonne ; $q$ : d'autres me feront du tort ; $r$ : j'en arrive à ce que je déteste par nature. Peut-on conclure, de $p → q$ et $q → r$, que $r → p$ (ce que je déteste suppose que j'aie admis la faute) ?",
     },
     {
       id: "e21",
@@ -987,7 +961,7 @@ export const raziConventionPolitique: Chapitre = {
       type: "validite",
       premisses: ["p ∨ q ∨ r", "p → s", "q → s"],
       conclusion: "s",
-      consigne: "Même disjonction, mais on a oublié l'analyse du cas où l'on est inférieur. L'argument est-il encore valide ?",
+      consigne: "$p$ : supérieur ; $q$ : égal ; $r$ : inférieur ; $s$ : on en souffre. On a la disjonction des trois cas, mais on a oublié l'analyse du cas où l'on est inférieur. L'argument est-il encore valide ?",
     },
     {
       id: "e24",
@@ -1076,7 +1050,7 @@ export const raziConventionPolitique: Chapitre = {
       type: "validite",
       premisses: ["(p ∧ q) → r", "p", "q"],
       conclusion: "r",
-      consigne: "Mêmes lettres que dans l'exercice précédent. L'argument de l'obligation de nommer un imām est-il valide dans sa forme ?",
+      consigne: "$p$ : l'imām est le seul moyen d'éviter ce dommage ; $q$ : éviter ce dommage est obligatoire ; $r$ : nommer l'imām est obligatoire. L'argument de l'obligation de nommer un imām est-il valide dans sa forme ?",
     },
     {
       id: "e32",
@@ -1096,7 +1070,7 @@ export const raziConventionPolitique: Chapitre = {
       options: [
         o("Le contrat établit lui-même la cité ; il est l'aspect le plus essentiel du politique.", "Selon Shihadeh, c'est la thèse de Rāzī.", true),
         o("Le contrat confirme une cité déjà instituée par la prophétie ; il vient en dernier.", "C'est la thèse d'Ibn Sīnā."),
-        o("Le contrat est inutile, car les hommes sont naturellement sociables.", "C'est plutôt l'optimisme fārābien."),
+        o("Le contrat est inutile, car les hommes sont naturellement sociables.", "Ce n'est pas la thèse de Rāzī, qui tient la nature humaine pour conflictuelle ; c'est plutôt l'optimisme de Fārābī."),
         o("Le contrat est imposé directement par Dieu à chaque individu.", "Rāzī le tient pour le fruit de la raison prudentielle."),
       ],
     },

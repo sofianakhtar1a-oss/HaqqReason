@@ -39,7 +39,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour ne pas répéter ce qui est dit ailleurs, retiens la division du travail. Le **critère de préférence** (la position meilleure, l'objection, la réplique, le problème, l'indécidabilité, le statut de « vraisemblable » comparé à « vrai » et « valide ») est dans le chapitre « Justifier une thèse… » de la logique « argumentation » : on y renvoie chaque fois. On étudie ici ce qu'il devient comme **thèse épistémologique** : à quelle proposition précise prétend-on, face à quels autres candidats (le probable, la vérité idéale de Putnam, la cohérence), et que vaut l'idée devant les objections de Rorty, de Habermas, de Kuhn ou de Peirce.",
+          t: "Pour ne pas répéter ce qui est dit ailleurs, retiens la division du travail. Le **critère de préférence** (la position meilleure, l'objection, la réplique, le problème, l'indécidabilité, le statut de « vraisemblable » comparé à « vrai » et « valide ») est dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » de la logique « argumentation » : on y renvoie chaque fois. On étudie ici ce qu'il devient comme **thèse épistémologique** : à quelle proposition précise prétend-on, face à quels autres candidats (le probable, la vérité idéale de Putnam, la cohérence), et que vaut l'idée devant les objections de Rorty, de Habermas, de Kuhn ou de Peirce.",
         },
         { b: "h", t: "L'échelle des prétentions modérées" },
         {
@@ -52,7 +52,7 @@ export const acceptabiliteRationnelle: Chapitre = {
             { titre: "0. La validité absolue", t: "« P est acceptable par tout être rationnel, en tout temps et en tout lieu. » C'est la prétention à l'universalité, que la finitude interdit de soutenir." },
             { titre: "1. La vraisemblance ordinaire : « c'est probable »", t: "On affirme avec précaution, sans garantie. Elle est étudiée dans la section « Probable, possible, incertain »." },
             { titre: "2. La plus grande probabilité", t: "« P a plus de chances d'être vraie que ses concurrentes. » Même section : elle ne limite pas la prétention à l'universalité et devient superflue." },
-            { titre: "3. La vérisimilitude", t: "P est proche de la vérité, au sens où elle garde des énoncés incontestés. Elle est examinée dans la section « Le comparatif ». Trop faible : elle laisse toutes les positions rivales sur le même plan." },
+            { titre: "3. La vérisimilitude", t: "P est proche de la vérité, au sens où elle garde des énoncés incontestés. Elle est examinée dans la section « Le comparatif : le critère de préférence ». Trop faible : elle laisse toutes les positions rivales sur le même plan." },
             { titre: "4. La plus grande vérisimilitude, au comparatif", t: "« P est plus vérisimilaire que les positions concurrentes connues. » C'est la prétention que Panis retient, parce qu'elle évite à la fois le dogmatisme et le relativisme." },
           ],
         },
@@ -156,10 +156,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         {
           b: "piege",
           titre: "universellement acceptable ne veut pas dire universellement valide",
-          t: [
-            "Les propositions ainsi tempérées sont **universellement acceptables** : il y en a, et la finitude ne s'y oppose pas, elle les **localise**. Mais leur existence ne règle rien. La question de fond est de savoir si la prétention à l'universalité propre à **toute prédication, indépendamment des locutions**, est légitime ou doit être tempérée. Les propositions hypothétiques ne suppriment pas la contradiction entre cette prétention et le fait de la finitude : elles l'évitent en ne disant presque rien.",
-            "Une proposition tempérée est donc universellement acceptable sans que la prétention à l'universalité immanente aux prédications ait été légitimée.",
-          ],
+          t: "Les propositions ainsi tempérées sont **universellement acceptables** : il y en a, et la finitude ne s'y oppose pas, elle les **localise**. Mais leur existence ne règle rien. La question de fond est de savoir si la prétention à l'universalité propre à **toute prédication, indépendamment des locutions**, est légitime ou doit être tempérée. Les propositions hypothétiques ne suppriment pas la contradiction entre cette prétention et le fait de la finitude : elles l'évitent en ne disant presque rien.",
         },
         { b: "h", t: "Un énoncé sur l'acceptabilité peut-il être universellement valide ?" },
         {
@@ -175,26 +172,16 @@ export const acceptabiliteRationnelle: Chapitre = {
           items: [
             {
               titre: "1. La régression des justifications",
-              t: "Si P' (« P est acceptable aujourd'hui ») doit elle-même être justifiée, elle ne l'est qu'aujourd'hui ; il faudrait donc la justifier par une proposition de même forme (« « P est acceptable aujourd'hui » est acceptable aujourd'hui »), et ainsi de suite : on retombe dans le dilemme de la finitude. Réponse de Panis : la régression n'a pas lieu si P' est elle-même **universellement valide** ; or une validité universelle suffit, par définition, à justifier une position, ce qui arrête la série.",
+              t: "Toute proposition doit être justifiée, c'est-à-dire distinguée de ses concurrentes. Si P' (« P est acceptable aujourd'hui ») doit donc être justifiée, elle ne l'est elle-même qu'aujourd'hui ; il faudrait la justifier par une proposition de même forme (« « P est acceptable aujourd'hui » est acceptable aujourd'hui »), et ainsi de suite : on retombe dans le dilemme de la finitude. Réponse de Panis : la régression n'a pas lieu si P' est elle-même **universellement valide** ; or une validité universelle suffit, par définition, à justifier une position, ce qui arrête la série.",
             },
             {
               titre: "2. La redondance",
-              t: "La locution « aujourd'hui acceptable » ne ferait qu'expliciter la prétention à la validité de P, comme si l'on écrivait « Cette proposition prétend à la validité » : il serait absurde de l'expliciter dans une autre proposition, donc il n'y a pas de régression. Réponse : cette conclusion écarterait à tort la possibilité que « P est aujourd'hui acceptable » soit universellement acceptable ; or la finitude ne l'exclut pas d'emblée (les procédures de preuve actuelles permettent de satisfaire pleinement à l'acceptation actuelle). Expliciter une prétention peut donc avoir un usage (on peut aussi s'en servir comme simple conjecture ou comme plaisanterie).",
+              t: "On peut soutenir que la locution « aujourd'hui acceptable » ne fait qu'expliciter la prétention à la validité de P, comme si l'on écrivait « Cette proposition prétend à la validité » : il serait absurde de la reformuler dans une autre proposition à justifier, donc il n'y aurait pas de régression. Réponse : cette conclusion écarterait à tort la possibilité que « P est aujourd'hui acceptable » soit universellement acceptable ; or la finitude ne l'exclut pas d'emblée (les procédures de preuve actuelles permettent de satisfaire pleinement à l'acceptation actuelle). Expliciter une prétention dans une proposition peut donc être utile.",
             },
             {
               titre: "3. L'erreur possible",
-              t: "Il y a toujours un risque d'erreur ou de négligence dans l'interprétation des positions connues et dans l'argumentation qui établit l'acceptabilité ; et « rationnellement acceptable » est loin d'être évident, puisque des positions réfutées peuvent l'être. Réponse : ces arguments invoquent l'**étourderie** du sujet, que le concept de finitude n'invoque pas ; elle est contingente et corrigible (on peut même confier certaines opérations à une machine). L'objection n'est pas fausse, mais non pertinente ici.",
+              t: "Il y a toujours un risque d'erreur ou de négligence dans l'interprétation des positions connues et dans l'argumentation qui établit l'acceptabilité ; et savoir ce qui est « rationnellement acceptable » est loin d'être évident. Les propositions du type P' ne prétendraient donc pas à l'universalité. Réponse : ces arguments invoquent l'**étourderie** du sujet, que le concept de finitude n'invoque pas ; elle est contingente et corrigible (on peut même confier certaines opérations à une machine). L'objection n'est pas fausse, mais non pertinente ici.",
             },
-          ],
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "Toute proposition doit être justifiée, c'est-à-dire distinguée de ses concurrentes.",
-            "P' (« P est acceptable aujourd'hui ») n'est elle-même acceptable qu'aujourd'hui.",
-            "Il faudrait donc justifier P' par une proposition de même forme, puis celle-là par une autre, et ainsi de suite.",
-            "Apparence : régression à l'infini. Réponse : si P' est universellement valide, la série s'arrête, car la validité universelle justifie.",
           ],
         },
         {
@@ -256,7 +243,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         { b: "h", t: "La probabilité mathématique" },
         {
           b: "p",
-          t: "On pourrait aussi vouloir remplacer la prétention à l'universalité par une **probabilité chiffrée**. Des physiciens, comme James Jeans, l'ont suggéré : au mieux, on ne traiterait jamais que de probabilités. Panis y oppose une objection de circularité : si la probabilité mathématique devait servir de prétention à la validité, le calcul des probabilités devrait lui-même être justifié, donc par un calcul des probabilités. Il met l'objection de côté (« peu importe à ce stade ») pour voir si la prétention à la plus grande probabilité résout au moins le dilemme. L'enjeu philosophique est classique : le calcul des probabilités est un outil précis, mais **les probabilités qu'on y met** sont d'ordres divers.",
+          t: "On pourrait aussi vouloir remplacer la prétention à l'universalité par une **probabilité chiffrée**. Panis évoque à ce propos le physicien James Jeans, pour qui on ne traiterait au mieux que de probabilités. Panis y oppose une objection de circularité : si la probabilité mathématique devait servir de prétention à la validité, le calcul des probabilités devrait lui-même être justifié, donc par un calcul des probabilités. Il met l'objection de côté (« peu importe à ce stade ») pour voir si la prétention à la plus grande probabilité résout au moins le dilemme. L'enjeu philosophique est classique : le calcul des probabilités est un outil précis, mais **les probabilités qu'on y met** sont d'ordres divers.",
         },
         {
           b: "cartes",
@@ -268,7 +255,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "La probabilité baconienne de Cohen est la plus proche de l'idée de Panis : comparer des positions d'après les objections qu'elles ont surmontées. Mais elle ne remplace pas la prétention comparative, elle la précise. Les trois conceptions de la probabilité (fréquentiste, épistémique, bayésienne) sont étudiées dans le chapitre « Induction, abduction, confirmation et probabilité » du domaine « Philosophie des sciences » ; on n'en retient ici que ce qui touche la prétention à la validité.",
+          t: "La probabilité baconienne de Cohen est la plus proche de l'idée de Panis : comparer des positions d'après les objections qu'elles ont surmontées. Mais elle ne remplace pas la prétention comparative, elle la précise. Les grandes conceptions de la probabilité (fréquentiste, logique, bayésienne) sont étudiées dans le chapitre « Induction, abduction, confirmation et probabilité » du domaine « Philosophie des sciences » ; on n'en retient ici que ce qui touche la prétention à la validité.",
         },
         { b: "h", t: "Pourquoi Panis abandonne le « probable »" },
         {
@@ -278,7 +265,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         {
           b: "ex",
           titre: "le Yéti et les corbeaux",
-          t: "« Il est probable que tous les corbeaux sont noirs » et « Il est probable que le Yéti existe » ont la même forme grammaticale. Mais, comparés aux concurrentes, leurs justifications n'ont rien de commun : la première position l'emporte sur « il existe des corbeaux non noirs », qui n'a reçu aucune justification, tandis que la seconde ne l'emporte pas sur « le Yéti n'existe pas », qui est aussi bien fondée. L'adverbe « probable » masque cette différence ; le comparatif la rend visible. C'est ce que l'on appelle la **solution comparative** du raisonnement risqué dans la logique « argumentation ».",
+          t: "« Il est probable que tous les corbeaux sont noirs » et « Il est probable que le Yéti existe » ont la même forme grammaticale. Mais, comparés aux concurrentes, leurs justifications n'ont rien de commun : la première position l'emporte sur « il existe des corbeaux non noirs », qui n'a reçu aucune justification, tandis que la seconde ne l'emporte pas sur « le Yéti n'existe pas », qui est aussi bien fondée. L'adverbe « probable » masque cette différence ; le comparatif la rend visible. C'est ce que le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » appelle la **solution comparative** des raisonnements risqués.",
         },
         {
           b: "retenir",
@@ -299,20 +286,20 @@ export const acceptabiliteRationnelle: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Si une position peut être acceptable sans être vraie, et vraie sans être acceptable, il faut dire ce que l'acceptabilité rationnelle ajoute à la vérité ou lui retranche. Plusieurs philosophes du XXᵉ siècle ont voulu **rapprocher** les deux : le vrai serait ce qui serait accepté dans de bonnes conditions. Panis se sépare de ce rapprochement. Les théories générales de la vérité (correspondance, consensus, *nafs al-amr*) sont dans le chapitre « Savoir, croyance, vérité : définir la connaissance » ; le débat sur la vérité et la justification est lancé dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve », où Panis se rapproche de Putnam (aucune notion de vérité n'a de sens si elle outrepasse toute possibilité de justification). On y renvoie, et l'on traite ici la comparaison point par point.",
+          t: "Si une position peut être acceptable sans être vraie, et vraie sans être acceptable, il faut dire ce que l'acceptabilité rationnelle ajoute à la vérité ou lui retranche. Plusieurs philosophes du XXᵉ siècle ont voulu **rapprocher** les deux : le vrai serait ce qui serait accepté dans de bonnes conditions. Panis se sépare de ce rapprochement. Les théories générales de la vérité (correspondance, consensus, *nafs al-amr*) sont dans le chapitre « Savoir, croyance, vérité : définir la connaissance » ; les thèses de Putnam, de Rorty et de Habermas sur la vérité, la justification et les deux usages de « vrai » chez Panis sont exposées dans « Sens, référence, vérité et signification » (domaine « Philosophie du langage ») ; le débat sur la vérité et la justification est lancé dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve », où Panis se rapproche de Putnam (aucune notion de vérité n'a de sens si elle outrepasse toute possibilité de justification). On n'en rappelle ici que ce qui sert à situer l'acceptabilité rationnelle.",
         },
         { b: "h", t: "Acceptabilité rationnelle : la définition de Panis" },
         {
           b: "def",
           titre: "acceptabilité rationnelle (sous finitude)",
           t: [
-            "Une position est **rationnellement acceptable** quand elle prétend être le **terme, toujours provisoire, d'un processus d'apprentissage** : elle est meilleure que les positions actuellement connues, dans le sens du critère de préférence (voir « Justifier une thèse… »).",
+            "Une position est **rationnellement acceptable** quand elle prétend être le **terme, toujours provisoire, d'un processus d'apprentissage** : elle est meilleure que les positions actuellement connues, dans le sens du critère de préférence (voir « Justifier une thèse : de la preuve à la démonstration dialectique »).",
             "Le **processus d'apprentissage** est ce qui se passe quand on compare plus de deux positions : chaque position meilleure garde ce que la précédente expliquait et que rien n'a contesté, et lui ajoute la solution de problèmes qu'elle ne résolvait pas.",
           ],
         },
         {
           b: "p",
-          t: "Cette définition ne se réduit ni à la **cohérence interne**, ni à la **cohérence avec les opinions admises**, ni au **calcul des probabilités** : ce sont trois critères que Panis a écartés, à tour de rôle, dans les pages précédentes. Habermas a eu, selon Panis, un précédent de l'idée d'apprentissage comme critère. Dans *Vérité et justification* (1999), il parle d'une justification « constructive » : montrer qu'une prétention au savoir est le **résultat d'un processus d'apprentissage**, même faillible, et il rattache le lien entre fondation rationnelle et apprentissage à sa *Théorie de l'agir communicationnel* (1981) ainsi qu'à Hegel. Panis en retient l'idée, en la débarrassant de tout idéal d'accord final.",
+          t: "Cette définition ne se réduit ni à la **cohérence interne**, ni à la **cohérence avec les opinions admises**, ni au **calcul des probabilités** : ce sont trois critères que Panis a écartés, à tour de rôle, dans les pages précédentes. Panis voit chez Habermas un précédent de l'idée d'apprentissage comme critère. Dans *Vérité et justification* (1999), il parle d'une justification « constructive » : montrer qu'une prétention au savoir est le **résultat d'un processus d'apprentissage**, même faillible, et il rattache le lien entre fondation rationnelle et apprentissage à sa *Théorie de l'agir communicationnel* (1981) ainsi qu'à Hegel. Panis en retient l'idée, en la débarrassant de tout idéal d'accord final.",
         },
         { b: "h", t: "Quatre manières de lier acceptabilité et vérité" },
         {
@@ -320,11 +307,11 @@ export const acceptabiliteRationnelle: Chapitre = {
           items: [
             {
               titre: "Putnam : la vérité comme acceptabilité idéalisée",
-              t: "Dans *Raison, vérité et histoire* (*Reason, Truth and History*, 1981), Hilary Putnam soutient que la vérité est une **idéalisation de l'acceptabilité rationnelle** : est vrai ce qui serait justifié dans des conditions épistémiques idéales, au regard de la cohérence et de l'adéquation. Il distingue les deux notions sur deux points : la vérité ne se perd pas (« la Terre est plate » a été rationnellement acceptable, elle n'a jamais été vraie), et l'acceptabilité a des degrés alors que la vérité n'en a pas. Putnam a lui-même pris ses distances, à partir des années 1990, avec cette définition, jugeant qu'on ne peut pas spécifier de conditions idéales sans présupposer la vérité.",
+              t: "Dans *Raison, vérité et histoire* (*Reason, Truth and History*, 1981), Hilary Putnam soutient que la vérité est une **idéalisation de l'acceptabilité rationnelle** : est vrai ce qui serait justifié dans des conditions épistémiques idéales. Il distingue pourtant les deux notions : la vérité ne se perd pas, alors que l'acceptabilité change avec le temps, et elle n'a pas de degrés, alors que l'acceptabilité en a. Il a ensuite abandonné cette définition. L'exemple de la Terre plate et la discussion sont dans « Sens, référence, vérité et signification ».",
             },
             {
               titre: "Rorty : justifier, c'est convaincre un auditoire",
-              t: "Richard Rorty refuse de faire de la vérité un but de l'enquête distinct de la justification : justifier est toujours justifier devant un auditoire. Il ne garde à « vrai » qu'un **emploi de mise en garde** : ce qui est justifié aujourd'hui peut ne pas l'être demain ou devant un autre auditoire (*Objectivity, Relativism, and Truth*, 1991). Voir aussi le chapitre « Finitude cognitive et faillibilisme », qui discute l'« ironiste ».",
+              t: "Richard Rorty refuse de faire de la vérité un but de l'enquête distinct de la justification : justifier est toujours justifier devant un auditoire. Il ne garde à « vrai » qu'un **emploi de mise en garde** : ce qui est justifié aujourd'hui peut ne pas l'être demain ou devant un autre auditoire (*Objectivity, Relativism, and Truth*, 1991). Sa conception de « vrai » comme compliment est dans « Sens, référence, vérité et signification » ; l'« ironiste » est discuté dans « Finitude cognitive et faillibilisme ».",
             },
             {
               titre: "Habermas : de l'accord idéal à la vérité qui transcende",
@@ -332,26 +319,26 @@ export const acceptabiliteRationnelle: Chapitre = {
             },
             {
               titre: "Panis : l'acceptabilité n'est pas une définition de la vérité",
-              t: "L'acceptabilité rationnelle est l'état d'une position **dans le présent**, par rapport aux positions connues. Elle n'est ni idéalisée (on ne passe pas à la limite), ni un substitut de « vrai » : le sens spéculatif de « vrai » (ce qui excède tout ce qu'on connaît) ne qualifie aucune position et dit la finitude (voir « Vrai, valide, vraisemblable » dans « Justifier une thèse… »). Le sens pratique de « vrai » est celui de « vraisemblable » (section suivante)." ,
+              t: "L'acceptabilité rationnelle est l'état d'une position **dans le présent**, par rapport aux positions connues. Elle n'est ni idéalisée (on ne passe pas à la limite), ni un substitut de « vrai » : le sens spéculatif de « vrai » (ce qui excède tout ce qu'on connaît) ne qualifie aucune position et dit la finitude (voir, dans « Justifier une thèse : de la preuve à la démonstration dialectique », la section « La démonstration dialectique : ce qu'elle est, ce qu'elle établit », intertitre « Vrai, valide, vraisemblable »). Le sens pratique de « vrai » est celui de « vraisemblable » (section suivante)." ,
             },
           ],
         },
         {
           b: "rem",
           titre: "ce que le débat apporte à la théologie islamique",
-          t: "Pour un théologien de l'islam, la distinction entre vérité et acceptabilité n'est pas neutre. La plupart des théologiens ashʿarites exigent, pour les fondements de la croyance, une connaissance certaine (*yaqīn*) et non une simple opinion probable (*ẓann*) : voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ». Le présent chapitre n'a pas à trancher cette exigence ; il montre ce qu'une prétention formulée par un être fini peut et ne peut pas établir. Un apologète a deux manières honnêtes de procéder : montrer que sa position répond mieux que ses rivales connues aux objections (la prétention comparative), ou montrer que sa négation se détruit elle-même (la preuve réflexive, dans « Justifier une thèse… »). Ce qu'il ne peut pas faire sans équivoque, c'est présenter la première comme si elle établissait la seconde, ou l'inverse.",
+          t: "Pour un théologien de l'islam, la distinction entre vérité et acceptabilité n'est pas neutre. La plupart des théologiens ashʿarites exigent, pour les fondements de la croyance, une connaissance certaine (*yaqīn*) et non une simple opinion probable (*ẓann*) : voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ». Le présent chapitre n'a pas à trancher cette exigence ; il montre ce qu'une prétention formulée par un être fini peut et ne peut pas établir. Un apologète a deux manières honnêtes de procéder : montrer que sa position répond mieux que ses rivales connues aux objections (la prétention comparative), ou montrer que sa négation se détruit elle-même (la preuve réflexive, dans « Justifier une thèse : de la preuve à la démonstration dialectique »). Ce qu'il ne peut pas faire sans équivoque, c'est présenter la première comme si elle établissait la seconde, ou l'inverse.",
         },
         { b: "h", t: "L'acceptabilité n'a pas de degrés" },
         {
           b: "p",
-          t: "Putnam range l'acceptabilité parmi les notions graduelles (*Raison, vérité et histoire*, p. 67) : une assertion est plus ou moins acceptable. Panis le conteste. Une position est **meilleure** ou **non meilleure** que les concurrentes connues : il n'y a pas de position « à moitié meilleure ». Il en résulte qu'on ne peut pas dire qu'une position est « quelque peu acceptable » ou que l'acceptation par certains êtres rationnels connus seulement suffit : le concept de validité est **binaire**, soit tous les êtres rationnels connus l'acceptent, soit non (« quelques » est exclu). La graduation n'apparaît qu'ailleurs : dans la préférence entre positions, et dans les degrés de vraisemblance (section suivante).",
+          t: "Putnam range l'acceptabilité parmi les notions graduelles : une assertion est plus ou moins acceptable. Panis le conteste. Une position est **meilleure** ou **non meilleure** que les concurrentes connues : il n'y a pas de position « à moitié meilleure ». Il en résulte qu'on ne peut pas dire qu'une position est « quelque peu acceptable » ou que l'acceptation par certains êtres rationnels connus seulement suffit : le concept de validité est **binaire**, soit tous les êtres rationnels connus l'acceptent, soit non (« quelques » est exclu). La graduation n'apparaît qu'ailleurs : dans la préférence entre positions et dans la force de la démonstration.",
         },
         {
           b: "piege",
           titre: "deux contresens à éviter",
           t: [
             "**« Une position est d'autant plus acceptable qu'elle est confrontée à plus de positions concurrentes. »** Le nombre de concurrentes examinées renforce la **démonstration** (sa force), non l'acceptabilité de la position : elle est meilleure ou elle ne l'est pas. Dans le chapitre « Évaluer un argument », la **force** d'un argument est graduelle ; l'acceptabilité rationnelle de Panis ne l'est pas.",
-            "**« Une position est d'autant plus acceptable qu'elle est plus vraisemblable. »** Vraisemblance, vérisimilitude et probabilité ne sont pas équivalentes (voir plus bas). Putnam distingue d'ailleurs le degré d'acceptabilité et le degré de **précision** : « la Terre est une sphère » est approximativement vraie, ce qui ne veut pas dire qu'elle est peu acceptable.",
+            "**« Une position est d'autant plus acceptable qu'elle est plus vraisemblable. »** Vraisemblance, vérisimilitude et probabilité ne sont pas équivalentes (voir plus bas). Panis rappelle, après Putnam, qu'il faut distinguer le degré d'acceptabilité et le degré de **précision** : « la Terre est une sphère » est approximativement vraie, ce qui ne veut pas dire qu'elle est peu acceptable.",
           ],
         },
         { b: "h", t: "Trois propriétés" },
@@ -366,7 +353,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         { b: "h", t: "L'intemporalité de « meilleure que » et le statut constructiviste de la validité" },
         {
           b: "p",
-          t: "Il faut distinguer deux énoncés. « La position B est meilleure que A, compte tenu des données D » est un énoncé **intemporel** : il prétend légitimement à l'universalité, car, D étant donné, la relation vaut une fois pour toutes. La **position B** elle-même peut cesser d'être meilleure quand les données changent. Dire « B était valide, mais ne l'est plus » est donc un emploi erroné du mot : B est valide *relativement à D* ; quand D change, la comparaison change, non la vérité de la comparaison précédente. Toulmin (*Les usages de l'argumentation*, p. 72) distingue de même l'affirmation qui était impropre au moment où elle a été faite et celle qui se révèle erronée plus tard.",
+          t: "Il faut distinguer deux énoncés. « La position B est meilleure que A, compte tenu des données D » est un énoncé **intemporel** : il prétend légitimement à l'universalité, car, D étant donné, la relation vaut une fois pour toutes. La **position B** elle-même peut cesser d'être meilleure quand les données changent. Dire « B était valide, mais ne l'est plus » est donc un emploi erroné du mot : B est valide *relativement à D* ; quand D change, la comparaison change, non la vérité de la comparaison précédente. Toulmin (*Les usages de l'argumentation*) distingue de même l'affirmation qui était impropre au moment où elle a été faite et celle qui se révèle erronée plus tard.",
         },
         {
           b: "p",
@@ -407,7 +394,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Une proposition est donc **rationnellement acceptable** si elle satisfait à l'ensemble de ses prétentions à la validité : c'est le critère. La chaîne se lit ainsi : prétendre à la validité, c'est prétendre à la justification, et prétendre à la justification, c'est prétendre à l'acceptabilité rationnelle.",
+          t: "En première approche, une proposition est donc **rationnellement acceptable** si elle satisfait à l'ensemble de ses prétentions à la validité : c'est le critère idéal, dont on verra qu'il est trop exigeant. La chaîne se lit ainsi : prétendre à la validité, c'est prétendre à la justification, et prétendre à la justification, c'est prétendre à l'acceptabilité rationnelle.",
         },
         {
           b: "cartes",
@@ -430,18 +417,18 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Il en résulte que « rejeté » et « réfuté » ne sont pas synonymes : une position peut être **réfutée sans être rejetée** (la physique quantique, qui ne rend pas compte de la gravité, reste la meilleure position connue), et **acceptée sans être exempte de problème**. La prétention à l'acceptation de tout être rationnel connu se lit donc comme l'**absence d'objections concernant l'acceptation**, non comme l'absence de toute objection concernant la position. Dans la formule « prétention à ne rencontrer pour l'instant aucune objection remettant en cause l'acceptation rationnelle », il ne s'agit que des premières.",
+          t: "Il en résulte que « rejeté » et « réfuté » ne sont pas synonymes : une position peut être **réfutée, ou gravement objectée, sans être rejetée** (la physique quantique, qui ne rend pas compte de la gravité, reste la meilleure position connue), et **acceptée sans être exempte de problème**. La prétention à l'acceptation de tout être rationnel connu se lit donc comme l'**absence d'objections concernant l'acceptation**, non comme l'absence de toute objection concernant la position. Dans la formule « prétention à ne rencontrer pour l'instant aucune objection remettant en cause l'acceptation rationnelle », il ne s'agit que des premières.",
         },
         {
           b: "piege",
           titre: "une conséquence qui oblige à aller plus loin",
-          t: "On ne peut exiger d'une proposition qu'elle satisfasse **toutes** ses prétentions à la validité pour être rationnellement acceptable : presque aucune n'y parvient. Mais, en vertu du principe de non-contradiction, il serait **irrationnel d'accepter en même temps plusieurs positions concurrentes**. D'où le problème directeur de la suite : l'absence d'objection est un critère insuffisant ; comment décider entre des positions concurrentes qui rencontrent toutes des objections ? La réponse est le critère de préférence (section « Le comparatif »).",
+          t: "On ne peut exiger d'une proposition qu'elle satisfasse **toutes** ses prétentions à la validité pour être rationnellement acceptable : presque aucune n'y parvient. Mais, en vertu du principe de non-contradiction, il serait **irrationnel d'accepter en même temps plusieurs positions concurrentes**. D'où le problème directeur de la suite : l'absence d'objection est un critère insuffisant ; comment décider entre des positions concurrentes qui rencontrent toutes des objections ? La réponse est le critère de préférence (section « Le comparatif : le critère de préférence »).",
         },
         { b: "h", t: "La vraisemblance au sens de Panis" },
         {
           b: "def",
           titre: "vraisemblable",
-          t: "Une proposition est **vraisemblable** quand elle **ne rencontre aucune objection pertinente** (sur la justification, la cohérence interne ou externe, l'adéquation aux faits, la précision…). Sous finitude, la prétention à la validité se décline ainsi en prétention à la vraisemblance. C'est un terme technique, plus exigeant que l'usage courant. Le rapport de « vraisemblable » à « vrai » et à « valide » est étudié dans « Justifier une thèse… ».",
+          t: "Une proposition est **vraisemblable** quand elle **ne rencontre aucune objection pertinente** (sur la justification, la cohérence interne ou externe, l'adéquation aux faits, la précision…). Sous finitude, la prétention à la validité se décline ainsi en prétention à la vraisemblance. C'est un terme technique, plus exigeant que l'usage courant. Le rapport de « vraisemblable » à « vrai » et à « valide » est étudié dans « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         {
           b: "ex",
@@ -450,7 +437,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "On objecte que **plusieurs positions concurrentes peuvent être vraisemblables à la fois**, ce qui violerait le principe de non-contradiction. Réponse : cela n'arrive que si l'on ne tient compte que d'**une ou de quelques prétentions** (les données empiriques seules, ou la cohérence interne seule). En incluant toutes (contradictions externes, insuffisances d'argumentation, imprécisions), la coexistence est logiquement impossible, comme le montre l'argument de la section « Comparer les positions » de « Justifier une thèse… » : deux positions concurrentes qui se distinguent ne peuvent pas être toutes deux sans problème, puisque chacune oppose à l'autre une objection. Panis en donne une démonstration complète au paragraphe 2.4.5 de sa thèse.",
+          t: "On objecte que **plusieurs positions concurrentes peuvent être vraisemblables à la fois**, ce qui violerait le principe de non-contradiction. Réponse : cela n'arrive que si l'on ne tient compte que d'**une ou de quelques prétentions** (les données empiriques seules, ou la cohérence interne seule). En incluant toutes (contradictions externes, insuffisances d'argumentation, imprécisions), la coexistence est logiquement impossible, comme le montre l'argument de la section « Comparer les positions : objection, réplique, problème, critère de préférence » de « Justifier une thèse : de la preuve à la démonstration dialectique » : deux positions concurrentes qui se distinguent ne peuvent pas être toutes deux sans problème, puisque chacune oppose à l'autre une objection. Panis en propose une démonstration plus complète ailleurs dans sa thèse.",
         },
         { b: "h", t: "Les non-vraisemblables : Goldbach, le Yéti, le Malin Génie" },
         {
@@ -490,7 +477,7 @@ export const acceptabiliteRationnelle: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Si presque toute position rencontre des objections, il faut une prétention plus réaliste que l'absence d'objection. Panis la cherche du côté de la **vérisimilitude**. Ce chapitre expose les étapes qui y conduisent ; la **règle** du critère (résoudre un problème d'une rivale sans qu'elle résolve aucun des siens) est donnée dans « Justifier une thèse… ».",
+          t: "Si presque toute position rencontre des objections, il faut une prétention plus réaliste que l'absence d'objection. Panis la cherche du côté de la **vérisimilitude**. Ce chapitre expose les étapes qui y conduisent ; la **règle** du critère (résoudre un problème d'une rivale sans qu'elle résolve aucun des siens) est donnée dans « Justifier une thèse : de la preuve à la démonstration dialectique ».",
         },
         { b: "h", t: "La vérisimilitude simple" },
         {
@@ -502,7 +489,7 @@ export const acceptabiliteRationnelle: Chapitre = {
           b: "histoire",
           titre: "Popper et la vérisimilitude",
           t: [
-            "Le mot vient de Karl Popper, qui voulait comparer des théories **toutes fausses** : une théorie plus récente peut être plus proche de la vérité que son prédécesseur, bien que toutes deux soient fausses. Dans *Conjectures et réfutations* (1963) et *La connaissance objective* (1972), il définit la vérisimilitude par la comparaison du **contenu de vérité** et du **contenu de fausseté** de deux théories. David Miller et Pavel Tichý ont montré en 1974 que cette définition ne permet de comparer aucune paire de théories fausses. Popper a reconnu l'échec et d'autres auteurs ont poursuivi, parmi lesquels Ilkka Niiniluoto (*Verisimilitude: The Third Period*, *British Journal for the Philosophy of Science*, 1998). L'histoire de ces tentatives est dans le chapitre « Progrès, vérisimilitude et démonstration dialectique » (domaine « Philosophie des sciences »).",
+            "Karl Popper a donné au mot (du latin *verisimilitudo*, « ressemblance au vrai ») son sens technique : il voulait comparer des théories **toutes fausses** : une théorie plus récente peut être plus proche de la vérité que son prédécesseur, bien que toutes deux soient fausses. Dans *Conjectures et réfutations* (1963) et *La connaissance objective* (1972), il définit la vérisimilitude par la comparaison du **contenu de vérité** et du **contenu de fausseté** de deux théories. David Miller et Pavel Tichý ont montré en 1974 que cette définition ne permet de comparer aucune paire de théories fausses. Popper a reconnu l'échec et d'autres auteurs ont poursuivi, parmi lesquels Ilkka Niiniluoto (*Verisimilitude: The Third Period*, *British Journal for the Philosophy of Science*, 1998). L'histoire de ces tentatives est dans le chapitre « Progrès, vérisimilitude et démonstration dialectique » (domaine « Philosophie des sciences »).",
             "Panis annonce que les critères de Popper seront jugés insatisfaisants et que son propre concept joue le même rôle avec une autre définition. Popper note au passage que la vérisimilitude est un but plus clair et plus réaliste que la vérité : on peut s'en rapprocher sans pouvoir dire qu'on l'a atteinte.",
           ],
         },
@@ -525,7 +512,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         {
           b: "def",
           titre: "prétention au comparatif",
-          t: "Une position est **rationnellement acceptable** si elle est **plus vérisimilaire** (ou **meilleure**, ou **moins mauvaise**) que les **positions concurrentes connues**. Le comparatif évite à la fois le relativisme (il hiérarchise) et le dogmatisme (il n'exclut pas des positions meilleures à venir). Il n'a besoin d'aucune limitation supplémentaire dans le temps ni dans l'espace : elle est déjà comprise dans « connues ».",
+          t: "Une position est **rationnellement acceptable** (au sens retenu finalement) si elle est **plus vérisimilaire** (ou **meilleure**, ou **moins mauvaise**) que les **positions concurrentes connues**. Le comparatif évite à la fois le relativisme (il hiérarchise) et le dogmatisme (il n'exclut pas des positions meilleures à venir). Il n'a besoin d'aucune limitation supplémentaire dans le temps ni dans l'espace : elle est déjà comprise dans « connues ».",
         },
         {
           b: "cartes",
@@ -563,7 +550,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         { b: "h", t: "Un code bivalent : meilleur ou non meilleur" },
         {
           b: "p",
-          t: "On pourrait croire que le code « meilleur / non meilleur » ajoute des valeurs à « vrai / faux » et conduit à une logique plurivalente, qui remettrait en cause le tiers exclu. Panis répond que la dialectique **ne nie pas** qu'une position soit vraie ou fausse au sens absolu ; elle suppose seulement qu'on ne peut pas le savoir. Elle **substitue** donc le code meilleur / non meilleur au code vrai / faux. Une position est soit meilleure, soit non meilleure : pas de valeur intermédiaire. Le tiers exclu s'applique avec d'autres termes. Pour ce que sont de vraies logiques plurivalentes, voir « Logiques multivaluées ».",
+          t: "On pourrait croire que le code « meilleur / non meilleur » ajoute des valeurs à « vrai / faux » et conduit à une logique plurivalente, qui remettrait en cause le tiers exclu. Panis répond que la dialectique **ne nie pas** qu'une position soit vraie ou fausse au sens absolu ; elle suppose seulement qu'on ne peut pas le savoir. Le code vrai / faux n'est pas supprimé : il devient un cas limite du code meilleur / non meilleur, qui reste le seul accessible (voir la remarque « pas une logique plurivalente » dans « Justifier une thèse : de la preuve à la démonstration dialectique »). Une position est soit meilleure, soit non meilleure : pas de valeur intermédiaire. Le tiers exclu s'applique avec d'autres termes. Pour ce que sont de vraies logiques plurivalentes, voir « Logiques multivaluées ».",
         },
         {
           b: "cartes",
@@ -591,57 +578,39 @@ export const acceptabiliteRationnelle: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le comparatif suppose qu'on sache **ce qui compte comme concurrent**, et que les positions concurrentes soient **comparables**. Deux objections naissent de là. La première : des descriptions du même domaine ne sont pas toujours concurrentes. La seconde, plus radicale : des positions issues de paradigmes différents seraient **incommensurables**, donc incomparables. La définition de « position » et de « positions concurrentes » est dans « Justifier une thèse… » ; on traite ici les exceptions et les contestations.",
+          t: "Le comparatif suppose qu'on sache **ce qui compte comme concurrent**, et que les positions concurrentes soient **comparables**. Deux objections naissent de là. La première : des descriptions du même domaine ne sont pas toujours concurrentes. La seconde, plus radicale : des positions issues de paradigmes différents seraient **incommensurables**, donc incomparables. La définition de « position » et de « positions concurrentes » est dans « Justifier une thèse : de la preuve à la démonstration dialectique » ; on traite ici les exceptions et les contestations.",
         },
         { b: "h", t: "Quand deux descriptions ne se font pas concurrence" },
         {
           b: "p",
-          t: "Hilary Putnam (*Realism with a Human Face*, 1990 ; *The Many Faces of Realism*, 1987) a défendu une **relativité conceptuelle**, ou pluralisme conceptuel : un même domaine peut être décrit de plusieurs façons, chacune juste, et demander laquelle est « la meilleure » **indépendamment du contexte et du but** n'a pas de sens. On peut décrire une pièce comme contenant une chaise en face d'un bureau, ou comme un ensemble de particules et de champs : les deux descriptions sont justes à leur niveau, et ne sont pas rivales.",
+          t: "Panis admet une **exception** : la comparaison suppose que les positions portent sur le même sujet et adoptent le même point de vue, sans quoi elles peuvent être compatibles (la psychologie cognitive *décrit* les procédés de la pensée, la logique les *évalue* : elles se complètent). Les conditions de la concurrence et l'exemple de la pièce décrite en meubles ou en particules sont exposés dans « Paradigmes, incommensurabilité et choix des théories » (domaine « Philosophie des sciences »). Hilary Putnam (*The Many Faces of Realism*, 1987 ; *Realism with a Human Face*, 1990) en tire une **relativité conceptuelle** : demander laquelle de deux descriptions justes est « la meilleure » **indépendamment du contexte et du but** n'a pas de sens.",
         },
         {
           b: "ex",
           titre: "combien d'objets dans un monde de trois individus ?",
           t: "Putnam propose un monde où il y a trois individus *x₁*, *x₂*, *x₃*. Un logicien à la manière de Carnap dira qu'il y a trois objets. Un logicien qui admet les **sommes mérologiques** (la somme de *x₁* et de *x₂* est elle-même un objet) comptera sept objets. Les deux comptes sont corrects dans leur cadre, et il est vain de demander lequel décrit « le vrai nombre » des objets du monde. L'exemple n'est pas de Panis, mais il illustre bien le cas qu'il reconnaît comme exception.",
         },
-        {
-          b: "p",
-          t: "Panis admet donc une **exception** : la comparaison suppose que les positions portent sur le même sujet. Elle suppose aussi un **même point de vue**.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Le même sujet", t: "Les deux positions doivent répondre à la même question. Une description de la pièce en termes de meubles et une description en termes de particules ne répondent pas à la même question." },
-            { titre: "Le même point de vue", t: "Même sujet et même perspective. La psychologie cognitive et la logique portent toutes deux sur les procédés de la pensée, mais l'une les **décrit** et l'autre les **évalue** : elles sont compatibles et se complètent. En termes grammaticaux métaphoriques, deux positions concurrentes ont le même sujet et le même mode de la copule dans leurs conclusions, avec des prédicats différents." },
-            { titre: "L'incompatibilité", t: "Les deux positions ne peuvent être acceptées ensemble : l'une affirme ce que l'autre nie, ou exclut ce que l'autre affirme." },
-          ],
-        },
         { b: "h", t: "L'incommensurabilité" },
         {
           b: "p",
-          t: "Thomas Kuhn (*La structure des révolutions scientifiques*, 1962) et Paul Feyerabend (*Contre la méthode*, 1975) ont soutenu que des théories issues de paradigmes différents sont **incommensurables** : elles n'ont pas de mesure commune, c'est-à-dire pas de langage neutre où les formuler toutes deux ni de critères partagés pour les juger. Si c'était vrai sans restriction, le comparatif de Panis serait vain : il n'y aurait pas de position « meilleure » d'un paradigme à l'autre. Les arguments de Kuhn et de Feyerabend sont exposés dans « Paradigmes, incommensurabilité et choix des théories » (domaine « Philosophie des sciences »), et la question de la traduction dans « Langage, pensée, cognition et traduction » (domaine « Philosophie du langage »). On suit ici la réponse de Panis.",
+          t: "Thomas Kuhn (*La structure des révolutions scientifiques*, 1962) et Paul Feyerabend (*Contre la méthode*, 1975) ont soutenu que des théories issues de paradigmes différents sont **incommensurables** : elles n'ont pas de mesure commune, c'est-à-dire pas de langage neutre où les formuler toutes deux ni de critères partagés pour les juger. Si c'était vrai sans restriction, le comparatif de Panis serait vain : il n'y aurait pas de position « meilleure » d'un paradigme à l'autre. Les arguments de Kuhn et de Feyerabend, leurs autoréfutations et la réponse de Panis (sens modéré et sens radical, critères communs) sont dans « Paradigmes, incommensurabilité et choix des théories » ; la traduction, dans « Langage, pensée, cognition et traduction » (domaine « Philosophie du langage »). On ne retient ici qu'une objection, qui touche à la possibilité même de comparer.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Indépendance vis-à-vis du scepticisme de la traduction", t: "La thèse de l'incommensurabilité est **indépendante** du scepticisme de la traduction (celui de l'indétermination de Quine, *Le mot et la chose*, 1960) : ses présupposés, son contenu et ses conséquences diffèrent. Incommensurable ne veut pas dire intraduisible absolument, ni incompréhensible : cela veut dire qu'il n'y a pas de traduction **terme à terme**. Situation ironique : les prétendus sceptiques luttent aux côtés des non-sceptiques contre d'autres sceptiques." },
-            { titre: "Opposition au scepticisme de la compréhension", t: "L'incommensurabilité **s'oppose** au scepticisme de la compréhension. Justification : pour souligner les différences entre paradigmes, il faut les comprendre. Contenu : malgré leurs différences, les paradigmes ont les moyens de se comprendre." },
-            { titre: "Pas d'autocontradiction", t: "Putnam objecte que la thèse se contredit : elle présuppose qu'on puisse comprendre et traduire des paradigmes différents pour affirmer leur incommensurabilité (Davidson, *On the Very Idea of a Conceptual Scheme*, 1974, avance un argument voisin). Panis répond que Putnam a raison de dire que la justification suppose compréhension et traduction, mais tort d'y voir une autocontradiction : la thèse **présuppose** cette possibilité, elle ne la nie pas." },
+            { titre: "L'objection de Putnam : l'autocontradiction", t: "La thèse se contredit : elle présuppose qu'on puisse comprendre et traduire des paradigmes différents pour affirmer leur incommensurabilité (Davidson, *On the Very Idea of a Conceptual Scheme*, 1974, avance un argument voisin)." },
+            { titre: "La réponse de Panis", t: "Putnam a raison de dire que la justification de la thèse suppose compréhension et traduction, mais tort d'y voir une autocontradiction : la thèse **présuppose** cette possibilité, elle ne la nie pas." },
           ],
         },
         { b: "h", t: "Les critères communs" },
         {
           b: "p",
-          t: "Pour comparer des paradigmes, il faut quelques **critères communs**. Panis les trouve dans les **prétentions immanentes** : celles qu'on ne peut contester sans remettre en cause toute contestation (voir « La prétention à la validité et à l'universalité »). Le principe de non-contradiction, aujourd'hui incontestable et applicable à tous les domaines, en est l'exemple. Toute position qui prétend à la validité y est soumise : on peut donc, entre paradigmes, comparer d'après ces critères à la fois **incontestables et universellement applicables**. C'est ce qui fournit le terrain commun de la comparaison.",
-        },
-        {
-          b: "rem",
-          titre: "une limite à ne pas oublier",
-          t: "Ces critères communs sont **minimaux** : non-contradiction, justification, reconnaissance rationnelle. Ils ne donnent pas un algorithme de choix entre paradigmes. Kuhn en concluait que le choix dépend toujours de critères propres à chaque contexte ; Panis répond que, si l'on admet ces critères, un critère de préférence reste nécessaire pour choisir entre eux (voir la limite « Aucune hiérarchie entre prétentions » dans « Justifier une thèse… »). Le débat reste ouvert, et on le retrouve dans le chapitre de philosophie des sciences cité plus haut.",
+          t: "Pour comparer des paradigmes, il faut quelques **critères communs**. Panis les trouve dans les **prétentions immanentes** : celles qu'on ne peut contester sans remettre en cause toute contestation (voir « La prétention à la validité et à l'universalité »). Le principe de non-contradiction, aujourd'hui incontestable et applicable à tous les domaines, en est l'exemple. Ces critères sont **minimaux** (non-contradiction, justification, reconnaissance rationnelle) : ils ne donnent pas un algorithme de choix. Kuhn en concluait que le choix dépend toujours de critères propres à chaque contexte ; Panis répond que, si l'on admet ces critères, un critère de préférence reste nécessaire pour choisir entre eux (voir la limite « Aucune hiérarchie entre prétentions » dans « Justifier une thèse : de la preuve à la démonstration dialectique »). Le débat reste ouvert.",
         },
         { b: "h", t: "Quand deux positions se valent : tarjīḥ et tawaqquf" },
         {
           b: "p",
-          t: "Le chapitre « Justifier une thèse… » dit ce que l'on fait quand deux positions comparables sont équivalentes : aucune n'est acceptable ; on les tient pour indécidables à la manière des pyrrhoniens. La tradition juridique islamique offre une **parenté de structure** avec cette procédure, à ne pas confondre avec une identité. Lorsque deux preuves transmises paraissent se contredire (*taʿāruḍ al-adilla*), les théoriciens du droit (*uṣūliyyūn*) prescrivent une démarche en plusieurs temps dont l'ordre varie selon les écoles : tenter de les **concilier** (*jamʿ*), reconnaître l'**abrogation** de l'une (*naskh*), **préférer** l'une pour un indice qui la renforce (*tarjīḥ*), et, à défaut, **suspendre** le jugement (*tawaqquf*).",
+          t: "Le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » dit ce que l'on fait quand deux positions comparables sont équivalentes : aucune n'est acceptable ; on les tient pour indécidables à la manière des pyrrhoniens. La tradition juridique islamique offre une **parenté de structure** avec cette procédure, à ne pas confondre avec une identité. Lorsque deux preuves transmises paraissent se contredire (*taʿāruḍ al-adilla*), les théoriciens du droit (*uṣūliyyūn*) prescrivent une démarche en plusieurs temps dont l'ordre varie selon les écoles : tenter de les **concilier** (*jamʿ*), reconnaître l'**abrogation** de l'une (*naskh*), **préférer** l'une pour un indice qui la renforce (*tarjīḥ*), et, à défaut, **suspendre** le jugement (*tawaqquf*).",
         },
         {
           b: "cartes",
@@ -655,7 +624,7 @@ export const acceptabiliteRationnelle: Chapitre = {
           titre: "concurrence et incommensurabilité",
           t: [
             "Deux positions sont concurrentes si elles ont même sujet, même point de vue et sont incompatibles ; des descriptions de niveaux différents (Putnam) ou de points de vue différents ne le sont pas.",
-            "L'incommensurabilité (Kuhn, Feyerabend) ne veut pas dire intraduisibilité absolue : elle nie une traduction terme à terme, non la compréhension ; elle ne s'autoréfute pas.",
+            "L'incommensurabilité (Kuhn, Feyerabend) ne s'autoréfute pas, selon Panis : elle présuppose la possibilité de comprendre et de traduire, sans la nier.",
             "Les prétentions immanentes (la non-contradiction en tête) fournissent le terrain commun de comparaison entre paradigmes.",
             "Si deux positions se valent, on suspend : épochè des pyrrhoniens, *tawaqquf* des juristes, indécidabilité de Panis.",
           ],
@@ -678,12 +647,12 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "On y ajoute un point. Habermas (*Vérité et justification*, 1999) distingue l'attitude réfléchie, où l'on sait tout savoir faillible, et la vie quotidienne, où l'on ne peut se contenter d'hypothèses. Panis soutient que, **une fois la prétention au meilleur admise, la distinction entre l'acteur et l'observateur disparaît** : le sujet qui agit n'a pas à tenir son savoir pour absolument vrai ; il lui suffit de le tenir pour meilleur que les options connues. La vie courante n'est plus alors le lieu d'une prétention absolue qu'il faudrait mettre entre parenthèses quand on réfléchit.",
+          t: "On y ajoute un point. Pour Habermas (*Vérité et justification*, 1999), le participant à l'action tient son savoir pour absolument fondé, alors que l'observateur le tient pour faillible. Panis soutient que, **une fois la prétention au meilleur admise, cette distinction ne tient plus comme condition de l'action** : le sujet qui agit n'a pas à tenir son savoir pour absolument vrai ; il lui suffit de le tenir pour meilleur que les options connues. La vie courante n'est plus alors le lieu d'une prétention absolue qu'il faudrait mettre entre parenthèses quand on réfléchit.",
         },
         { b: "h", t: "L'objection sociologique et son autoréfutation" },
         {
           b: "p",
-          t: "Une objection vient des sciences humaines : l'acceptation des positions s'explique par des causes psychologiques ou sociales (intérêts, appartenances, modes) et non par de bonnes raisons. Elle prend parfois la forme d'un programme de recherche : le « programme fort » de la sociologie des sciences (David Bloor, *Sociologie de la logique*, 1976, titre original *Knowledge and Social Imagery*) demande d'expliquer de la même manière les croyances vraies et fausses, rationnelles et irrationnelles. Pris comme méthode, il ne se heurte pas à Panis. La difficulté naît quand on en fait une **thèse générale** : toute position n'est acceptée que pour des raisons non rationnelles.",
+          t: "Une objection vient des sciences humaines : l'acceptation des positions s'explique par des causes psychologiques ou sociales (intérêts, appartenances, modes) et non par de bonnes raisons. Elle prend parfois la forme d'un programme de recherche : le « programme fort » de la sociologie des sciences (David Bloor, *Knowledge and Social Imagery*, 1976 ; trad. fr. *Sociologie de la logique*, 1982) demande d'expliquer de la même manière les croyances vraies et fausses, rationnelles et irrationnelles, et se déclare lui-même soumis à ce principe (réflexivité). Pris comme méthode, il ne se heurte pas à Panis. La difficulté naît quand on en fait une **thèse générale** : toute position n'est acceptée que pour des raisons non rationnelles.",
         },
         {
           b: "liste",
@@ -697,7 +666,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Panis y voit une **généralisation abusive qui s'autoréfute**, avec deux contradictions : une contradiction **autoréférentielle** (la thèse s'applique à elle-même et se relativise), et une contradiction **dialectique** (elle s'oppose à sa propre prétention immanente à la validité ; voir « Justifier une thèse… », sur les types d'autocontradiction). On peut ajouter, pour être équitable, que la parade ordinaire des sociologues est de dire qu'expliquer une croyance par ses causes ne dit rien de sa valeur : c'est la distinction de la **cause** et de la **raison** (voir « Finitude cognitive et faillibilisme »). Elle est correcte, mais elle donne raison à Panis : elle admet que les raisons existent et comptent, ce que la thèse T générale refuse.",
+          t: "Panis y voit une **généralisation abusive qui s'autoréfute**, avec deux contradictions : une contradiction **autoréférentielle** (la thèse s'applique à elle-même et se relativise), et une contradiction **dialectique** (elle s'oppose à sa propre prétention immanente à la validité ; voir « Justifier une thèse : de la preuve à la démonstration dialectique », sur les types d'autocontradiction). On peut ajouter, pour être équitable, que la parade ordinaire des sociologues est de dire qu'expliquer une croyance par ses causes ne dit rien de sa valeur : c'est la distinction de la **cause** et de la **raison** (voir « Finitude cognitive et faillibilisme »). Elle est correcte, mais elle donne raison à Panis : elle admet que les raisons existent et comptent, ce que la thèse T générale refuse.",
         },
         { b: "h", t: "Le pari de Pascal : une probabilité épistémique, un choix d'action" },
         {
@@ -707,19 +676,19 @@ export const acceptabiliteRationnelle: Chapitre = {
         },
         {
           b: "p",
-          t: "Le pari n'est pas un argument sur la **validité** d'une prédication. Il porte sur un **choix d'action** quand la preuve manque. Il s'inscrit donc dans la distinction que fait « Justifier une thèse… » entre justifier une prédication et choisir une action (« Justifier n'est pas choisir ») : le critère de préférence classe des positions ; le pari classe des **actes** selon leur espérance, avec des valeurs attribuées aux issues. Les deux se complètent : le comparatif peut justifier les arguments dont le pari a besoin (« tel scénario est plus plausible que tel autre »), mais il ne tranche pas à la place de la théorie de la décision.",
+          t: "Le pari n'est pas un argument sur la **validité** d'une prédication. Il porte sur un **choix d'action** quand la preuve manque. Il s'inscrit donc dans la distinction que fait « Justifier une thèse : de la preuve à la démonstration dialectique » entre justifier une prédication et choisir une action (« Justifier n'est pas choisir ») : le critère de préférence classe des positions ; le pari classe des **actes** selon leur espérance, avec des valeurs attribuées aux issues. Les deux se complètent : le comparatif peut justifier les arguments dont le pari a besoin (« tel scénario est plus plausible que tel autre »), mais il ne tranche pas à la place de la théorie de la décision.",
         },
         {
           b: "rem",
           titre: "ce que le débat apporte à la théologie islamique",
-          t: "La tradition islamique ne fonde pas le devoir de croire sur un calcul d'espérance : les ashʿarites tiennent que l'obligation de connaître Dieu vient de la révélation, et les muʿtazilites de la raison, par le raisonnement (*naẓar*) ; l'un et l'autre visent une connaissance, non une mise (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). Le pari trouve plutôt un écho dans l'**action prudentielle** que les juristes admettent sur un fondement probable (*ẓann ghālib*) : par exemple celui qui ne peut déterminer la direction de la prière s'efforce de la trouver par un jugement d'effort (*ijtihād*) et prie selon son meilleur jugement, sans certitude. Ce n'est pas un pari sur l'existence de Dieu, mais le même problème : agir au mieux quand le savoir est partiel.",
+          t: "La tradition islamique ne fonde pas le devoir de croire sur un calcul d'espérance : les ashʿarites tiennent que l'obligation de connaître Dieu vient de la révélation (*samʿ*), et les muʿtazilites de la raison (*ʿaql*), par le raisonnement (*naẓar*) ; l'un et l'autre visent une connaissance, non une mise (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). Le pari trouve plutôt un écho dans l'**action prudentielle** que les juristes admettent sur un fondement probable (*ẓann ghālib*) : par exemple celui qui ne peut déterminer la direction de la prière s'efforce de la trouver par un jugement d'effort (*ijtihād*) et prie selon son meilleur jugement, sans certitude. Ce n'est pas un pari sur l'existence de Dieu, mais le même problème : agir au mieux quand le savoir est partiel.",
         },
         {
           b: "retenir",
           titre: "acceptabilité et action",
           t: [
             "Perceptions et actions courantes prétendent au comparatif : faute de meilleurs outils, on s'y fie sans les tenir pour infaillibles.",
-            "Une fois la prétention au meilleur admise, la distinction entre acteur et observateur s'efface.",
+            "Une fois la prétention au meilleur admise, la distinction entre acteur et observateur ne tient plus comme condition de l'action.",
             "L'objection sociologique générale (toute position est acceptée pour des raisons non rationnelles) s'autoréfute ; la méthode du programme fort n'est pas visée.",
             "Le pari de Pascal relève de la théorie de la décision ; il complète le critère de préférence sans le remplacer.",
           ],
@@ -739,26 +708,21 @@ export const acceptabiliteRationnelle: Chapitre = {
         {
           b: "histoire",
           titre: "« La fixation de la croyance » (1877)",
-          t: "Dans « La fixation de la croyance » (*The Fixation of Belief*, 1877), Peirce part de l'idée que le doute est un état d'inquiétude dont on cherche à sortir, et que l'enquête a pour but la **croyance stable**. Il distingue quatre méthodes pour la fixer : la **ténacité** (s'accrocher à ce qu'on croit), l'**autorité** (laisser l'État ou l'Église imposer les croyances), la méthode **a priori** (croire ce qui paraît conforme à la raison) et la méthode de la **science**, la seule qui soit contrôlée par quelque chose d'extérieur à nos opinions. Dans « Comment rendre nos idées claires » (1878), il définit le vrai comme l'opinion sur laquelle tous ceux qui enquêtent finiraient par s'accorder, à la limite de l'enquête.",
+          t: "Dans « La fixation de la croyance » (*The Fixation of Belief*, 1877), Peirce part de l'idée que le doute est un état d'inquiétude dont on cherche à sortir, et que l'enquête a pour but la **croyance stable**. Parmi les quatre méthodes qu'il compare pour la fixer, la méthode de la **science** est la seule contrôlée par quelque chose d'extérieur à nos opinions (les quatre méthodes sont décrites dans « Scepticisme, doute et relativisme »). Dans « Comment rendre nos idées claires » (1878), il définit le vrai comme l'opinion sur laquelle tous ceux qui enquêtent finiraient par s'accorder, à la limite de l'enquête.",
         },
         {
           b: "p",
-          t: "Panis rapproche cette conception de la sienne : le vrai serait la situation où **aucune raison concrète de douter ne subsiste**, toutes les objections connues ayant été examinées et invalidées, d'où le **consensus des chercheurs** (la « fin de l'enquête »). Cette situation n'est pas idéale : de nombreuses positions sont ainsi exemptes d'objections. Peirce note lui-même que, sur d'innombrables questions, on est parvenu à une opinion définitive sans se croire infaillible. Mais Peirce ajoute que nous sommes si loin de pouvoir conclure qu'une théorie est la vérité même que nous ne pouvons comprendre ce que cela signifierait.",
+          t: "Panis rapproche cette conception de la sienne : le vrai serait la situation où **aucune raison concrète de douter ne subsiste**, toutes les objections connues ayant été examinées et invalidées, d'où le **consensus des chercheurs** (la « fin de l'enquête »). Cette situation n'est pas idéale : de nombreuses positions sont ainsi exemptes d'objections. Panis cite Peirce pour qui, sur d'innombrables questions, on est parvenu à une opinion définitive sans se croire infaillible.",
         },
         { b: "h", t: "Dewey : l'assertabilité garantie" },
         {
           b: "def",
           titre: "assertabilité garantie (warranted assertibility)",
-          t: "John Dewey, dans *Logique. La théorie de l'enquête* (*Logic: The Theory of Inquiry*, 1938 ; trad. française, 1967), préfère « **assertabilité garantie** » à « croyance » ou à « connaissance » pour désigner l'état où l'enquête a supprimé le besoin de douter. C'est la **conclusion de l'enquête**, un accord rationnel au moins provisoire. Une conclusion établie ne garantit pas qu'elle le sera toujours : aucune croyance n'est assez établie pour échapper à une enquête ultérieure.",
-        },
-        {
-          b: "rem",
-          titre: "une date à corriger",
-          t: "La source dont ce passage est tiré donne l'ouvrage de Dewey à une date erronée (1920, qui est celle de *Reconstruction en philosophie*). *Logique. La théorie de l'enquête* est de **1938**.",
+          t: "John Dewey, dans *Logique. La théorie de l'enquête* (*Logic: The Theory of Inquiry*, 1938), préfère « **assertabilité garantie** » à « croyance » ou à « connaissance » pour désigner l'état où l'enquête a supprimé le besoin de douter. C'est la **conclusion de l'enquête**, un accord rationnel au moins provisoire. Une conclusion établie ne garantit pas qu'elle le sera toujours : aucune croyance n'est assez établie pour échapper à une enquête ultérieure.",
         },
         {
           b: "p",
-          t: "Le parallèle est étroit : pour Dewey comme pour Panis, un énoncé n'a pas besoin d'être absolument fondé pour être assertable ; il suffit que les possibilités contraires aient été écartées. Le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » a déjà donné l'usage de Dewey dans la justification d'un énoncé d'observation. Le vrai spéculatif des pragmatistes est un **idéal qu'on ne peut jamais être sûr d'avoir atteint** ; Panis dit qu'il sert à **définir la finitude**.",
+          t: "Le parallèle est étroit : pour Dewey comme pour Panis, un énoncé n'a pas besoin d'être absolument fondé pour être assertable ; il suffit que les possibilités contraires aient été écartées. Le chapitre « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » donne l'usage de Dewey dans la justification d'un énoncé d'observation. Le vrai spéculatif des pragmatistes est un **idéal qu'on ne peut jamais être sûr d'avoir atteint** ; Panis dit qu'il sert à **définir la finitude**.",
         },
         {
           b: "cartes",
@@ -806,7 +770,7 @@ export const acceptabiliteRationnelle: Chapitre = {
       o("Rien : elle ne concerne que la psychologie.", "La finitude cognitive est une thèse sur les procédures de preuve, non sur la psychologie."),
     ]),
     vf("e03", 1, ["probable"], "Pour Panis, « probable » signifie « incertain ».", false, "Toute position est incertaine selon les procédures actuelles : défendre l'incertain reviendrait à défendre toutes les positions. « Probable » signifie plutôt « plus de chances d'être vrai que les concurrentes »."),
-    vf("e04", 1, ["objection"], "Une position réfutée est nécessairement rejetée.", false, "Rejeté n'est pas réfuté : la physique quantique, qui ne rend pas compte de la gravité, reste la meilleure position connue et n'est donc pas rejetée."),
+    vf("e04", 1, ["objection"], "Une position qui rencontre de graves objections doit nécessairement être rejetée.", false, "Rejeté n'est pas réfuté : la physique quantique, qui ne rend pas compte de la gravité, reste la meilleure position connue et n'est donc pas rejetée."),
     vf("e05", 1, ["enquete"], "Dewey préfère « assertabilité garantie » à « croyance » ou « connaissance » pour désigner la conclusion de l'enquête.", true, "C'est le sens de sa Logique. La théorie de l'enquête (1938) : l'état où l'enquête a supprimé le besoin de douter, sans garantir que la conclusion ne sera jamais révisée."),
     qcm("e06", 1, ["verite"], "Qui a défini la vérité comme une idéalisation de l'acceptabilité rationnelle dans Raison, vérité et histoire (1981) ?", [
       o("Hilary Putnam.", "Il soutient que le vrai est ce qui serait justifié dans des conditions épistémiques idéales.", true),
@@ -835,9 +799,9 @@ export const acceptabiliteRationnelle: Chapitre = {
       o("Oui : elle est vérifiée sur beaucoup de nombres pairs.", "Des vérifications nombreuses ne tiennent pas lieu de démonstration."),
       o("La question n'a pas de sens pour une conjecture.", "Elle a un sens : la notion s'applique à toute position qui prétend à la validité."),
     ]),
-    vf("e12", 2, ["verisimilitude"], "Le mot « vérisimilitude » vient de Karl Popper, qui l'employait pour comparer des théories reconnues fausses.", true, "Popper en fait l'outil de comparaison de théories toutes fausses ; Panis reprend le mot avec une autre définition."),
+    vf("e12", 2, ["verisimilitude"], "Karl Popper a donné son sens technique à la vérisimilitude pour comparer des théories reconnues fausses.", true, "Popper en fait l'outil de comparaison de théories toutes fausses ; Panis reprend le mot avec une autre définition."),
     qcm("e13", 2, ["comparatif"], "Sur quel mode Panis veut-il que se fassent les prédications assertives ?", [
-      o("Le mode du meilleur : « A est B est meilleure que les autres prédications concurrentes connues ».", "C'est la prétention retenue, qui évite dogmatisme et relativisme.", true),
+      o("Le mode du meilleur : la prédication « A est B » est meilleure que les autres prédications concurrentes connues.", "C'est la prétention retenue, qui évite dogmatisme et relativisme.", true),
       o("Le mode du certain : « A est certainement B ».", "La finitude l'interdit."),
       o("Le mode du probable : « A est probablement B ».", "Insuffisant et superflu."),
       o("Le mode du possible : « A est peut-être B ».", "Plusieurs contradictoires peuvent être possibles ensemble."),
@@ -855,14 +819,14 @@ export const acceptabiliteRationnelle: Chapitre = {
       o("Il remplace la justification par la probabilité.", "La probabilité est écartée comme insuffisante et superflue."),
     ]),
     qcm("e20", 3, ["incommensurabilite"], "Quelle est la réponse de Panis à l'objection de Putnam selon laquelle la thèse de l'incommensurabilité s'autoréfute ?", [
-      o("La thèse présuppose la possibilité de comprendre et de traduire (au sens large), elle ne la nie pas : elle nie seulement une traduction terme à terme.", "Putnam a raison que la justification suppose compréhension et traduction, mais il a tort d'y voir une autocontradiction.", true),
+      o("La thèse présuppose la possibilité de comprendre et de traduire, elle ne la nie pas : il n'y a donc pas d'autocontradiction.", "Putnam a raison que la justification suppose compréhension et traduction, mais il a tort d'y voir une autocontradiction.", true),
       o("La thèse est autocontradictoire, donc fausse.", "Panis la défend contre cette objection."),
-      o("L'incommensurabilité est une intraduisibilité absolue.", "Il écarte précisément cette lecture."),
+      o("La thèse nie toute compréhension d'un paradigme par l'autre.", "Au contraire, pour affirmer une différence entre paradigmes, il faut déjà les comprendre."),
       o("Putnam n'a jamais formulé d'objection.", "L'objection existe, et Panis y répond."),
     ]),
     qcm("e21", 3, ["probable"], "Quelle objection Panis met-il de côté (« peu importe à ce stade ») au sujet de la probabilité mathématique comme prétention à la validité ?", [
       o("Le calcul des probabilités devrait lui-même être justifié par un calcul des probabilités : circularité.", "C'est l'objection de circularité qu'il laisse de côté pour examiner la prétention à la plus grande probabilité.", true),
-      o("Les probabilités sont toujours négatives.", "Les probabilités sont comprises entre 0 et 1 ; l'objection n'a rien à voir."),
+      o("Le calcul des probabilités ne s'applique pas aux événements uniques.", "Ce n'est pas l'objection évoquée : celle de Panis porte sur la circularité de la justification du calcul."),
       o("Les probabilités ne s'appliquent qu'aux jeux de hasard.", "Ce n'est pas l'objection évoquée, et la probabilité épistémique dépasse le hasard."),
       o("La probabilité est un autre nom du vrai.", "Le probable est une valeur intermédiaire entre le vrai et le faux."),
     ]),
@@ -923,18 +887,18 @@ export const acceptabiliteRationnelle: Chapitre = {
     qcm("e34", 5, ["verite", "comparatif"], "Quelle différence principale sépare Panis de Putnam sur le rapport entre acceptabilité et vérité ?", [
       o("Putnam idéalise l'acceptabilité pour définir la vérité et la juge graduelle ; Panis la garde comme statut présent, comparatif et binaire.", "Il refuse de passer à la limite idéale et de lui donner des degrés.", true),
       o("Putnam nie toute acceptabilité ; Panis l'affirme.", "Putnam analyse l'acceptabilité, il ne la nie pas."),
-      o("Panis définit la vérité par la fréquence ; Putnam par la probabilité.", "Ni l'un ni l'autre ne propose cela."),
+      o("Putnam juge l'acceptabilité sans rapport avec la vérité ; Panis la définit comme la vérité.", "Putnam les lie par l'idéalisation ; Panis ne définit pas la vérité par l'acceptabilité."),
       o("Ils sont d'accord sur tous les points.", "Panis critique explicitement la graduation d'acceptabilité chez Putnam."),
     ]),
     qcm("e35", 5, ["verisimilitude", "comparatif"], "Pourquoi Panis passe-t-il du superlatif au comparatif ?", [
       o("Le superlatif, pris à la lettre, prétend qu'aucune position future n'égalera la sienne, ce qui outrepasse la finitude ; le comparatif porte sur les positions connues.", "Le comparatif évite le relativisme (hiérarchie) et le dogmatisme (il n'exclut pas de meilleures positions à venir).", true),
-      o("Parce que le comparatif est plus long à écrire.", "La raison est logique, non stylistique."),
+      o("Parce que le comparatif permet de prétendre à la vérité absolue.", "Au contraire : il ne prétend qu'à être meilleur que les positions connues."),
       o("Parce que le superlatif est toujours faux.", "Il n'est pas faux, il est impossible à prétendre sans connaître l'avenir."),
       o("Parce que le comparatif exclut toute hiérarchie.", "Il en établit une."),
     ]),
-    qcm("e36", 5, ["action", "probable"], "Quelle erreur le chapitre signale-t-il dans l'idée que le pari de Pascal et le critère de préférence se concurrenceraient ?", [
+    qcm("e36", 5, ["action", "probable"], "Pourquoi le pari de Pascal et le critère de préférence ne se font-ils pas concurrence ?", [
       o("Le critère classe des positions (prédications) ; le pari classe des actions selon leur espérance ; le comparatif peut justifier les arguments dont le pari a besoin.", "Ce sont deux problèmes différents, qui se complètent.", true),
-      o("Le critère s'applique aux actions comme aux positions, sans réserve.", "Il vaut universellement pour les prédications, seulement occasionnellement pour les actions."),
+      o("Le critère de préférence s'applique tel quel au choix d'une action.", "Justifier n'est pas choisir : le critère classe des positions, non des actes selon leur espérance."),
       o("Le pari repose sur une fréquence statistique.", "Il repose sur une probabilité épistémique."),
       o("Les deux sont des preuves de l'existence de Dieu.", "Aucun des deux n'est présenté ainsi."),
     ]),

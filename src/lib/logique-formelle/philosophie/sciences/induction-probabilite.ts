@@ -224,7 +224,7 @@ export const inductionProbabilite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Hume demandait pourquoi projeter le passé sur l'avenir. Nelson Goodman (*Fact, Fiction, and Forecast*, Londres 1954, puis Harvard 1955 ; traduit en français sous le titre *Faits, fictions et prédictions*) montre qu'une difficulté subsiste même si l'on accepte l'uniformité : **selon quelle régularité projeter ?** C'est la « nouvelle énigme de l'induction ». Le site ne la mentionnait jusqu'ici que par une allusion (voir « Évaluer un argument ») : la voici en entier.",
+          t: "Hume demandait pourquoi projeter le passé sur l'avenir. Nelson Goodman (*Fact, Fiction, and Forecast*, Londres 1954, puis Harvard 1955 ; traduit en français sous le titre *Faits, fictions et prédictions*) montre qu'une difficulté subsiste même si l'on accepte l'uniformité : **selon quelle régularité projeter ?** C'est la « nouvelle énigme de l'induction ». Les chapitres de logique n'en donnent qu'une allusion (voir « Évaluer un argument ») : la voici en entier.",
         },
         {
           b: "def",
@@ -261,9 +261,8 @@ export const inductionProbabilite: Chapitre = {
           ],
         },
         {
-          b: "ex",
-          titre: "Une pierre tombe au pied de la tour",
-          t: "L'argument de la tour, que rapporte Paul Feyerabend et qu'on prête à Galilée, illustre l'excès d'hypothèses : une pierre lâchée du haut d'une tour tombe à son pied. On y voyait la preuve que la Terre est immobile ; or l'observation est tout aussi bien impliquée par la théorie de Copernic (le mouvement de la Terre est partagé par la pierre) que par celle de Ptolémée. Un même énoncé d'observation soutient donc deux théories incompatibles. Pour départager il faut plus d'observations, ou un critère de choix entre théories, non une règle d'induction.",
+          b: "p",
+          t: "L'exemple classique est celui de la pierre lâchée du haut d'une tour : l'observation découle aussi bien de Ptolémée que de Copernic, et départager exige plus d'observations ou un critère de choix entre théories, non une règle d'induction. L'histoire en est racontée dans « Un même fait, deux théories : la chute de la pierre » (chapitre « Faillibilisme et histoire des réfutations »).",
         },
         {
           b: "p",
@@ -332,7 +331,7 @@ export const inductionProbabilite: Chapitre = {
         },
         {
           b: "p",
-          t: "Ian Hacking (*Le plus pur nominalisme*, trad. fr. 1993) étend l'énigme au-delà de l'induction : à la prédiction, à la signification, au choix des prédicats. Il montre qu'elle n'est pas un problème réservé aux inductivistes : pour toute conjecture physique que Popper voudrait tester, il existe une infinité de conjectures « goodmaniennes » incompatibles avec elle, **aussi testables** et aussi conformes aux faits connus. La réfutation ne les écarte pas davantage que la confirmation (voir « Réfutabilité, démarcation et critique de la falsification »). Panis objecte à Hacking de ne pas parler de l'**abduction**, le cas où, selon lui, l'énigme s'applique sans conteste (voir section suivante).",
+          t: "Ian Hacking (*Le plus pur nominalisme*, trad. fr. 1993) étend l'énigme au-delà de l'induction : à la prédiction, à la signification, au choix des prédicats. Il montre qu'elle n'est pas un problème réservé aux inductivistes : pour toute conjecture physique que Popper voudrait tester, il existe une infinité de conjectures « goodmaniennes » incompatibles avec elle, **aussi testables** et aussi conformes aux faits connus. La réfutation ne les écarte pas davantage que la confirmation (voir « Réfutabilité, démarcation et critique de la falsification »). Hacking rattache aussi la question à la doctrine des **espèces naturelles** et à l'image de la « clôture » dans la formation des espèces : selon lui, John Venn (celui des diagrammes) est le premier à avoir publié l'expression « espèce naturelle » (attribution de Hacking). Panis objecte à Hacking de ne pas parler de l'**abduction**, le cas où, selon lui, l'énigme s'applique sans conteste (voir section suivante).",
         },
         {
           b: "retenir",
@@ -420,7 +419,7 @@ export const inductionProbabilite: Chapitre = {
         {
           b: "ex",
           titre: "Les petites perceptions de Leibniz",
-          t: "Leibniz pose des **petites perceptions**, des représentations sans conscience, parce qu'elles expliquent des phénomènes variés : le bruit de la mer, formé de milliers de gouttes qu'on n'entend pas une à une, les impressions trop petites, trop nombreuses ou trop unies pour être remarquées. C'est la même procédure que le recours aux corpuscules invisibles en physique : on pose une entité inobservable parce qu'elle rend compte de faits observables. Voir le chapitre « Leibniz : perception, conscience et petites perceptions » (Philosophie de l'esprit).",
+          t: "Leibniz pose des **petites perceptions**, des représentations sans conscience (comme les gouttes dont on n'entend pas le bruit une à une dans le bruit de la mer), parce qu'elles expliquent des phénomènes variés. C'est la même procédure que le recours aux corpuscules invisibles en physique : on pose une entité inobservable parce qu'elle rend compte de faits observables. Voir le chapitre « Leibniz : perception, conscience et petites perceptions » (Philosophie de l'esprit).",
         },
         {
           b: "h",
@@ -490,7 +489,7 @@ export const inductionProbabilite: Chapitre = {
             "**Elle ne couvre qu'une partie des raisonnements risqués.** La continuité temporelle justifie « ce cygne sera blanc demain » ; elle ne justifie ni « le prochain cygne observé sera blanc », ni « les cygnes sont blancs au Pérou » (il faudrait la continuité **spatiale**), ni « tous les cygnes sont blancs » (qui est fausse alors que les autres sont vraies ou incertaines : ce sont des raisonnements distincts). Et elle ne suffit pas à l'abduction.",
             "**L'observation ne livre que des cas singuliers** : on ne peut pas observer la continuité en général.",
             "**Chercher la continuité dans le réel présuppose circulairement ce qu'on veut établir** (Hume, Hacking).",
-            "**L'observation dément souvent la continuité** : le Soleil se lève chaque matin, sauf dans l'Arctique en hiver ; « les cygnes sont blancs » était vrai de l'Europe jusqu'à la découverte, en 1697, de cygnes noirs en Australie-Occidentale par l'expédition de Willem de Vlamingh. Chaque régularité a un domaine de validité qu'il faut établir.",
+            "**L'observation dément souvent la continuité** : le Soleil se lève chaque matin, sauf dans l'Arctique en hiver ; « les cygnes sont blancs » était vrai de l'Europe jusqu'à la découverte des cygnes noirs d'Australie (voir « Réfutabilité, démarcation et critique de la falsification »). Chaque régularité a un domaine de validité qu'il faut établir.",
           ],
         },
         {
@@ -654,19 +653,7 @@ export const inductionProbabilite: Chapitre = {
         },
         {
           b: "p",
-          t: "Appelons *p* une généralisation et *q* l'un de ses cas particuliers : si *p* est vraie, *q* l'est. Deux raisonnements s'ensuivent. Le premier est valide : de la fausseté d'un cas on conclut à la fausseté de la généralisation (*modus tollens*). Le second ne l'est pas : de la vérité d'un cas on ne conclut pas à celle de la généralisation (affirmation du conséquent). Les deux formes sont étudiées dans « Arguments valides et sophismes formels » (Logique propositionnelle).",
-        },
-        {
-          b: "argument",
-          premisses: ["p → q", "¬q"],
-          conclusion: "¬p",
-          legende: "Valide : un cas faux réfute la généralisation (p : « tous les corbeaux sont noirs » ; q : « ce corbeau est noir »).",
-        },
-        {
-          b: "argument",
-          premisses: ["p → q", "q"],
-          conclusion: "p",
-          legende: "Non valide : un cas vrai ne prouve pas la généralisation, il la confirme au mieux.",
+          t: "Appelons *p* une généralisation et *q* l'un de ses cas particuliers : si *p* est vraie, *q* l'est. Deux raisonnements s'ensuivent. Le premier est valide : de la fausseté d'un cas on conclut à la fausseté de la généralisation (*modus tollens*). Le second ne l'est pas : de la vérité d'un cas on ne conclut pas à celle de la généralisation (affirmation du conséquent). Les deux formes sont étudiées dans « Arguments valides et sophismes formels » (Logique propositionnelle) ; l'asymétrie qui en résulte est développée dans « Réfutabilité, démarcation et critique de la falsification ». Exemple : p, « tous les corbeaux sont noirs » ; q, « ce corbeau est noir ».",
         },
         {
           b: "liste",
@@ -674,7 +661,7 @@ export const inductionProbabilite: Chapitre = {
           items: [
             "Un cas particulier **faux** entraîne la fausseté de la généralisation dont il découle.",
             "Des cas particuliers **vrais** ne prouvent pas la généralisation : la mécanique de Newton implique d'innombrables propositions vraies, et elle est fausse (relativité).",
-            "Une même proposition vraie découle de théories **incompatibles** : « une pierre jetée du haut d'une tour tombe au pied de la tour » découle de la théorie de Copernic comme de celle de Ptolémée.",
+            "Une même proposition vraie découle de théories **incompatibles** (exemple de la pierre et de la tour, ci-dessus).",
           ],
         },
         {

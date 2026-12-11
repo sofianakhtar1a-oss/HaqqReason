@@ -63,14 +63,14 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Selon Shihadeh, Rāzī est le premier théologien à juxtaposer systématiquement les trois sens dans ses livres de kalām, depuis l'*Ishāra* (f. 32b), puis dans le *Maḥṣūl* (I/1, 159), la *Nihāya* (f. 195a) et l'*Arbaʿīn* (246). Le mérite de cette observation est de montrer que la division n'est pas un simple héritage scolaire : il lui donne une fonction dans sa propre théorie. Un lecteur prudent retiendra qu'il s'agit de l'interprétation de Shihadeh sur la chronologie, que le détail des devanciers (voir la section sur les sources) nuance.",
+          t: "Selon Shihadeh, Rāzī est le premier théologien à énumérer ces trois sens de façon aussi succincte, dès l'*Ishāra* (f. 32b) ; la même énumération revient dans le *Maḥṣūl* (I/1, 159), la *Nihāya* (f. 195a) et l'*Arbaʿīn* (246). Il en tire une fonction dans sa propre théorie, alors que les manuels la laissaient à l'état de liste.",
         },
         { b: "h", t: "Une généalogie disputée" },
         {
           b: "histoire",
           titre: "Ibn Taymiyya sur l'origine du troisième sens",
           t: [
-            "Ibn Taymiyya (m. 728/1328), qui critique Rāzī en bien des points, écrit que certains affirment, par consensus, un troisième sens de « bon » et de « mauvais » : l'acte comme attribut de perfection ou d'imperfection. Selon lui, la plupart des premiers mutakallimūn ne l'avaient pas mentionné ; certains plus tardifs, comme Rāzī, l'évoquent, et l'ont pris aux falāsifa.",
+            "Ibn Taymiyya (m. 728/1328), qui critique Rāzī en bien des points, écrit que certains affirment un troisième sens, en prétendant à un consensus, de « bon » et de « mauvais » : l'acte comme attribut de perfection ou d'imperfection. Selon lui, la plupart des premiers mutakallimūn ne l'avaient pas mentionné ; certains plus tardifs, comme Rāzī, l'évoquent, et l'ont pris aux falāsifa.",
             "Shihadeh confirme en partie cette remarque d'un adversaire de l'école : l'influence philosophique est réelle. Mais il ajoute que les ashʿarites classiques connaissaient déjà ce sens, dans la langue ordinaire et dans certains contextes techniques. Ils le comprenaient toutefois comme la description de faits **non moraux** sur les êtres, et s'en servaient pour expliquer les attributs divins de justice et de sagesse (voir, sur ce point, « Rāzī conséquentialiste : valeur subjective, obligation et maṣlaḥa »). Ce que fait Rāzī est d'en tirer une éthique.",
           ],
         },
@@ -109,11 +109,11 @@ export const raziPerfectionProphetie: Chapitre = {
         { b: "h", t: "Un perfectionnisme qui vient tard" },
         {
           b: "p",
-          t: "La perfection n'a pas toujours eu cette place. Dans le plus ancien de ses livres, les *Uṣūl al-dīn*, Rāzī accepte la position ashʿarite classique sur cette classe de termes et le volontarisme (la valeur est la relation de l'acte au discours de la Loi). Il abandonne vite le volontarisme au profit du conséquentialisme. Dans l'*Ishāra* et la *Nihāya*, l'accent reste sur les actes, et la définition par la perfection demeure « non liée à une position morale » : elle n'est qu'un sens parmi d'autres.",
+          t: "La perfection n'a pas toujours eu cette place. Dans les *Uṣūl al-dīn*, antérieurs à l'*Ishāra*, Rāzī accepte la position ashʿarite classique sur cette classe de termes et le volontarisme (la valeur est la relation de l'acte au discours de la Loi). Il abandonne vite le volontarisme au profit du conséquentialisme. Dans l'*Ishāra* et la *Nihāya*, l'accent reste sur les actes, et la définition par la perfection demeure « non liée à une position morale » : elle n'est qu'un sens parmi d'autres.",
         },
         {
           b: "p",
-          t: "La raison tient à une doctrine du kalām classique que Rāzī accepte alors : l'essence de l'homme est **purement physique**. Dès lors, la perfection humaine et le plaisir intellectuel (*ladhdha ʿaqliyya*) que défend Ibn Sīnā (un plaisir supérieur à celui du corps, qui accompagne l'atteinte de la perfection théorique) n'ont pas de sens pour lui. Le passage au dualisme de l'âme (voir « Âme et volonté dans la tradition islamique ») ouvre la voie du perfectionnisme de la maturité.",
+          t: "La raison tient à une doctrine du kalām classique que Rāzī accepte alors : l'essence de l'homme est **purement physique**. Dès lors, il rejette la possibilité d'une perfection humaine et la notion de plaisir intellectuel (*ladhdha ʿaqliyya*) que défend Ibn Sīnā (un plaisir supérieur à celui du corps, qui accompagne l'atteinte de la perfection théorique). Le passage au dualisme de l'âme (voir « Âme et volonté dans la tradition islamique ») ouvre la voie du perfectionnisme de la maturité.",
         },
         {
           b: "cartes",
@@ -141,7 +141,7 @@ export const raziPerfectionProphetie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La théorie conséquentialiste de l'action fait du plaisir et de la douleur la mesure de la valeur (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action » pour l'hédonisme psychologique). Le perfectionnisme y ajoute une thèse : le plaisir n'est pas la seule fin dernière. **Le plaisir et la perfection sont deux fins humaines simples et primaires, recherchées pour elles-mêmes**, et elles ne s'excluent pas. Rāzī l'écrit dans le *Tafsīr* (IV, 232) : que le plaisir soit aimé en soi n'interdit pas que la perfection le soit aussi.",
+          t: "Rappel : dans la théorie de l'action, le plaisir (et l'absence de douleur) est la seule fin voulue pour elle-même ; cette thèse et son argument sont dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action ». Dans les œuvres de la maturité, le perfectionnisme y ajoute une thèse : le plaisir n'est pas la seule fin dernière. **Le plaisir et la perfection sont deux fins humaines simples et primaires, recherchées pour elles-mêmes**, et elles ne s'excluent pas. Rāzī l'écrit dans le *Tafsīr* (IV, 232) : que le plaisir soit aimé en soi n'interdit pas que la perfection le soit aussi.",
         },
         { b: "h", t: "L'argument des fins dernières" },
         {
@@ -205,15 +205,7 @@ export const raziPerfectionProphetie: Chapitre = {
         { b: "h", t: "Trois perfections, trois plaisirs" },
         {
           b: "p",
-          t: "Chaque perfection de l'homme correspond à un plaisir de la faculté qui l'éprouve. L'analyse de ces plaisirs, de leur durée et de leur valeur est l'objet de « Rāzī : plaisir, douleur et pessimisme » ; on n'en retient ici que la correspondance, parce qu'elle règle la suite du chapitre.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Perfection théorique (le savoir)", t: "Plaisir **intellectuel** (*ʿaqlī*) : le plaisir de connaître. Il survit à la mort du corps (voir la section sur la vertu)." },
-            { titre: "Perfection corporelle", t: "Plaisir **sensoriel** (*ḥissī*) : manger, boire, la jouissance du corps." },
-            { titre: "Perfection sociale (pouvoir, statut)", t: "Plaisir **imaginatif** (*khayālī*) : le plaisir d'être obéi, d'avoir un rang (*jāh*), de dominer." },
-          ],
+          t: "À chaque perfection de l'homme répond un plaisir : le savoir, le plaisir intellectuel ; le corps, le plaisir sensoriel ; le pouvoir social, le plaisir imaginatif (*khayālī*). Leur analyse est dans « Rāzī : plaisir, douleur et pessimisme » ; on n'en garde que la correspondance, qui règle la suite.",
         },
         {
           b: "retenir",
@@ -254,7 +246,7 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans le passage du *Tafsīr* (IV, 232) que rapporte Shihadeh, Ceux qui interprètent l'amour de Dieu comme amour de l'obéissance ou de la récompense savent que le plaisir est aimé pour lui-même, écrit Rāzī, mais ignorent que la perfection l'est. Les ʿārifūn, eux, ont **réalisé** que la perfection est aimée pour elle-même. Plus on connaît Dieu, plus croissent le désir et l'amour pour Lui ; l'amour du service et de la récompense reste un niveau inférieur.",
+          t: "Dans le passage du *Tafsīr* (IV, 232) que rapporte Shihadeh, Rāzī écrit : ceux qui interprètent l'amour de Dieu comme amour de l'obéissance ou de la récompense savent que le plaisir est aimé pour lui-même, écrit Rāzī, mais ignorent que la perfection l'est. Les ʿārifūn, eux, ont **réalisé** que la perfection est aimée pour elle-même. Plus on connaît Dieu, plus croissent le désir et l'amour pour Lui ; l'amour du service et de la récompense reste un niveau inférieur.",
         },
         { b: "h", t: "L'argument de l'amour de Dieu" },
         {
@@ -270,7 +262,7 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans le *Mulakhkhaṣ*, Rāzī ajoute que cet amour engendre deux états : l'**inattention** (*ghafla*) à tout sauf à l'aimé, et la recherche du plaisir à le percevoir. Les gens de l'expérience spirituelle (*ahl al-dhawq*, le *dhawq* étant le « goût », l'expérience directe) appellent l'inattention à tout sauf à Lui **anéantissement** (*fanāʾ*). Dans le soufisme sunnite, ce terme désigne l'effacement de la conscience de soi et du monde devant Dieu plutôt que la disparition de l'être. Le cœur, ajoute-t-il, ne trouve de repos que dans Son rappel (*dhikr*). Cette dernière idée rejoint un verset du Coran : ٱلَّذِينَ ءَامَنُوا۟ وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ ٱللَّهِ أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ (13:28), « ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah. N'est-ce pas par l'évocation d'Allah que les cœurs se tranquillisent ? »",
+          t: "Dans le *Mulakhkhaṣ*, Rāzī ajoute que cet amour engendre deux états : l'**inattention** (*ghafla*) à tout sauf à l'aimé, et la recherche du plaisir à le percevoir. Les gens de l'expérience spirituelle (*ahl al-dhawq*, le *dhawq* étant le « goût », l'expérience directe) appellent l'inattention à tout sauf à Lui **anéantissement** (*fanāʾ*). Dans le soufisme sunnite, ce terme désigne l'effacement de la conscience de soi et du monde devant Dieu plutôt que la disparition de l'être. Le cœur, ajoute-t-il, ne trouve de repos que dans Son rappel (*dhikr*). Cette dernière idée rejoint le verset 13:28 : « ceux qui ont cru, et dont les cœurs se tranquillisent à l'évocation d'Allah. N'est-ce pas par l'évocation d'Allah que les cœurs se tranquillisent ? » (Coran 13:28 ; le texte arabe est donné dans « Inconscient, soi, affects et identité personnelle »).",
         },
         { b: "h", t: "Le désir qui ne s'éteint pas" },
         {
@@ -301,7 +293,7 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Il suit en cela al-Ghazālī (m. 505/1111, *Iḥyāʾ ʿulūm al-dīn*, IV, 297-306), qui distingue les perfections **subjectives**, celles de l'agent, désirées par intérêt, et les perfections **externes**, celles d'un autre être, appréciées pour elles-mêmes. La perfection de Dieu est une perfection externe : on l'aime parce qu'elle est, non parce qu'elle me perfectionne. C'est l'écho, dans le champ de l'amour, de l'exemple des héros de la section précédente. (Dans « Rāzī contre le réalisme muʿtazilite et éthique divine », un argument voisin, dit de la perfection, est dirigé contre l'idée que Dieu agirait pour se perfectionner ; il vise l'action divine et non l'amour humain.)",
+          t: "Al-Ghazālī (m. 505/1111, *Iḥyāʾ ʿulūm al-dīn*, IV, 297-306) avait déjà distingué les perfections **subjectives**, celles de l'agent, désirées par intérêt, et les perfections **externes**, celles d'un autre être, appréciées pour elles-mêmes. Appliquée à Dieu, la distinction donne ceci : sa perfection est une perfection externe : on l'aime parce qu'elle est, non parce qu'elle me perfectionne. C'est l'écho, dans le champ de l'amour, de l'exemple des héros de la section précédente. (Dans « Rāzī contre le réalisme muʿtazilite et éthique divine », un argument voisin, dit de la perfection, est dirigé contre l'idée que Dieu agirait pour se perfectionner ; il vise l'action divine et non l'amour humain.)",
         },
         { b: "h", t: "L'amour de Dieu pour les hommes" },
         {
@@ -507,8 +499,8 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "rem",
-          titre: "Une contradiction apparente de la source",
-          t: "Shihadeh écrit que les chiites tiennent pour la supériorité des prophètes ; or, d'après la note qu'il donne, le passage du *Tafsīr* (II, 215-216) semble dire que la majorité des chiites tient pour celle des anges. Je n'ai pas de moyen de trancher à partir de la source : la position des chiites est mentionnée ici telle que Shihadeh la rapporte, avec cette réserve.",
+          titre: "Les chiites : une position incertaine",
+          t: "On range d'ordinaire les chiites parmi les partisans des prophètes, mais le passage du *Tafsīr* (II, 215-216) semble dire que la majorité d'entre eux tient pour les anges. La carte ci-dessus reste donc prudente sur ce point.",
         },
         {
           b: "p",
@@ -594,12 +586,8 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         { b: "h", t: "Trois étapes dans la pensée de Rāzī" },
         {
-          b: "cartes",
-          items: [
-            { titre: "Les *Mabāḥith* (jeunesse falsafī)", t: "Rāzī suit Ibn Sīnā : la prophétie est une nécessité socio-politique (les hommes ont besoin de lois, la providence fournit des prophètes), avec la psychologie du prophète et le processus de révélation avicenniens (*Mabāḥith*, II, 417-424 et 523-524)." },
-            { titre: "Le *Mulakhkhaṣ*, le *Sharḥ al-Ishārāt* et le *Muḥaṣṣal*", t: "Rāzī rejette la théorie d'Ibn Sīnā. La seule voie est de poser la volonté libre et la toute-puissance de Dieu et d'user de la preuve par le miracle. Dans le *Muḥaṣṣal* (508), le fondement est le miracle du Coran ; les autres approches sont des preuves complémentaires." },
-            { titre: "Du *Tafsīr* aux *Maṭālib*, aux *Maʿālim*", t: "Rāzī adopte une preuve téléologique qu'il juge désormais supérieure à celle du miracle : la prophétie perfectionne les imparfaits." },
-          ],
+          b: "p",
+          t: "Rāzī suit d'abord Ibn Sīnā (*Mabāḥith*), puis le rejette et s'en tient au miracle (*Mulakhkhaṣ*, *Sharḥ al-Ishārāt*, *Muḥaṣṣal*), puis adopte, du *Tafsīr* aux *Maṭālib* et aux *Maʿālim*, une preuve téléologique qu'il juge supérieure : la prophétie perfectionne les imparfaits. Le détail est dans « Témoignage, miracle et preuves de la prophétie en islam ».",
         },
         { b: "h", t: "Le dilemme contre Ibn Sīnā" },
         {
@@ -638,7 +626,7 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans le *Muḥaṣṣal*, Rāzī répond ainsi aux **Barāhima**, qui jugent la prophétie inutile puisque la raison connaît le bien, le mal, l'utile et le nuisible : si la prophétie concorde avec cette connaissance, elle est superflue ; sinon, elle est fausse. Il ne rejette pas ici le rationalisme éthique (sa réponse habituelle) ; il énumère deux **bénéfices** de la révélation : elle confirme ce que la raison peut atteindre et rend la croyance obligatoire (le monde exige un créateur sage ; les prophètes en témoignent) ; elle apporte des connaissances inaccessibles à la raison (certains attributs divins comme l'ouïe, la vue et la parole, l'organisation sociale par les lois ; le troisième exemple traditionnel, les plantes toxiques, il ne l'accepte pas). Cet inventaire ne dit pas qu'un de ces bénéfices soit un aspect nécessaire de la prophétie, ni qu'il puisse servir de preuve.",
+          t: "Face aux **Barāhima**, qui jugent la prophétie inutile puisque la raison connaît le bien et le mal, Rāzī énumère des bénéfices de fait de la révélation plutôt que de rejeter le rationalisme éthique, sans dire qu'aucun soit un aspect nécessaire de la prophétie. Le dilemme et ses réponses sont dans « Témoignage, miracle et preuves de la prophétie en islam ».",
         },
         { b: "h", t: "La preuve par le perfectionnement des imparfaits" },
         {
@@ -648,7 +636,7 @@ export const raziPerfectionProphetie: Chapitre = {
         },
         {
           b: "p",
-          t: "Rāzī la juge supérieure à la preuve par le miracle. Dans le *Maʿālim* (93), il explique : par la première méthode, on prouve la prophétie du prétendant par des miracles, puis on déduit la vérité de ses paroles et de ses actes ; par la seconde, on montre que tout ce qu'il dit et fait est ce que font les prophètes, d'où il suit nécessairement qu'il est un prophète véridique. Elle est « plus rationnelle et suscite moins de doutes » (*Maṭālib*, VIII, 103). Elle répond à la question « pourquoi ? » (*burhān al-limā*) : connaître l'essence de la prophétie (perfectionner les imparfaits) permet de juger si une personne en est un ; le miracle est une démonstration du fait (*burhān al-inn*), qui connaît la cause par un de ses effets sans en connaître l'essence. Voir « Les cinq arts » (manṭiq) pour les deux sortes de démonstration.",
+          t: "Rāzī la juge supérieure à la preuve par le miracle (elle répond au « pourquoi ? », le miracle prouve seulement le fait) ; la comparaison est dans « Témoignage, miracle et preuves de la prophétie en islam ».",
         },
         {
           b: "p",
@@ -725,14 +713,10 @@ export const raziPerfectionProphetie: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Al-Jāḥiẓ (m. 255/868-869)", t: "Muʿtazilite de Baṣra. Dans les *Ḥujaj al-nubuwwa* (128-134, 136-137, 156-157), il défend la prophétie contre les objections et comble l'absence d'analyse systématique. Outre les miracles, il dit que les hommes, créés imparfaits (*nāqiṣ*) et indifférents à leurs intérêts, ont besoin de prophètes pour les guider, afin qu'ils n'aient pas d'excuse (*ḥujja*) contre Dieu au jour du jugement. Le prophète apte à guider et à perfectionner doit avoir une grande moralité et une excellence de conduite. Le caractère muʿtazilite apparaît : Dieu est tenu d'agir dans l'intérêt des hommes." },
-            { titre: "Al-Ghazālī (m. 505/1111)", t: "Dans le *Munqidh*, il souligne le rôle du prophète pour la perfection **spirituelle et théorique** : la preuve est l'évidence de son succès à perfectionner des multitudes dans l'ignorance naturelle, preuve qu'il juge supérieure à celle des miracles." },
+            { titre: "Al-Ghazālī (m. 505/1111)", t: "Dans le *Munqidh*, le prophète sert la perfection **spirituelle et théorique** ; sa preuve est son succès à perfectionner des multitudes (voir « Témoignage, miracle et preuves de la prophétie en islam »)." },
             { titre: "Al-Shahrastānī (m. 548/1153)", t: "Dans le *Milal wa-l-niḥal* (II, 9-44 ; cf. *Muṣāraʿat al-falāsifa*, 130-132), la prophétie est celle des **ḥunafāʾ**, monothéistes prophétiques qui appellent au retour à la nature primordiale (*fiṭra*), contre la divinisation sabéenne des entités spirituelles (*rūḥāniyyāt*) ; l'auteur est de leur côté. Elle suppose deux perfections : être parfait en soi, et perfectionner les autres, en théorie et en pratique ; nuances ismaéliennes modérées." },
             { titre: "Ibn Sīnā", t: "Le prophète est un homme de haute nature spirituelle dont l'existence est nécessaire à la perfection de la société et à celle de l'individu ; mais le rôle spirituel est relativement mineur : son but immédiat est la perfection **pratique**, non théorique." },
           ],
-        },
-        {
-          b: "p",
-          t: "Pour al-Jāḥiẓ, le verset implicite est celui de l'envoi des messagers afin que les hommes n'aient plus d'excuse : رُّسُلًا مُّبَشِّرِينَ وَمُنذِرِينَ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَى ٱللَّهِ حُجَّةٌۢ بَعْدَ ٱلرُّسُلِ وَكَانَ ٱللَّهُ عَزِيزًا حَكِيمًا (4:165), « (Il a envoyé) des messagers, annonciateurs et avertisseurs, afin qu'après la venue des messagers les gens n'aient aucun argument contre Allah. Allah est Puissant et Sage. »",
         },
         {
           b: "p",
@@ -741,7 +725,7 @@ export const raziPerfectionProphetie: Chapitre = {
         {
           b: "rem",
           titre: "Une tension avec l'ashʿarisme classique",
-          t: "Dans cette preuve, le caractère du prétendant et le contenu de son message (y compris leurs éléments moraux) peuvent constituer la preuve. L'ashʿarisme classique refuse cela : il n'admet que des conditions que doit remplir un vrai prophète (un message conforme aux vérités de la raison, aucune n'étant morale, comme le monothéisme), qui ne prouvent rien par elles-mêmes, et il tient que seul le miracle prouve. En outre, la notion de prophète comme homme parfait de nature connue par la raison autonome est « problématique » avec la théologie antérieure de Rāzī. Il y a donc une rupture, que Shihadeh juge nette.",
+          t: "Dans cette preuve, le caractère du prétendant et le contenu de son message, éléments moraux compris, peuvent constituer la preuve ; l'ashʿarisme classique n'admet que le miracle. Shihadeh y voit une rupture nette ; voir « Témoignage, miracle et preuves de la prophétie en islam ».",
         },
         {
           b: "retenir",
@@ -762,24 +746,12 @@ export const raziPerfectionProphetie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Une difficulté attend le perfectionnisme : définir le bien comme la perfection spirituelle de l'âme s'accorde mal, au premier abord, avec le définir comme l'adhésion à la Loi révélée et à la récompense de l'au-delà. Rāzī y répond dans ses discussions sur la nature de la prophétie (*nubuwwa*). L'infaillibilité des prophètes (*ʿiṣma*) est traitée dans son *ʿIṣmat al-anbiyāʾ*, les miracles dans la *Nihāyat al-ījāz*, qui ne sont pas des sources de ce chapitre.",
+          t: "Une difficulté attend le perfectionnisme : définir le bien comme la perfection spirituelle de l'âme s'accorde mal, au premier abord, avec le définir comme l'adhésion à la Loi révélée et à la récompense de l'au-delà. Rāzī y répond dans ses discussions sur la nature de la prophétie (*nubuwwa*). ",
         },
         { b: "h", t: "Trois composantes du message prophétique" },
         {
           b: "p",
-          t: "Dans les *Maṭālib* (VIII, 111-120), Rāzī note que le but essentiel de la prophétie est de perfectionner les gens en les orientant vers les questions de religion (*dīn*), la spiritualité et l'au-delà ; le prophète doit aussi traiter certaines affaires mondaines (*dunyā*), parce qu'elles font partie de la condition humaine. Mais la discussion se concentre sur le souci de l'au-delà, qui a trois fonctions.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Métaphysique (le « passé »)", t: "Elle correspond à la perfection **théorique** : l'enseignement sur la création du monde, l'existence du Créateur, Sa pré-éternité, Ses attributs, Sa transcendance." },
-            { titre: "Sotériologique (le « présent »)", t: "Elle correspond à la perfection **pratique** : le chemin vers la perfection humaine, par des actes d'adoration externes et internes, dans le cadre d'une loi." },
-            { titre: "Eschatologique (le « futur »)", t: "Elle correspond à la fin ultime de l'homme. Rāzī la décrit peu : la raison seule peut concevoir l'au-delà, mais n'en a de certitude que par la révélation (*Maʿālim*, 112)." },
-          ],
-        },
-        {
-          b: "p",
-          t: "Pour la première composante, Rāzī soutient qu'un prophète ne présente ni kalām ni falsafa ; il mêle démonstration et exhortation et laisse la dialectique pour dernier recours, ce que le Coran illustre. Cette méthode est étudiée à la section « La méthode du Qur'an » du chapitre « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » et n'est pas reprise ici.",
+          t: "Rāzī (*Maṭālib*, VIII, 111-120) distingue trois composantes du souci de l'au-delà : métaphysique (le « passé », perfection théorique), sotériologique (le « présent », perfection pratique) et eschatologique (le « futur », fin ultime de l'homme). Leur détail et la méthode du Coran qui en découle sont dans « Témoignage, miracle et preuves de la prophétie en islam » et « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » ; on ne garde ici que la deuxième, qui est celle de la Loi.",
         },
         { b: "h", t: "La Loi, chemin vers la perfection" },
         {
@@ -794,7 +766,7 @@ export const raziPerfectionProphetie: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Philosophie pratique", t: "Trois sciences : la **politique**, l'**économie domestique** (*tadbīr al-manzil*) et l'**éthique**. Leurs principes et leurs développements viennent de la Loi divine ; la révélation est la source des principes généraux comme des détails et donc des moyens de la perfection pratique." },
-            { titre: "Philosophie théorique", t: "Ses principes sont reçus des fondateurs de la religion divine par **intimation** (*tanbīh*), et peuvent être acquis dans leur perfection par la faculté rationnelle par l'**argumentation** (*ḥujja*). La révélation ne donne que les premières étapes : un credo minimal et concis, et des pistes qui orientent vers l'approfondissement." },
+            { titre: "Philosophie théorique", t: "Ses principes sont reçus des fondateurs de la religion divine par **intimation** (*tanbīh*), et peuvent être acquis dans leur perfection par la faculté rationnelle par l'**argumentation** (*ḥujja*). La révélation n'en donne que les premières étapes (le credo minimal, voir « Témoignage, miracle et preuves de la prophétie en islam »)." },
           ],
         },
         {
@@ -917,7 +889,7 @@ export const raziPerfectionProphetie: Chapitre = {
         {
           b: "rem",
           titre: "Une reconstitution",
-          t: "La présentation en quatre cartes est une reconstitution du tableau de Shihadeh, dont la mise en page est confuse dans le texte dont dispose ce chapitre. Elle respecte l'idée générale (privé et public, bien-être du monde et perfection de l'âme) ; la répartition fine de la Loi entre les cases doit être contrôlée sur l'original.",
+          t: "La présentation en quatre cartes est une reconstitution du tableau de Shihadeh ; la répartition fine de la Loi entre les cases est simplifiée. Elle respecte l'idée générale (privé et public, bien-être du monde et perfection de l'âme).",
         },
         { b: "h", t: "Ce que l'éthique perfectionniste apporte à la théologie islamique" },
         {
@@ -1112,7 +1084,7 @@ export const raziPerfectionProphetie: Chapitre = {
     ]),
     qcm("e33", 4, ["spheres"], "Quelle est la différence entre Rāzī et al-Fārābī sur le perfectionnisme ?", [
       o("Pour al-Fārābī la cité vise la perfection de ses membres ; pour Rāzī la perfection est un but privé, et la politique vise l'ordre et le bien-être.", "C'est le contraste établi par Shihadeh, que Rāzī doit à son pessimisme socio-politique.", true),
-      o("Ils sont d'accord : la politique vise la perfection.", "Shihadeh parle d'une « forte contradiction »."),
+      o("Ils sont d'accord : la politique vise la perfection.", "Rāzī les distingue : la politique vise le bien-être du monde, la prophétie la perfection."),
       o("Rāzī refuse tout perfectionnisme.", "Il le défend, mais seulement en privé."),
       o("Al-Fārābī refuse le perfectionnisme.", "Il en fait un but de la politique."),
     ]),
@@ -1151,6 +1123,6 @@ export const raziPerfectionProphetie: Chapitre = {
       o("Parce qu'elle est un article de foi.", "C'est une question débattue entre savants."),
       o("Parce qu'elle prouve que les anges sont des oiseaux.", "Rāzī dit que cette croyance est celle du plus grand nombre, non la sienne."),
     ]),
-    vf("e40", 5, ["amour"], "L'argument du désir infini de Dieu reste valide même si l'on refuse que toute connaissance incomplète fasse naître le désir.", false, "Faux : sa seconde prémisse affirme précisément que la connaissance incomplète fait subsister le désir. Rāzī la fonde sur la perfection de l'objet, qui rend le désir inévitable."),
+    vf("e40", 5, ["amour"], "Si l'on refuse que toute connaissance incomplète fasse naître le désir, l'argument du désir infini de Dieu ne garantit plus sa conclusion.", true, "Vrai : cette prémisse affirme que la connaissance incomplète fait subsister le désir. Sans elle, les autres prémisses ne suffisent pas. Rāzī la fonde sur la perfection de l'objet, qui rend le désir inévitable."),
   ],
 };

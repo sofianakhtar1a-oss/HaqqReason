@@ -13,6 +13,7 @@ import { CHAPITRES as CONNAISSANCE } from "./connaissance";
 import { CHAPITRES as SCIENCES } from "./sciences";
 import { CHAPITRES as MORALE } from "./morale";
 import { CHAPITRES as METAPHYSIQUE } from "./metaphysique";
+import { CHAPITRES as IDENTITE } from "./identite";
 import { CHAPITRES as NATURE } from "./nature";
 
 const CONTENUS_PHILO: Record<string, Chapitre[]> = {
@@ -22,6 +23,7 @@ const CONTENUS_PHILO: Record<string, Chapitre[]> = {
   sciences: SCIENCES,
   morale: MORALE,
   metaphysique: METAPHYSIQUE,
+  identite: IDENTITE,
   nature: NATURE,
 };
 

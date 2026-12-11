@@ -46,7 +46,7 @@ export const experienceReductionnisme: Chapitre = {
             },
             {
               titre: "Antoine Danchin (né en 1944)",
-              t: "Biologiste (génétique, Institut Pasteur), auteur d'une réplique à Thom, « Expérience et méthode », dans la revue *Le Débat* (n° 35, 1985), dont le texte figure dans le recueil de 1986. Il défend la nécessité de l'expérience et une « méthode critique générative ».",
+              t: "Biologiste (génétique, Institut Pasteur), auteur d'une réplique à Thom, « Expérience et méthode », reprise dans le recueil de 1986. Il défend la nécessité de l'expérience et une « méthode critique générative ».",
             },
           ],
         },
@@ -76,25 +76,26 @@ export const experienceReductionnisme: Chapitre = {
           items: [
             "L'Antiquité gréco-romaine ne possède pas la notion de fonction.",
             "Elle s'esquisse dans l'algèbre arabe, se précise chez les algébristes italiens du XVIe siècle, se développe chez Viète, Descartes et Newton, et prend sa forme moderne avec Leibniz puis Euler.",
-            "Kepler (*Ad Vitellionem paralipomena*, 1604) donne une loi approchée de la réfraction à travers un dioptre plan, qui rend possibles les premiers instruments d'optique ; Galilée en profite (*Sidereus Nuncius*, 1610).",
+            "Selon Thom, Kepler (*Ad Vitellionem paralipomena*, 1604) donne une loi approchée de la réfraction à travers un dioptre plan, qui rend possibles les premiers instruments d'optique ; Galilée en profite (*Sidereus Nuncius*, 1610).",
             "La notion de fonction fonde le concept général de loi scientifique, puis, avec le calcul différentiel de Newton et de Leibniz, l'idéal de légalité qui culmine dans le déterminisme laplacien.",
             "Donc la science moderne naît d'une prise de conscience mathématique, d'où sortent les instruments, puis l'astronomie d'observation et la biologie du microscope (Malpighi, Leeuwenhoek).",
           ],
         },
         {
           b: "rem",
-          titre: "Trois corrections de détail",
+          titre: "Quatre corrections de détail",
           t: [
             "Le *Sidereus Nuncius* (1610) annonce les satellites de Jupiter, les montagnes de la Lune et la nature stellaire de la Voie lactée. Galilée a bien observé Saturne en 1610 et crut y voir des « compagnons », mais l'anneau n'a été compris que par Huygens (1655-1659) : il n'est pas dans ce livre.",
             "Le mot « fonction » apparaît chez Leibniz dans les années 1670-1690 ; la première définition explicite revient à Jean Bernoulli (1718), puis à Euler (*Introductio in analysin infinitorum*, 1748). La date de 1695 que donnent certains résumés est donc fragile.",
             "Que l'on parle d'« algèbre arabe » ne doit pas faire croire que la notion y était déjà claire : al-Khwārizmī (début du IXe siècle) fonde l'algèbre comme discipline, et certains historiens (Roshdi Rashed) voient chez Sharaf al-Dīn al-Ṭūsī (XIIe siècle) une étude des équations cubiques où affleure l'idée de dépendance variable, sans théorie générale de la fonction. D'où le mot prudent de Thom : l'idée est *esquissée*.",
+            "La lunette astronomique a été inventée vers 1608 par des lunetiers des Pays-Bas, avant toute théorie de la réfraction : la loi du sinus ne sera formulée que par Snell (vers 1621) puis par Descartes (*La Dioptrique*, 1637). C'est l'objection historique la plus forte au scénario de Thom, où la théorie mathématique précède l'instrument.",
           ],
         },
         {
           b: "histoire",
           titre: "La part de la tradition arabe",
           t: [
-            "Le titre même du livre de Kepler, « compléments à Witelo », rappelle que son optique prolonge celle de Witelo (XIIIe siècle), lui-même nourri du *Kitāb al-manāẓir* (« Livre d'optique », vers 1021) d'Ibn al-Haytham (Alhazen, né vers 965, mort après 1040). Ibn al-Haytham y combine géométrie des rayons et dispositifs d'expérience (chambre obscure, tubes, miroirs), et plusieurs historiens (A. I. Sabra, Roshdi Rashed) y voient l'un des textes où l'épreuve contrôlée se mêle à la démonstration mathématique.",
+            "Le titre même du livre de Kepler, « compléments à Witelo », rappelle que son optique prolonge celle de Witelo (XIIIe siècle), lui-même nourri du *Kitāb al-manāẓir* (« Livre d'optique », vers 1021) d'Ibn al-Haytham (Alhazen, né vers 965, mort vers 1040). Ibn al-Haytham y combine géométrie des rayons et dispositifs d'expérience (chambre obscure, tubes, miroirs), et plusieurs historiens (A. I. Sabra, Roshdi Rashed) y voient l'un des textes où l'épreuve contrôlée se mêle à la démonstration mathématique.",
             "Pour la thèse de Thom, c'est un cas instructif et ambigu : on y trouve à la fois de la mathématique (point pour Thom) et de l'expérimentation soigneusement conduite (point pour Danchin).",
           ],
         },
@@ -220,7 +221,7 @@ export const experienceReductionnisme: Chapitre = {
           items: [
             "Réexaminer l'interprétation des conclusions qui ont donné les prédictions (d'autant plus que le modèle est cohérent) : on garde le modèle et on affine son adéquation.",
             "Faire des prédictions plus précises, qui rendent impossible de changer l'interprétation.",
-            "Le modèle mathématique est vrai ou faux et ne s'amende pas : on revient aux axiomes et aux postulats.",
+            "Le modèle mathématique est vrai ou faux et ne s'amende pas : on revient aux axiomes.",
             "En dernier lieu, remettre en cause les postulats eux-mêmes : c'est la révolution théorique, le « changement de paradigme » au sens de Kuhn. Le progrès demeure, car l'histoire reste là. Aucun modèle n'épuise le réel.",
           ],
         },
@@ -375,7 +376,7 @@ export const experienceReductionnisme: Chapitre = {
         },
         {
           b: "p",
-          t: "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ (67:3), « Celui qui a créé sept cieux superposés. Tu ne vois dans la création du Tout-Miséricordieux aucune disproportion. Ramène donc le regard : y vois-tu quelque fissure ? » Puis : ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ (67:4), « Puis ramène le regard, deux fois encore : ton regard te reviendra confus et épuisé. »",
+          t: "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا مَّا تَرَىٰ فِى خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ (Coran 67:3), « Celui qui a créé sept cieux superposés. Tu ne vois dans la création du Tout-Miséricordieux aucune disproportion. Ramène donc le regard : y vois-tu quelque fissure ? » Puis : ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ (Coran 67:4), « Puis ramène le regard, deux fois encore : ton regard te reviendra confus et épuisé. »",
         },
         {
           b: "rem",
@@ -543,7 +544,7 @@ export const experienceReductionnisme: Chapitre = {
           b: "histoire",
           titre: "Le cerveau-machine : de Kepler à La Mettrie",
           t: [
-            "Le thème de la mécanisation a une longue histoire. Kepler (*Ad Vitellionem paralipomena*, 1604) établit que l'image se forme, inversée, sur la rétine ; Descartes, dans *La Dioptrique* (1637), décrit l'œil comme un instrument optique et propose l'expérience d'un œil de bœuf (ou de mort) dont on retire le fond pour voir l'image se former. Christoph Scheiner l'a vérifiée sur des yeux d'animaux (1625).",
+            "Le thème de la mécanisation a une longue histoire. Kepler (*Ad Vitellionem paralipomena*, 1604) établit que l'image se forme, inversée, sur la rétine ; Descartes, dans *La Dioptrique* (1637), décrit l'œil comme un instrument optique et propose l'expérience d'un œil de bœuf (ou de mort) dont on retire le fond pour voir l'image se former. Christoph Scheiner l'a vérifiée sur des yeux d'animaux au début du XVIIe siècle.",
             "Selon Chevalley, dont l'article reprend la thèse, cette **géométrisation de la vision** fait de l'homme un spectateur muni d'un appareil optique, face à des images, dans un monde-théâtre réglé par les mathématiques : d'où le **représentationnalisme**, l'idée que nous ne connaissons que des représentations. L'œil comme caméra en est la métaphore. Le mécanisme se radicalise avec l'animal-machine de Descartes (*Traité de l'homme*) puis avec *L'Homme machine* de La Mettrie (1747). La critique contemporaine du « cerveau-ordinateur » est la version moderne de ce débat.",
           ],
         },
@@ -669,7 +670,7 @@ export const experienceReductionnisme: Chapitre = {
           t: [
             "Un lien causal entre niveaux de description (calcul / matière) n'est pas acquis d'avance.",
             "Modularité = hypothèse fonctionnelle ; localisme = hypothèse anatomique ; une zone activée n'est pas la seule à contribuer à la tâche.",
-            "Critiques de l'IRMf : seuil de détection, inhibition, lien vasculaire, cortex multimodaux, réseaux étendus ; chaque critique a des réponses.",
+            "Critiques de l'IRMf : seuil de détection, cortex multimodaux, réseaux étendus ; chaque critique a des réponses.",
             "Dissociation : l'inférence vers les modules est valide seulement si la modularité l'est ; le modus tollens est valide, l'affirmation du conséquent ne l'est pas.",
             "Le matérialisme promissoire est un pari, non un argument.",
           ],
@@ -719,7 +720,7 @@ export const experienceReductionnisme: Chapitre = {
         },
         {
           b: "def",
-          titre: "les quatre plans (Ploton, 2008) et le délestage",
+          titre: "les quatre plans (Ploton) et le délestage",
           t: "Pour les patients atteints de maladie d'Alzheimer, Louis Ploton distingue quatre plans de l'appareil psychique (cognitif, subjectif, affectif, psychobiologique) et décrit le **délestage** : quand le plan cognitif est altéré, un autre plan prend en charge des fonctions vitales. Le détail est dans « Neurosciences cognitives et alternatives au cognitivisme ».",
         },
         {
@@ -967,7 +968,7 @@ export const experienceReductionnisme: Chapitre = {
         {
           b: "histoire",
           titre: "Réversibilité et récurrence : Loschmidt, Poincaré, Zermelo, Boltzmann",
-          t: "Si les lois de la mécanique sont réversibles, comment le deuxième principe, qui ne l'est pas, en découle-t-il ? Josef Loschmidt objecte en 1876 qu'à chaque évolution vers le désordre correspond, par inversion des vitesses, une évolution inverse (paradoxe de la **réversibilité**). Poincaré démontre en 1890 le **théorème de récurrence** : un système mécanique fini et borné revient arbitrairement près de son état initial, après un temps énorme. Ernst Zermelo (1896) en tire une objection contre Boltzmann ; Boltzmann (1896-1897) répond que ce temps est incommensurablement plus grand que l'âge de l'Univers et que le deuxième principe est de nature **statistique**. Cette note est exacte sur ce point.",
+          t: "Si les lois de la mécanique sont réversibles, comment le deuxième principe, qui ne l'est pas, en découle-t-il ? Josef Loschmidt objecte en 1876 qu'à chaque évolution vers le désordre correspond, par inversion des vitesses, une évolution inverse (paradoxe de la **réversibilité**). Poincaré démontre en 1890 le **théorème de récurrence** : un système mécanique fini et borné revient arbitrairement près de son état initial, après un temps énorme. Ernst Zermelo (1896) en tire une objection contre Boltzmann ; Boltzmann (1896-1897) répond que ce temps est incommensurablement plus grand que l'âge de l'Univers et que le deuxième principe est de nature **statistique**.",
         },
         { b: "h", t: "Hasard, causalité, finalité : l'histoire du vocabulaire" },
         {
@@ -977,7 +978,7 @@ export const experienceReductionnisme: Chapitre = {
         {
           b: "def",
           titre: "téléonomie",
-          t: "La **téléonomie** décrit un comportement orienté vers un but *sans intention*, au moyen d'un programme (génétique) hérité de l'évolution. Le terme est de Colin Pittendrigh (1958), repris par Ernst Mayr (1961, et non « Mayer ») et par Jacques Monod (*Le Hasard et la Nécessité*, 1970), pour qui le projet de reproduction caractérise le vivant.",
+          t: "La **téléonomie** décrit un comportement orienté vers un but *sans intention*, au moyen d'un programme (génétique) hérité de l'évolution. Le terme est de Colin Pittendrigh (1958), repris par Ernst Mayr (1961) et par Jacques Monod (*Le Hasard et la Nécessité*, 1970), pour qui le projet de reproduction caractérise le vivant.",
         },
         {
           b: "piege",
@@ -1242,7 +1243,7 @@ export const experienceReductionnisme: Chapitre = {
     },
     {
       id: "x7", niveau: 2, notions: ["thom"], type: "nombre",
-      question: "Par combien de points d'abscisses distinctes faut-il faire passer une courbe de la forme y = ax² + bx + c pour que a, b et c soient entièrement déterminés ?",
+      question: "Quel est le nombre minimal de points d'abscisses distinctes qui déterminent entièrement une courbe de la forme y = ax² + bx + c (c'est-à-dire a, b et c) ?",
       reponse: 3,
       pourquoi: "Trois inconnues (a, b, c) donnent trois équations : trois points suffisent et il en faut trois. Avec moins, une infinité de paraboles conviennent : c'est ce que Thom veut dire en notant que les mesures en nombre fini ne fixent pas la loi sans hypothèse de régularité.",
     },
@@ -1284,6 +1285,15 @@ export const experienceReductionnisme: Chapitre = {
       affirmation: "Un système chaotique est un système aléatoire.",
       juste: false,
       pourquoi: "Faux : un système chaotique est déterministe, mais sensible aux conditions initiales, d'où une imprévisibilité à long terme. Le hasard au sens strict est autre chose.",
+    },
+    {
+      id: "x39", niveau: 2, notions: ["systemes"], type: "qcm",
+      question: "Un thermostat qui compare la température mesurée à la consigne et corrige l'écart est un exemple de…",
+      options: [
+        o("Rétroaction négative.", "La boucle réduit l'écart à la consigne : c'est la régulation (homéostasie).", true),
+        o("Rétroaction positive.", "La rétroaction positive amplifie l'écart (emballement)."),
+        o("Hystérésis.", "L'hystérésis est une dépendance à l'histoire, non la régulation par boucle."),
+      ],
     },
     {
       id: "x13", niveau: 2, notions: ["biologie"], type: "qcm",
@@ -1437,14 +1447,14 @@ export const experienceReductionnisme: Chapitre = {
       options: [
         o("Que Fodor (1983) réserve la modularité aux systèmes d'entrée (perception, langage) et non aux systèmes centraux.", "Il n'a jamais défendu la modularité massive ; le localisme prudent reste compatible avec lui.", true),
         o("Que Fodor est un phrénologue.", "C'est faux : Fodor est un philosophe, auteur de *La modularité de l'esprit* (1983)."),
-        o("Que l'imagerie n'a aucune limite.", "Ses limites (seuil, inhibition, lien vasculaire) sont reconnues."),
+        o("Que l'imagerie n'a aucune limite.", "Ses limites (seuil de détection, cortex multimodaux, réseaux étendus) sont reconnues."),
       ],
     },
     {
       id: "x33", niveau: 4, notions: ["thom", "idee"], type: "qcm",
       question: "Quelle conclusion Thom tire-t-il de sa critique de Bacon ?",
       options: [
-        o("L'expérimentation ne dispense pas de penser : prolonger le réel par l'imaginaire est une opération mentale qu'aucun appareil ne remplace.", "C'est la conclusion de son argument, appuyée sur Claude Bernard.", true),
+        o("L'expérimentation ne dispense pas de penser : prolonger le réel par l'imaginaire est une opération mentale qu'aucun appareil ne remplace.", "C'est la conclusion de son argument contre Bacon.", true),
         o("L'expérimentation est inutile.", "Thom n'affirme pas cela."),
         o("L'induction suffit à découvrir les causes.", "C'est précisément l'illusion de Bacon, selon Thom."),
       ],
@@ -1454,7 +1464,7 @@ export const experienceReductionnisme: Chapitre = {
       question: "Pourquoi, selon Thom, la reproductibilité et l'intérêt d'un fait jouent-ils souvent en sens contraire ?",
       options: [
         o("Le fait intéressant est souvent non générique, donc plus difficile à reproduire.", "Les cas surprenants dépendent de conditions particulières.", true),
-        o("Les faits reproductibles sont toujours faux.", "Aucun rapport."),
+        o("Les faits reproductibles sont toujours faux.", "Rien de tel chez Thom : la reproductibilité est une condition du fait scientifique."),
         o("L'intérêt est purement économique.", "L'intérêt peut aussi être théorique."),
       ],
     },
@@ -1484,15 +1494,6 @@ export const experienceReductionnisme: Chapitre = {
       affirmation: "Danchin reproche à Popper de croire qu'on réfute un modèle par un simple argument logique.",
       juste: true,
       pourquoi: "Vrai : pour Danchin, un modèle repose sur l'acceptation collective de son adéquation au réel ; la réfutation est un processus complexe, historique et social, non une opération purement logique. Popper répond qu'il reconnaît le rôle des conventions pour les énoncés de base.",
-    },
-    {
-      id: "x39", niveau: 5, notions: ["systemes"], type: "qcm",
-      question: "Un thermostat qui compare la température mesurée à la consigne et corrige l'écart est un exemple de…",
-      options: [
-        o("Rétroaction négative.", "La boucle réduit l'écart à la consigne : c'est la régulation (homéostasie).", true),
-        o("Rétroaction positive.", "La rétroaction positive amplifie l'écart (emballement)."),
-        o("Hystérésis.", "L'hystérésis est une dépendance à l'histoire, non la régulation par boucle."),
-      ],
     },
   ],
 };

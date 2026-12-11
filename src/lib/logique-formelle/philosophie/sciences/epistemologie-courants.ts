@@ -531,7 +531,7 @@ export const epistemologieCourants: Chapitre = {
         },
         {
           b: "p",
-          t: "Si l'on ne peut ni fonder la science sur ses propres pratiques (ce serait un cercle) ni la reconstruire à partir de rien, que reste-t-il ? Otto Neurath répondait par une image que Quine a rendue célèbre : nous sommes comme des marins qui doivent reconstruire leur navire en pleine mer, planche après planche, sans pouvoir le mettre en cale sèche. La science ne repose pas sur un **socle fondationnaliste** (un point de vue absolu) : elle se corrige en permanence de l'intérieur. La **métaphysique des sciences** reprend cette idée : chercher une vision cohérente et complète de la nature à partir des théories scientifiques, dans la ligne de Platon et d'Aristote (la *Métaphysique*, livre Γ, sur l'être en tant qu'être), mais en s'ancrant dans les sciences ; c'est une branche de la philosophie analytique.",
+          t: "Si l'on ne peut ni fonder la science sur ses propres pratiques (ce serait un cercle) ni la reconstruire à partir de rien, que reste-t-il ? Otto Neurath répondait par l'image, rendue célèbre par Quine, du navire reconstruit en pleine mer (voir « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ») : la science ne repose pas sur un socle absolu, elle se corrige de l'intérieur. La **métaphysique des sciences** reprend cette idée : chercher une vision cohérente et complète de la nature à partir des théories scientifiques, dans la ligne de Platon et d'Aristote (la *Métaphysique*, livre Γ, sur l'être en tant qu'être), mais en s'ancrant dans les sciences ; c'est une branche de la philosophie analytique.",
         },
         {
           b: "h",
@@ -786,8 +786,19 @@ export const epistemologieCourants: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Dalton et les atomes", t: "John Dalton (1766-1844) fonde l'atomisme chimique. Les empiristes jugent que les atomes, nécessaires à l'explication, existent ; les positivistes refusent une entité non directement observable : les modèles sont des outils utiles pour expliquer (le « pourquoi ») les expériences (le « comment »). Les arguments décisifs viendront plus tard : les travaux de Jean Perrin sur le mouvement brownien (autour de 1908), le noyau de Rutherford (1911) et le modèle de Bohr (1913) ont fait reculer le refus positiviste." },
-            { titre: "La lumière : deux modèles", t: "Newton (modèle corpusculaire) contre Fresnel (1788-1827, modèle ondulatoire) : plusieurs modèles contradictoires peuvent rendre compte des mêmes observations. C'est la **sous-détermination**, que l'instrumentaliste accepte : si les modèles n'ont qu'une valeur pratique, des modèles incompatibles peuvent coexister avec une égale efficacité." },
-            { titre: "L'éther", t: "Michelson (1852-1931) puis Einstein (1905) ont remis en cause la nécessité de l'éther, que défendaient les positivistes. Ces épisodes ont fait reculer le positivisme au profit du réalisme." },
+            { titre: "La lumière : deux modèles", t: "Newton (modèle corpusculaire) contre Huygens, puis Young et Fresnel (modèle ondulatoire) : plusieurs modèles contradictoires peuvent rendre compte des mêmes observations. C'est la **sous-détermination**, que l'instrumentaliste accepte : si les modèles n'ont qu'une valeur pratique, des modèles incompatibles peuvent coexister avec une égale efficacité." },
+            { titre: "L'éther", t: "L'expérience de Michelson (1887) puis la relativité restreinte d'Einstein (1905) ont rendu l'éther inutile : une entité inobservable, longtemps admise, a pu être abandonnée. Ces épisodes ont pesé en faveur du réalisme, qui admet des entités théoriques sujettes à révision." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Reste l'argument de Popper pour le réalisme lui-même (*Conjectures et réfutations*). Nous inventons nos théories : elles ne nous sont pas imposées. Mais une théorie testable interdit certains événements, donc affirme quelque chose sur le monde ; et quand elle entre en conflit avec le réel, ce conflit nous apprend qu'une réalité existe, qui nous rappelle que nous pouvons nous tromper. Popper concède ainsi quelque chose aux idéalistes (l'origine des théories est humaine) mais conclut que les réalistes ont raison : c'est la **réfutation**, non la confirmation, qui manifeste la résistance du réel. L'asymétrie entre vérifier et réfuter est exposée dans « Réfutabilité, démarcation et critique de la falsification ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Objection : le réel connu et le réel", t: "La science ne traite, à chaque époque, que de la portion du réel qu'elle s'est appropriée ; elle ne parle donc que de réel *connu*, non d'un réel extérieur : le réalisme distinguerait mal « réel » et « réel connu ». Réponse réaliste : la découverte prouve que le réel préexistait. Une théorie est juste ou fausse indépendamment de la date de sa formulation ou des instruments disponibles." },
+            { titre: "Bouveresse : une objection croisée", t: "Jacques Bouveresse (1996) remarque que réalistes et antiréalistes n'ont ni les uns ni les autres d'idée précise de ce que seraient des faits qui les départageraient. L'antiréaliste croit savoir ce que devraient être les faits pour que le réalisme soit juste et montre que les faits réels sont autres ; le réaliste lui reproche de contester des faits évidents. Il manque une définition précise de « fait »." },
           ],
         },
         {
@@ -846,7 +857,7 @@ export const epistemologieCourants: Chapitre = {
         {
           b: "rem",
           titre: "Le réalisme et l'idée de création",
-          t: "L'idée que le monde a un sens, une intelligibilité, que la science découvre, est historiquement liée à la pensée d'un monde créé (donc signifiant), sans s'y réduire : le réalisme scientifique n'exige pas que le monde ait été créé par Dieu. Un argument d'utilité (si le monde n'avait pas de sens, pourquoi l'étudier ?) est faible : il confond sens et intelligibilité. L'astronomie médiévale fournit un exemple riche pour l'apologétique : les savants de l'islam (Ibn al-Haytham, ses *Doutes sur Ptolémée*, Naṣīr al-Dīn al-Ṭūsī, Ibn al-Shāṭir) ont cherché à donner aux modèles de Ptolémée une réalité physique, contre une astronomie qui se contentait de « sauver les phénomènes ». La querelle du réalisme et de l'instrumentalisme traverse donc aussi la tradition islamique, sans y être tranchée d'avance par la croyance en la création.",
+          t: "L'idée que le monde a un sens, une intelligibilité, que la science découvre, est historiquement liée à la pensée d'un monde créé (donc signifiant), sans s'y réduire : le réalisme scientifique n'exige pas que le monde ait été créé par Dieu. Un argument d'utilité (si le monde n'avait pas de sens, pourquoi l'étudier ?) est faible : il confond sens et intelligibilité. L'astronomie médiévale en fournit un exemple : des savants de l'islam ont cherché à donner aux modèles de Ptolémée une réalité physique, contre une astronomie qui se contentait de « sauver les phénomènes » (voir « Paradigmes, incommensurabilité et choix des théories »). La querelle du réalisme et de l'instrumentalisme traverse donc aussi la tradition islamique, sans y être tranchée d'avance par la croyance en la création.",
         },
         {
           b: "retenir",
@@ -875,7 +886,7 @@ export const epistemologieCourants: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Philopon", t: "Jean Philopon (VIe siècle), dans son commentaire de l'*Isagoge*, enregistre un point de vue semblable de certains mathématiciens." },
+            { titre: "Philopon", t: "Jean Philopon (VIe siècle), commentateur d'Aristote, enregistre un point de vue semblable de certains mathématiciens." },
             { titre: "Mathématiciens et mutakallimūn", t: "Al-Jāḥiẓ rapporte un débat ancien : les arithméticiens et géomètres disent que la voie du *kalām* repose sur l'opinion, la conjecture, les approximations et les illusions, alors que la vraie science est naturelle, immédiate, exempte d'interprétations inexactes et d'équivoques." },
             { titre: "Ptolémée", t: "Dans l'*Almageste* (I, 1), Ptolémée (m. vers 168) distingue trois parties de la philosophie théorique : théologie, physique, mathématiques. Les deux premières relèvent plus de la conjecture que de la connaissance, la théologie à cause de son invisibilité, la physique à cause de l'instabilité de la matière : les philosophes n'ont aucun espoir de s'accorder. Seules les mathématiques donnent une connaissance sûre, si on les aborde avec rigueur." },
             { titre: "Quṭb al-Dīn al-Shīrāzī", t: "Cet astronome (m. 710/1311) répète que l'astronomie est la plus noble des sciences et que ses démonstrations sont sûres, car fondées sur le nombre et la géométrie, contrairement à celles de la physique et de la théologie (d'après Ragep)." },
@@ -886,9 +897,9 @@ export const epistemologieCourants: Chapitre = {
           t: "Cette ligne de pensée, scepticisme métaphysique appuyé sur le contraste avec la certitude mathématique, a eu, d'après Shihadeh, une influence directe sur Rāzī. Il en tire, dans le *Mulakhkhaṣ* et les *Maṭālib*, que les prémisses des philosophes n'ont pas la certitude qu'ils leur prêtent, et se réclame d'Aristote et de « philosophes éminents » pour dire qu'en théologie on ne peut atteindre que la croyance la plus plausible. Ne confonds pas ce Rāzī, théologien, avec le médecin Abū Bakr al-Rāzī (Rhazès).",
         },
         {
-          b: "ex",
-          titre: "Certitude mathématique et limites démontrées : le polygone",
-          t: "Quel polygone régulier n'est pas constructible à la règle et au compas : le triangle équilatéral, le pentagone, l'hexagone ou l'heptagone ? Seul l'**heptagone** (sept côtés). Les autres le sont. L'impossibilité est **démontrée** (Gauss a posé la condition suffisante en 1796, Wantzel a démontré qu'elle est nécessaire en 1837) : ce n'est pas un défaut de la raison, contrairement à la lecture sceptique de Rāzī pour la métaphysique. Les mathématiques sont certaines jusque dans leurs impossibilités.",
+          b: "rem",
+          titre: "Les impossibilités démontrées",
+          t: "Certaines impossibilités mathématiques sont démontrées (la construction à la règle et au compas de l'heptagone régulier, par Gauss puis Wantzel) : ce n'est pas un défaut de la raison, contrairement à la lecture sceptique de Rāzī pour la métaphysique. Le détail est dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme ».",
         },
         {
           b: "h",
@@ -994,9 +1005,9 @@ export const epistemologieCourants: Chapitre = {
           b: "liste",
           items: [
             "Karl Popper, *Logik der Forschung* (1934 ; trad. française *La logique de la découverte scientifique*, 1973) et *Conjectures et réfutations* (1963 ; trad. 1985).",
-            "Thomas Kuhn, *La structure des révolutions scientifiques* (1962 ; trad. 1983).",
+            "Thomas Kuhn, *La structure des révolutions scientifiques* (1962 ; trad. 1972).",
             "Galilée, *L'Essayeur* (1623) et *Dialogue sur les deux grands systèmes du monde* (1632) ; Newton, *Principia* (1687).",
-            "Gilles-Gaston Granger, *La science et les sciences* (1995) ; Hervé Barreau, *L'épistémologie* (PUF, « Que sais-je ? ») et *Épistémologie et phénoménologie de la vie* (2007) ; « Formalized Epistemology in a Philosophical Perspective » (2002).",
+            "Gilles-Gaston Granger, *La science et les sciences* (1995) ; Hervé Barreau, *L'épistémologie* (PUF, « Que sais-je ? ») et *Épistémologie et phénoménologie de la vie* (2007).",
             "*Précis de philosophie des sciences* (Barberousse, Bonnay et Cozic, 2011) ; Dominique Lecourt (dir.), *Dictionnaire d'histoire et philosophie des sciences* (PUF) ; William Newton-Smith (dir.), *A Companion to the Philosophy of Science* ; Losee ; Rosenberg ; Papineau.",
             "Rudolf Carnap, *Les fondements philosophiques de la physique* ; Bas van Fraassen, *The Scientific Image* (1980) ; Ernest Nagel, *The Structure of Science* (1961) ; Ian Hacking, *Entre science et réalité*.",
             "Quine, *Relativité de l'ontologie et autres essais* (Aubier, 1977) ; Husserl, *L'origine de la géométrie* (PUF, 1962) ; Jonas, *Le phénomène de la vie* ; Petitot, Varela, Pachoud et Roy (dir.), *Naturalizing Phenomenology* (1999 ; trad. 2002) ; Ricœur, *À l'école de la phénoménologie* (Vrin, 1998).",

@@ -104,7 +104,7 @@ export const ameVolonteIslam: Chapitre = {
           items: [
             { titre: "Les philosophes (*falāsifa*) et la plupart des soufis", t: "L'âme est une substance spirituelle qui anime le corps et s'en sert comme d'un outil." },
             { titre: "Des sunnites", t: "Al-Ghazālī (mort en 1111), al-Rāghib al-Iṣfahānī (début du XIe siècle) et al-Ḥalīmī (mort en 1012)." },
-            { titre: "Des muʿtazilites", t: "Muʿammar b. ʿAbbād (mort vers 830) et, selon Rāzī, Abū Zayd al-Dabūsī (début du XIe siècle)." },
+            { titre: "Des muʿtazilites", t: "Muʿammar b. ʿAbbād (mort vers 830) et, selon Rāzī, Abū Zayd al-Dabūsī (mort en 1039)." },
             { titre: "Des chiites", t: "Al-Nawbakhtī (début du Xe siècle), Muḥammad b. al-Nuʿmān, c'est-à-dire al-Mufīd (mort en 1022), et les akhbārīs." },
             { titre: "Des karrāmites", t: "Abū l-Haysam, un auteur de cette école." },
             { titre: "Les chrétiens et les partisans de la réincarnation", t: "Rāzī les range aussi parmi les défenseurs d'une âme séparée du corps, et pour les seconds d'une âme qui passe d'un corps à un autre." },
@@ -114,7 +114,7 @@ export const ameVolonteIslam: Chapitre = {
           b: "rem",
           titre: "Le parcours de Rāzī : une chronologie à prendre avec réserve",
           t: [
-            "Les œuvres de Rāzī sont difficiles à dater, et les études ne s'accordent pas sur l'ordre exact. On retient ces étapes, d'après l'étude utilisée. (1) Il soutient l'âme séparée mais juge faibles les preuves d'Ibn Sīnā (*Mabāḥith* II, et son commentaire des *Ishārāt*). (2) Dans d'autres écrits (*Maʿālim*, *Arbaʿīn*), il tient l'âme pour ni le corps ni une substance séparée, mais « une substance corporelle subtile et lumineuse existant dans ce corps » : thèse de Naẓẓām, de certains ashʿarites dont al-Juwaynī, qu'il attribue aussi à Thābit b. Qurra. (3) À partir du *Tafsīr*, il revient à l'âme séparée. (4) Dans les *Maṭālib*, la discussion la plus approfondie : il réfute les preuves d'Ibn Sīnā, de Miskawayh (mort en 1030) et d'Abū l-Barakāt al-Baghdādī, propose une version modifiée d'un argument d'Ibn Sīnā, et réfute le physicalisme (voir aussi sa *Risāla fī l-nafs*).",
+            "Les œuvres de Rāzī sont difficiles à dater, et les études ne s'accordent pas sur l'ordre exact. On retient ces étapes, d'après les études sur Rāzī. (0) Dans plusieurs écrits (voir plus haut), il expose le physicalisme du kalām comme sa propre thèse. (1) Il soutient l'âme séparée mais juge faibles les preuves d'Ibn Sīnā (*Mabāḥith* II, et son commentaire des *Ishārāt*). (2) Dans d'autres écrits (*Maʿālim*, *Arbaʿīn*), il tient l'âme pour ni le corps ni une substance séparée, mais « une substance corporelle subtile et lumineuse existant dans ce corps » : thèse de Naẓẓām, de certains ashʿarites dont al-Juwaynī, qu'il attribue aussi à Thābit b. Qurra. (3) À partir du *Tafsīr*, il revient à l'âme séparée. (4) Dans les *Maṭālib*, la discussion la plus approfondie : il réfute les preuves d'Ibn Sīnā, de Miskawayh (mort en 1030) et d'Abū l-Barakāt al-Baghdādī, propose une version modifiée d'un argument d'Ibn Sīnā, et réfute le physicalisme (voir aussi sa *Risāla fī l-nafs*).",
             "Retiens deux choses. Le dualisme de Rāzī est tardif et argumenté, non hérité sans examen. Et sa position intermédiaire (une substance corporelle subtile) montre que « corps » et « âme » ne sont pas pour lui deux blocs : il y a des degrés de subtilité dans la matière même, ce que la distinction moderne « matière/esprit » masque.",
           ],
         },
@@ -176,7 +176,7 @@ export const ameVolonteIslam: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Abū Bakr al-Rāzī, à la suite de Platon", t: "Les âmes des hommes et des animaux sont les mêmes ; ce sont leurs natures physiques qui diffèrent. La diversité est celle des corps." },
-            { titre: "Ibn Sīnā, à la suite d'Aristote", t: "Les âmes animales sont physiques ; les âmes humaines sont toutes de même essence, non physique. Leurs différences éthiques tiennent aux dispositions du corps, c'est-à-dire aux humeurs (*Najāt* ; *Šifāʾ*, Physique)." },
+            { titre: "Ibn Sīnā, à la suite d'Aristote", t: "Les âmes animales sont physiques ; les âmes humaines sont toutes de même essence, non physique. Leurs différences éthiques tiennent aux dispositions du corps, c'est-à-dire aux humeurs (*Najāt* ; *Shifāʾ*, Physique)." },
             { titre: "Fakhr al-Dīn al-Rāzī, à la suite d'Abū l-Barakāt al-Baghdādī et des « spécialistes des talismans »", t: "Les âmes humaines varient dans leur **essence** même. La diversité est dans l'âme avant d'être dans le corps." },
           ],
         },
@@ -196,7 +196,7 @@ export const ameVolonteIslam: Chapitre = {
         { b: "h", t: "Les facultés de l'âme" },
         {
           b: "p",
-          t: "Rāzī reprend la division des facultés d'Ibn Sīnā (*Šifāʾ*, Physique ; *Mabāḥith* II ; *Kitāb al-nafs*). Les trois niveaux d'Aristote (végétatif, sensitif, rationnel) y sont déjà ; voir « Âme, corps et dualisme », section 1.",
+          t: "Rāzī reprend la division des facultés d'Ibn Sīnā (*Shifāʾ*, Physique ; *Mabāḥith* II ; *Kitāb al-nafs*). Les trois niveaux d'Aristote (végétatif, sensitif, rationnel) y sont déjà ; voir « Âme, corps et dualisme », section 1.",
         },
         {
           b: "cartes",
@@ -214,7 +214,7 @@ export const ameVolonteIslam: Chapitre = {
         {
           b: "rem",
           titre: "Tension à signaler",
-          t: "Rāzī dit à la fois que le corps est l'instrument de l'âme et le siège de ses aspects non rationnels, et que les facultés animales sont des attributs de l'âme et non du corps. On peut le concilier : le corps est l'instrument (pour l'exercice des sens, par exemple, il faut des yeux), mais la faculté de voir appartient à l'âme qui s'en sert. L'étude utilisée ne détaille pas ses arguments pour cette thèse ; on s'en tient à sa portée.",
+          t: "Rāzī dit à la fois que le corps est l'instrument de l'âme et le siège de ses aspects non rationnels, et que les facultés animales sont des attributs de l'âme et non du corps. On peut le concilier : le corps est l'instrument (pour l'exercice des sens, par exemple, il faut des yeux), mais la faculté de voir appartient à l'âme qui s'en sert. Les arguments de Rāzī pour cette thèse ne sont pas détaillés ici ; on s'en tient à sa portée.",
         },
         {
           b: "p",
@@ -268,7 +268,7 @@ export const ameVolonteIslam: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans ce schéma, la **révélation** (*waḥy*) est l'**émanation** de causes supérieures vers les facultés du prophète. Le **message** (*risāla*) résulte de ce contact. L'ange que le prophète voit est une image formée par son imagination à partir de ce qu'elle reçoit. Ibn Sīnā ajoute que la prophétie est nécessaire à l'ordre de la cité, parce que les hommes ont besoin d'une loi qu'ils croient d'origine divine (*Šifāʾ*, Métaphysique, X).",
+          t: "Dans ce schéma, la **révélation** (*waḥy*) est l'**émanation** de causes supérieures vers les facultés du prophète. Le **message** (*risāla*) résulte de ce contact. L'ange que le prophète voit est une image formée par son imagination à partir de ce qu'elle reçoit. Ibn Sīnā ajoute que la prophétie est nécessaire à l'ordre de la cité, parce que les hommes ont besoin d'une loi qu'ils croient d'origine divine (*Shifāʾ*, Métaphysique, X).",
         },
         {
           b: "p",
@@ -284,14 +284,14 @@ export const ameVolonteIslam: Chapitre = {
           titre: "Les textes de cette discussion",
           t: [
             "« نَزَلَ بِهِ ٱلرُّوحُ ٱلْأَمِينُ عَلَىٰ قَلْبِكَ لِتَكُونَ مِنَ ٱلْمُنذِرِينَ » (Coran 26:193-194). Traduction : « L'Esprit fidèle est descendu avec lui, sur ton cœur, afin que tu sois parmi les avertisseurs. »",
-            "« قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَهُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ » (Coran 2:97). Traduction : « Dis : Qui est l'ennemi de Gabriel ? C'est lui qui l'a fait descendre sur ton cœur, avec la permission de Dieu, confirmant ce qui l'a précédé, guidance et bonne nouvelle pour les croyants. »",
+            "« قُلْ مَن كَانَ عَدُوًّا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًا لِّمَا بَيْنَ يَدَيْهِ وَهُدًى وَبُشْرَىٰ لِلْمُؤْمِنِينَ » (Coran 2:97). Traduction : « Dis : Quiconque est ennemi de Gabriel, c'est lui qui l'a fait descendre sur ton cœur, avec la permission de Dieu, confirmant ce qui l'a précédé, guidance et bonne nouvelle pour les croyants. »",
             "« وَمَا كَانَ لِبَشَرٍ أَن يُكَلِّمَهُ ٱللَّهُ إِلَّا وَحْيًا أَوْ مِن وَرَآئِ حِجَابٍ أَوْ يُرْسِلَ رَسُولًا فَيُوحِىَ بِإِذْنِهِۦ مَا يَشَآءُ إِنَّهُۥ عَلِىٌّ حَكِيمٌ » (Coran 42:51). Traduction : « Il n'appartient à aucun humain que Dieu lui parle, sinon par inspiration, ou de derrière un voile, ou en envoyant un messager qui inspire, avec Sa permission, ce qu'Il veut. Il est élevé et sage. »",
             "Le verset 42:51 distingue trois modes de la parole divine adressée à un humain. Les deux autres versets disent que l'Esprit fidèle a fait descendre le Coran « sur ton cœur » : c'est le point de départ du problème que Rāzī traite, la manière dont Gabriel reçoit ce qu'il transmet.",
           ],
         },
         {
           b: "p",
-          t: "La difficulté est celle du kalām ashʿarite : la parole de Dieu est, selon cette école, un **sens éternel** (*kalām nafsī*, la parole intérieure) qui n'est ni lettres ni sons, tandis que les mots récités sont créés. Comment alors Gabriel a-t-il pu l'« entendre » dans le ciel et la faire descendre ? Rāzī propose, dans le *Tafsīr*, **trois hypothèses** :",
+          t: "La difficulté est celle du kalām ashʿarite : la parole de Dieu est, selon cette école, un **sens éternel** (*kalām nafsī*, la parole intérieure) qui n'est ni lettres ni sons, tandis que les mots récités sont créés ; les arguments et les objections de cette thèse sont exposés dans « Langage, pensée, cognition et traduction » (domaine « Philosophie du langage »). Comment alors Gabriel a-t-il pu l'« entendre » dans le ciel et la faire descendre ? Rāzī propose, dans le *Tafsīr*, **trois hypothèses** :",
         },
         {
           b: "liste",
@@ -309,7 +309,7 @@ export const ameVolonteIslam: Chapitre = {
         { b: "h", t: "Une autre conception : l'émanation de l'âme du prophète" },
         {
           b: "p",
-          t: "Ailleurs, Rāzī développe une conception où l'âme du prophète joue un rôle sur les âmes imparfaites (*Tafsīr* ; *Maṭālib*). L'âme de Muḥammad était puissante, lumineuse, pure et radieuse ; quand il prie pour des gens, les effets de son pouvoir spirituel **émanent** (*fāḍa*) sur leurs âmes, qui seront illuminées, purifiées, transformées de l'obscurité à la lumière et de la corporéité à la spiritualité. L'étude utilisée y voit l'écho d'une vieille vue gnostique ; on la retrouve chez les Ikhwān al-Ṣafāʾ (*Rasāʾil*, Xe siècle), pour qui des âmes parvenues à la perfection, séparées de leur corps, soutiennent (*taʾyīd*) les âmes imparfaites encore attachées à la matière pour qu'elles se complètent.",
+          t: "Ailleurs, Rāzī développe une conception où l'âme du prophète joue un rôle sur les âmes imparfaites (*Tafsīr* ; *Maṭālib*). L'âme de Muḥammad était puissante, lumineuse, pure et radieuse ; quand il prie pour des gens, les effets de son pouvoir spirituel **émanent** (*fāḍa*) sur leurs âmes, qui seront illuminées, purifiées, transformées de l'obscurité à la lumière et de la corporéité à la spiritualité. Les commentateurs y voient l'écho d'une vieille vue gnostique ; on la retrouve chez les Ikhwān al-Ṣafāʾ (*Rasāʾil*, Xe siècle), pour qui des âmes parvenues à la perfection, séparées de leur corps, soutiennent (*taʾyīd*) les âmes imparfaites encore attachées à la matière pour qu'elles se complètent.",
         },
         {
           b: "piege",
@@ -333,7 +333,7 @@ export const ameVolonteIslam: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "L'**homme volant** est la plus célèbre expérience de pensée de la philosophie de langue arabe. Ibn Sīnā la présente dans le *Šifāʾ* (*De l'âme*, I, 1) et dans les *Ishārāt wa-l-tanbīhāt* (*Remarques et rappels*). Elle a une longue postérité : Rāzī s'en sert, la discute et la modifie ; la littérature récente (Marmura, 1986 ; Black, 2008 ; Hasse, 2000 ; Kaukua, 2015) en débat la nature et la portée.",
+          t: "L'**homme volant** est la plus célèbre expérience de pensée de la philosophie de langue arabe. Ibn Sīnā la présente dans le *Shifāʾ* (*De l'âme*, I, 1) et dans les *Ishārāt wa-l-tanbīhāt* (*Remarques et rappels*). Elle a une longue postérité : Rāzī s'en sert, la discute et la modifie ; la littérature récente (Marmura, 1986 ; Black, 2008 ; Hasse, 2000 ; Kaukua, 2015) en débat la nature et la portée.",
         },
         {
           b: "def",
@@ -397,7 +397,7 @@ export const ameVolonteIslam: Chapitre = {
         },
         {
           b: "p",
-          t: "À l'adversaire qui dirait que le contrôle suffit à unir, Rāzī oppose une **réduction à l'absurde** : si contrôler une chose suffisait à faire de soi la différence spécifique de cette chose, Dieu, qui contrôle le monde, serait la différence du « monde », ce qui est absurde. Un avicennien répondrait que l'âme n'est pas seulement le gouverneur du corps : elle en est aussi la perfection (*kamāl*), selon la définition d'Aristote que reprend le *Šifāʾ*, et que ce lien est plus qu'un contrôle. L'enjeu apologétique est la distinction du Créateur et du créé. La théorie des touts et des parties où s'inscrit l'argument est dans « Composition, coïncidence, et Rāzī » (logique « Méréologie ») et « Identité, individuation, universaux, parties et touts » (domaine « Métaphysique »).",
+          t: "À l'adversaire qui dirait que le contrôle suffit à unir, Rāzī oppose une **réduction à l'absurde** : si contrôler une chose suffisait à faire de soi la différence spécifique de cette chose, Dieu, qui contrôle le monde, serait la différence du « monde », ce qui est absurde. Un avicennien répondrait que l'âme n'est pas seulement le gouverneur du corps : elle en est aussi la perfection (*kamāl*), selon la définition d'Aristote que reprend le *Shifāʾ*, et que ce lien est plus qu'un contrôle. L'enjeu apologétique est la distinction du Créateur et du créé. La théorie des touts et des parties où s'inscrit l'argument est dans « Composition, coïncidence, et Rāzī » (logique « Méréologie ») et « Identité, individuation, universaux, parties et touts » (domaine « Métaphysique »).",
         },
         {
           b: "retenir",
@@ -448,7 +448,7 @@ export const ameVolonteIslam: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Désir (*shahwa*)", t: "Tendance de l'âme vers ce qui plaît (définition d'al-Jurjānī, commentateur d'al-Ījī : elle n'est pas limitée aux plaisirs du corps). Argument d'al-Ījī : on peut vouloir boire un médicament amer sans le désirer. Il avance aussi qu'une volonté ne peut se rapporter à elle-même alors qu'un désir se rapporte à l'objet désiré, mais note que cette première raison demande examen." },
+            { titre: "Désir (*shahwa*)", t: "Tendance de l'âme vers ce qui plaît (définition d'al-Jurjānī, commentateur d'al-Ījī : elle n'est pas limitée aux plaisirs du corps). Argument d'al-Ījī : on peut vouloir boire un médicament amer sans le désirer." },
             { titre: "Inclination (*mayl*)", t: "Penchant sans effet : le désir et l'inclination sont des tendances, la volonté est ce qui fait que l'un des côtés est."  },
             { titre: "Croyance (*iʿtiqād*)", t: "Tenir quelque chose pour vrai n'est pas choisir de le faire." },
             { titre: "Savoir (*ʿilm*)", t: "Savoir ce qu'on peut faire n'est pas vouloir le faire (voir plus bas)." },
@@ -465,12 +465,12 @@ export const ameVolonteIslam: Chapitre = {
         },
         {
           b: "p",
-          t: "**Conclusion** : La volonté n'est pas identique au désir. Le contre-exemple d'al-Ījī. L'identité entraîne la coexistence ; un seul cas de volonté sans désir réfute l'identité.",
+          t: "**Conclusion** : la volonté n'est pas identique au désir. C'est un raisonnement par contre-exemple : l'identité entraînerait que toute volonté soit un désir, et un seul cas de volonté sans désir la réfute. Objection possible : en buvant le médicament, on désire la guérison. Mais c'est un autre objet : on désire guérir, on veut boire le remède, et l'on n'a aucun désir de son amertume ; le désir de la fin ne fait pas de la volonté du moyen un désir.",
         },
         {
           b: "rem",
           titre: "Volonté divine et volonté humaine",
-          t: "Les ashʿarites tiennent que ce que Dieu veut existe : la volonté divine est **efficace** et entraîne l'existence de son objet (*Mawāqif*, p. 148). La volonté du serviteur est contingente : elle peut être contrariée. Désir et inclination sont des tendances sans effet. Sur la nature de la volonté contingente, ashʿarites et muʿtazilites s'accordent : c'est un attribut existentiel, un accident (*maʿnā*, « sens ») qui subsiste dans un être vivant. Ibn Furak rapporte qu'al-Ashʿarī la disait un accident qui ne peut exister par lui-même mais exige un vivant pour subsister. ʿAbd al-Jabbār la prouve par la même méthode que les principaux accidents (mouvement, repos, assemblage, séparation). La volonté divine est traitée dans « Dieu, pouvoir et volonté chez al-Ījī » (domaine « Philosophie de la nature »).",
+          t: "Les ashʿarites tiennent que ce que Dieu veut existe : la volonté divine est **efficace** et entraîne l'existence de son objet (*Mawāqif*, p. 148). La volonté du serviteur est contingente : elle peut être contrariée. Désir et inclination sont des tendances sans effet. Sur la nature de la volonté contingente, ashʿarites et muʿtazilites s'accordent : c'est un attribut existentiel, un accident (*maʿnā*, « sens ») qui subsiste dans un être vivant. Ibn Fūrak rapporte qu'al-Ashʿarī la disait un accident qui ne peut exister par lui-même mais exige un vivant pour subsister. ʿAbd al-Jabbār la prouve par la même méthode que les principaux accidents (mouvement, repos, assemblage, séparation). La volonté divine est traitée dans « Dieu, pouvoir et volonté chez al-Ījī » (domaine « Philosophie de la nature »).",
         },
         {
           b: "p",
@@ -492,13 +492,16 @@ export const ameVolonteIslam: Chapitre = {
         },
         {
           b: "p",
-          t: "Le savoir est donc une troisième condition de l'action : l'agent volontaire doit être capable (pouvoir), savant (savoir) et voulant (volonté). Mais le savoir ne suffit pas. Dans le débat sur la valeur (*ḥusn* et *qubḥ*), al-Ījī répond à un adversaire qui assimile le fait de connaître le mauvais et celui de l'éviter : il concède l'égalité mais en **nie l'implication**. La vérité s'impose d'abord à l'esprit, mais cela ne veut pas dire qu'on la choisit ; il distingue le **jugement potentiel** (une propension à juger) du **jugement actuel**. Ni connaître le *qubḥ* ni être enclin à l'éviter n'entraîne l'abstention. C'est l'ancêtre de la question que les modernes posent comme celle de la faiblesse de la volonté : on peut savoir ce qui est bon et ne pas le faire, parce que le savoir ne remplace pas la volonté.",
+          t: "Le savoir est donc une troisième condition de l'action : l'agent volontaire doit être capable (pouvoir), savant (savoir) et voulant (volonté). Mais le savoir ne suffit pas. Dans le débat sur la valeur (*ḥusn* et *qubḥ*), al-Ījī répond à un adversaire qui tient que connaître le mauvais (*qubḥ*) et être enclin à l'éviter suffisent à l'éviter : il **nie l'implication** : ni connaître le *qubḥ* ni être enclin à l'éviter n'entraîne qu'on s'en abstienne. La vérité s'impose d'abord à l'esprit, mais cela ne veut pas dire qu'on la choisit ; il distingue le **jugement potentiel** (une propension à juger) du **jugement actuel**. Cela rappelle la question que les modernes posent comme celle de la faiblesse de la volonté : on peut savoir ce qui est bon et ne pas le faire, parce que le savoir ne remplace pas la volonté.",
         },
         { b: "h", t: "Le motif (dāʿī)" },
         {
           b: "def",
           titre: "motif (*dāʿī*)",
-          t: "Le **motif** (*dāʿī*, pluriel *dawāʿī*) est ce qui appelle l'agent à agir : l'idée d'un bénéfice à rechercher ou d'un dommage à éviter, qui naît dans le cœur à partir de ses états cognitifs. Pour Rāzī, l'acte ne se produit que si l'agent l'a visé (*qaṣada*) et que son motif est présent ; il se produit quand son motif se produit, avec le pouvoir.",
+          t: [
+            "Le **motif** (*dāʿī*, pluriel *dawāʿī*) est ce qui appelle l'agent à agir : l'idée d'un bénéfice à rechercher ou d'un dommage à éviter, qui naît dans le cœur à partir de ses états cognitifs. Pour Rāzī, l'acte ne se produit que si l'agent l'a visé (*qaṣada*) et que son motif est présent ; il se produit quand son motif se produit, avec le pouvoir.",
+            "Deux frontières. Le motif comme cas particulier du facteur qui fait pencher un possible (*murajjiḥ*) est exposé dans « Nécessaire, possible, cause et Dieu comme Être nécessaire » (domaine « Métaphysique »). La version éthique de Rāzī (motif, dissuasion, calcul des motifs) est dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action » (domaine « Morale et métaéthique »). Ici on ne garde que la psychologie du motif : objections et facteurs.",
+          ],
         },
         {
           b: "p",
@@ -556,7 +559,7 @@ export const ameVolonteIslam: Chapitre = {
           b: "rem",
           titre: "Le pouvoir dans le Coran",
           t: [
-            "« لَا يُكَلِّفُ ٱللَّهُ نَفْسًا إِلَّا وُسْعَهَا لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا ٱكْتَسَبَتْ رَبَّنَا لَا تُؤَاخِذْنَآ إِن نَّسِينَآ أَوْ أَخْطَأْنَا رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَآ إِصْرًا كَمَا حَمَلْتَهُۥ عَلَى ٱلَّذِينَ مِن قَبْلِنَا رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِۦ وَٱعْفُ عَنَّا وَٱغْفِرْ لَنَا وَٱرْحَمْنَآ أَنتَ مَوْلَىٰنَا فَٱنصُرْنَا عَلَى ٱلْقَوْمِ ٱلْكَٰفِرِينَ » (Coran 2:286). Traduction : « Dieu n'impose à aucune âme que ce qu'elle peut porter : à elle ce qu'elle a acquis, contre elle ce qu'elle a acquis. Seigneur, ne nous reprends pas si nous oublions ou nous trompons. Seigneur, ne nous charge pas d'un fardeau comme celui dont Tu as chargé ceux d'avant nous. Seigneur, ne nous impose pas ce que nous ne pouvons supporter. Efface nos fautes, pardonne-nous, fais-nous miséricorde : Tu es notre Maître, donne-nous la victoire sur les mécréants. »",
+            "Coran 2:286 (le texte arabe est donné dans le chapitre « Les paradoxes déontiques » de la logique « Logique déontique »). Traduction : « Dieu n'impose à aucune âme que ce qu'elle peut porter : à elle ce qu'elle a acquis, contre elle ce qu'elle a acquis. Seigneur, ne nous reprends pas si nous oublions ou nous trompons. Seigneur, ne nous charge pas d'un fardeau comme celui dont Tu as chargé ceux d'avant nous. Seigneur, ne nous impose pas ce que nous ne pouvons supporter. Efface nos fautes, pardonne-nous, fais-nous miséricorde : Tu es notre Maître, donne-nous la victoire sur les mécréants. »",
             "Le verset mesure l'obligation à la capacité de l'âme (*wusʿ*). Il donne un enjeu à toute théorie du pouvoir : savoir ce que « pouvoir » veut dire revient à savoir ce que Dieu peut exiger. Cette conséquence est étudiée dans « Obligation et pouvoir ; rétribution » (domaine « Morale et métaéthique »). Les mots *kasabat* et *iktasabat* (acquérir) du verset sont ceux autour desquels s'est construite la théorie du *kasb*.",
           ],
         },
@@ -650,11 +653,11 @@ export const ameVolonteIslam: Chapitre = {
         {
           b: "histoire",
           titre: "Ibn Kemāl Pasha (1468-1534)",
-          t: "Shams al-Dīn Aḥmad, dit Ibn Kemāl (Kemālpaşazāde), est un grand juriste et théologien ottoman, cheikh al-islam sous Soliman le Magnifique. Dans son traité sur la contrainte et le décret, il examine comment la science et le décret de Dieu se concilient avec le choix de l'homme. Son contemporain Ṭāshköprīzāde (1495-1561) a écrit un traité indépendant sur le même sujet. Le traité d'Ibn Kemāl, d'environ soixante-dix pages, n'est pas structuré en chapitres et répète certaines idées.",
+          t: "Shams al-Dīn Aḥmad, dit Ibn Kemāl (Kemālpaşazāde), est un grand juriste et théologien ottoman, cheikh al-islam sous Soliman le Magnifique. Dans son traité sur la contrainte et le décret, il examine comment la science et le décret de Dieu se concilient avec le choix de l'homme. Son contemporain Ṭāshköprīzāde (1495-1561) a écrit un traité indépendant sur le même sujet. Son traité est présenté, avec les autres traités ottomans, dans « Contrainte et choix : positions et débats ottomans ».",
         },
         {
           b: "p",
-          t: "Sa thèse est que la science et le décret de Dieu ne font pas sortir un acte possible du domaine de la possibilité, ni du domaine du pouvoir. Si l'un des deux côtés de l'acte reste possible et à la portée du serviteur, celui-ci n'est pas contraint dans les actes qu'il acquiert. La conséquence morale : on ne peut excuser un péché commis volontairement en disant qu'il était écrit dès la pré-éternité. Cité par Ibn Kemāl, l'adage *« ni contrainte ni délégation »* est ainsi entendu : pas de contrainte, car le serviteur choisit librement d'acquérir le bien et d'éviter le mal ; pas de délégation, car la manière habituelle de Dieu est de créer les actes de Ses serviteurs après qu'ils ont dirigé leur choix vers les causes proches de ces actes.",
+          t: "Sa thèse est que la science et le décret de Dieu ne font pas sortir un acte possible du domaine de la possibilité, ni du domaine du pouvoir. Si l'un des deux côtés de l'acte reste possible et à la portée du serviteur, celui-ci n'est pas contraint dans les actes qu'il acquiert. La conséquence morale : on ne peut excuser un péché commis volontairement en disant qu'il était écrit dès la pré-éternité. Il entend ainsi la maxime « ni contrainte ni délégation » : le serviteur choisit, et Dieu crée d'ordinaire l'acte après que le serviteur a orienté son choix (le détail est dans « Contrainte et choix : positions et débats ottomans »).",
         },
         {
           b: "p",
@@ -673,7 +676,7 @@ export const ameVolonteIslam: Chapitre = {
           b: "rem",
           titre: "Une tension à signaler : deux lectures",
           t: [
-            "Cette précision semble contredire la thèse affichée d'un choix véritable. Deux lectures sont possibles. La première, que souligne l'étude utilisée, y voit une **contrainte intermédiaire** : malgré la rhétorique, l'homme n'a aucun rôle autonome, et l'on retrouve la position que l'auteur prétend rejeter. La seconde lit Ibn Kemāl comme un **compatibiliste** : être libre, c'est agir à partir de son propre motif, sans force extérieure qui contraigne ; il n'est pas exigé que l'agent soit l'auteur ultime du motif.",
+            "Cette précision semble contredire la thèse affichée d'un choix véritable. Deux lectures sont possibles. La première, que souligne l'étude qui sert de source à ce chapitre, y voit une **contrainte intermédiaire** : malgré la rhétorique, l'homme n'a aucun rôle autonome, et l'on retrouve la position que l'auteur prétend rejeter. La seconde lit Ibn Kemāl comme un **compatibiliste** : être libre, c'est agir à partir de son propre motif, sans force extérieure qui contraigne ; il n'est pas exigé que l'agent soit l'auteur ultime du motif.",
             "Ce qui sépare les deux lectures est une exigence : la liberté demande-t-elle que l'agent soit l'**origine dernière** de ses motifs ? Rāzī répond que oui et conclut à la contrainte : puisque les motifs ne peuvent régresser à l'infini, ils proviennent de motifs que Dieu crée. Ibn Kemāl refuse que cette exigence soit nécessaire. Le lecteur pèsera les deux lectures sur le texte.",
           ],
         },
@@ -742,7 +745,7 @@ export const ameVolonteIslam: Chapitre = {
       type: "qcm",
       question: "Qui est l'auteur de l'expérience de pensée de l'homme volant ?",
       options: [
-        o("Ibn Sīnā (Avicenne).", "Il l'expose dans le *Šifāʾ* (*De l'âme*, I, 1) et dans les *Ishārāt*.", true),
+        o("Ibn Sīnā (Avicenne).", "Il l'expose dans le *Shifāʾ* (*De l'âme*, I, 1) et dans les *Ishārāt*.", true),
         o("Fakhr al-Dīn al-Rāzī.", "Il la reprend et la discute, mais ne l'invente pas."),
         o("ʿAbd al-Jabbār.", "Théologien muʿtazilite qui analyse l'action, non l'auteur de cette expérience."),
         o("Al-Ījī.", "Théologien ashʿarite du XIVe siècle, postérieur de plusieurs siècles."),
@@ -985,7 +988,7 @@ export const ameVolonteIslam: Chapitre = {
       type: "qcm",
       question: "Pourquoi, selon ʿAbd al-Jabbār, les mouvements d'un dormeur ne sont-ils pas des actions portant valeur ou disvaleur ?",
       options: [
-        o("Parce qu'ils manquent des deux conditions de l'action (pouvoir et savoir).", "Un mouvement privé de l'une des deux conditions n'a aucune propriété réelle en dehors de son existence.", true),
+        o("Parce qu'ils manquent d'au moins une des deux conditions de l'action (pouvoir, savoir).", "Un mouvement privé de l'une des deux conditions n'a aucune propriété réelle en dehors de son existence.", true),
         o("Parce que Dieu les interdit.", "Ce n'est pas le fondement de la thèse."),
         o("Parce qu'ils sont trop brefs.", "La brièveté n'entre pas en jeu."),
         o("Parce que le dormeur n'a pas de corps.", "Le dormeur a un corps ; c'est l'agentivité qui manque."),
@@ -1071,7 +1074,7 @@ export const ameVolonteIslam: Chapitre = {
       niveau: 4,
       notions: ["action", "volonte"],
       type: "qcm",
-      question: "Dans le débat sur le *ḥusn* et le *qubḥ*, que nie al-Ījī lorsqu'on affirme que connaître le *qubḥ* et être enclin à l'éviter reviennent au même ?",
+      question: "Dans le débat sur le *ḥusn* et le *qubḥ*, que nie al-Ījī à l'adversaire qui tient que connaître le *qubḥ* et être enclin à l'éviter suffisent à l'éviter ?",
       options: [
         o("L'implication : ni connaître le *qubḥ* ni être enclin à l'éviter n'entraîne l'abstention.", "Il distingue le jugement potentiel (propension) du jugement actuel.", true),
         o("Que le *qubḥ* existe.", "Il ne nie pas son existence."),
@@ -1149,7 +1152,7 @@ export const ameVolonteIslam: Chapitre = {
       type: "qcm",
       question: "Dans le vocabulaire de Jean Alphonse, à quel élément de la triade vouloir-savoir-pouvoir correspond le *determinum* ?",
       options: [
-        o("Au pouvoir : il est l'investissement du pouvoir agir, fondé sur l'organisation somatique.", "Le *preferendum* correspond au vouloir et le *referendum* au savoir qualificatif.", true),
+        o("Au pouvoir : le *determinum* est l'investissement du pouvoir agir (le corps qui détermine).", "Le *preferendum* correspond au vouloir et le *referendum* au savoir qualificatif.", true),
         o("Au vouloir.", "C'est le *preferendum*."),
         o("Au savoir.", "C'est le *referendum*."),
         o("À aucun des trois.", "Les trois termes forment une triade."),

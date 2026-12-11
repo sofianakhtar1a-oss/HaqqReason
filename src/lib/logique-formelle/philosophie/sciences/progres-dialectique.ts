@@ -1086,7 +1086,7 @@ export const progresDialectique: Chapitre = {
           titre: "ce que la méthode apporte à la théologie islamique",
           t: [
             "La théologie islamique pratique depuis longtemps une critique de ce genre. La dialectique classique distingue la preuve qui établit (*taḥqīq*) de l'argument qui enferme l'adversaire dans ses propres principes (*ilzām*) ; l'inférence par **examen et partition** (*sabr wa-taqsīm*) élimine, parmi les causes possibles d'une qualification, celles qui ne conviennent pas, et retient ce qui reste, ce qui suppose, comme le notait la preuve par élimination de Durkheim, que l'énumération soit exhaustive. Fakhr al-Dīn al-Rāzī est connu pour exposer longuement les arguments de ses adversaires avant d'y répondre.",
-            "Le Coran lui-même fait de la discussion un art réglé par l'excellence : وَجَٰدِلْهُم بِٱلَّتِى هِىَ أَحْسَنُ (16:125), « et discute avec eux de la manière la meilleure ». La tradition en a tiré les règles de l'*ādāb al-baḥth wa-l-munāẓara* (voir « Débattre : l'art de la controverse » dans la logique « Argumentation formelle »). La méthode comparative n'oblige pas le théologien à renoncer à la certitude qu'il attribue à la Révélation : elle porte sur la **justification rationnelle** de ses thèses face à leurs rivales et sur la manière de présenter celles-ci avec justice (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » dans le domaine « Théorie de la connaissance »).",
+            "Le Coran lui-même fait de la discussion un art réglé par l'excellence : « et discute avec eux de la manière la meilleure » (16:125). La tradition en a tiré les règles de l'*ādāb al-baḥth wa-l-munāẓara* (voir « Débattre : l'art de la controverse » dans la logique « Argumentation formelle »). La méthode comparative n'oblige pas le théologien à renoncer à la certitude qu'il attribue à la Révélation : elle porte sur la **justification rationnelle** de ses thèses face à leurs rivales et sur la manière de présenter celles-ci avec justice (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » dans le domaine « Théorie de la connaissance »).",
           ],
         },
         {
@@ -1107,7 +1107,7 @@ export const progresDialectique: Chapitre = {
         },
         {
           b: "p",
-          t: "Panis n'a établi, dit-il, ni une méthode définitive d'explicitation des prétentions, ni un système exhaustif : de nouvelles prétentions, de nouvelles procédures de preuve pourraient corriger la démonstration dialectique. C'est un **programme ouvert de recherche**. Il note aussi une particularité d'exposition : puisqu'elle est fondée par elle-même (voir la section sur l'auto-validation dans « Justifier une thèse »), ses aspects ne se comprennent qu'au terme de l'argumentation (l'essentiel du travail consacré à évaluer des positions concurrentes ne s'explique qu'après la reformulation de la validité en vérisimilitude). L'ordre d'exposition d'un argument circulaire est donc **rétrospectif**.",
+          t: "Panis n'a établi, dit-il, ni une méthode définitive d'explicitation des prétentions, ni un système exhaustif : de nouvelles prétentions, de nouvelles procédures de preuve pourraient corriger la démonstration dialectique. C'est un **programme ouvert de recherche**. Il note aussi une particularité d'exposition : puisqu'elle est fondée par elle-même (voir la section sur l'auto-validation dans « Justifier une thèse : de la preuve à la démonstration dialectique »), ses aspects ne se comprennent qu'au terme de l'argumentation (l'essentiel du travail consacré à évaluer des positions concurrentes ne s'explique qu'après la reformulation de la validité en vérisimilitude). L'ordre d'exposition d'un argument circulaire est donc **rétrospectif**.",
         },
         {
           b: "ex",
@@ -1283,7 +1283,7 @@ export const progresDialectique: Chapitre = {
       o("Le critère peut se programmer à problèmes donnés et finis, mais trouver, comprendre et sélectionner les positions est une pratique humaine faillible.", "C'est la distinction entre le critère (algorithmisable) et la méthode (un art de penser).", true),
       o("Parce que le critère est contradictoire.", "Le critère n'a rien de contradictoire."),
       o("Parce que le critère ne s'applique à aucune science.", "Il s'applique, selon Panis, à tous les champs d'argumentation connus."),
-      o("Parce qu'il suffit de compter les problèmes de chaque position.", "Au contraire, compter les problèmes est insuffisant (voir « Justifier une thèse »)."),
+      o("Parce qu'il suffit de compter les problèmes de chaque position.", "Au contraire, compter les problèmes est insuffisant (voir « Justifier une thèse : de la preuve à la démonstration dialectique »)."),
     ]),
     qcm("e39", 5, ["miller-tichy"], "Dans le cas 2 de la preuve de Miller et de Tichý (les contenus de vérité sont égaux, et il existe une conséquence fausse f de A que B n'a pas), h est une conséquence fausse de B. Quelle phrase est une conséquence vraie de A, mais pas de B ?", [
       o("f ∨ ¬h", "Elle est vraie (¬h est vrai) ; A la déduit de f ; si B la déduisait, comme B a h, elle déduirait f, ce qu'elle ne fait pas.", true),

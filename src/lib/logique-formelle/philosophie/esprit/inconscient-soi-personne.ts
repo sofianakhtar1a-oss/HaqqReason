@@ -321,7 +321,7 @@ export const inconscientSoiPersonne: Chapitre = {
         {
           b: "piege",
           titre: "Remettre en cause le tiers exclu n'est pas accepter les contradictions",
-          t: "Le principe du **tiers exclu** dit que toute proposition est vraie ou sa négation l'est (p ∨ ¬p) ; voir le chapitre « Tautologies, contradictions, contingences » de la logique « Logique propositionnelle ». Refuser de penser par oppositions binaires peut s'accorder avec une logique sans tiers exclu (voir la logique « Logique intuitionniste ») ou à plusieurs degrés (voir le chapitre « Le vague et les degrés » de la « Logique floue »), mais **ne revient pas à rejeter la non-contradiction** : on peut refuser que toute proposition soit vraie ou fausse sans accepter qu'une proposition soit à la fois vraie et fausse.",
+          t: "Le principe du **tiers exclu** dit que toute proposition est vraie ou sa négation l'est (p ∨ ¬p) ; voir le chapitre « Tautologies, contradictions, contingences » de la logique « Logique propositionnelle ». Refuser de penser par oppositions binaires peut s'accorder avec une logique sans tiers exclu (voir la logique « Logique intuitionniste ») ou à plusieurs degrés (voir le chapitre « Le vague et les degrés » de la « Logique floue »), mais **ne revient pas à rejeter la non-contradiction** : on peut ne pas admettre que, pour toute proposition, elle ou sa négation soit vraie, sans accepter qu'une proposition soit à la fois vraie et fausse.",
         },
         { b: "h", t: "Réception et critique" },
         {
@@ -512,7 +512,7 @@ export const inconscientSoiPersonne: Chapitre = {
         { b: "h", t: "Hume, Kant, Sartre : un sujet sans substance" },
         {
           b: "p",
-          t: "Hume voit dans le moi un faisceau de perceptions qui se succèdent, et il avoue, dans l'Appendice de 1740, ne pas savoir expliquer ce qui les unit. Kant maintient l'unité du « je pense » comme condition de toute expérience, sans en faire une chose. Sartre fait du moi un objet, et de la conscience une présence à soi sans « je ». Ces auteurs défendent des positions différentes : le sujet est un faisceau (Hume), une unité formelle (Kant), une absence de moi (Sartre). Le débat reprend dans la section « Identité personnelle : Locke, Parfit » avec la critique de la substance. On retrouve ici le **réductionnisme** : le soi n'est rien de plus que ses éléments.",
+          t: "Les trois positions présentées dans la section « Le soi et sa connaissance » sont des critiques différentes du sujet-substance : le sujet est un faisceau (Hume), une unité formelle (Kant), un objet pour la conscience et non son habitant (Sartre). Hume avoue d'ailleurs, dans l'Appendice de 1740 au *Traité*, ne pas savoir expliquer ce qui unit les perceptions. Le débat reprend dans la section « Identité personnelle : Locke, Parfit » avec la critique de la substance. On retrouve ici le **réductionnisme** : le soi n'est rien de plus que ses éléments.",
         },
         { b: "h", t: "Deleuze : peut-on se passer du sujet ?" },
         {
@@ -741,7 +741,7 @@ export const inconscientSoiPersonne: Chapitre = {
         { b: "h", t: "Parfit : ce qui importe n'est pas l'identité" },
         {
           b: "p",
-          t: "Derek Parfit (1942-2017) a donné, dans *Reasons and Persons* (1984, troisième partie), la position la plus influente depuis Locke. Pascal Engel lui consacre le septième chapitre de son *Introduction à la philosophie de l'esprit* : il y présente la conception **réductionniste** selon laquelle les personnes ne sont que l'ensemble des continuités psychologiques qui les constituent, sans qu'il faille postuler, au-delà de ces faits, un sujet personnel.",
+          t: "Derek Parfit (1942-2017) a donné, dans *Reasons and Persons* (1984, troisième partie), la position la plus influente depuis Locke. Pascal Engel lui consacre un chapitre de son *Introduction à la philosophie de l'esprit* : il y présente la conception **réductionniste** selon laquelle les personnes ne sont que l'ensemble des continuités psychologiques qui les constituent, sans qu'il faille postuler, au-delà de ces faits, un sujet personnel.",
         },
         {
           b: "def",
@@ -773,7 +773,7 @@ export const inconscientSoiPersonne: Chapitre = {
           t: [
             "**Téléporteur.** On te scanne puis on détruit ton corps sur Terre ; sur Mars, un corps identique à tous égards est fabriqué à partir de l'information. Survis-tu ? Parfit répond que la relation R est préservée : c'est à peu près aussi bon que l'ordinaire.",
             "**Cas de la branche.** Le scanner ne détruit pas aussitôt ton corps sur Terre, qui vit encore quelques jours (le cœur a été abîmé par le scan) et qui peut parler à ta réplique sur Mars. Dès lors, on ne dit plus que « cela revient au même » : on pense qu'on va mourir alors que l'autre continuera. Parfit remarque que les deux cas ne diffèrent que par la durée de survie du corps d'origine, et il en conclut que la différence ressentie vient de la croyance que l'identité est ce qui importe.",
-            "**Fission.** Les deux hémisphères de ton cerveau sont transplantés dans deux corps ; chacun donne une personne qui se souvient de ta vie. Trois réponses sont possibles : tu meurs ; tu survis en l'un des deux (mais lequel ?) ; tu survis en les deux (alors une personne en deux lieux ?). Parfit conclut : **aucune ne convient** ; l'identité est ici indéterminée. Pourtant, la relation R tient pleinement avec chacun, et la situation est presque aussi bonne que la survie ordinaire. Donc ce qui importe n'est pas l'identité.",
+            "**Fission.** Les deux hémisphères de ton cerveau sont transplantés dans deux corps ; chacun donne une personne qui se souvient de ta vie. Trois réponses sont possibles : tu survis en l'un des deux (mais lequel, alors que tout est symétrique ?) ; tu survis en les deux (alors une seule personne en deux lieux, ou deux personnes qui sont toi ?) ; tu ne survis dans aucun des deux. Parfit retient la troisième comme la moins arbitraire : l'identité est une relation un-un, et tu ne peux pas être identique aux deux sans qu'ils le soient entre eux. Pourtant, la relation R tient pleinement avec chacun, et la situation est presque aussi bonne que la survie ordinaire. Donc ce qui importe n'est pas l'identité.",
           ],
         },
         {
@@ -796,7 +796,7 @@ export const inconscientSoiPersonne: Chapitre = {
           titre: "Ce que le débat apporte à la théologie islamique",
           t: [
             "Pour une tradition qui affirme une âme (*nafs*, *rūḥ*) réelle et une résurrection, la thèse de Parfit est une objection directe : si l'identité se réduit à des relations psychologiques, l'âme est un fait supplémentaire dont rien ne témoigne dans nos critères. Les ressources d'une réponse existent. Les dualistes (Swinburne) soutiennent que nos critères sont des **signes** de l'identité, non sa nature ; les cas de fission sont des cas imaginaires, qui ne montrent pas que l'âme est une fiction. Il reste que la discussion oblige à préciser ce que l'on affirme : est-ce que l'âme est un *critère* de l'identité ou un *fondement* ?",
-            "Pour la résurrection, le Coran répond à celui qui doute de la reconstitution : « وَضَرَبَ لَنَا مَثَلًا وَنَسِىَ خَلْقَهُۥ قَالَ مَن يُحْىِ ٱلْعِظَٰمَ وَهِىَ رَمِيمٌ » (Coran 36:78). Traduction : « Il Nous propose une comparaison et oublie sa propre création : “Qui fera revivre les os alors qu'ils sont pourris ?” » Et : « قُلْ يُحْيِيهَا ٱلَّذِىٓ أَنشَأَهَآ أَوَّلَ مَرَّةٍ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ » (Coran 36:79). Traduction : « Dis : Celui qui les a produits la première fois les fera revivre, et Il connaît parfaitement toute création. » Les théologiens ont discuté si la résurrection est un rassemblement des parties dispersées ou une nouvelle création, et ce qui garantit que c'est bien *le même* qui revient (voir le chapitre « Âme, corps et dualisme », section « Survie, mort et âme »). Al-Ghazālī, dans l'*Incohérence des philosophes*, défend la résurrection des corps contre ceux qui la nient. Le cas du téléporteur de Parfit donne à ce débat un énoncé moderne : une réplique est-elle le même ? Pour le croyant, la réponse ne vient pas de l'analyse du concept d'identité mais de la révélation et de la puissance divine (le verset renvoie à la première création) ; la philosophie aide à préciser ce que la question demande, sans la trancher à la place de la foi.",
+            "Pour la résurrection, le Coran répond à celui qui doute de la reconstitution : « Il Nous propose une comparaison et oublie sa propre création : “Qui fera revivre les os alors qu'ils sont pourris ?” » (Coran 36:78) ; « Dis : Celui qui les a produits la première fois les fera revivre, et Il connaît parfaitement toute création. » (Coran 36:79). Le texte arabe de ces deux versets est donné au chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) » ; on n'y revient pas ici. Les théologiens ont discuté si la résurrection est un rassemblement des parties dispersées ou une nouvelle création, et ce qui garantit que c'est bien *le même* qui revient (voir le chapitre « Âme, corps et dualisme », section « Survie, mort et âme »). Al-Ghazālī, dans l'*Incohérence des philosophes*, défend la résurrection des corps contre ceux qui la nient. Le cas du téléporteur de Parfit donne à ce débat un énoncé moderne : une réplique est-elle le même ? Pour le croyant, la réponse ne vient pas de l'analyse du concept d'identité mais de la révélation et de la puissance divine (le verset renvoie à la première création) ; la philosophie aide à préciser ce que la question demande, sans la trancher à la place de la foi.",
           ],
         },
         {
@@ -1228,7 +1228,7 @@ export const inconscientSoiPersonne: Chapitre = {
       type: "qcm",
       question: "Que faut-il corriger dans le propos de Bettelheim sur la maxime « Connais-toi toi-même » ?",
       options: [
-        o("Il la prête à Ménandre, alors qu'elle est inscrite à Delphes et reprise par Socrate ; Ménandre l'a seulement citée.", "L'attribution est inexacte ; la thèse (souvent mieux vaut connaître les autres) est une affaire distincte.", true),
+        o("Il la prête à Ménandre, alors qu'elle est inscrite à Delphes et reprise par Socrate ; Ménandre a pu la citer sans l'avoir inventée.", "L'attribution est inexacte ; la thèse (souvent mieux vaut connaître les autres) est une affaire distincte.", true),
         o("Il l'attribue à Socrate, alors qu'elle est de Platon.", "Ce n'est pas ce que dit Bettelheim."),
         o("Il en fait une maxime du Coran.", "Il n'en est pas question."),
         o("Rien : l'attribution est exacte.", "Ménandre n'a pas inventé la maxime."),
@@ -1299,7 +1299,7 @@ export const inconscientSoiPersonne: Chapitre = {
       type: "qcm",
       question: "Pourquoi le cas de la fission est-il décisif pour Parfit ?",
       options: [
-        o("Parce qu'aucune réponse (je meurs, je suis l'un, je suis les deux) ne convient, alors que la relation R tient pleinement avec chaque descendant : l'identité n'est pas ce qui importe.", "L'identité est une relation un-un ; R peut être un-plusieurs.", true),
+        o("Parce que tu ne peux pas être identique aux deux descendants (l'identité est une relation un-un) ni à l'un plutôt qu'à l'autre, alors que la relation R tient pleinement avec chacun : l'identité n'est pas ce qui importe.", "L'identité est une relation un-un ; R peut être un-plusieurs.", true),
         o("Parce qu'il prouve que le cerveau n'a aucun rôle.", "Le cas suppose au contraire que le cerveau est divisé."),
         o("Parce qu'il montre que l'âme se coupe en deux.", "Parfit nie l'âme comme fait supplémentaire."),
         o("Parce qu'il est un cas réel observé en clinique.", "C'est une expérience de pensée."),
@@ -1325,7 +1325,7 @@ export const inconscientSoiPersonne: Chapitre = {
       type: "qcm",
       question: "Remettre en cause le tiers exclu, c'est :",
       options: [
-        o("Refuser que toute proposition soit vraie ou fausse.", "Le tiers exclu dit : p ou non-p ; le contester ne revient qu'à cela (intuitionnisme, logiques à plusieurs degrés).", true),
+        o("Ne pas admettre que, pour toute proposition, elle ou sa négation soit vraie.", "Le tiers exclu dit : p ou non-p ; le contester ne revient qu'à cela (intuitionnisme, logiques à plusieurs degrés).", true),
         o("Accepter que des contradictions soient vraies.", "C'est une autre affaire : la non-contradiction reste intacte."),
         o("Affirmer que toute proposition est fausse.", "Ce n'est pas une position logique cohérente."),
         o("Nier toute différence entre les sexes.", "Prokhoris ne nie pas la différence, elle refuse la pensée binaire."),

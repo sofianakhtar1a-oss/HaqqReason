@@ -227,7 +227,7 @@ export const savoirPouvoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Plusieurs lectures sont donc en concurrence (celle de l'usage, celle des conditions, celle de la genèse) ; la section « Que faire ? » reprend la question de savoir laquelle l'état des connaissances permet de défendre.",
+          t: "Plusieurs lectures sont donc en concurrence (celle de l'usage, celle des conditions, celle de la genèse) ; la section « Que faire ? Réflexivité, marxisme et évaluation de la thèse d'Ake » reprend la question de savoir laquelle l'état des connaissances permet de défendre.",
         },
         {
           b: "piege",
@@ -759,7 +759,7 @@ export const savoirPouvoir: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Comment une discipline naît-elle, s'impose-t-elle et décline-t-elle ? C'est la question de la sociologie de la connaissance appliquée à une science. Edmund Burke III, historien du Maghreb (Université de Californie, Santa Cruz), l'étudie dans l'article « L'institutionnalisation de la sociologie en France : sa portée sociale et politique » (numéro 102, 1984). Il part d'une époque de remise en question des frontières disciplinaires et des paradigmes, qui révèle les présupposés de la pensée sociale. Son étude comprend trois volets : l'institutionnalisation de la sociologie durkheimienne (1880-1925), la sociologie coloniale de l'islam comme discours de domination (voir la section suivante), et le rôle de la controverse et des crises d'autorité (section « Crises d'autorité »).",
+          t: "Comment une discipline naît-elle, s'impose-t-elle et décline-t-elle ? C'est la question de la sociologie de la connaissance appliquée à une science. Edmund Burke III, historien du Maghreb (Université de Californie, Santa Cruz), l'étudie dans l'article « L'institutionnalisation de la sociologie en France : sa portée sociale et politique » (numéro 102, 1984). Il part d'une époque de remise en question des frontières disciplinaires et des paradigmes, qui révèle les présupposés de la pensée sociale. Son étude comprend trois volets : l'institutionnalisation de la sociologie durkheimienne (1880-1925), la sociologie coloniale de l'islam comme discours de domination (voir la section suivante), et le rôle de la controverse et des crises d'autorité (section « Crises d'autorité et changement de paradigme »).",
         },
         { b: "h", t: "Histoire des idées ou sociologie de la connaissance ?" },
         {
@@ -1292,13 +1292,13 @@ export const savoirPouvoir: Chapitre = {
       ],
     },
     {
-      id: "e23", niveau: 3, notions: ["foucault", "genese"], type: "qcm",
-      question: "Un historien montre qu'une théorie est née dans un contexte politique particulier. Qu'en conclut-on sur sa vérité ?",
+      id: "e23", niveau: 3, notions: ["foucault"], type: "qcm",
+      question: "Dans *Surveiller et punir* (1975), que soutient Foucault à propos du pouvoir et du savoir ?",
       options: [
-        o("Rien directement : l'origine n'établit ni ne réfute la vérité", "Oui : conclure de l'origine à la fausseté est un sophisme génétique ; contingent n'est pas arbitraire.", true),
-        o("Qu'elle est fausse", "C'est précisément le sophisme génétique.", false),
-        o("Qu'elle est vraie, puisque le contexte est réel", "L'origine n'établit pas non plus la vérité.", false),
-        o("Qu'elle est invérifiable", "L'origine n'a pas d'effet sur la possibilité de la vérifier.", false),
+        o("Qu'il n'y a pas de relation de pouvoir sans constitution corrélative d'un champ de savoir, et inversement", "Oui : c'est la formule du couple « pouvoir-savoir », qui décrit une implication mutuelle, non une identité.", true),
+        o("Que le savoir est neutre et n'a aucun rapport avec le pouvoir", "C'est la thèse que Foucault conteste.", false),
+        o("Que le pouvoir n'est qu'une répression qui interdit de savoir", "Foucault insiste au contraire sur le caractère productif du pouvoir.", false),
+        o("Que tout énoncé est faux parce qu'il est l'effet d'un pouvoir", "Ce serait confondre origine et vérité ; c'est la thèse forte que l'on n'attribue pas à Foucault sans réserve.", false),
       ],
     },
     {

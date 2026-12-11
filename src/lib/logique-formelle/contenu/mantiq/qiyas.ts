@@ -458,7 +458,7 @@ export const qiyas: Chapitre = {
             { titre: "Darii : 2:8", t: "وَمِنَ ٱلنَّاسِ مَن يَقُولُ ءَامَنَّا بِٱللَّهِ وَبِٱلْيَوْمِ ٱلْءَاخِرِ وَمَا هُم بِمُؤْمِنِينَ (2:8) : « Et parmi les gens, il en est qui disent : nous croyons en Allah et au Jour dernier, alors qu'ils ne sont pas croyants. » Quelque homme dit « je crois » sans croire ; tout homme qui dit « je crois » sans croire est hypocrite ; donc quelque homme est hypocrite." },
             { titre: "Darii : 5:49", t: "وَإِنَّ كَثِيرًا مِّنَ ٱلنَّاسِ لَفَٰسِقُونَ (5:49) : « Beaucoup de gens sont pervers. » Beaucoup de gens sont pervers ; tout pervers est égaré ; donc beaucoup de gens sont égarés (lu comme : quelque homme est égaré)." },
             { titre: "Ferio : 2:204", t: "وَمِنَ ٱلنَّاسِ مَن يُعْجِبُكَ قَوْلُهُۥ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا (2:204) : « Et parmi les gens, il en est dont la parole sur la vie d'ici-bas te plaît. » Quelque homme est de ceux-là ; nul croyant pieux n'est de ceux-là ; donc quelque homme n'est pas un croyant pieux." },
-            { titre: "Festino : 42:7", t: "فَرِيقٌ فِى ٱلْجَنَّةِ وَفَرِيقٌ فِى ٱلسَّعِيرِ (42:7) : « Un groupe sera au Paradis, un groupe dans la Fournaise. » Quelque homme sera au Paradis ; nul incroyant n'y sera ; donc quelque homme n'est pas incroyant. Le moyen « au Paradis » est prédicat des deux prémisses : deuxième figure, et la majeure est une négative universelle, comme l'exige la condition de production." },
+            { titre: "Festino : 42:7", t: "« Un groupe sera au Paradis, un groupe dans la Fournaise » (42:7 ; texte arabe dans le chapitre « Les propositions »). Quelque homme sera au Paradis ; nul incroyant n'y sera ; donc quelque homme n'est pas incroyant. Le moyen « au Paradis » est prédicat des deux prémisses : deuxième figure, et la majeure est une négative universelle, comme l'exige la condition de production." },
           ],
         },
         {
@@ -468,7 +468,7 @@ export const qiyas: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Deux conjonctives (5:64)", t: "كُلَّمَآ أَوْقَدُوا۟ نَارًا لِّلْحَرْبِ أَطْفَأَهَا ٱللَّهُ (5:64) : « Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint. » Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint ; chaque fois qu'Allah l'éteint, son mal cesse ; donc chaque fois qu'ils allument un feu pour la guerre, son mal cesse. Le conséquent de la mineure est l'antécédent de la majeure : première figure." },
+            { titre: "Deux conjonctives (5:64)", t: "« Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint » (5:64 ; texte arabe dans le chapitre « Les propositions »). Chaque fois qu'ils allument un feu pour la guerre, Allah l'éteint ; chaque fois qu'Allah l'éteint, son mal cesse ; donc chaque fois qu'ils allument un feu pour la guerre, son mal cesse. Le conséquent de la mineure est l'antécédent de la majeure : première figure." },
             { titre: "Catégorique et disjonctive (hadith)", t: "كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا (Muslim, Kitāb al-Ṭahāra) : « Tous les hommes partent au matin et se vendent eux-mêmes : les uns s'affranchissent, les autres se perdent. » Mineure : tout homme part au matin et se vend ; majeure : tout homme qui se vend s'affranchit ou se perd ; donc tout homme part et se vend en s'affranchissant ou en se perdant." },
           ],
         },
@@ -643,7 +643,7 @@ export const qiyas: Chapitre = {
           b: "ex",
           titre: "un modus tollens du Coran",
           t: [
-            "Le verset de la Sourate des Prophètes énonce : « لَوْ كَانَ فِيهِمَآ ءَالِهَةٌ إِلَّا ٱللَّهُ لَفَسَدَتَا » — « S'il y avait dans les deux (le ciel et la terre) des divinités autres qu'Allah, les deux seraient certainement corrompus. » (21:22)",
+            "Le verset de la Sourate des Prophètes énonce : « S'il y avait dans les deux (le ciel et la terre) des divinités autres qu'Allah, les deux seraient certainement corrompus. » (21:22 ; texte arabe dans le chapitre « Les propositions »)",
             "Les manuels de logique et de théologie en font un exemple de syllogisme exceptif : la majeure est la conditionnelle du verset ; si l'on pose en mineure que les cieux et la terre ne sont pas dans le désordre, la conclusion est qu'il n'y a pas de telles divinités. La forme est celle du modus tollens.",
           ],
         },

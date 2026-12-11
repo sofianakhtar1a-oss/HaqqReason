@@ -742,7 +742,7 @@ export const raziTheorieAction: Chapitre = {
         },
         {
           b: "p",
-          t: "« تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ » (Coran 111:1). Traduction : « Que périssent les deux mains d'Abū Lahab, et qu'il périsse ! » « مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ » (111:2). Traduction : « Ses biens ne lui ont servi à rien, ni ce qu'il a acquis. » « سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ » (111:3). Traduction : « Il brûlera dans un feu flamboyant. » Les commentateurs y lisent l'annonce qu'il ne croira pas.",
+          t: "« Que périssent les deux mains d'Abū Lahab, et qu'il périsse ! Ses biens ne lui ont servi à rien, ni ce qu'il a acquis. Il brûlera dans un feu flamboyant » (Coran 111:1-3 ; texte arabe dans « Obligation et pouvoir ; rétribution »). Les commentateurs y lisent l'annonce qu'il ne croira pas.",
         },
         {
           b: "liste",

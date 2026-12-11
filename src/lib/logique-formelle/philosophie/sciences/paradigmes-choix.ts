@@ -496,9 +496,9 @@ export const paradigmesChoix: Chapitre = {
           b: "ex",
           titre: "La pierre lâchée du haut d'une tour",
           t: [
-            "Feyerabend rapporte (après Galilée, *Dialogue sur les deux grands systèmes du monde*, 1632) l'argument anticopernicien de la tour : la pierre lâchée du sommet tombe au pied de la tour ; si la Terre bougeait, elle tomberait obliquement ; donc la Terre est immobile. Pour comprendre pourquoi cet argument semblait imparable, il faut deux paradigmes du mouvement.",
+            "L'argument anticopernicien de la tour (la pierre lâchée du sommet tombe au pied : donc la Terre est immobile ; voir « Faillibilisme et histoire des réfutations », section « Un même fait, deux théories : la chute de la pierre ») se lit, chez Feyerabend, comme un conflit de deux paradigmes du mouvement.",
             "Dans l'interprétation « naturelle » ancienne (paradigme 1), c'est le mouvement d'objets compacts dans un environnement stable de grande étendue : tout mouvement est opérant, et la chute verticale prouve l'immobilité de la Terre. Dans le paradigme 2 (celui de bateaux, de voitures), seul le mouvement relatif opère : la pierre lâchée du mât d'un navire en marche tombe au pied du mât. La chute verticale ne prouve donc que l'absence de mouvement relatif entre le point de départ et la pierre ; elle est compatible avec une Terre mobile.",
-            "L'argument est réfuté par un changement d'interprétation (la relativité galiléenne du mouvement), non par un fait nouveau. Pour l'usage de cet argument comme exemple d'excès d'hypothèses, voir « Induction, abduction, confirmation et probabilité ».",
+            "L'argument est réfuté par un changement d'interprétation (la relativité galiléenne du mouvement), non par un fait nouveau.",
           ],
         },
         {
@@ -694,7 +694,7 @@ export const paradigmesChoix: Chapitre = {
         },
         {
           b: "p",
-          t: "La distinction entre **contexte de découverte** (comment une idée naît : intuition, hasard, histoire) et **contexte de justification** (comment elle est établie : raisons, preuves) est fixée par Hans Reichenbach (*Experience and Prediction*, 1938) ; Popper la prolonge en séparant la psychologie de la connaissance de sa logique. Feyerabend la ruine : les mêmes procédés valent pour les deux ; l'application stricte des méthodes de preuve aurait empêché la science d'apparaître ; la science ne respecte pas la logique, tant son matériau est complexe.",
+          t: "La distinction entre **contexte de découverte** (comment une idée naît : intuition, hasard, histoire) et **contexte de justification** (comment elle est établie : raisons, preuves) est fixée par Hans Reichenbach (voir « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve »). Feyerabend la ruine : les mêmes procédés valent pour les deux ; l'application stricte des méthodes de preuve aurait empêché la science d'apparaître ; la science ne respecte pas la logique, tant son matériau est complexe.",
         },
         {
           b: "liste",
@@ -816,7 +816,7 @@ export const paradigmesChoix: Chapitre = {
         },
         {
           b: "p",
-          t: "Deux variantes. Pour l'**empirisme classique**, chaque énoncé d'observation doit être confirmé directement par les sens. Pour Popper, aucune proposition universelle ne doit être falsifiée par un énoncé d'observation élémentaire (voir « Réfutabilité, démarcation et critique de la falsification »). Dans les deux cas, la meilleure théorie est celle qui ne contredit pas les faits. Et ce critère vaut : en 1925, à propos des mesures de Dayton Miller, qui croyait déceler un « vent d'éther », Einstein dit que l'expérience est le juge suprême, et qu'elle ruinerait la relativité si ces mesures étaient confirmées. Kuhn comprend de même l'anomalie comme un conflit avec des observations. À l'inverse, la théorie des cordes, élégante, n'a aucune vérification empirique (Lee Smolin) : elle reste hypothèse.",
+          t: "Deux variantes. Pour l'**empirisme classique**, chaque énoncé d'observation doit être confirmé directement par les sens. Pour Popper, aucune proposition universelle ne doit être falsifiée par un énoncé d'observation élémentaire (voir « Réfutabilité, démarcation et critique de la falsification »). Dans les deux cas, la meilleure théorie est celle qui ne contredit pas les faits. Et ce critère vaut. Kuhn comprend de même l'anomalie comme un conflit avec des observations. À l'inverse, la théorie des cordes, élégante, n'a aucune vérification empirique (Lee Smolin) : elle reste hypothèse.",
         },
         {
           b: "p",
@@ -1111,7 +1111,7 @@ export const paradigmesChoix: Chapitre = {
         {
           b: "ex",
           titre: "Non réfuté n'est pas sans problème : la conjecture de Goldbach",
-          t: "Tout nombre pair supérieur à 2 est-il la somme de deux nombres premiers ? Christian Goldbach le conjecture dans une lettre à Euler en 1742 ; on ne l'a pas réfutée (elle est vérifiée jusqu'à de très grands nombres) mais on ne l'a pas démontrée. Elle ne satisfait donc pas sa prétention à la justification : elle n'est pas « exempte de problèmes », et ne peut être dite vraisemblable. Ne pas confondre « non réfuté » et « sans problème » (voir l'appel à l'ignorance dans « Les sophismes : les reconnaître, y répondre »).",
+          t: "Tout nombre pair supérieur à 2 est-il la somme de deux nombres premiers ? C'est la conjecture de Goldbach : on ne l'a pas réfutée (elle est vérifiée jusqu'à de très grands nombres) mais on ne l'a pas démontrée. Elle n'est donc pas « exempte de problèmes », et ne peut être dite vraisemblable (voir « L'acceptabilité rationnelle : vraisemblance et critère de préférence »). Ne pas confondre « non réfuté » et « sans problème » (voir l'appel à l'ignorance dans « Les sophismes : les reconnaître, y répondre »).",
         },
         {
           b: "p",

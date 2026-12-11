@@ -11,6 +11,7 @@ import { finaliteOrdreTheodicee } from "./finalite-ordre-theodicee";
 import { ijiKasbMotifResponsabilite } from "./iji-kasb-motif-responsabilite";
 import { introductionNature } from "./introduction-nature";
 import { jabrIkhtiyarHistoirePositions } from "./jabr-ikhtiyar-histoire-positions";
+import { lexiqueContinuInfini } from "./lexique-continu-infini";
 import { lieuRaziArguments } from "./lieu-razi-arguments";
 import { lieuRaziTheories } from "./lieu-razi-theories";
 import { philosophiesEspaceDifferance } from "./philosophies-espace-differance";
@@ -20,4 +21,4 @@ import { tempsPreuvesRazi } from "./temps-preuves-razi";
 import { tempsSceptiquesEvidence } from "./temps-sceptiques-evidence";
 
 /** Les chapitres rédigés du domaine « Philosophie de la nature », dans l'ordre de la carte. */
-export const CHAPITRES: Chapitre[] = [introductionNature, lieuRaziTheories, lieuRaziArguments, espaceProblematiqueAntiquite, espaceClassique, espaceTempsModernes, espaceDansLesArts, esthetiqueArtTheories, philosophiesEspaceDifferance, tempsSceptiquesEvidence, tempsPreuvesRazi, tempsPlatonicienRazi, creationDuMonde, dieuAttributsPouvoirVolonte, jabrIkhtiyarHistoirePositions, raziTheorieAction, ijiKasbMotifResponsabilite, causaliteNaturelleOccasionnalisme, finaliteOrdreTheodicee];
+export const CHAPITRES: Chapitre[] = [introductionNature, lieuRaziTheories, lieuRaziArguments, espaceProblematiqueAntiquite, espaceClassique, espaceTempsModernes, espaceDansLesArts, esthetiqueArtTheories, philosophiesEspaceDifferance, tempsSceptiquesEvidence, tempsPreuvesRazi, tempsPlatonicienRazi, creationDuMonde, dieuAttributsPouvoirVolonte, jabrIkhtiyarHistoirePositions, raziTheorieAction, ijiKasbMotifResponsabilite, causaliteNaturelleOccasionnalisme, finaliteOrdreTheodicee, lexiqueContinuInfini];

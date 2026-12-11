@@ -38,7 +38,7 @@ export const espaceProblematiqueAntiquite: Chapitre = {
         },
         {
           b: "p",
-          t: "Le français « espace » vient du latin *spatium* : une étendue, un intervalle, aussi une durée. Les Grecs n'avaient pas un mot, mais plusieurs, qui ne se recouvrent pas : *topos* (le lieu où se trouve une chose), *chôra* (la place, le pays, la région), *kenon* (le vide) et *diastèma* (l'intervalle, l'extension entre deux limites). Une grande part de l'histoire qui suit est celle de leurs rapports.",
+          t: "Le français « espace » vient du latin *spatium* : une étendue, un intervalle, aussi une durée. Les Grecs n'avaient pas un mot, mais plusieurs, qui ne se recouvrent pas : *topos* (le lieu où se trouve une chose), *khôra* (la place, le pays, la région), *kenon* (le vide) et *diastèma* (l'intervalle, l'extension entre deux limites). Une grande part de l'histoire qui suit est celle de leurs rapports.",
         },
         {
           b: "h",
@@ -312,7 +312,7 @@ export const espaceProblematiqueAntiquite: Chapitre = {
         },
         {
           b: "p",
-          t: "Ces deux conceptions s'affrontent surtout à l'âge classique, entre Newton et Leibniz : voir le chapitre « Du cosmos médiéval à Newton et Leibniz ». Les Grecs en offrent déjà des esquisses. Retiens que la question est de savoir si le mouvement a lieu *dans* l'espace ou si l'espace n'est que la manière dont le mouvement se range.",
+          t: "Ces deux conceptions s'affrontent surtout à l'âge classique, entre Newton et Leibniz : voir le chapitre « Du cosmos médiéval à Newton et Leibniz », qui les définit sous les noms de substantivalisme et de relationnisme. Les Grecs en offrent déjà des esquisses. Retiens que la question est de savoir si le mouvement a lieu *dans* l'espace ou si l'espace n'est que la manière dont le mouvement se range.",
         },
         {
           b: "piege",
@@ -393,7 +393,7 @@ export const espaceProblematiqueAntiquite: Chapitre = {
         },
         {
           b: "p",
-          t: "Pendant que la cité se prend pour le centre du monde, des observations convainquent savants et mathématiciens que la Terre est ronde. Aristote (*Du ciel*, II, 14) en donne des preuves : l'ombre de la Terre sur la Lune lors d'une éclipse est toujours circulaire, et les étoiles visibles changent quand on se déplace vers le sud ou le nord (voir aussi « Faillibilisme et histoire des réfutations », qui traite ces arguments et le cas de Pythéas de Marseille). Ératosthène (IIIe siècle avant J.-C.) va plus loin et **mesure** la Terre : à midi, au solstice d'été, le Soleil est à la verticale à Syène, mais à Alexandrie une tige verticale projette une ombre dont l'angle est d'environ un cinquantième de cercle ; connaissant la distance entre les deux villes, il en déduit la circonférence terrestre.",
+          t: "Pendant que la cité se prend pour le centre du monde, des observations convainquent savants et mathématiciens que la Terre est ronde. Les preuves d'Aristote (l'ombre de la Terre sur la Lune, les étoiles qui changent avec la latitude) et la mesure de la circonférence par Ératosthène (IIIe siècle avant J.-C.) sont exposées dans « Histoire des sciences de la Terre et méthodes de la linguistique » ; voir aussi « Faillibilisme et histoire des réfutations » pour le cas de Pythéas de Marseille.",
         },
         {
           b: "p",
@@ -725,7 +725,7 @@ export const espaceProblematiqueAntiquite: Chapitre = {
         {
           b: "def",
           titre: "vide, lieu, étendue chez les épicuriens",
-          t: "Sextus Empiricus (*Contre les physiciens*) rapporte que les épicuriens distinguaient trois mots pour un même fond. Le **vide** (*kenon*) est ce qui est privé de corps ; le **lieu** (*topos*) est un vide occupé par un corps ; l'**étendue** (*chôra*) est ce à travers quoi les corps se meuvent. Épicure parle aussi de « nature intangible » (*anaphès phusis*). Ces trois noms désignent la même réalité, selon qu'elle est vide, occupée ou traversée.",
+          t: "Sextus Empiricus (*Contre les physiciens*) rapporte que les épicuriens distinguaient trois mots pour un même fond. Le **vide** (*kenon*) est ce qui est privé de corps ; le **lieu** (*topos*) est un vide occupé par un corps ; l'**étendue** (*khôra*) est ce à travers quoi les corps se meuvent. Épicure parle aussi de « nature intangible » (*anaphès phusis*). Ces trois noms désignent la même réalité, selon qu'elle est vide, occupée ou traversée.",
         },
         {
           b: "p",
@@ -810,7 +810,7 @@ export const espaceProblematiqueAntiquite: Chapitre = {
         },
         {
           b: "p",
-          t: "La preuve a une longue histoire. Le pythagoricien Archytas de Tarente (IVe siècle avant J.-C.) tendait, dit-on, le bras ou un bâton hors du cosmos pour montrer qu'il est entouré d'espace (voir « Le lieu selon Rāzī : l'attaque de la théorie de la surface », où les penseurs arabes reprennent ce scénario). Lucrèce le fait avec un javelot. Aristote avait d'avance refusé la prémisse : au-delà du ciel il n'y a ni lieu ni vide (*Du ciel*, I, 9). Plus tard, la géométrie a levé l'objection d'une autre façon : un espace peut être **fini sans avoir de bord**, comme la surface d'une sphère (modèle de Riemann, 1854 ; univers fermé d'Einstein, 1917). L'argument suppose que le bord, s'il existe, est un bord *dans* un espace plus grand ; il ne vaut que pour une conception euclidienne du cadre.",
+          t: "La preuve a une longue histoire. Le scénario remonte, dit-on, au pythagoricien Archytas de Tarente (IVe siècle avant J.-C.) : l'histoire de sa reprise par les penseurs arabes est dans « Le lieu selon Rāzī : l'attaque de la théorie de la surface ». Lucrèce le fait avec un javelot. Aristote avait d'avance refusé la prémisse : au-delà du ciel il n'y a ni lieu ni vide (*Du ciel*, I, 9). Plus tard, la géométrie a levé l'objection d'une autre façon : un espace peut être **fini sans avoir de bord**, comme la surface d'une sphère (modèle de Riemann, 1854 ; univers fermé d'Einstein, 1917). L'argument suppose que le bord, s'il existe, est un bord *dans* un espace plus grand ; il ne vaut que pour une conception euclidienne du cadre.",
         },
         {
           b: "cartes",

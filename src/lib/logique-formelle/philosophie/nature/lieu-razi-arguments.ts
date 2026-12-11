@@ -167,7 +167,7 @@ export const lieuRaziArguments: Chapitre = {
         {
           b: "histoire",
           titre: "Un écho de Newton, Leibniz et Clarke",
-          t: "L'opposition entre un mouvement défini par rapport à un espace (absolu) et un mouvement défini par rapport à d'autres corps (relatif) est celle qui oppose Newton, défenseur de l'espace absolu, à Leibniz, pour qui l'espace n'est que l'ordre des coexistences, dans la correspondance Leibniz-Clarke (1715-1716). Rāzī ne connaît évidemment pas ce débat, et sa position ne se confond pas avec celle de Newton : il parle de régions de lieu et non de référentiels inertiels. Mais la structure de l'alternative est la même ; voir le chapitre « Du cosmos médiéval à Newton et Leibniz ».",
+          t: "L'opposition entre un mouvement défini par rapport à un espace (absolu) et un mouvement défini par rapport à d'autres corps (relatif) est celle qui oppose Newton à Leibniz et à Clarke (voir « Du cosmos médiéval à Newton et Leibniz »). Rāzī ne connaît évidemment pas ce débat, et sa position ne se confond pas avec celle de Newton : il parle de régions de lieu et non de référentiels inertiels. Mais la structure de l'alternative est la même.",
         },
         {
           b: "piege",
@@ -280,7 +280,7 @@ export const lieuRaziArguments: Chapitre = {
         {
           b: "ex",
           titre: "Cube et boule de volume 8",
-          t: "Le cube a pour arête 2 (2³ = 8) et pour surface 6 × 2² = 24. La boule de même volume a pour surface (36π × 64)^(1/3), soit environ 19,34. Même quantité de cire, deux surfaces, donc deux « lieux » aristotéliciens de grandeurs différentes. (Une source de lecture donne 19,4 ; la valeur correcte est 19,34, à 0,01 près.)",
+          t: "Le cube a pour arête 2 (2³ = 8) et pour surface 6 × 2² = 24. La boule de même volume a pour surface (36π × 64)^(1/3), soit environ 19,34. Même quantité de cire, deux surfaces, donc deux « lieux » aristotéliciens de grandeurs différentes.",
         },
         {
           b: "ex",
@@ -428,7 +428,7 @@ export const lieuRaziArguments: Chapitre = {
         {
           b: "rem",
           titre: "Ce que cela apporte à la théologie",
-          t: "La question « Dieu est-il hors du monde ? » est voisine, mais elle ne se confond pas avec celle des lieux hors du cosmos. Si l'on admet qu'il y a des régions d'extension au-delà des cieux, ce sont des **créatures** (Rāzī, dans le Tafsīr, place Dieu avant l'espace, le vide et toute localisation ; voir le chapitre précédent) : Dieu n'est pas « dans » ces régions comme un corps dans un lieu. Le Coran résume la transcendance ainsi : فَاطِرُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ جَعَلَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا وَمِنَ ٱلْأَنْعَٰمِ أَزْوَٰجًا يَذْرَؤُكُمْ فِيهِ لَيْسَ كَمِثْلِهِۦ شَىْءٌ وَهُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ. « Créateur des cieux et de la terre. Il a fait pour vous, de vous-mêmes, des épouses, et des bestiaux des couples ; par ce moyen Il vous multiplie. Rien n'est semblable à Lui, et Il est l'Audient, le Voyant. » (Coran 42:11) Un lieu au-delà du monde ne fait donc pas de Dieu un être situé : l'extension, réelle ou posée, appartient au créé.",
+          t: "La question « Dieu est-il hors du monde ? » est voisine, mais elle ne se confond pas avec celle des lieux hors du cosmos. Si l'on admet qu'il y a des régions d'extension au-delà des cieux, ce sont des **créatures** (Rāzī, dans le Tafsīr, place Dieu avant l'espace, le vide et toute localisation ; voir le chapitre précédent) : Dieu n'est pas « dans » ces régions comme un corps dans un lieu. Le Coran résume la transcendance ainsi (le texte arabe est donné dans « Nécessaire, possible, cause et Dieu comme Être nécessaire ») : « Créateur des cieux et de la terre. Il a fait pour vous, de vous-mêmes, des épouses, et des bestiaux des couples ; par ce moyen Il vous multiplie. Rien n'est semblable à Lui, et Il est l'Audient, le Voyant. » (Coran 42:11) Un lieu au-delà du monde ne fait donc pas de Dieu un être situé : l'extension, réelle ou posée, appartient au créé.",
         },
         {
           b: "retenir",
@@ -491,7 +491,7 @@ export const lieuRaziArguments: Chapitre = {
         },
         {
           b: "p",
-          t: "La réponse des mutakallimūn (2.2) est le dilemme que le chapitre précédent a rapporté : s'il existait, le vide serait indépendant (*bi-l-istiqlāl*), donc une substance, d'où une régression ; ou dépendant (*bi-l-tabaʿiyya*), donc un accident, d'où un cercle. Celle des philosophes (2.3) a deux volets : le lieu est un **récipient** (*ẓarf*) pour le corps, donc ne peut être néant ; et le mouvement va d'un lieu à un autre, donc les lieux existent et sont distincts.",
+          t: "La réponse des mutakallimūn (2.2) est le dilemme de la substance et de l'accident, exposé dans le chapitre précédent ; celle des philosophes (2.3) a deux volets : le lieu est un **récipient** (*ẓarf*) pour le corps, donc ne peut être néant ; et le mouvement va d'un lieu à un autre, donc les lieux existent et sont distincts.",
         },
         {
           b: "h",
@@ -636,7 +636,7 @@ export const lieuRaziArguments: Chapitre = {
         },
         {
           b: "p",
-          t: "Le chapitre repose sur une distinction : l'**extension corporelle** (celle d'un corps) et l'**extension spatiale** (celle de l'espace qu'il occupe). Rāzī les tient pour deux, dont la seconde est réelle et autosubsistante. Descartes, au contraire, les identifie : l'étendue est l'essence même de la matière, et un espace sans corps est une contradiction (*Principes*, II, 4 et 16). L'étendue cartésienne n'est donc pas l'espace de Rāzī, ni l'espace newtonien ou l'espace relationnel de Leibniz : voir le chapitre « Du cosmos médiéval à Newton et Leibniz ».",
+          t: "Le chapitre repose sur une distinction : l'**extension corporelle** (celle d'un corps) et l'**extension spatiale** (celle de l'espace qu'il occupe). Rāzī les tient pour deux, dont la seconde est réelle et autosubsistante. Descartes, au contraire, les identifie : l'étendue est l'essence même de la matière, et un espace sans corps est une contradiction (voir « Du cosmos médiéval à Newton et Leibniz »). L'étendue cartésienne n'est donc pas l'espace de Rāzī, ni l'espace newtonien, ni l'espace relationnel de Leibniz.",
         },
         {
           b: "h",
@@ -686,7 +686,7 @@ export const lieuRaziArguments: Chapitre = {
         },
         {
           b: "p",
-          t: "Aristote rejette le vide (Physique IV, 6-9) : dans un vide, un mouvement n'aurait ni résistance ni raison d'aller ici plutôt que là, et sa vitesse serait infinie. La formule « la nature a horreur du vide » est une sentence scolastique, non d'Aristote. Les atomistes (Démocrite, Épicure) l'admettent comme condition du mouvement des atomes ; Torricelli produit en 1643 un espace presque vide au-dessus du mercure d'un tube renversé. Sur la place du vide chez Aristote et les atomistes, voir le chapitre « L'espace : une problématique, de la Grèce à Lucrèce ».",
+          t: "Aristote rejette le vide (*Physique*, IV, 6-9), pour les raisons exposées dans « L'espace : une problématique, de la Grèce à Lucrèce » (absence de direction privilégiée, vitesse infinie, mouvement par remplacement), où l'on trouve aussi les atomistes qui l'admettent comme condition du mouvement. Torricelli produit en 1643 un espace presque vide au-dessus du mercure d'un tube renversé.",
         },
         {
           b: "p",

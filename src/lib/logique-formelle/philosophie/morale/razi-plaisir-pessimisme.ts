@@ -61,18 +61,18 @@ export const raziPlaisirPessimisme: Chapitre = {
           b: "cartes",
           items: [
             { titre: "1. Plaisir sensoriel (ḥissī)", t: "Les appétits de manger et de s'unir charnellement. C'est la section dont traite ce chapitre (voir « Le Dhamm et les plaisirs sensoriels »)." },
-            { titre: "2. Plaisir imaginatif (khayālī)", t: "La recherche du pouvoir (*riʾāsa*) et du rang (*jāh*), plaisir de la faculté imaginative liée à la vie parmi les autres. Elle fournit l'essentiel de la pensée sociale et politique de Rāzī : voir « Rāzī conventionnaliste : convention, ordre et pouvoir »." },
-            { titre: "3. Plaisir intellectuel (ʿaqlī)", t: "La quête de la connaissance. C'est là que Rāzī énonce ses arguments sceptiques les plus durs : voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »." },
+            { titre: "2. Plaisir imaginatif (khayālī)", t: "La recherche du pouvoir (*riʾāsa*) et du rang (*jāh*), plaisir de la faculté imaginative liée à la vie parmi les autres. Elle donne la psychologie sociale pessimiste que prolonge « Rāzī conventionnaliste : convention, ordre et pouvoir »." },
+            { titre: "3. Plaisir intellectuel (ʿaqlī)", t: "La quête de la connaissance, qui aboutit selon Rāzī à une impasse : voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »." },
           ],
         },
         { b: "h", t: "De l'optimisme moral au blâme" },
         {
           b: "p",
-          t: "Pour comprendre le choc de l'épître, il faut se rappeler le cadre de la « science du caractère » (*ʿilm al-akhlāq*). Elle traite deux aspects de l'union de l'âme avec le monde physique : l'attribut de **pouvoir** (*qudra*), qui cherche domination et rang, et les **appétits sensoriels**, nourriture et union charnelle. L'attribut de **science**, lui, se perfectionne par les sciences théologiques et par la discipline spirituelle.",
+          t: "Pour mesurer le choc de l'épître, rappelle-toi le cadre de la « science du caractère » (*ʿilm al-akhlāq*). Elle traite deux aspects de l'union de l'âme avec le monde physique : l'attribut de **pouvoir** (*qudra*), qui cherche domination et rang, et les **appétits sensoriels**, nourriture et union charnelle. L'attribut de **science**, lui, se perfectionne par les sciences théologiques et par la discipline spirituelle.",
         },
         {
           b: "p",
-          t: "Dans son grand livre d'éthique pratique, *al-Nafs wa-l-rūḥ* (« L'âme et l'esprit »), Rāzī distingue deux thérapies morales : une thérapie **contemplative**, qui décrit les vices, dit pourquoi les remplacer par des vertus et prescrit des exercices de l'intelligence ; et une thérapie **pratique**, faite de prescriptions d'action. C'est un **optimisme moral** : la morale repose sur une science rationnelle et la perfection morale est à la portée de l'homme. Il s'y ajoute un **optimisme épistémologique** : la connaissance métaphysique est humainement accessible par la réflexion rationnelle.",
+          t: "Dans son grand livre d'éthique pratique, *al-Nafs wa-l-rūḥ* (« L'âme et l'esprit »), Rāzī offre deux thérapies morales, contemplative et pratique, décrites dans « Rāzī perfectionniste : vertu, perfection et prophétie ». Elles traduisent un **optimisme moral** (la morale repose sur une science rationnelle et la perfection morale est à la portée de l'homme) et un **optimisme épistémologique** (la connaissance métaphysique est humainement accessible par la réflexion rationnelle).",
         },
         {
           b: "p",
@@ -83,7 +83,7 @@ export const raziPlaisirPessimisme: Chapitre = {
           titre: "Un texte moral, non un traité démonstratif",
           t: [
             "Shihadeh insiste : le *Dhamm* est avant tout un texte **moral**, écrit pour persuader, non pour analyser. Ses arguments sont souvent d'allure **rhétorique** (voir « Les cinq arts », dans la logique arabe classique : les arts qui persuadent par des prémisses admises, *mashhūrāt*, et non par des prémisses certaines). *Al-Nafs wa-l-rūḥ*, en revanche, est un livre de science du caractère rédigé dans une méthode démonstrative.",
-            "Conséquence de méthode : on ne juge pas la pensée de Rāzī sur le seul *Dhamm*. Pour savoir si une phrase de l'épître est un engagement ou un effet de style, on la lit avec les œuvres philosophiques qui en donnent l'arrière-plan théorique : les *Mabāḥith*, le *Mulakhkhaṣ*, le commentaire des *Ishārāt*, les *Maṭālib* et le *Tafsīr*. Ce chapitre suit cette règle.",
+            "Conséquence de méthode : on ne juge pas la pensée de Rāzī sur le seul *Dhamm*. Pour savoir si une phrase de l'épître est un engagement ou un effet de style, on la lit avec les œuvres philosophiques qui en donnent l'arrière-plan théorique : les *Mabāḥith*, le *Mulakhkhaṣ*, le commentaire des *Ishārāt*, les *Maṭālib* et le *Tafsīr*.",
           ],
         },
         {
@@ -114,7 +114,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "rem",
           titre: "Description des conditions, non définition",
-          t: "Cette formule dit *quand* le plaisir apparaît, non *ce qu'il est*. Rāzī soutiendra plus loin que le plaisir est indéfinissable (voir « Qu'est-ce que le plaisir ? »). Il n'y a pas de contradiction : on peut décrire les circonstances d'apparition d'un état premier sans le définir. La formule rappelle aussi des thèses plus anciennes sur le lien entre plaisir et mouvement : dans le *Philèbe* (31d-32b), Platon présente le plaisir comme le rétablissement d'un équilibre rompu ; dans la *République* (IX, 583b-587), il soutient que bien des plaisirs ne sont que la cessation d'une peine. Le texte de Shihadeh ne les cite pas ici : le rapprochement est une aide de lecture, non une filiation établie. Pour Épicure, qui distingue le plaisir « stable » du plaisir « en mouvement », voir « Bonheur, sagesse et vertus ».",
+          t: "Cette formule dit *quand* le plaisir apparaît, non *ce qu'il est*. Rāzī soutiendra plus loin que le plaisir est indéfinissable (voir « Qu'est-ce que le plaisir ? »). Il n'y a pas de contradiction : on peut décrire les circonstances d'apparition d'un état premier sans le définir. La formule rappelle aussi des thèses plus anciennes sur le lien entre plaisir et mouvement : dans le *Philèbe* (31d-32b), Platon présente le plaisir comme le rétablissement d'un équilibre rompu ; dans la *République* (livre IX), il soutient que bien des plaisirs ne sont que la cessation d'une peine. Le texte de Shihadeh ne les cite pas ici : le rapprochement est une aide de lecture, non une filiation établie.",
         },
         { b: "h", t: "Trois types de perfection, trois types de plaisir" },
         {
@@ -131,8 +131,11 @@ export const raziPlaisirPessimisme: Chapitre = {
         },
         {
           b: "rem",
-          titre: "Plaisirs et perfections ne se confondent pas",
-          t: "La plupart des hommes sont, par nature et dès l'origine, inclinés vers les plaisirs sensoriels. En contexte moral, il vaut mieux les traiter comme des **plaisirs sensoriels** que comme des aspects de perfection. Une perfection est ce qui rend meilleur ; un plaisir est un état perçu. Les deux se rencontrent souvent, jamais par définition.",
+          titre: "Plaisir et perfection : deux noms, deux faces",
+          t: [
+            "Rāzī pose parfois le plaisir et la perfection comme deux fins dernières, et pourtant il ne les oppose pas : dans *al-Nafs wa-l-rūḥ*, il écrit qu'en réalité ils ne diffèrent pas, car ce qui est agréable conduit à la perfection de l'état de celui qui jouit, et ce qui est perfection est agréable. Il appelle **plaisir** ce qui est agréable au corps, **perfection** ce qui l'est à l'esprit. Shihadeh y voit deux faces concomitantes d'une même réalité (voir « Rāzī perfectionniste : vertu, perfection et prophétie », qui expose l'argument et la question qu'il laisse ouverte : une fin ou deux ?).",
+            "La plupart des hommes sont, par nature et dès l'origine, inclinés aux plaisirs sensoriels. Les perfections du corps (la satisfaction des appétits) sont éphémères, puisque les besoins reviennent et exigent une gratification constante, et le plaisir de ce cycle renforce l'attachement de l'âme aux sens. En contexte moral, il est donc plus approprié de les nommer **plaisirs sensoriels** que de les présenter comme des aspects de perfection ; les deux autres plaisirs, Rāzī les traite le plus souvent comme des perfections.",
+          ],
         },
         { b: "h", t: "Une âme unique : la domination des dispositions" },
         {
@@ -146,7 +149,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Cette remarque devient un dilemme pour qui vise la plus haute perfection. Rāzī la formule en termes proches d'Ibn Sīnā (*Ishārāt*) : plus le cœur se préoccupe d'autre chose que Dieu, plus il est privé de la contemplation des lumières de la majesté divine. La relation est **inverse** : l'attention donnée à ce qui n'est pas Dieu se paie en contemplation perdue.",
+          t: "Cette remarque devient un dilemme pour qui vise la plus haute perfection. Rāzī en fait le dilemme central de l'homme : plus le cœur se préoccupe d'autre chose que Dieu, plus il est privé de la contemplation des lumières de la majesté divine. La relation est **inverse** : l'attention donnée à ce qui n'est pas Dieu se paie en contemplation perdue.",
         },
         {
           b: "argument",
@@ -158,14 +161,14 @@ export const raziPlaisirPessimisme: Chapitre = {
         { b: "h", t: "Contre l'hédonisme ordinaire" },
         {
           b: "p",
-          t: "Rāzī réfute aussi l'**hédonisme ordinaire** (*ʿāmmī*) : la thèse que le plaisir sensoriel est le bien de l'homme. Il le fait par deux voies. D'une part, ces plaisirs sont « méprisables » en eux-mêmes et par ce qui les accompagne. D'autre part, ils sont inférieurs aux plaisirs intellectuels. Il reprend ce thème d'Ibn Sīnā, avec d'autres arguments, parfois empruntés à Abū Bakr al-Rāzī (*al-Ṭibb al-rūḥānī*, *al-Sīra al-falsafiyya*, *Shukūk ʿalā Jālīnūs*) ; Majid Fakhry signale aussi cette parenté dans *Ethical Theories in Islam*.",
+          t: "Rāzī réfute aussi l'**hédonisme ordinaire** (*ʿāmmī*) : la thèse que le plaisir sensoriel est le bien de l'homme. Il le fait par deux voies. D'une part, ces plaisirs sont « méprisables » en eux-mêmes et par ce qui les accompagne. D'autre part, ils sont inférieurs aux plaisirs intellectuels. Il reprend ce thème d'Ibn Sīnā, avec d'autres arguments, apparemment tirés de sources variées, dont Abū Bakr al-Rāzī (*al-Ṭibb al-rūḥānī*, *al-Sīra al-falsafiyya*, *Shukūk ʿalā Jālīnūs*) ; Majid Fakhry signale aussi cette parenté dans *Ethical Theories in Islam*.",
         },
         {
           b: "cartes",
           items: [
             { titre: "1. Le plaisir sensoriel n'est pas réel", t: "Il n'est que l'atténuation d'une douleur. Or la fin d'une douleur n'est pas un bien positif : il ne peut donc fonder le bonheur humain. Cet argument renvoie à la thèse du soulagement, discutée plus bas." },
-            { titre: "2. Il s'oppose à l'humanité intellectuelle", t: "Quand l'homme s'y consacre, sa faculté rationnelle s'obscurcit et il sombre dans la bestialité." },
-            { titre: "3. Il est éphémère", t: "La gratification est brève, et le cycle besoin-satisfaction renforce l'attachement de l'âme au corps : on en redemande sans cesse, sans jamais être comblé." },
+            { titre: "2. Il s'oppose à l'humanité intellectuelle", t: "L'humanité est, par nature, purement intellectuelle : quand l'homme se préoccupe de ces plaisirs, sa faculté rationnelle s'obscurcit et il sombre dans la bestialité." },
+            { titre: "3. Il est éphémère", t: "La perfection qu'ils procurent est très brève, car les besoins reviennent et exigent une gratification constante ; ce cycle perpétuel renforce l'attachement de l'âme aux plaisirs sensoriels." },
           ],
         },
         {
@@ -178,12 +181,12 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "rem",
           titre: "Épicure, pour comparer",
-          t: "Épicure juge, lui, que la suppression de la douleur est une limite et un plaisir véritable (voir « Bonheur, sagesse et vertus »). Les deux auteurs s'accordent sur un point (le plaisir sensoriel naît de la levée d'un manque) et divergent sur sa valeur : pour l'un, l'absence de douleur est le bien suprême ; pour l'autre, une simple absence ne peut être un bien positif. Rāzī ne cite pas Épicure : le rapprochement est le nôtre.",
+          t: "Épicure tient, lui, la suppression de la douleur pour la limite du plaisir et pour un plaisir véritable, dit « stable » (voir « Bonheur, sagesse et vertus »). Pour lui, la levée d'un manque est donc un bien positif, et même le plus haut ; pour Rāzī, selon cet argument, une simple absence de douleur ne peut fonder le bonheur. Rāzī ne cite pas Épicure : le rapprochement est le nôtre.",
         },
         { b: "h", t: "Le bien et le mal selon l'hédonisme ordinaire" },
         {
           b: "p",
-          t: "Le *Dhamm* contient aussi un énoncé général, souvent cité, qui sert de point de départ à la théorie sociale de la convention. Rāzī y écrit que l'être animé ne recherche que le plaisir et n'évite que la douleur ; tout ce qui conduit au plaisir, directement ou indirectement, est jugé **bon** par l'agent, tout ce qui conduit à la douleur est jugé **mauvais**.",
+          t: "Le *Dhamm* (p. 17 de l'édition) reprend la thèse générale de l'hédonisme psychologique, exposée dans « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action », et en tire une conséquence sur le sens des mots : tout ce qui conduit au plaisir, directement ou indirectement, est jugé **bon** par l'agent, tout ce qui conduit à la douleur est jugé **mauvais**.",
         },
         {
           b: "ex",
@@ -220,8 +223,8 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Ibn Sīnā : un programme de savoir complet", t: "Selon le *Shifāʾ* et le *Najāt*, le bonheur de l'âme consiste à concevoir vraiment les principes séparés premiers, à les affirmer de façon démonstrative, à connaître les causes finales des mouvements universels (non des particuliers), la forme de l'ensemble de l'existence, l'ordre qui va du Premier Principe aux existants les plus bas, la providence et sa manière, et comment l'être suprême est un sans multiplicité ni changement. Ce programme suppose la métaphysique et la physique : seul le philosophe atteint la perfection." },
-            { titre: "Ibn Sīnā : des versions plus modestes", t: "Rāzī rappelle que, dans le *Shifāʾ*, le Shaykh dit ne pas pouvoir préciser l'étendue du savoir qui mène au bonheur, et que, dans les *Mubāḥathāt*, il se contente de l'intellection des substances séparées (*mufāraqāt*)." },
+            { titre: "Ibn Sīnā : un programme de savoir complet", t: "Selon le *Shifāʾ* et le *Najāt*, tels que les rapporte Rāzī, le bonheur de l'âme consiste à concevoir vraiment les principes séparés premiers, à les affirmer de façon démonstrative, à connaître les causes finales des mouvements universels (non des particuliers), la forme de l'ensemble de l'existence, l'ordre qui va du Premier Principe aux existants les plus bas, la providence et sa manière, et comment l'être suprême est un sans multiplicité ni changement. Ce programme suppose la métaphysique et la physique : seul le philosophe atteint la perfection." },
+            { titre: "Ibn Sīnā : des versions plus modestes", t: "Rāzī rappelle (*Mabāḥith*) que le Shaykh dit ne pas pouvoir préciser l'étendue du savoir qui mène au bonheur, et que, dans les *Mubāḥathāt*, il se contente de l'intellection des substances séparées (*mufāriqāt*)." },
             { titre: "Rāzī : la connaissance de Dieu seule", t: "Le bonheur ne s'atteint que par la connaissance de Dieu. Les autres savoirs peuvent détourner. Il faut considérer les créatures comme réclamant un producteur doté des attributs de perfection : les connaître autrement s'oppose à ce bonheur. « Je l'ai appris par expérience », dit-il ; on peut le rapprocher d'al-Ghazālī (*Iḥyāʾ ʿulūm al-dīn*, IV)." },
           ],
         },
@@ -258,7 +261,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "histoire",
           titre: "Abū Bakr al-Rāzī (Rhazès)",
-          t: "Abū Bakr Muḥammad b. Zakariyyā al-Rāzī (né vers 251/865, mort vers 313/925 selon la tradition la plus courante, vers 320/932 selon d'autres) est le médecin et philosophe de Rayy que le Moyen Âge latin appelle Rhazès. Il ne faut pas le confondre avec Fakhr al-Dīn al-Rāzī, qui, un peu plus de deux siècles après, naît dans la même ville. Ses textes philosophiques sont rassemblés dans les *Rasāʾil falsafiyya* (édités par Paul Kraus, Le Caire, 1939).",
+          t: "Abū Bakr Muḥammad b. Zakariyyā al-Rāzī (né vers 251/865, mort vers 313/925 selon la tradition la plus courante, vers 320/932 selon d'autres) est le médecin et philosophe de Rayy que le Moyen Âge latin appelle Rhazès. Il ne faut pas le confondre avec Fakhr al-Dīn al-Rāzī, qui naît dans la même ville plus de deux siècles après sa mort. Ses textes philosophiques sont rassemblés dans les *Rasāʾil falsafiyya* (édités par Paul Kraus, Le Caire, 1939).",
         },
         {
           b: "def",
@@ -282,12 +285,12 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "ex",
           titre: "La personne assise dans une maison tempérée",
-          t: "Une autre source, l'ismaïlien Nāṣir-e Khusraw (XIᵉ siècle), qui attaque la doctrine des cinq éternels d'Abū Bakr, rapporte que celui-ci invitait à imaginer quelqu'un assis dans une maison ni chaude ni froide : il n'aurait aucune conscience de la température. On ne tire pas de plaisir de l'état naturel, mais du **retour perceptible** à cet état. Peter Adamson a rapproché cette expérience de pensée de celle qu'Abū Bakr forme sur le temps (la maison obscure, étudiée dans « L'existence du temps selon Rāzī : sceptiques et évidence »), l'une et l'autre jouant sur la privation de stimuli.",
+          t: "Une autre source, l'ismaïlien Nāṣir-e Khusraw (XIᵉ siècle), qui attaque la doctrine des cinq éternels d'Abū Bakr, rapporte que celui-ci invitait à imaginer quelqu'un assis dans une maison ni chaude ni froide : il n'aurait aucune conscience de la température. On ne tire pas de plaisir de l'état naturel, mais du **retour perceptible** à cet état. Peter Adamson note la parenté de cette expérience de pensée avec celle qu'Abū Bakr forme sur le temps (la maison obscure, étudiée dans « L'existence du temps selon Rāzī : sceptiques et évidence ») : cette ressemblance l'incite à tenir l'une et l'autre pour authentiques.",
         },
         { b: "h", t: "La théorie cognitive d'Ibn Sīnā" },
         {
           b: "p",
-          t: "Pour Ibn Sīnā (m. 428/1037), le plaisir est la **perception de ce qui convient** (*idrāk al-mulāʾim*), c'est-à-dire la perception d'une perfection réalisée chez le percevant ; la douleur est la perception de ce qui lui est contraire (*munāfī*). Rāzī relève une ambiguïté : le plaisir est-il cette perception, ou le produit de cette perception ? Ibn Sīnā suggère ailleurs la seconde lecture (*al-Adwiya al-qalbiyya*). Rāzī retient le produit : en mangeant, en buvant, en s'unissant, nous percevons un état précis, distinct de tous les autres états psychiques ; il en va de même pour la douleur.",
+          t: "Pour Ibn Sīnā (m. 428/1037), le plaisir est la **perception de ce qui convient** (*idrāk al-mulāʾim*), c'est-à-dire la perception d'une perfection réalisée dans un aspect du percevant ; la douleur est la perception de ce qui lui est contraire (*munāfī*). Rāzī relève une ambiguïté : le plaisir est-il cette perception, ou le produit de cette perception ? Ibn Sīnā suggère ailleurs la seconde lecture (*al-Adwiya al-qalbiyya*). Rāzī retient le produit : en mangeant, en buvant, en s'unissant, nous percevons un état précis, distinct de tous les autres états psychiques ; il en va de même pour la douleur.",
         },
         { b: "h", t: "Contre le soulagement : le plaisir imprévu" },
         {
@@ -314,12 +317,12 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "rem",
           titre: "La réplique d'Abū Bakr",
-          t: "Abū Bakr avait prévu l'objection (*Rasāʾil*) : regarder des visages laids provoque un ennui, donc un écart avec l'état naturel ; voir ensuite un beau visage ne fait que lever cette peine. Une douleur latente précède donc le plaisir apparemment gratuit. Rāzī pourrait objecter que cette réponse est *ad hoc* : une douleur qu'on ne sent pas, qu'on postule pour sauver la thèse, ne se vérifie pas. Mais la réplique montre où l'on peut tenir bon : tout dépend de ce qu'on appelle « douleur ». Une douleur qu'on ne ressent pas est-elle encore une douleur ? Rāzī tient que la douleur est par essence une perception ressentie : une lésion non perçue ne fait pas souffrir (voir plus bas).",
+          t: "Abū Bakr avait prévu l'objection (*Rasāʾil*) : regarder des visages laids provoque un ennui, donc un écart avec l'état naturel ; voir ensuite un beau visage ne fait que lever cette peine. Une douleur latente précède donc le plaisir apparemment gratuit. Rāzī pourrait objecter que cette réponse est *ad hoc* : une douleur qu'on ne sent pas, qu'on postule pour sauver la thèse, ne se vérifie pas. Mais la réplique montre où l'on peut tenir bon : tout dépend de ce qu'on appelle « douleur ». Une douleur qu'on ne ressent pas est-elle encore une douleur ? Rāzī tient la douleur pour une perception réelle, simple et primaire, reconnue immédiatement (voir plus bas).",
         },
         {
           b: "piege",
-          titre: "Dans le Dhamm, Rāzī utilise l'argument inverse",
-          t: "Dans le *Dhamm*, Rāzī met en avant que le plaisir du repas croît avec la faim et le plaisir sexuel avec l'abstinence (voir « Le Dhamm et les plaisirs sensoriels »). C'est l'argument qui fait le plus pour la thèse du soulagement. Il ne contredit pas la réfutation des *Mabāḥith* : montrer que *certains* plaisirs dépendent d'un besoin ne montre pas que *tout* plaisir en dépend. Mais il montre bien que le *Dhamm* ne cherche pas à analyser le plaisir : il cherche à convaincre.",
+          titre: "Le Dhamm semble dire l'inverse",
+          t: "Dans le *Dhamm*, Rāzī met en avant des arguments qui vont dans le sens de la thèse du soulagement (voir « Le Dhamm et les plaisirs sensoriels »). Ils ne contredisent pas la réfutation des *Mabāḥith* : montrer que *certains* plaisirs dépendent d'un besoin ne montre pas que *tout* plaisir en dépend. Mais ils montrent que le *Dhamm* ne cherche pas à analyser le plaisir : il cherche à convaincre.",
         },
         { b: "h", t: "Contre la perception du convenable : l'indéfinissabilité" },
         {
@@ -351,7 +354,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         { b: "h", t: "Une preuve médicale" },
         {
           b: "p",
-          t: "Rāzī ajoute un argument tiré de la médecine. Certains maux physiques sont présents sans qu'on ressente de douleur : une lésion qui ne fait pas souffrir en est un exemple. La douleur n'est donc pas la simple perception d'un état non naturel, et l'état non naturel n'est même pas une condition **suffisante** de la douleur. Le coup porte contre toute théorie qui équivaut la douleur à un état contraire à la nature, qu'on l'appelle sortie de l'état naturel ou perception du contraire.",
+          t: "Rāzī ajoute un argument tiré de la médecine. Certains maux physiques, bien qu'ils soient ressentis par l'individu, ne produisent pas de douleur. La douleur n'est donc pas la simple perception d'un état non naturel, et l'état non naturel n'est même pas une condition **suffisante** de la douleur. Le coup porte contre toute théorie qui équivaut la douleur à un état contraire à la nature, qu'on l'appelle sortie de l'état naturel ou perception du contraire.",
         },
         {
           b: "retenir",
@@ -359,7 +362,7 @@ export const raziPlaisirPessimisme: Chapitre = {
             "Trois théories : le soulagement (Abū Bakr), la perception du convenable (Ibn Sīnā), l'état premier indéfinissable (Rāzī).",
             "Contre le soulagement : le plaisir imprévu (belle vue) montre que le changement d'état est accidentel au plaisir.",
             "Contre la perception du convenable : plaisir et douleur sont connus de façon immédiate, donc indéfinissables, et plus clairs que les mots de la définition.",
-            "Preuve médicale : un état non naturel peut exister sans douleur, donc il ne suffit pas à la définir.",
+            "Preuve médicale : un mal physique peut être ressenti sans douleur, donc l'état non naturel ne suffit pas à la définir.",
           ],
         },
       ],
@@ -381,7 +384,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "histoire",
           titre: "Le témoignage de Maïmonide",
-          t: "Maïmonide rapporte, avec mépris, qu'Abū Bakr affirme qu'il y a plus de mal que de bien dans l'existant : si l'on compare le bien-être de l'homme et ses plaisirs, durant le temps de ce bien-être, avec ses douleurs, ses infirmités, ses deuils et ses chagrins, on constate que son existence est une punition et un grand mal qui lui est infligé. Abū Bakr serait arrivé à cette opinion en examinant, par induction, ces malheurs. D'autres auteurs en font état : al-Ījī (*Mawāqif*), Ibn Taymiyya, et Rāzī lui-même, qui le cite dans les *Maṭālib* (IV, 409-413) pour dire que le monde est « plein » de maux.",
+          t: "Maïmonide rapporte, avec mépris, qu'Abū Bakr affirme qu'il y a plus de mal que de bien dans l'existant : si l'on compare le bien-être de l'homme et ses plaisirs, durant le temps de ce bien-être, avec ses douleurs, ses lourdes souffrances, ses infirmités, ses chagrins et ses calamités, on constate que son existence est une punition et un grand mal qui lui est infligé. Abū Bakr serait arrivé à cette opinion en examinant, par induction, ces malheurs. D'autres auteurs en font état : al-Ījī (*Mawāqif*), Ibn Taymiyya, et Rāzī lui-même, qui le cite dans les *Maṭālib* (IV, 409-413) pour dire que le monde est « plein » de maux.",
         },
         {
           b: "p",
@@ -406,7 +409,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Voici la reconstruction de l'argument, en prémisses et conclusion, telle que Shihadeh permet de la fixer.",
+          t: "Voici l'argument, en prémisses et conclusion.",
         },
         {
           b: "liste",
@@ -463,7 +466,7 @@ export const raziPlaisirPessimisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Rāzī attaque la théodicée d'Ibn Sīnā en quatre temps. Il conteste d'abord le lien entre le bien et l'existence ; il dénonce ensuite un sophisme dans la justification du « petit mal pour un grand bien » ; il oppose à l'ontologie du mal le sens ordinaire de « mal », qui est la douleur ; il demande enfin pourquoi Ibn Sīnā a besoin d'une théodicée.",
+          t: "Rāzī attaque la théodicée d'Ibn Sīnā en quatre temps. Il conteste d'abord le lien entre le bien et l'existence ; il montre ensuite que la justification du « petit mal pour un grand bien » est vide ou absurde ; il oppose à l'ontologie du mal le sens ordinaire de « mal », qui est la douleur ; il demande enfin pourquoi Ibn Sīnā a besoin d'une théodicée.",
         },
         { b: "h", t: "« L'existence est le bien » : une prémisse admise, non démontrée" },
         {
@@ -581,7 +584,7 @@ export const raziPlaisirPessimisme: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La première section de l'épître porte sur le plaisir sensoriel. Rāzī y rappelle le postulat de départ : l'action humaine a deux motifs, fuir la douleur et chercher le plaisir. Ici, contrairement à d'autres textes, la perfection n'est pas mentionnée comme motif.",
+          t: "La première section de l'épître porte sur le plaisir sensoriel. Rāzī y rappelle le postulat de départ : l'action humaine a deux motifs, fuir la douleur et chercher le plaisir (voir « Fakhr al-Dīn al-Rāzī : l'homme, l'œuvre, la théorie de l'action »). La perfection, que d'autres textes posent comme seconde fin dernière (voir « Rāzī perfectionniste : vertu, perfection et prophétie »), n'est pas mentionnée ici comme motif.",
         },
         { b: "h", t: "Le plaisir est marginal" },
         {
@@ -589,14 +592,14 @@ export const raziPlaisirPessimisme: Chapitre = {
           num: true,
           items: [
             "Toute action vise soit à écarter une douleur, soit à obtenir un plaisir.",
-            "La plupart de nos actions (se vêtir, se loger, se soigner) visent à écarter une douleur.",
+            "La plupart de nos actions (se vêtir, se loger) visent à écarter une douleur.",
             "Ces remèdes sont eux-mêmes gênants : le poids du vêtement, la contrainte du logis. Ce ne sont que des « moindres maux », comparables à un médicament amer.",
             "Donc le plaisir occupe une place minime, et la vie est surtout lutte contre la douleur.",
           ],
         },
         {
           b: "p",
-          t: "L'objection prévisible est que la santé et le confort sont des biens. Rāzī y répondra plus loin : la santé n'est qu'une absence (voir « Pessimisme tardif »).",
+          t: "On objectera que la santé et le confort sont des biens. Le *Sharḥ al-Ishārāt* répond que la santé n'est qu'une absence (voir « Pessimisme tardif »).",
         },
         {
           b: "p",
@@ -625,7 +628,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Rāzī classe (i) parmi les arguments fondés sur des croyances largement admises (*mashhūrāt*) : un jugement universel de cette sorte exprime la *fiṭra* seulement si l'on admet la prémisse, qui n'est pas certaine (*yaqīnī*). Il est donc rhétorique ou dialectique, non démonstratif : voir « Les cinq arts ».",
+          t: "Rāzī classe (i) parmi les arguments fondés sur des croyances largement admises (*mashhūrāt*) : il est rhétorique, non démonstratif (voir « Les cinq arts »).",
         },
         { b: "h", t: "L'argument du besoin préalable (T2)" },
         {
@@ -648,12 +651,12 @@ export const raziPlaisirPessimisme: Chapitre = {
         {
           b: "rem",
           titre: "Un argument par exemples",
-          t: "C'est une inférence à la meilleure explication appuyée sur des cas. Elle rend compte de ce que le repas plaît à qui a faim ; elle ne prouve pas que le plaisir *est* la levée du manque. Rāzī lui-même sait la limite : il la discute dans les *Mabāḥith* et le *Mulakhkhaṣ*.",
+          t: "L'argument procède par exemples. Il rend compte de ce que le repas plaît à qui a faim ; il ne prouve pas que le plaisir *est* la levée du manque. Rāzī lui-même réfute la thèse du soulagement dans les *Mabāḥith* et le *Mulakhkhaṣ*.",
         },
         { b: "h", t: "Une ambiguïté voulue ?" },
         {
           b: "p",
-          t: "Certaines phrases hésitent : « ces états ne sont pas des plaisirs ou, s'ils le sont, ils sont extrêmement bas ». Dans un texte persuasif, cette disjonction ferme toute sortie : quelle que soit la branche, il faut éviter ces plaisirs. Elle n'engage pas l'auteur sur l'irréalité du plaisir. Il faut aller voir les œuvres philosophiques pour sa vraie position.",
+          t: "Certaines phrases hésitent : « ces états ne sont pas des plaisirs ou, s'ils le sont, ils sont extrêmement bas ». Dans un texte persuasif, cette disjonction ferme toute sortie : quelle que soit la branche, il faut éviter ces plaisirs. Elle n'engage pas l'auteur sur l'irréalité du plaisir. Pour sa position véritable, il faut lire les œuvres philosophiques.",
         },
         {
           b: "p",
@@ -739,8 +742,8 @@ export const raziPlaisirPessimisme: Chapitre = {
             "Les falāsifa disent : le bien l'emporte, donc créer est bon (ne pas créer eût été un mal).",
             "Selon la convention (bien = plaisir), ce qui prévaut est la douleur ou sa levée, et le plaisir est rare. Même ceux qui imaginent des plaisirs sans soulagement ne donnent que des cas douteux et rares.",
             "Donc, selon **leur propre critère**, le mal prévaut ou est au mieux à égalité avec le bien, et créer serait un acte de folie (*safah*) ou de futilité (*ʿabath*).",
-            "Or Dieu n'est ni insensé ni futile.",
-            "Donc il faut rejeter leur cadre : Dieu ne peut être jugé selon ce critère.",
+            "Or les falāsifa excluent que Dieu agisse par folie ou par futilité.",
+            "Donc leur argument se retourne contre eux : leur propre critère condamne leur thèse.",
           ],
         },
         {
@@ -767,7 +770,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         },
         {
           b: "p",
-          t: "« لَا يُسْـَٔلُ عَمَّا يَفْعَلُ وَهُمْ يُسْـَٔلُونَ » — « Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés » (Coran, 21:23, sourate al-Anbiyāʾ).",
+          t: "« Il ne sera pas interrogé sur ce qu'Il fait, alors qu'eux seront interrogés » (Coran, 21:23, sourate al-Anbiyāʾ ; le texte arabe est donné dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »).",
         },
         {
           b: "p",
@@ -776,7 +779,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         { b: "h", t: "La prémisse cachée d'Abū Bakr" },
         {
           b: "p",
-          t: "Rāzī rejette de même la doctrine d'Abū Bakr, qui entend dégager Dieu, bon absolument, de la responsabilité de ce monde misérable. Selon celui-ci, l'âme est l'un des cinq éternels (avec Dieu, la matière, l'espace et le temps) ; c'est par ignorance qu'elle s'est attachée à la matière, d'où le monde. Dieu, voyant le résultat, a ensuite amélioré ce monde et y a mis la raison, qui délivre peu à peu l'âme de la matière par la métempsycose. Quand l'union cessera, le monde disparaîtra et le mal avec lui. Abū Bakr demande aussi pourquoi, si Dieu avait créé ce monde, les religions révélées le blâmeraient.",
+          t: "Rāzī rejette de même la doctrine d'Abū Bakr, qui entend dégager Dieu, absolument bon, de la responsabilité de ce monde misérable. Selon celui-ci, l'âme est l'un des cinq éternels (avec Dieu, la matière, l'espace et le temps) ; c'est par ignorance qu'elle s'est attachée à la matière, d'où le monde. Dieu, voyant le résultat, a ensuite amélioré ce monde et y a mis la raison, qui délivre peu à peu l'âme de la matière par la métempsycose. Quand l'union cessera, le monde disparaîtra et le mal avec lui. Abū Bakr demande aussi pourquoi, si Dieu avait créé ce monde, les religions révélées le blâmeraient.",
         },
         {
           b: "liste",
@@ -793,7 +796,7 @@ export const raziPlaisirPessimisme: Chapitre = {
           l: "prop",
           premisses: ["p → q", "¬q"],
           conclusion: "¬p",
-          legende: "Forme du retournement. $p$ : Dieu est responsable de ce monde. $q$ : un Dieu bienfaisant n'aurait pas produit un monde où l'on souffre. Pour Abū Bakr, la seconde partie mène à écarter la première. Rāzī ne conteste pas la forme ; il conteste que $q$ découle de la bienfaisance, car cette inférence suppose le rationalisme moral qu'il rejette.",
+          legende: "La forme de l'argument d'Abū Bakr (modus tollens). $p$ : Dieu a créé ce monde où l'on souffre. $q$ : Dieu a fait un acte qui cause douleur et dommage. Abū Bakr tient $¬q$, parce que Dieu est miséricordieux et bienfaisant, et il en conclut $¬p$. L'argument est valide. Rāzī ne conteste pas la forme ; il conteste $¬q$, qui suppose que Dieu *ne doit pas* causer de douleur, c'est-à-dire le rationalisme moral qu'il rejette.",
         },
         {
           b: "retenir",
@@ -830,7 +833,7 @@ export const raziPlaisirPessimisme: Chapitre = {
         { b: "h", t: "Annexe : manuscrits, titres et édition de l'épître" },
         {
           b: "p",
-          t: "L'épître est conservée en sept manuscrits localisés, dont cinq accessibles à Shihadeh. Le plus ancien, à Berlin (Staatsbibliothek), est daté de 610/1214, quatre ans après la mort de Rāzī : la transmission est donc très proche de l'auteur. Un manuscrit de Princeton (Garrett) date de 677/1278-1279. L'édition critique repose sur trois manuscrits, les autres en dérivant ; le texte a été normalisé selon l'orthographe moderne.",
+          t: "Shihadeh publie l'épître pour la première fois, en annexe de son livre (2006). Elle est conservée en sept manuscrits localisés, dont cinq lui sont accessibles. Le plus ancien, à Berlin (Staatsbibliothek), est daté de 610/1214, quatre ans après la mort de Rāzī : la transmission est donc très proche de l'auteur. Un manuscrit de Princeton (Garrett) date de 677/1278-1279. L'édition critique repose sur trois manuscrits ; deux autres, accessibles à Shihadeh, dérivent de celui de Princeton. Le texte a été normalisé selon l'orthographe moderne.",
         },
         {
           b: "cartes",
@@ -839,10 +842,6 @@ export const raziPlaisirPessimisme: Chapitre = {
             { titre: "Autres titres", t: "*Risāla fī dhamm al-dunyā* (abréviation), *Taḥqīr al-ladhdhāt* (« Mépris des plaisirs »), *Risāla fī l-ladhdhāt al-maṭlūba fī l-dunyā*, *Aqsām al-ladhdhāt* (« Divisions des plaisirs ») ; ces deux derniers viennent de l'introduction et décrivent le contenu en surface." },
             { titre: "Mentions anciennes", t: "Al-Qifṭī, Ibn Abī Uṣaybiʿa, al-Ṣafadī ; plus tard Ibn Taymiyya et Ibn Qayyim al-Jawziyya. Rāzī parle tantôt de *kitāb*, tantôt de *risāla*." },
           ],
-        },
-        {
-          b: "p",
-          t: "Le texte arabe de l'édition (pages 210-265 du livre de Shihadeh) n'est pas exploité ici : il se lit sur l'original.",
         },
         {
           b: "retenir",
@@ -910,8 +909,8 @@ export const raziPlaisirPessimisme: Chapitre = {
       options: [
         o("Le *Dhamm* est un texte moral à tournure rhétorique ; *al-Nafs wa-l-rūḥ* est démonstratif.", "C'est pourquoi on lit le *Dhamm* à la lumière des œuvres philosophiques.", true),
         o("Le *Dhamm* est démonstratif, *al-Nafs wa-l-rūḥ* rhétorique.", "C'est l'inverse."),
-        o("Les deux sont des poèmes.", "Ni l'un ni l'autre."),
-        o("Il n'y en a aucune.", "Shihadeh y insiste."),
+        o("Les deux sont des traités démonstratifs.", "Seul *al-Nafs wa-l-rūḥ* l'est ; le *Dhamm* est écrit pour persuader."),
+        o("Les deux sont des ouvrages de pure rhétorique.", "*Al-Nafs wa-l-rūḥ* est rédigé dans une méthode démonstrative."),
       ],
     },
     { id: "e12", niveau: 2, notions: ["textes"], type: "vraifaux", affirmation: "Le titre le plus authentique de l'épître est *Taḥqīr al-ladhdhāt*.", juste: false, pourquoi: "C'est *Dhamm ladhdhāt al-dunyā*, en accord avec la note finale de l'auteur ; *Taḥqīr al-ladhdhāt* est un titre secondaire." },
@@ -921,8 +920,8 @@ export const raziPlaisirPessimisme: Chapitre = {
       options: [
         o("En l'éprouvant (*dhawq*).", "Il ne se prouve pas logiquement ; seule l'expérience personnelle le garantit.", true),
         o("En le démontrant par un syllogisme.", "Il juge qu'on ne peut le prouver ainsi."),
-        o("En consultant le consensus.", "Ce n'est pas son critère ici."),
-        o("En le niant.", "Il ne le nie pas."),
+        o("En s'en remettant au consensus des philosophes.", "Ce n'est pas son critère ici : les philosophes n'ont donné que des directives et des attraits."),
+        o("En le déduisant de la définition du plaisir.", "Il tient le plaisir pour indéfinissable."),
       ],
     },
     { id: "e14", niveau: 2, notions: ["plaisir-intellectuel"], type: "vraifaux", affirmation: "Rāzī nie l'existence du plaisir intellectuel, faute de preuve démonstrative.", juste: false, pourquoi: "Il ne le nie pas : ce qu'on ne peut prouver n'est pas pour autant à rejeter." },
@@ -952,7 +951,7 @@ export const raziPlaisirPessimisme: Chapitre = {
       id: "e18", niveau: 3, notions: ["dhamm-sensoriel", "theories"], type: "qcm",
       question: "Dans le *Dhamm*, quelle thèse Rāzī retient-il comme seule peut-être démonstrative ?",
       options: [
-        o("T2 : ces plaisirs ne sont pas réels, ils ne sont que le soulagement d'une douleur.", "T1 et ses arguments (consensus, maux mêlés, brièveté) sont rhétoriques.", true),
+        o("T2 : ces plaisirs ne sont pas réels, ils ne sont que le soulagement d'une douleur.", "C'est la thèse que Rāzī juge peut-être démonstrative ; T1 et ses arguments (consensus, maux mêlés, brièveté) sont rhétoriques.", true),
         o("T1 : ces plaisirs sont réels mais essentiellement bas.", "Il la classe parmi les arguments rhétoriques."),
         o("Que tous les plaisirs sont des biens.", "Ce n'est ni T1 ni T2."),
         o("Que seul le plaisir intellectuel existe.", "Ce n'est pas l'objet de cette section."),
@@ -979,8 +978,8 @@ export const raziPlaisirPessimisme: Chapitre = {
       question: "Que reproche Rāzī à la théodicée d'Ibn Sīnā à propos de la douleur ?",
       options: [
         o("Elle traite une question d'ontologie et ignore l'expérience subjective de la souffrance.", "Le vrai problème est la douleur ressentie, perception réelle et primaire.", true),
-        o("Elle nie l'existence de Dieu.", "Ce n'est pas le reproche."),
-        o("Elle accepte trop de plaisir.", "Ce n'est pas le reproche."),
+        o("Elle tient la douleur pour une illusion que la raison dissipe.", "Ibn Sīnā la tient pour réelle en tant que perception ; le reproche est de la traiter à l'écart de l'expérience."),
+        o("Elle fait de la douleur le seul bien.", "Ce n'est pas le reproche."),
         o("Elle méconnaît la révélation.", "Le reproche est philosophique, non scripturaire."),
       ],
     },
@@ -1019,9 +1018,9 @@ export const raziPlaisirPessimisme: Chapitre = {
       question: "Que montre la phrase « ces états ne sont pas des plaisirs ou, s'ils le sont, ils sont extrêmement bas » ?",
       options: [
         o("Une disjonction rhétorique qui ferme toute sortie, sans engager Rāzī sur l'irréalité du plaisir.", "Le registre persuasif explique l'ambiguïté.", true),
-        o("Un aveu que le plaisir n'existe pas.", "Le texte ne permet pas de l'affirmer."),
-        o("Une citation d'Épicure.", "Rien de tel dans la source."),
-        o("Une prière.", "Elle est argumentative."),
+        o("Un aveu que le plaisir n'existe pas.", "Le texte ne permet pas de l'affirmer : l'épître hésite, et la position de Rāzī se lit dans ses œuvres philosophiques."),
+        o("Une démonstration que le plaisir sensoriel est irréel.", "L'épître est un texte moral, qui cherche à persuader plus qu'à démontrer."),
+        o("Une thèse de l'hédonisme ordinaire, que Rāzī approuve.", "Rāzī réfute cet hédonisme ; la phrase vise à détourner du plaisir sensoriel."),
       ],
     },
     {
@@ -1044,7 +1043,7 @@ export const raziPlaisirPessimisme: Chapitre = {
       question: "Quelle prémisse cachée Rāzī conteste-t-il dans l'argument d'Abū Bakr « Dieu est miséricordieux, donc Il n'a pas créé ce monde misérable » ?",
       options: [
         o("Un acte divin doit se conformer à la miséricorde et au bien (rationalisme moral).", "Rāzī la nie : Dieu fait ce qu'Il veut.", true),
-        o("Dieu existe.", "Il ne le conteste pas."),
+        o("Dieu est miséricordieux.", "Il ne le conteste pas ; il conteste que la miséricorde oblige Dieu."),
         o("Le monde est misérable.", "Il le concède, jusqu'au pessimisme extrême."),
         o("L'âme est éternelle.", "C'est une autre thèse d'Abū Bakr, non la prémisse cachée."),
       ],
@@ -1069,10 +1068,10 @@ export const raziPlaisirPessimisme: Chapitre = {
       id: "e36", niveau: 5, notions: ["theories"], type: "qcm",
       question: "Rāzī rejette-t-il la définition d'Abū Bakr (retour à l'état naturel) et celle d'Ibn Sīnā (perception du convenable) ?",
       options: [
-        o("Les deux : la première par le plaisir imprévu, la seconde parce que « plaisir » est plus clair que « convenable ».", "Le plaisir est un état perçu immédiatement, donc indéfinissable.", true),
-        o("Seulement la première.", "Il rejette aussi la seconde."),
-        o("Seulement la seconde.", "Il rejette aussi la première."),
-        o("Aucune des deux.", "Il les rejette toutes deux."),
+        o("Les deux : celle d'Abū Bakr par le plaisir imprévu, celle d'Ibn Sīnā parce que « plaisir » est plus clair que « convenable ».", "Le plaisir est un état perçu immédiatement, donc indéfinissable.", true),
+        o("Seulement celle d'Abū Bakr, qui nie la réalité du plaisir.", "Il rejette aussi celle d'Ibn Sīnā, qu'il juge moins claire que le défini."),
+        o("Seulement celle d'Ibn Sīnā, qui est trop vague.", "Il rejette aussi celle d'Abū Bakr, réfutée par le plaisir imprévu."),
+        o("Aucune des deux : il adopte celle d'Ibn Sīnā en la précisant.", "Il rejette les deux, et refuse toute définition."),
       ],
     },
     {
@@ -1087,7 +1086,7 @@ export const raziPlaisirPessimisme: Chapitre = {
       consigne: "p : le plaisir sensoriel n'est que la fin d'une douleur ; q : la fin d'une douleur n'est pas un bien positif ; r : le plaisir sensoriel ne peut fonder le bonheur. La forme est-elle valide ? Où se trouve la vraie difficulté ?",
     },
     {
-      id: "e39", niveau: 5, notions: ["trois-plaisirs"], type: "vraifaux", affirmation: "Pour Rāzī, plaisirs et perfections se confondent par définition.", juste: false, pourquoi: "Une perfection rend meilleur ; un plaisir est un état perçu. Ils se rencontrent souvent, mais en contexte moral il vaut mieux traiter les plaisirs sensoriels comme des plaisirs que comme des perfections." },
+      id: "e39", niveau: 5, notions: ["trois-plaisirs"], type: "vraifaux", affirmation: "Dans *al-Nafs wa-l-rūḥ*, Rāzī écrit qu'en réalité le plaisir et la perfection ne diffèrent pas : il appelle plaisir ce qui est agréable au corps, perfection ce qui l'est à l'esprit.", juste: true, pourquoi: "Ce qui est agréable conduit à la perfection de l'état de celui qui jouit, et ce qui est perfection est agréable : ce sont deux faces concomitantes. En contexte moral, il nomme pourtant les perfections du corps des plaisirs sensoriels, parce qu'elles sont éphémères." },
     {
       id: "e40", niveau: 5, notions: ["dilemme-omission"], type: "validite",
       premisses: ["p ∨ q", "p → r", "q → s", "r → t", "s → t"], conclusion: "t",

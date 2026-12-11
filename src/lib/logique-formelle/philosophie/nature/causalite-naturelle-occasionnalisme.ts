@@ -205,8 +205,8 @@ export const causaliteNaturelleOccasionnalisme: Chapitre = {
           b: "p",
           t: "Le Coran fournit aux ashʿarites ses points d'appui.",
         },
-        { b: "p", t: "« فَلَمْ تَقْتُلُوهُمْ وَلَٰكِنَّ ٱللَّهَ قَتَلَهُمْ وَمَا رَمَيْتَ إِذْ رَمَيْتَ وَلَٰكِنَّ ٱللَّهَ رَمَىٰ وَلِيُبْلِىَ ٱلْمُؤْمِنِينَ مِنْهُ بَلَآءً حَسَنًا إِنَّ ٱللَّهَ سَمِيعٌ عَلِيمٌ »  Traduction : « Ce n'est pas vous qui les avez tués, mais Dieu les a tués ; et ce n'est pas toi qui as lancé quand tu as lancé, mais Dieu a lancé, afin d'éprouver les croyants d'une belle épreuve de Sa part. Dieu est Audient et Connaissant. » (Coran 8:17)" },
-        { b: "p", t: "« وَٱللَّهُ خَلَقَكُمْ وَمَا تَعْمَلُونَ »  Traduction : « Alors que Dieu vous a créés, vous et ce que vous faites. » (Coran 37:96)" },
+        { b: "p", t: "« Ce n'est pas vous qui les avez tués, mais Dieu les a tués ; et ce n'est pas toi qui as lancé quand tu as lancé, mais Dieu a lancé, afin d'éprouver les croyants d'une belle épreuve de Sa part. Dieu est Audient et Connaissant. » (Coran 8:17 ; texte arabe dans « La contradiction »)" },
+        { b: "p", t: "« Alors que Dieu vous a créés, vous et ce que vous faites. » (Coran 37:96 ; texte arabe dans « Dieu, pouvoir et volonté chez al-Ījī »)" },
         { b: "p", t: "« ءَأَنتُمْ تَزْرَعُونَهُۥٓ أَمْ نَحْنُ ٱلزَّٰرِعُونَ »  Traduction : « Est-ce vous qui le faites croître, ou sommes-Nous celui qui le fait croître ? » (Coran 56:64, sur ce que l'on sème)" },
         {
           b: "rem",
@@ -267,7 +267,7 @@ export const causaliteNaturelleOccasionnalisme: Chapitre = {
         },
         {
           b: "piege",
-          titre: "« Si le feu était cause nécessaire, le coton brûlerait » ne prouve rien",
+          titre: "La régularité n'est pas la nécessité",
           t: "On ne peut pas déduire de « le coton brûle toujours au contact du feu » que « le feu est cause nécessaire de la brûlure ». Ce serait affirmer le conséquent : de « si $p$ alors $q$ » et de $q$, on ne tire pas $p$. La régularité est un fait ; la nécessité est une interprétation de ce fait. Ghazālī ne nie pas le fait.",
         },
         { b: "h", t: "Le possible et le scepticisme : le livre devenu enfant" },

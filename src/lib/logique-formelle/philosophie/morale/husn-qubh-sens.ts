@@ -64,7 +64,7 @@ export const husnQubhSens: Chapitre = {
           b: "cartes",
           items: [
             { titre: "1. Le beau", t: "Ce qui est beau à voir, surtout la beauté physique : un visage, un paysage. Sens esthétique." },
-            { titre: "2. Le parfait", t: "Ce qui est bien fait, maîtrisé, sans défaut (*muʾtqan*) : un ouvrage solide, un geste expert. Perfection technique." },
+            { titre: "2. Le parfait", t: "Ce qui est bien fait, maîtrisé, sans défaut (*mutqan*) : un ouvrage solide, un geste expert. Perfection technique." },
             { titre: "3. La bonne action", t: "Ce qui s'oppose à la faute (*sayyiʾa*) : une action droite, charitable. C'est le sens moral." },
             { titre: "4. Le désiré", t: "Ce qui est voulu, recherché. Pour al-Rāghib al-Aṣfahānī : ce que l'on désire par l'intellect, par la passion ou par les sens." },
           ],
@@ -423,20 +423,7 @@ export const husnQubhSens: Chapitre = {
         { b: "h", t: "Les arguments de chaque camp, en bref" },
         {
           b: "p",
-          t: "Chaque camp a des raisons, que les chapitres suivants développent. Du côté ashʿarite, trois piliers (selon la reconstruction qu'en propose la thèse de référence) :",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "La ligne est nette entre le Créateur, nécessaire, et la créature, contingente.",
-            "L'intellect peut qualifier de bon ou de mauvais selon des perspectives, mais ne connaît pas la valeur ultime, que seule la révélation donne.",
-            "Le contingent change : la valeur ne peut donc être intrinsèque ; bénéfice et dommage sont relatifs ; le vrai bénéfice est l'obéissance à Dieu, le vrai dommage la désobéissance.",
-          ],
-        },
-        {
-          b: "p",
-          t: "Cela se reconstruit en un argument de la contingence de la valeur : ce qui est changeant n'est pas intrinsèque ; le bénéfice et le dommage changent selon les cas ; donc les valeurs fondées sur eux ne sont pas intrinsèques. Version fondée sur le commandement divin : les valeurs ultimes sont les injonctions divines ; seul Dieu les donne ; donc le bien est l'obéissance, le mal la désobéissance. La justification la plus simple est de statut : Dieu est créateur et propriétaire, nous sommes créés et serviteurs. Les ressources de cet argument (la contrainte et le choix) sont étudiées dans « Al-Ījī : la raison ne fonde pas la valeur ».",
+          t: "Chaque camp a des raisons, que les chapitres suivants développent. Du côté ashʿarite, le raisonnement de la contingence (Dieu seul est nécessaire, les valeurs sont des attributs de ce qui est contingent, donc elles dépendent du choix divin, que seule la révélation fait connaître) est déroulé en six pas dans « L'éthique du kalām : cadre, sources et auteurs », section « Typologie des théories éthiques du kalām ». Le changement du bénéfice et du dommage d'un cas à l'autre en est le versant ordinaire : ce qui varie n'est pas intrinsèque, et le seul bénéfice ultime est l'obéissance. La justification la plus simple est de statut : Dieu est créateur et propriétaire, nous sommes créés et serviteurs. Ses ressources (la contrainte et le choix) sont étudiées dans « Al-Ījī : la raison ne fonde pas la valeur ».",
         },
         {
           b: "p",
@@ -445,11 +432,7 @@ export const husnQubhSens: Chapitre = {
         {
           b: "rem",
           titre: "Le dilemme d'Euthyphron",
-          t: "L'objection classique à toute théorie du commandement divin est le dilemme de Platon (*Euthyphron*) : une chose est-elle bonne parce que Dieu l'ordonne, ou Dieu l'ordonne-t-il parce qu'elle est bonne ? Dans le premier cas, la valeur semble arbitraire ; dans le second, elle précède Dieu. Il est traité dans « Métaéthique, valeurs et faits » ; l'enjeu pour la théologie islamique est que la position ashʿarite prend la première branche et en assume le caractère contrefactuel (Dieu aurait pu ordonner autrement), tandis que la position muʿtazilite prend la seconde, mais rattache la valeur à l'intellect que Dieu a donné.",
-        },
-        {
-          b: "p",
-          t: "Le travail contemporain sur le sujet se situe dans cette discussion : John Hare, *God's Command* (Oxford, 2015) consacre un chapitre à ʿAbd al-Jabbār, à al-Ashʿarī et à al-Māturīdī ; Mariam al-Attar, *Islamic Ethics: Divine Command Theory in Arabo-Islamic Thought* (Routledge, 2010), étudie la théorie du commandement divin dans la pensée arabo-islamique.",
+          t: "Le dilemme de Platon (une chose est-elle bonne parce que Dieu l'ordonne, ou Dieu l'ordonne-t-il parce qu'elle est bonne ?) est traité dans « Métaéthique, valeurs et faits ». Les ashʿarites prennent la première branche et en assument le contrefactuel (Dieu aurait pu ordonner autrement) ; les muʿtazilites la seconde, en rattachant la valeur à l'intellect que Dieu a donné.",
         },
         {
           b: "retenir",
@@ -495,7 +478,7 @@ export const husnQubhSens: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La lecture dominante de l'éthique ashʿarite, chez Majid Fakhry (*Ethical Theories in Islam*, 1991), George Hourani (*Reason and Tradition in Islamic Ethics*, 1985) et Eric L. Ormsby (*Theodicy in Islamic Thought*, 1984), fait dépendre les ashʿarites entièrement du commandement divin pour connaître ḥusn et qubḥ ; elle parle d'un volontarisme « rigide » et d'une stagnation du dogme éthique. La thèse de référence de ce chapitre (Mohammad Makdod, Université Ibn Haldun, Istanbul, 2022, consacrée aux arguments éthiques d'al-Ījī face aux muʿtazilites) la juge trop absolue : elle confond les trois sens.",
+          t: "La lecture dominante (Fakhry, Hourani, Ormsby), qui fait dépendre les ashʿarites entièrement du commandement divin pour connaître ḥusn et qubḥ, est présentée et discutée dans « L'éthique du kalām : cadre, sources et auteurs », section « Historiographie : Fakhry, Hourani, Shihadeh, Hare ». Ce chapitre en donne la clé : elle confond les trois sens, alors que la négation ashʿarite ne porte que sur le troisième.",
         },
         {
           b: "retenir",
@@ -549,7 +532,7 @@ export const husnQubhSens: Chapitre = {
       type: "qcm",
       question: "Dans « un ouvrage ḥasan », au sens de bien fait, maîtrisé, sans défaut, quel sens lexical de ḥasan est employé ?",
       options: [
-        o("Le parfait, le maîtrisé (muʾtqan).", "Un ouvrage bien fait est parfait au sens technique : c'est le deuxième sens lexical.", true),
+        o("Le parfait, le maîtrisé (mutqan).", "Un ouvrage bien fait est parfait au sens technique : c'est le deuxième sens lexical.", true),
         o("Le beau à voir.", "Le premier sens est esthétique ; il s'agit ici de la réussite de l'exécution, non de l'apparence."),
         o("La bonne action opposée à la faute.", "Une œuvre n'est pas une action morale opposée à la faute (sayyiʾa)."),
         o("Le désiré par les sens.", "Le critère de la phrase n'est pas le désir qu'on en a, mais l'absence de défaut."),

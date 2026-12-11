@@ -19,7 +19,7 @@ export const pretentionValidite: Chapitre = {
     { id: "irrefutabilite", nom: "L'irréfutabilité de la prétention à la validité et l'impossibilité d'y renoncer" },
     { id: "hosle", nom: "L'argument réflexif de Hösle, la validité intermédiaire et la fausse alternative" },
     { id: "pratique", nom: "L'argument pratique de Habermas et la réponse de Panis" },
-    { id: "histoire", nom: "L'argument historique et culturel, l'hubris, les deux traditions" },
+    { id: "histoire", nom: "L'argument historique et culturel, la critique génétique, les deux traditions" },
     { id: "antirationalisme", nom: "Anti-rationalisme radical, autoréfutation et conscience déchirée" },
   ],
   sections: [
@@ -30,7 +30,7 @@ export const pretentionValidite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "En 1905, un jeune employé de l'office des brevets de Berne publie une série d'articles dont l'un propose de repenser l'espace et le temps. Il ne se contente pas de poser une hypothèse pour s'amuser : il soutient que sa théorie doit être acceptée, et que les conceptions concurrentes doivent être abandonnées. Une quinzaine d'années plus tard, lorsque le comité Nobel couronne Einstein (en 1921), c'est pour la loi de l'effet photoélectrique, et la relativité n'est pas citée dans le motif du prix. Pendant ce temps, Einstein combat des adversaires précis, dont le physicien allemand Max Abraham, qui défendait une autre théorie de l'électron et critiquait sa théorie de la gravitation. Or Einstein savait que sa théorie n'était qu'un état du savoir : il a cherché toute sa vie une théorie plus générale. Il **prétendait** donc à la validité tout en sachant son savoir provisoire. Le chapitre part de cette situation, qui est celle de tout énoncé sérieux.",
+          t: "En 1905, un jeune employé de l'office des brevets de Berne publie une série d'articles dont l'un propose de repenser l'espace et le temps. Il ne se contente pas de poser une hypothèse pour s'amuser : il soutient que sa théorie doit être acceptée, et que les conceptions concurrentes doivent être abandonnées. Quand le comité Nobel couronne Einstein, c'est le prix de physique de 1921 (décerné en 1922), pour la loi de l'effet photoélectrique : la relativité n'est pas citée dans le motif du prix. Entre-temps, Einstein combat des adversaires précis, dont le physicien allemand Max Abraham, qui défendait une autre théorie de l'électron et critiquait sa théorie de la gravitation. Or Einstein savait que sa théorie n'était qu'un état du savoir : il a cherché toute sa vie une théorie plus générale. Il **prétendait** donc à la validité tout en sachant son savoir provisoire. Le chapitre part de cette situation, qui est celle de tout énoncé sérieux.",
         },
         {
           b: "rem",
@@ -68,7 +68,7 @@ export const pretentionValidite: Chapitre = {
         {
           b: "def",
           titre: "savoir fini",
-          t: "Un savoir est **fini** quand il est (a) **faillible** (susceptible d'être révisé un jour) ou (b) **déjà réfuté**. Tout savoir actuel est fini dans l'un des deux sens ; la thèse de la finitude cognitive est étudiée dans « Finitude cognitive et faillibilisme ».",
+          t: "Un savoir est **fini** quand il n'est pas absolument fondé : on ne peut dire avec certitude qu'il serait acceptable par tout être rationnel, partout et toujours. Le mot ne veut pas dire « achevé » ni « réfuté ». La thèse de la finitude cognitive, ses arguments et le dilemme qu'elle soulève sont étudiés dans « Finitude cognitive et faillibilisme » ; on n'en retient ici que ce qu'il faut pour poser la question.",
         },
         {
           b: "p",
@@ -82,7 +82,7 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Supposer n'est pas affirmer, mais ce n'est pas rien" },
         {
           b: "p",
-          t: "Les hypothèses (« Supposons que… », « Imaginons que… ») suspendent le jugement de validité : on ne dit pas que c'est le cas. Elles portent pourtant une **prétention minimale** : celle d'avoir légitimement le statut d'axiome ou de postulat. Proposer de poser un énoncé comme point de départ est un acte critiquable. L'axiome est-il **indépendant** (non déductible des autres) ? Est-il **nécessaire** pour obtenir le système visé ? Le cinquième postulat d'Euclide, celui des parallèles, en est l'illustration : on a longtemps cherché à le déduire des autres, et les géométries non euclidiennes ont montré qu'il en est indépendant, donc qu'il ne pouvait pas s'en passer pour la géométrie euclidienne (voir « Théories et modèles » dans la logique « Logique des prédicats » pour l'indépendance d'un axiome). La prétention de l'hypothèse est donc différente de celle de l'assertion : elle porte sur son **rôle** dans le système, non sur son acceptabilité pour tous.",
+          t: "Les hypothèses (« Supposons que… », « Imaginons que… ») suspendent le jugement de validité : on ne dit pas que c'est le cas. Elles portent pourtant une **prétention minimale** : celle d'avoir légitimement le statut d'axiome ou de postulat. Proposer de poser un énoncé comme point de départ est un acte critiquable. L'axiome est-il **indépendant** (non déductible des autres) ? Est-il **nécessaire** pour obtenir le système visé ? Le cinquième postulat d'Euclide, celui des parallèles, en est l'illustration : on a longtemps cherché à le déduire des autres, et les géométries non euclidiennes ont montré qu'il en est indépendant : on ne peut le retrancher sans perdre la géométrie euclidienne (voir « Théories et modèles » dans la logique « Logique des prédicats » pour l'indépendance d'un axiome). La prétention de l'hypothèse est donc différente de celle de l'assertion : elle porte sur son **rôle** dans le système, non sur son acceptabilité pour tous.",
         },
         {
           b: "retenir",
@@ -120,8 +120,8 @@ export const pretentionValidite: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Il agit intentionnellement", t: "L'énoncé doit être intentionnel. Ce qu'on dit en dormant, ou par un réflexe, n'est pas une prédication assertive. Habermas ajoute qu'on ne peut imputer à un interlocuteur des déterminations causales inconscientes et en même temps le traiter comme un partenaire de discussion (*Théorie de l'agir communicationnel*)." },
-            { titre: "Il croit ce qu'il dit", t: "Le locuteur idéal est sincère : il tient pour valide ce qu'il avance. On ne peut donc évaluer un énoncé comme émis par un menteur : dès qu'on découvre que le locuteur ne croit pas à son discours, on cesse de chercher la validité du contenu et l'on cherche ses motifs. L'objet que l'on évalue inclut ainsi, d'une certaine façon, une croyance, ce qui alimente le débat sur les porteurs de vérité." },
+            { titre: "Il agit intentionnellement", t: "L'énoncé doit être intentionnel. Ce qu'on dit en dormant, ou par un réflexe, n'est pas une prédication assertive. On ne peut d'ailleurs traiter quelqu'un comme un partenaire de discussion tout en n'y voyant que le jouet de causes qu'il ignore." },
+            { titre: "Il croit ce qu'il dit", t: "Le locuteur idéal est sincère : il tient pour valide ce qu'il avance. On ne peut donc évaluer un énoncé comme émis par un menteur : dès qu'on découvre que le locuteur ne croit pas à son discours, on se met à chercher ses motifs plutôt que la validité du contenu. L'objet que l'on évalue inclut ainsi, d'une certaine façon, une croyance, ce qui alimente le débat sur les porteurs de vérité." },
             { titre: "Il veut convaincre par de bonnes raisons", t: "Son intention est de formuler des énoncés acceptables par tout être rationnel : il vise l'adhésion d'interlocuteurs rationnels, donc un accord au terme d'une discussion rationnelle. Il doit pouvoir expliciter ses raisons devant des objections pertinentes. Celui qui souhaite seulement que ce qu'il dit soit vrai, sans raison de le croire, est exclu." },
           ],
         },
@@ -148,7 +148,7 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Transcendantal ou seulement inévitable ?" },
         {
           b: "p",
-          t: "Karl-Otto Apel tient ce présupposé pour **transcendantal** : au sens de Kant, c'est une condition de possibilité de toute évaluation. Sans locuteur supposé qui prétend, aucun jugement de validité n'aurait de sens. Panis refuse cette étiquette. Les conditions de possibilité de l'évaluation sont pour lui l'**intelligibilité** de l'énoncé et son **incarnation linguistique** (il faut une phrase d'une langue) ; le locuteur idéal est, lui, une **conséquence** de la volonté d'évaluer, non sa condition. Mais il admet que ce présupposé est **inévitable** : dès qu'on évalue une prédication, on le fait. Le désaccord porte sur le statut du présupposé, non sur son rôle (le chapitre « Prédication et prétention à la validité » en donne la comparaison des ordres de dépendance).",
+          t: "Karl-Otto Apel tient ce présupposé pour **transcendantal** : au sens de Kant, une condition de possibilité de toute évaluation. Panis refuse cette étiquette : les conditions de possibilité sont pour lui l'intelligibilité de l'énoncé et son incarnation linguistique, et le locuteur idéal est une **conséquence** de la volonté d'évaluer. Il admet toutefois que ce présupposé est **inévitable** : dès qu'on évalue une prédication, on le fait. Le désaccord porte sur le statut du présupposé, non sur son rôle ; la comparaison des ordres de dépendance est dans « Prédication et prétention à la validité ».",
         },
         {
           b: "retenir",
@@ -183,7 +183,7 @@ export const pretentionValidite: Chapitre = {
         {
           b: "rem",
           titre: "un énoncé religieux émet une prétention que l'on peut examiner",
-          t: "L'exemple d'Hénoch est biblique, mais la leçon vaut pour tout énoncé religieux, y compris ceux de l'islam : affirmer qu'un prophète a été envoyé, ou qu'un texte vient de Dieu, c'est émettre une prétention, que l'on peut examiner à part, avec ses raisons, sans que cet examen préjuge du résultat. Le Coran lui-même, face à ceux qui revendiquent le salut pour leur seule communauté, leur demande de produire leur preuve : قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ إِن كُنتُمْ صَٰدِقِينَ (2:111), « Dis : Apportez votre preuve, si vous êtes véridiques. » Le verset traite la prétention comme une prise de position **critiquable** : qui affirme doit pouvoir produire un *burhān*. Le principe s'applique de la même manière à celui qui parle au nom de l'islam, qui doit pouvoir répondre de ses affirmations devant des interlocuteurs qui ne les admettent pas d'avance.",
+          t: "L'exemple d'Hénoch est biblique, mais la leçon vaut pour tout énoncé religieux, y compris ceux de l'islam : affirmer qu'un prophète a été envoyé, ou qu'un texte vient de Dieu, c'est émettre une prétention, que l'on peut examiner à part, avec ses raisons, sans que cet examen préjuge du résultat. Le Coran traite ainsi la prétention d'autrui comme une prise de position **critiquable** : à ceux qui revendiquent le salut pour leur seule communauté, il demande : « Dis : Apportez votre preuve, si vous êtes véridiques. » (2:111 ; verset en arabe et commentaire dans « Débattre : l'art de la controverse »). Qui affirme doit pouvoir produire un *burhān*, y compris celui qui parle au nom de l'islam devant des interlocuteurs qui n'admettent pas ses affirmations d'avance.",
         },
         { b: "h", t: "L'objection de Panis à la méthode pragmatique" },
         {
@@ -217,7 +217,7 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Une liste jamais close" },
         {
           b: "p",
-          t: "La prétention à l'accord rationnel est implicite depuis toujours ; elle n'a été explicitée que récemment. Le concept de validité n'est donc pas achevé. Hilary Putnam (*Raison, vérité et histoire*, 1981) en a fait un argument général : on ne connaît pas à l'avance toutes les conditions de vérité d'une phrase. Panis en tire une alternative.",
+          t: "La prétention à l'accord rationnel est implicite depuis toujours ; elle n'a été explicitée que récemment. Le concept de validité n'est donc pas achevé. Panis s'appuie sur une remarque de Hilary Putnam (*Raison, vérité et histoire*, 1981) : on ne connaît pas à l'avance toutes les conditions de vérité d'une phrase. Il en tire une alternative.",
         },
         {
           b: "cartes",
@@ -256,7 +256,7 @@ export const pretentionValidite: Chapitre = {
           b: "argument",
           premisses: ["p → q", "q → r", "r → s"],
           conclusion: "p → s",
-          legende: "$p$ : j'avance un énoncé comme valide ; $q$ : je cherche à convaincre des interlocuteurs ; $r$ : je cherche un accord obtenu par de bonnes raisons (non par émotion ou par menace) ; $s$ : je prétends à la justification rationnelle (ce que Habermas appelle la prétention à la rationalité). La forme est un enchaînement d'implications, donc valide ; ce sont les prémisses qui se discutent.",
+          legende: "$p$ : j'avance un énoncé comme valide ; $q$ : je cherche à convaincre des interlocuteurs ; $r$ : je cherche un accord obtenu par de bonnes raisons (non par émotion ou par menace) ; $s$ : je prétends à la justification rationnelle. La forme est un enchaînement d'implications, donc valide ; ce sont les prémisses qui se discutent.",
         },
         {
           b: "p",
@@ -274,17 +274,17 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Seconde chaîne : de la reconnaissance à l'universalité" },
         {
           b: "p",
-          t: "Si l'on prétend convaincre par de bonnes raisons, on suppose un **auditoire capable de reconnaître les bonnes raisons** : des êtres rationnels. Donc la prétention à la validité est une prétention à convaincre **tout** être rationnel : c'est une prétention à l'**universalité**, que la section suivante examine. Habermas la rattache à l'auditoire de la communauté d'interprétation : celui qui parle s'adresse à tous ceux qui pourraient comprendre et juger.",
+          t: "Si l'on prétend convaincre par de bonnes raisons, on suppose un **auditoire capable de reconnaître les bonnes raisons** : des êtres rationnels. Donc la prétention à la validité est une prétention à convaincre **tout** être rationnel : c'est une prétention à l'**universalité**, que la section suivante examine. Celui qui parle s'adresse ainsi à tous ceux qui pourraient comprendre et juger.",
         },
         { b: "h", t: "Les conditions non discursives de l'accord" },
         {
           b: "def",
           titre: "situation idéale de parole",
-          t: "La **situation idéale de parole** désigne l'ensemble des conditions non discursives d'un accord rationnel : **absence de menaces**, **égalité de parole**, **liberté** de contester. Elle ne désigne pas une situation réalisée : celui qui discute prétend, au moins implicitement, qu'elle est satisfaite.",
+          t: "La **situation idéale de parole** est l'ensemble des conditions d'égalité et de liberté d'un dialogue rationnel (absence de menaces, parole égale, liberté de contester ; la liste complète de Habermas est dans « Débattre : l'art de la controverse »). Elle n'est pas une situation réalisée : celui qui discute prétend, au moins implicitement, qu'elle l'est.",
         },
         {
           b: "p",
-          t: "Pour Habermas (*Morale et communication*, 1983), les normes du discours contiennent ainsi une hypothèse **pratique** : la pragmatique mène à la philosophie morale et politique, et elle est le point de départ d'une théorie critique de la société. Le rôle de cette situation dans la discussion rationnelle, avec le principe de discussion et l'objection de circularité, est traité dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve ». Pour l'éthique de la discussion, voir « Débattre : l'art de la controverse » (logique « Argumentation formelle »).",
+          t: "Pour Habermas (*Morale et communication*, 1983), les normes du discours contiennent ainsi une hypothèse **pratique** : la pragmatique mène à la philosophie morale et politique, et elle est le point de départ d'une théorie critique de la société. Le rôle de cette situation dans la discussion rationnelle, avec le principe de discussion et l'objection de circularité, est traité dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » et, pour l'éthique de la discussion, dans « Débattre : l'art de la controverse » (logique « Argumentation formelle »).",
         },
         { b: "h", t: "Acceptabilité n'est pas absence d'objection" },
         {
@@ -294,7 +294,7 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Validité et réussite illocutoire : une relation à trois termes" },
         {
           b: "p",
-          t: "Si la validité suppose la reconnaissance, une position valide a **réussi son but illocutoire** (elle a convaincu, ou elle mérite de le faire). On passe ainsi de la vérité-correspondance, relation binaire entre un sujet et un objet (un énoncé et un fait), à une relation **ternaire** : un sujet, des arguments et un co-sujet. Cette thèse fait de la validité une affaire d'échange de raisons plutôt que de simple miroir du monde ; la vérité-correspondance est présentée dans « Ce qui rend vrai » (logique « Vérifacteurs : ce qui rend vrai »).",
+          t: "Si la validité suppose la reconnaissance, une position valide a **réussi son but illocutoire** (elle a convaincu, ou elle mérite de le faire). On passe ainsi de la vérité-correspondance, relation binaire entre un sujet et un objet (un énoncé et un fait), à une relation **ternaire** : un sujet, des arguments et un co-sujet. Cette thèse fait de la validité une affaire d'échange de raisons plutôt que de simple miroir du monde ; la vérité-correspondance est présentée dans « Ce qui rend vrai » (logique « Vérifacteurs : ce qui rend vrai »). Ne la confonds pas avec la relation à trois termes de la communication (locuteur, ce dont il parle, auditoire) décrite dans « Prédication et prétention à la validité ».",
         },
         { b: "h", t: "Le bilan : sept prétentions d'accompagnement" },
         {
@@ -361,7 +361,7 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Ce que l'universalité n'exige pas" },
         {
           b: "p",
-          t: "Première erreur : croire qu'il faut que les bonnes raisons soient **préservées** en tout temps et en tout lieu. Objection : les documents sur tel événement récent disparaîtront un jour, et, selon un récit répandu, des papiers de Riemann auraient été détruits après sa mort ; des preuves se perdent. Réponse : l'acceptabilité rationnelle découle des bonnes raisons **disponibles**. Une proposition peut être inacceptable à un moment T1 et acceptable à un moment T2, quand on dispose de nouvelles raisons. Tous les êtres rationnels sont **supposés** avoir accès aux raisons disponibles ; exiger la permanence des preuves est absurde et n'est pas ce que veut la prétention.",
+          t: "Première erreur : croire qu'il faut que les bonnes raisons soient **préservées** en tout temps et en tout lieu. Objection : les documents sur tel événement récent disparaîtront un jour ; des preuves se perdent. Réponse : l'acceptabilité rationnelle découle des bonnes raisons **disponibles**. Une proposition peut être inacceptable à un moment T1 et acceptable à un moment T2, quand on dispose de nouvelles raisons. Tous les êtres rationnels sont **supposés** avoir accès aux raisons disponibles ; exiger la permanence des preuves est absurde et n'est pas ce que veut la prétention.",
         },
         {
           b: "p",
@@ -403,12 +403,12 @@ export const pretentionValidite: Chapitre = {
         {
           b: "piege",
           titre: "inévitable n'est pas nécessairement satisfait",
-          t: "Une prétention peut être **inévitablement émise** sans être **nécessairement satisfaite**. Conclure de « on prétend à X » à « il faut obtenir X » est un saut. Kant en donne l'exemple dans les *Prolégomènes* (1783) : la raison pure tend infailliblement vers un « principe du tout », vers l'inconditionné, mais ce principe n'est pas indispensable à la connaissance et ne peut être atteint. La tendance est inévitable ; sa satisfaction ne l'est pas. Panis appliquera cela à la prétention à l'universalité (section « Anti-rationalisme et autoréfutation »).",
+          t: "Une prétention peut être **inévitablement émise** sans être **nécessairement satisfaite**. Conclure de « on prétend à X » à « il faut obtenir X » est un saut. Kant en donne l'exemple dans les *Prolégomènes* (1783) : la raison tend inévitablement vers l'inconditionné, vers la totalité des conditions, mais cette totalité n'est pas indispensable à la connaissance et ne peut être atteinte. La tendance est inévitable ; sa satisfaction ne l'est pas. Panis appliquera cela à la prétention à l'universalité (section « Anti-rationalisme et autoréfutation »).",
         },
         {
           b: "ex",
           titre: "universalité et portée du message : une remarque apologétique",
-          t: "Le Coran déclare que le prophète est envoyé à tous les hommes : وَمَآ أَرْسَلْنَٰكَ إِلَّا كَآفَّةً لِّلنَّاسِ بَشِيرًا وَنَذِيرًا (34:28), « Nous ne t'avons envoyé qu'à l'humanité tout entière, annonciateur et avertisseur. » Il s'agit de la **portée de la destination** d'un message : à qui il s'adresse. Ce n'est pas encore la prétention à l'universalité au sens de ce chapitre, qui porte sur l'**acceptabilité des raisons** : un message adressé à tous prétend que ses raisons, présentées à tout être rationnel, devraient être reconnues. Les deux se rejoignent, mais ne se confondent pas, et la seconde n'est pas établie par la première : il reste à produire les raisons (voir « Témoignage, miracle et preuves de la prophétie en islam »).",
+          t: "Le Coran déclare que le prophète est envoyé à tous les hommes : وَمَآ أَرْسَلْنَٰكَ إِلَّا كَآفَّةً لِّلنَّاسِ بَشِيرًا وَنَذِيرًا وَلَٰكِنَّ أَكْثَرَ ٱلنَّاسِ لَا يَعْلَمُونَ (34:28), « Nous ne t'avons envoyé qu'à l'humanité tout entière, annonciateur et avertisseur ; mais la plupart des gens ne savent pas. » Il s'agit de la **portée de la destination** d'un message : à qui il s'adresse. Ce n'est pas encore la prétention à l'universalité au sens de ce chapitre, qui porte sur l'**acceptabilité des raisons** : un message adressé à tous prétend que ses raisons, présentées à tout être rationnel, devraient être reconnues. Les deux se rejoignent, mais ne se confondent pas, et la seconde n'est pas établie par la première : il reste à produire les raisons (voir « Témoignage, miracle et preuves de la prophétie en islam »).",
         },
         {
           b: "retenir",
@@ -417,7 +417,7 @@ export const pretentionValidite: Chapitre = {
             "Trois degrés : forme universelle (quantité logique), acceptabilité universelle (portée de la validité), validité absolue (portée du contenu). Les deux premiers sont indépendants.",
             "Elle n'exige ni la préservation éternelle des preuves (raisons disponibles), ni l'absence totale d'objections.",
             "Elle reste ambitieuse : elle suppose une justification absolue ; Habermas parle d'une prétention « ici et maintenant » et de l'esprit « provincial ».",
-            "On peut inévitablement la prétendre sans devoir la satisfaire nécessairement (Kant, le principe du tout).",
+            "On peut inévitablement la prétendre sans devoir la satisfaire nécessairement (Kant et l'inconditionné).",
           ],
         },
       ],
@@ -429,7 +429,7 @@ export const pretentionValidite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Supposons qu'on veuille se libérer de toute prétention à la validité, pour échapper à l'ambition de l'universalité. Est-ce possible ? Panis examine trois arguments : un argument logique (renoncer est autocontradictoire), un argument pratique (renoncer est intenable), et l'argument de Habermas (agir suppose un savoir absolument fondé). Les trois visent d'abord la prétention à la validité **en général**, puis la prétention à l'**universalité**.",
+          t: "Supposons qu'on veuille se libérer de toute prétention à la validité, pour échapper à l'ambition de l'universalité. Est-ce possible ? Panis examine quatre arguments : un argument logique (renoncer est autocontradictoire), un argument pratique (renoncer est intenable), l'argument réflexif de Hösle (pour l'universalité) et celui de Habermas (agir suppose un savoir absolument fondé). Les trois visent d'abord la prétention à la validité **en général**, puis la prétention à l'**universalité**.",
         },
         { b: "h", t: "L'argument d'irréfutabilité" },
         {
@@ -479,17 +479,11 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "L'argument réflexif de Hösle pour l'universalité" },
         {
           b: "p",
-          t: "Vittorio Hösle prolonge l'argument logique du général au cas de l'**universalité**. Renoncer à prétendre à l'acceptabilité universelle reviendrait à admettre que toute proposition est susceptible d'être fausse ailleurs ou plus tard, c'est-à-dire que toute proposition est hypothétique. Or « Toute proposition est hypothétique » s'applique à elle-même : elle se relativise et contredit son contenu. Donc il existe des propositions universellement acceptables. Karl-Otto Apel (1975) et Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985) défendent des arguments de la même famille, limités à l'autocontradiction pragmatique ou performative.",
-        },
-        {
-          b: "argument",
-          premisses: ["p ∨ q", "q → ¬q"],
-          conclusion: "p",
-          legende: "$p$ : il existe des propositions universellement acceptables ; $q$ : toute proposition est seulement hypothétique. La seconde prémisse dit que $q$ s'applique à elle-même et se détruit ; elle équivaut à $¬q$. La forme est valide (syllogisme disjonctif) ; c'est le sens de « hypothétique » qui est en cause.",
+          t: "Vittorio Hösle prolonge l'argument logique du général au cas de l'**universalité**. Renoncer à prétendre à l'acceptabilité universelle reviendrait à admettre que toute proposition est susceptible d'être fausse ailleurs ou plus tard, c'est-à-dire que toute proposition est hypothétique. Or « Toute proposition est hypothétique » s'applique à elle-même : elle se relativise et contredit son contenu. Donc il existe des propositions universellement acceptables. Karl-Otto Apel et Wolfgang Kuhlmann (*Reflexive Letztbegründung*, 1985) défendent des arguments de la même famille, limités à l'autocontradiction pragmatique ou performative.",
         },
         {
           b: "p",
-          t: "Panis y trouve un sophisme sur le mot **hypothétique**. « Toute proposition peut être fausse » n'équivaut pas à « toute proposition est hypothétique **au sens** où elle n'a pas plus de valeur que son contraire ». Hösle réduit implicitement le non-hypothétique à l'absolu. Cet argument réflexif est de la même famille que « Il n'y a pas de vérité absolue » appliqué à lui-même. Le dilemme sur le mot « hypothétique » et la discussion de la preuve réflexive sont exposés dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve » et dans « Justifier une thèse : de la preuve à la démonstration dialectique » ; on n'y revient pas. Ce qui s'en dégage ici est un concept nouveau.",
+          t: "Panis y trouve un sophisme sur le mot **hypothétique**. « Toute proposition peut être fausse » n'équivaut pas à « toute proposition est hypothétique **au sens** où elle n'a pas plus de valeur que son contraire ». Hösle réduit implicitement le non-hypothétique à l'absolu. La forme de l'argument est valide (un syllogisme disjonctif) ; le défaut est dans le sens de « hypothétique ». Le dilemme de Panis sur ce mot est exposé dans « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve », et la preuve réflexive dans « Justifier une thèse : de la preuve à la démonstration dialectique » ; on n'y revient pas. Ce qui s'en dégage ici est un concept nouveau.",
         },
         {
           b: "def",
@@ -507,17 +501,11 @@ export const pretentionValidite: Chapitre = {
         { b: "h", t: "Une fausse alternative" },
         {
           b: "p",
-          t: "Absolutistes et relativistes partagent le postulat : *ou bien l'absolutisme, ou bien le relativisme*. Chacun grossit les traits de l'adversaire sans questionner l'alternative (Lakatos, *Histoire et méthodologie des sciences* ; Claudine Tiercelin, *Le doute en question*, 2005). L'absolutiste réfute le relativisme (incohérent) et en conclut à l'absolutisme ; le relativiste montre l'impossibilité de l'absolutisme et en conclut au relativisme. Même stratégie, par exclusion.",
-        },
-        {
-          b: "argument",
-          premisses: ["p ∨ q", "¬q"],
-          conclusion: "p",
-          legende: "$p$ : l'absolutisme est vrai ; $q$ : le relativisme est vrai. L'absolutiste réfute $q$ et conclut à $p$ ; le relativiste réfute $p$ et conclut à $q$ (même schéma, inversé). La forme est valide, mais la première prémisse, la disjonction, est fausse s'il existe une troisième voie : la validité intermédiaire.",
+          t: "Absolutistes et relativistes partagent le postulat : *ou bien l'absolutisme, ou bien le relativisme*. Chacun grossit les traits de l'adversaire sans questionner l'alternative (Lakatos, *Histoire et méthodologie des sciences* ; Claudine Tiercelin, *Le doute en question*, 2005). L'absolutiste réfute le relativisme (incohérent) et en conclut à l'absolutisme ; le relativiste montre l'impossibilité de l'absolutisme et en conclut au relativisme. Même stratégie, par exclusion : chacun réfute l'adversaire et en conclut à sa propre thèse. Mais l'inférence n'est bonne que si la disjonction est exhaustive ; la validité intermédiaire montre qu'il existe une troisième voie. La même fausse alternative est analysée dans « Finitude cognitive et faillibilisme ».",
         },
         {
           b: "p",
-          t: "Suggérer une **troisième voie** remet en cause simultanément leurs deux argumentations. Lakatos reproche au scepticisme de ne pas avoir réfuté le justificationnisme, mais d'avoir seulement nié qu'il y ait de la connaissance prouvée, ce qui ouvre la porte à l'irrationalisme. Les réponses à l'alternative sont développées dans « Scepticisme, doute et relativisme ».",
+          t: "Suggérer une **troisième voie** remet en cause simultanément leurs deux argumentations. Les réponses à l'alternative, côté sceptique, sont développées dans « Scepticisme, doute et relativisme ».",
         },
         { b: "h", t: "L'argument pratique de Habermas : agir suppose un savoir absolument fondé" },
         {
@@ -551,7 +539,7 @@ export const pretentionValidite: Chapitre = {
             { titre: "Morale", t: "Des normes éthiques non absolument fondées seraient à la merci de la contestation." },
             { titre: "Politique", t: "Des normes publiques instables ouvrent la voie à l'arbitraire autoritaire." },
             { titre: "Scientifique", t: "La science a longtemps exigé une connaissance prouvée (Lakatos)." },
-            { titre: "Culturelle", t: "La culture occidentale tend vers un savoir de moins en moins dépendant du contexte (voyages d'Hérodote, Lumières) ; Habermas lie à notre compréhension occidentale du monde une prétention à l'universalité ; Dewey voit dans la philosophie classique l'ambition de démontrer une réalité ultime (*Reconstruction en philosophie*, 1920)." },
+            { titre: "Culturelle", t: "La culture occidentale tend vers un savoir de moins en moins dépendant du contexte ; Habermas lie à notre compréhension occidentale du monde une prétention à l'universalité ; Dewey voit dans la philosophie classique l'ambition de démontrer une réalité ultime (*Reconstruction en philosophie*, 1920)." },
           ],
         },
         { b: "h", t: "Récapitulatif : une antinomie" },
@@ -600,12 +588,12 @@ export const pretentionValidite: Chapitre = {
         {
           b: "ex",
           titre: "l'examen et le pont",
-          t: "Un étudiant investit des semaines de travail pour un examen dont il n'est pas sûr de la réussite : son action n'est pas absurde, parce qu'il ne croit pas qu'elle réussira à coup sûr, mais qu'elle est la meilleure voie connue. Un piéton traverse un pont qu'il ne tient pas pour absolument sûr : il ne le fait pas parce que son action serait absolument fondée, mais parce qu'il ne connaît pas de meilleure solution (le détour par l'autre rive est trop long, ou n'existe pas). Il ne se leurre pas sur le risque : il l'accepte. Lakatos le dit : jouer un jeu risqué est rationnel, se leurrer sur le risque est irrationnel.",
+          t: "Un étudiant investit des semaines de travail pour un examen dont il n'est pas sûr de la réussite : son action n'est pas absurde, parce qu'il ne croit pas qu'elle réussira à coup sûr, mais qu'elle est la meilleure voie connue. Un piéton traverse un pont qu'il ne tient pas pour absolument sûr : il ne le fait pas parce que son action serait absolument fondée, mais parce qu'il ne connaît pas de meilleure solution (le détour par l'autre rive est trop long, ou n'existe pas). Il ne se leurre pas sur le risque : il l'accepte.",
         },
         {
           b: "rem",
           titre: "les dix feuilles de carbone : une correction",
-          t: "Pour appuyer le lien entre intention et croyance, la source cite Davidson et l'exemple d'un homme qui essaie de faire dix copies d'un texte en appuyant sur des feuilles de papier carbone. L'exemple est mal attribué. Dans « Intending » (1978, repris dans *Essais sur les actions et les événements*), Davidson l'utilise au contraire pour montrer qu'on peut **avoir l'intention** de faire quelque chose sans **croire qu'on y réussira** : l'homme tente, sans certitude, parce que c'est ce qu'il veut. Il reste une thèse plus faible, admise par beaucoup d'auteurs : on ne peut pas avoir l'intention de faire ce qu'on **croit impossible**. Cette thèse exige seulement de ne pas tenir l'action pour impossible, non de la tenir pour certaine. Elle ne donne donc pas la prémisse (1) de Habermas sous la forme forte dont il a besoin : entre « croire possible » et « savoir absolument fondé », il y a toute la place pour la validité intermédiaire.",
+          t: "Pour appuyer le lien entre intention et croyance, la source cite Davidson et l'exemple d'un homme qui essaie de faire dix copies d'un texte en appuyant sur des feuilles de papier carbone. L'exemple est mal attribué. Dans « Intending » (1978, repris dans *Essays on Actions and Events*, 1980), Davidson l'utilise au contraire pour montrer qu'on peut **avoir l'intention** de faire quelque chose sans **croire qu'on y réussira** : l'homme tente, sans certitude, parce que c'est ce qu'il veut. Il reste une thèse plus faible, admise par beaucoup d'auteurs : on ne peut pas avoir l'intention de faire ce qu'on **croit impossible**. Cette thèse exige seulement de ne pas tenir l'action pour impossible, non de la tenir pour certaine. Elle ne donne donc pas la prémisse (1) de Habermas sous la forme forte dont il a besoin : entre « croire possible » et « savoir absolument fondé », il y a toute la place pour la validité intermédiaire.",
         },
         {
           b: "rem",
@@ -643,7 +631,7 @@ export const pretentionValidite: Chapitre = {
         {
           b: "rem",
           titre: "la thèse de Panis reste discutable",
-          t: "Dire que la tradition est « animée depuis l'Antiquité par une pensée anti-fondationnaliste » est une thèse de l'interprète, non un fait établi. On peut objecter qu'une grande partie de la philosophie ancienne et médiévale a visé la science (*epistēmē*) comme savoir démonstratif fondé sur des principes premiers (Aristote, *Seconds analytiques*) et que l'idéal cartésien d'un savoir sûr a durablement marqué l'époque moderne : la prétention à une fondation absolue ne paraît pas « marginale » à tous les historiens. La réponse de Panis a toutefois une force : il suffit, pour écarter l'argument historique, que la prétention à une fondation absolue **ne soit pas la seule** tradition, ce que ses références établissent.",
+          t: "Dire que la tradition est animée depuis l'Antiquité par une pensée anti-fondationnaliste est une thèse de l'interprète, non un fait établi. On peut objecter qu'une grande partie de la philosophie ancienne et médiévale a visé la science (*epistēmē*) comme savoir démonstratif fondé sur des principes premiers (Aristote, *Seconds analytiques*) et que l'idéal cartésien d'un savoir sûr a durablement marqué l'époque moderne : la prétention à une fondation absolue ne paraît pas « marginale » à tous les historiens. La réponse de Panis a toutefois une force : il suffit, pour écarter l'argument historique, que la prétention à une fondation absolue **ne soit pas la seule** tradition, ce que ses références établissent.",
         },
         {
           b: "p",
@@ -673,7 +661,7 @@ export const pretentionValidite: Chapitre = {
         {
           b: "def",
           titre: "anti-rationalisme radical",
-          t: "L'**anti-rationalisme radical** soutient que, si la prétention à l'universalité est inhérente à toute pratique rationnelle (discours, action) et qu'elle est aujourd'hui impossible à satisfaire, **aucune pratique rationnelle n'est possible** : on agit par la persuasion que produisent la tradition ou les impulsions subjectives. On en rapproche Derrida (*Marges de la philosophie*, 1972) et Rorty (*Contingence, ironie et solidarité*, 1989, chapitre 2), qui verraient dans le renoncement aux normes rationnelles un moyen d'individuation et une éthique de vie.",
+          t: "L'**anti-rationalisme radical** soutient que, si la prétention à l'universalité est inhérente à toute pratique rationnelle (discours, action) et qu'elle est aujourd'hui impossible à satisfaire, **aucune pratique rationnelle n'est possible** : on agit par la persuasion que produisent la tradition ou les impulsions subjectives. On en rapproche Derrida (*Marges de la philosophie*, 1972) et Rorty (*Contingence, ironie et solidarité*, 1989), qui verraient dans le renoncement aux normes rationnelles un moyen d'individuation et une éthique de vie.",
         },
         {
           b: "argument",
@@ -713,7 +701,7 @@ export const pretentionValidite: Chapitre = {
         {
           b: "rem",
           titre: "ce que le débat apporte à la théologie islamique",
-          t: "Pour un discours qui prétend à la vérité universelle, comme celui de l'islam, ces distinctions sont utiles. Elles permettent de dire que la **prétention** d'une religion à être reconnue par tout être rationnel est légitime, au sens où elle est la même que celle de tout énoncé sérieux, sans que sa **satisfaction** se décrète : elle se **travaille** par des raisons, qu'on met à l'épreuve des positions concurrentes. Le kalām a fait de cette mise à l'épreuve (*naẓar*, examen rationnel, et *burhān*, preuve) une obligation pour le croyant instruit (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). La finitude, pour sa part, n'est pas une objection au caractère vrai d'un message : elle porte sur la manière dont **nous** le saisissons et le justifions.",
+          t: "Pour un discours qui prétend à la vérité universelle, comme celui de l'islam, ces distinctions sont utiles. Elles permettent de dire que la **prétention** d'une religion à être reconnue par tout être rationnel est légitime, au sens où elle est la même que celle de tout énoncé sérieux, sans que sa **satisfaction** se décrète : elle se **travaille** par des raisons, qu'on met à l'épreuve des positions concurrentes. Une grande partie du kalām a fait de cette mise à l'épreuve (*naẓar*, examen rationnel, et *burhān*, preuve) une obligation, dont l'étendue est discutée (voir « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme »). La finitude, pour sa part, n'est pas une objection au caractère vrai d'un message : elle porte sur la manière dont **nous** le saisissons et le justifions.",
         },
         {
           b: "retenir",
@@ -757,9 +745,9 @@ export const pretentionValidite: Chapitre = {
       niveau: 1,
       notions: ["definition"],
       type: "nombre",
-      question: "En quelle année Einstein a-t-il reçu le prix Nobel de physique, pour la loi de l'effet photoélectrique, sans que la relativité soit citée dans le motif du prix ?",
+      question: "Le prix Nobel de physique attribué à Einstein pour la loi de l'effet photoélectrique (la relativité n'étant pas citée dans le motif) est celui de quelle année ?",
       reponse: 1921,
-      pourquoi: "Le prix Nobel de physique lui a été attribué au titre de l'année 1921, pour ses services à la physique théorique et plus particulièrement pour sa découverte de la loi de l'effet photoélectrique. Sa théorie de la relativité n'est pas mentionnée dans le motif.",
+      pourquoi: "Le prix Nobel de physique de 1921 (décerné en 1922) lui a été attribué pour ses services à la physique théorique et plus particulièrement pour sa découverte de la loi de l'effet photoélectrique. Sa théorie de la relativité n'est pas mentionnée dans le motif.",
     },
     {
       id: "p04",
@@ -768,7 +756,7 @@ export const pretentionValidite: Chapitre = {
       type: "vraifaux",
       affirmation: "Pour évaluer la validité de la théorie de la relativité, il faut d'abord juger l'ambition personnelle d'Einstein.",
       juste: false,
-      pourquoi: "Évaluer un énoncé, c'est mettre de côté les motifs de son auteur : on ne juge pas la relativité d'après l'ambition d'Einstein. Faire l'inverse est le sophisme ad hominem.",
+      pourquoi: "Évaluer un énoncé, c'est mettre de côté les motifs de son auteur : on ne juge pas la relativité d'après l'ambition d'Einstein. Réfuter ou établir un énoncé par les seuls motifs de son auteur relève de l'argument ad hominem.",
     },
     {
       id: "p05",
@@ -837,7 +825,7 @@ export const pretentionValidite: Chapitre = {
       niveau: 2,
       notions: ["justification"],
       type: "nombre",
-      question: "Combien de prétentions d'accompagnement Panis recense-t-il dans son bilan (reconnaissance intersubjective, rationalité, universalité, sincérité, justesse normative, intelligibilité, conditions d'égalité et de liberté) ?",
+      question: "Combien de prétentions d'accompagnement Panis recense-t-il dans son bilan de la prétention à la validité ?",
       reponse: 7,
       pourquoi: "Les sept prétentions sont : reconnaissance intersubjective, rationalité, universalité, sincérité, justesse normative, intelligibilité, conditions sociales d'égalité et de liberté.",
     },
@@ -866,9 +854,9 @@ export const pretentionValidite: Chapitre = {
     {
       id: "p13",
       niveau: 2,
-      notions: ["universalite", "inevitable"],
+      notions: ["universalite"],
       type: "qcm",
-      question: "Parmi ces affirmations, lesquelles sont vraies ? (La forme logique d'une proposition est indépendante de la validité universelle.)",
+      question: "Parmi ces affirmations, lesquelles sont vraies ?",
       plusieurs: true,
       options: [
         o("« Tout se conserve » est de forme universelle.", "Elle commence par un quantificateur universel : c'est une proposition universelle, même posée comme hypothèse.", true),
@@ -882,7 +870,7 @@ export const pretentionValidite: Chapitre = {
       niveau: 2,
       notions: ["methodes", "definition"],
       type: "qcm",
-      question: "Que demande le verset 2:111, قُلْ هَاتُوا۟ بُرْهَٰنَكُمْ إِن كُنتُمْ صَٰدِقِينَ, à ceux qui revendiquent le salut pour leur seule communauté ?",
+      question: "Que demande le verset 2:111 (« Dis : Apportez votre preuve, si vous êtes véridiques ») à ceux qui revendiquent le salut pour leur seule communauté ?",
       options: [
         o("Apporter leur preuve, s'ils sont véridiques.", "Le verset traite leur prétention comme une position critiquable : qui affirme doit pouvoir produire un burhān.", true),
         o("Renoncer à toute prétention.", "Le verset ne demande pas de renoncer, mais de justifier."),
@@ -928,7 +916,7 @@ export const pretentionValidite: Chapitre = {
       options: [
         o("Sur son statut : Apel le dit transcendantal (condition de possibilité de toute évaluation), Panis le dit inévitable mais non transcendantal.", "Panis admet que le présupposé est inévitable, mais fonde les conditions de possibilité sur l'intelligibilité et l'incarnation linguistique.", true),
         o("Sur son existence : Panis nie qu'on le suppose jamais.", "Panis reconnaît qu'on le suppose dès qu'on évalue."),
-        o("Sur sa sincérité : Apel admet qu'il peut mentir.", "Pour les deux auteurs, le locuteur idéal croit ce qu'il dit."),
+        o("Sur sa sincérité : Apel admettrait que le locuteur idéal puisse mentir.", "Le désaccord ne porte pas sur la sincérité : le locuteur idéal croit ce qu'il dit."),
         o("Sur sa langue : Apel le suppose parler une langue universelle.", "Le débat ne porte pas sur la langue."),
       ],
     },
@@ -959,12 +947,12 @@ export const pretentionValidite: Chapitre = {
       niveau: 3,
       notions: ["inevitable"],
       type: "qcm",
-      question: "Quelle est la leçon de l'exemple de Kant sur le « principe du tout » dans les Prolégomènes ?",
+      question: "Quelle est la leçon de l'exemple de Kant sur la tendance de la raison vers l'inconditionné, dans les Prolégomènes ?",
       options: [
-        o("Une prétention peut être inévitablement émise sans être nécessairement satisfaite.", "La raison tend infailliblement vers l'inconditionné, sans que ce principe soit indispensable à la connaissance : l'inévitable n'est pas l'exigé.", true),
+        o("Une prétention peut être inévitablement émise sans être nécessairement satisfaite.", "La raison tend inévitablement vers l'inconditionné, sans que cette totalité soit indispensable à la connaissance ni atteignable : l'inévitable n'est pas l'exigé.", true),
         o("La raison doit satisfaire toute prétention qu'elle émet.", "C'est ce que l'exemple écarte : passer de « on prétend » à « il faut obtenir » est un saut."),
         o("La raison ne peut rien prétendre.", "La raison prétend, c'est le point de départ de l'exemple."),
-        o("Le principe du tout est une proposition particulière.", "Il s'agit d'un principe de la raison, non d'une catégorie de proposition."),
+        o("La raison atteint l'inconditionné dès qu'elle raisonne rigoureusement.", "L'exemple dit l'inverse : la totalité des conditions ne peut être atteinte."),
       ],
     },
     {
@@ -992,11 +980,14 @@ export const pretentionValidite: Chapitre = {
       id: "p24",
       niveau: 4,
       notions: ["hosle"],
-      type: "validite",
-      premisses: ["p ∨ q", "q → ¬q"],
-      conclusion: "p",
-      consigne: "Avec p : « il existe des propositions universellement acceptables » ; q : « toute proposition est seulement hypothétique ». L'argument réflexif de Hösle est-il valide ?",
-      explication: "Oui : q → ¬q équivaut à ¬q, et p ∨ q avec ¬q donne p (syllogisme disjonctif). La forme est valide. Panis conteste le fond : le mot « hypothétique » est ambigu (équivalent à toute autre, ou seulement non universel), et la prémisse q → ¬q n'est vraie qu'au premier sens.",
+      type: "qcm",
+      question: "Qu'est-ce que la « validité intermédiaire » que Panis oppose à l'alternative entre validité universelle et équivalence de toutes les positions ?",
+      options: [
+        o("La validité d'une position seulement hypothétique, mais meilleure que ses concurrentes connues.", "Elle est rationnellement acceptable sans prétendre à l'absolu ; elle est la troisième voie qui empêche de conclure du refus de l'universalité au relativisme.", true),
+        o("La validité d'une proposition vraie pour certains et fausse pour d'autres.", "C'est du relativisme : toutes les positions s'y valent, ce que l'argument d'irréfutabilité exclut."),
+        o("La validité d'une proposition particulière, par opposition à une proposition universelle.", "La validité intermédiaire ne concerne pas la quantité logique de la proposition, mais le degré de fondation qu'on lui prétend."),
+        o("La validité d'une proposition démontrée à moitié.", "Il ne s'agit pas d'une preuve incomplète : la position est jugée meilleure que ses concurrentes connues, ce qui est un autre critère."),
+      ],
     },
     {
       id: "p25",
