@@ -69,7 +69,7 @@ répétitions (réduites à un rappel suivi d'un renvoi).
   - les prépositions grecques des lieux.
 - **Écriture arabe** : aucun verset ni hadith n'est plus écrit deux fois en arabe dans l'espace Logique et
   Philosophie. Les termes de la munāẓara et les statuts modaux sont passés en translittération.
-- **59 commits**, environ 30 600 lignes ajoutées dans `src/`.
+- **Une soixantaine de commits**, environ 30 300 lignes ajoutées dans `src/`.
 
 ## Décisions et limites
 
