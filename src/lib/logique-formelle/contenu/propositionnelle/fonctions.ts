@@ -27,6 +27,8 @@ export const fonctions: Chapitre = {
     { id: "boole-ou", nom: "Les deux « ou » de Boole" },
     { id: "evenements", nom: "Événements et connecteurs : le lien avec les probabilités" },
     { id: "preuve-mod2", nom: "Prouver une équivalence par le calcul modulo 2" },
+    { id: "treillis", nom: "Le treillis de Post et ses cinq clones maximaux" },
+    { id: "lewis", nom: "La dichotomie de Lewis : SAT sur une base de connecteurs" },
   ],
   sections: [
     {
@@ -432,7 +434,7 @@ export const fonctions: Chapitre = {
         },
         {
           b: "p",
-          t: "Soit $E$ un ensemble non vide (l'ensemble des « situations »). À chaque lettre $p$, associe la partie $A_p$ de $E$ formée des situations où $p$ est vraie. À chaque formule $φ$, associe l'ensemble ⟦$φ$⟧ des situations où $φ$ est vraie. Alors les connecteurs deviennent des opérations ensemblistes.",
+          t: "Le chapitre « Tables de vérité et valuations » a défini Mod(φ), l'ensemble des valuations qui rendent φ vraie, avec ses trois règles (intersection, réunion, complémentaire). On généralise ici à des situations quelconques et l'on complète le dictionnaire. Soit $E$ un ensemble non vide (l'ensemble des « situations »). À chaque lettre $p$, associe la partie $A_p$ de $E$ formée des situations où $p$ est vraie. À chaque formule $φ$, associe l'ensemble ⟦$φ$⟧ des situations où $φ$ est vraie. Alors les connecteurs deviennent des opérations ensemblistes.",
         },
         {
           b: "cartes",
@@ -447,7 +449,7 @@ export const fonctions: Chapitre = {
         },
         {
           b: "p",
-          t: "Quand $E$ est l'ensemble des 2ⁿ valuations des $n$ lettres, ⟦$φ$⟧ est l'ensemble des valuations qui rendent $φ$ vraie : ses « modèles ». Les lois de l'algèbre de Boole sont alors les lois des ensembles, les diagrammes de Venn deviennent des preuves, et une formule est une tautologie quand son ensemble est $E$ tout entier.",
+          t: "Quand $E$ est l'ensemble des 2ⁿ valuations des $n$ lettres, ⟦$φ$⟧ est l'ensemble des valuations qui rendent $φ$ vraie : c'est Mod(φ), l'ensemble de ses modèles. Les lois de l'algèbre de Boole sont alors les lois des ensembles, les diagrammes de Venn deviennent des preuves, et une formule est une tautologie quand son ensemble est $E$ tout entier.",
         },
         {
           b: "rem",
@@ -465,7 +467,7 @@ export const fonctions: Chapitre = {
         },
         {
           b: "p",
-          t: "On peut aussi voir 0 et 1 comme des nombres : la négation de $a$ vaut 1 − $a$ ; la conjonction vaut le produit (ou le minimum) ; la disjonction vaut la somme moins le produit (ou le maximum) ; le ou exclusif vaut la somme modulo 2. C'est cette arithmétique que les polynômes de la dernière section vont exploiter.",
+          t: "Rappel : avec 0 et 1 vus comme des nombres, la négation de $a$ vaut 1 − $a$, la conjonction le minimum, la disjonction le maximum (chapitre « Tables de vérité et valuations », définition « l'algèbre des valeurs »). On peut aussi écrire la conjonction comme un produit, la disjonction comme la somme moins le produit, et le ou exclusif comme la somme modulo 2 : c'est cette arithmétique que les polynômes de la dernière section vont exploiter.",
         },
         {
           b: "rem",
@@ -679,6 +681,24 @@ export const fonctions: Chapitre = {
       pourquoi: "Deux lignes, deux choix chacune : 2² = 4 (l'identité, la négation, la constante vraie, la constante fausse).",
     },
     {
+      id: "g52",
+      niveau: 1,
+      notions: ["fonction-verite"],
+      type: "vraifaux",
+      affirmation: "Si deux formules ont la même valeur pour p = 1 et q = 1, elles ont la même fonction de vérité.",
+      juste: false,
+      pourquoi: "Une valeur n'est qu'une ligne de la table ; la fonction est la colonne entière. $p ∧ q$ et $p ∨ q$ valent toutes deux 1 pour (1, 1), mais la première vaut 0 et la seconde 1 pour (1, 0).",
+    },
+    {
+      id: "g53",
+      niveau: 1,
+      notions: ["fonction-verite", "denombrement"],
+      type: "nombre",
+      question: "Combien de lignes a la table d'une fonction de vérité à quatre arguments ?",
+      reponse: 16,
+      pourquoi: "Deux valeurs par argument : 2⁴ = 16 lignes. Ne confonds pas avec le nombre de fonctions à quatre arguments, 2¹⁶ = 65 536 (une colonne de 16 cases, chacune 0 ou 1).",
+    },
+    {
       id: "f01",
       niveau: 2,
       notions: ["boole-ou"],
@@ -856,6 +876,28 @@ export const fonctions: Chapitre = {
       question: "Parmi les seize fonctions de vérité à deux arguments, combien dépendent réellement de leurs deux arguments ?",
       reponse: 10,
       pourquoi: "Les six autres sont les constantes $⊥$, $⊤$ et les projections $p$, $q$, $¬p$, $¬q$ ; il reste 16 − 6 = 10 fonctions.",
+    },
+    {
+      id: "g54",
+      niveau: 2,
+      notions: ["fonction-verite"],
+      type: "table",
+      formules: ["¬p ∨ q", "p → q"],
+      colonnes: "toutes",
+      consigne: "Calcule la fonction de vérité de $¬p ∨ q$ ligne par ligne, puis compare-la à celle de $p → q$.",
+    },
+    {
+      id: "g55",
+      niveau: 2,
+      notions: ["fonction-verite", "seize"],
+      type: "qcm",
+      question: "Une lampe de couloir est commandée par deux interrupteurs (va-et-vient) : basculer l'un ou l'autre change toujours son état, et elle est allumée quand les deux sont en bas. Avec $p$, $q$ = « l'interrupteur est en haut », quelle formule a pour fonction de vérité l'état de la lampe ?",
+      options: [
+        { t: "$p ↔ q$", juste: true, pourquoi: "(0, 0) donne 1 ; basculer un interrupteur donne 0 ; basculer les deux redonne 1. C'est la table de $↔$ : vraie quand les deux positions sont égales." },
+        { t: "$p ⊕ q$", pourquoi: "Elle vaut 0 quand les deux interrupteurs sont en bas : la lampe serait éteinte, contrairement à l'énoncé." },
+        { t: "$p ∧ q$", pourquoi: "Elle vaut 0 quand les deux sont en bas, et basculer un interrupteur alors que l'autre est en bas ne changerait rien." },
+        { t: "$p ∨ q$", pourquoi: "Elle vaut 0 quand les deux sont en bas, et passer de (1, 1) à (0, 1) laisserait la lampe allumée." },
+      ],
     },
     {
       id: "f07",
@@ -1221,6 +1263,36 @@ export const fonctions: Chapitre = {
       pourquoi: "Le dual de $f$ nie les entrées et la sortie : $¬(¬p ↔ ¬q)$ vaut $¬(p ↔ q)$, c'est-à-dire $p ⊕ q$.",
     },
     {
+      id: "g56",
+      niveau: 3,
+      notions: ["treillis", "clones"],
+      type: "vraifaux",
+      affirmation: "L'intersection de deux clones de fonctions de vérité est encore un clone.",
+      juste: true,
+      pourquoi: "Elle contient les projections, que chacun des deux contient, et elle reste stable par composition : composer des fonctions qui sont dans les deux clones donne une fonction qui est dans les deux. C'est ce qui fait des clones un treillis complet.",
+    },
+    {
+      id: "g57",
+      niveau: 3,
+      notions: ["treillis", "post"],
+      type: "nombre",
+      question: "Combien le treillis de Post a-t-il de clones maximaux, juste sous le clone de toutes les fonctions de vérité ?",
+      reponse: 5,
+      pourquoi: "Ce sont les cinq classes de Post : les fonctions qui gardent 0, celles qui gardent 1, les autoduales, les monotones et les affines. Un ensemble de connecteurs est complet si et seulement s'il n'est contenu dans aucune d'elles.",
+    },
+    {
+      id: "g59",
+      niveau: 3,
+      notions: ["lewis", "monotones"],
+      type: "qcm",
+      question: "On restreint SAT aux formules écrites avec $∧$ et $∨$ seulement, sans constante. D'après la dichotomie de Lewis, ce problème est :",
+      options: [
+        { t: "polynomial : le clone engendré par $∧$ et $∨$ ne contient pas $p ∧ ¬q$.", juste: true, pourquoi: "Tout ce qu'on écrit avec $∧$ et $∨$ est monotone, ce que $p ∧ ¬q$ n'est pas. Le cas est même trivial : une telle formule est vraie quand toutes ses lettres le sont." },
+        { t: "NP-complet, comme SAT en général.", pourquoi: "Il faudrait pour cela que la non-implication $p ∧ ¬q$ s'écrive avec $∧$ et $∨$ ; or toute formule de ce type est monotone." },
+        { t: "indécidable.", pourquoi: "SAT propositionnel est toujours décidable : on peut essayer les valuations une à une, en nombre fini." },
+      ],
+    },
+    {
       id: "f20",
       niveau: 4,
       notions: ["traduction-ou"],
@@ -1284,6 +1356,27 @@ export const fonctions: Chapitre = {
       affirmation: "La fonction $p ⊕ q ⊕ r$ (parité de trois bits) est autoduale.",
       juste: true,
       pourquoi: "En inversant les trois entrées, on ajoute 1 trois fois modulo 2, soit une fois : le résultat est inversé. Elle est aussi affine, mais pas monotone.",
+    },
+    {
+      id: "g58",
+      niveau: 4,
+      notions: ["treillis", "post"],
+      type: "qcm",
+      question: "Pourquoi le critère de Post s'énonce-t-il avec exactement cinq classes ?",
+      options: [
+        { t: "Parce que les clones maximaux sont exactement ces cinq-là : un ensemble incomplet engendre un clone plus petit que le tout, donc contenu dans l'un d'eux.", juste: true, pourquoi: "Être complet, c'est n'être contenu dans aucun clone maximal ; il suffit donc de sortir de chacun des cinq." },
+        { t: "Parce que le langage usuel a cinq connecteurs binaires.", pourquoi: "Le nombre de symboles du langage n'y est pour rien : ce qui compte, ce sont les familles de fonctions closes par composition." },
+        { t: "Parce que le treillis de Post n'a que cinq clones en tout.", pourquoi: "Il en a une infinité dénombrable ; cinq seulement sont maximaux." },
+      ],
+    },
+    {
+      id: "g60",
+      niveau: 4,
+      notions: ["lewis", "complets"],
+      type: "vraifaux",
+      affirmation: "D'après la dichotomie de Lewis, SAT restreint aux formules écrites avec $¬$ et $∧$ est NP-complet.",
+      juste: true,
+      pourquoi: "${¬, ∧}$ est complet : son clone contient toutes les fonctions, donc $p ∧ ¬q$, qui s'écrit d'ailleurs directement. Une clause $p ∨ q ∨ r$ s'écrit $¬(¬p ∧ ¬q ∧ ¬r)$ : toute forme normale conjonctive se traduit sans s'allonger beaucoup, et SAT sur les formes normales conjonctives est NP-complet.",
     },
     {
       id: "g35",

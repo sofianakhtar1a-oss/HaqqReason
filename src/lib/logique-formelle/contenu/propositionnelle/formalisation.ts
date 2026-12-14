@@ -27,6 +27,9 @@ export const formalisation: Chapitre = {
     { id: "et-langue", nom: "« Et » et « ou » qui ne relient pas des phrases" },
     { id: "scenario", nom: "Modéliser un scénario : cohérence, énigmes, logigrammes" },
     { id: "symboliser", nom: "Symboliser plutôt que traduire ; fixer un modèle" },
+    { id: "incise", nom: "Une incise dans un conditionnel : « même si » contre « bien que »" },
+    { id: "grille", nom: "La grille des énoncés « x < a ET/OU x > b » : intervalles et réunions" },
+    { id: "completer", nom: "Compléter par ET ou par OU : phrase vraie, équivalence, ensemble" },
   ],
   sections: [
     {
@@ -36,6 +39,11 @@ export const formalisation: Chapitre = {
         {
           b: "p",
           t: "**Formaliser**, c'est remplacer une phrase du français par une formule, en gardant ce qui compte pour le raisonnement : la façon dont les propositions sont reliées. On abandonne le reste (le style, le ton, le contenu précis des propositions simples). Les chapitres précédents ont donné le langage, les connecteurs et leurs tables ; ici, on apprend à les *retrouver* dans la langue de tous les jours, qui les cache sous des dizaines de tournures.",
+        },
+        {
+          b: "rem",
+          titre: "les lectures à avoir en tête",
+          t: "$¬p$ se lit « non $p$ » ; $p ∧ q$, « $p$ et $q$ » ; $p ∨ q$, « $p$ ou $q$, ou les deux » ; $p → q$, « si $p$, alors $q$ » ; $p ↔ q$, « $p$ si et seulement si $q$ » ; $p ⊕ q$, « ou bien $p$, ou bien $q$, mais pas les deux ». Leurs tables et leurs nuances sont au chapitre « Les connecteurs, un par un ».",
         },
         {
           b: "liste",
@@ -59,6 +67,7 @@ export const formalisation: Chapitre = {
             "Phrase : « Si Léa vient et que Paul reste, Marie ne sera pas contente. »",
             "Dictionnaire : $p$ = Léa vient ; $q$ = Paul reste ; $r$ = Marie est contente.",
             "Connecteurs : « si… » (implication), « et » à l'intérieur de la condition, « ne… pas » sur la proposition de Marie. La condition est « Léa vient et Paul reste », le résultat est « Marie n'est pas contente ». Formule : $(p ∧ q) → ¬r$.",
+            "Vérification : relis la formule en français, « si (Léa vient et Paul reste), alors Marie n'est pas contente », puis teste deux situations. Léa vient, Paul reste, Marie est contente : la phrase est démentie, et la formule est fausse ($V → F$). Léa vient, Paul part, Marie est contente : la phrase ne dit rien de ce cas, puisque sa condition n'est pas remplie, et la formule est vraie (antécédent faux). La formule réagit comme la phrase : elle est bonne.",
           ],
         },
         {
@@ -107,16 +116,18 @@ export const formalisation: Chapitre = {
         {
           b: "piege",
           titre: "tout « et » n'est pas une conjonction de propositions",
-          t: [
-            "« Pierre et Paul sont frères » ne se découpe pas en « Pierre est frère » et « Paul est frère » : *être frères* est une relation entre les deux. De même « Léa et Paul se sont mariés » ou « Le jury est composé de trois personnes ». C'est une seule proposition élémentaire, qu'on note par une seule lettre.",
-            "La logique des prédicats (une autre logique de ce cours) donnera les outils pour analyser de l'intérieur ces propositions.",
-          ],
+          t: "Rappel : dans « Pierre et Paul sont frères » ou « Léa et Paul se sont mariés », le « et » relie des noms dans une relation ; la phrase est une seule proposition élémentaire, notée par une seule lettre. Le test et d'autres exemples sont au chapitre « Le langage des propositions », piège « un « et » qui n'en est pas un » ; la logique des prédicats analysera ces relations de l'intérieur.",
+        },
+        {
+          b: "rem",
+          titre: "six pièges à guetter",
+          t: "Les sections suivantes traitent un à un les pièges du débutant : (1) le « ou » est inclusif, sauf indication contraire ; (2) « $p$ seulement si $q$ » donne $p → q$, mais « $p$ si $q$ » donne $q → p$ ; (3) « $p$ sauf si $q$ » donne $¬q → p$ ; (4) « ni $p$ ni $q$ » nie les deux ; (5) un « ne… pas » ne porte que sur ce qu'il touche, « il n'est pas vrai que » sur tout ce qui suit ; (6) un « et » ou un « ou » ne relie pas toujours deux phrases.",
         },
         {
           b: "retenir",
           t: [
             "Découper en propositions élémentaires, une lettre par proposition, dictionnaire affirmatif.",
-            "Construire la formule du dedans vers le dehors ; relire en français.",
+            "Construire la formule du dedans vers le dehors ; relire en français, puis tester une situation qui doit rendre la phrase fausse.",
             "En cas de doute sur un connecteur, demande-toi : dans quels cas la phrase est-elle fausse ? C'est ce que dit la table du connecteur.",
           ],
         },
@@ -147,6 +158,15 @@ export const formalisation: Chapitre = {
           b: "piege",
           titre: "« même si » n'est pas « bien que »",
           t: "« Bien que A, B » *affirme* A et B. « B même si A » affirme B et dit que A n'y change rien : on n'affirme pas A. « Nous sortirons même s'il pleut » ne dit pas qu'il pleut. Traduis simplement la proposition principale (« nous sortons »), ou, si l'on tient à l'indiquer, par $(p → q) ∧ (¬p → q)$, qui équivaut à $q$.",
+        },
+        {
+          b: "ex",
+          titre: "une incise au milieu d'un conditionnel",
+          t: [
+            "« Si le gardien est en forme, alors, même si la défense flanche, l'équipe gagnera. » Dictionnaire : $p$ = le gardien est en forme ; $q$ = la défense flanche ; $r$ = l'équipe gagne. L'incise dit que la victoire ne dépend pas de la défense : elle tient que la défense flanche ou non. La phrase dit donc $p → ((q → r) ∧ (¬q → r))$, qui équivaut à $p → r$.",
+            "Deux traductions sont fautives. $(p ∧ q) → r$ est trop faible : elle ne dit rien du cas où la défense tient, alors que la phrase y promet la victoire, à plus forte raison. $(p → r) ∧ q$ est trop forte : elle affirme que la défense flanchera, ce que « même si » n'affirme pas ; certains manuels la proposent pourtant.",
+            "Avec « bien que », l'incise est affirmée : elle devient un conjoint séparé. « Bien que la défense flanche, si le gardien est en forme, l'équipe gagnera » se traduit $q ∧ (p → r)$, c'est-à-dire exactement la formule qui était fautive pour « même si ».",
+          ],
         },
         {
           b: "ex",
@@ -229,7 +249,13 @@ export const formalisation: Chapitre = {
           t: [
             "« Exactement deux » se dit : au moins deux, $(p ∧ q) ∨ (p ∧ r) ∨ (q ∧ r)$, **et** au moins un absent, $¬p ∨ ¬q ∨ ¬r$. En distribuant, on obtient $E$ = $(p ∧ q ∧ ¬r) ∨ (p ∧ ¬q ∧ r) ∨ (¬p ∧ q ∧ r)$ : la liste des trois façons d'avoir exactement deux vraies.",
             "Pour traduire « s'il y a exactement deux coupables, $p$ en est un », on forme $E → p$. Cette implication n'est fausse que dans un cas : exactement deux coupables, sans $p$, c'est-à-dire $¬p ∧ q ∧ r$. Elle équivaut donc à $¬(¬p ∧ q ∧ r)$, soit $p ∨ ¬q ∨ ¬r$, soit encore $(q ∧ r) → p$ : si $q$ et $r$ sont coupables, $p$ l'est aussi (sinon il y aurait exactement deux coupables sans $p$).",
+            "Le même résultat s'obtient par le calcul. $E → p$ équivaut à $¬E ∨ p$. Par De Morgan, $¬E$ est la conjonction des négations des trois cas : $(¬p ∨ ¬q ∨ r) ∧ (¬p ∨ q ∨ ¬r) ∧ (p ∨ ¬q ∨ ¬r)$. On distribue la disjonction avec $p$ sur chacune des trois clauses : les deux premières contiennent alors $p$ et $¬p$, ce sont des tautologies, qu'on supprime ; la troisième devient $p ∨ ¬q ∨ ¬r ∨ p$, soit $p ∨ ¬q ∨ ¬r$.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "compter les valuations, c'est compter des mots",
+          t: "Une valuation de $n$ lettres est un mot de $n$ symboles, chacun V ou F : il y en a 2ⁿ, comme il y a 2 × 2 = 4 codes de deux lettres écrits avec A et B. Avec trois valeurs de vérité, comme dans les logiques trivalentes, on compterait 3ⁿ mots : 27 lignes pour trois lettres (chapitre « Pourquoi plus de deux valeurs ? »).",
         },
       ],
     },
@@ -294,7 +320,7 @@ export const formalisation: Chapitre = {
         },
         {
           b: "rem",
-          t: "En mathématiques, une **définition** emploie « si » au sens de « si et seulement si » : « Un entier est pair s'il est divisible par 2 » définit la parité et se lit comme un biconditionnel. C'est une convention de la rédaction des définitions, et non une règle de la langue : dans un énoncé ordinaire, « si » reste une implication.",
+          t: "En mathématiques, une **définition** emploie « si » au sens de « si et seulement si » : « Un entier est pair s'il est divisible par 2 » définit la parité et se lit comme un biconditionnel. C'est une convention de la rédaction des définitions, et non une règle de la langue : dans un énoncé ordinaire, « si » reste une implication. Cette équivalence de définition fixe le sens d'un mot et ne se démontre pas, à la différence d'une équivalence démontrée, qui est un théorème (chapitre « Raisonnements mathématiques » de la logique des prédicats, remarque « convention et théorème »). Ni l'une ni l'autre n'est l'équivalence logique $≡$, qui relie deux formules vraies sous exactement les mêmes valuations : « *n* est divisible par 6 si et seulement si *n* est divisible par 2 et par 3 » est vrai grâce à l'arithmétique, non grâce à sa seule forme.",
         },
         {
           b: "piege",
@@ -304,7 +330,7 @@ export const formalisation: Chapitre = {
         {
           b: "rem",
           titre: "dans le doute, $→$ plutôt que $↔$",
-          t: "N'emploie $↔$ que lorsque le texte est explicite (« si et seulement si », « exactement quand », « il faut et il suffit »). Dans le doute, choisis $→$, qui est plus faible : de $p ↔ q$ on tire $p → q$, donc une traduction par $→$ affirme moins que le texte, jamais autre chose. Traduire un simple « si » par $↔$ affirmerait la réciproque, que le texte ne dit pas, et pourrait rendre une prémisse inutilement forte, voire fausse.",
+          t: "N'emploie $↔$ que lorsque le texte est explicite (« si et seulement si », « exactement quand », « il faut et il suffit »). Dans le doute, choisis $→$, qui est plus faible : de $p ↔ q$ on tire $p → q$, donc une traduction par $→$ affirme moins que le texte, jamais autre chose. Traduire un simple « si » par $↔$ affirmerait la réciproque, que le texte ne dit pas, et pourrait rendre une prémisse inutilement forte, voire fausse. L'erreur inverse est moins grave sans être neutre : si le texte voulait bien dire « si et seulement si », la traduction par $→$ reste correcte mais perd la réciproque, et avec elle les inférences qui s'appuient sur elle (de « tu n'as pas lavé la voiture », conclure « pas de dix euros »).",
         },
         {
           b: "piege",
@@ -421,7 +447,7 @@ export const formalisation: Chapitre = {
         {
           b: "piege",
           titre: "« il faut » n'indique pas toujours la même flèche",
-          t: "Un élève qui connaît le théorème « si $A$ alors $B$ » dit : « pour démontrer $B$, il faut $A$ » ; $A$ est ici un *moyen* de la preuve. Mais « pour $B$, il faut $A$ » veut dire que $A$ est nécessaire à $B$ : $B → A$, la réciproque du théorème. Le mot « il faut » ne désigne pas la même flèche dans les deux phrases ; cherche toujours laquelle des deux propositions est l'antécédent. De même, celui qui **démontre** $A → B$ se place sous l'hypothèse $A$ et établit $B$ ; celui qui **utilise** le théorème vérifie d'abord $A$, puis conclut $B$.",
+          t: "Un élève qui connaît le théorème « si $A$ alors $B$ » dit : « pour démontrer $B$, il faut $A$ » ; $A$ est ici un *moyen* de la preuve. Mais « pour $B$, il faut $A$ » veut dire que $A$ est nécessaire à $B$ : $B → A$, la réciproque du théorème. Le mot « il faut » ne désigne pas la même flèche dans les deux phrases ; cherche toujours laquelle des deux propositions est l'antécédent. Sur les deux rôles qu'on tient face à un théorème, le démontrer ou l'utiliser, voir le chapitre « Arguments valides et sophismes formels », remarque « ce qu'une implication vraie autorise ».",
         },
         {
           b: "retenir",
@@ -475,6 +501,14 @@ export const formalisation: Chapitre = {
         },
         {
           b: "ex",
+          titre: "nier un ET : les multiples de 10",
+          t: [
+            "Un entier est divisible par 10 exactement quand il est divisible par 2 **et** par 5. Classe quelques entiers selon les deux questions « divisible par 2 ? » et « divisible par 5 ? » : 70 (oui, oui), 16 (oui, non), 35 (non, oui), 9 (non, non). Seule la combinaison (oui, oui) donne un multiple de 10 : c'est la table de $p ∧ q$, avec $p$ = « divisible par 2 » et $q$ = « divisible par 5 ».",
+            "Un entier n'est donc **pas** divisible par 10 dès qu'il lui manque l'une des deux conditions : il n'est pas divisible par 2, **ou** il n'est pas divisible par 5. C'est la loi de De Morgan, $¬(p ∧ q) ≡ ¬p ∨ ¬q$ ; et ce « ou » est inclusif, puisque 9 ne remplit aucune des deux conditions. Dire « ni divisible par 2 ni divisible par 5 » serait faux : 16 n'est pas un multiple de 10, et pourtant il est pair.",
+          ],
+        },
+        {
+          b: "ex",
           titre: "contredire une phrase en « pas… mais… »",
           t: [
             "La *Logique* de Port-Royal range parmi les propositions « discrétives » celles qui opposent deux membres. « Ce n'est pas le prix mais la qualité qui compte » est $¬p ∧ q$ (avec $p$ = « le prix compte », $q$ = « la qualité compte »). Sa négation $¬(¬p ∧ q)$ équivaut à $p ∨ ¬q$.",
@@ -507,7 +541,7 @@ export const formalisation: Chapitre = {
           b: "cartes",
           items: [
             { titre: "« Si $p$ alors $q$ et $r$ »", t: "$p → (q ∧ r)$ (les deux conséquences) ou $(p → q) ∧ r$ (« $r$ » est affirmé sans condition). Le contexte, ou une virgule, tranche : en règle générale, la première." },
-            { titre: "« Si $p$ ou $q$, alors $r$ »", t: "$(p ∨ q) → r$. Elle équivaut à $(p → r) ∧ (q → r)$ : chacune des deux suffit. Ne la confonds pas avec $p ∨ (q → r)$." },
+            { titre: "« Si $p$ ou $q$, alors $r$ »", t: "$(p ∨ q) → r$. Elle équivaut à $(p → r) ∧ (q → r)$ : chacune des deux suffit, et le « ou » de la condition devient un « et » entre deux règles (exemple du gala au chapitre « Tautologies, contradictions, contingences » ; réciproque de « si *x*² = 2, alors *x* = √2 ou *x* = −√2 » au chapitre « Les connecteurs, un par un », exemple « de l'équation à la phrase »). Ne la confonds pas avec $p ∨ (q → r)$." },
             { titre: "« Si $p$ et $q$, alors $r$ »", t: "$(p ∧ q) → r$, équivalent à $p → (q → r)$ : « si $p$, alors, si $q$, alors $r$ »." },
             { titre: "« Si $p$ alors si $q$ alors $r$ »", t: "$p → (q → r)$, et surtout pas $(p → q) → r$ : les deux ne sont pas équivalentes. L'implication s'associe à droite." },
           ],
@@ -583,7 +617,7 @@ export const formalisation: Chapitre = {
         {
           b: "piege",
           titre: "factoriser peut rendre ambigu",
-          t: "« *m* et *n* sont des majorants de *p* et *q* » peut vouloir dire que chacun de *m*, *n* majore à la fois *p* et *q*, ou que *m* majore *p* et *n* majore *q*. Pour « *n* et *m* sont les successeurs de *p* et de *q* », en revanche, la première lecture est absurde en arithmétique (elle forcerait *p* = *q*) : il ne reste que « *n* de *p*, *m* de *q* ». C'est le savoir mathématique, non la grammaire, qui tranche.",
+          t: "« Léo et Hugo sont les cousins de Nina et de Sarah » peut vouloir dire que chacun des deux garçons est cousin de chacune des deux filles, ou que Léo est le cousin de Nina et Hugo celui de Sarah. De même, « *m* et *n* sont des majorants de *p* et *q* » peut vouloir dire que chacun de *m*, *n* majore à la fois *p* et *q*, ou que *m* majore *p* et *n* majore *q*. Pour « *n* et *m* sont les successeurs de *p* et de *q* », en revanche, la première lecture est absurde en arithmétique (elle forcerait *p* = *q*) : il ne reste que « *n* de *p*, *m* de *q* ». C'est le savoir mathématique, non la grammaire, qui tranche.",
         },
         {
           b: "h",
@@ -593,8 +627,7 @@ export const formalisation: Chapitre = {
           b: "cartes",
           items: [
             { titre: "« et » entre propriétés", t: "« Le triangle ABC est rectangle et isocèle » est une proposition : la conjonction de « ABC est rectangle » et « ABC est isocèle ». « Rectangle et isocèle » seul n'est ni vrai ni faux : c'est une propriété composée, qui définit l'ensemble des triangles rectangles isocèles, intersection des deux ensembles. Test : peut-on dire vrai ou faux ? Sinon, rétablis le sujet." },
-            { titre: "« et » de liste", t: "« Les solutions de *x*² − 3*x* + 2 = 0 sont 1 et 2 » : ce « et » énumère les éléments d'un ensemble, il ne relie pas deux phrases. Lu comme un connecteur, il donnerait « *x* = 1 et *x* = 2 », condition impossible. La bonne reformulation est « *x* est solution si et seulement si *x* = 1 ou *x* = 2 » : un $∨$ ; l'ensemble est {1, 2}." },
-            { titre: "« et » qui cache un « ou »", t: "« Les éléments de *A* ∪ *B* sont ceux de *A* et ceux de *B* » : « *x* ∈ *A* ∪ *B* » veut dire « *x* ∈ *A* ou *x* ∈ *B* ». Dans un jeu de 52 cartes, « être rouge ou être un roi » regroupe 26 + 4 − 2 = 28 cartes (les deux rois rouges ne comptent qu'une fois), comme dans l'exemple des cartes vertes ou petites du chapitre « Les connecteurs, un par un »." },
+            { titre: "« et » de liste, « et » de réunion", t: "Rappel : « les solutions de *x*² − 3*x* + 2 = 0 sont 1 et 2 » énumère un ensemble, et « les éléments de *A* ∪ *B* sont ceux de *A* et ceux de *B* » réunit deux collections. Aucun de ces « et » ne relie deux phrases, et chacun cache un « ou » : *x* est solution si et seulement si *x* = 1 ou *x* = 2 ; *x* ∈ *A* ∪ *B* si et seulement si *x* ∈ *A* ou *x* ∈ *B*. L'analyse de ces « et » (d'énumération, d'adjonction) est au chapitre « Les connecteurs, un par un », piège « « verte et rouge » : un « et » qui répartit ou qui réunit »." },
           ],
         },
         {
@@ -622,9 +655,44 @@ export const formalisation: Chapitre = {
           ],
         },
         {
+          b: "h",
+          t: "La grille des huit énoncés",
+        },
+        {
+          b: "p",
+          t: "Prends deux nombres *a* < *b*, par exemple *a* = 1 et *b* = 4. Combine « *x* < *a* » ou « *x* > *a* » avec « *x* < *b* » ou « *x* > *b* », par ET ou par OU : tu obtiens huit énoncés. Chacun décrit un ensemble de réels, qu'on écrit avec des intervalles et qu'on dessine sur une droite graduée. ET donne l'intersection, OU la réunion.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "*x* < 1 ET *x* < 4", t: "]−∞ ; 1[. Sur la droite, une seule demi-droite, la plus courte." },
+            { titre: "*x* < 1 OU *x* < 4", t: "]−∞ ; 4[ : la plus longue des deux demi-droites." },
+            { titre: "*x* > 1 ET *x* > 4", t: "]4 ; +∞[." },
+            { titre: "*x* > 1 OU *x* > 4", t: "]1 ; +∞[." },
+            { titre: "*x* > 1 ET *x* < 4", t: "]1 ; 4[ : un intervalle borné, un segment sans ses extrémités. La double inégalité 1 < *x* < 4 abrège cette conjonction." },
+            { titre: "*x* < 1 OU *x* > 4", t: "]−∞ ; 1[ ∪ ]4 ; +∞[ : deux demi-droites séparées par un trou." },
+            { titre: "*x* < 1 ET *x* > 4", t: "Aucun réel : les deux conditions ne sont jamais vraies ensemble." },
+            { titre: "*x* > 1 OU *x* < 4", t: "Tous les réels : chacun vérifie au moins l'une des deux conditions." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "ce que la logique lit dans la grille",
+          t: "Avec $p$ = « *x* < 1 » et $q$ = « *x* < 4 », l'implication $p → q$ est vraie pour tout réel ; les deux premières cartes illustrent alors l'absorption conditionnelle (chapitre « Tautologies, contradictions, contingences ») : $p ∧ q$ se réduit à $p$, et $p ∨ q$ à $q$. Les deux dernières cartes donnent un énoncé toujours faux et un énoncé toujours vrai, mais par l'ordre des nombres, non par la forme : avec $r$ = « *x* > 4 », la formule $p ∧ r$ est contingente ; c'est seulement jointe à la prémisse arithmétique $p → ¬r$ (un réel inférieur à 1 n'est pas supérieur à 4) qu'elle forme un ensemble insatisfiable. Enfin, le même énoncé change de nature quand on échange *a* et *b* : « *x* < *a* ET *x* > *b* » ne décrit aucun réel pour *a* = 1 et *b* = 4, mais l'intervalle ]1 ; 4[ pour *a* = 4 et *b* = 1.",
+        },
+        {
           b: "rem",
           titre: "compléter par ET ou par OU",
-          t: "Parce que la conversation demande le maximum d'information, on croit qu'on doit dire « et » dès que c'est possible. Or « $p ∧ q$ » entraîne « $p ∨ q$ » : « 6 est pair et multiple de 3 » et « 6 est pair ou multiple de 3 » sont toutes deux vraies (voir le piège « une disjonction vraie peut sembler fausse » du chapitre « Les connecteurs, un par un »). Un exercice qui demande de compléter par « et » ou « ou » admet donc souvent deux réponses correctes ; précise le sens attendu (« au moins l'un des deux »). Attention aussi aux raisonnements sur la divisibilité : divisible par *a* et par *b* n'entraîne divisible par *a* × *b* que si *a* et *b* sont premiers entre eux (252 est divisible par 4 et par 6, non par 24 ; 90 est divisible par 2 et par 9, donc par 18).",
+          t: "Parce que la conversation demande le maximum d'information, on croit qu'on doit dire « et » dès que c'est possible. Or « $p ∧ q$ » entraîne « $p ∨ q$ » : « 6 est pair et multiple de 3 » et « 6 est pair ou multiple de 3 » sont toutes deux vraies (voir le piège « une disjonction vraie peut sembler fausse » du chapitre « Les connecteurs, un par un »). Un exercice qui demande de compléter par « et » ou « ou » admet donc souvent deux réponses correctes ; précise le sens attendu (« au moins l'un des deux »). Pour les raisonnements du type « divisible par 4 et par 6, donc par 24 », voir le chapitre « Arguments valides et sophismes formels ».",
+        },
+        {
+          b: "ex",
+          titre: "compléter par ET ou par OU : trois cadres",
+          t: [
+            "**Une phrase vraie à compléter.** « 15 est un multiple de 3 … de 5. » Les deux réponses donnent une phrase vraie ; ET dit plus, mais OU n'est pas faux : un corrigé qui refuse OU juge la quantité d'information, non la vérité.",
+            "**Une équivalence à compléter.** « *x*(*x* − 1) = 0 équivaut à *x* = 0 … *x* = 1 » n'admet que OU : un produit est nul dès qu'un facteur l'est, et « *x* = 0 et *x* = 1 » n'est jamais vrai. À l'inverse, « *x*(*x* − 1) ≠ 0 équivaut à *x* ≠ 0 … *x* ≠ 1 » n'admet que ET (c'est la négation de la précédente, par De Morgan), et « (*x* − 2)/(*x* + 1) = 0 équivaut à *x* = 2 … *x* ≠ −1 » n'admet que ET. Le mot « équivaut » impose une seule réponse.",
+            "**Un ensemble à décrire.** « Les réels tels que *x* ≤ 3 … *x* > 0 » : les deux réponses ont un sens, mais elles ne décrivent pas le même ensemble, ]0 ; 3] avec ET, tous les réels avec OU. C'est l'ensemble voulu qui décide.",
+          ],
         },
         {
           b: "retenir",
@@ -662,6 +730,11 @@ export const formalisation: Chapitre = {
           b: "rem",
           titre: "paraphraser avant de traduire",
           t: "Puisque les conditions de vérité dépendent de la structure profonde, c'est elle qu'on cherche. Avant toute formule, reformule la phrase en une paraphrase explicite et sans équivoque : développe les ellipses, remplace les passifs et les pronoms, dis les connecteurs en toutes lettres. Seule cette paraphrase est confiée aux symboles. C'est l'étape qui précède la quasi-formule de la section « La méthode en quatre gestes ».",
+        },
+        {
+          b: "piege",
+          titre: "une phrase qui raconte au lieu d'affirmer",
+          t: "« On me demande de choisir un nombre divisible par 2 ou par 3 : je peux choisir 8. » Vrai ou faux ? La phrase met en scène une situation ; la proposition à juger s'y cache : « 8 est divisible par 2 ou par 3 », qui est vraie, puisque 8 est pair. Avant de formaliser, dégage ce qui est affirmé. Et si la phrase raconte un raisonnement (« on en déduit », « donc »), la question n'est plus « vrai ou faux ? » mais « est-ce correct ? » : voir le chapitre « Arguments valides et sophismes formels ».",
         },
         {
           b: "histoire",
@@ -769,12 +842,18 @@ export const formalisation: Chapitre = {
           t: [
             "« Ana, Ben et Cléo pratiquent chacun un sport différent parmi le judo, la natation et le tennis. (1) Ana ne fait pas de judo. (2) Ben ne fait ni natation ni judo. » Par déduction : (2) donne tennis à Ben ; (1) laisse la natation à Ana ; Cléo fait du judo.",
             "En logique propositionnelle, on prend neuf lettres « *X* pratique le sport *s* » (trois personnes, trois sports). Les indications donnent « Ana ne fait pas de judo » et « Ben ne fait pas de natation et pas de judo ». Mais les contraintes **implicites** doivent aussi être écrites : chaque personne a exactement un sport, chaque sport est pris par exactement une personne. Résoudre, c'est trouver la valuation qui rend toutes ces formules vraies ; un tableau à double entrée le fait plus vite, parce qu'il encode ces contraintes dans sa forme.",
+            "Le coût grandit vite. Avec cinq personnes et cinq métiers, il faut 5 × 5 = 25 lettres, donc 2²⁵ valuations, plus de 33 millions, dont 5 × 4 × 3 × 2 × 1 = 120 seulement respectent les contraintes implicites. Pour écrire celles-ci, il faut, pour chaque personne, une clause « au moins un métier » et dix clauses « jamais ces deux métiers à la fois », soit 5 + 50 clauses ; et autant pour les métiers : 110 clauses avant le premier indice. La modélisation propositionnelle n'est donc pas l'outil le plus rapide à la main ; elle éclaire pourtant ce que fait le tableau, en disant exactement quelles règles il suppose, et c'est elle qu'emploient les solveurs SAT, qui traitent sans peine des milliers de lettres.",
           ],
         },
         {
           b: "piege",
           titre: "l'implicite de l'énumération",
-          t: "« Lucas, Inès et le boulanger vont au café » : on comprend que le boulanger est une troisième personne, distincte de Lucas et d'Inès. Cette information n'est pas écrite ; le formaliseur doit l'ajouter avant de modéliser : le boulanger n'est ni Lucas ni Inès.",
+          t: "« Lucas, Inès et le boulanger vont au café » : on comprend que le boulanger est une troisième personne, distincte de Lucas et d'Inès. Cette information n'est pas écrite ; le formaliseur doit l'ajouter avant de modéliser : le boulanger n'est ni Lucas ni Inès. Il en va de même du sens des mots : « le lecteur de ce journal est enfant unique » exclut qu'il soit l'un de deux frères, mais seulement si l'on écrit cette connaissance comme une prémisse.",
+        },
+        {
+          b: "rem",
+          titre: "toutes les énigmes ne relèvent pas des connecteurs",
+          t: "« La bibliothèque reçoit plus de visiteurs que le musée ; la piscine, moins que le musée ; la bibliothèque, moins que le cinéma. Range-les. » La réponse (cinéma, bibliothèque, musée, piscine) vient de la **transitivité** de « plus que » : si A dépasse B et B dépasse C, alors A dépasse C. Aucun connecteur n'y travaille, et traduites en lettres, les trois indications seraient trois propositions sans lien. Ces énigmes d'ordre relèvent des relations (chapitre « Les propriétés des relations » de la logique des prédicats). Classer un problème avant de le formaliser fait gagner du temps : on choisit le langage qui voit ce qui sert.",
         },
         {
           b: "retenir",
@@ -882,7 +961,7 @@ export const formalisation: Chapitre = {
         {
           b: "ex",
           titre: "quatre pattes, plus de deux pattes",
-          t: "« Fido a quatre pattes ; donc Fido a plus de deux pattes » est évidemment valide. Symbolisée par deux lettres indépendantes, $q$ = « Fido a quatre pattes » et $p$ = « Fido a plus de deux pattes », elle donne $q ⊭ p$. Le défaut est celui du langage : il ne voit ni les nombres ni les objets. Au premier ordre, avec l'identité, on exprime « au moins quatre » et « plus de deux », et la validité apparaît.",
+          t: "« Fido a quatre pattes ; donc Fido a plus de deux pattes » est évidemment valide. Symbolisée par deux lettres indépendantes, $q$ = « Fido a quatre pattes » et $p$ = « Fido a plus de deux pattes », elle donne $q ⊭ p$. Le défaut est celui du langage : il ne voit ni les nombres ni les objets. Au premier ordre, avec l'identité, on exprime « au moins quatre » et « plus de deux », et la validité apparaît. Même leçon que pour le syllogisme de Socrate (chapitre « Arguments valides et sophismes formels », piège « le test propositionnel peut sous-estimer la validité ») : un échec au test propositionnel ne prouve pas l'invalidité.",
         },
         {
           b: "h",
@@ -891,7 +970,7 @@ export const formalisation: Chapitre = {
         {
           b: "ex",
           titre: "le circuit et la lampe",
-          t: "Dans un circuit, « si je vois la lampe 4 briller, je suis certain que la lampe 1 brille aussi ». L'expression « je suis certain » signale une quantification universelle sur les cas possibles : pour toute position des interrupteurs, $p → q$, avec $p$ = « la lampe 4 brille » et $q$ = « la lampe 1 brille ». Et il faut d'abord décrire le cadre : les ampoules sont-elles en état de marche ? « briller » veut dire « être traversée par le courant » ? Sans ce modèle, deux personnes de bonne foi répondent différemment, l'une pensant à une lampe cassée, l'autre non. C'est ce qui motive la logique : fixer une structure avant d'évaluer.",
+          t: "Dans un circuit, « si je vois la lampe 4 briller, je suis certain que la lampe 1 brille aussi ». L'expression « je suis certain » signale une quantification universelle sur les cas possibles : pour toute position des interrupteurs, $p → q$, avec $p$ = « la lampe 4 brille » et $q$ = « la lampe 1 brille ». Et il faut d'abord décrire le cadre : les ampoules sont-elles en état de marche ? « briller » veut dire « être traversée par le courant » ? Sans ce modèle, deux personnes de bonne foi répondent différemment, l'une pensant à une lampe cassée, l'autre non. C'est ce qui motive la logique : fixer une structure avant d'évaluer. Conseil pratique : devant un exemple de la vie courante, écris d'abord ses règles ; si un désaccord subsiste une fois le cadre fixé, il porte sur la logique, et non plus sur le monde.",
         },
         {
           b: "rem",
@@ -1039,6 +1118,40 @@ export const formalisation: Chapitre = {
       affirmation: "On ne peut connaître les conditions de vérité d'une phrase que si l'on sait qu'elle est vraie.",
       juste: false,
       pourquoi: "On peut savoir ce qui rendrait « le nombre de voitures garées dans ta rue en ce moment est pair » vraie sans l'avoir compté : connaître les conditions de vérité n'est pas connaître la valeur de vérité.",
+    },
+    {
+      id: "mt01",
+      niveau: 1,
+      notions: ["methode"],
+      type: "evaluer",
+      formule: "(p ∧ q) → ¬r",
+      valuation: { p: true, q: true, r: true },
+      consigne: "$p$ : Léa vient ; $q$ : Paul reste ; $r$ : Marie est contente. Pour vérifier la formalisation de « Si Léa vient et que Paul reste, Marie ne sera pas contente », teste la situation où Léa vient, Paul reste et Marie est contente. La formule est-elle vraie ?",
+      explication: "La condition est remplie et Marie est contente : la phrase est démentie, et la formule vaut $V → F$, c'est-à-dire F. La formule réagit comme la phrase.",
+    },
+    {
+      id: "dz01",
+      niveau: 1,
+      notions: ["negation"],
+      type: "qcm",
+      question: "« 46 n'est pas divisible par 10. » Laquelle de ces phrases dit la même chose ?",
+      options: [
+        { t: "46 n'est pas divisible par 2, ou il n'est pas divisible par 5.", juste: true, pourquoi: "Être divisible par 10, c'est être divisible par 2 et par 5 ; la négation de ce ET est un OU de négations (De Morgan). Ici, 46 n'est pas divisible par 5." },
+        { t: "46 n'est divisible ni par 2 ni par 5.", pourquoi: "46 est pair : cette phrase est fausse, alors que « 46 n'est pas divisible par 10 » est vraie. Nier un ET n'oblige pas à nier ses deux membres." },
+        { t: "46 est divisible par 2 et par 5.", pourquoi: "Ce serait dire qu'il est divisible par 10 : c'est l'inverse de la phrase." },
+      ],
+    },
+    {
+      id: "co01",
+      niveau: 1,
+      notions: ["completer", "et-langue"],
+      type: "qcm",
+      question: "Complète : « *x*(*x* − 1) = 0 équivaut à *x* = 0 … *x* = 1 ».",
+      options: [
+        { t: "OU", juste: true, pourquoi: "Un produit est nul dès que l'un de ses facteurs l'est : il suffit que *x* = 0 ou que *x* − 1 = 0." },
+        { t: "ET", pourquoi: "« *x* = 0 et *x* = 1 » n'est jamais vrai, alors que *x*(*x* − 1) = 0 l'est pour *x* = 0 : ce ne serait plus une équivalence." },
+        { t: "Les deux conviennent.", pourquoi: "Pour une équivalence, une seule réponse convient : les deux côtés doivent être vrais pour exactement les mêmes *x*." },
+      ],
     },
     {
       id: "f04",
@@ -1366,6 +1479,84 @@ export const formalisation: Chapitre = {
       dictionnaire: { b: "b est coupable", c: "c est coupable" },
       attendue: "¬b → ¬c",
       explication: "Les lettres sont affirmatives (« coupable ») ; l'innocence est la négation. La formule équivaut à $b ∨ ¬c$.",
+    },
+    {
+      id: "dz02",
+      niveau: 2,
+      notions: ["negation"],
+      type: "formaliser",
+      phrase: "Cet entier n'est pas divisible à la fois par 2 et par 5.",
+      dictionnaire: { p: "cet entier est divisible par 2", q: "cet entier est divisible par 5" },
+      attendue: "¬(p ∧ q)",
+      explication: "La négation porte sur la conjonction entière : il manque au moins l'une des deux divisibilités. La forme $¬p ∨ ¬q$, équivalente par De Morgan, est acceptée ; $¬p ∧ ¬q$ ne l'est pas, car 16 n'est pas multiple de 10 et pourtant il est pair.",
+    },
+    {
+      id: "co02",
+      niveau: 2,
+      notions: ["completer", "negation"],
+      type: "qcm",
+      question: "Complète : « *x*(*x* − 1) ≠ 0 équivaut à *x* ≠ 0 … *x* ≠ 1 ».",
+      options: [
+        { t: "ET", juste: true, pourquoi: "C'est la négation de « *x* = 0 ou *x* = 1 » : par De Morgan, *x* ≠ 0 et *x* ≠ 1." },
+        { t: "OU", pourquoi: "« *x* ≠ 0 ou *x* ≠ 1 » est vraie pour tout réel, même pour *x* = 0, où le produit est nul : ce n'est pas une équivalence." },
+        { t: "Les deux conviennent.", pourquoi: "Seul ET donne une équivalence ; avec OU, le côté droit est toujours vrai." },
+      ],
+    },
+    {
+      id: "co03",
+      niveau: 2,
+      notions: ["completer", "disjonction"],
+      type: "qcm",
+      plusieurs: true,
+      question: "« 15 est un multiple de 3 … de 5. » Quels mots rendent la phrase vraie ?",
+      options: [
+        { t: "et", juste: true, pourquoi: "15 = 3 × 5 : il est multiple de 3 et multiple de 5." },
+        { t: "ou", juste: true, pourquoi: "Une disjonction est vraie dès qu'un de ses membres l'est ; ici les deux le sont. « Ou » dit moins que « et », mais ne dit pas faux." },
+        { t: "ou bien… ou bien (l'un mais pas l'autre)", pourquoi: "Faux : 15 est multiple des deux, ce que le ou exclusif interdit." },
+      ],
+    },
+    {
+      id: "su03",
+      niveau: 2,
+      notions: ["surface", "disjonction"],
+      type: "vraifaux",
+      affirmation: "« On me demande un nombre divisible par 3 ou par 5 : je peux choisir 20. » La proposition cachée dans cette phrase est vraie.",
+      juste: true,
+      pourquoi: "La proposition à juger est « 20 est divisible par 3 ou par 5 ». 20 n'est pas divisible par 3, mais il l'est par 5 : la disjonction est vraie.",
+    },
+    {
+      id: "gr01",
+      niveau: 2,
+      notions: ["grille", "et-langue"],
+      type: "qcm",
+      question: "Quel ensemble de réels décrit « *x* > 1 ET *x* < 4 » ?",
+      options: [
+        { t: "]1 ; 4[", juste: true, pourquoi: "Un réel qui vérifie les deux conditions est entre 1 et 4 : c'est l'intersection des deux demi-droites." },
+        { t: "]−∞ ; 1[ ∪ ]4 ; +∞[", pourquoi: "C'est l'ensemble de « *x* < 1 OU *x* > 4 » : une réunion de deux demi-droites, non leur intersection." },
+        { t: "Tous les réels", pourquoi: "C'est l'ensemble de « *x* > 1 OU *x* < 4 » : avec OU, chaque réel convient ; avec ET, il faut les deux conditions à la fois." },
+        { t: "Aucun réel", pourquoi: "C'est le cas de « *x* < 1 ET *x* > 4 », dont les conditions sont incompatibles ; ici, 2 vérifie les deux." },
+      ],
+    },
+    {
+      id: "sc12",
+      niveau: 2,
+      notions: ["scenario"],
+      type: "qcm",
+      question: "« La bibliothèque reçoit plus de visiteurs que le musée ; la piscine, moins que le musée ; la bibliothèque, moins que le cinéma. » Qu'est-ce qui permet de ranger les quatre lieux ?",
+      options: [
+        { t: "La transitivité de « plus que ».", juste: true, pourquoi: "Si A dépasse B et B dépasse C, alors A dépasse C : c'est une propriété de la relation d'ordre, non d'un connecteur. On obtient cinéma, bibliothèque, musée, piscine." },
+        { t: "Le modus ponens.", pourquoi: "Aucune indication n'est un conditionnel : ce sont des comparaisons." },
+        { t: "Les lois de De Morgan.", pourquoi: "Il n'y a ni conjonction ni disjonction niée à transformer." },
+      ],
+    },
+    {
+      id: "dm07",
+      niveau: 2,
+      notions: ["decompte"],
+      type: "nombre",
+      question: "Dans une logique à trois valeurs de vérité, combien de lignes a la table d'une formule à trois lettres ?",
+      reponse: 27,
+      pourquoi: "Chaque lettre prend l'une des trois valeurs, indépendamment des autres : 3 × 3 × 3 = 27 lignes, contre 2 × 2 × 2 = 8 en logique classique.",
     },
     {
       id: "f12",
@@ -1944,6 +2135,67 @@ export const formalisation: Chapitre = {
       ],
     },
     {
+      id: "f33",
+      niveau: 3,
+      notions: ["incise", "implication"],
+      type: "formaliser",
+      phrase: "Si le gardien est en forme, alors, même si la défense flanche, l'équipe gagnera.",
+      dictionnaire: { p: "le gardien est en forme", q: "la défense flanche", r: "l'équipe gagne" },
+      attendue: "p → r",
+      explication: "L'incise dit que la victoire tient que la défense flanche ou non : $p → ((q → r) ∧ (¬q → r))$, équivalente à $p → r$ et acceptée. $(p ∧ q) → r$ est trop faible (rien sur le cas où la défense tient) ; $(p → r) ∧ q$ est trop forte (elle affirme que la défense flanchera).",
+    },
+    {
+      id: "f34",
+      niveau: 3,
+      notions: ["incise", "conjonction"],
+      type: "formaliser",
+      phrase: "Bien que la défense flanche, si le gardien est en forme, l'équipe gagnera.",
+      dictionnaire: { p: "le gardien est en forme", q: "la défense flanche", r: "l'équipe gagne" },
+      attendue: "q ∧ (p → r)",
+      explication: "« Bien que » affirme sa proposition : elle devient un conjoint séparé, à côté du conditionnel.",
+    },
+    {
+      id: "gr02",
+      niveau: 3,
+      notions: ["grille"],
+      type: "qcm",
+      question: "Pour *a* = 4 et *b* = 1, quel ensemble décrit « *x* > *a* ET *x* < *b* » ?",
+      options: [
+        { t: "Aucun réel", juste: true, pourquoi: "Il faudrait *x* > 4 et *x* < 1 à la fois : c'est impossible." },
+        { t: "]1 ; 4[", pourquoi: "C'est l'ensemble de « *x* < *a* ET *x* > *b* » pour ces valeurs : les deux inégalités sont inversées." },
+        { t: "]−∞ ; 1[ ∪ ]4 ; +∞[", pourquoi: "C'est la réunion, l'ensemble de « *x* > *a* OU *x* < *b* » ; une conjonction demande les deux conditions." },
+        { t: "Tous les réels", pourquoi: "Une conjonction n'est vraie que si ses deux membres le sont : ici, jamais." },
+      ],
+    },
+    {
+      id: "gr03",
+      niveau: 3,
+      notions: ["grille", "limites"],
+      type: "vraifaux",
+      affirmation: "Avec $p$ = « *x* < 1 » et $r$ = « *x* > 4 », la formule $p ∧ r$ est une contradiction au sens de la logique propositionnelle.",
+      juste: false,
+      pourquoi: "$p ∧ r$ est contingente : sa table a une ligne où $p$ et $r$ sont vraies. Si la phrase « *x* < 1 ET *x* > 4 » est toujours fausse, c'est à cause de l'ordre des nombres, que les lettres ne voient pas ; il faudrait ajouter la prémisse $p → ¬r$.",
+    },
+    {
+      id: "el10",
+      niveau: 3,
+      notions: ["et-langue", "ambiguite"],
+      type: "formaliser",
+      phrase: "Chacun des nombres 2 et 3 est pair ou multiple de 3.",
+      dictionnaire: { p: "2 est pair", q: "2 est multiple de 3", r: "3 est pair", s: "3 est multiple de 3" },
+      attendue: "(p ∨ q) ∧ (r ∨ s)",
+      explication: "« Chacun » impose la première lecture : le « ou » porte sur chaque nombre séparément. L'autre lecture, « tous deux pairs, ou tous deux multiples de 3 », s'écrirait $(p ∧ r) ∨ (q ∧ s)$.",
+    },
+    {
+      id: "sc08",
+      niveau: 3,
+      notions: ["scenario", "decompte"],
+      type: "nombre",
+      question: "Cinq personnes exercent chacune un métier différent parmi cinq. Combien de lettres « *X* exerce le métier *y* » faut-il pour modéliser ce logigramme en logique propositionnelle ?",
+      reponse: 25,
+      pourquoi: "Une lettre par couple (personne, métier) : 5 × 5 = 25 lettres, donc 2²⁵ valuations, plus de 33 millions.",
+    },
+    {
       id: "f20",
       niveau: 4,
       notions: ["implication", "ni-que"],
@@ -2109,6 +2361,38 @@ export const formalisation: Chapitre = {
       pourquoi: "Ben a le tennis ; Ana ne fait pas de judo et le tennis est pris : elle a la natation ; il reste le judo à Cléo. Une seule répartition.",
     },
     {
+      id: "f35",
+      niveau: 4,
+      notions: ["incise"],
+      type: "validite",
+      premisses: ["(p ∧ q) → r"],
+      conclusion: "p → r",
+      consigne: "$p$ : le gardien est en forme ; $q$ : la défense flanche ; $r$ : l'équipe gagne. La traduction $(p ∧ q) → r$ de « si le gardien est en forme, alors, même si la défense flanche, l'équipe gagnera » permet-elle de conclure $p → r$ ?",
+      explication: "Non : avec $p$ vrai, $q$ faux et $r$ faux (le gardien est en forme, la défense tient, l'équipe perd), $(p ∧ q) → r$ est vraie et $p → r$ fausse. Cette traduction laisse donc échapper ce que la phrase promet : la victoire même quand la défense tient.",
+    },
+    {
+      id: "sc09",
+      niveau: 4,
+      notions: ["scenario", "decompte"],
+      type: "nombre",
+      question: "Cinq personnes, cinq métiers, et 25 lettres « *X* exerce le métier *y* ». Combien de valuations de ces lettres respectent les contraintes implicites (chaque personne a exactement un métier, chaque métier est exercé par exactement une personne) ?",
+      reponse: 120,
+      pourquoi: "Une telle valuation attribue les cinq métiers aux cinq personnes sans répétition : 5 × 4 × 3 × 2 × 1 = 120 répartitions, sur plus de 33 millions de valuations.",
+    },
+    {
+      id: "sc10",
+      niveau: 4,
+      notions: ["scenario"],
+      type: "qcm",
+      question: "Omar, Paul et Rémi lisent chacun un magazine différent : sport, sciences, cuisine. Le lecteur du magazine de sport est enfant unique. Paul est le frère de Rémi. Paul ne lit pas le magazine de cuisine. Qui lit quoi ?",
+      options: [
+        { t: "Omar le sport, Paul les sciences, Rémi la cuisine.", juste: true, pourquoi: "Un enfant unique n'a pas de frère : le lecteur du magazine de sport n'est ni Paul ni Rémi, c'est Omar. Paul ne lit pas la cuisine, donc il lit les sciences, et Rémi la cuisine. La connaissance décisive (un enfant unique n'est le frère de personne) n'est pas écrite : il faut l'ajouter comme prémisse." },
+        { t: "Paul le sport, Omar les sciences, Rémi la cuisine.", pourquoi: "Paul a un frère, Rémi : il n'est pas enfant unique, donc il ne lit pas le magazine de sport." },
+        { t: "Omar le sport, Rémi les sciences, Paul la cuisine.", pourquoi: "L'énoncé dit que Paul ne lit pas le magazine de cuisine." },
+        { t: "On ne peut pas savoir.", pourquoi: "Le sens de « enfant unique » exclut les deux frères ; le reste s'en déduit." },
+      ],
+    },
+    {
       id: "f26",
       niveau: 5,
       notions: ["implication", "nec-suff", "ni-que"],
@@ -2133,6 +2417,19 @@ export const formalisation: Chapitre = {
       type: "statut",
       formule: "(a ∨ b ∨ c) ∧ ¬(a ∧ b ∧ c) ∧ (a → (b ∨ c)) ∧ (¬b → ¬c) ∧ (((a ∧ b ∧ ¬c) ∨ (a ∧ ¬b ∧ c) ∨ (¬a ∧ b ∧ c)) → a) ∧ (¬c → ¬b)",
       explication: "Contradiction : R4 et R6 donnent $b ↔ c$ ; si $b$ et $c$ sont coupables, R2 impose $¬a$ et R5 impose $a$ ; s'ils sont innocents, R1 impose $a$ et R3 impose $b ∨ c$. L'ensemble des six règles est incohérent.",
+    },
+    {
+      id: "sc11",
+      niveau: 5,
+      notions: ["scenario"],
+      type: "qcm",
+      question: "Ana, Bilal, Chloé et Dan jouent chacun d'un instrument différent : piano, violon, guitare, batterie. (1) Ana, Bilal et la personne qui joue du piano vont applaudir Chloé. (2) La personne qui joue du violon et Bilal habitent à côté de celle qui joue de la guitare. (3) Chloé ne joue pas du violon. Qui joue de quoi ?",
+      options: [
+        { t: "Ana le violon, Bilal la batterie, Chloé la guitare, Dan le piano.", juste: true, pourquoi: "(1) cite trois personnes distinctes, toutes différentes de Chloé : la personne au piano n'est ni Ana, ni Bilal, ni Chloé, c'est Dan. (2) cite aussi trois personnes distinctes : Bilal ne joue ni du violon ni de la guitare ; le piano étant pris, il joue de la batterie. (3) laisse la guitare à Chloé et le violon à Ana. Tout repose sur l'implicite des énumérations." },
+        { t: "Ana le piano, Bilal la batterie, Chloé la guitare, Dan le violon.", pourquoi: "(1) distingue Ana de la personne qui joue du piano : Ana ne peut pas être cette personne." },
+        { t: "Ana la guitare, Bilal la batterie, Chloé le violon, Dan le piano.", pourquoi: "(3) interdit le violon à Chloé." },
+        { t: "Ana le violon, Bilal la guitare, Chloé la batterie, Dan le piano.", pourquoi: "(2) distingue Bilal de la personne qui joue de la guitare." },
+      ],
     },
   ],
 };

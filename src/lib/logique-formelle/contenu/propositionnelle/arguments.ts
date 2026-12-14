@@ -91,7 +91,7 @@ export const arguments_: Chapitre = {
         {
           b: "rem",
           titre: "ce qu'une implication vraie autorise",
-          t: "Une implication vraie $p → q$ autorise **deux** déductions : si $p$ est vrai, alors $q$ (modus ponens) ; si $q$ est faux, alors $p$ est faux (modus tollens). Une équivalence vraie $p ↔ q$ en autorise **quatre** : $p$ vrai donne $q$ vrai ; $q$ vrai donne $p$ vrai ; $p$ faux donne $q$ faux ; $q$ faux donne $p$ faux. Il y a deux rôles autour d'une implication : celui qui la **démontre** (il prouve qu'elle est vraie) et celui qui l'**utilise** (il la sait vraie et s'en sert). Au lycée, l'élève est presque toujours utilisateur (un théorème du cours qu'il applique : modus ponens) et rarement démonstrateur ; le modus tollens y est moins enseigné que le modus ponens, bien qu'il soit tout aussi constitutif de ce qu'est une implication.",
+          t: "Une implication vraie $p → q$ autorise **deux** déductions : si $p$ est vrai, alors $q$ (modus ponens) ; si $q$ est faux, alors $p$ est faux (modus tollens). Une équivalence vraie $p ↔ q$ en autorise **quatre** : $p$ vrai donne $q$ vrai ; $q$ vrai donne $p$ vrai ; $p$ faux donne $q$ faux ; $q$ faux donne $p$ faux. Il y a deux rôles autour d'une implication : celui qui la **démontre** (il se place sous l'hypothèse $p$ et établit $q$) et celui qui l'**utilise** (il la sait vraie, vérifie $p$ et en tire $q$) ; le chapitre « Raisonnements mathématiques » de la logique des prédicats étend cette distinction aux quantificateurs. Au lycée, l'élève est presque toujours utilisateur (un théorème du cours qu'il applique : modus ponens) et rarement démonstrateur ; le modus tollens y est moins enseigné que le modus ponens, bien qu'il soit tout aussi constitutif de ce qu'est une implication.",
         },
         {
           b: "ex",
@@ -106,7 +106,7 @@ export const arguments_: Chapitre = {
           titre: "une négation dans la phrase n'est pas une négation de l'antécédent",
           t: [
             "« S'il ne pleut pas, nous sortons ; il ne pleut pas ; donc nous sortons. » La phrase contient une négation, mais ce n'est pas une négation de l'antécédent : l'antécédent est « il ne pleut pas », et la seconde prémisse l'**affirme**. Avec $p$ = « il pleut » et $q$ = « nous sortons », l'argument s'écrit $¬p → q$, $¬p$ ; donc $q$ : un modus ponens, où $φ$ est $¬p$.",
-            "De même, « S'il pleut, nous ne sortons pas ; nous sortons ; donc il ne pleut pas » est un modus tollens : le conséquent est « nous ne sortons pas », $¬q$, et la seconde prémisse le **nie**. À l'inverse, « S'il ne pleut pas, nous sortons ; il pleut ; donc nous ne sortons pas » nie l'antécédent $¬p$ : c'est le sophisme.",
+            "De même, « S'il pleut, nous ne sortons pas ; nous sortons ; donc il ne pleut pas » est un modus tollens : le conséquent est « nous ne sortons pas », $¬q$, et la seconde prémisse le **nie**. À l'inverse, « S'il ne pleut pas, nous sortons ; il pleut ; donc nous ne sortons pas » nie l'antécédent $¬p$ : c'est le sophisme de la négation de l'antécédent, étudié à la section suivante.",
             "Méthode : repère l'antécédent et le conséquent **tels qu'ils sont écrits**, négations comprises, puis demande-toi si l'autre prémisse affirme ou nie l'un d'eux. Le nom de la forme dépend de ce geste, non du nombre de « ne… pas ».",
           ],
         },
@@ -516,6 +516,15 @@ export const arguments_: Chapitre = {
         {
           b: "p",
           t: "On reconnaît le schéma utilisé dans un raisonnement rédigé avec le même critère : on **affirme l'antécédent** (modus ponens : on utilise l'implication elle-même) ou on **nie le conséquent** (modus tollens : on utilise sa contraposée).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Cinq temps : trouver la conclusion, isoler les prémisses, fixer le dictionnaire, traduire les mots logiques, tester.",
+            "Pour nommer une forme, regarde si la seconde prémisse affirme ou nie l'antécédent ou le conséquent, tels qu'ils sont écrits.",
+            "Ne pas trouver la forme ne prouve rien : la table ou la méthode abrégée tranche.",
+            "Pour mettre une règle à l'épreuve, cherche le cas qui la réfute (antécédent vrai, conséquent faux), non ceux qui la confirment.",
+          ],
         },
       ],
     },
