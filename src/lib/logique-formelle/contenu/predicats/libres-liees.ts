@@ -38,8 +38,8 @@ export const libresLiees: Chapitre = {
           b: "def",
           titre: "variable libre, variable liée",
           t: [
-            "Une variable est **libre** quand sa valeur compte : elle joue le rôle d'un pronom dont on doit encore dire à qui il renvoie. « $x$ est mortel » ne dit rien de précis tant qu'on ne sait pas qui est $x$.",
-            "Une variable est **liée** quand un quantificateur la rend muette : dans $∀x Mortel(x)$, la lettre $x$ n'est qu'un moyen de dire « tout individu » ; on peut l'écrire $y$ ou $z$ sans changer le sens.",
+            "Une variable est **libre** quand sa valeur compte : l'énoncé parle d'elle, comme de l'inconnue *x* de l'équation.",
+            "Une variable est **liée** quand un signe la rend muette, comme l'indice *i* de la somme : on peut la renommer sans rien changer. (Première approche, avec $∀x Mortel(x)$ et $Mortel(x)$ : chapitre « Au-delà des propositions », section « Lire une formule : à voix haute, variables, portée ».)",
           ],
         },
         {
@@ -58,7 +58,7 @@ export const libresLiees: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Une variable ne « varie » pas", t: "La lettre $x$ n'est pas une quantité qui changerait au cours du temps : cette image, héritée de l'analyse, a longtemps obscurci la notion. Une variable tient la place d'un objet non précisé, que le contexte, une assignation ou un quantificateur fixera." },
+            { titre: "Une variable ne « varie » pas", t: "La lettre $x$ n'est pas une quantité qui changerait au cours du temps : cette image, héritée de l'analyse, a longtemps obscurci la notion. Une variable tient la place d'un objet non précisé, que le contexte, une assignation ou un quantificateur fixera. On dit aussi qu'elle désigne un **élément générique** : dans « les chats ont des moustaches », lu « pour tout $x$, si $x$ est un chat, $x$ a des moustaches », $x$ est un chat quelconque, et le pluriel du français disparaît." },
             { titre: "En syntaxe : une lettre", t: "Du point de vue de la syntaxe, une variable est une **lettre** soumise à des règles d'emploi : on peut la quantifier, la substituer, la renommer. On dit donc « la lettre $x$ **est** une variable », non « $x$ désigne une variable » : quand on transforme une formule, on manipule les lettres elles-mêmes." },
             { titre: "En sémantique : des valeurs", t: "Du point de vue de la sémantique, la variable **prend ses valeurs** dans le domaine de la structure : libre, elle tient lieu d'un élément donné (celui que lui attribue l'assignation) ; liée, elle parcourt tous les éléments du domaine. C'est la lecture de la logique actuelle." },
             { titre: "Pas seulement des nombres", t: "En mathématiques, on n'appelle souvent « variable » qu'une lettre qui représente un nombre. Mais dans un énoncé de géométrie, $A$ est un point quelconque ; dans « soit $f$ une fonction », $f$ est aussi une variable. Il faut distinguer le **nom** (la lettre) de l'**objet** qu'il désigne : « soient $a$ et $b$ deux réels » fait deux choses à la fois, choisir deux réels et leur donner les noms $a$ et $b$." },
@@ -157,6 +157,11 @@ export const libresLiees: Chapitre = {
             "En mathématiques, *x*, *n* ou *ε* tiennent la place d'objets quelconques, pour énoncer des propriétés générales et exprimer la quantification.",
             "On peut quantifier, lier et renommer une variable ; on ne le peut pas avec le « X » de « hier j'ai rencontré Monsieur X », nom propre déguisé. L'objection « la langue courante a aussi des lettres » tombe donc.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "les fausses pistes",
+          t: "On avance souvent d'autres différences entre la langue courante et le langage mathématique ; aucune ne tient. Les sous-entendus ? Les mathématiques en ont aussi, à commencer par le « pour tout » qu'on n'écrit pas. Les synonymes ? Ils y sont plus nombreux qu'ailleurs (« *x²* », « le carré de *x* », « *x* au carré »). Un vocabulaire précis ? C'est le cas de tout vocabulaire de métier. Une syntaxe rigoureuse ? Le français a la sienne, et les mathématiciens ne respectent pas toujours la leur. Les symboles ne sont pas non plus l'essentiel : les mathématiques se sont longtemps écrites en phrases (voir le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle, section « Parler de la langue »). Reste la variable.",
         },
         {
           b: "piege",
@@ -268,6 +273,7 @@ export const libresLiees: Chapitre = {
           t: [
             "$Homme(x) ∧ Philosophe(x)$ n'est ni vraie ni fausse : elle est vraie de Socrate et de Platon, fausse de Marie qui est une boulangère. C'est une **propriété** de $x$.",
             "$Aime(x, y)$ est une **relation** entre $x$ et $y$ ; $∃y Aime(x, y)$ est une propriété de $x$ (« $x$ aime quelqu'un »), qui ne dépend plus de $y$, puisque $y$ est liée.",
+            "Chaque quantificateur retire ainsi une place. Avec $Prête(x, y, z)$ pour « $x$ prête $y$ à $z$ », $∃z Prête(x, y, z)$ est une relation à deux places (« $x$ prête $y$ à quelqu'un »), et $∃y∃z Prête(x, y, z)$ une propriété à une place (« $x$ prête quelque chose à quelqu'un »).",
             "$∀x∃y Aime(x, y)$ est un énoncé : « tout le monde aime quelqu'un ».",
           ],
         },
@@ -288,7 +294,7 @@ export const libresLiees: Chapitre = {
         {
           b: "def",
           titre: "fonction propositionnelle",
-          t: "Une formule ouverte est parfois appelée **fonction propositionnelle** (le terme est de Russell). $Px → Gx$ n'est ni vraie ni fausse, mais devient une proposition dès qu'on remplace $x$ par une constante : avec $j$ pour Jean, on obtient $Pj → Gj$, qui a une valeur de vérité. C'est la lecture de la sémantique formelle : le sens d'une formule ouverte est une fonction qui, à chaque individu (ou chaque assignation), associe une valeur de vérité.",
+          t: "Ce que le chapitre « Le langage du premier ordre » dit d'un prédicat (remarque « un prédicat est une fonction propositionnelle ») vaut de toute formule ouverte : c'est une **fonction propositionnelle**, au sens de Russell, qui devient une proposition quand on remplace ses variables libres par des noms ($Px → Gx$ donne $Pj → Gj$, avec $j$ pour Jean). La sémantique formelle en fait sa lecture : le sens d'une formule ouverte est une fonction qui, à chaque assignation, associe une valeur de vérité.",
         },
         {
           b: "piege",
@@ -314,6 +320,7 @@ export const libresLiees: Chapitre = {
           t: [
             "Chercher le **domaine de validité** d'une formule ouverte, c'est chercher l'ensemble des valeurs de ses variables libres qui la rendent vraie. Pour « *x² > 4* » : dans $ℝ$, c'est *]−∞ ; −2[ ∪ ]2 ; +∞[* ; dans $ℕ$, c'est *{3, 4, 5, …}*. On la quantifie ensuite selon la question posée : « pour tout *x* » est faux, « il existe *x* » est vrai.",
             "Changer l'ensemble de référence change donc la valeur de l'énoncé quantifié, et même celle du domaine de validité : il faut toujours dire dans quel ensemble on travaille.",
+            "Ne confonds pas la condition et l'ensemble. « *x² > 4* » et « *x ∈ ]−∞ ; −2[ ∪ ]2 ; +∞[* » sont deux formules ouvertes, équivalentes dans ℝ, où *x* est libre. « *]−∞ ; −2[ ∪ ]2 ; +∞[* » tout seul est le **nom** d'un ensemble : il n'a pas de variable, il n'est ni vrai ni faux, et on le dessine sur une droite sans écrire de *x*.",
           ],
         },
         {
@@ -331,6 +338,11 @@ export const libresLiees: Chapitre = {
             "Dire « *n* désigne un entier naturel » au début d'un problème n'équivaut **pas** à écrire *∀n ∈ ℕ* devant chaque énoncé : cela ne fait que fixer de quoi *n* peut parler, sans rien affirmer sur tous les entiers. Si « pour tous les *n* » était sous-entendu, l'énoncé « *n* est un carré et *n* est impair » serait lui aussi lu comme universel, ce que personne ne fait. « *n* est astreinte à ℕ, *n* est impair ⇒ *n* est premier » n'est pas une proposition ; « ∀*n* ∈ ℕ (*n* impair ⇒ *n* premier) » en est une (fausse : 9).",
             "La même suite de signes peut jouer deux rôles. Dans « pour tout *x*, *x* ∈ ℝ ⇒ *x²* ≥ 0 », « *x* ∈ ℝ » est une proposition, qu'on peut nier. Dans « soit *x* ∈ ℝ », c'est une déclaration du type de *x*, qui ne s'évalue pas et n'a pas de négation. Seul le contexte les distingue.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "nier sans toucher au domaine",
+          t: "Quelle est la négation de « *n* est un entier multiple de 6 », quand *n* est astreinte aux entiers ? « Entier » n'y est pas affirmé, il est présupposé par le domaine : la négation est « *n* n'est pas multiple de 6 ». Si l'on y lisait une conjonction, « *n* est un entier **et** *n* est multiple de 6 », la négation deviendrait « *n* n'est pas un entier **ou** *n* n'est pas multiple de 6 », qui accepte *n* = 1/2 : ce n'est pas ce qu'on voulait dire. En logique, on fixe le domaine une fois pour toutes, et l'on ne nie que ce que la phrase affirme.",
         },
         { b: "h", t: "Les quantifications qu'on ne voit pas" },
         {
@@ -435,6 +447,7 @@ export const libresLiees: Chapitre = {
           b: "ex",
           titre: "un paramètre est libre, une inconnue est muette",
           t: [
+            "En didactique de l'algèbre, on parle des « statuts de la lettre » : inconnue, nombre généralisé, variable, paramètre. Ces mots disent le rôle qu'on prête à une lettre dans un problème ; « libre » ou « liée » dit sa place dans l'énoncé. Les deux points de vue se répondent, comme le montrent ces exemples.",
             "« La suite est majorée par *M* » est une formule ouverte : *M* est libre, la phrase parle de *M*. « La suite est majorée » signifie *∃M ∀n uₙ ≤ M* : *M* est mutifiée par $∃$, et la proposition ne parle plus de *M*.",
             "Équation *mx² + 4x + 2(m − 1) = 0*. Pour *m* ≠ 0 : le discriminant vaut *16 − 8m(m − 1) = 8(2 − m)(1 + m)*, nul pour *m* = 2 ou *m* = −1 : une seule solution. Pour *m* = 0, l'équation devient *4x − 2 = 0* : encore une seule solution. La proposition « l'équation a une seule solution » est donc équivalente à « *m* = −1 ou *m* = 2 » si l'on exige un vrai trinôme, et à « *m* = −1 ou *m* = 2 ou *m* = 0 » sinon. Le paramètre *m* est libre : la proposition parle de *m* ; l'inconnue *x* est muette.",
           ],
@@ -1404,6 +1417,81 @@ export const libresLiees: Chapitre = {
         { t: "$∀x(Cx → ∀x(Fx → Rxx))$", pourquoi: "Le $x$ intérieur capture les deux $x$ de $Rxx$ : la phrase dit que, s'il existe un chat, tout poisson s'aime lui-même." },
         { t: "$∀x∀y(Cx ∧ Fy → Ryx)$", pourquoi: "La relation y est lue à l'envers : chaque poisson aimerait chaque chat." },
       ],
+    },
+    {
+      id: "v41",
+      niveau: 2,
+      notions: ["libre", "close"],
+      type: "nombre",
+      question: "Combien de variables **distinctes** sont libres dans $∀y Voit(y, a) ∨ ∃y Voit(x, y)$ ?",
+      reponse: 1,
+      pourquoi: "Dans le premier disjoint, $y$ est liée par $∀y$ et $a$ est une constante ; dans le second, $y$ est liée par $∃y$ et $x$ reste libre. *FV* = ${x}$ : une seule variable libre.",
+    },
+    {
+      id: "v42",
+      niveau: 2,
+      notions: ["nature"],
+      type: "vraifaux",
+      affirmation: "En mathématiques, « *n* = *n* + 1 » dit que *n* augmente de 1, comme l'instruction « *n* ← *n* + 1 » d'un programme.",
+      juste: false,
+      pourquoi: "L'instruction d'un programme est une affectation : la case *n* reçoit une nouvelle valeur. En mathématiques, « *n* = *n* + 1 » est une égalité, fausse pour tout nombre *n* : une variable ne change pas de valeur au cours d'un énoncé.",
+    },
+    {
+      id: "v43",
+      niveau: 2,
+      notions: ["close", "ouverte"],
+      type: "nombre",
+      question: "Avec $Prête(x, y, z)$ pour « $x$ prête $y$ à $z$ », combien de variables libres a la formule $∃z Prête(x, y, z)$ ?",
+      reponse: 2,
+      pourquoi: "$z$ est liée par $∃z$ ; $x$ et $y$ restent libres. La formule exprime une relation à deux places, « $x$ prête $y$ à quelqu'un » : chaque quantificateur retire une place.",
+    },
+    {
+      id: "v38",
+      niveau: 3,
+      notions: ["libre", "pieges"],
+      type: "libres",
+      formule: "Aime(x, y) → ∀y Dort(y)",
+      consigne: "Touche les occurrences libres : une même lettre peut être libre dans un morceau et liée dans l'autre.",
+    },
+    {
+      id: "v39",
+      niveau: 3,
+      notions: ["libre", "pieges"],
+      type: "libres",
+      formule: "∀y Fx → Rxy",
+      consigne: "Touche les occurrences libres. Sur quoi porte $∀y$ ?",
+    },
+    {
+      id: "v44",
+      niveau: 3,
+      notions: ["implicite"],
+      type: "qcm",
+      question: "Les entiers étant le domaine, quelle est la négation de « *n* est un entier multiple de 6 » ?",
+      options: [
+        { t: "« *n* n'est pas multiple de 6 »", juste: true, pourquoi: "« Entier » est présupposé par le domaine, non affirmé : la négation ne porte que sur « multiple de 6 »." },
+        { t: "« *n* n'est pas un entier ou *n* n'est pas multiple de 6 »", pourquoi: "C'est la négation d'une conjonction ; mais ici « entier » fixe le domaine, il n'est pas affirmé. Cette lecture accepterait *n* = 1/2, qui n'est pas dans le domaine." },
+        { t: "« *n* est un entier multiple de 5 »", pourquoi: "Ce n'est pas une négation : 30 est à la fois multiple de 5 et de 6." },
+      ],
+    },
+    {
+      id: "v45",
+      niveau: 3,
+      notions: ["ouverte", "libre"],
+      type: "qcm",
+      question: "*x* et *y* désignent des entiers. L'énoncé « *x + y* et *x − y* sont tous les deux pairs » est-il vrai ou faux ?",
+      options: [
+        { t: "Ni l'un ni l'autre dans l'absolu, puisque *x* et *y* sont libres : il est vrai exactement quand *x* et *y* ont la même parité.", juste: true, pourquoi: "*x + y* et *x − y* diffèrent de *2y*, un nombre pair : ils ont toujours la même parité. Ils sont donc pairs ensemble exactement quand *x + y* l'est, c'est-à-dire quand *x* et *y* sont tous deux pairs ou tous deux impairs. Vrai pour *x* = 3 et *y* = 5, faux pour *x* = 2 et *y* = 3." },
+        { t: "Vrai : il l'est pour *x* = 4 et *y* = 2.", pourquoi: "Un exemple ne suffit pas : pour *x* = 2 et *y* = 3, *x + y* = 5 est impair. Sans quantificateur, l'énoncé n'a pas une valeur de vérité unique." },
+        { t: "Faux : il l'est pour *x* = 2 et *y* = 3.", pourquoi: "Un contre-exemple réfuterait « pour tous *x* et *y* », qui n'est pas écrit. Pour *x* = 3 et *y* = 5, l'énoncé est vrai : sa valeur dépend des valeurs de *x* et de *y*." },
+      ],
+    },
+    {
+      id: "v40",
+      niveau: 4,
+      notions: ["libre", "liee"],
+      type: "libres",
+      formule: "∃x₁ R(x₁, x₂) ∧ ∀x₂(F(x₂) → R(x₃, x₂))",
+      consigne: "Touche les occurrences libres. Avec des indices, lis chaque lettre en entier : $x₁$, $x₂$ et $x₃$ sont trois variables différentes.",
     },
   ],
 };

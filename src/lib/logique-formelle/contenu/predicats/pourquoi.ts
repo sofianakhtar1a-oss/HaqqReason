@@ -25,6 +25,12 @@ export const pourquoi: Chapitre = {
     { id: "histoire-notations", nom: "Peirce, Peano, Bourbaki : d'où viennent quantificateurs et symboles" },
     { id: "frege-projet", nom: "Frege : pourquoi une langue nouvelle, logicisme, Boole et Frege" },
     { id: "frege-langage", nom: "L'Idéographie : contenu et jugement, fonction et argument, généralité, lois" },
+    { id: "termes-formules", nom: "Termes et formules : nommer ou affirmer" },
+    { id: "domaine", nom: "Le domaine (univers du discours), souvent sous-entendu" },
+    { id: "lecture", nom: "Lire une formule à voix haute" },
+    { id: "liee-libre", nom: "Variables liées et libres : première approche" },
+    { id: "portee", nom: "La portée d'un quantificateur : première approche" },
+    { id: "local-global", nom: "Le local et le global : finitude, connexité, dimension" },
   ],
   sections: [
     {
@@ -73,7 +79,7 @@ export const pourquoi: Chapitre = {
           b: "argument",
           premisses: ["∀x((Homme(x) ∧ Malade(x)) → ¬Sort(x))", "Homme(jean) ∧ Malade(jean)"],
           conclusion: "¬Sort(jean)",
-          legende: "Le second raisonnement, une fois les phrases ouvertes : « quand un homme est malade, il ne sort pas » parle de **tout** individu qui est un homme malade, donc de Jean en particulier.",
+          legende: "Le second raisonnement, une fois les phrases ouvertes : « quand un homme est malade, il ne sort pas » parle de **tout** individu qui est un homme malade, donc de Jean en particulier. Lis $∀x$ « pour tout individu $x$ » : ces signes sont présentés dans la section suivante.",
         },
         {
           b: "ex",
@@ -89,7 +95,7 @@ export const pourquoi: Chapitre = {
           items: [
             { titre: "Une existence déduite", t: "« Léa est violoniste, donc quelqu'un est violoniste. » Valide, mais $P ⊨ Q$ ne l'est pas : la logique propositionnelle a deux lettres sans lien." },
             { titre: "Un ordre de quantificateurs", t: "« Un élève a lu tous les livres du programme, donc chaque livre du programme a été lu par un élève. » Valide ; la réciproque ne l'est pas : chaque livre peut avoir son lecteur sans qu'un seul élève les ait tous lus. Seul l'ordre de « tout » et de « quelqu'un » change." },
-            { titre: "Une relation et ses composés", t: "« Tous les chevaux sont des animaux, donc toute tête de cheval est une tête d'animal. » Valide (exemple d'Augustus De Morgan, 1847), et hors de portée de la syllogistique d'Aristote comme de la logique propositionnelle." },
+            { titre: "Une relation et ses composés", t: "« Tous les chevaux sont des animaux, donc toute tête de cheval est une tête d'animal. » Valide (exemple d'Augustus De Morgan, 1847), et hors de portée de la syllogistique d'Aristote comme de la logique propositionnelle. Sa formule est donnée au chapitre « Traduire en langage du premier ordre »." },
           ],
         },
         {
@@ -98,11 +104,19 @@ export const pourquoi: Chapitre = {
           t: "On sépare le **raisonnement**, un texte en français, de son **argumentation**, le schéma en formules qui en isole la forme : $Homme(socrate), ∀x(Homme(x) → Mortel(x)) ∴ Mortel(socrate)$. Le signe $∴$ (« donc ») est un signe de lecture et non un symbole du langage (voir le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle). Les signes $⊨$ et $⊢$ n'en sont pas des synonymes : ils **affirment** quelque chose de l'argumentation (elle est valide, elle est démontrable).",
         },
         {
+          b: "rem",
+          titre: "la question qui guide ce module",
+          t: [
+            "Le *Trésor de la langue française* définit la logique par deux objets : les processus de la pensée rationnelle (déduire, induire, faire des hypothèses) et la « formulation discursive des vérités », c'est-à-dire la façon de dire le vrai. Raisonnement et langage : le syllogisme de Socrate montre qu'on ne juge bien le premier qu'avec un langage assez fin.",
+            "D'où la question qui organise tout ce module : **quels raisonnements sont valides, et comment le reconnaître à coup sûr ?** On y répond en trois temps. D'abord un **langage**, qui montre la forme des phrases (chapitres « Le langage du premier ordre » et « Variables libres et liées, substitution ») ; puis un **sens**, qui dit quand une formule est vraie et quand une conclusion suit des prémisses (« Les quantificateurs », « Structures et vérité ») ; enfin des **méthodes de preuve** (arbres, déduction naturelle, résolution). La réponse est nuancée : toute validité finit par se démontrer, mais aucune méthode mécanique ne décide la validité dans tous les cas (dernière section de ce chapitre).",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "La logique propositionnelle ne voit que les connecteurs entre propositions entières.",
             "Beaucoup d'arguments valides tiennent à la structure **interne** des phrases : les individus dont on parle, ce qu'on en dit, et « tout » ou « quelque ».",
-            "Le syllogisme de Socrate est valide, mais sa forme propositionnelle $P, Q ⊢ R$ ne l'est pas : il faut une logique plus fine.",
+            "Le syllogisme de Socrate est valide, mais sa forme propositionnelle $P, Q ∴ R$ ne l'est pas : il faut une logique plus fine.",
           ],
         },
       ],
@@ -127,7 +141,7 @@ export const pourquoi: Chapitre = {
         {
           b: "rem",
           titre: "on ne peut pas tout nommer",
-          t: "Pourquoi ne pas se contenter de noms ? Parce que la plupart des choses n'en ont pas : ni ce bureau, ni cette baleine, ni le grain de sable que tu as sous le pied. On désigne ce qu'on a sous les yeux en le montrant (**ostension** : « ce bureau »), le reste par une **description** (« le bureau qui est dans mon bureau »). Un langage fait seulement de noms serait réduit à ce que tous les locuteurs connaissent déjà : appeler son bureau « Clyde » ne sert à rien si personne ne le sait. Les descriptions (chapitre « L'identité et le dénombrement ») et la généralité (les quantificateurs, plus bas) comblent ce manque. Le même constat explique qu'un lexique borné suffise à tout dire : des termes complexes (« une chose rouge et ronde ») et des descriptions fabriquent à volonté de quoi désigner ce qu'aucun mot ne désigne seul. D'où l'économie du langage logique : très peu de symboles de base.",
+          t: "Pourquoi ne pas se contenter de noms ? Parce que la plupart des choses n'en ont pas : ni ce bureau, ni cette baleine, ni le grain de sable que tu as sous le pied. On désigne ce qu'on a sous les yeux en le montrant (**ostension** : « ce bureau »), le reste par une **description** (« le bureau qui est dans mon bureau »). Un langage fait seulement de noms serait réduit à ce que tous les locuteurs connaissent déjà : appeler son bureau « Clyde » ne sert à rien si personne ne le sait. Les descriptions (chapitre « L'identité et le dénombrement ») et la généralité (les quantificateurs, plus bas) comblent ce manque. Le même constat explique qu'un lexique borné suffise à tout dire : des termes complexes (« une chose rouge et ronde ») et des descriptions fabriquent à volonté de quoi désigner ce qu'aucun mot ne désigne seul. D'où l'économie du langage logique : très peu de symboles de base. On ne nomme donc que les individus dont on a besoin de parler ; dans une structure, ceux que désignent les constantes sont appelés **éléments distingués** (le $0$ de l'arithmétique, par exemple).",
         },
         { b: "h", t: "Deuxième ingrédient : des prédicats" },
         {
@@ -142,6 +156,14 @@ export const pourquoi: Chapitre = {
           b: "p",
           t: "Remplis les trous par des constantes et tu obtiens une proposition, vraie ou fausse : $Homme(socrate)$, $Aime(marie, paul)$. L'ancienne proposition atomique devient une phrase **construite**, dont on voit les pièces. Une lettre propositionnelle comme $P$ est le cas limite d'un prédicat sans trou ; la logique propositionnelle est donc contenue dans la logique des prédicats.",
         },
+        {
+          b: "def",
+          titre: "terme, formule (première approche)",
+          t: [
+            "Le langage a désormais deux sortes d'expressions, comme la grammaire distingue le groupe nominal de la phrase. Un **terme** **nomme** un individu : une constante ($socrate$), une variable ($x$), et plus tard des noms composés comme « le père de $x$ ». Une **formule** **affirme** quelque chose : $Homme(socrate)$, $Aime(marie, paul)$, et bientôt $∀x Mortel(x)$.",
+            "Une formule comme $Homme(socrate)$ est vraie ou fausse ; un terme ne l'est jamais. « La capitale de la France » nomme Paris, elle n'affirme rien ; « Paris est la capitale de la France » affirme, et c'est vrai. Les définitions exactes sont au chapitre « Le langage du premier ordre ».",
+          ],
+        },
         { b: "h", t: "Ce qui est, et n'est pas, un prédicat" },
         {
           b: "def",
@@ -153,7 +175,8 @@ export const pourquoi: Chapitre = {
           titre: "terme général",
           t: [
             "En français, un prédicat à une place est un **terme général** : un nom commun (« est un étudiant »), un adjectif (« est consciencieux ») ou un verbe intransitif (« saute »). Une phrase est vraie ou fausse ; un terme général ne l'est pas : il est **vrai de** certains individus (« est un étudiant » est vrai de Léa) et pas d'autres.",
-            "Il peut n'être vrai de rien : « est une sirène », « est du phlogiston » sont de bons prédicats, tout simplement vides. Pour uniformiser, on réécrit parfois « est sage » en « est une chose sage » ; le mot « chose » n'ajoute rien, car il est vrai de tout individu et ne trie donc rien.",
+            "Il peut n'être vrai de rien : « est une sirène », « est du phlogiston » sont de bons prédicats, tout simplement vides. « Sirène » et « griffon » n'ont pas le même sens, mais ils sont vrais des mêmes individus (aucun) : ils ont la même **extension** (chapitre « Structures et vérité »).",
+            "Pour traiter de la même façon noms, adjectifs et verbes, on réécrit parfois « est sage » en « est une chose sage », et « s'assoit » en « est une chose qui s'assoit ». Le mot « chose » n'ajoute rien, car il est vrai de tout individu et ne trie donc rien (d'où le piège « « chose » n'est pas un prédicat », au chapitre « Traduire en langage du premier ordre »).",
           ],
         },
         {
@@ -200,18 +223,45 @@ export const pourquoi: Chapitre = {
           t: "Selon une tradition, un nom propre comme « Socrate » désigne un individu, un prédicat comme « … est sage » une **propriété**, « … est plus grand que … » une **relation**. Les individus sont uniques et situés dans le temps ; les propriétés sont **répétables** : plusieurs individus peuvent avoir la même, d'où le nom d'**universaux**. Platon les place hors du monde sensible, existant indépendamment de leurs exemplaires ; d'autres soutiennent qu'elles sont entièrement présentes en chacun d'eux (la sphéricité en chaque boule de billard) ; les nominalistes nient qu'il existe de tels objets. La logique du premier ordre ne tranche pas : elle sert à dire clairement à quoi l'on s'engage.",
         },
         {
+          b: "rem",
+          titre: "prédicat ou relation ?",
+          t: "Les deux mots se croisent sans se confondre. Le **prédicat** est une expression à trous, ou le symbole qui la remplace ($Aime$) ; la **relation** est ce qu'il découpe dans le monde, l'ensemble des couples d'individus (des triplets, pour trois places…) dont il est vrai : son extension (chapitre « Structures et vérité »). Au premier ordre, toutes les places d'un prédicat parcourent le **même** domaine : la relation est dite **homogène**. Pour « $x$ est la capitale du pays $y$ », qui relie deux sortes d'objets, on prend un domaine qui contient les villes et les pays, et des prédicats pour les distinguer (chapitre « Traduire en langage du premier ordre », section « La méthode »).",
+        },
+        {
           b: "piege",
           titre: "le sujet grammatical n'est pas le sujet logique",
           t: "« Tout homme est mortel » a pour sujet grammatical « tout homme », mais ce n'est pas le nom d'un individu : il ne désigne personne en particulier. Seul « Socrate » est un nom. Ce que la phrase dit n'est pas « un certain être, *tout homme*, est mortel », mais « quel que soit l'individu pris, s'il est un homme, il est mortel ». C'est le troisième ingrédient qui rend ce sens.",
         },
         { b: "h", t: "Troisième ingrédient : des quantificateurs" },
         {
+          b: "p",
+          t: "« Tout le monde a une date de naissance. » « Quelqu'un a laissé la porte ouverte. » Ces phrases ne nomment personne : elles disent **combien** d'individus ont une propriété, tous ou au moins un. C'est le rôle des **quantificateurs**, d'un mot qui vient de *quantité*.",
+        },
+        {
           b: "def",
           titre: "quantificateurs",
           t: [
-            "Le **quantificateur universel** $∀$ se lit « pour tout » : $∀x Mortel(x)$ dit que tout individu est mortel. Le **quantificateur existentiel** $∃$ se lit « il existe » : $∃x Mortel(x)$ dit qu'au moins un individu est mortel.",
+            "Le **quantificateur universel** $∀$ se lit « pour tout » (ou « quel que soit ») : $∀x Mortel(x)$, « pour tout $x$, $x$ est mortel », dit que tout individu est mortel. Le **quantificateur existentiel** $∃$ se lit « il existe » : $∃x Mortel(x)$, « il existe un $x$ tel que $x$ est mortel », dit qu'**au moins un** individu est mortel (peut-être plusieurs, peut-être tous).",
             "Le quantificateur est toujours suivi d'une variable, qu'il **lie** dans la formule qui le suit : $∀x(Homme(x) → Mortel(x))$ se lit « pour tout individu $x$, si $x$ est un homme, alors $x$ est mortel ».",
           ],
+        },
+        {
+          b: "p",
+          t: "« Tout individu », mais tout individu de quoi ? Une formule quantifiée parle toujours d'un **domaine**, qu'on appelle aussi **univers du discours** : l'ensemble des individus que les variables parcourent. Le français le laisse presque toujours sous-entendu, et c'est le contexte qui le fixe.",
+        },
+        {
+          b: "ex",
+          titre: "des domaines sous-entendus",
+          t: [
+            "« Elle n'est pas la mère de Léo. » Qui peut être « elle » ? Une femme, forcément : la phrase se comprend dans un domaine de femmes, que personne n'a annoncé.",
+            "« Personne ici n'est le père de Hugo », dit dans une pièce où Hugo se trouve avec des amis. Le domaine est celui des gens présents, et non de tous les humains : Hugo a bien un père, quelque part. Avec $Père(x, y)$ pour « $x$ est le père de $y$ », la formule $¬∃x Père(x, hugo)$ est vraie dans le domaine des présents et fausse dans un domaine qui contient le père de Hugo.",
+            "Il faut donc toujours dire de quoi l'on parle. Le chapitre « Les quantificateurs » (section « Dire quelque chose de tous, ou de quelques-uns ») montre en détail comment le domaine change la valeur d'un énoncé.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pourquoi pas une inclusion ?",
+          t: "Pour « tous les hommes sont mortels », on pourrait se contenter d'une inclusion de classes, *Homme ⊆ Mortel*, sans variable ni quantificateur. Cela suffit tant qu'on relie deux termes généraux, comme dans la syllogistique, mais pas au-delà : « tout homme admire quelqu'un », « un élève a lu tous les livres » relient des individus par une relation, et aucune inclusion simple ne les dit. La solution moderne est plus générale : parler de **chaque individu**, au moyen d'une variable et d'un quantificateur. L'inclusion reste une bonne lecture de $∀x(Homme(x) → Mortel(x))$ (chapitre « Les quantificateurs », section « Les quantificateurs restreints »).",
         },
         {
           b: "p",
@@ -275,11 +325,11 @@ export const pourquoi: Chapitre = {
         {
           b: "evaluateur-po",
           structure: {
-            domaine: ["Alice", "Bruno", "Chloé"],
-            predicats: { Écoute: [["Alice", "Bruno"], ["Bruno", "Chloé"], ["Chloé", "Alice"]] },
+            domaine: ["Alice", "Bruno", "Chloé", "David"],
+            predicats: { Écoute: [["Alice", "Bruno"], ["Bruno", "Alice"], ["Chloé", "David"], ["David", "Chloé"]] },
           },
           formules: ["∀x∃y Écoute(x, y)", "∃y∀x Écoute(x, y)"],
-          legende: "Un cercle d'écoute : Alice écoute Bruno, Bruno écoute Chloé, Chloé écoute Alice. Chacun écoute quelqu'un, mais personne n'est écouté de tous.",
+          legende: "Deux duos : Alice et Bruno s'écoutent l'un l'autre, Chloé et David aussi. Chacun écoute quelqu'un, mais personne n'est écouté de tous : Alice, par exemple, n'est écoutée que par Bruno.",
         },
         {
           b: "p",
@@ -293,8 +343,78 @@ export const pourquoi: Chapitre = {
           b: "retenir",
           t: [
             "On ajoute à la logique propositionnelle : des **constantes** (noms d'individus), des **prédicats** (propriétés et relations, avec leur arité) et des **quantificateurs** ∀ et ∃ (liant des variables).",
-            "Le syllogisme de Socrate devient $∀x(Homme(x) → Mortel(x))$, $Homme(socrate)$ ⊢ $Mortel(socrate)$, et il est valide.",
+            "Un **terme** nomme un individu, une **formule** affirme quelque chose : seule une formule est vraie ou fausse.",
+            "Les quantificateurs parcourent un **domaine**, que le français laisse souvent sous-entendu : on le précise toujours.",
+            "Le syllogisme de Socrate devient $∀x(Homme(x) → Mortel(x)), Homme(socrate) ∴ Mortel(socrate)$, et cette forme est valide.",
             "Plusieurs quantificateurs dans une formule : leur ordre compte, et $∀x∃y R(x, y)$ n'équivaut pas à $∃y∀x R(x, y)$.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "lire",
+      titre: "Lire une formule : à voix haute, variables, portée",
+      blocs: [
+        {
+          b: "p",
+          t: "Tu as les trois ingrédients. Avant d'aller plus loin, prends trois réflexes qui serviront à chaque page du module : **lire** une formule à voix haute, repérer les lettres qu'un quantificateur **lie** et celles qu'il laisse **libres**, voir jusqu'où va chaque quantificateur (sa **portée**). Les chapitres « Le langage du premier ordre » et « Variables libres et liées, substitution » en donnent ensuite les définitions exactes.",
+        },
+        { b: "h", t: "Lire à voix haute" },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$∀x$", t: "« pour tout $x$ », « quel que soit $x$ », « pour chaque individu $x$ »." },
+            { titre: "$∃x$", t: "« il existe un $x$ tel que », « il y a au moins un $x$ tel que »." },
+            { titre: "$Homme(x)$, $Aime(x, y)$", t: "« $x$ est un homme » ; « $x$ aime $y$ », dans cet ordre : $Aime(y, x)$ se lit « $y$ aime $x$ »." },
+            { titre: "$¬$, $∧$, $∨$, $→$, $↔$", t: "Comme en logique propositionnelle : « il n'est pas vrai que », « et », « ou », « si… alors… », « si et seulement si »." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "lire en deux temps",
+          t: [
+            "On lit d'abord **mot à mot**, de gauche à droite, puis on cherche la phrase **naturelle** qui dit la même chose.",
+            "$∀x(Homme(x) → Mortel(x))$ : « pour tout $x$, si $x$ est un homme, alors $x$ est mortel » ; en français : « tout homme est mortel ».",
+            "$∃x(Homme(x) ∧ Sage(x))$ : « il existe un $x$ tel que $x$ est un homme et $x$ est sage » ; en français : « au moins un homme est sage », ou « certains hommes sont sages ».",
+            "$¬∃x Dragon(x)$ : « il n'est pas vrai qu'il existe un $x$ tel que $x$ est un dragon » ; en français : « il n'y a pas de dragon ».",
+            "Pour des formules plus longues, la méthode complète est au chapitre « Traduire en langage du premier ordre », section « Relire une formule en français ».",
+          ],
+        },
+        { b: "h", t: "Variables liées, variables libres" },
+        {
+          b: "def",
+          titre: "variable liée, variable libre (première approche)",
+          t: [
+            "Dans $∀x Mortel(x)$, la lettre $x$ ne désigne personne : elle sert seulement à dire « tout individu ». La phrase française n'en garde aucune trace (« tout est mortel »), et $∀y Mortel(y)$ dirait exactement la même chose. On dit que $x$ est **liée** par le quantificateur, ou **muette**.",
+            "Dans $Mortel(x)$ toute seule, aucun quantificateur ne tient $x$ : c'est le « il » de « il est mortel », prononcé sans qu'on sache de qui l'on parle. La formule n'est ni vraie ni fausse tant qu'on n'a pas dit qui est $x$ : elle exprime une **condition**, que certains individus remplissent et d'autres non. On dit que $x$ est **libre**.",
+            "Une formule sans variable libre est un **énoncé** (ou une **phrase**) : elle est vraie ou fausse. D'une condition, on fait un énoncé en remplaçant la variable par un nom ($Mortel(socrate)$) ou en la quantifiant ($∀x Mortel(x)$, $∃x Mortel(x)$).",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "une variable libre n'est pas « quelqu'un »",
+          t: "On est tenté de lire $Mortel(x)$ comme « quelqu'un est mortel ». Mais « quelqu'un » cache un quantificateur : c'est $∃x Mortel(x)$, un énoncé, vrai dès qu'un individu est mortel. $Mortel(x)$, elle, ne dit rien tant que $x$ n'a pas reçu de valeur : une lettre libre n'est ni « quelqu'un », ni « tout le monde », c'est une place en attente.",
+        },
+        { b: "h", t: "La portée : jusqu'où va un quantificateur" },
+        {
+          b: "p",
+          t: "Un quantificateur agit sur la formule qui le suit immédiatement, exactement comme une négation : $¬P ∧ Q$ ne nie que $P$, tandis que $¬(P ∧ Q)$ nie toute la conjonction. Ce sur quoi il agit s'appelle sa **portée**. Pour qu'elle s'étende sur plus d'un morceau, on met des parenthèses.",
+        },
+        {
+          b: "ex",
+          titre: "deux formules qui ne diffèrent que par une parenthèse",
+          t: [
+            "$∀x(Homme(x) → Mortel(x))$ : la parenthèse ouverte juste après $∀x$ englobe toute l'implication, et les deux $x$ sont liés. C'est « tout homme est mortel ».",
+            "$∀x Homme(x) → Mortel(x)$ se lit $(∀x Homme(x)) → Mortel(x)$ : le quantificateur ne porte que sur $Homme(x)$. Le dernier $x$ lui échappe et reste **libre** : « si tout individu est un homme, alors $x$ est mortel ». C'est une condition sur $x$, non plus une loi sur tous les hommes. La formule est bien formée, mais elle ne dit pas ce qu'on voulait : c'est la faute la plus fréquente au début.",
+            "La convention exacte, et des exemples à manipuler, sont au chapitre « Le langage du premier ordre », section « Quantificateurs et portée ».",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "On lit $∀x$ « pour tout $x$ » et $∃x$ « il existe un $x$ tel que » ; on lit d'abord mot à mot, puis en français naturel.",
+            "Une variable liée est muette (on peut la renommer) ; une variable libre est une place en attente, et la formule n'est vraie ou fausse qu'une fois cette place remplie.",
+            "La portée d'un quantificateur est la plus petite formule qui le suit, sauf parenthèses : $∀x(Homme(x) → Mortel(x))$ n'est pas $∀x Homme(x) → Mortel(x)$.",
           ],
         },
       ],
@@ -436,6 +556,11 @@ export const pourquoi: Chapitre = {
           b: "p",
           t: "Frege fait du rapport « si $B$ alors $A$ » le signe de base de son calcul. Il écrit par exemple « si x + 2 = 4 alors x² = 4 », et justifie ce choix parce que le jugement hypothétique est la forme commune de toutes les lois de la nature et de tous les rapports de causalité. À partir de ce signe et de la négation, il définit les autres connecteurs (voir le chapitre « Les systèmes axiomatiques »).",
         },
+        {
+          b: "rem",
+          titre: "un signe que « si » traduit mal",
+          t: "Frege prévient pourtant que la langue ne permet pas toujours de lire son signe « si… alors ». La lecture est naturelle quand une partie du contenu reste indéterminée, comme le $x$ de l'exemple : l'ensemble prend alors l'allure d'une loi générale. Remplace $x$ par 2 : « si 2 + 2 = 4 alors 2² = 4 » sonne faux, alors que le signe dit seulement qu'on n'a pas l'antécédent vrai et le conséquent faux. Frege sépare ainsi, sans les nommer, l'implication entre deux propositions closes, vraie ou fausse selon leurs seules valeurs, et l'implication entre propositions à variable libre, qu'on lit comme valable pour toutes les valeurs (voir le piège « trois sens de « implique » », chapitre « Variables libres et liées, substitution »).",
+        },
         { b: "h", t: "Fonction et argument" },
         {
           b: "def",
@@ -448,6 +573,10 @@ export const pourquoi: Chapitre = {
         {
           b: "p",
           t: "La décomposition d'une phrase en fonction et argument n'est donc **pas unique** : c'est un choix d'analyse. La logique d'Aristote (sujet-prédicat) ne voit que le premier découpage ; celui de Frege permet les relations, indispensables en mathématiques. Il élargit aussi la notion de fonction : elle n'est plus seulement une expression numérique, et une fonction dont la valeur est une proposition (plus tard, une valeur de vérité) est un prédicat.",
+        },
+        {
+          b: "p",
+          t: "On résume souvent cet apport en une thèse, que certains cours appellent « thèse de Frege » : toute proposition est une combinaison bien construite de **termes**, de **prédicats**, de **quantificateurs** et de **connecteurs**. Le chapitre suivant en donne la version exacte : la définition des formules.",
         },
         { b: "h", t: "La généralité" },
         {
@@ -486,7 +615,7 @@ export const pourquoi: Chapitre = {
         { b: "h", t: "Les lois de base et les déductions" },
         {
           b: "p",
-          t: "Sur les neuf jugements qui servent de noyau (les nos 1, 2, 8, 28, 31, 41, 52, 54 et 58), six sont les lois propositionnelles du chapitre « Les systèmes axiomatiques ». Les trois autres portent sur l'identité et la généralité :",
+          t: "Sur les neuf jugements qui servent de noyau (les nos 1, 2, 8, 28, 31, 41, 52, 54 et 58, parmi les 133 que l'ouvrage enchaîne), six sont les lois propositionnelles du chapitre « Les systèmes axiomatiques ». Les trois autres portent sur l'identité et la généralité :",
         },
         {
           b: "cartes",
@@ -498,7 +627,7 @@ export const pourquoi: Chapitre = {
         },
         {
           b: "p",
-          t: "Les démonstrations de Frege sont des successions de jugements, chacun étant soit une loi de base, soit déduit des précédents. Pour le noyau propositionnel, il n'a que deux règles : le **modus ponens** (de $A$ et de $A → B$, on tire $B$) et la **substitution** (remplacer une lettre par une formule) ; pour les quantificateurs, il autorise en outre à généraliser sur une lettre quelconque (l'ancêtre de la règle $∀I$). Pour présenter l'enchaînement en colonne, il utilise deux marques qui signalent laquelle des deux prémisses (la prémisse ou le conditionnel) sert. C'est l'ancêtre des preuves « à la Hilbert ».",
+          t: "Les démonstrations de Frege sont des successions de jugements, chacun étant soit une loi de base, soit déduit des précédents. Là où la logique, depuis Aristote, énumérait toute une série de modes d'inférence, il n'en garde qu'un, le modus ponens, pour tirer un jugement de plusieurs autres. Pour le noyau propositionnel, il n'a donc que deux règles : le **modus ponens** (de $A$ et de $A → B$, on tire $B$) et la **substitution** (remplacer une lettre par une formule) ; pour les quantificateurs, il autorise en outre à généraliser sur une lettre quelconque (l'ancêtre de la règle $∀I$). Pour présenter l'enchaînement en colonne, il utilise deux marques qui signalent laquelle des deux prémisses (la prémisse ou le conditionnel) sert. C'est l'ancêtre des preuves « à la Hilbert ».",
         },
         { b: "h", t: "Réception et regard rétrospectif" },
         {
@@ -543,7 +672,7 @@ export const pourquoi: Chapitre = {
         },
         {
           b: "p",
-          t: "Pourquoi s'en tenir au premier ordre ? Parce que c'est le meilleur compromis entre ce qu'on peut dire et ce qu'on peut démontrer. Les systèmes de preuves du premier ordre sont **complets** (Gödel, 1929) ; la logique est **compacte** (si chaque partie finie d'un ensemble de formules a un modèle, l'ensemble entier en a un) ; elle vérifie le théorème de **Löwenheim-Skolem** (une théorie qui a un modèle infini en a de toute taille infinie au moins égale à celle du langage). Le théorème de Lindström (1969) précise que, parmi les logiques usuelles, le premier ordre est maximal pour ces deux dernières propriétés. Le prix à payer est une certaine impuissance expressive, dont la dernière section donne des exemples ; la logique « Métathéorie » en donne la preuve (compacité, Löwenheim-Skolem).",
+          t: "Pourquoi s'en tenir au premier ordre ? Parce que c'est le meilleur compromis entre ce qu'on peut dire et ce qu'on peut démontrer. Les systèmes de preuves du premier ordre sont **complets** (Gödel, 1929) ; la logique est **compacte** (si chaque partie finie d'un ensemble de formules a un modèle, l'ensemble entier en a un) ; elle vérifie le théorème de **Löwenheim-Skolem** (une théorie qui a un modèle infini en a de toute taille infinie au moins égale à celle du langage). Le théorème de Lindström (1969) précise que, parmi les logiques usuelles, le premier ordre est maximal pour ces deux dernières propriétés. Le prix à payer est une certaine impuissance expressive, qu'une formule résume : le premier ordre décrit bien le local, mal le global. La dernière section en donne des exemples ; la logique « Métathéorie » en donne la preuve (compacité, Löwenheim-Skolem).",
         },
         {
           b: "rem",
@@ -567,7 +696,7 @@ export const pourquoi: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Les mathématiques", t: "L'arithmétique, la théorie des ensembles, la théorie des groupes, les ordres : presque toutes les théories mathématiques se formulent par des axiomes du premier ordre (chapitre « Théories et modèles »). L'énoncé de Goldbach, par exemple, s'écrit $∀x((Pair(x) ∧ x > 2) → ∃y∃z(Premier(y) ∧ Premier(z) ∧ x = y + z))$." },
+            { titre: "Les mathématiques", t: "L'arithmétique, la théorie des ensembles, la théorie des groupes, les ordres : presque toutes les théories mathématiques se formulent par des axiomes du premier ordre (chapitre « Théories et modèles »). Le théorème d'Euclide, « il y a une infinité de nombres premiers », s'écrit par exemple $∀x∃y(Premier(y) ∧ y > x)$ : au-delà de tout nombre, il y a encore un nombre premier." },
             { titre: "Les relations", t: "Parenté (« est le père de »), géographie (« est au nord de »), graphes (« est relié à »), ordres : toute relation entre individus est un prédicat. Les propriétés des relations (symétrie, transitivité) s'écrivent par des quantificateurs (chapitre « Les propriétés des relations »)." },
             { titre: "L'identité et le dénombrement", t: "Avec le symbole d'égalité, on dit « il y a au moins deux », « exactement un », « le seul », et l'on traduit les descriptions définies de Russell (chapitre « L'identité et le dénombrement »)." },
             { titre: "Les bases de données et les programmes", t: "Une requête sur une base relationnelle est une formule du premier ordre ; la programmation logique (Prolog) repose sur des clauses du premier ordre et sur la résolution (chapitre « Unification et résolution »)." },
@@ -621,6 +750,14 @@ export const pourquoi: Chapitre = {
         },
         {
           b: "rem",
+          titre: "le local et le global",
+          t: [
+            "Plusieurs de ces limites ont un air de famille, que résume une formule : le premier ordre décrit bien le **local**, mal le **global**. Une formule ne mentionne qu'un nombre fixé d'individus à la fois, et ce qui les relie directement : « chaque élément a un successeur » ($∀x∃y R(x, y)$), « la relation est transitive », « entre deux points, il y en a un troisième » se disent sans peine.",
+            "Une propriété qui porte sur la structure entière, ou sur des chaînes de longueur quelconque, lui échappe au contraire : « le domaine est fini » ; « on va de n'importe quel sommet du graphe à n'importe quel autre en un nombre fini d'étapes » (la connexité) ; « cet espace vectoriel est de dimension finie ». Pour chaque nombre $n$ fixé, on sait écrire « il y a au moins $n$ éléments » ou, dans un langage qui parle aussi des scalaires, « il y a $n$ vecteurs indépendants » ; mais « fini » demanderait la disjonction sans fin « au plus 1, ou au plus 2, ou… », qui n'est pas une formule. La logique « Métathéorie » le démontre par la compacité (chapitre « La compacité », sections « La finitude n'est pas exprimable » et « La connexité n'est pas exprimable ») ; le théorème de localité de Gaifman (1982) donne à l'idée une forme exacte.",
+          ],
+        },
+        {
+          b: "rem",
           t: "Deux limites sont d'une autre nature. La **validité** du premier ordre est **indécidable** (Church et Turing, 1936) : aucun algorithme ne décide, pour toute formule, si elle est valide ; mais elle est **semi-décidable** : un algorithme finit par établir toute validité (c'est la complétude). Et le premier ordre ne peut formaliser un énoncé que si l'on a décidé du sens des mots : la formalisation reste un art, et le chapitre qui lui est consacré en montrera les ambiguïtés.",
         },
         {
@@ -628,6 +765,7 @@ export const pourquoi: Chapitre = {
           t: [
             "Le premier ordre suffit à formuler les mathématiques usuelles, les relations, l'identité, les bases de données.",
             "Il ne dit pas les modalités, le temps, le savoir, le devoir ; il ne quantifie pas sur les propriétés ; il ne caractérise ni le fini ni les entiers.",
+            "Il décrit bien le local, mal le global : la finitude, la connexité d'un graphe, la dimension finie d'un espace vectoriel lui échappent.",
             "La validité y est semi-décidable mais indécidable.",
           ],
         },
@@ -651,8 +789,8 @@ export const pourquoi: Chapitre = {
       type: "qcm",
       question: "Qu'obtient-on en formalisant « Tout homme est mortel. Socrate est un homme. Donc Socrate est mortel. » avec trois lettres $P$, $Q$, $R$ ?",
       options: [
-        { t: "Un argument invalide : $P$, $Q$ ⊢ $R$ n'est pas valide.", juste: true, pourquoi: "Rien ne lie les trois lettres : on peut rendre $P$ et $Q$ vraies et $R$ fausse. L'argument de départ est pourtant valide : la logique propositionnelle est ici trop grossière." },
-        { t: "Un argument valide, comme le modus ponens.", pourquoi: "Le modus ponens a la forme $P → Q$, $P$ ⊢ $Q$ : il lui faut une implication entre deux des lettres, et il n'y en a pas ici." },
+        { t: "Un argument invalide : la forme $P, Q ∴ R$ n'est pas valide.", juste: true, pourquoi: "Rien ne lie les trois lettres : on peut rendre $P$ et $Q$ vraies et $R$ fausse, donc ${P, Q} ⊭ R$. L'argument de départ est pourtant valide : la logique propositionnelle est ici trop grossière." },
+        { t: "Un argument valide, comme le modus ponens.", pourquoi: "Le modus ponens a la forme $P → Q, P ∴ Q$ : il lui faut une implication entre deux des lettres, et il n'y en a pas ici." },
         { t: "Une contradiction.", pourquoi: "Les trois lettres sont indépendantes, elles ne se contredisent pas." },
       ],
     },
@@ -1249,6 +1387,186 @@ export const pourquoi: Chapitre = {
         { t: "Les *Principia Mathematica* ont paru en 1910, 1912 et 1913.", juste: true, pourquoi: "Ils forment trois volumes." },
         { t: "Frege a eu un succès immédiat auprès des mathématiciens.", pourquoi: "L'*Idéographie* fut mal accueillie ; l'intérêt des langages formels ne s'imposa que lorsque les questions de fondements devinrent pressantes." },
       ],
+    },
+    {
+      id: "r1",
+      niveau: 1,
+      notions: ["lecture", "quantificateurs"],
+      type: "qcm",
+      question: "Comment se lit, mot à mot, la formule $∃x(Homme(x) ∧ Sage(x))$ ?",
+      options: [
+        { t: "« Il existe un $x$ tel que $x$ est un homme et $x$ est sage. »", juste: true, pourquoi: "On lit de gauche à droite : $∃x$ donne « il existe un $x$ tel que », puis vient la conjonction. En français naturel : « au moins un homme est sage »." },
+        { t: "« Pour tout $x$, $x$ est un homme et $x$ est sage. »", pourquoi: "Ce serait la lecture de $∀x(Homme(x) ∧ Sage(x))$ : $∃$ se lit « il existe », non « pour tout »." },
+        { t: "« Il existe un homme, et il existe un sage. »", pourquoi: "Ce serait $∃x Homme(x) ∧ ∃x Sage(x)$, qui parle de deux individus peut-être différents. Ici, c'est le même $x$ qui doit être homme et sage." },
+      ],
+    },
+    {
+      id: "r2",
+      niveau: 1,
+      notions: ["lecture"],
+      type: "qcm",
+      question: "Quelle phrase française dit la même chose que $¬∃x Dragon(x)$ ?",
+      options: [
+        { t: "« Il n'y a pas de dragon. »", juste: true, pourquoi: "Mot à mot : « il n'est pas vrai qu'il existe un $x$ tel que $x$ est un dragon », c'est-à-dire qu'aucun individu n'est un dragon." },
+        { t: "« Il existe quelque chose qui n'est pas un dragon. »", pourquoi: "Ce serait $∃x ¬Dragon(x)$ : la négation porterait sur $Dragon(x)$ seulement, et non sur l'existence." },
+        { t: "« Tout est un dragon. »", pourquoi: "Ce serait $∀x Dragon(x)$, qui ne contient aucune négation." },
+      ],
+    },
+    {
+      id: "r4",
+      niveau: 1,
+      notions: ["liee-libre"],
+      type: "vraifaux",
+      affirmation: "$∀x Sage(x)$ et $∀y Sage(y)$ disent la même chose.",
+      juste: true,
+      pourquoi: "La variable d'un quantificateur est muette : elle sert seulement à dire « tout individu ». Changer son nom partout, sous le quantificateur et dans sa portée, ne change rien au sens. Il n'en irait pas de même d'une variable libre : $Sage(x)$ et $Sage(y)$ peuvent parler de deux individus différents.",
+    },
+    {
+      id: "r9",
+      niveau: 1,
+      notions: ["termes-formules"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces expressions **affirment** quelque chose (ce sont des formules), au lieu de **nommer** un individu (ce sont des termes) ?",
+      options: [
+        { t: "« Paris est la capitale de la France »", juste: true, pourquoi: "Elle affirme quelque chose, et c'est vrai : c'est une formule." },
+        { t: "« la capitale de la France »", pourquoi: "Elle nomme Paris et n'affirme rien : c'est un terme, ni vrai ni faux." },
+        { t: "« le père de Léa »", pourquoi: "C'est un nom composé : il désigne un individu, c'est un terme." },
+        { t: "« le père de Léa est boulanger »", juste: true, pourquoi: "Un prédicat appliqué à un terme : la phrase est vraie ou fausse selon les faits." },
+      ],
+    },
+    {
+      id: "r3",
+      niveau: 2,
+      notions: ["lecture", "quantificateurs"],
+      type: "formaliser",
+      phrase: "Pour tout x, si x est un oiseau, alors x a des plumes.",
+      dictionnaire: { Oiseau: "x est un oiseau", Plumes: "x a des plumes" },
+      attendue: "∀x(Oiseau(x) → Plumes(x))",
+      consigne: "La phrase est déjà lue mot à mot : écris la formule, sans oublier la parenthèse après le quantificateur.",
+    },
+    {
+      id: "r5",
+      niveau: 2,
+      notions: ["liee-libre"],
+      type: "qcm",
+      question: "La formule $Mortel(x)$, écrite seule, est-elle vraie ou fausse ?",
+      options: [
+        { t: "Ni l'une ni l'autre tant qu'on n'a pas dit qui est $x$ : $x$ est libre.", juste: true, pourquoi: "C'est une condition, vraie ou fausse selon l'individu qu'on met à la place de $x$. Pour en faire un énoncé, on remplace $x$ par un nom ($Mortel(socrate)$) ou on la quantifie." },
+        { t: "Vraie, car elle dit que quelqu'un est mortel.", pourquoi: "« Quelqu'un est mortel » s'écrit $∃x Mortel(x)$ : il y faut un quantificateur. Une variable libre n'est pas « quelqu'un »." },
+        { t: "Fausse, car $x$ ne désigne personne.", pourquoi: "Une variable libre n'est pas un nom vide : c'est une place en attente. Selon l'individu qu'on y met, la formule sera vraie ou fausse." },
+      ],
+    },
+    {
+      id: "r6",
+      niveau: 2,
+      notions: ["liee-libre"],
+      type: "libres",
+      formule: "∃y Aime(x, y)",
+      consigne: "La formule dit « $x$ aime quelqu'un ». Touche les occurrences **libres**.",
+    },
+    {
+      id: "r7",
+      niveau: 2,
+      notions: ["portee"],
+      type: "qcm",
+      question: "Comment se lit $∀x Homme(x) → Mortel(x)$, sans autre parenthèse ?",
+      options: [
+        { t: "$(∀x Homme(x)) → Mortel(x)$ : le quantificateur ne porte que sur $Homme(x)$, et le dernier $x$ est libre.", juste: true, pourquoi: "Un quantificateur ne porte que sur la plus petite formule qui le suit, comme une négation. Pour dire « tout homme est mortel », il faut la parenthèse : $∀x(Homme(x) → Mortel(x))$." },
+        { t: "$∀x(Homme(x) → Mortel(x))$, c'est-à-dire « tout homme est mortel ».", pourquoi: "Il manque la parenthèse ouverte juste après $∀x$ : sans elle, la portée s'arrête à $Homme(x)$." },
+        { t: "Ce n'est pas une formule bien formée.", pourquoi: "Elle est bien formée ; elle ne dit simplement pas ce qu'on croit." },
+      ],
+    },
+    {
+      id: "r8",
+      niveau: 2,
+      notions: ["portee", "lecture"],
+      type: "principal",
+      formule: "∀x(Homme(x) → Mortel(x)) ∧ Sage(socrate)",
+      consigne: "Touche le connecteur principal : jusqu'où va la portée de $∀x$ ?",
+    },
+    {
+      id: "r10",
+      niveau: 2,
+      notions: ["termes-formules"],
+      type: "nombre",
+      question: "Combien d'expressions de la formule $Aime(père(marie), x)$ sont des **termes** ?",
+      reponse: 3,
+      pourquoi: "$marie$ (une constante), $père(marie)$ (un nom composé, « le père de Marie ») et $x$ (une variable) nomment des individus. La formule entière, elle, affirme quelque chose : ce n'est pas un terme.",
+    },
+    {
+      id: "r11",
+      niveau: 2,
+      notions: ["domaine"],
+      type: "qcm",
+      question: "« Personne ici n'est le père de Hugo », dit dans une pièce où Hugo se trouve avec des amis, se traduit $¬∃x Père(x, hugo)$. Que devient cette formule si l'on prend pour domaine tous les êtres humains ?",
+      options: [
+        { t: "Elle devient fausse : le père de Hugo est maintenant dans le domaine.", juste: true, pourquoi: "Le sens de $Père$ n'a pas changé, mais $∃x$ parcourt un domaine plus large, où se trouve un témoin : le père de Hugo." },
+        { t: "Elle reste vraie : les mots n'ont pas changé.", pourquoi: "Les mots sont les mêmes, mais la valeur d'une formule quantifiée dépend du domaine que parcourent ses variables." },
+        { t: "Elle n'a plus de sens.", pourquoi: "Elle a un sens dans tout domaine qui contient Hugo ; seule sa valeur de vérité change." },
+      ],
+    },
+    {
+      id: "r12",
+      niveau: 3,
+      notions: ["domaine"],
+      type: "modele",
+      structure: { domaine: ["Hugo", "Malik", "Paul"], constantes: { hugo: "Hugo" }, predicats: { Père: [["Paul", "Hugo"]] } },
+      formule: "¬∃x Père(x, hugo)",
+      consigne: "Le domaine contient cette fois Paul, le père de Hugo. La formule « personne n'est le père de Hugo » est-elle vraie dans cette structure ?",
+    },
+    {
+      id: "r13",
+      niveau: 3,
+      notions: ["local-global", "limites-po"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces propriétés peut-on écrire au premier ordre ?",
+      options: [
+        { t: "« Chaque élément a un successeur » : $∀x∃y R(x, y)$.", juste: true, pourquoi: "Une propriété locale : elle ne regarde qu'un élément et son successeur à la fois." },
+        { t: "« La relation $R$ est transitive. »", juste: true, pourquoi: "$∀x∀y∀z((R(x, y) ∧ R(y, z)) → R(x, z))$ : trois éléments à la fois, une propriété locale." },
+        { t: "« Le graphe est connexe : on va de tout sommet à tout autre en un nombre fini d'étapes. »", pourquoi: "Propriété globale : elle parle de chemins de toutes longueurs. Aucune formule, ni aucun ensemble de formules, ne la dit (preuve par la compacité)." },
+        { t: "« Cet espace vectoriel est de dimension finie. »", pourquoi: "Propriété globale, comme « le domaine est fini » : on sait dire « il y a $n$ vecteurs indépendants » pour chaque nombre $n$ fixé, mais pas « un nombre borne la taille de toute famille de vecteurs indépendants »." },
+      ],
+    },
+    {
+      id: "r15",
+      niveau: 3,
+      notions: ["frege-langage"],
+      type: "vraifaux",
+      affirmation: "Pour Frege, son signe du conditionnel se traduit toujours bien par « si… alors ».",
+      juste: false,
+      pourquoi: "Frege prévient que « si » ne convient que lorsqu'une partie du contenu reste indéterminée (une lettre comme $x$), ce qui donne une loi générale. « Si 2 + 2 = 4 alors 2² = 4 » rend mal son signe, qui dit seulement qu'on n'a pas l'antécédent vrai et le conséquent faux.",
+    },
+    {
+      id: "r16",
+      niveau: 3,
+      notions: ["quantificateurs", "generalite-multiple"],
+      type: "qcm",
+      question: "Pourquoi ne pas écrire tout simplement *Homme ⊆ Mortel* (une inclusion de classes) au lieu de $∀x(Homme(x) → Mortel(x))$ ?",
+      options: [
+        { t: "Une inclusion ne relie que deux termes généraux : elle ne sait pas dire « tout homme admire quelqu'un », où intervient une relation.", juste: true, pourquoi: "Variable et quantificateur parlent de chaque individu, et s'étendent aux relations et aux quantificateurs emboîtés ; l'inclusion reste une bonne lecture du cas simple." },
+        { t: "Parce que l'inclusion serait fausse.", pourquoi: "Elle est vraie exactement quand la formule l'est : c'en est une bonne lecture. Le problème est qu'elle ne va pas au-delà de deux termes généraux." },
+        { t: "Parce qu'une inclusion ne se lit pas en français.", pourquoi: "Elle se lit très bien : « la classe des hommes est contenue dans celle des mortels ». Le problème est ailleurs : elle ne dit pas les relations." },
+      ],
+    },
+    {
+      id: "r17",
+      niveau: 3,
+      notions: ["predicats", "domaine"],
+      type: "vraifaux",
+      affirmation: "Au premier ordre, les deux places de $Capitale(x, y)$ (« $x$ est la capitale de $y$ ») peuvent parcourir deux domaines différents : celui des villes et celui des pays.",
+      juste: false,
+      pourquoi: "Il n'y a qu'un domaine, que toutes les places parcourent : la relation est homogène. On y met les villes et les pays, et l'on distingue les deux sortes par des prédicats comme $Ville(x)$ et $Pays(y)$.",
+    },
+    {
+      id: "r14",
+      niveau: 4,
+      notions: ["local-global"],
+      type: "vraifaux",
+      affirmation: "Puisque « il y a au moins $n$ éléments » s'écrit au premier ordre pour chaque entier $n$, la phrase « le domaine est fini » s'écrit aussi au premier ordre.",
+      juste: false,
+      pourquoi: "Chaque « au moins $n$ » (ou « au plus $n$ ») est une formule, mais « fini » serait la disjonction sans fin « au plus 1, ou au plus 2, ou… », qui n'en est pas une. La compacité montre qu'aucun ensemble de formules ne dit « fini » : c'est une propriété globale (logique « Métathéorie », chapitre « La compacité »).",
     },
   ],
 };

@@ -100,7 +100,7 @@ export const langage: Chapitre = {
         {
           b: "rem",
           titre: "« langage » chez le linguiste et chez le logicien",
-          t: "Pour un linguiste, la **langue** est le système de signes (le français) et le **langage** son emploi par un locuteur. Pour un logicien, un langage est un ensemble de signes (variables, symboles de prédicats, connecteurs, quantificateurs) avec lesquels on construit des formules. Les deux emplois du mot ne se recouvrent pas. Et écrire « pour tout $x$ » au lieu de « $x$ quelconque » est déjà formaliser : le passage aux symboles $∀$ et $∃$ n'est qu'un changement d'écriture, qui supprime les ambiguïtés de la langue (tout, chaque, un, des) sans changer le sens.",
+          t: "Les linguistes distinguent, depuis Saussure, la **langue**, système de signes partagé (le français), la **parole**, son emploi par un locuteur, et le **langage**, la faculté humaine qui rend l'une et l'autre possibles ; certains appellent aussi « langage » l'activité même de parler. Pour un logicien, un langage est un ensemble de signes (variables, symboles de prédicats, connecteurs, quantificateurs) avec lesquels on construit des formules : c'est plutôt ce que le linguiste nomme une langue. Les deux emplois du mot ne se recouvrent donc pas. Un langage formel ne contient que des énoncés sur des objets, jamais le discours de celui qui démontre (« supposons », « on a montré que ») : voir le chapitre « Raisonnements mathématiques », section « Le langage des démonstrations ». Et écrire « pour tout $x$ » au lieu de « $x$ quelconque » est déjà formaliser : le passage aux symboles $∀$ et $∃$ n'est qu'un changement d'écriture, qui supprime les ambiguïtés de la langue (tout, chaque, un, des) sans changer le sens.",
         },
         {
           b: "ex",
@@ -178,7 +178,7 @@ export const langage: Chapitre = {
         {
           b: "rem",
           titre: "un nom, un individu ; un individu, zéro, un ou plusieurs noms",
-          t: "Dans le langage formel, une constante désigne **exactement un** individu du domaine : si deux personnes s'appellent « Tim », on utilise deux constantes ($t₁$ et $t₂$). En revanche, deux constantes différentes peuvent désigner le même individu (c'est l'objet de l'identité), et certains individus n'ont **aucune** constante : on ne peut pas toujours les nommer. C'est pourquoi $∀$ dit plus que la conjonction de ses instances sur les noms existants. Certains manuels réservent les lettres $a$ à $r$ aux constantes (avec indices) et $s$ à $z$ aux variables.",
+          t: "Dans le langage formel, une constante n'a **qu'un** porteur : si deux personnes s'appellent « Tim », on prend deux constantes ($t₁$ et $t₂$). Un même individu peut, lui, avoir plusieurs noms, ou aucun : c'est la sémantique qui le règle (chapitre « Structures et vérité », remarque « un nom, un seul objet ; un objet, plusieurs noms »). Certains manuels réservent les lettres $a$ à $r$ aux constantes (avec indices) et $s$ à $z$ aux variables.",
         },
         {
           b: "rem",
@@ -297,11 +297,11 @@ export const langage: Chapitre = {
         {
           b: "piege",
           titre: "$∃$ ou $∃!$ ? « Au moins un » ou « exactement un »",
-          t: "$∃x Fx$ dit qu'il y a **au moins un** élément qui est $F$ ; $∃!x Fx$ dit qu'il y en a **exactement un**. Dans un domaine de trois éléments, 1, 2 et 3, où $F$ est vrai de 1 et de 2 seulement, $∃x Fx$ est vraie, $∃!x Fx$ est fausse et $∀x Fx$ est fausse. Traduire « il y a un voleur » par $∃!$, ou « il y a un seul voleur » par $∃$, est une erreur de formalisation : le « un » du français est ambigu entre les deux. Le quantificateur $∃!$ s'exprime avec $∃$, $∀$ et $=$ (c'est son abréviation), et il est étudié en détail au chapitre « L'identité et le dénombrement »."
+          t: "$∃x Fx$ dit qu'il y a **au moins un** élément qui est $F$ ; $∃!x Fx$ dit qu'il y en a **exactement un**. Traduire « il y a un voleur » par $∃!$, ou « il y a un seul voleur » par $∃$, est une erreur de formalisation : le « un » du français est ambigu entre les deux. Le sens de $∃!$, et ses deux façons d'être faux, sont au chapitre « Les quantificateurs » (section « Il existe un unique : ∃! ») ; ses formes équivalentes, au chapitre « L'identité et le dénombrement »."
         },
         {
           b: "p",
-          t: "Vérifions sur un exemple : $∃!x Fx$ et $∃x(Fx ∧ ∀y(Fy → y = x))$ sont logiquement équivalentes ; c'est exactement l'idée de « un et un seul ».",
+          t: "Lis l'abréviation à voix haute : $∃x(Fx ∧ ∀y(Fy → y = x))$, « il y a un $x$ qui est $F$, et tout $F$ est ce $x$-là ». La première moitié dit « au moins un », la seconde « au plus un » : ensemble, « un et un seul ».",
         },
         {
           b: "retenir",
@@ -365,7 +365,7 @@ export const langage: Chapitre = {
         {
           b: "rem",
           titre: "la portée d'un quantificateur se lit comme celle d'une négation",
-          t: "Sa portée est le plus petit morceau complet à sa droite. $¬Fa → Ga$ ne nie que $Fa$, alors que $¬(Fa → Ga)$ nie tout le conditionnel ; de même $∀x Fx → Gx$ ne quantifie que $Fx$ (le $x$ de $Gx$ est libre), alors que $∀x(Fx → Gx)$ quantifie tout.",
+          t: "Rappel : comme $¬$, un quantificateur ne porte que sur le plus petit morceau complet à sa droite (comparaison détaillée au chapitre « Au-delà des propositions », section « Lire une formule : à voix haute, variables, portée »).",
         },
         {
           b: "rem",
@@ -395,7 +395,7 @@ export const langage: Chapitre = {
           items: [
             { titre: "Fa et F(a)", t: "Pour un prédicat dont les arguments sont des lettres uniques, on peut omettre les parenthèses : $Fa$ et $F(a)$ sont la même formule, de même que $Rab$ et $R(a, b)$. Avec un nom long, des termes composés ou un doute possible, on garde parenthèses et virgules : $Aime(marie, paul)$, $R(f(x), y)$." },
             { titre: "Les mots comme symboles", t: "On peut prendre des mots : $Homme(x)$, $Mortel(x)$, $Élève(x)$, $père(a)$. Un nom de prédicat commence par une majuscule, un nom de constante ou de fonction par une minuscule. Les mots rendent un exercice de traduction beaucoup plus lisible." },
-            { titre: "Priorité des symboles", t: "Comme en logique propositionnelle : $¬$ lie le plus fort, puis $∧$, puis $∨$, puis $→$ (qui s'associe à droite), puis $↔$. Les quantificateurs ont le rang de $¬$ : ils ne portent que sur la plus petite formule qui les suit." },
+            { titre: "Priorité des symboles", t: "Comme en logique propositionnelle : $¬$ lie le plus fort, puis $∧$, puis $∨$, puis $→$ (qui s'associe à droite), puis $↔$. Une longue conjonction ou disjonction s'associe à gauche : $Fa ∧ Ga ∧ Ha$ se lit $(Fa ∧ Ga) ∧ Ha$, sans effet sur le sens puisque $∧$ et $∨$ sont associatifs (logique propositionnelle, chapitre « Le langage des propositions », section « Priorités, associativité et parenthèses »). Les quantificateurs ont le rang de $¬$ : ils ne portent que sur la plus petite formule qui les suit." },
             { titre: "Parenthèses extérieures", t: "On omet les parenthèses qui entourent toute la formule : $Fa ∧ Ga$ plutôt que $(Fa ∧ Ga)$." },
             { titre: "Notations infixes", t: "Pour les relations et fonctions usuelles, on écrit le symbole entre ses arguments : $x < y$ au lieu de *<(x, y)* ; $x ≤ y$, $x ∈ y$ ; $x = y$, $x ≠ y$ ; et pour les fonctions $x + y$, $x × y$. Le produit lie plus fort que la somme : $x × y + z$ se lit $(x × y) + z$." },
             { titre: "Suites de quantificateurs", t: "On écrit un quantificateur par variable : $∀x∀y Rxy$ (et non « ∀xy »). On peut les séparer par une espace pour la lisibilité : $∀x ∃y Rxy$." },
@@ -410,7 +410,7 @@ export const langage: Chapitre = {
         {
           b: "ex",
           titre: "lecture de $Rab$",
-          t: "$Rab$ se lit « $a$ est en relation $R$ avec $b$ », dans cet ordre. $Rba$ en est la **réciproque** : si $R$ est « aime », $Rab$ dit « $a$ aime $b$ » et $Rba$ « $b$ aime $a$ ». Dans $R(a, b)$, l'ordre des arguments compte toujours ; il n'y a que les prédicats symétriques (comme « est le frère ou la sœur de ») pour lesquels $Rab$ et $Rba$ disent la même chose. Cette symétrie vient du **sens** du prédicat, non de la forme : de « Pierre est frère de Paul » on conclut « Paul est frère de Pierre », mais de « Pierre est inconnu de Paul » on ne conclut rien sur Paul. Voir la section « Réflexivité, symétrie, transitivité » du chapitre « Les propriétés des relations ».",
+          t: "$Rab$ se lit « $a$ est en relation $R$ avec $b$ », dans cet ordre. $Rba$ en est la **réciproque** : si $R$ est « aime », $Rab$ dit « $a$ aime $b$ » et $Rba$ « $b$ aime $a$ ». Dans $R(a, b)$, l'ordre des arguments compte toujours ; il n'y a que les prédicats symétriques (comme « est le frère ou la sœur de ») pour lesquels $Rab$ et $Rba$ disent la même chose. Cette symétrie vient du **sens** du prédicat, non de la forme : de « Pierre est le voisin de Paul » on conclut « Paul est le voisin de Pierre », mais de « Pierre est inconnu de Paul », bâtie de la même façon, on ne conclut rien sur Paul. Le linguiste Oswald Ducrot en tirait, en 1966, que la logique doit restreindre la langue dont elle s'occupe : en logique, la symétrie s'écrit comme une prémisse, $∀x∀y(Voisin(x, y) → Voisin(y, x))$. Voir la section « Réflexivité, symétrie, transitivité » du chapitre « Les propriétés des relations ».",
         },
         {
           b: "rem",
@@ -429,10 +429,10 @@ export const langage: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Comment les lire", t: "$∀x$ se lit « pour tout $x$ », « chaque $x$ », « n'importe quel $x$ » ; $∃x$ « il existe au moins un $x$ », « pour un certain $x$ ». Le symbole $∀$ rappelle un A renversé (*All*, « tout »), $∃$ un E renversé (*Exists*). Certains manuels écrivent *∀α* et *∃α* avec une lettre grecque : c'est une variable du métalangage, qui parcourt les variables du langage ($∀x$, $∀y$, $∃x$, …)." },
+            { titre: "Comment les lire", t: "$∀x$ se lit « pour tout $x$ », $∃x$ « il existe un $x$ tel que » : les autres lectures, et la façon de lire une formule entière, sont au chapitre « Au-delà des propositions », section « Lire une formule : à voix haute, variables, portée ». Le symbole $∀$ rappelle un A renversé (*All*, « tout »), $∃$ un E renversé (*Exists*). Certains manuels écrivent *∀α* et *∃α* avec une lettre grecque : c'est une variable du métalangage, qui parcourt les variables du langage ($∀x$, $∀y$, $∃x$, …)." },
             { titre: "Somme et produit", t: "Peirce et Mitchell notent $Σ$ le quantificateur existentiel et *Π* le quantificateur universel : l'un est une « somme logique » (un cas au moins), l'autre un « produit logique » (tous les cas). L'idée est que $∃$ généralise $∨$ et $∀$ généralise $∧$ (l'histoire de ces notations est au chapitre « Au-delà des propositions »)." },
-            { titre: "Grands opérateurs", t: "Dans quelques manuels, $∀x Fx$ s'écrit comme une conjonction infinie, *⋀ₓ Fx* (la conjonction de tous les $Fa$, pour $a$ dans le domaine), et $∃x Fx$ comme une disjonction infinie, *⋁ₓ Fx*. Quand le domaine est fini et que chaque élément porte un nom, $∀x Fx$ équivaut vraiment à *Fa₁ ∧ … ∧ Faₙ* ; dans le cas général, elle dit plus (certains éléments n'ont pas de nom)." },
-            { titre: "La ponctuation des mathématiciens", t: "On écrit « *∀x ∈ E, P(x)* » (avec une virgule : « pour tout *x* de *E*, *P(x)* ») et « *∃x ∈ E : P(x)* » (avec deux-points : « il existe *x* de *E* tel que *P(x)* »). La virgule et le deux-points ne sont pas des symboles logiques, seulement une ponctuation de lecture ; les formules correspondantes sont $∀x(E(x) → P(x))$ et $∃x(E(x) ∧ P(x))$." },
+            { titre: "Grands opérateurs", t: "Dans quelques manuels, $∀x Fx$ s'écrit *⋀ₓ Fx*, comme la conjonction de tous les $Fa$ pour $a$ dans le domaine, et $∃x Fx$ s'écrit *⋁ₓ Fx*, comme une disjonction. Ce n'est qu'une notation : une formule est de longueur finie, et l'analogie ne vaut à la lettre que dans un domaine fini dont chaque élément a un nom (voir la remarque « pourquoi ne pas écrire une longue conjonction ? » du chapitre « Au-delà des propositions »)." },
+            { titre: "La ponctuation des mathématiciens", t: "On écrit « *∀x ∈ E, P(x)* » (avec une virgule : « pour tout *x* de *E*, *P(x)* ») et « *∃x ∈ E : P(x)* » (avec deux-points : « il existe *x* de *E* tel que *P(x)* »). La virgule et le deux-points ne sont pas des symboles logiques, seulement une ponctuation de lecture ; les formules correspondantes sont $∀x(E(x) → P(x))$ et $∃x(E(x) ∧ P(x))$. Le sens de ces écritures restreintes est étudié au chapitre « Les quantificateurs », section « Les quantificateurs restreints »." },
           ],
         },
       ],
@@ -480,13 +480,19 @@ export const langage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Comme les formules sont définies de façon inductive, on peut démontrer qu'elles ont toutes une propriété par **induction sur la construction** : on vérifie que les formules atomiques l'ont, puis que la propriété se transmet par chaque façon de construire (négation, connecteur binaire, quantificateur).",
+          t: "Comme les formules sont définies de façon inductive, on peut démontrer qu'elles ont toutes une propriété par **induction sur la construction** : on vérifie que les formules atomiques l'ont, puis que la propriété se transmet par chaque façon de construire (négation, connecteur binaire, quantificateur). C'est la récurrence des entiers transposée aux formules : au lieu de « vrai pour 0, et transmis de $n$ à $n + 1$ », on a « vrai des atomes, et transmis par chaque construction ».",
         },
         {
           b: "thm",
           nom: "principe d'induction sur les formules",
           t: "Soit *Φ* une propriété. Si (1) toute formule atomique a *Φ*, (2) quand $φ$ a *Φ*, $¬φ$ a *Φ*, (3) quand $φ$ et $ψ$ ont *Φ*, $(φ ∧ ψ)$, $(φ ∨ ψ)$, $(φ → ψ)$ et $(φ ↔ ψ)$ ont *Φ*, (4) quand $φ$ a *Φ*, $∀x φ$ et $∃x φ$ ont *Φ*, alors **toute** formule a *Φ*.",
           preuve: "Les formules qui ont *Φ* forment un ensemble qui contient les atomiques et qui est clos par les constructions (2), (3), (4). Or l'ensemble des formules est le plus petit ensemble qui contient les atomiques et est clos par ces constructions : il est donc contenu dans celui des formules qui ont *Φ*.",
+        },
+        {
+          b: "thm",
+          nom: "principe d'induction sur les termes",
+          t: "Soit *Φ* une propriété. Si (1) toute constante et toute variable ont *Φ*, (2) quand $t₁$, …, $tₙ$ ont *Φ*, *f(t₁, …, tₙ)* a *Φ* pour tout symbole de fonction $f$ d'arité $n$, alors **tout** terme a *Φ*.",
+          preuve: "Même argument : les termes forment le plus petit ensemble qui contient les constantes et les variables et qui est clos par l'application des symboles de fonction (clauses T1 à T3).",
         },
         {
           b: "def",
@@ -598,7 +604,7 @@ export const langage: Chapitre = {
         { b: "h", t: "La syntaxe d'abord, le sens ensuite" },
         {
           b: "p",
-          t: "Avant de se demander si une phrase est vraie, on vérifie qu'elle est bien formée : une phrase mal formée n'est ni vraie ni fausse, elle n'a pas de sens. *3 + (2 = 3) − 1* est mal formée (on n'additionne pas une égalité et un nombre) ; *∃y, x = y², ∀x* l'est aussi (le dernier quantificateur ne porte sur rien) ; *3 + (2 − 1) = 5* est bien formée (et fausse) ; *∀x ∃y x = y²* est bien formée (vraie dans ℂ, fausse dans ℝ : un réel négatif n'a pas de racine). L'usage tolère pourtant des raccourcis : « *∀x ∃y > x* » n'est pas une formule bien formée (après $∃y$, il manque la proposition dont $y$ est le sujet), mais on la lit couramment comme $∀x ∃y y > x$ sur $ℝ$. Le formalisme exige l'écriture complète.",
+          t: "Avant de se demander si une phrase est vraie, on vérifie qu'elle est bien formée : une phrase mal formée n'est ni vraie ni fausse, elle n'a pas de sens. *3 + (2 = 3) − 1* est mal formée (on n'additionne pas une égalité et un nombre) ; *∃y, x = y², ∀x* l'est aussi (le dernier quantificateur ne porte sur rien) ; *3 + (2 − 1) = 5* est bien formée (et fausse) ; *∀x ∃y x = y²* est bien formée (vraie dans ℂ, fausse dans ℝ : un réel négatif n'a pas de racine). L'usage tolère pourtant des raccourcis : « *∀x ∃y > x* » n'est pas une formule bien formée (après $∃y$, il manque la proposition dont $y$ est le sujet), mais on la lit couramment comme $∀x ∃y y > x$ sur $ℝ$. Le formalisme exige l'écriture complète. L'opposition entre syntaxe et sens est illustrée, avec un vers de Corneille, au chapitre « Raisonner, argumenter, valider » de la logique propositionnelle (section « Parler de la langue ») ; la structure qu'un énoncé cache sous ses mots (le lemme d'Euclide, par exemple) est mise au jour au chapitre « Traduire en langage du premier ordre », section « Les quantificateurs cachés ».",
         },
         {
           b: "ex",
@@ -1110,9 +1116,9 @@ export const langage: Chapitre = {
       niveau: 3,
       notions: ["notations"],
       type: "vraifaux",
-      affirmation: "Dans un domaine fini dont chaque élément porte un nom $a₁$, …, $aₙ$, la formule $∀x Fx$ équivaut à *Fa₁ ∧ … ∧ Faₙ*.",
-      juste: true,
-      pourquoi: "Le quantificateur universel généralise la conjonction : dire que tous les éléments sont $F$, c'est dire que chacun l'est. Dans un domaine où certains éléments n'ont pas de nom, $∀x Fx$ dit plus que la conjonction sur les noms existants.",
+      affirmation: "L'écriture *⋀ₓ Fx* de certains manuels est une vraie formule du premier ordre : une conjonction infinie.",
+      juste: false,
+      pourquoi: "C'est une autre écriture de $∀x Fx$, rien de plus : une formule est un mot de longueur finie, et il n'existe pas de conjonction infinie. L'analogie avec la conjonction ne vaut à la lettre que dans un domaine fini dont chaque élément a un nom.",
     },
     {
       id: "pd17",
@@ -1311,6 +1317,25 @@ export const langage: Chapitre = {
       a: "∃!x Fx",
       b: "∃x Fx ∧ ∀x∀y((Fx ∧ Fy) → x = y)",
       consigne: "C'est une seconde définition possible de « il existe exactement un $x$ tel que $Fx$ ». Est-elle équivalente à la première ?",
+    },
+    {
+      id: "l35",
+      niveau: 4,
+      notions: ["induction", "termes"],
+      type: "vraifaux",
+      affirmation: "Pour démontrer qu'une propriété vaut de tous les termes, il suffit de la vérifier sur les constantes.",
+      juste: false,
+      pourquoi: "Il faut aussi la vérifier sur les variables, puis montrer qu'elle se transmet : si $t₁$, …, $tₙ$ l'ont, *f(t₁, …, tₙ)* l'a aussi. C'est le principe d'induction sur les termes, qui suit leur définition (T1, T2, T3) ; les constantes seules ne donnent que les termes de base.",
+    },
+    {
+      id: "l36",
+      niveau: 3,
+      notions: ["places", "conventions"],
+      type: "validite",
+      premisses: ["Voisin(pierre, paul)"],
+      conclusion: "Voisin(paul, pierre)",
+      consigne: "« Pierre est le voisin de Paul, donc Paul est le voisin de Pierre. » Sans autre prémisse, l'argument est-il valide ? Sinon, construis une structure qui le réfute, et dis quelle prémisse manque.",
+      explication: "Il manque la symétrie, $∀x∀y(Voisin(x, y) → Voisin(y, x))$ : elle vient du sens du mot « voisin », pas de la forme. Avec elle, l'argument devient valide.",
     },
   ],
 };
