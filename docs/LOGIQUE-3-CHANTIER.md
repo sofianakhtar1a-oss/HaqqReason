@@ -55,10 +55,10 @@ répétitions (réduites à un rappel suivi d'un renvoi).
   et développé dans les prédicats.
 - **Site** :
   - de 302 à 315 chapitres : 12 chapitres d'analytique et « Du troisième ordre à l'ordre ω » ;
-  - de 13 744 à plus de 15 200 exercices ;
+  - de 13 744 à 15 249 exercices ;
   - pour les logiques, de 3 094 à 3 193 notions et de 9 355 à 10 175 exercices.
   Tous les tests sont à zéro erreur.
-- **Philosophie analytique** : 12 chapitres, plus de 650 exercices, entre 47 et 63 par chapitre.
+- **Philosophie analytique** : 12 chapitres, 685 exercices, entre 47 et 66 par chapitre.
 - **Erreurs anciennes du site corrigées** : une centaine de mentions dans les rapports, dont environ 70 erreurs de
   fond. Exemples :
   - S5 attribué à Gödel au lieu de Porte ;
@@ -69,7 +69,7 @@ répétitions (réduites à un rappel suivi d'un renvoi).
   - les prépositions grecques des lieux.
 - **Écriture arabe** : aucun verset ni hadith n'est plus écrit deux fois en arabe dans l'espace Logique et
   Philosophie. Les termes de la munāẓara et les statuts modaux sont passés en translittération.
-- **57 commits** à ce stade, environ 29 800 lignes ajoutées dans `src/`.
+- **59 commits**, environ 30 600 lignes ajoutées dans `src/`.
 
 ## Décisions et limites
 
@@ -105,3 +105,4 @@ répétitions (réduites à un rappel suivi d'un renvoi).
 - **19 h 00** : toutes les sources sont lues.
 - **19 h 30** : les 25 groupes d'intégration sont en ligne, et les doublons entre modules sont traités.
 - **19 h 36** : mise en ligne de tout ce qui est fini ; le balayage des chapitres 7 à 12 d'analytique se termine.
+- **19 h 45** : balayage d'analytique fini et en ligne ; matrice finale et bilan. Chantier terminé.

@@ -1645,7 +1645,7 @@ Chaque ligne PARTIEL ou ABSENT de la matrice, et chaque notion du plancher signa
 
 Par rapport : INT-A1 (17) ; INT-A2 (30) ; INT-A3 (31) ; INT-A4 (33) ; INT-E1 (8) ; INT-M1 (19) ; INT-M2 (13) ; INT-M3 (25) ; INT-O1 (19) ; INT-O2 (9) ; INT-O3 (8) ; INT-P1 (69) ; INT-P2 (27) ; INT-P3 (34) ; INT-P4 (25) ; INT-P5 (24) ; INT-Q1 (55) ; INT-Q2 (53) ; INT-Q3 (22) ; INT-Q4 (23) ; INT-Q5 (19) ; INT-Q6 (45) ; INT-R1 (31) ; INT-S1 (12) ; INT-V1 (16).
 
-**Philosophie analytique** : les lignes « analytique » des fiches A-* ont été intégrées par les rédacteurs (RED-W1, RED-W2, RED-W3, RED-W4, RED-W5, RED-W6) puis contrôlées par le balayage final (BAL-1).
+**Philosophie analytique** : les lignes « analytique » des fiches A-* ont été intégrées par les rédacteurs (RED-W1, RED-W2, RED-W3, RED-W4, RED-W5, RED-W6) puis contrôlées par le balayage final (BAL-1, BAL-2).
 
 **Hors périmètre** : les lignes qui visent d'autres logiques (syllogistique, manṭiq, pertinence…) ou d'autres domaines de philosophie (esprit, morale, sciences, langage…) restent consignées dans les fiches ; seules les erreurs avérées y ont été corrigées et les doublons réduits, conformément au périmètre du chantier.
 
