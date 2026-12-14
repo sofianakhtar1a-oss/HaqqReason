@@ -106,6 +106,14 @@ export const metaphysiqueAnalytique: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "le présupposé réaliste",
+          t: [
+            "Le même auteur, dans un premier mémoire consacré à Lowe (*Ontologie et émergence*, 2009-2010), énonce quatre « principes de travail réalistes », qu'il appelle le **présupposé réaliste** et juge intuitifs à première vue. (1) Le monde existe indépendamment de notre façon de le concevoir. (2) Nous pouvons le connaître objectivement : « nous pouvons », non « nous connaissons », car il ne s'agit pas de prétendre à une vue infaillible. (3) Cette connaissance se prête à l'analyse logique. (4) La science y a un statut particulier.",
+            "La plupart des métaphysiciens analytiques travaillent sous ces principes, mais ce sont des présupposés, non des thèses démontrées. L'antiréalisme de Dummett et le réalisme interne de Putnam contestent le premier ou la manière de le comprendre (voir « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique », section « Putnam : du réalisme métaphysique au réalisme interne », et « Analytique et continentale : un clivage et ses passages », section « Dummett : une source commune, Frege et Husserl ») ; la métaphysique naturalisée durcit le quatrième (section 8).",
+          ],
+        },
+        {
           b: "def",
           titre: "ontologie formelle",
           t: [
@@ -124,8 +132,9 @@ export const metaphysiqueAnalytique: Chapitre = {
             { titre: "Haeccéité et individuation", t: "Ce qui fait qu'un individu est cet individu : voir « Identité, individuation, universaux, parties et touts » (domaine « Métaphysique ») et, pour l'haeccéitisme des mondes possibles, « Identité, nécessité et référence : de Frege à Kripke »." },
             { titre: "Nécessité, mondes possibles, compossibilité", t: "Les sortes de nécessité sont dans « Nécessaire, possible, contingent » ; la nature des mondes possibles (réalisme modal de Lewis, mondes abstraits, manières d'être) dans la section « Les contreparties de Lewis, et ce que sont les mondes » de « La logique modale du premier ordre », tous deux de la logique « Logique modale » ; ce qui rend vraies les vérités modales dans « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai »)." },
             { titre: "Causalité", t: "Régularité, contrefactuels, pouvoirs, nécessitation : voir « Causalité naturelle et divine, occasionnalisme » (domaine « Philosophie de la nature »), section sur le débat contemporain. Le problème de la sélection des causes (pourquoi dire de l'allumette, et non de l'oxygène, qu'elle a causé l'incendie ?) y est posé avec les conditions INUS de Mackie." },
+            { titre: "Le temps", t: "McTaggart (« The Unreality of Time », 1908) oppose la série A (passé, présent, futur) et la série B (avant, après) et conclut que le temps n'est pas réel ; de là viennent la théorie A, qui tient au passage du temps (le **présentisme** d'Arthur Prior : seul le présent existe), et la théorie B, qui le nie (l'**éternalisme**, et la thèse de Hugh Mellor selon laquelle « e est passé » est rendu vrai par le seul fait que e précède le moment où on le dit). Voir « Le temps en logique » (logique « Logiques temporelles », section « McTaggart : le temps existe-t-il ? »), « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai », section « Le passé et le futur ») et « Espace et temps de Hegel à Deleuze » (domaine « Philosophie de la nature », section « Le temps du physicien : présentisme, bloc et commencement »)." },
             { titre: "Processus", t: "Alfred North Whitehead (*Procès et réalité*, 1929) fait des processus, les « occasions actuelles », les entités premières ; Johanna Seibt a renouvelé cette métaphysique du processus. Le vocabulaire (concrescence, cogrédience) est présenté dans « Identité, individuation, universaux, parties et touts »." },
-            { titre: "Substance, aséité, essence", t: "Substance et accident, matière et forme : domaine « Métaphysique », chapitre « Substance, accident, matière et forme » ; exister par soi et par un autre : « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « Aséité et abaléité » ; essence et quiddité : « L'être, l'existence et l'essence ». La version analytique de l'essence et de la dépendance est en section 6." },
+            { titre: "Substance, aséité, essence", t: "Substance et accident, matière et forme : domaine « Métaphysique », chapitre « Substance, accident, matière et forme » ; exister par soi et par un autre : « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « Aséité et abaléité : exister par soi, exister par un autre » ; essence et quiddité : « L'être, l'existence et l'essence ». La version analytique de l'essence et de la dépendance est en section 6." },
           ],
         },
         {
@@ -200,9 +209,9 @@ export const metaphysiqueAnalytique: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Lois", t: "La théorie du meilleur système (Mill, Ramsey, Lewis) est présentée avec ses rivales dans « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai »), section sur les vérités générales et les lois." },
-            { titre: "Causalité", t: "Lewis (« Causation », 1973) analyse la cause par la dépendance contrefactuelle : sans la cause, pas d'effet (voir « Causalité naturelle et divine, occasionnalisme »). Le cas de la **préemption** la met en difficulté : Suzy et Billy lancent chacun une pierre vers une bouteille ; celle de Suzy arrive la première et brise la bouteille. Sans le jet de Suzy, la bouteille aurait été brisée quand même, par Billy : il n'y a pas de dépendance, et pourtant Suzy est la cause. Lewis a révisé sa théorie (« Causation as Influence », 2000)." },
-            { titre: "Modalité", t: "Le **réalisme modal** : les mondes possibles sont des mondes concrets, aussi réels que le nôtre, sans lien causal avec lui. Lewis reconnaît qu'il ne peut réfuter le « regard incrédule » qu'on lui oppose ; il soutient que les bénéfices théoriques valent le coût. La nature des mondes possibles et les contreparties sont présentées dans la section « Les contreparties de Lewis, et ce que sont les mondes » du chapitre « La logique modale du premier ordre » (logique « Logique modale »)." },
+            { titre: "Lois", t: "La théorie du meilleur système (Mill, Ramsey, Lewis) est présentée avec ses rivales dans « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai »), section « Les vérités générales et les lois ». Lewis y range aussi les **chances** objectives, et leur lien avec la croyance rationnelle : son « principe principal » (1980) demande que, si l'on sait que la chance d'un événement est p, on lui accorde un degré de croyance p (voir « Induction, abduction, confirmation et probabilité », domaine « Philosophie des sciences », section « Probabilité fréquentiste et probabilité épistémique »)." },
+            { titre: "Causalité", t: "Lewis (« Causation », 1973) analyse la cause par la dépendance contrefactuelle : sans la cause, pas d'effet (voir « Causalité naturelle et divine, occasionnalisme »). Le cas de la **préemption** la met en difficulté : Suzy et Billy lancent chacun une pierre vers une bouteille ; celle de Suzy arrive la première et brise la bouteille. Sans le jet de Suzy, la bouteille aurait été brisée quand même, par Billy : il n'y a pas de dépendance, et pourtant Suzy est la cause. Lewis a révisé sa théorie (« Causation as Influence », 2000). Reste à savoir ce que relie la causalité : des événements, comme le veulent Davidson et Lewis, ou des faits (Jonathan Bennett, *Events and Their Names*, 1988 ; Hugh Mellor, *The Facts of Causation*, 1995) ; la réponse compte pour la causalité mentale." },
+            { titre: "Modalité", t: "Le **réalisme modal** : les mondes possibles sont des mondes concrets, aussi réels que le nôtre, sans lien causal avec lui. Ils existent au même sens que le nôtre ; « actuel » est un mot indexical, comme « ici » : le monde actuel est seulement celui où nous sommes. Lewis reconnaît qu'il ne peut réfuter le « regard incrédule » qu'on lui oppose ; il soutient que les bénéfices théoriques valent le coût. La nature des mondes possibles et les contreparties sont présentées dans la section « Les contreparties de Lewis, et ce que sont les mondes » du chapitre « La logique modale du premier ordre » (logique « Logique modale »)." },
             { titre: "Parties et persistance", t: "Toute pluralité compose un tout, et la composition est « innocente » parce que le tout n'est rien de plus que ses parties (voir la logique « Méréologie ») ; les choses durent en ayant des parties temporelles, ce qui règle le problème des propriétés intrinsèques temporaires (voir « Changer et durer : persistance, navire de Thésée et constitution »)." },
           ],
         },
@@ -210,6 +219,18 @@ export const metaphysiqueAnalytique: Chapitre = {
           b: "rem",
           titre: "la méthode de Lewis",
           t: "Lewis tient que les théories philosophiques ne sont presque jamais réfutées : on les compare par leurs coûts et leurs bénéfices, et l'on accepte celle dont le prix paraît juste, en tenant compte du sens commun comme d'une donnée parmi d'autres. Le réalisme modal coûte une ontologie énorme ; il rapporte une analyse unifiée de la modalité, des contrefactuels, des propriétés et du contenu. Cette méthode de bilan est devenue la manière ordinaire d'argumenter en métaphysique (voir la section « L'équilibre réfléchi et la pesée des théories » du chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée »).",
+        },
+        {
+          b: "ex",
+          titre: "la méthode à l'œuvre : les paradoxes du voyage dans le temps (1976)",
+          t: [
+            "On croit souvent le voyage dans le passé contradictoire : si Tim remonte le temps pour tuer son grand-père, encore jeune, avant la naissance de son père, Tim n'existera pas, et ne pourra donc pas faire le voyage. Lewis (« The Paradoxes of Time Travel », 1976) ne répond ni par une loi de la physique ni par une intuition, mais par des distinctions.",
+            "1. Deux temps. Le **temps personnel** du voyageur (sa montre, ses souvenirs, son vieillissement) diffère du **temps externe** du monde : quelques minutes de la vie de Tim le mènent des dizaines d'années en arrière. Le voyage dans le temps est exactement cet écart.",
+            "2. On ne change pas le passé. Tim peut *agir* dans le passé, et ses actes font partie de ce qui s'est passé ; mais le passé n'a qu'une seule histoire, qui contient déjà ce que fait Tim. Il ne peut pas faire qu'une chose arrivée ne le soit pas.",
+            "3. « Pouvoir » est relatif à un ensemble de faits. Relativement à ses armes, à son adresse, à l'occasion, Tim **peut** tuer son grand-père ; relativement à un ensemble plus large, qui contient le fait que le grand-père a vécu jusqu'à la vieillesse, il **ne peut pas**. Les deux phrases sont vraies, chacune dans son contexte : il n'y a pas de contradiction, seulement une équivoque sur « pouvoir ».",
+            "4. Conclusion. Tim échouera, pour une raison ordinaire (il glisse, il manque sa cible, il change d'avis). Que tous ses essais échouent est une coïncidence étrange, non une impossibilité. Le voyage dans le temps est logiquement possible ; les boucles causales qu'il permet sont curieuses, mais non contradictoires.",
+            "On reconnaît la méthode : une analyse conceptuelle (de « pouvoir »), une distinction (deux temps), un bilan des coûts (des coïncidences, des boucles) plutôt qu'une réfutation. Le versant physique du problème (les courbes temporelles fermées) est évoqué dans « Science et philosophie : querelle, autonomisation, apports » (domaine « Philosophie des sciences », section « Cas de biologie et d'autres sciences (tableaux T1-T3) »).",
+          ],
         },
         { b: "h", t: "Armstrong : des universaux pour la science" },
         {
@@ -298,6 +319,14 @@ export const metaphysiqueAnalytique: Chapitre = {
           titre: "traduire kind",
           t: "Le mot anglais *kind* se rend par « sorte » ou, avec précaution, par « espèce ». Il couvre le genre et l'espèce, et n'impose pas d'arbre de classification. Il ne faut pas le confondre avec l'**espèce biologique**, qui se définit après coup, à partir d'une population (le critère d'interfécondité ; le dauphin de Chine *Lipotes vexillifer* est une population, et elle peut s'éteindre) : la sorte, elle, détermine l'être et l'identité de ses membres. Confondre les deux a discrédité l'essentialisme auprès de ceux qui savent que les espèces vivantes évoluent (voir, sur les espèces, « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique »). Certains auteurs français traduisent *kind* par « condition » et *mode* par « phénomène » : ce sont des choix personnels, non l'usage reçu.",
         },
+        {
+          b: "rem",
+          titre: "ce que la logique du premier ordre écrase",
+          t: [
+            "La logique de Frege n'a que deux sortes de symboles pour parler des choses : des **termes** ($socrate$, $x$), qui désignent des particuliers, et des **prédicats** ($P$ dans $P(socrate)$), qui leur attribuent quelque chose. La seule distinction est celle du sujet et du prédicat.",
+            "Lowe y voit deux distinctions de la métaphysique traditionnelle confondues en une : celle de la substance et de ce qui la caractérise, et celle du particulier et de l'universel. Les sortes (universaux substantiels) et les modes (particuliers non substantiels) n'ont pas de place propre : « Socrate est un homme » et « Socrate est pâle » s'écrivent de la même manière, $H(socrate)$ et $P(socrate)$. Si l'on traite la sorte homme comme une propriété parmi d'autres, la substance n'est plus qu'un porteur de propriétés, un « particulier nu » : c'est l'origine du problème du substrat (section suivante). D'où la logique **sortale** que Lowe défend depuis *Kinds of Being* (1989), qui distingue les termes de sortes des prédicats.",
+          ],
+        },
         { b: "h", t: "Dispositions et lois dans le carré" },
         {
           b: "p",
@@ -340,21 +369,11 @@ export const metaphysiqueAnalytique: Chapitre = {
         { b: "h", t: "Fond et forme : la régression de Bradley" },
         {
           b: "p",
-          t: "Lowe sépare le **contenu** de l'ontologie, les catégories et leurs membres, de sa **forme**, les relations entre catégories : instanciation, caractérisation, exemplification, identité, constitution, composition, dépendance. Les catégories sont les briques ; les relations formelles, le mortier qui en fait un monde. Ce qui est contenu est une entité ; ce qui est forme n'en est pas une et n'ajoute rien à l'être. L'idée fait écho au « repas gratuit » d'Armstrong, pour qui ce qui survient n'est pas une addition d'être (voir « Mathématiques, logique et relations internes » dans « Les vérités difficiles »). Elle sert à bloquer une régression.",
-        },
-        {
-          b: "liste",
-          num: true,
-          items: [
-            "« Socrate pense » : Socrate exemplifie la propriété de penser.",
-            "Supposons que l'exemplification soit une relation, et que toute relation universelle soit une propriété comme les autres.",
-            "Alors l'exemplification est une entité de plus, qui doit être reliée à Socrate et à la propriété : il faut une exemplification de second ordre, puis de troisième, et ainsi de suite.",
-            "Une telle régression est vicieuse : la prédication la plus simple demanderait une infinité d'entités. Donc la deuxième prémisse est fausse.",
-          ],
+          t: "Lowe sépare le **contenu** de l'ontologie, les catégories et leurs membres, de sa **forme**, les relations entre catégories : instanciation, caractérisation, exemplification, identité, constitution, composition, dépendance. Les catégories sont les briques ; les relations formelles, le mortier qui en fait un monde. Ce qui est contenu est une entité ; ce qui est forme n'en est pas une et n'ajoute rien à l'être. L'idée fait écho au « repas gratuit » d'Armstrong, pour qui ce qui survient n'est pas une addition d'être (voir « Mathématiques, logique et relations internes » dans « Les vérités difficiles »).",
         },
         {
           b: "p",
-          t: "Lowe nie la deuxième prémisse : l'exemplification est une relation **formelle**, non une propriété ni une entité ; « Socrate exemplifie la propriété de penser » dit la même chose que « Socrate pense », la distinction n'est que conceptuelle. Michael Loux parle d'un **lien** non relationnel ; Armstrong, d'un « lien fondamental » qui arrête la régression au premier pas. La régression de Bradley, sous sa forme générale, est exposée dans « Substance, accident, matière et forme » (section « Relation ») et dans « Qui sont les vérifacteurs ? » (l'unité du fait) ; sa forme originale revient à la section 5.",
+          t: "Elle sert à bloquer la régression de Bradley. Si l'exemplification qui unit Socrate à la propriété de penser était une entité de plus, il faudrait une exemplification de second ordre pour l'unir à eux, puis une troisième, sans fin : la prédication la plus simple demanderait une infinité d'entités. Cette régression, et ce qui la rend vicieuse, sont exposés dans le chapitre « Qui sont les vérifacteurs ? » de la logique « Vérifacteurs : ce qui rend vrai » (section « États de choses et faits ») ; sa forme d'origine, chez Bradley, est discutée à la section 5. Lowe refuse d'en faire une entité : l'exemplification est une relation **formelle**, non une propriété ; « Socrate exemplifie la propriété de penser » dit la même chose que « Socrate pense », et la distinction n'est que conceptuelle. Michael Loux parle d'un **lien** non relationnel ; Armstrong, d'un « lien fondamental » qui arrête la régression au premier pas.",
         },
         {
           b: "cartes",
@@ -426,6 +445,10 @@ export const metaphysiqueAnalytique: Chapitre = {
           t: "Nef fait le bilan. Les structures à **tropes** résolvent bien le problème de la diversité (deux tropes sont toujours deux) mais formulent seulement celui de la colle. Les structures à **substrat et universaux** résolvent celui de la colle (le substrat porte) mais pas celui de la diversité. D'où des solutions mixtes : substrats avec tropes, faisceaux avec universaux. Lowe, lui, garde un **suppôt** sans le dépouiller : ôtez à un objet ses modes, il reste un objet qui instancie une sorte, donc qui a une nature. Le substrat ne paraît creux que si l'on confond la sorte avec une propriété.",
         },
         { b: "h", t: "Les universaux : où sont-ils ?" },
+        {
+          b: "p",
+          t: "Le débat analytique hérite de la querelle médiévale des universaux, où s'opposaient réalistes, conceptualistes et nominalistes comme Ockham, pour qui seuls existent des individus, l'universel n'étant qu'un signe (un terme mental) qui vaut pour plusieurs (voir « Introduction à la métaphysique et son histoire », domaine « Métaphysique », section « Moyen Âge latin et argument d'Anselme »). Il en reprend les positions avec de nouveaux outils.",
+        },
         {
           b: "cartes",
           items: [
@@ -542,7 +565,7 @@ export const metaphysiqueAnalytique: Chapitre = {
         { b: "h", t: "La régression de Bradley, dans sa forme d'origine" },
         {
           b: "p",
-          t: "Bradley (*Appearance and Reality*, 1893, chapitre III) raisonne ainsi : si une relation n'est rien pour ses termes, elle ne les relie pas ; si elle est quelque chose, il faut une nouvelle relation pour la relier à eux, et ainsi sans fin. On peut le reconstruire : le fait R(a, b) a trois constituants, R, a et b ; pour qu'ils fassent un fait, il faut un fait R'(R, a) et un fait R''(R, b), et ainsi de suite. Les réponses classiques (la relation est relative par elle-même ; l'instanciation est un lien non relationnel) sont présentées dans « Substance, accident, matière et forme » et dans « Qui sont les vérifacteurs ? ».",
+          t: "Bradley (*Appearance and Reality*, 1893, chapitre III) raisonne ainsi : si une relation n'est rien pour ses termes, elle ne les relie pas ; si elle est quelque chose, il faut une nouvelle relation pour la relier à eux, et ainsi sans fin. On peut le reconstruire : le fait R(a, b) a trois constituants, R, a et b ; pour qu'ils fassent un fait, il faut un fait R'(R, a) et un fait R''(R, b), et ainsi de suite. La régression elle-même, ce qui la rend vicieuse et les réponses classiques (la relation est relative par elle-même ; l'instanciation est un lien non relationnel) sont présentées dans « Qui sont les vérifacteurs ? » (logique « Vérifacteurs : ce qui rend vrai », section « États de choses et faits ») et dans « Substance, accident, matière et forme » (domaine « Métaphysique », section « Relation ») ; on ne retient ici que la réponse qui passe par l'asymétrie des relations.",
         },
         {
           b: "liste",
@@ -630,7 +653,7 @@ export const metaphysiqueAnalytique: Chapitre = {
             { titre: "Le fondamental", t: "Ce qui n'est fondé dans rien est **fondamental**. Faut-il que toute chaîne de fondation aboutisse à du fondamental (le fondationnalisme métaphysique) ? Ou peut-on descendre sans fin, comme dans un monde de « gunk » sans atomes (voir « Atomes et divisibilité sans fin » dans la logique « Méréologie ») ?" },
             { titre: "Plat, trié, ordonné (Schaffer)", t: "Jonathan Schaffer (« On What Grounds What », 2009) oppose trois images. Le monde **plat** de Quine : une liste de ce qui existe. Le monde **trié** : des catégories. Le monde **ordonné** d'Aristote : une hiérarchie de ce qui fonde quoi. Il prône la troisième, avec une ontologie permissive : les nombres et les tables existent, la question est de savoir ce qui est premier." },
             { titre: "Le monisme de priorité", t: "Schaffer (« Monism: The Priority of the Whole », 2010) soutient que le seul objet fondamental est le cosmos entier, dont les parties dérivent. Il invoque l'intrication quantique, qui fait d'un système un tout dont l'état ne se ramène pas à celui des parties (voir la carte « Monisme de priorité (Schaffer 2010) » dans « Sommes et fusions »)." },
-            { titre: "Fondation et aséité", t: "Être non fondé, exister par soi : la notion rejoint l'**aséité** de la théologie, qui dit de Dieu qu'il existe par soi et que tout le reste existe par un autre (voir « Aséité et abaléité » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »). La métaphysique de la fondation donne à cette vieille distinction un vocabulaire précis, sans trancher la question théologique." },
+            { titre: "Fondation et aséité", t: "Être non fondé, exister par soi : la notion rejoint l'**aséité** de la théologie, qui dit de Dieu qu'il existe par soi et que tout le reste existe par un autre (voir la section « Aséité et abaléité : exister par soi, exister par un autre » dans « Nécessaire, possible, cause et Dieu comme Être nécessaire »). La métaphysique de la fondation donne à cette vieille distinction un vocabulaire précis, sans trancher la question théologique." },
           ],
         },
         {
@@ -748,6 +771,18 @@ export const metaphysiqueAnalytique: Chapitre = {
           b: "ex",
           titre: "de Fresnel à Maxwell",
           t: "Augustin Fresnel décrit la lumière comme une vibration d'un milieu élastique, l'éther. Maxwell la décrit comme une oscillation du champ électromagnétique ; l'éther disparaît. Fresnel s'est donc trompé sur la **nature** de la lumière. Pourtant ses équations (celles de la réflexion et de la réfraction) sont conservées telles quelles dans la théorie de Maxwell : il avait saisi la **structure**. Pour Worrall, c'est elle que nos théories nous font connaître. L'idée remonte à Poincaré (*La science et l'hypothèse*, 1902), pour qui la science atteint les rapports entre les choses, non les choses mêmes (voir « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie »).",
+        },
+        {
+          b: "p",
+          t: "Le réalisme structural est l'un des **réalismes sélectifs** nés de l'induction pessimiste : au lieu de croire tout ce que dit une théorie qui réussit, on ne croit que la part qui fait son succès. Les deux autres choisissent autrement cette part.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "L'explicationnisme", t: "Philip Kitcher (*The Advancement of Science*, 1993) et Stathis Psillos (*Scientific Realism : How Science Tracks Truth*, 1999) distinguent dans une théorie les postulats qui **travaillent**, ceux dont dépendent ses prédictions réussies, et les parties **oisives**. Seuls les premiers méritent la croyance ; l'éther de Fresnel, disent-ils, était oisif. Objection : on ne repère souvent les parties oisives qu'après coup, une fois la théorie remplacée." },
+            { titre: "Le réalisme des entités", t: "Ian Hacking (*Representing and Intervening*, 1983) et Nancy Cartwright (*How the Laws of Physics Lie*, 1983) croient aux entités inobservables que nous **manipulons** avec succès, sans croire nécessairement aux théories qui les décrivent : si l'on peut projeter des électrons sur un objet pour en changer la charge, les électrons sont réels. Objection : une manipulation réussie ne garantit pas que l'entité nommée en soit la cause, puisqu'une autre entité, ou une propriété encore inconnue, pourrait produire le même effet ; et décrire ce qu'on manipule suppose déjà une théorie." },
+            { titre: "Le réalisme structural", t: "Ni les postulats ni les entités, mais la structure : les relations que décrivent les équations, conservées d'une théorie à la suivante (Worrall). Ses formes et ses difficultés font la suite de cette section." },
+          ],
         },
         {
           b: "piege",
@@ -1545,6 +1580,102 @@ export const metaphysiqueAnalytique: Chapitre = {
         o("Que la substance n'est qu'un faisceau de qualités.", "Il refuse aussi de la réduire à leur somme."),
         o("Que les triangles sont des substances.", "Le triangle n'est qu'une analogie."),
       ],
+    },
+    {
+      id: "m56",
+      niveau: 2,
+      notions: ["lewis"],
+      type: "vraifaux",
+      affirmation: "Selon Lewis (« The Paradoxes of Time Travel », 1976), un voyageur dans le temps peut changer le passé.",
+      juste: false,
+      pourquoi: "Il peut agir dans le passé, et ses actes font partie de ce qui s'est passé ; mais le passé n'a qu'une histoire, qui contient déjà ces actes. Agir sur le passé n'est pas le changer.",
+    },
+    {
+      id: "m57",
+      niveau: 3,
+      notions: ["lewis"],
+      type: "qcm",
+      question: "Tim remonte le temps pour tuer son grand-père. Comment Lewis dissout-il l'apparente contradiction entre « Tim peut le tuer » et « Tim ne peut pas le tuer » ?",
+      options: [
+        o("« Pouvoir » est relatif à un ensemble de faits : relativement à ses armes et à son adresse, Tim peut ; relativement à un ensemble qui contient la survie du grand-père, il ne peut pas. Les deux phrases sont vraies dans leur contexte.", "C'est une analyse conceptuelle de « pouvoir » : la contradiction n'était qu'une équivoque. Tim échouera pour une raison ordinaire.", true),
+        o("Par une loi physique qui interdit le voyage dans le passé.", "Lewis ne s'appuie sur aucune loi physique : il montre que le voyage est logiquement possible."),
+        o("En supposant que Tim arrive dans un autre univers, parallèle au nôtre.", "Lewis refuse cette échappatoire : Tim arrive dans notre propre passé, qui ne change pas."),
+        o("En admettant qu'une contradiction peut être vraie.", "Lewis ne renonce pas à la non-contradiction ; il montre qu'il n'y en a pas."),
+      ],
+    },
+    {
+      id: "m58",
+      niveau: 3,
+      notions: ["structural"],
+      type: "qcm",
+      question: "Que choisissent de croire les trois réalismes sélectifs, face à l'induction pessimiste ?",
+      options: [
+        o("L'explicationnisme, les postulats qui travaillent aux prédictions réussies ; le réalisme des entités, les entités qu'on manipule ; le réalisme structural, la structure mathématique conservée.", "Chacun garde la part de la théorie qu'il juge responsable de son succès (Kitcher et Psillos ; Hacking et Cartwright ; Worrall).", true),
+        o("Tous les trois croient tout ce que dit une théorie qui réussit.", "C'est le réalisme sans sélection, que l'induction pessimiste rend difficile à tenir."),
+        o("Tous les trois renoncent à croire aux inobservables.", "C'est la position de l'empirisme constructif, non celle des réalismes sélectifs."),
+        o("Le réalisme des entités croit aux théories, non aux entités.", "C'est l'inverse : il croit aux entités qu'on manipule, sans croire nécessairement aux théories qui les décrivent."),
+      ],
+    },
+    {
+      id: "m59",
+      niveau: 4,
+      notions: ["structural"],
+      type: "qcm",
+      question: "Quelle objection fait-on au réalisme des entités de Hacking (« si l'on peut les projeter, ils sont réels ») ?",
+      options: [
+        o("Une manipulation réussie ne garantit pas que l'entité nommée en soit la cause : une autre entité, ou une propriété inconnue, pourrait produire le même effet ; et décrire ce qu'on manipule suppose déjà une théorie.", "L'objection reprend le problème de l'inférence causale ambiguë : le succès de l'action sous-détermine sa cause.", true),
+        o("Que les électrons ne peuvent pas être manipulés.", "Les expériences invoquées par Hacking les manipulent bel et bien ; l'objection porte sur ce que prouve cette manipulation."),
+        o("Qu'il croit trop aux théories.", "Il en fait au contraire l'économie, et c'est ce qu'on discute."),
+        o("Qu'il nie l'existence des objets observables.", "Il n'a aucune raison de les nier."),
+      ],
+    },
+    {
+      id: "m60",
+      niveau: 4,
+      notions: ["carre"],
+      type: "qcm",
+      question: "Que reproche Lowe à la logique des prédicats de Frege, du point de vue de l'ontologie ?",
+      options: [
+        o("De confondre deux distinctions (substance et caractéristique ; particulier et universel) en une seule, celle du terme et du prédicat : les sortes et les modes n'y ont pas de place propre.", "« Socrate est un homme » et « Socrate est pâle » s'y écrivent de la même façon ; d'où sa logique sortale, et le diagnostic du substrat nu.", true),
+        o("D'être incohérente.", "Lowe ne conteste pas sa cohérence, mais sa pauvreté ontologique."),
+        o("D'avoir trop de catégories de symboles.", "C'est l'inverse : elle en a trop peu pour les quatre catégories du carré."),
+        o("De ne pas savoir exprimer les relations.", "Elle exprime les relations par des prédicats à plusieurs places ; le reproche porte sur les sortes et les modes."),
+      ],
+    },
+    {
+      id: "m61",
+      niveau: 2,
+      notions: ["renaissance"],
+      type: "qcm",
+      question: "Qu'oppose McTaggart (1908) sous les noms de série A et de série B ?",
+      options: [
+        o("Le passé, le présent et le futur (série A) ; l'avant et l'après (série B).", "De là viennent la théorie A (présentisme de Prior) et la théorie B (éternalisme, Mellor).", true),
+        o("Les instants et les intervalles.", "C'est une autre question de la logique du temps."),
+        o("Le temps physique et le temps vécu.", "La distinction de McTaggart ne porte pas sur le vécu."),
+        o("Le temps linéaire et le temps ramifié.", "C'est le débat d'Ockham et de Peirce sur les futurs contingents."),
+      ],
+    },
+    {
+      id: "m62",
+      niveau: 2,
+      notions: ["renaissance"],
+      type: "qcm",
+      question: "Dans le « présupposé réaliste » qu'énonce un mémoire consacré à Lowe, pourquoi le deuxième principe dit-il « nous pouvons connaître le monde objectivement », et non « nous le connaissons » ?",
+      options: [
+        o("Pour affirmer une possibilité de connaître, sans prétendre à une vue infaillible ni achevée du monde.", "Le réalisme de travail n'exige pas qu'on connaisse déjà tout, ni qu'on ne se trompe jamais ; il exige que l'erreur soit corrigible.", true),
+        o("Pour dire que le monde dépend de notre connaissance.", "C'est l'inverse : le premier principe pose un monde indépendant de notre façon de le concevoir."),
+        o("Parce que la science n'a aucun statut particulier.", "Le quatrième principe lui donne au contraire un statut particulier."),
+        o("Parce que la connaissance du monde échappe à toute analyse logique.", "Le troisième principe dit qu'elle se prête à l'analyse logique."),
+      ],
+    },
+    {
+      id: "m63",
+      niveau: 3,
+      notions: ["renaissance"],
+      type: "vraifaux",
+      affirmation: "Les quatre principes du « présupposé réaliste » sont des théorèmes que la métaphysique analytique a démontrés.",
+      juste: false,
+      pourquoi: "Ce sont des présupposés de travail, jugés intuitifs à première vue. L'antiréalisme de Dummett et le réalisme interne de Putnam les contestent ou les comprennent autrement ; le débat reste ouvert.",
     },
   ],
 };

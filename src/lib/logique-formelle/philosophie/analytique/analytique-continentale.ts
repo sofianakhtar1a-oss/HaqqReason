@@ -10,6 +10,7 @@ export const analytiqueContinentale: Chapitre = {
     "Davos (1929) et Carnap contre Heidegger ; Royaumont (1958) ; Derrida et Searle ; Rorty ; Dummett et les origines de la philosophie analytique (Frege et Husserl) ; l'herméneutique et la métaphysique ; la philosophie analytique en France.",
   notions: [
     { id: "clivage", nom: "Le clivage : une étiquette, des critères (lieu, langue, style, sciences, histoire) et leurs contre-exemples" },
+    { id: "histoire-philo", nom: "La philosophie analytique et l'histoire de la philosophie : historiophobie, Sellars, Williams, relectures" },
     { id: "davos", nom: "Davos (1929) : Cassirer, Heidegger, Carnap et la « séparation des chemins »" },
     { id: "carnap-heidegger", nom: "Carnap contre Heidegger : ce que chacun appelle « métaphysique » et « dépassement »" },
     { id: "royaumont", nom: "Royaumont (1958) : Oxford rencontre la phénoménologie" },
@@ -48,14 +49,14 @@ export const analytiqueContinentale: Chapitre = {
           items: [
             { titre: "Le lieu", t: "Frege, le Cercle de Vienne et l'école polonaise de Lwów-Varsovie sont « continentaux » par le lieu ; Rorty, Dreyfus ou les phénoménologues américains ne le sont pas. Le chapitre « Métaphore, exemple et rhétorique de la philosophie » (domaine « Philosophie du langage », section « Anglo-saxons et continentaux ») en tire déjà la leçon : ce sont des styles, non des pays." },
             { titre: "La langue", t: "L'anglais domine la philosophie analytique depuis 1945, mais ses textes fondateurs sont allemands (Frege, Carnap, le *Tractatus*) et polonais (Tarski) ; et Heidegger ou Derrida sont aujourd'hui lus et commentés en anglais autant qu'en allemand ou en français." },
-            { titre: "Le style", t: "Définitions, arguments numérotés, articles courts d'un côté ; commentaire de textes, écriture plus littéraire, œuvres longues de l'autre. Le critère capte une tendance, mais il a ses exceptions : Wittgenstein écrit par remarques détachées, Husserl par analyses minutieuses." },
-            { titre: "Le rapport aux sciences", t: "Les analytiques prennent souvent la science pour modèle ou pour partenaire (Quine, le naturalisme) ; les continentaux interrogent plus volontiers ses conditions et ses limites (Husserl, *La crise des sciences européennes*, 1936). Mais Bachelard, Cavaillès et Canguilhem sont des philosophes français qui pensent avec les sciences." },
+            { titre: "Le style", t: "Définitions, arguments numérotés, articles courts d'un côté ; commentaire de textes, écriture plus littéraire, œuvres longues de l'autre. Le critère capte une tendance, mais il a ses exceptions : Wittgenstein écrit par remarques détachées, Husserl par analyses minutieuses. Anne-Françoise Schmid (« L'épistémologie entre science et philosophie », 1997) en donne une version plus fine : les uns accentuent la distinction des contraires et le cadre objectif des faits, et se servent de l'exemple pour éprouver les limites d'une notion ; les autres accentuent la synthèse, l'intuition ou l'altérité, et font de l'exemple le symbole d'un autre ordre. Elle juge ce partage analogue à celui de Strawson entre métaphysique descriptive et révisionnaire, et le donne pour un outil de comparaison, non pour une description (voir « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies », domaine « Théorie de la connaissance », section « Multiplicité des philosophies : fait, problème, comparaison »)." },
+            { titre: "Le rapport aux sciences", t: "Les analytiques prennent souvent la science pour modèle ou pour partenaire (Quine, le naturalisme) ; les continentaux interrogent plus volontiers ses conditions et ses limites (Husserl, *La crise des sciences européennes*, 1936). Mais Bachelard, Cavaillès et Canguilhem sont des philosophes français qui pensent avec les sciences. En philosophie des sciences, le partage passe plutôt entre la philosophie analytique des sciences et l'**épistémologie historique** française de Bachelard, Canguilhem et Koyré (voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », domaine « Philosophie des sciences », section « Le mot et la discipline : définitions, étymologie, périmètre »)." },
             { titre: "Le rapport à l'histoire", t: "Les analytiques traitent volontiers un problème sans l'histoire de ses formulations ; les continentaux jugent qu'on ne l'en sépare pas. Les historiens analytiques de la philosophie (ceux de la philosophie en terre d'islam, par exemple : voir le chapitre « Méthodes analytiques et pensée islamique : kalām et falsafa relus ») montrent que la frontière ne passe pas là non plus." },
           ],
         },
         {
           b: "p",
-          t: "Aucun critère ne sépare proprement les deux familles. Bernard Williams a comparé ce partage à une classification des voitures en « japonaises » et « à traction avant » : l'un des critères est géographique, l'autre technique, et une même voiture tombe des deux côtés. Simon Glendinning (*The Idea of Continental Philosophy*, 2006) va plus loin : la « philosophie continentale » serait surtout une figure construite par la philosophie analytique pour se définir, l'autre dont elle se démarque. Hans-Johann Glock (*What is Analytic Philosophy ?*, 2008) conclut qu'on décrit mieux la philosophie analytique comme une **tradition**, tenue par des influences et des ressemblances de famille, que par une définition (voir « Qu'est-ce que la philosophie analytique ? », section « Définir par l'histoire : une tradition et un air de famille »).",
+          t: "Aucun critère ne sépare proprement les deux familles. Bernard Williams a comparé ce partage à une classification des voitures en « japonaises » et « à traction avant » : l'un des critères est géographique, l'autre technique, et une même voiture tombe des deux côtés. Simon Glendinning (*The Idea of Continental Philosophy*, 2006) va plus loin : la « philosophie continentale » serait surtout une figure construite par la philosophie analytique pour se définir, l'autre dont elle se démarque. Hans-Johann Glock (*What is Analytic Philosophy ?*, 2008) conclut qu'on décrit mieux la philosophie analytique comme une **tradition**, tenue par des influences et des ressemblances de famille, que par une définition (voir « Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire », section « Définir par l'histoire : une tradition et un air de famille »).",
         },
         {
           b: "piege",
@@ -71,6 +72,24 @@ export const analytiqueContinentale: Chapitre = {
           formules: ["∀x(Px → (Ax ∨ Cx))", "¬∃x(Px ∧ Ax ∧ Cx)", "∃x(Px ∧ Ax ∧ Cx)", "∃x(Px ∧ ¬Ax ∧ ¬Cx)"],
           legende: "Quatre philosophes : 1 n'est qu'analytique, 2 que continental, 3 les deux à la fois, 4 aucun des deux. Les deux conditions d'une partition sont fausses dans cette structure : le partage en deux familles est un repère commode, non une division logique.",
         },
+        { b: "h", t: "La philosophie analytique et son histoire : un débat interne" },
+        {
+          b: "p",
+          t: "Le critère de l'histoire mérite qu'on s'y arrête, car il divise la tradition analytique elle-même. Faut-il connaître l'histoire de la philosophie pour philosopher ? Comme un mathématicien démontre un théorème sans lire Euclide, le philosophe pourrait discuter la liberté ou la connaissance sans lire Aristote. Hans-Johann Glock (*What is Analytic Philosophy ?*, 2008, chapitre « History and Historiography ») appelle **historiophobie** l'attitude qui juge l'histoire de la philosophie inutile, voire nuisible, à la philosophie. Elle a eu ses partisans, surtout au temps de l'empirisme logique, qui voyait dans l'histoire de la métaphysique celle de problèmes mal posés ; Glock montre qu'elle n'a jamais été la position de toute la tradition.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sellars : sans son histoire, la philosophie est muette", t: "Wilfrid Sellars (*Science and Metaphysics*, 1968) l'a dit d'une formule : la philosophie sans l'histoire de la philosophie est, sinon aveugle, du moins muette. Les grandes positions du passé sont des réponses déjà élaborées, avec leurs objections ; les ignorer, c'est se priver d'arguments et risquer de les réinventer." },
+            { titre: "Histoire des idées, histoire de la philosophie", t: "Bernard Williams (*Descartes : The Project of Pure Enquiry*, 1978) distingue deux tâches. L'**histoire des idées** demande ce qu'un auteur voulait dire, dans son contexte ; l'**histoire de la philosophie** reconstruit ses arguments pour les discuter comme ceux d'un contemporain. Les deux sont légitimes, à condition de savoir laquelle on pratique." },
+            { titre: "L'histoire analytique de la philosophie", t: "Depuis les années 1960, des analytiques relisent les classiques avec leurs outils : Strawson commente Kant (*The Bounds of Sense*, 1966), Jonathan Bennett Kant et Spinoza, Anthony Kenny Descartes et Thomas d'Aquin. Les historiens de la falsafa et du kalām font de même (voir « Méthodes analytiques et pensée islamique : kalām et falsafa relus », section « L'histoire analytique de la philosophie en terre d'islam »)." },
+            { titre: "Deux écueils", t: "Ignorer le passé expose à redécouvrir sans le savoir des thèses anciennes ; le sacraliser en fait une autorité au lieu d'un ensemble de rivales à discuter. La démonstration dialectique de Sylvain Panis cherche une voie entre les deux (voir « Progrès, vérisimilitude et démonstration dialectique », domaine « Philosophie des sciences », section « La démonstration dialectique en science : recenser, sélectionner, reconstruire »)." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Lire un auteur ancien avec les questions d'aujourd'hui sans lui prêter nos thèses est une affaire de méthode : les genres de l'histoire de la philosophie (Richard Rorty) et la critique de l'anachronisme (Quentin Skinner) sont exposés dans « Méthodes analytiques et pensée islamique : kalām et falsafa relus », section « Éviter l'anachronisme » ; le reproche d'« oubli de l'histoire » fait à la tradition, et sa réponse, dans « Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire », section « Ce qu'on lui reproche ». Le partage passe donc moins entre les deux traditions qu'entre deux façons de lire, présentes de part et d'autre.",
+        },
         {
           b: "histoire",
           titre: "« Post-analytique »",
@@ -81,7 +100,9 @@ export const analytiqueContinentale: Chapitre = {
           t: [
             "« Philosophie continentale » est une étiquette donnée de l'extérieur, d'abord pour nommer ce que la philosophie analytique n'est pas.",
             "Aucun critère (lieu, langue, style, rapport aux sciences ou à l'histoire) ne sépare proprement les deux familles ; on parle plutôt de traditions, avec des ressemblances de famille.",
+            "Schmid : l'exemple éprouve les limites d'une notion d'un côté, symbolise un autre ordre de l'autre ; un outil de comparaison, non une description.",
             "Le partage n'est pas une partition : des philosophes relèvent des deux, d'autres d'aucune.",
+            "L'histoire de la philosophie divise les analytiques eux-mêmes : historiophobie (Glock), Sellars (sans histoire, la philosophie est muette), histoire des idées et histoire de la philosophie (Williams), relectures analytiques des classiques.",
           ],
         },
       ],
@@ -189,7 +210,7 @@ export const analytiqueContinentale: Chapitre = {
             { titre: "Deux idées de la philosophie", t: "Pour les Oxoniens, la philosophie avance par petits problèmes, examinés un à un à partir de ce que nous disons ; pour les phénoménologues, elle est une entreprise de fondation, qui part de l'expérience vécue et vise l'ensemble." },
             { titre: "Deux usages de l'histoire", t: "Ryle et Austin discutent des phrases et des cas ; leurs interlocuteurs pensent à partir de Descartes, Kant, Hegel et Husserl, dont l'histoire est pour eux la matière même de la philosophie." },
             { titre: "Deux formations", t: "Les Britanniques lisent peu la philosophie allemande et française de leur temps ; la logique a peu de place dans la formation philosophique française d'alors (voir la dernière section)." },
-            { titre: "Un terrain commun", t: "Les deux traditions examinent ce que nous voulons dire et ce que nous vivons quand nous percevons, agissons, parlons. Ryle le reconnaissait en partie ; la philosophie de l'esprit montre ensuite des convergences (voir la section « Les passages »)." },
+            { titre: "Un terrain commun", t: "Les deux traditions examinent ce que nous voulons dire et ce que nous vivons quand nous percevons, agissons, parlons. Ryle le reconnaissait en partie ; la philosophie de l'esprit montre ensuite des convergences (voir la section « Les passages : herméneutique, analyse, phénoménologie »)." },
           ],
         },
         {
@@ -221,15 +242,19 @@ export const analytiqueContinentale: Chapitre = {
           items: [
             { titre: "Deux manières de lire", t: "Searle lit le texte de Derrida comme un argument : des prémisses, une conclusion, une erreur à repérer (la confusion du type et de l'occurrence). Derrida lit la réponse de Searle comme un texte : il en commente la signature, les remerciements et la mention du droit d'auteur, et rebaptise son adversaire « Sarl », société à responsabilité limitée, par un jeu sur *Limited Inc*." },
             { titre: "Deux idées de la clarté", t: "Pour Searle, une thèse obscure est une thèse mal formulée. Pour Derrida, l'exigence de clarté n'est pas neutre : elle présuppose ce qu'il met en question, un sens qui serait pleinement présent dans les mots." },
-            { titre: "La charité refusée", t: "Aucun des deux ne reconstruit la meilleure version de la position adverse : Searle résume Derrida en thèses qu'il juge faibles, Derrida juge que Searle ne l'a pas lu. Le **principe de charité** (interpréter autrui de manière à rendre ses énoncés aussi vrais et cohérents que possible : voir le chapitre « Davidson, Kripke, Putnam » de ce domaine, section « Interpréter autrui : charité, schèmes conceptuels, triangulation ») aurait changé la discussion." },
+            { titre: "La charité refusée", t: "Aucun des deux ne reconstruit la meilleure version de la position adverse : Searle résume Derrida en thèses qu'il juge faibles, Derrida juge que Searle ne l'a pas lu. Le **principe de charité** (interpréter autrui de manière à rendre ses énoncés aussi vrais et cohérents que possible : voir le chapitre « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique » de ce domaine, section « Interpréter autrui : charité, schèmes conceptuels, triangulation ») aurait changé la discussion." },
             { titre: "Un enjeu institutionnel", t: "En 1992, la lettre au *Times* contre le doctorat honoris causa de Derrida invoque la clarté et la rigueur ; ses défenseurs invoquent la liberté de la recherche et la fécondité de son œuvre pour les études littéraires. Une querelle de méthode est devenue une querelle sur ce qui compte comme philosophie." },
           ],
+        },
+        {
+          b: "p",
+          t: "La querelle n'a pas empêché les rapprochements. Henry Staten (*Wittgenstein and Derrida*, 1984) lit Derrida avec le second Wittgenstein : tous deux refusent un sens qui serait fixé d'avance, indépendamment des usages et des contextes. Anne-Françoise Schmid cite ce livre, avec celui de John Llewelyn (*Derrida on the Threshold of Sense*, 1986), parmi les dialogues qui démentent l'image de deux mondes étanches (voir « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies », domaine « Théorie de la connaissance », section « Multiplicité des philosophies : fait, problème, comparaison »).",
         },
         { b: "h", t: "Richard Rorty : le miroir brisé" },
         {
           b: "cartes",
           items: [
-            { titre: "Richard Rorty (1931-2007)", t: "Formé à Chicago et à Yale, professeur à Princeton, puis à l'université de Virginie et à Stanford, où il enseigne la littérature comparée. *The Linguistic Turn* (anthologie, 1967) ; *L'homme spéculaire* (*Philosophy and the Mirror of Nature*, 1979) ; *Conséquences du pragmatisme* (*Consequences of Pragmatism*, 1982) ; *Contingence, ironie et solidarité* (1989). Thèse : l'image de l'esprit comme miroir de la nature, et de la philosophie comme théorie de la connaissance qui fonderait les autres savoirs, est un épisode historique dont on peut sortir ; à la recherche des fondements, il faut substituer la conversation." },
+            { titre: "Richard Rorty (1931-2007)", t: "Formé à Chicago et à Yale, professeur à Princeton, puis à l'université de Virginie et à Stanford, où il enseigne la littérature comparée. *The Linguistic Turn* (anthologie, 1967) ; *L'homme spéculaire* (*Philosophy and the Mirror of Nature*, 1979) ; *Conséquences du pragmatisme* (*Consequences of Pragmatism*, 1982) ; *Contingence, ironie et solidarité* (1989). Thèse : l'image de l'esprit comme miroir de la nature, et de la philosophie comme théorie de la connaissance qui fonderait les autres savoirs, est un épisode historique dont on peut sortir ; à la recherche des fondements, il faut substituer la conversation. Sa thèse sur les métaphores, dont le progrès serait la littéralisation, est discutée dans « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies », section « Entre relativisme et suffisance : Rorty, Laruelle »." },
           ],
         },
         {
@@ -299,7 +324,7 @@ export const analytiqueContinentale: Chapitre = {
         },
         {
           b: "p",
-          t: "La définition de Dummett a un coût, qu'il a lui-même relevé : le livre posthume de Gareth Evans, *The Varieties of Reference* (1982), explique le langage par la pensée et non l'inverse ; selon le critère, il ne serait plus de la philosophie analytique. Ses critiques ajoutent que Russell et Moore, qui n'ont pas pris le tournant linguistique au sens de Dummett, sortiraient aussi de la tradition qu'ils ont fondée (c'est l'objection de Glock). Une définition qui exclut les fondateurs est trop étroite : c'est un contre-exemple, au sens où l'analyse conceptuelle l'entend (voir le chapitre « Les méthodes » de ce domaine, section « Conditions nécessaires et suffisantes, contre-exemples »).",
+          t: "La définition de Dummett a un coût, qu'il a lui-même relevé : le livre posthume de Gareth Evans, *The Varieties of Reference* (1982), explique le langage par la pensée et non l'inverse ; selon le critère, il ne serait plus de la philosophie analytique. Ses critiques ajoutent que Russell et Moore, qui n'ont pas pris le tournant linguistique au sens de Dummett, sortiraient aussi de la tradition qu'ils ont fondée (c'est l'objection de Glock). Une définition qui exclut les fondateurs est trop étroite : c'est un contre-exemple, au sens où l'analyse conceptuelle l'entend (voir le chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée » de ce domaine, section « Conditions nécessaires et suffisantes, contre-exemples »).",
         },
         {
           b: "argument",
@@ -315,7 +340,7 @@ export const analytiqueContinentale: Chapitre = {
         {
           b: "rem",
           titre: "l'ontologie formelle, de Husserl aux analytiques",
-          t: "Mulligan relève une ironie de l'histoire : au début du XXᵉ siècle, l'ontologie fleurit hors de la philosophie analytique naissante (Brentano, Husserl, Reinach, Meinong, puis Ingarden), mais les phénoménologues qui succèdent à Husserl s'en détournent, au moment même où l'on proclame la mort de la métaphysique. C'est une thèse orientée, à prendre comme telle. Elle a un appui : l'expression « ontologie formelle » vient de Husserl, et les formalisations de sa théorie des touts et des parties sont l'œuvre d'analytiques (Peter Simons ; Kit Fine, « Part-Whole », 1995), comme celle de la théorie des objets de Meinong (Edward Zalta, 1988). La théorie husserlienne des touts et des parties est présentée dans le chapitre « La relation de partie » de la logique « Méréologie », et l'ontologie formelle d'aujourd'hui dans « La métaphysique analytique » (section « Renaissance : de l'élimination à la question « qu'y a-t-il ? » »).",
+          t: "Mulligan relève une ironie de l'histoire : au début du XXᵉ siècle, l'ontologie fleurit hors de la philosophie analytique naissante (Brentano, Husserl, Reinach, Meinong, puis Ingarden), mais les phénoménologues qui succèdent à Husserl s'en détournent, au moment même où l'on proclame la mort de la métaphysique. C'est une thèse orientée, à prendre comme telle. Elle a un appui : l'expression « ontologie formelle » vient de Husserl, et les formalisations de sa théorie des touts et des parties sont l'œuvre d'analytiques (Peter Simons ; Kit Fine, « Part-Whole », 1995), comme celle de la théorie des objets de Meinong (Edward Zalta, 1988). La théorie husserlienne des touts et des parties est présentée dans le chapitre « La relation de partie » de la logique « Méréologie », et l'ontologie formelle d'aujourd'hui dans « La métaphysique analytique : renaissance, méthodes et critiques » (section « Renaissance : de l'élimination à la question « qu'y a-t-il ? » »).",
         },
         { b: "h", t: "La base logique de la métaphysique" },
         {
@@ -387,7 +412,7 @@ export const analytiqueContinentale: Chapitre = {
           titre: "deux sens de « métaphysique »",
           t: [
             "« La métaphysique est finie » (Heidegger) et « la métaphysique renaît » (Strawson, Lewis) ne se contredisent pas forcément, car le mot n'a pas le même sens. Chez Heidegger, la métaphysique est une histoire de l'être et de son oubli, qui commence avec Platon et s'achève dans la domination technique du monde. Dans la philosophie analytique, c'est une enquête sur la structure générale de la réalité : objets, propriétés, modalité, persistance, causalité. On ne réfute pas la première thèse en pratiquant la seconde, ni l'inverse.",
-            "Même piège avec « structuralisme » : le structuralisme continental (Saussure, Lévi-Strauss, Foucault) est une méthode des sciences humaines ; le réalisme structural de la philosophie des sciences analytique (Worrall, Ladyman) est une thèse sur ce que les théories physiques nous apprennent du monde (voir le chapitre « La métaphysique analytique », section « Métaphysique naturalisée et réalisme structural »).",
+            "Même piège avec « structuralisme » : le structuralisme continental (Saussure, Lévi-Strauss, Foucault) est une méthode des sciences humaines ; le réalisme structural de la philosophie des sciences analytique (Worrall, Ladyman) est une thèse sur ce que les théories physiques nous apprennent du monde (voir le chapitre « La métaphysique analytique : renaissance, méthodes et critiques », section « Métaphysique naturalisée et réalisme structural »).",
           ],
         },
         {
@@ -415,7 +440,7 @@ export const analytiqueContinentale: Chapitre = {
           items: [
             { titre: "Paul Ricœur (1913-2005)", t: "*La métaphore vive* (1975) ; *La sémantique de l'action* (1977) ; *Soi-même comme un autre* (1990). Thèse : on ne comprend le soi que par le détour des signes, des textes et des actions. Ce détour passe par la philosophie analytique du langage et de l'action, que Ricœur discute de près (Strawson, Anscombe, Davidson, Parfit), avant d'y ajouter ce qu'elle laisse de côté : l'identité narrative et l'ipséité (voir « Le soi : récit, reconnaissance et non-soi », domaine « Philosophie de l'identité »)." },
             { titre: "Davidson et Gadamer", t: "Donald Davidson (1917-2003) et Gadamer ont commencé par la même œuvre, le *Philèbe* de Platon : Gadamer y consacre son habilitation (*L'éthique dialectique de Platon*, 1931), Davidson sa thèse de Harvard (1949, publiée en 1990). Davidson a souligné leur parenté dans « Gadamer and Plato's *Philebus* » (1997)." },
-            { titre: "Apel et Habermas", t: "Karl-Otto Apel (*Transformation der Philosophie*, 1973) et Jürgen Habermas (*Théorie de l'agir communicationnel*, 1981) unissent l'herméneutique allemande, le pragmatisme de Peirce et la philosophie du langage de Wittgenstein, d'Austin et de Searle : toute parole élève des prétentions à la validité (voir « Prédication et prétention à la validité », domaine « Philosophie du langage »)." },
+            { titre: "Apel et Habermas", t: "Karl-Otto Apel (*Transformation der Philosophie*, 1973) et Jürgen Habermas (*Théorie de l'agir communicationnel*, 1981) unissent l'herméneutique allemande, le pragmatisme de Peirce et la philosophie du langage de Wittgenstein, d'Austin et de Searle : toute parole élève des prétentions à la validité (voir « Prédication et prétention à la validité », domaine « Philosophie du langage »). Le dialogue avait commencé par un affrontement : dans la **querelle du positivisme** (*Positivismusstreit*), ouverte en 1961 au congrès de Tübingen de la Société allemande de sociologie, Adorno puis Habermas opposent à Popper et à Hans Albert qu'une méthode des sciences sociales n'est pas neutre, et Popper refuse l'étiquette de positiviste (voir « Individualisme et holisme, explication et compréhension, valeurs », domaine « Philosophie des sciences », section « Valeurs, neutralité et engagement »)." },
             { titre: "Heidegger lu par les analytiques", t: "Hubert Dreyfus (*Being-in-the-World*, 1991) et John Haugeland lisent *Être et temps* avec les questions de la philosophie de l'esprit et de l'intelligence artificielle : le savoir-faire précède la représentation (voir « Cognitivisme, calcul et langage de la pensée », domaine « Philosophie de l'esprit »)." },
             { titre: "Kant et Hegel relus à Pittsburgh", t: "Wilfrid Sellars (« Empiricism and the Philosophy of Mind », 1956) critique le « mythe du donné » ; John McDowell (*L'esprit et le monde*, 1994) et Robert Brandom (*Making It Explicit*, 1994 ; *A Spirit of Trust*, 2019) relisent Kant et Hegel avec les outils de la philosophie du langage. On a parlé d'un moment hégélien de la philosophie analytique." },
             { titre: "Phénoménologie et philosophie de l'esprit", t: "Dagfinn Føllesdal lit le noème de Husserl comme un sens frégéen (1969) ; Dan Zahavi et Shaun Gallagher (*The Phenomenological Mind*, 2008) font travailler la phénoménologie dans les débats sur la conscience ; d'autres proposent de la naturaliser (Petitot, Varela, Pachoud et Roy, 1999 : voir « Conscience, qualia et phénoménologie », domaine « Philosophie de l'esprit »)." },
@@ -431,7 +456,7 @@ export const analytiqueContinentale: Chapitre = {
           b: "def",
           titre: "principe de charité, anticipation de la perfection",
           t: [
-            "Le **principe de charité** (Davidson) demande d'interpréter un locuteur en lui prêtant le plus possible de croyances vraies et cohérentes : sans cette présomption, on ne pourrait même pas identifier ce qu'il croit, ni ce que ses mots veulent dire (voir le chapitre « Davidson, Kripke, Putnam » de ce domaine, section « Interpréter autrui : charité, schèmes conceptuels, triangulation »).",
+            "Le **principe de charité** (Davidson) demande d'interpréter un locuteur en lui prêtant le plus possible de croyances vraies et cohérentes : sans cette présomption, on ne pourrait même pas identifier ce qu'il croit, ni ce que ses mots veulent dire (voir le chapitre « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique » de ce domaine, section « Interpréter autrui : charité, schèmes conceptuels, triangulation »).",
             "L'**anticipation de la perfection** (Gadamer, *Vérité et méthode*) est la présomption avec laquelle on lit un texte : on suppose qu'il forme un tout cohérent et qu'il dit vrai, et l'on ne corrige cette attente que lorsque le texte y résiste.",
           ],
         },
@@ -473,7 +498,7 @@ export const analytiqueContinentale: Chapitre = {
           items: [
             { titre: "Louis Couturat (1868-1914)", t: "*La logique de Leibniz* (1901) ; *Les principes des mathématiques* (1905). Logicien et historien de la logique, correspondant de Russell (voir « Modèles, technologie, sciences de l'ingénieur et objectivité », domaine « Philosophie des sciences ») ; il défend le logicisme contre Poincaré." },
             { titre: "Jean Nicod (1893-1924)", t: "Élève de Russell à Cambridge. *La géométrie dans le monde sensible* et *Le problème logique de l'induction* (1924). Avec le seul connecteur de Sheffer, il fonde la logique des propositions sur un axiome unique ; l'Institut Jean-Nicod et les conférences Jean-Nicod (depuis 1993) portent son nom." },
-            { titre: "Jacques Herbrand (1908-1931)", t: "*Recherches sur la théorie de la démonstration* (1930). Un des fondateurs de la théorie de la démonstration (le théorème de Herbrand), mort à vingt-trois ans dans un accident de montagne." },
+            { titre: "Jacques Herbrand (1908-1931)", t: "*Recherches sur la théorie de la démonstration* (1930). Un des fondateurs de la théorie de la démonstration, mort à vingt-trois ans dans un accident de montagne. Le « théorème de Herbrand » ramène la logique du premier ordre à des calculs propositionnels ; ne le confonds pas avec le théorème de la déduction, que sa thèse démontre aussi, indépendamment de Tarski." },
             { titre: "Jean Cavaillès (1903-1944)", t: "*Méthode axiomatique et formalisme* (1938) ; *Sur la logique et la théorie de la science* (posthume, 1947). Philosophe des mathématiques, lecteur de Bolzano et de Husserl, résistant fusillé en 1944. Sa « philosophie du concept », rigoureuse, n'est pas analytique au sens strict, mais elle partage le souci de la logique et des sciences." },
           ],
         },
@@ -504,7 +529,7 @@ export const analytiqueContinentale: Chapitre = {
           num: true,
           items: [
             "**L'usage des sciences.** Bouveresse et d'autres critiquent l'emploi approximatif des sciences et de la logique par des philosophes célèbres : il reproche par exemple à Deleuze et Guattari (*Qu'est-ce que la philosophie ?*, 1991) de réserver à la philosophie la création des concepts et d'emprunter aux sciences des notions (comme le théorème de Gödel) sans les maîtriser. La critique rejoint l'affaire Sokal (le canular de 1996, puis *Impostures intellectuelles* d'Alan Sokal et Jean Bricmont, 1997), exposée dans « Espace, sens et différence : Lyotard, Deleuze, Derrida, Lacan, Foucault » (domaine « Philosophie de la nature », section « Les critiques : Sokal et Bricmont, Habermas, la critique analytique ») ; Bouveresse y consacre *Prodiges et vertiges de l'analogie* (1999).",
-            "**La vérité.** Le débat de Rorty et d'Engel, publié en 2005 (voir la section « Derrida, Searle et Rorty »).",
+            "**La vérité.** Le débat de Rorty et d'Engel, publié en 2005 (voir la section « Derrida, Searle et Rorty : polémiques et ponts »).",
             "**L'enseignement.** Selon Yann Schmitt (« La possibilité d'une métaphysique analytique en France : productivité et marginalité », *L'Enseignement philosophique*, 2022), la métaphysique analytique française est productive mais marginale.",
           ],
         },
@@ -1121,6 +1146,89 @@ export const analytiqueContinentale: Chapitre = {
         o("Parce que Searle n'était pas clair.", "Le problème n'est pas la clarté de Searle, mais le statut de l'exigence de clarté."),
         o("Parce que la clarté n'a aucune valeur en philosophie.", "Aucun des deux ne soutient cela ; Derrida en conteste la neutralité, non la valeur."),
         o("Parce que Derrida a fini par adopter les thèses de Searle.", "Ce n'est pas le cas."),
+      ],
+    },
+    {
+      id: "ac51",
+      niveau: 1,
+      notions: ["histoire-philo"],
+      type: "qcm",
+      question: "Qu'appelle-t-on, avec Hans-Johann Glock, l'« historiophobie » ?",
+      options: [
+        o("L'attitude qui juge l'histoire de la philosophie inutile, voire nuisible, au travail philosophique.", "C'est le sens du mot ; Glock montre qu'elle n'a jamais été la position de toute la tradition analytique.", true),
+        o("La peur de commettre des anachronismes en lisant les anciens.", "Ce serait plutôt un excès de prudence historienne, l'inverse de l'historiophobie."),
+        o("Le refus de la métaphysique par l'empirisme logique.", "Les deux ont été liés chez certains, mais l'historiophobie porte sur l'histoire de la philosophie, non sur la métaphysique."),
+        o("La thèse que la philosophie n'est que son histoire.", "C'est l'excès opposé, une forme d'historicisme."),
+      ],
+    },
+    {
+      id: "ac52",
+      niveau: 2,
+      notions: ["histoire-philo"],
+      type: "vraifaux",
+      affirmation: "Pour Wilfrid Sellars, la philosophie sans l'histoire de la philosophie est, sinon aveugle, du moins muette.",
+      juste: true,
+      pourquoi: "C'est sa formule (*Science and Metaphysics*, 1968) : les positions du passé sont des réponses déjà élaborées, avec leurs objections ; s'en priver, c'est se priver d'arguments.",
+    },
+    {
+      id: "ac53",
+      niveau: 3,
+      notions: ["histoire-philo"],
+      type: "qcm",
+      question: "Quelle distinction Bernard Williams (*Descartes*, 1978) propose-t-il pour lire un philosophe ancien ?",
+      options: [
+        o("L'histoire des idées, qui cherche ce que l'auteur voulait dire dans son contexte, et l'histoire de la philosophie, qui reconstruit ses arguments pour les discuter comme ceux d'un contemporain.", "Les deux tâches sont légitimes ; l'erreur est de croire faire l'une quand on fait l'autre.", true),
+        o("La lecture ésotérique et la lecture exotérique.", "C'est la distinction de Leo Strauss, sur des auteurs qui cacheraient leur pensée."),
+        o("La reconstruction rationnelle et la doxographie seulement.", "Ce sont deux des quatre genres de Rorty, non la distinction de Williams."),
+        o("Les questions internes et externes à un cadre.", "C'est la distinction de Carnap, sur les questions d'existence."),
+      ],
+    },
+    {
+      id: "ac54",
+      niveau: 4,
+      notions: ["histoire-philo", "clivage"],
+      type: "qcm",
+      question: "Pourquoi le « rapport à l'histoire » ne suffit-il pas à séparer philosophes analytiques et continentaux ?",
+      options: [
+        o("Parce que des analytiques font de l'histoire de la philosophie (Strawson sur Kant, Bennett, Kenny, les historiens de la falsafa) et que la question de l'histoire divise la tradition analytique elle-même.", "Le critère capte une tendance ; il ne trace pas de frontière.", true),
+        o("Parce que les continentaux ne lisent jamais les textes anciens.", "C'est faux : la lecture des grands textes est au cœur de leur pratique."),
+        o("Parce que l'histoire de la philosophie n'existe pas comme discipline.", "Elle existe, et des deux côtés."),
+        o("Parce que les analytiques refusent tous de lire les anciens.", "C'est précisément ce que démentent Sellars, Williams et les historiens analytiques."),
+      ],
+    },
+    {
+      id: "ac55",
+      niveau: 3,
+      notions: ["clivage"],
+      type: "qcm",
+      question: "Selon Anne-Françoise Schmid, quelle différence d'usage de l'exemple sépare les deux postures qu'elle distingue ?",
+      options: [
+        o("D'un côté, l'exemple sert à éprouver les limites d'une notion ; de l'autre, il vaut comme symbole d'un autre ordre.", "Schmid y voit une différence de style plus fine que les critères du lieu ou de la langue, mais la donne pour un outil, non pour une description.", true),
+        o("Les analytiques n'emploient jamais d'exemples.", "Ils en emploient constamment, pour tester des définitions."),
+        o("Les continentaux n'emploient que des exemples historiques.", "Ce n'est pas la distinction de Schmid."),
+        o("L'exemple est une preuve d'un côté et une ornementation de l'autre.", "Schmid oppose deux fonctions de l'exemple, éprouver une limite ou symboliser, non preuve et ornement."),
+      ],
+    },
+    {
+      id: "ac56",
+      niveau: 2,
+      notions: ["derrida-searle"],
+      type: "vraifaux",
+      affirmation: "Henry Staten (*Wittgenstein and Derrida*, 1984) rapproche Derrida du second Wittgenstein, pour qui le sens n'est pas fixé d'avance, indépendamment des usages.",
+      juste: true,
+      pourquoi: "C'est l'un des ponts entre les deux traditions, que la querelle avec Searle a masqués ; Schmid le cite, avec le livre de John Llewelyn (1986).",
+    },
+    {
+      id: "ac57",
+      niveau: 3,
+      notions: ["passages"],
+      type: "qcm",
+      question: "Qu'est-ce que la « querelle du positivisme » (*Positivismusstreit*) ?",
+      options: [
+        o("Le débat ouvert en 1961 au congrès de Tübingen de la Société allemande de sociologie, où Adorno puis Habermas s'opposent à Popper et à Hans Albert sur la neutralité des méthodes des sciences sociales.", "Popper y refuse d'ailleurs l'étiquette de positiviste ; le débat précède le dialogue d'Apel et de Habermas avec la philosophie du langage.", true),
+        o("La dispute de Carnap et de Heidegger en 1932.", "Elle porte sur la métaphysique, non sur les sciences sociales, et elle a lieu trente ans plus tôt."),
+        o("Le colloque de Royaumont de 1958.", "Royaumont réunit Oxford et les phénoménologues français, non l'école de Francfort et Popper."),
+        o("La querelle de Derrida et de Searle.", "Elle porte sur les actes de langage, à partir de 1971."),
       ],
     },
   ],

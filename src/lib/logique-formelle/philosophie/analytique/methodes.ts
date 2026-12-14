@@ -69,6 +69,24 @@ export const methodes: Chapitre = {
             "4. On conclut provisoirement : « prendre sciemment, sans son accord, une chose qui appartient à autrui, pour se l'approprier » résiste aux cas examinés ; l'analyse reste exposée à un cas qu'on n'aurait pas imaginé.",
           ],
         },
+        { b: "h", t: "Une technique : chercher à quoi le mot s'oppose" },
+        {
+          b: "p",
+          t: "L'étape 3 a écarté un autre sens de « voler ». Pour repérer les sens d'un mot avant de l'analyser, une technique ancienne aide : demander, dans chaque contexte, **à quoi le mot s'oppose**. Un mot a souvent autant d'acceptions que de contraires possibles. Aristote la recommande déjà pour déceler les homonymies (*Topiques*, I, 15) : si le contraire d'un terme se dit en plusieurs sens, le terme aussi.",
+        },
+        {
+          b: "ex",
+          titre: "« aigu », « libre », « naturel »",
+          t: [
+            "« Aigu » s'oppose à « grave » pour un son, à « obtus » pour un angle, à « émoussé » pour une lame : trois contraires, trois sens.",
+            "« Libre » s'oppose à « contraint » (un acte libre), à « occupé » (une place libre), à « payant » (une entrée libre). Demander si l'homme est libre sans dire contre quoi, c'est mêler plusieurs questions.",
+            "« Naturel » s'oppose à « artificiel » (un lac naturel), à « surnaturel » (une cause naturelle), à « acquis » (un talent naturel), à « affecté » (un ton naturel). Un débat sur ce qui est « contre nature » avance souvent dès qu'on précise le contraire visé.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Austin en fait un outil de l'analyse du langage ordinaire : « réel » ne prend un sens précis que par ce qu'il exclut dans chaque cas (un faux, un jouet, une illusion, un rêve) ; voir « La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice », section « Austin : les excuses, la perception, les actes de langage ». Les sortes d'opposition elles-mêmes (contraires, contradictoires, privatives) sont présentées dans « Vocabulaire sémantique et sémiotique » (domaine « Philosophie du langage »).",
+        },
         {
           b: "histoire",
           titre: "les premiers analystes",
@@ -113,7 +131,7 @@ export const methodes: Chapitre = {
           b: "piege",
           titre: "une analyse n'est ni un relevé d'usages, ni une séparation",
           t: [
-            "Recenser comment un mot s'emploie (la méthode d'Austin, ou le lexique « analytique » à la manière de Lalande, qui sépare les acceptions d'un mot : voir « Définir, nommer, employer les mots ») prépare l'analyse, mais ne la fait pas. L'analyse vise ce qui vaut dans **tous** les cas possibles ; un relevé, même complet, ne dit que ce qui se passe dans les cas rencontrés.",
+            "Recenser comment un mot s'emploie (la méthode d'Austin, ou le lexique « analytique » à la manière de Lalande, qui sépare les acceptions d'un mot : voir « Définir, nommer, employer les mots ») prépare l'analyse, mais ne la fait pas. L'analyse vise ce qui vaut dans **tous** les cas possibles ; un relevé, même complet, ne dit que ce qui se passe dans les cas rencontrés. La difficulté redouble quand le concept est **normatif** : « scientifique » ne décrit pas seulement ce qu'on appelle science, il dit ce qu'une science doit être, et une définition par les usages manque cette norme (voir le « platonisme du prédicat » dans « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société », domaine « Philosophie des sciences », section « Qu'est-ce que les sciences sociales ? Le prédicat « scientifique » »).",
             "Analyser n'est pas non plus **séparer** : on distingue dans un concept des éléments qui ne peuvent exister l'un sans l'autre (la figure et la couleur d'une tache). La différence entre abstraire et séparer est faite dans « Identité, individuation, universaux, parties et touts » (domaine « Métaphysique », section « Abstraire et séparer »).",
           ],
         },
@@ -438,6 +456,11 @@ export const methodes: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "décrire ou prescrire ?",
+          t: "Une méthode peut **décrire** ce que font les chercheurs ou **prescrire** ce qu'ils doivent faire, et la plupart des théories de la méthode, en philosophie comme en philosophie des sciences, mêlent les deux. La prescription a son cercle. Barry Hindess (*Philosophy and Methodology in the Social Sciences*, 1977) soutient qu'une méthodologie qui dit ce qu'est une science ne peut pas être validée par cette science, puisqu'elle en fixe les critères : elle est circulaire ou dogmatique. Leszek Nowak répond que la recherche repose sur plusieurs sortes de prémisses, et non sur la seule philosophie (voir « Individualisme et holisme, explication et compréhension, valeurs », domaine « Philosophie des sciences », section « Présupposés philosophiques, visions et ontologies moyennes »). Le cercle de Goodman suggère une autre issue : la méthode et la pratique s'ajustent l'une à l'autre, sans que l'une fonde seule l'autre.",
+        },
+        {
           b: "def",
           titre: "jugements bien pesés ; équilibre étroit, équilibre large",
           t: [
@@ -485,7 +508,7 @@ export const methodes: Chapitre = {
           titre: "parcimonie : qualitative, quantitative, idéologique",
           t: [
             "Le **rasoir d'Ockham** recommande de ne pas multiplier les entités sans nécessité (voir son histoire dans « Introduction à la métaphysique et son histoire », domaine « Métaphysique »). La formule latine *entia non sunt multiplicanda praeter necessitatem* ne se trouve pas chez Ockham : on la rencontre chez le théologien John Punch, en 1639 (W. M. Thorburn, « The Myth of Occam's Razor », 1918).",
-            "Lewis distingue la parcimonie **qualitative** (peu de sortes d'entités), qu'il tient pour une vertu, et la parcimonie **quantitative** (peu d'entités d'une même sorte), à laquelle il n'accorde aucune valeur (*Counterfactuals*, 1973). Quine distingue l'**ontologie** d'une théorie (ce qu'elle dit exister) et son **idéologie** (ses notions primitives) : une théorie économe en entités peut être prodigue en notions (« Ontology and Ideology », 1951 ; voir « Quine : les deux dogmes, le holisme et le naturalisme », section « L'engagement ontologique »). Jonathan Schaffer propose de ne compter que les entités **fondamentales**, les entités dérivées ne coûtant rien (« What Not to Multiply Without Necessity », 2015).",
+            "Lewis distingue la parcimonie **qualitative** (peu de sortes d'entités), qu'il tient pour une vertu, et la parcimonie **quantitative** (peu d'entités d'une même sorte), à laquelle il n'accorde aucune valeur (*Counterfactuals*, 1973). Quine distingue l'**ontologie** d'une théorie (ce qu'elle dit exister) et son **idéologie** (ses notions primitives) : une théorie économe en entités peut être prodigue en notions (« Ontology and Ideology », 1951 ; voir « Quine : les deux dogmes, le holisme et le naturalisme », section « L'engagement ontologique : « être, c'est être la valeur d'une variable » »). Jonathan Schaffer propose de ne compter que les entités **fondamentales**, les entités dérivées ne coûtant rien (« What Not to Multiply Without Necessity », 2015).",
           ],
         },
         {
@@ -530,6 +553,7 @@ export const methodes: Chapitre = {
           t: [
             "Lucrèce (*De la nature*, livre I) imagine un homme qui lance un javelot depuis la limite supposée de l'univers : ou le javelot passe, et il y a quelque chose au-delà ; ou il est arrêté, et il y a encore quelque chose qui l'arrête. Avicenne imagine un homme créé d'un coup, suspendu dans l'air, privé de toute sensation : il saurait pourtant qu'il existe (voir « Âme et volonté dans la tradition islamique », domaine « Philosophie de l'esprit », section « Avicenne et l'homme volant »).",
             "Le mot allemand *Gedankenexperiment* apparaît chez le physicien danois Hans Christian Ørsted au début du XIXᵉ siècle ; Ernst Mach le rend courant (« Über Gedankenexperimente », 1897). Galilée et Einstein en ont donné les exemples les plus célèbres en physique.",
+            "En métaphysique, remarque Frédéric Nef, les seules « expériences » disponibles sont des expériences de pensée : la discipline ne prédit ni n'expérimente, et elle est en cela plus proche des mathématiques que des sciences de la nature.",
           ],
         },
         {
@@ -636,6 +660,7 @@ export const methodes: Chapitre = {
           items: [
             { titre: "Williamson : des jugements ordinaires", t: "Il n'y a pas de faculté spéciale : ce qu'on appelle intuition est un jugement ordinaire, de la même famille que les jugements contrefactuels. Et la donnée n'est pas un état psychologique (« il me semble que… ») mais le fait jugé (« Smith ne sait pas ») (*The Philosophy of Philosophy*, 2007)." },
             { titre: "Cappelen : une fausse image de la pratique", t: "Herman Cappelen (*Philosophy without Intuitions*, 2012) examine des textes célèbres et constate que les philosophes donnent presque toujours des **arguments** pour leurs verdicts sur les cas. L'idée que la philosophie repose sur des intuitions serait une fausse image de ce qu'elle fait." },
+            { titre: "Formuler plutôt qu'invoquer", t: "Yann Schmitt (2022) tient qu'une intuition peut servir si on la formule en une proposition que chacun peut discuter, non si on l'invoque comme une autorité mystérieuse. Platon le faisait déjà : l'intuition qu'il serait injuste de rendre ses armes à un ami devenu fou (*République*, livre I) oriente l'enquête, mais ne fait autorité qu'après examen (voir l'exemple « Céphale et les armes de l'ami, pas à pas » dans la section « L'équilibre réfléchi et la pesée des théories »)." },
             { titre: "Un écho dans le kalām", t: "La connaissance nécessaire (*ḍarūrī*), qui s'impose sans preuve, joue un rôle voisin chez les théologiens ; le parallèle avec la croyance « basique » de Plantinga est discuté dans « Rāzī et la tradition ashʿarite : intellect, certitude et scepticisme » (domaine « Théorie de la connaissance »)." },
           ],
         },
@@ -736,6 +761,10 @@ export const methodes: Chapitre = {
           ],
         },
         {
+          b: "p",
+          t: "La logique sert ainsi d'**auxiliaire**, non de fondement. Les métaphysiciens analytiques ne cherchent plus guère un système déduit de quelques premiers principes certains, à la manière de Spinoza : Yann Schmitt (2022), après Jacques Bouveresse, le constate, et rapporte l'unité de la tradition moins à un système qu'à une méthode commune, qui argumente, clarifie les concepts, dialogue avec les sciences et soumet ses résultats à la discussion publique (voir « Analytique et continentale : un clivage et ses passages », section « La philosophie analytique en France »).",
+        },
+        {
           b: "ex",
           titre: "reconstruire un argument, pas à pas",
           t: [
@@ -780,7 +809,7 @@ export const methodes: Chapitre = {
         {
           b: "rem",
           titre: "ce que la forme ne saisit pas",
-          t: "On a reproché à l'empirisme logique de réduire la validité d'un énoncé à sa cohérence et à sa vérité, en oubliant qu'un énoncé prétend aussi à la reconnaissance d'autrui et à être meilleur que ses rivaux (voir « Prédication et prétention à la validité », domaine « Philosophie du langage », encart « Les empiristes analytiques, ou la validité réduite à deux prétentions »). Les méthodes formelles saisissent bien la cohérence et les conditions de vérité ; le reste demande d'autres outils.",
+          t: "On a reproché à l'empirisme logique de réduire la validité d'un énoncé à sa cohérence et à sa vérité, en oubliant qu'un énoncé prétend aussi à la reconnaissance d'autrui et à être meilleur que ses rivaux (voir « Prédication et prétention à la validité », domaine « Philosophie du langage », encart « Les empiristes analytiques, ou la validité réduite à deux prétentions »). Les méthodes formelles saisissent bien la cohérence et les conditions de vérité ; le reste demande d'autres outils. Une autre limite est ancienne : on ne peut pas tout mettre en prémisses. Lewis Carroll (« What the Tortoise Said to Achilles », 1895) montre qu'une règle d'inférence écrite comme une prémisse de plus en demande une autre pour s'appliquer, à l'infini : il faut, à un moment, savoir **faire** l'inférence (voir « Définir, nommer, employer les mots », domaine « Philosophie du langage », section « Signification et usage (Wittgenstein) »). Gilbert Ryle en tire la distinction du savoir-faire et du savoir-que (« Knowing How and Knowing That », 1945-1946), discutée avec le savoir tacite dans « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance ».",
         },
         {
           b: "retenir",
@@ -1458,6 +1487,54 @@ export const methodes: Chapitre = {
       phrase: "Une personne est un frère si et seulement si elle est de sexe masculin et a un parent en commun avec une autre personne.",
       dictionnaire: { F: "x est un frère", M: "x est de sexe masculin", G: "x a un parent en commun avec une autre personne" },
       attendue: "∀x(Fx ↔ (Mx ∧ Gx))",
+    },
+    {
+      id: "m59",
+      niveau: 1,
+      notions: ["analyse-conceptuelle"],
+      type: "qcm",
+      question: "Dans « une place libre », « une entrée libre » et « un acte libre », à quoi « libre » s'oppose-t-il successivement ?",
+      options: [
+        o("À « occupé », à « payant », à « contraint ».", "Trois contraires, donc trois sens : c'est la technique qui repère les acceptions d'un mot par ses oppositions.", true),
+        o("À « contraint » dans les trois cas.", "Une place libre n'est pas une place non contrainte : le contraire change avec le contexte."),
+        o("À « esclave » dans les trois cas.", "C'est le contraire d'un seul emploi, le statut d'une personne."),
+        o("À rien : « libre » n'a pas de contraire.", "Il en a plusieurs, et c'est justement ce qui révèle ses sens."),
+      ],
+    },
+    {
+      id: "m60",
+      niveau: 3,
+      notions: ["analyse-conceptuelle"],
+      type: "qcm",
+      question: "Que recommande Aristote (*Topiques*, I, 15) pour savoir si un terme se dit en plusieurs sens ?",
+      options: [
+        o("Examiner ses contraires : si le contraire se dit en plusieurs sens (« aigu » s'oppose à « grave » pour un son, à « obtus » pour un angle), le terme aussi.", "La technique sert à écarter les homonymies avant d'analyser ; Austin la reprend pour « réel ».", true),
+        o("Chercher son étymologie.", "L'étymologie ne dit pas les sens actuels d'un mot, et ce n'est pas le test proposé ici."),
+        o("Le définir par le genre et la différence.", "C'est la définition, qui suppose qu'on a déjà fixé le sens à définir."),
+        o("Compter ses occurrences dans les textes.", "La fréquence ne révèle pas l'ambiguïté."),
+      ],
+    },
+    {
+      id: "m61",
+      niveau: 4,
+      notions: ["equilibre"],
+      type: "qcm",
+      question: "Barry Hindess (1977) juge circulaire toute méthodologie prescriptive des sciences. Quelle réponse le chapitre tire-t-il de Goodman ?",
+      options: [
+        o("Que la méthode et la pratique peuvent s'ajuster l'une à l'autre, comme les règles et les inférences, sans que l'une fonde seule l'autre : le cercle n'est pas vicieux.", "C'est le cercle vertueux de l'équilibre réfléchi ; Nowak répond de son côté que la recherche repose sur plusieurs sortes de prémisses.", true),
+        o("Qu'une méthodologie doit être déduite d'axiomes évidents.", "Ce serait le dogmatisme que dénonce Hindess."),
+        o("Que les sciences n'ont pas besoin de méthode.", "Goodman ne le soutient pas : il justifie les règles par leur accord avec la pratique."),
+        o("Que la circularité est toujours vicieuse.", "Goodman soutient précisément le contraire pour la justification des règles."),
+      ],
+    },
+    {
+      id: "m62",
+      niveau: 2,
+      notions: ["intuitions"],
+      type: "vraifaux",
+      affirmation: "Pour Yann Schmitt, une intuition ne peut servir en philosophie que si on l'invoque comme une autorité qui dispense d'argumenter.",
+      juste: false,
+      pourquoi: "C'est l'inverse : une intuition sert si on la formule en une proposition discutable, non si on l'invoque comme une autorité mystérieuse. Platon faisait déjà de l'intuition un point de départ soumis à l'examen.",
     },
   ],
 };

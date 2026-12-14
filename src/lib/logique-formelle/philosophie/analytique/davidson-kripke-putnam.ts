@@ -389,7 +389,7 @@ export const davidsonKripkePutnam: Chapitre = {
             },
             {
               titre: "Les identités théoriques",
-              t: "« L'eau est H₂O », « la chaleur est le mouvement moléculaire », « l'éclair est une décharge électrique » : vraies par découverte, nécessaires si vraies. L'apparence de contingence s'explique comme pour les noms : voir « Identités nécessaires a posteriori et illusion de contingence » dans « Identité, nécessité et référence : de Frege à Kripke ».",
+              t: "« L'eau est H₂O », « la chaleur est le mouvement moléculaire », « l'éclair est une décharge électrique » : vraies par découverte, nécessaires si vraies. Leur apparence de contingence s'explique comme pour les noms, et la sémantique à deux dimensions de Chalmers et Jackson en donne une version ; voir « Nécessaire, possible, contingent » (logique « Logique modale », section « Nécessité logique, métaphysique, physique ») et « Identité, nécessité et référence : de Frege à Kripke » (domaine « Philosophie de l'identité », section « Identités nécessaires a posteriori et illusion de contingence »).",
             },
           ],
         },
@@ -414,11 +414,6 @@ export const davidsonKripkePutnam: Chapitre = {
               t: "Le « jade » désigne deux minéraux distincts, la jadéite et la néphrite, comme Putnam l'a lui-même noté ; l'eau lourde, faite de deutérium, est-elle de l'eau ? Joseph LaPorte (*Natural Kinds and Conceptual Change*, 2004) soutient que ces cas se tranchent par décision, non par découverte : l'extension d'un terme d'espèce est souvent indéterminée avant que les savants ne la précisent.",
             },
           ],
-        },
-        {
-          b: "rem",
-          titre: "deux dimensions",
-          t: "Pour rendre compte du fait que « l'eau est H₂O » paraît contingente, Chalmers et Jackson ont proposé une sémantique à deux dimensions : une phrase a des conditions de vérité qui dépendent de ce que le monde réel s'avère être, et d'autres qui portent sur les mondes possibles une fois la référence fixée. Elle est présentée dans « Identité, nécessité et référence : de Frege à Kripke » ; on y renvoie.",
         },
         { b: "h", t: "Noms vides et licornes" },
         {

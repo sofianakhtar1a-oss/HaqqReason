@@ -85,13 +85,13 @@ export const penseeIslamique: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Reconstruire un argument n'est pas une invention moderne : les manuels du manṭiq et l'art de la controverse demandaient déjà à chaque prémisse son appui (voir « Débattre : l'art de la controverse », logique « Argumentation formelle »). Les règles générales sont exposées dans « Construire un argument » (même logique : prémisses implicites, enthymème), dans « Langage, pensée, cognition et traduction » (domaine « Philosophie du langage » : reconstruction rationnelle et recontextualisation) et, pour l'usage de la logique en philosophie, dans « Les méthodes » de ce domaine (section « Les méthodes formelles »). On les applique ici aux textes.",
+          t: "Reconstruire un argument n'est pas une invention moderne : les manuels du manṭiq et l'art de la controverse demandaient déjà à chaque prémisse son appui (voir « Débattre : l'art de la controverse », logique « Argumentation formelle »). Les règles générales sont exposées dans « Construire un argument » (même logique : prémisses implicites, enthymème), dans « Langage, pensée, cognition et traduction » (domaine « Philosophie du langage » : reconstruction rationnelle et recontextualisation) et, pour l'usage de la logique en philosophie, dans « Les méthodes : analyse, explication, intuitions, expériences de pensée » de ce domaine (section « Les méthodes formelles »). On les applique ici aux textes.",
         },
         {
           b: "def",
           titre: "les étapes d'une reconstruction",
           t: [
-            "(1) Établir le texte et le sens des termes techniques (ḥādith, mumkin, ʿaraḍ…), l'adversaire visé et le genre. (2) Isoler la conclusion. (3) Numéroter les prémisses explicites. (4) Restituer les prémisses implicites : suffisantes pour la validité, les plus faibles plausibles, attestées si possible ailleurs chez l'auteur (c'est le principe de charité, présenté dans « Davidson, Kripke, Putnam », section « Interpréter autrui : charité, schèmes conceptuels, triangulation »). (5) Donner à chaque prémisse son **statut** : documentée (dans le texte), reconstruite (par l'interprète), à éprouver (contestée).",
+            "(1) Établir le texte et le sens des termes techniques (ḥādith, mumkin, ʿaraḍ…), l'adversaire visé et le genre, et savoir **qui parle** : dans un traité de kalām, la formule « si l'on objecte… nous répondons » (fa-in qīla… qulnā) sépare l'objection de la réponse ; dans un article de Thomas d'Aquin, ni les objections ni le *sed contra*, qui cite une autorité, ne disent sa thèse, qui est dans sa réponse (*respondeo*). Prêter à un auteur la phrase de l'objection qu'il réfute est l'erreur de citation la plus courante. (2) Isoler la conclusion. (3) Numéroter les prémisses explicites. (4) Restituer les prémisses implicites : suffisantes pour la validité, les plus faibles plausibles, attestées si possible ailleurs chez l'auteur (c'est le principe de charité, présenté dans « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique », section « Interpréter autrui : charité, schèmes conceptuels, triangulation »). (5) Donner à chaque prémisse son **statut** : documentée (dans le texte), reconstruite (par l'interprète), à éprouver (contestée).",
             "(6) Choisir le langage (propositionnel, premier ordre, modal) et le dictionnaire. (7) Tester la validité. (8) Évaluer les prémisses, avec les objections de la tradition et les nôtres. (9) Revenir au texte : une reconstruction est une hypothèse.",
           ],
         },
@@ -155,6 +155,8 @@ export const penseeIslamique: Chapitre = {
             { titre: "Jabr et déterminisme", t: "Le jabr est un déterminisme théologique ; le déterminisme moderne, une thèse sur les lois de la nature (« Contrainte et choix : positions et débats ottomans »)." },
             { titre: "Régularité et nécessité", t: "Nier la connexion nécessaire des causes naturelles n'est pas nier la régularité du monde (« Causalité naturelle et divine, occasionnalisme »)." },
             { titre: "Deux muṭābaqa", t: "L'accord d'un mot avec son sens et l'accord d'un énoncé avec le réel (« Le vrai et le réel dans la tradition islamique »)." },
+            { titre: "Le sujet d'une science et ce qu'elle cherche", t: "La métaphysique porte-t-elle sur Dieu ou sur l'être ? Avicenne (*al-Shifāʾ*, Métaphysique, I, 1-2) tranche par une distinction. Aucune science ne démontre l'existence de son propre sujet ; or la métaphysique démontre l'existence de Dieu ; Dieu n'est donc pas son sujet, mais ce qu'elle cherche. Son sujet est l'existant en tant qu'existant. Les deux réponses ne se contredisent plus : elles répondent à deux questions (« L'être, l'existence et l'essence », section « Existence et essence : Avicenne, Thomas, Rāzī et Sartre »)." },
+            { titre: "Ce que Dieu peut et ce qu'il veut", t: "Pour les ashʿarites, le pouvoir divin (qudra) s'étend à tout le possible, et la volonté (irāda) **spécifie** ce qui advient parmi les possibles ; les scolastiques latins distinguent de même la puissance absolue et la puissance ordonnée (*potentia absoluta*, *potentia ordinata*). « Dieu pouvait faire X » ne dit donc pas « Dieu a fait X » : ce qui n'est pas réalisé n'est pas pour autant impossible (« Dieu, pouvoir et volonté chez al-Ījī », sections « Le pouvoir divin (qudra) » et « La volonté divine (irāda) »)." },
           ],
         },
         { b: "h", t: "Vrai, démontrable, connu" },
@@ -183,7 +185,7 @@ export const penseeIslamique: Chapitre = {
         },
         {
           b: "p",
-          t: "La distinction, banale en logique, est au cœur de la controverse étudiée dans la section « Rāzī, Ibn Taymiyya, Ibn al-Qayyim » : un critère qui sert à reconnaître un cas ne sert pas, de ce fait, à en exclure un autre.",
+          t: "La distinction, banale en logique, est au cœur de la controverse étudiée dans la section « Rāzī, Ibn Taymiyya, Ibn al-Qayyim : la charge de la preuve » : un critère qui sert à reconnaître un cas ne sert pas, de ce fait, à en exclure un autre.",
         },
         { b: "h", t: "Un exemple d'al-Ījī : l'obstruction mutuelle" },
         {
@@ -208,6 +210,7 @@ export const penseeIslamique: Chapitre = {
         {
           b: "retenir",
           t: [
+            "Séparer deux thèses sous un même mot : deux ḥudūth, le sujet d'une science et ce qu'elle cherche (Avicenne), le pouvoir qui porte sur le possible et la volonté qui spécifie le réel.",
             "Vrai, démontrable, connu : trois questions indépendantes (Ghazālī, Thomas d'Aquin, Rāzī sur le commencement du monde).",
             "Quatre attitudes : aucune raison de croire, savoir faux, démontrer impossible, ne pas pouvoir départager ; l'absence de réfutation ne donne pas la possibilité.",
             "Une condition suffisante identifie ; seule une condition nécessaire exclut.",
@@ -475,7 +478,7 @@ export const penseeIslamique: Chapitre = {
         {
           b: "def",
           titre: "ilzām, argument ad hominem au sens technique",
-          t: "L'**ilzām** (« faire tenir à l'adversaire ce qu'il a accordé ») est un raisonnement qui part des prémisses concédées par l'adversaire, sans les tenir soi-même pour vraies, et en tire une conséquence qu'il refuse. Le manṭiq le range dans l'art dialectique (voir « Les musallamāt et l'ilzām » dans « Les cinq arts », logique « La logique arabe classique (manṭiq) ») ; on parle aussi de réduction à l'absurde **à partir des concessions**, ou d'argument *ad hominem* au sens technique : il vaut contre les engagements de l'adversaire, non contre la thèse prise en elle-même (voir la critique interne dans « Réfuter et répondre aux objections », logique « Argumentation formelle »).",
+          t: "L'**ilzām** (« faire tenir à l'adversaire ce qu'il a accordé ») est un raisonnement qui part des prémisses concédées par l'adversaire, sans les tenir soi-même pour vraies, et en tire une conséquence qu'il refuse. Le manṭiq le range dans l'art dialectique (voir « Les musallamāt et l'ilzām » dans « Les cinq arts », logique « La logique arabe classique (manṭiq) ») ; on parle aussi de réduction à l'absurde **à partir des concessions**, ou d'argument *ad hominem* au sens technique : il vaut contre les engagements de l'adversaire, non contre la thèse prise en elle-même. La technique générale est exposée dans le chapitre « Réfuter et répondre aux objections » de la logique « Argumentation formelle » : la critique interne dans la section « Réfuter : que veut-on, et où attaquer ? », la réduction à l'absurde, et ce qu'elle prouve vraiment, dans la section « Le contre-exemple et la réduction à l'absurde ».",
         },
         {
           b: "p",
@@ -494,11 +497,11 @@ export const penseeIslamique: Chapitre = {
         },
         {
           b: "p",
-          t: "La même idée a une version probabiliste : l'absence d'un indice compte d'autant plus contre une hypothèse que l'indice serait plus probable si l'hypothèse était vraie (voir « L'ignorance (quand l'absence de preuve compte) » dans « Les schémas d'argumentation, un par un », logique « Argumentation formelle »). L'exemple de la grande ville en est l'illustration : une recherche qui aurait trouvé la trace, si la chose existait, et qui ne la trouve pas.",
+          t: "La même idée a une version probabiliste : l'absence d'un indice compte d'autant plus contre une hypothèse que l'indice serait plus probable si l'hypothèse était vraie (voir la fiche « L'ignorance (quand l'absence de preuve compte) » du chapitre « Les schémas d'argumentation, un par un », section « Règles, exceptions, personnes et ignorance », logique « Argumentation formelle »). L'exemple de la grande ville en est l'illustration : une recherche qui aurait trouvé la trace, si la chose existait, et qui ne la trouve pas.",
         },
         {
           b: "p",
-          t: "Ibn Taymiyya ajoute deux règles. La première porte sur la **charge de la preuve** : une fois accordée la possibilité d'une union cachée du divin et de l'humain, on ne peut plus l'exclure pour quelqu'un « sinon par une preuve particulière », qui vise ce cas ; « rien ne l'indique » ne suffit plus. La seconde est un principe de cohérence : ce qui est établi pour une chose l'est pour sa semblable, et l'on ne distingue pas des cas semblables sans raison. Ibn al-Qayyim relève enfin que les titres invoqués comme preuves (« fils », « parole », « esprit ») s'appliquent aussi à d'autres : un terme partagé ne distingue pas celui à qui on l'applique. Les règles générales de la charge de la preuve sont dans « Dialogue et dialectique » (logique « Argumentation formelle »).",
+          t: "Ibn Taymiyya ajoute deux règles. La première porte sur la **charge de la preuve** : une fois accordée la possibilité d'une union cachée du divin et de l'humain, on ne peut plus l'exclure pour quelqu'un « sinon par une preuve particulière », qui vise ce cas ; « rien ne l'indique » ne suffit plus. La seconde est un principe de cohérence : ce qui est établi pour une chose l'est pour sa semblable, et l'on ne distingue pas des cas semblables sans raison. Ibn al-Qayyim relève enfin que les titres invoqués comme preuves (« fils », « parole », « esprit ») s'appliquent aussi à d'autres : un terme partagé ne distingue pas celui à qui on l'applique. Les règles générales de la charge de la preuve sont dans « Dialogue et dialectique » et dans « Réfuter et répondre aux objections », section « La charge de la preuve » (logique « Argumentation formelle »).",
         },
         { b: "h", t: "La thèse à sa taille exacte" },
         {
@@ -556,7 +559,7 @@ export const penseeIslamique: Chapitre = {
         { b: "h", t: "Les sources du savoir" },
         {
           b: "p",
-          t: "Selon cette lecture, Ibn Taymiyya tient l'expérience sensible pour la **racine** de la connaissance, non pour sa seule source. Il y a les sens externes et des sens internes (la faim, la soif, la fatigue font connaître nos propres états) ; le témoignage, qui doit remonter par une chaîne à quelqu'un qui a perçu ; la mémoire ; la raison, qui généralise à partir de l'expérience. Ce n'est donc pas un empirisme radical, pour lequel l'expérience serait l'unique source. Ce qu'on appelle a priori viendrait de la **fiṭra**, la nature originelle selon laquelle l'homme est créé et qui, sans obstacle, le conduit à reconnaître le vrai. Les classifications sunnites des causes du savoir et la fiṭra selon Rāzī sont exposées dans « Les sources du savoir : perception, raison, a priori et innéité » (domaine « Théorie de la connaissance ») ; la thèse que la raison serait une opération plutôt qu'une substance est donnée par l'essai sans citation, et reste à vérifier dans les textes.",
+          t: "Selon cette lecture, Ibn Taymiyya tient l'expérience sensible pour la **racine** de la connaissance, non pour sa seule source. Il y a les sens externes et des sens internes (la faim, la soif, la fatigue font connaître nos propres états) ; le témoignage, qui doit remonter par une chaîne à quelqu'un qui a perçu ; la mémoire ; la raison, qui généralise à partir de l'expérience. Ce n'est donc pas un empirisme radical, pour lequel l'expérience serait l'unique source. Dans la querelle des rationalistes et des empiristes, l'essai donne pourtant raison aux seconds sur un point, avec un argument qu'il prête à Ibn Taymiyya : les nombres n'auraient aucune utilité s'il n'y avait des choses réelles à compter. Ce qu'on appelle a priori viendrait de la **fiṭra**, la nature originelle selon laquelle l'homme est créé et qui, sans obstacle, le conduit à reconnaître le vrai. Les classifications sunnites des causes du savoir et la fiṭra selon Rāzī sont exposées dans « Les sources du savoir : perception, raison, a priori et innéité » (domaine « Théorie de la connaissance ») ; la thèse que la raison serait une opération plutôt qu'une substance est donnée par l'essai sans citation, et reste à vérifier dans les textes.",
         },
         { b: "h", t: "Le syllogisme, l'induction et le lien nécessaire" },
         {
@@ -590,7 +593,7 @@ export const penseeIslamique: Chapitre = {
         },
         {
           b: "p",
-          t: "L'essai use du même procédé contre Kant (« nous ne connaissons rien des choses en soi » serait déjà une connaissance d'elles) et contre Popper et Kuhn, qu'il range parmi les « sophistes », au sens de ceux qui minent la possibilité de connaître. La première objection est classique (on la trouve chez Jacobi), mais elle porte moins qu'il ne semble : Kant affirme que la chose en soi est pensable, non qu'elle est connaissable. La seconde néglige que Popper tient à une préférence rationnelle entre théories (la corroboration, la vérisimilitude : voir « Progrès, vérisimilitude et démonstration dialectique », domaine « Philosophie des sciences »). Deux autres usages méritent attention. Contre le critère de vérification des positivistes, l'essai objecte qu'il faut comprendre un énoncé (« les anges existent ») avant de se demander comment le vérifier (le critère est discuté dans « Le Cercle de Vienne et l'empirisme logique », dans ce domaine). Contre le naturalisme qui conclut qu'il n'existe rien de non physique, il reprend le principe d'Ibn Taymiyya vu plus haut : l'absence de connaissance n'est pas la connaissance d'une absence. Le naturaliste répondra qu'il ne conclut pas de son ignorance, mais de la clôture causale du physique et de la parcimonie (voir « Identité, fonctionnalisme et causalité mentale », domaine « Philosophie de l'esprit ») : le débat porte alors sur ces prémisses. La valeur de la relecture est ailleurs : elle montre qu'une épistémologie du XIVᵉ siècle a des réponses à proposer aux questions du XXᵉ, à condition de les formuler sans confondre les plans.",
+          t: "L'essai use du même procédé contre Kant (« nous ne connaissons rien des choses en soi » serait déjà une connaissance d'elles) et contre Popper et Kuhn, qu'il range parmi les « sophistes », au sens de ceux qui minent la possibilité de connaître. La première objection est classique (on la trouve chez Jacobi), mais elle porte moins qu'il ne semble : Kant affirme que la chose en soi est pensable, non qu'elle est connaissable. La seconde néglige que Popper tient à une préférence rationnelle entre théories (la corroboration, la vérisimilitude : voir « Progrès, vérisimilitude et démonstration dialectique », domaine « Philosophie des sciences »). Contre Kuhn, l'essai construit un dilemme : si les paradigmes font le monde, chacun vit dans le sien, et la thèse de Kuhn ne vaut que dans le monde de Kuhn ; s'ils ne le font que pour les savants, il faut dire pourquoi leurs esprits façonneraient le réel et non les nôtres. Le dilemme atteint la lecture constructiviste de Kuhn, qui dépasse ce qu'il dit (voir « Paradigmes, incommensurabilité et choix des théories », section « Kuhn : science normale, crise, révolution », piège « De « les faits changent » à « il n'y a pas de réel » »). Contre Popper, il ajoute que l'observation n'est pas la seule voie de réfutation : une hypothèse qui contredit un premier principe de la pensée, comme la causalité, est réfutée par le raisonnement. Deux autres usages méritent attention. Contre le critère de vérification des positivistes, l'essai objecte qu'il faut comprendre un énoncé (« les anges existent ») avant de se demander comment le vérifier (le critère est discuté dans « Le Cercle de Vienne et l'empirisme logique », dans ce domaine). Contre le naturalisme qui conclut qu'il n'existe rien de non physique, il reprend le principe d'Ibn Taymiyya vu plus haut : l'absence de connaissance n'est pas la connaissance d'une absence. Le naturaliste répondra qu'il ne conclut pas de son ignorance, mais de la clôture causale du physique et de la parcimonie (voir « Identité, fonctionnalisme et causalité mentale », domaine « Philosophie de l'esprit ») : le débat porte alors sur ces prémisses. La valeur de la relecture est ailleurs : elle montre qu'une épistémologie du XIVᵉ siècle a des réponses à proposer aux questions du XXᵉ, à condition de les formuler sans confondre les plans.",
         },
         {
           b: "retenir",
@@ -891,7 +894,7 @@ export const penseeIslamique: Chapitre = {
       question: "Lequel de ces énoncés est un rapprochement légitime, et non un anachronisme ?",
       options: [
         o("Le nafs al-amr partage avec la théorie des vérifacteurs l'intuition que la vérité dépend de ce qui est.", "L'intuition est commune ; la théorie (nécessitation, maximalisme) ne l'est pas.", true),
-        o("Le nafs al-amr est le vérifacteur des philosophes contemporains.", "C'est l'anachronisme que la section « sans anachronisme » du site met en garde de commettre."),
+        o("Le nafs al-amr est le vérifacteur des philosophes contemporains.", "C'est l'anachronisme contre lequel met en garde le chapitre « Le vrai et le réel dans la tradition islamique » (section « Le vérifacteur moderne, sans anachronisme »)."),
         o("Le kasb est le compatibilisme de Hume.", "Le kasb porte sur la création des actes par Dieu, non sur des causes naturelles."),
         o("Al-Ghazālī pensait en termes de mondes possibles kripkéens.", "Il ne parle pas de « mondes » en ce sens."),
       ],
@@ -1328,6 +1331,63 @@ export const penseeIslamique: Chapitre = {
         o("Que Mill a lu Ibn Taymiyya.", "Aucune filiation n'est en jeu."),
         o("Qu'Ibn Taymiyya était sceptique comme Sextus.", "Sa solution est réaliste."),
         o("Que le syllogisme est invalide.", "Les trois auteurs ne contestent pas la validité, mais l'apport de certitude."),
+      ],
+    },
+    {
+      id: "pi62",
+      niveau: 2,
+      notions: ["distinguer"],
+      type: "qcm",
+      question: "Pourquoi, selon Avicenne, Dieu n'est-il pas le sujet de la métaphysique, alors que la métaphysique parle de Dieu ?",
+      options: [
+        o("Parce qu'aucune science ne démontre l'existence de son propre sujet, et que la métaphysique démontre celle de Dieu : Dieu est ce qu'elle cherche, son sujet est l'existant en tant qu'existant.", "La distinction du sujet et de l'objet cherché lève l'apparente contradiction entre « elle porte sur Dieu » et « elle porte sur l'être ».", true),
+        o("Parce que Dieu n'existe pas pour Avicenne.", "Avicenne démontre l'existence du Nécessaire par soi."),
+        o("Parce que la métaphysique ne parle que des corps.", "C'est le domaine de la physique ; la métaphysique traite de l'existant comme tel."),
+        o("Parce que l'existence de Dieu est évidente et n'a pas à être cherchée.", "Avicenne la démontre précisément en métaphysique : elle est cherchée."),
+      ],
+    },
+    {
+      id: "pi63",
+      niveau: 3,
+      notions: ["distinguer"],
+      type: "vraifaux",
+      affirmation: "Pour un ashʿarite, de « Dieu pouvait créer un autre monde que le nôtre », on peut conclure « Dieu a créé un autre monde que le nôtre ».",
+      juste: false,
+      pourquoi: "Le pouvoir (qudra) porte sur tout le possible ; la volonté (irāda) spécifie ce qui advient. Ce qui pouvait être fait n'est pas pour autant fait : le non-réalisé n'est pas l'impossible, et le possible n'est pas le réel (puissance absolue et puissance ordonnée, chez les scolastiques latins).",
+    },
+    {
+      id: "pi64",
+      niveau: 3,
+      notions: ["reconstruire"],
+      type: "qcm",
+      question: "Dans un article de la *Somme théologique*, où se trouve la thèse de Thomas d'Aquin ?",
+      options: [
+        o("Dans sa réponse (*respondeo*), et dans ses réponses aux objections.", "Les objections exposent les thèses qu'il va réfuter ou nuancer ; le *sed contra* cite une autorité en sens contraire.", true),
+        o("Dans les objections, qui ouvrent l'article.", "Elles donnent les positions qu'il discute, souvent pour les réfuter."),
+        o("Dans le *sed contra*, toujours.", "Le *sed contra* cite une autorité ; il annonce souvent le sens de la réponse, mais ce n'est pas l'argument de Thomas."),
+        o("Dans le titre de la question.", "Le titre pose la question, sans y répondre."),
+      ],
+    },
+    {
+      id: "pi65",
+      niveau: 4,
+      notions: ["reconstruire", "formaliser"],
+      type: "vraifaux",
+      affirmation: "Dans un traité de kalām, la phrase qui suit « fa-in qīla » (« si l'on objecte ») exprime la thèse de l'auteur.",
+      juste: false,
+      pourquoi: "« Si l'on objecte… nous répondons » (fa-in qīla… qulnā) sépare l'objection, prêtée à un adversaire réel ou possible, de la réponse de l'auteur. Formaliser l'objection comme si c'était la thèse de l'auteur ferait de la reconstruction une ventriloquie.",
+    },
+    {
+      id: "pi66",
+      niveau: 4,
+      notions: ["taymiyya"],
+      type: "qcm",
+      question: "Que vaut le dilemme qu'El-Naggar oppose à Kuhn (« si les paradigmes font le monde, chacun vit dans le sien ; s'ils ne le font que pour les savants, pourquoi leurs esprits et non les nôtres ? ») ?",
+      options: [
+        o("Il atteint la lecture constructiviste de Kuhn, pour qui la science fabriquerait son réel ; il n'atteint pas la thèse plus modeste que ce qu'on retient comme fait dépend du paradigme.", "Passer de « les faits dépendent du cadre » à « il n'y a pas de réel » est un saut que Kuhn ne fait pas.", true),
+        o("Il réfute toute la philosophie des sciences de Kuhn.", "La notion de science normale, les anomalies et les crises ne sont pas touchées par le dilemme."),
+        o("Il est invalide, car un dilemme ne prouve jamais rien.", "Un dilemme bien construit est une forme valide ; la question est celle de ses prémisses."),
+        o("Il montre que Kuhn était un sceptique antique.", "Le dilemme porte sur le relativisme, non sur le scepticisme de Sextus."),
       ],
     },
   ],
