@@ -2,9 +2,11 @@ import type { Chapitre } from "../../contenu/types";
 import { analytiqueContinentale } from "./analytique-continentale";
 import { branches } from "./branches";
 import { cercleVienne } from "./cercle-vienne";
+import { davidsonKripkePutnam } from "./davidson-kripke-putnam";
 import { definitionsHistoire } from "./definitions-histoire";
 import { fondateurs } from "./fondateurs";
 import { langageOrdinaire } from "./langage-ordinaire";
+import { metaphysiqueAnalytique } from "./metaphysique-analytique";
 import { methodes } from "./methodes";
 import { penseeIslamique } from "./pensee-islamique";
 import { quine } from "./quine";
@@ -18,6 +20,8 @@ export const CHAPITRES: Chapitre[] = [
   cercleVienne,
   quine,
   langageOrdinaire,
+  davidsonKripkePutnam,
+  metaphysiqueAnalytique,
   branches,
   methodes,
   analytiqueContinentale,
