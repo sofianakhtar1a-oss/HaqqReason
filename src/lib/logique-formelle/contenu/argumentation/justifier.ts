@@ -21,6 +21,7 @@ export const justifier: Chapitre = {
     { id: "presupposition", nom: "Le critère de présupposition et la rétorsion" },
     { id: "reflexive", nom: "La preuve réflexive : portée, limites, autofondation et pétition de principe" },
     { id: "objection", nom: "Objection, réplique, problème, résolution d'un problème" },
+    { id: "exclusion", nom: "Ce qu'une prédication exclut : positions concurrentes, indépendance, locutions atténuantes" },
     { id: "preference", nom: "Le critère de préférence et ses propriétés" },
     { id: "apprentissage", nom: "Processus d'apprentissage, indécidabilité, statut provisoire du meilleur" },
     { id: "demonstration", nom: "La démonstration dialectique (ou comparative) : définition et statut" },
@@ -39,6 +40,18 @@ export const justifier: Chapitre = {
         {
           b: "p",
           t: "Tu as une thèse, tu avances des raisons. Mais ces raisons sont elles-mêmes des propositions : rien n'empêche de demander ce qui les justifie à leur tour. Les chapitres « Construire un argument » et « Évaluer un argument » apprennent à choisir ses raisons et à juger leur acceptabilité, leur pertinence et leur suffisance. Celui-ci pose la question de principe qu'ils laissent ouverte : **y a-t-il un terme à la justification, et si non, que vaut une justification qui n'en a pas ?** La réponse commande ce que l'on peut raisonnablement prétendre quand on soutient une thèse.",
+        },
+        {
+          b: "h",
+          t: "Le chapitre en trois idées",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. On ne peut pas tout prouver", t: "Chaque raison demande à son tour une raison : un enfant qui répète « pourquoi ? » finit toujours par te laisser sans réponse. On ne remonte donc jamais à une preuve absolue : c'est le trilemme." },
+            { titre: "2. Déduire et réfuter aident, sans suffire", t: "La déduction rend un raisonnement clair et vérifiable ; l'autoréfutation écarte les thèses qui se détruisent elles-mêmes. Aucune des deux ne dit laquelle de plusieurs réponses sensées est la bonne." },
+            { titre: "3. On compare les réponses rivales", t: "Justifier, en pratique, c'est montrer que ta thèse s'en sort mieux que les autres réponses connues à la même question. Le garagiste qui cherche une panne ne prouve rien d'absolu : il retient l'explication qui rend compte de tout ce qu'on observe, mieux que les autres. Le résultat est solide, mais provisoire." },
+          ],
         },
         {
           b: "def",
@@ -90,6 +103,14 @@ export const justifier: Chapitre = {
         },
         {
           b: "piege",
+          titre: "même « 2 + 2 = 4 » ?",
+          t: [
+            "On objecte au faillibilisme qu'il existe des vérités sûres : 2 + 2 = 4. Panis le discute : l'évidence vacille dès qu'on applique la formule à des choses. Deux litres d'eau et deux litres d'alcool mêlés donnent un peu moins de quatre litres de mélange ; de l'eau à 20 °C versée dans de l'eau à 20 °C reste à 20 °C ; deux gouttes qui se touchent n'en font qu'une.",
+            "Ces cas ne réfutent pas l'arithmétique : ils montrent qu'**une opération physique** (mêler, verser, réunir) **n'est pas toujours une addition**. Ce qui est faillible, c'est le jugement qui applique la règle à un cas ; d'où la formule prudente de Panis : « dans l'arithmétique, 2 + 2 = 4 ». Il ajoute, en invoquant Gödel, que l'arithmétique n'est pas « absolument irréfutable » ; on dira plus exactement qu'elle ne démontre pas sa propre cohérence par ses seuls moyens (voir plus bas la remarque « une troisième limite »). Cela ne rend pas 2 + 2 = 4 douteux : cela montre que même le plus sûr repose sur un système dont la déduction seule ne garantit pas les fondements. Pour d'autres évidences renversées, à commencer par la géométrie d'Euclide, voir « Faillibilisme et histoire des réfutations », section « Les évidences du sens commun renversées », du domaine « Philosophie des sciences » (espace « Philosophie »).",
+          ],
+        },
+        {
+          b: "piege",
           titre: "le trilemme ne dit pas qu'on ne peut rien justifier",
           t: "Le trilemme vise la **fondation absolue** : une justification qui serait à l'abri de toute remise en cause. Il ne dit pas qu'une raison ne vaut rien, ni qu'on n'a pas le droit d'avoir des raisons, ni qu'une thèse bien soutenue ne l'emporte pas sur une thèse mal soutenue. Conclure « on ne peut rien prouver, donc toutes les positions se valent » est un glissement : voir plus bas ce qu'il faut penser du relativisme. Pour l'abus inverse, qui consiste à exiger indéfiniment une preuve de chaque prémisse, voir « Prouve-moi cela, et cela, et encore cela… » dans « Réfuter et répondre aux objections ».",
         },
@@ -105,7 +126,7 @@ export const justifier: Chapitre = {
         {
           b: "rem",
           titre: "ce chapitre et la philosophie de la connaissance",
-          t: "Les trois issues du trilemme correspondent, dans l'histoire de la théorie de la connaissance, à trois grandes familles de réponses (chacune choisit l'issue qu'elle juge supportable). La philosophie de la connaissance les étudie pour elles-mêmes et les compare. Ici, on n'en retient que ce dont l'argumentation a besoin : ce que l'on peut prétendre quand on justifie une thèse, et comment le faire au mieux.",
+          t: "Les trois issues du trilemme correspondent, dans l'histoire de la théorie de la connaissance, à trois grandes familles de réponses (chacune choisit l'issue qu'elle juge supportable). La philosophie de la connaissance les étudie pour elles-mêmes et les compare. Ici, on n'en retient que ce dont l'argumentation a besoin : ce que l'on peut prétendre quand on justifie une thèse, et comment le faire au mieux. Pour le reste, voir dans le domaine « Théorie de la connaissance » (espace « Philosophie ») les chapitres « Justifier : régression, fondationnalisme, cohérentisme et procédures de preuve », « Finitude cognitive et faillibilisme » et « La démonstration dialectique et la rationalité » ; dans le domaine « Philosophie des sciences », « Faillibilisme et histoire des réfutations » et « Progrès, vérisimilitude et démonstration dialectique ».",
         },
         {
           b: "h",
@@ -192,7 +213,7 @@ export const justifier: Chapitre = {
         {
           b: "rem",
           titre: "le prestige des mathématiques",
-          t: "Toulmin (*Les usages de l'argumentation*, 1958) attribue l'attrait de l'idéal « analytique » au prestige des mathématiques : Platon, qui dirigeait une école de géomètres, aurait trouvé dans la preuve géométrique un modèle digne de toutes les sciences, et les *Éléments* d'Euclide sont devenus le patron de la théorie scientifique. La déduction a ainsi acquis un statut qui dépasse ce qu'elle démontre réellement, comme on va le voir.",
+          t: "Toulmin (*The Uses of Argument*, 1958 ; trad. fr. *Les usages de l'argumentation*, PUF, 1993) attribue l'attrait de l'idéal « analytique » au prestige des mathématiques : Platon, qui dirigeait une école de géomètres, aurait trouvé dans la preuve géométrique un modèle digne de toutes les sciences, et les *Éléments* d'Euclide sont devenus le patron de la théorie scientifique. La déduction a ainsi acquis un statut qui dépasse ce qu'elle démontre réellement, comme on va le voir.",
         },
         {
           b: "h",
@@ -284,6 +305,11 @@ export const justifier: Chapitre = {
           legende: "L'autre forme, plus forte (la *consequentia mirabilis* de la tradition) : ce qui, supposé faux, se rend vrai, est vrai. La dernière étape est le raisonnement par l'absurde **classique** (règle RAA), qu'on ne peut pas remplacer par l'introduction de la négation : elle n'est pas valide en logique intuitionniste.",
         },
         {
+          b: "rem",
+          titre: "par l'absurde ou par l'impossible ?",
+          t: "Dans une discussion, une preuve indirecte ne vaut que si l'adversaire reconnaît l'absurdité de la conséquence ; Aristote conseillait donc, en dialogue, de préférer la voie directe quand elle existe (*Topiques* VIII, 2). Panis distingue le raisonnement **par l'absurde**, où la conséquence contredit les présupposés de la thèse elle-même (aucun savoir certain n'est requis), du raisonnement **par l'impossible**, qui suppose connue l'impossibilité absolue de la conséquence. Le premier est le moyen de critique de qui n'a pas de savoir certain : c'est ainsi qu'Aristote défend le principe de non-contradiction, en écartant les positions qui le nient (*Métaphysique* Γ, 4). Le détail est dans « La dialectique d'Aristote : endoxe, problème, instruments », remarque « voie directe ou voie indirecte ? » et piège « absurde dialectique, impossible absolu » (logique « Syllogistique »).",
+        },
+        {
           b: "h",
           t: "Contraires, contradictoires : ne conclure que d'une vraie alternative",
         },
@@ -295,6 +321,11 @@ export const justifier: Chapitre = {
           b: "piege",
           titre: "réfuter une contraire ne prouve pas l'autre",
           t: "« Tout cygne est blanc » et « aucun cygne n'est blanc » sont contraires : si l'on découvre un cygne noir, la première est réfutée ; la seconde ne l'est pas pour autant démontrée (il y a des cygnes blancs). Pour établir « il existe un cygne blanc », il faut réfuter la **contradictoire** de la seconde, « quelque cygne est blanc » étant la contradictoire de « aucun cygne n'est blanc ». Dans un débat, la faute se commet en posant un faux dilemme (« ou bien tout est ainsi, ou bien rien n'est ainsi ») : voir « Le dilemme et ses parades » dans « Réfuter et répondre aux objections ».",
+        },
+        {
+          b: "ex",
+          titre: "la lumière : corpuscules ou ondes ?",
+          t: "En géométrie, entre deux théorèmes contradictoires, il n'y a pas de troisième ; en physique, deux hypothèses forment rarement une alternative aussi stricte. Quand Léon Foucault mesure en 1850 que la lumière va moins vite dans l'eau que dans l'air, on y voit la réfutation des corpuscules de Newton, donc la preuve des ondes. Pierre Duhem a fait remarquer que les deux hypothèses n'épuisaient pas les possibilités, et la physique quantique en a trouvé une troisième. Le détail est dans « Faillibilisme et histoire des réfutations », intertitre « Les limites logiques de l'expérience cruciale », du domaine « Philosophie des sciences » (espace « Philosophie »).",
         },
         {
           b: "p",
@@ -567,6 +598,14 @@ export const justifier: Chapitre = {
           t: "Une **position** est une proposition (ou un ensemble de propositions) sur un sujet déterminé, d'un point de vue déterminé. Deux positions sont **concurrentes** quand elles traitent le même sujet de façon incompatible, ou que l'une exclut ce que l'autre affirme. Une théorie, une œuvre ou un courant peuvent réunir plusieurs positions plus ou moins indépendantes.",
         },
         {
+          b: "rem",
+          titre: "ce qu'une prédication exclut",
+          t: [
+            "Ce qu'une prédication exclut se dit précisément. « La table est verte » exclut « la table est bleue » (même sujet, prédicat du même genre), mais ni « le buffet est bleu » ni « la table est en bois », qui n'en découlent pas non plus : deux propositions peuvent être **indépendantes**. La non-contradiction demande donc la compatibilité, non la déduction. Panis distingue en quatre points ce principe du « principe d'identité » (la fixité du sens des mots) : voir « Sens, référence, vérité et signification », section « Non-contradiction, identité et prétentions à la validité », du domaine « Philosophie du langage » (espace « Philosophie ») ; et, pour l'indépendance, « Saccheri et l'indépendance de deux propositions » dans « Port-Royal, Leibniz et Boole » (logique « Syllogistique »).",
+            "Deux conséquences pratiques. D'abord, chaque rivale invalidée confirme la thèse qu'elle excluait (voir la remarque « réfuter les rivales pour soutenir une thèse » dans « Réfuter et répondre aux objections ») ; les rivales étant trop nombreuses pour être toutes examinées, on choisit les plus pertinentes. Ensuite, pour envisager une rivale dans ton propre discours sans te contredire, marque-la : « supposons que », « imaginons que », « par exemple » suspendent la prétention à la validité. C'est la concession « pour la discussion » (voir « Concéder avec art » dans « Réfuter et répondre aux objections »).",
+          ],
+        },
+        {
           b: "h",
           t: "Toute conclusion risquée est une sélection",
         },
@@ -586,17 +625,7 @@ export const justifier: Chapitre = {
         {
           b: "def",
           titre: "objection",
-          t: "Une **objection** à une position est un argument qui peut montrer qu'elle ne satisfait pas ses propres **prétentions à la validité** (voir « De la question à la thèse » dans « Construire un argument »). Cela inclut les falsifications, les contradictions internes, les incohérences avec d'autres positions, les insuffisances, les incomplétudes et les imprécisions. Une objection est toujours une **critique interne** au sens large : opposer à une position une proposition contraire n'est pas une objection ; montrer qu'elle ne tient pas ses propres promesses en est une.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Une réfutation", t: "La position est fausse ou incompatible avec des observations : on a mesuré autre chose que ce qu'elle prédit." },
-            { titre: "Une incomplétude", t: "Elle n'exploite pas toutes les possibilités de ses propres prémisses." },
-            { titre: "Une insuffisance", t: "Elle est juste, voire complète, mais ne rend pas compte de tout ce dont elle prétend rendre compte (la physique quantique prétend décrire toutes les interactions, mais n'a pas intégré la gravité)." },
-            { titre: "Une justification indigente", t: "L'existence du Yéti n'est pas réfutée ; les arguments avancés (témoignages vagues, contradictoires, aucun spécimen) sont pourtant à peine plus solides que ceux qui décrivent des fantômes." },
-            { titre: "Une imprécision", t: "Les prédictions de l'astrologie sont si approximatives qu'elles satisfont à peine ce qu'elles prétendent. Le défaut de « scientificité » au sens de Popper (s'immuniser contre la critique) est ainsi une objection pertinente." },
-          ],
+          t: "Une **objection** à une position est un argument qui peut montrer qu'elle ne satisfait pas ses propres **prétentions à la validité** (voir « De la question à la thèse » dans « Construire un argument ») : c'est toujours une **critique interne**, non la simple opposition d'une thèse contraire. Ses espèces (réfutation, incomplétude, insuffisance, justification indigente, imprécision) sont présentées dans « Réfuter et répondre aux objections », section « Réfuter : que veut-on, et où attaquer ? ».",
         },
         {
           b: "def",
@@ -614,7 +643,7 @@ export const justifier: Chapitre = {
         {
           b: "piege",
           titre: "ce qui n'est pas une réplique",
-          t: "Deux fausses répliques. **Retourner l'objection à celui qui la fait** (« toi non plus, tu ne sais pas expliquer la masse cachée ») : la position visée reste sans réponse. **Modifier sa position** (ajouter une hypothèse *ad hoc*, ou même admettre une conséquence jusque-là non dite) : si l'on change, même un peu, à cause de l'objection, on reconnaît qu'elle était au moins en partie fondée ; la position modifiée est une **autre position**, qui seule répond. Corollaire : le critère de préférence classe aussi les hypothèses *ad hoc*.",
+          t: "Deux fausses répliques. **Retourner l'objection à celui qui la fait** (« toi non plus, tu ne sais pas expliquer la masse cachée ») : la position visée reste sans réponse (voir l'exemple « le retour de l'objection n'est pas une réplique » dans « Les sophismes : les reconnaître, y répondre »). **Modifier sa position** (ajouter une hypothèse *ad hoc*, ou même admettre une conséquence jusque-là non dite) : si l'on change, même un peu, à cause de l'objection, on reconnaît qu'elle était au moins en partie fondée ; la position modifiée est une **autre position**, qui seule répond. Corollaire : le critère de préférence classe aussi les hypothèses *ad hoc*. Ce concept de position est donc plus fin que le « programme de recherche » de Lakatos, qui garde son identité quand on modifie la ceinture de ses hypothèses auxiliaires : chez Panis, une position retouchée, même un peu, est une autre position.",
         },
         {
           b: "def",
@@ -634,6 +663,11 @@ export const justifier: Chapitre = {
           b: "rem",
           titre: "un problème résolu sur des prémisses non justifiées n'est pas résolu",
           t: "La physique de Démocrite, qui fait place à la gravité, ne résout pas pour autant le problème de la physique quantique face à la gravité : elle en rend compte à partir de prémisses fausses. Une résolution compte seulement si elle est elle-même justifiée. Cette clause empêche d'inventer, à bon compte, des théories rivales qui ne résoudraient qu'un problème et feraient ainsi équivalence avec toutes les théories existantes.",
+        },
+        {
+          b: "rem",
+          titre: "comparer sans tout traduire",
+          t: "Faut-il traduire une position dans la langue de l'autre pour dire laquelle résout le problème de l'autre ? C'est l'objection de l'incommensurabilité (Kuhn, Feyerabend). Pas toujours : faire une objection n'exige aucune traduction (c'est une critique interne), et un problème formulé dans un langage commun se compare sans traduire (l'avance du périhélie de Mercure se décrit dans les termes de l'observation, que l'on soit newtonien ou einsteinien). La traduction n'est requise que pour une contradiction interne dite dans les termes propres d'une théorie. Voir « Paradigmes, incommensurabilité et choix des théories », remarque « Quand traduire ? », du domaine « Philosophie des sciences » (espace « Philosophie »).",
         },
         {
           b: "ex",
@@ -696,7 +730,20 @@ export const justifier: Chapitre = {
         {
           b: "rem",
           titre: "le critère en notation d'ensembles",
-          t: "En notant *P*(*X*) l'ensemble des problèmes que rencontre *X* et *R*(*X*) l'ensemble des problèmes d'autres positions que *X* résout, *B* est meilleure que *A* si et seulement si *P*(*A*) ∩ *R*(*B*) ≠ ∅ et *P*(*B*) ∩ *R*(*A*) = ∅.",
+          t: "En notant *P*(*X*) l'ensemble des problèmes que rencontre *X* et *R*(*X*) l'ensemble des problèmes d'autres positions que *X* résout, *B* est meilleure que *A* si et seulement si *P*(*A*) ∩ *R*(*B*) ≠ ∅ et *P*(*B*) ∩ *R*(*A*) = ∅. Lis la première condition : « les problèmes de *A* et les problèmes que *B* résout ont au moins un élément commun » (∩ se lit « inter » : ce qui est dans les deux ensembles ; ≠ ∅ se lit « n'est pas vide »), c'est-à-dire « *B* résout au moins un problème de *A* ». La seconde (= ∅, « est vide ») dit : « aucun problème de *B* n'est résolu par *A* ».",
+        },
+        {
+          b: "ex",
+          titre: "pas à pas : pourquoi la voiture ne démarre-t-elle pas ?",
+          t: [
+            "**La question.** Un matin d'hiver, la voiture ne démarre pas. Quand on tourne la clé, le moteur ne tourne même pas, et les phares s'allument à peine. La jauge indique un demi-réservoir.",
+            "**Trois positions.** *A* : « le réservoir est vide ». *B* : « la batterie est à plat ». *C* : « le démarreur est en panne ».",
+            "**Leurs problèmes**, c'est-à-dire ce qu'elles n'expliquent pas ou ce qui les contredit. *A* : la jauge la dément ; et elle n'explique ni le moteur immobile (réservoir vide, le moteur tournerait sans démarrer) ni les phares faibles. *B* : aucun problème connu. *C* : elle explique le moteur immobile, mais pas les phares faibles.",
+            "**Le critère.** *B* résout tous les problèmes de *A* et celui de *C*, et ni *A* ni *C* ne résout un problème de *B*, qui n'en a pas : *B* est meilleure que *A* et que *C*. *C*, de son côté, est meilleure que *A*. Verdict provisoire : la batterie.",
+            "**Un fait nouveau.** Le garagiste mesure la batterie : elle est chargée. *B* rencontre maintenant un problème, que *C* résout (un démarreur en panne s'accorde avec une batterie chargée) ; et *B* résout toujours le problème de *C* (les phares). Chacune résout un problème de l'autre : *B* et *C* sont **équivalentes**, aucune ne l'emporte. *A* ne revient pas pour autant : elle ne s'accorde avec la batterie chargée qu'en supposant un réservoir vide, que la jauge dément ; une résolution fondée sur une prémisse réfutée ne compte pas.",
+            "**Une position nouvelle.** *D* : « une cosse de la batterie est desserrée ». Un mauvais contact laisse passer le faible courant des phares, mal, mais pas le fort courant du démarreur ; la batterie, elle, reste chargée. *D* résout le problème de *B* et celui de *C*, et ni *B* ni *C* ne résout un problème de *D* : *D* est meilleure que les deux. On resserre la cosse, et la voiture démarre.",
+            "**Ce qu'on retient.** On n'a pas démontré *D* comme un théorème : on l'a montrée meilleure que les rivales connues, et un fait nouveau aurait pu changer l'ordre. C'est tout le chapitre en petit.",
+          ],
         },
         {
           b: "p",
@@ -769,7 +816,7 @@ export const justifier: Chapitre = {
         {
           b: "liste",
           items: [
-            "**Précaire.** Une position meilleure ne l'est que par rapport aux positions **connues** ; une nouvelle position ou de nouvelles données peuvent renverser la hiérarchie.",
+            "**Précaire.** Une position meilleure ne l'est que par rapport aux positions **connues** ; une nouvelle position ou de nouvelles données peuvent renverser la hiérarchie. On ne connaît pas non plus toutes les objections possibles, ni même toutes les prétentions : selon Panis, l'exigence qu'une théorie physique ne se contredise pas réflexivement, c'est-à-dire ne nie pas les conditions mêmes de son observation et de sa formulation, n'est devenue explicite qu'avec les paradoxes de la mécanique quantique (il cite Michel Bitbol et Bernard d'Espagnat). On ne juge donc que sur les objections **actuellement connues**.",
             "**Imparfaite.** Elle peut avoir des problèmes, voire être réfutée sur un point : la physique quantique, qui n'intègre pas la gravité, est meilleure aujourd'hui.",
             "**Exigeante.** Le critère n'assouplit pas les normes : il oblige la position suivante à reprendre tout ce que la précédente expliquait et que rien n'a contesté (la relativité restreinte devait retrouver ce que la cinématique de Galilée expliquait, et s'accorder avec Maxwell et les expériences sur la lumière ; Eisenstaedt le montre pour l'histoire de la physique).",
             "**Sans rejet définitif des autres.** Un perdant d'aujourd'hui peut revenir si de nouvelles données le favorisent. La théorie de l'inconscient de Freud peut être moins efficace que la neurologie pour la dépression et plus satisfaisante pour certaines névroses familiales : une même théorie peut avoir plusieurs positions de valeur inégale.",
@@ -798,6 +845,7 @@ export const justifier: Chapitre = {
             "La **démonstration dialectique**, ou **démonstration comparative**, est la procédure de preuve qui consiste à exposer des positions concurrentes **dans l'ordre du critère de préférence**, de la moins bonne à la meilleure : la position défendue est justifiée à partir des autres. C'est un **processus d'apprentissage** dont le terme, toujours provisoire, est la position défendue.",
             "Le mot « démonstration » est pris ici au sens large de **montrer pourquoi une position satisfait à ses prétentions à la validité**. Dans un contexte de finitude, parmi ces prétentions figure celle d'être meilleure que les rivales connues ; la démonstration dialectique consiste à le montrer.",
             "Le **discours dialectique** (comparer des positions dans l'ordre d'un apprentissage) est un genre plus large que la démonstration : il peut naître d'autres contextes (le *Gorgias* est didactique), mais il remplit toujours, au moins en puissance, la fonction probatoire.",
+            "Ses ancêtres sont le dialogue critique de Platon, la dialectique d'Aristote et la *disputatio* des scolastiques : penser sous finitude, ce n'est pas seulement percevoir, croire ou construire, c'est comparer et hiérarchiser des positions (voir la remarque « des antécédents de la démonstration comparative » dans « Débattre : l'art de la controverse »).",
           ],
         },
         {
@@ -885,13 +933,18 @@ export const justifier: Chapitre = {
         },
         {
           b: "rem",
-          titre: "pas une logique plurivalente",
-          t: "Le code « vrai / faux » s'ajoute au code « meilleur que / non meilleur que » sans donner une logique à plusieurs valeurs : il en est une **sous-catégorie**, comme dans la théorie des probabilités où vrai et faux sont les cas limites. Entre les deux, il n'y a pas, comme chez Russell (*Problèmes de philosophie*), le « probable » (non fondé, mais non réfuté) : il y a le **vérisimilaire** et le **non vérisimilaire** (positions plus ou moins meilleures, qui rencontrent des problèmes et peuvent être réfutées). Voir « Logiques multivaluées » pour ce que sont de vraies logiques plurivalentes, et « Vérifacteurs : ce qui rend vrai » pour la question de ce qui rend une phrase vraie, que le chapitre ne traite pas.",
+          titre: "pas une logique plurivalente : l'objection du tiers exclu",
+          t: [
+            "**L'objection.** Le code « meilleur que / non meilleur que » ajouterait des valeurs au vrai et au faux : une position serait vraie, fausse, meilleure ou non meilleure. La démonstration dialectique casserait alors le tiers exclu (une proposition est vraie ou fausse) et serait une logique plurivalente, incompatible avec la déduction.",
+            "**La réponse.** La démonstration dialectique ne nie pas qu'une position soit vraie ou fausse au sens absolu : elle dit qu'on ne peut pas le savoir, et remplace donc, en pratique, le code « vrai / faux » par le code « meilleure / non meilleure que toutes les rivales connues ». Ce code est une **disjonction exclusive** : une position l'est ou ne l'est pas, sans valeur intermédiaire. Le tiers exclu s'applique toujours, à d'autres termes ; le code « vrai / faux » en devient une **sous-catégorie**, comme en théorie des probabilités, où le vrai et le faux sont les cas limites.",
+            "**La seconde objection.** Le critère connaît aussi l'« équivalent » (aucune des deux positions ne l'emporte) et le « plus mauvais », et le vrai serait le plus haut degré du meilleur : cela ferait quatre valeurs. **Réponse** : le plus mauvais et l'équivalent sont deux manières d'être « non meilleur » ; le vrai, s'il était connu, serait un cas limite du « meilleur » (une position absolument fondée serait a fortiori meilleure que toutes). Deux valeurs suffisent : la démonstration dialectique reste bivalente, et les règles de la déduction s'y appliquent sans changement.",
+            "Entre le vrai et le faux, il n'y a donc pas, comme chez Russell (*Problèmes de philosophie*), un « probable » (non fondé, mais non réfuté) : il y a le **vérisimilaire** et le **non vérisimilaire** (positions qui rencontrent des problèmes et peuvent être réfutées). Voir « Logiques multivaluées » pour ce que sont de vraies logiques plurivalentes, et « Vérifacteurs : ce qui rend vrai » pour la question de ce qui rend une phrase vraie, que le chapitre ne traite pas.",
+          ],
         },
         {
           b: "rem",
           titre: "la déduction avec « meilleur que » à la place de « vrai »",
-          t: "Les règles de la déduction restent les mêmes si l'on lit « meilleur que / non meilleur que » à la place de « vrai / faux » (voir « La déduction est-elle toute la logique ? Toulmin, Blanché, Panis » dans « La structure d'un argument »). Ce que le critère de préférence ajoute à la déduction, c'est un **ordre nécessaire des positions**, comme les règles d'inférence imposent un ordre nécessaire aux propositions.",
+          t: "Les règles de la déduction restent les mêmes si l'on lit « meilleur que / non meilleur que » à la place de « vrai / faux » (voir « La déduction est-elle toute la logique ? Toulmin, Blanché, Panis » dans « La structure d'un argument »). Ce que le critère de préférence ajoute à la déduction, c'est un **ordre nécessaire des positions**, comme les règles d'inférence imposent un ordre nécessaire aux propositions. En un sens précis, pourtant, la dialectique n'est pas formelle : la déduction peut se contenter de variables, sans rien évaluer, tandis que la dialectique ne se sépare pas de son code « meilleur / non meilleur », qui suppose d'évaluer des contenus. Panis ne la dit formelle qu'au sens où elle s'applique à tout contenu (voir « Progrès, vérisimilitude et démonstration dialectique », carte « 4. La forme », du domaine « Philosophie des sciences » (espace « Philosophie »)).",
         },
       ],
     },
@@ -973,7 +1026,7 @@ export const justifier: Chapitre = {
         {
           b: "rem",
           titre: "une prétention modérée n'est pas relativiste",
-          t: "Dire « il est presque certain que $p$ » reste défendre $p$ contre non-$p$ ; Toulmin (*Les usages de l'argumentation*, p. 293) le note à propos des prétentions modérées. Le relativisme, lui, tient toutes les positions pour équivalentes. L'idée sera décisive plus bas : modérer sa prétention (« meilleur que les rivales connues ») ne la dissout pas.",
+          t: "Dire « il est presque certain que $p$ » reste défendre $p$ contre non-$p$ ; Toulmin (*Les usages de l'argumentation*, trad. fr., p. 293) le note à propos des prétentions modérées. Le relativisme, lui, tient toutes les positions pour équivalentes. L'idée sera décisive plus bas : modérer sa prétention (« meilleur que les rivales connues ») ne la dissout pas.",
         },
         {
           b: "rem",
@@ -1023,6 +1076,11 @@ export const justifier: Chapitre = {
             { titre: "Complémentarité", t: "Retenue : la déduction organise l'exposé de chaque position ; la dialectique hiérarchise les positions." },
             { titre: "Substitution ou rivalité", t: "Écartée : la dialectique ne propose pas d'abandonner la déduction ; elle y ajoute des règles, sans en enfreindre aucune." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "critiquer la déduction n'est pas renier la logique",
+          t: "Critiquer la déduction comme procédure de **justification** ne touche pas aux principes de la logique. Les principes d'identité, de non-contradiction et du tiers exclu ne demandent pas de déduction ; la déduction, elle, exige davantage, par exemple que la conclusion soit incluse dans les prémisses. Les axiomes d'un système le montrent : ils respectent ces principes sans se déduire les uns des autres, et l'on souhaite même qu'ils soient **indépendants**. Le postulat des parallèles d'Euclide ne se tire pas des autres axiomes, comme l'ont établi au XIXᵉ siècle les géométries non euclidiennes, et il ne les contredit pas non plus. Respecter les principes n'oblige donc pas à tout déduire (voir « ce qu'une prédication exclut », plus haut). Et, selon Panis, la démonstration dialectique, qui sert à fonder ces principes, ne peut les enfreindre sans se contredire.",
         },
         {
           b: "rem",
@@ -1157,6 +1215,10 @@ export const justifier: Chapitre = {
           t: "Cette auto-validation est **relativisante** : si la méthode ne fonde que « meilleur que les rivales connues » et se démontre elle-même, elle n'est elle-même que meilleure que les procédures connues : cohérente avec la finitude, plus « réaliste » que ses concurrentes, mais pas absolue.",
         },
         {
+          b: "p",
+          t: "Il y a même un **second cercle**. Une démonstration dialectique n'est valide que si elle passe aussi le test d'une discussion rationnelle (voir « Les limites de la procédure », plus haut). Or elle prétend dire ce que sont les bonnes raisons dans une discussion : si elle passe le test, c'est que la discussion l'emploie déjà. La discussion vérifie la bonne application des règles de la démonstration dialectique, et ces règles fournissent en retour les normes qui jugent la rationalité de la discussion. Cette structure réflexive n'est pas une preuve absolue, mais une cohérence (voir « La démonstration dialectique et la rationalité », section « Limites et portée », du domaine « Théorie de la connaissance » (espace « Philosophie »)).",
+        },
+        {
           b: "piege",
           titre: "l'objection du cercle commode",
           t: "L'argument d'auto-validation est une **thèse de l'auteur**, non un résultat. On peut objecter que tout procédé peut se justifier de cette façon (« je suis fiable : c'est ce que dit mon critère »), et qu'un cercle réflexif ne distingue pas les procédures correctes des autres. La réponse honnête est que la réflexivité est ici un **test de consistance** (une procédure qui se réfuterait elle-même par son propre critère serait éliminée), non une preuve de correction. Ce qui donne du poids à la démonstration dialectique est qu'elle se soumet en même temps à la **comparaison avec des rivales** (formules concurrentes du critère) et à la discussion rationnelle. Un critère qui ne ferait que se déclarer valide échouerait à cette comparaison. Le débat reste ouvert.",
@@ -1169,6 +1231,15 @@ export const justifier: Chapitre = {
           b: "def",
           titre: "discours scientifique (définition finale de Panis)",
           t: "Un discours est **scientifique** quand il décrit un processus d'apprentissage : la position défendue comble une partie au moins des insuffisances des rivales **les plus convaincantes**, sans que celles-ci résolvent un seul problème de la position. Trois composantes : **(1)** confronter ; **(2)** examiner les rivales les plus fortes ; **(3)** examiner aussi sa propre position (ses problèmes). Il est d'autant plus scientifique qu'il explicite les problèmes de sa position et esquisse une position meilleure. Il est **non scientifique** ou **pseudo-scientifique** s'il ne confronte pas ou seulement à des rivales peu convaincantes, s'il ne dit pas quel problème la position résout, ou si ses problèmes sont résolus ailleurs.",
+        },
+        {
+          b: "rem",
+          titre: "l'objection de Kant",
+          t: [
+            "On objecte que Kant a montré, dans la « Dialectique transcendantale » de la *Critique de la raison pure*, que la métaphysique dogmatique (celle qui prétend connaître Dieu, l'âme, la liberté) n'est pas une science, alors que ses auteurs confrontent sans cesse leurs positions : la confrontation ne ferait donc pas la scientificité.",
+            "Panis répond en trois temps. (1) Kant juge avec un concept de science très exigeant : un système ordonné par des principes, aux conclusions d'une certitude apodictique, qui suit « la voie sûre d'une science » (préface de la seconde édition, 1787) ; sous finitude, ce concept disqualifierait aussi une bonne part des sciences actuelles, qui tâtonnent. (2) Kant n'exclut pas la métaphysique parce que son objet n'est pas empirique, puisqu'il admet les mathématiques et la logique : il l'exclut parce qu'elle n'aboutit qu'à des positions **indécidables**, thèses et antithèses sans arbitre, et il l'établit justement par une confrontation rigoureuse. (3) Cette confrontation a un résultat négatif, le scepticisme envers la métaphysique dogmatique, mais aussi des versants positifs : une métaphysique critique, qui dégage les conditions a priori de l'expérience, et une métaphysique pratique, qui pense les objets suprasensibles sans prétendre les connaître.",
+            "Loin de réfuter le critère, Kant le confirme : une position est d'autant plus sérieuse qu'elle se fonde sur une confrontation exhaustive des rivales. Ce critère ne remplace pas celui de la réfutabilité de Popper : il le complète.",
+          ],
         },
         {
           b: "rem",
@@ -1206,7 +1277,7 @@ export const justifier: Chapitre = {
             "**Pour chaque rivale, dresse ses problèmes et les tiens.** Une objection est un problème seulement si la position ne peut y répliquer ; une résolution compte seulement si elle est justifiée.",
             "**Compare avec le critère** : résous-tu au moins un problème de chacune, sans qu'aucune ne résolve un des tiens ? Si deux positions s'équivalent, dis-le : ne choisis pas à la place des raisons.",
             "**Expose dans l'ordre d'un apprentissage**, de la position la plus naïve à la tienne, avec la déduction pour la clarté et la preuve réflexive pour fonder objections et répliques.",
-            "**Soumets à la discussion** : ton résultat est provisoire ; dis ce qui le renverserait.",
+            "**Soumets à la discussion** : ton résultat est provisoire ; dis ce qui le renverserait, comme Einstein disait sans quelle observation il tiendrait la relativité générale pour insoutenable (voir « Faillibilisme et histoire des réfutations », section « Vraisemblance et corroboration : ce que prétendent encore les chercheurs », du domaine « Philosophie des sciences » (espace « Philosophie »)).",
           ],
         },
         {
@@ -1476,6 +1547,54 @@ export const justifier: Chapitre = {
       o("L'attitude œcuménique.", "Elle tolère plusieurs positions équivalentes, par opposition à l'attitude sectaire qui n'en retient qu'une.", true),
       o("L'attitude sectaire.", "Elle ne retient qu'une des positions équivalentes."),
       o("L'attitude pyrrhonienne.", "Le pyrrhonisme suspend le jugement ; ce n'est pas la distinction de Quine."),
+    ]),
+    qcm("j56", 1, ["exclusion"], "Laquelle de ces propositions est exclue par « la table est verte », au titre de la non-contradiction ?", [
+      o("« La table est bleue. »", "Même sujet, prédicat du même genre (une couleur) : on ne peut tenir les deux à la fois.", true),
+      o("« Le buffet est bleu. »", "Autre sujet : les deux propositions sont indépendantes."),
+      o("« La table est en bois. »", "Prédicat d'un autre genre (la matière) : rien n'empêche une table verte d'être en bois."),
+    ]),
+    qcm("j54", 2, ["finitude"], "Deux litres d'eau et deux litres d'alcool mêlés donnent un peu moins de quatre litres de mélange. Que montre cet exemple ?", [
+      o("Que mêler deux liquides n'est pas toujours additionner leurs volumes : ce qui est faillible, c'est l'application de la règle à un cas, non le théorème dans l'arithmétique.", "Le calcul 2 + 2 = 4 reste juste ; c'est le jugement « ce mélange est une addition » qui était faux.", true),
+      o("Que 2 + 2 = 4 est faux.", "L'arithmétique n'est pas en cause : l'opération physique n'était pas une addition."),
+      o("Que l'arithmétique est contradictoire.", "Aucune contradiction n'apparaît ; la cohérence de l'arithmétique est une autre question (Gödel), que cet exemple ne touche pas."),
+    ]),
+    vf("j57", 2, ["exclusion"], "Pour envisager, dans un même discours, une hypothèse contraire à sa propre thèse sans se contredire, il suffit de la marquer comme telle (« supposons que », « par exemple »).", true, "Ces locutions suspendent la prétention à la validité de l'énoncé qu'elles introduisent : on l'examine sans l'affirmer. C'est le principe de la concession « pour la discussion ». Sans elles, affirmer à la fois sa thèse et une thèse incompatible serait se contredire."),
+    nb("j61", 2, ["preference"], "Une voiture ne démarre pas : le moteur ne tourne pas du tout, les phares sont très faibles, la jauge indique un demi-réservoir. Trois positions : *A* « le réservoir est vide » (la jauge la dément, et elle n'explique ni le moteur immobile ni les phares) ; *B* « la batterie est à plat » (elle explique tout et n'a aucun problème connu) ; *C* « le démarreur est en panne » (elle explique le moteur immobile, pas les phares). Combien de couples (*X*, *Y*) vérifient « *X* est meilleure que *Y* » ?", 3, "*B* est meilleure que *A* et que *C* : elle résout leurs problèmes, et elle n'en a aucun que l'une d'elles résoudrait. *C* est meilleure que *A* : elle explique le moteur immobile et s'accorde avec la jauge, et *A* ne résout pas le problème de *C* (les phares). *A* n'est meilleure que personne. Total : 3."),
+    qcm("j65", 2, ["directe-indirecte"], "Pourquoi Aristote conseille-t-il, dans un dialogue, de préférer une preuve directe à une réduction à l'impossible quand les deux sont possibles ?", [
+      o("Parce que l'adversaire peut refuser de reconnaître que la conséquence tirée est impossible, et la réduction ne le contraint plus.", "Une preuve indirecte ne pèse que si l'absurdité est reconnue par celui qu'on veut convaincre (*Topiques* VIII, 2).", true),
+      o("Parce que la réduction à l'impossible est une forme invalide.", "Elle est valide ; le problème est dialectique, non logique."),
+      o("Parce que la preuve directe ne suppose aucune prémisse.", "Elle en suppose aussi ; mais elle ne demande pas à l'adversaire de reconnaître une impossibilité."),
+    ]),
+    qcm("j55", 3, ["contraires"], "En 1850, Foucault mesure que la lumière va moins vite dans l'eau que dans l'air, ce qui réfute les corpuscules de Newton. Pourquoi cela ne prouvait-il pas que la lumière est une onde ?", [
+      o("Parce que « corpuscules » et « ondes » étaient deux hypothèses contraires, non contradictoires : une troisième possibilité restait ouverte, et la physique quantique l'a trouvée.", "Réfuter un membre d'une alternative ne prouve l'autre que si l'alternative est stricte ; en physique, elle l'est rarement (Duhem).", true),
+      o("Parce que l'expérience de Foucault était mal faite.", "La mesure était bonne ; c'est l'alternative qui n'était pas exhaustive."),
+      o("Parce qu'une expérience ne réfute jamais rien.", "Elle réfutait bien une prédiction des corpuscules newtoniens ; elle ne prouvait pas pour autant l'autre hypothèse."),
+    ]),
+    vf("j59", 3, ["face-deduction"], "Les axiomes d'un système respectent les principes de la logique ; ils doivent donc pouvoir se déduire les uns des autres.", false, "Respecter la non-contradiction n'oblige pas à tout déduire : des propositions peuvent être indépendantes. On souhaite même que les axiomes le soient : le postulat des parallèles ne se tire pas des autres axiomes d'Euclide, et il ne les contredit pas. Critiquer la déduction comme procédure de justification ne touche donc pas aux principes de la logique."),
+    qcm("j62", 3, ["preference", "apprentissage"], "Une voiture ne démarre pas (moteur immobile, phares très faibles). Deux positions restent : *B* « la batterie est à plat », *C* « le démarreur est en panne ». Le garagiste mesure la batterie : elle est chargée. Que dit le critère de préférence ?", [
+      o("*B* et *C* sont équivalentes : *C* résout le nouveau problème de *B* (la batterie chargée), *B* résout celui de *C* (les phares faibles) ; aucune ne l'emporte.", "Chacune résout un problème de l'autre : le critère ne les départage pas, et il faut chercher une position meilleure.", true),
+      o("*C* est meilleure, car la mesure ne la réfute pas.", "*C* a toujours un problème que *B* résout (les phares faibles) : la condition « aucun problème de *C* n'est résolu par *B* » n'est pas remplie."),
+      o("*B* reste meilleure, car elle expliquait tout avant la mesure.", "Le critère juge sur ce qui est connu maintenant : la mesure donne à *B* un problème que *C* résout."),
+    ]),
+    qcm("j63", 3, ["preference"], "Dans le même cas, une position *D* apparaît : « une cosse de la batterie est desserrée » (le mauvais contact laisse passer le faible courant des phares, pas celui du démarreur, et la batterie reste chargée). Pourquoi *D* est-elle meilleure que *B* et que *C* ?", [
+      o("Elle résout le problème de *B* (la batterie chargée) et celui de *C* (les phares faibles), et ni *B* ni *C* ne résout un problème de *D*.", "Les deux conditions du critère sont remplies, face à chacune des rivales.", true),
+      o("Parce qu'elle est la plus récente.", "La nouveauté n'est pas un critère : *D* l'emporte par les problèmes qu'elle résout."),
+      o("Parce qu'elle est démontrée comme un théorème.", "Elle est seulement meilleure que les rivales connues, et un fait nouveau pourrait changer l'ordre."),
+    ]),
+    qcm("j58", 4, ["vrai-valide"], "On objecte que le critère de préférence connaît quatre valeurs (meilleur, plus mauvais, équivalent, vrai), et casse donc le tiers exclu. Que répond Panis ?", [
+      o("Le plus mauvais et l'équivalent sont deux façons d'être « non meilleur », et le vrai, s'il était connu, serait un cas limite du « meilleur » : deux valeurs exclusives suffisent, et le tiers exclu s'applique.", "Le code « meilleure / non meilleure que toutes les rivales connues » est une disjonction exclusive : la démonstration dialectique reste bivalente.", true),
+      o("Il l'accepte : la démonstration dialectique est une logique à quatre valeurs.", "Il le refuse : il montre que les quatre valeurs se ramènent à deux."),
+      o("Il répond que le tiers exclu est faux.", "Il ne le conteste pas : il montre que son code le respecte."),
+    ]),
+    qcm("j64", 4, ["ecueils"], "Quel est le « second cercle » de la démonstration dialectique ?", [
+      o("La discussion rationnelle vérifie la bonne application des règles de la démonstration dialectique, et ces règles fournissent en retour les normes qui jugent la rationalité de la discussion.", "C'est une structure réflexive : non une preuve absolue, mais une cohérence entre la procédure et le test auquel elle se soumet.", true),
+      o("La démonstration dialectique se démontre par elle-même, en appliquant son critère à lui-même.", "C'est le premier cercle : l'auto-validation par la thèse."),
+      o("La déduction prouve la dialectique, qui prouve la déduction.", "Panis subordonne la déduction à la dialectique ; ce n'est pas le cercle dont il s'agit."),
+    ]),
+    qcm("j60", 5, ["limites"], "On objecte : « Kant a montré que la métaphysique dogmatique confronte ses positions sans devenir une science ; confronter ne fait donc pas la scientificité. » Quelle est la réponse de Panis ?", [
+      o("Kant juge avec un concept de science (un système aux conclusions apodictiques) que bien des sciences actuelles ne satisferaient pas ; il exclut la métaphysique parce qu'elle n'aboutit qu'à des positions indécidables, ce qu'il établit justement par une confrontation rigoureuse, qui a aussi des résultats positifs.", "Loin de réfuter le critère, l'argument de Kant le confirme : une position est d'autant plus sérieuse qu'elle se fonde sur la confrontation des rivales.", true),
+      o("Kant a tort, car la métaphysique est une science empirique.", "Panis ne soutient pas cela : il remarque que Kant n'exclut pas la métaphysique pour son objet non empirique, puisqu'il admet les mathématiques et la logique."),
+      o("Il faut renoncer au critère de la confrontation et ne garder que la réfutabilité.", "Panis tient au contraire que les deux critères se complètent."),
     ]),
     qcm("j53", 4, ["autocontradiction"], "Laquelle de ces thèses est dialectiquement autocontradictoire ?", [
       o("« Tout est hypothétique » : appliquée à elle-même, elle est hypothétique, donc ne prétend pas à la validité qu'elle suppose.", "Elle nie, par son auto-application, un présupposé de toute proposition (la prétention à la validité).", true),

@@ -6,31 +6,39 @@ const qcm = (id: string, niveau: Niv, notions: string[], question: string, optio
 const vf = (id: string, niveau: Niv, notions: string[], affirmation: string, juste: boolean, pourquoi: string): Exercice => ({ id, niveau, notions, type: "vraifaux", affirmation, juste, pourquoi });
 const nb = (id: string, niveau: Niv, notions: string[], question: string, reponse: number, pourquoi: string): Exercice => ({ id, niveau, notions, type: "nombre", question, reponse, pourquoi });
 
-/** La fiche d'un sophisme : définition, exemple, règle violée, forme légitime (si elle existe), réponse. */
-const fal = (titre: string, definition: string, exemple: string, regle: string, legitime: string | null, reponse: string): Bloc => ({
+/**
+ * Ce qu'une fiche ajoute pour le débutant : la forme du sophisme (son squelette, des lettres à la place du contenu)
+ * et ce qui le rend convaincant (pourquoi il trompe).
+ */
+type Plus = { forme?: string; trompe?: string };
+const plusLignes = (plus: Plus) => [...(plus.forme ? [`**Sa forme.** ${plus.forme}`] : []), ...(plus.trompe ? [`**Pourquoi il trompe.** ${plus.trompe}`] : [])];
+
+/** La fiche d'un sophisme : définition, exemple, forme, pourquoi il trompe, règle violée, forme légitime (si elle existe), réponse. */
+const fal = (titre: string, definition: string, exemple: string, regle: string, legitime: string | null, reponse: string, plus: Plus = {}): Bloc => ({
   b: "def",
   titre,
   t: [
     `**Définition.** ${definition}`,
     `**Exemple.** ${exemple}`,
+    ...plusLignes(plus),
     `**Pourquoi c'est un sophisme.** ${regle}`,
     ...(legitime ? [`**Forme légitime.** ${legitime}`] : []),
     `**Comment répondre.** ${reponse}`,
   ],
 });
 
-/** Une fiche des sophismes d'Aristote : ce que c'est, un exemple neuf, la solution d'Aristote, la forme moderne. */
-const arist = (titre: string, definition: string, exemple: string, solution: string): Bloc => ({
+/** Une fiche des sophismes d'Aristote : ce que c'est, un exemple neuf, sa forme et ce qui trompe (quand aucune fiche moderne ne les donne), la solution d'Aristote. */
+const arist = (titre: string, definition: string, exemple: string, solution: string, plus: Plus = {}): Bloc => ({
   b: "def",
   titre,
-  t: [`**Définition.** ${definition}`, `**Exemple.** ${exemple}`, `**Solution.** ${solution}`],
+  t: [`**Définition.** ${definition}`, `**Exemple.** ${exemple}`, ...plusLignes(plus), `**Solution.** ${solution}`],
 });
 
 export const sophismes: Chapitre = {
   id: "sophismes",
   titre: "Les sophismes : les reconnaître, y répondre",
   resume:
-    "Les treize sophismes des Réfutations sophistiques d'Aristote et leur reprise arabe ; puis les sophismes informels modernes (pertinence, présomption, langage, statistiques et causes, procédés de débat). Pour chacun : la définition, un exemple, la règle de la discussion critique qu'il viole, sa forme légitime quand elle existe, et la manière d'y répondre en pratique. On y distingue aussi l'accident et le *secundum quid*, et l'on dit contre quel étalon un argument est déclaré fallacieux.",
+    "Les treize sophismes des Réfutations sophistiques d'Aristote et leur reprise arabe ; puis les sophismes informels modernes (pertinence, présomption, langage, statistiques et causes, procédés de débat). Pour chacun : la définition, un exemple, sa forme, ce qui le rend trompeur, la règle de la discussion critique qu'il viole, sa forme légitime quand elle existe, et la manière d'y répondre en pratique. On y distingue aussi l'accident et le *secundum quid*, et l'on dit contre quel étalon un argument est déclaré fallacieux.",
   notions: [
     { id: "def-sophisme", nom: "Sophisme, paralogisme, invalidité : ce qu'est un sophisme" },
     { id: "regles", nom: "La règle de la discussion critique qui est violée" },
@@ -43,6 +51,7 @@ export const sophismes: Chapitre = {
     { id: "personne", nom: "Les sophismes sur la personne : ad hominem, tu quoque, génétique, « et alors ? »" },
     { id: "presomption", nom: "Sophismes de présomption : pétition, question piège, faux dilemme, charge de la preuve, ignorance" },
     { id: "immunisation", nom: "Immuniser sa thèse : vrai Écossais, plaidoyer spécial, sauvetage ad hoc, déplacer les buts" },
+    { id: "irrefutable", nom: "L'argument irréfutable : une thèse que rien ne peut démentir" },
     { id: "nature", nom: "Appel à la nature, sophisme naturaliste et loi de Hume" },
     { id: "langage", nom: "Sophismes du langage : équivoque, amphibolie, composition et division, définition persuasive, continuum, homme masqué" },
     { id: "echantillon", nom: "Échantillons et données : généralisation hâtive, biais d'échantillonnage, cerises, tireur d'élite, survivant" },
@@ -78,7 +87,7 @@ export const sophismes: Chapitre = {
           titre: "sophisme, paralogisme",
           t: [
             "Un **sophisme** est un argument qui **paraît** correct sans l'être. On distingue parfois, en français, le **sophisme** (employé pour tromper) du **paralogisme** (commis de bonne foi). Aristote classe les raisonnements apparents par leur mécanisme, non par l'intention : un même raisonnement peut être l'un ou l'autre selon qui l'emploie.",
-            "Depuis *Fallacies* de Hamblin (1970), la « conception standard » (« un argument qui semble valide sans l'être ») est jugée trop étroite. Walton propose une conception pragmatique : un sophisme est une technique d'argumentation qui **viole une règle** du dialogue tout en **paraissant** la respecter, et qui **gêne** le but du dialogue. Le chapitre « Dialogue et dialectique » présente les dix règles de la discussion critique ; ici on s'en sert pour dire, de chaque procédé, quelle règle il viole.",
+            "Depuis *Fallacies* de Hamblin (1970), la « conception standard » (« un argument qui semble valide sans l'être ») est jugée trop étroite. Walton propose une conception pragmatique : un sophisme est une technique d'argumentation qui **viole une règle** du dialogue tout en **paraissant** la respecter, et qui **gêne** le but du dialogue. La pragma-dialectique de Frans van Eemeren et Rob Grootendorst va dans le même sens : tout sophisme y est la violation de l'une des dix règles de la discussion critique, présentées dans le chapitre « Dialogue et dialectique ». Ici, on s'en sert pour dire, de chaque procédé, quelle règle il viole.",
           ],
         },
         {
@@ -107,7 +116,8 @@ export const sophismes: Chapitre = {
             "Ils **ressemblent** à un schéma légitime (voir le chapitre « Les schémas d'argumentation, un par un ») : la différence se trouve dans une question critique qu'on n'a pas posée.",
             "Ils s'appuient sur une **prémisse implicite** acceptable en apparence et fausse en réalité : « ce qui est naturel est bon », « le silence de l'adversaire est un aveu ».",
             "Ils jouent sur les **émotions**, la **fatigue** ou le **rythme** : un argument long et touffu, un vocabulaire flou, un orateur dont l'ethos impressionne (Whately disait déjà qu'une longue discussion est le meilleur voile d'un sophisme). L'ethos décide aussi si l'on laisse à l'orateur le **bénéfice du doute** : un orateur estimé peut se permettre l'obscurité, un inconnu non. Corollaire : c'est précisément quand l'orateur nous inspire confiance qu'il faut le plus vérifier la structure de son argument.",
-            "Nous sommes enclins au **raisonnement motivé** : on examine sévèrement les arguments contraires à ce qu'on croit et indulgemment les autres. Selon Mercier et Sperber (2011), la fonction première du raisonnement humain est d'ailleurs argumentative : nous raisonnons surtout pour persuader et nous justifier. Des travaux de psychologie de l'éducation (Ritchhart et Perkins, 2005 ; Willingham, 2008, cités par Mercier et Sperber) concluent d'ailleurs que l'enseignement de l'esprit critique, pris isolément, change peu le raisonnement motivé. Connaître les sophismes ne rend donc pas immunisé : cela donne des questions à poser, en priorité à soi-même.",
+            "Ils exploitent nos **raccourcis de pensée** : Aristote cherchait déjà, pour chaque famille, la cause de l'illusion (*Réfutations sophistiques*, 7). Dans les sophismes de langage, on ne sait pas distinguer ce qui se dit en plusieurs sens ; dans l'accident, on ne distingue pas le même et l'autre. Chaque fiche de ce chapitre a sa rubrique « Pourquoi il trompe ».",
+            "Nous sommes enclins au **raisonnement motivé** : on examine sévèrement les arguments contraires à ce qu'on croit et indulgemment les autres (sur la thèse de Mercier et Sperber, pour qui le raisonnement sert d'abord à argumenter, voir le piège « chercher des raisons pour la conclusion qu'on a déjà » dans « Construire un argument », section « Trouver des raisons, puis les trier »). Des travaux de psychologie de l'éducation (Ritchhart et Perkins, 2005 ; Willingham, 2008, cités par Mercier et Sperber) concluent que l'enseignement de l'esprit critique, pris isolément, change peu ce penchant. Connaître les sophismes ne rend donc pas immunisé : cela donne des questions à poser, en priorité à soi-même.",
           ],
         },
         {
@@ -130,12 +140,32 @@ export const sophismes: Chapitre = {
         {
           b: "piege",
           titre: "le sophisme du sophisme (l'appel au sophisme)",
-          t: "Montrer qu'un argument est fallacieux ne montre pas que sa **conclusion** est fausse : elle peut être vraie, soutenue par de meilleures raisons. Dire « ton argument est un sophisme, donc tu as tort » est lui-même un sophisme (l'appel au sophisme, ou *argumentum ad logicam*). Et crier au sophisme devant un schéma légitime (un appel à l'expert dont les questions critiques sont satisfaites) en est une autre forme. Un argument n'est un sophisme que si l'on peut dire **quelle règle il viole, dans quel dialogue**.",
+          t: "Montrer qu'un argument est fallacieux ne montre pas que sa **conclusion** est fausse : le croire est lui-même un sophisme (voir sa fiche, « Appel au sophisme », dans « Procédés de débat »). Crier au sophisme devant un schéma légitime (un appel à l'expert dont les questions critiques sont satisfaites) en est une autre forme. Un argument n'est un sophisme que si l'on peut dire **quelle règle il viole, dans quel dialogue**.",
         },
         {
           b: "rem",
           titre: "à qui l'on s'adresse",
           t: "Tenir compte du public est une règle de prudence, non de logique. Devant un auditoire qui connaît ton adversaire, démonter une faute d'une phrase vaut mieux qu'un exposé. Devant une personne seule, mieux vaut la question que l'accusation. Dans tous les cas, la réponse la plus efficace est celle qui laisse à l'interlocuteur la possibilité de corriger sans s'humilier. Le chapitre « Réfuter et répondre aux objections » développe ces techniques ; celui-ci donne, pour chaque sophisme, la réponse type.",
+        },
+        {
+          b: "h",
+          t: "Comment lire les fiches de ce chapitre",
+        },
+        {
+          b: "liste",
+          items: [
+            "**Définition** : ce qu'est le sophisme, en une ou deux phrases.",
+            "**Exemple** : un cas de la vie courante, ou un cas célèbre.",
+            "**Sa forme** : le squelette de l'argument, avec des lettres à la place du contenu (*A* pour une personne, *T* pour une thèse, *X* pour une chose…). La forme permet de reconnaître le même sophisme sous d'autres habits.",
+            "**Pourquoi il trompe** : ce qui le rend convaincant, et pourquoi chacun de nous peut le commettre de bonne foi.",
+            "**Pourquoi c'est un sophisme** : la règle de la discussion critique qu'il viole (voir plus haut).",
+            "**Forme légitime** : l'usage correct du même procédé, quand il existe ; c'est souvent le même schéma, dont les questions critiques ont reçu une réponse.",
+            "**Comment répondre** : les mots et les gestes qui désamorcent le sophisme sans humilier l'interlocuteur.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Les fiches des treize sophismes d'Aristote suivent le même ordre, la « solution » d'Aristote tenant lieu de réponse ; quand un sophisme d'Aristote a un descendant moderne, c'est la fiche moderne qui donne sa forme et ce qui le rend trompeur.",
         },
       ],
     },
@@ -153,9 +183,14 @@ export const sophismes: Chapitre = {
           t: "Chez Aristote, l'étude du bon raisonnement s'accompagne toujours de l'étude de son imitation fautive : les *Premiers Analytiques* examinent les modes invalides à côté des modes valides ; les *Réfutations sophistiques* complètent la réfutation dialectique légitime des *Topiques* ; la *Rhétorique* traite les enthymèmes apparents (II, 24) après les vrais (II, 22-23). Le sophisme est ainsi pensé comme l'ombre portée de la norme : on ne comprend bien l'une qu'avec l'autre.",
         },
         {
-          b: "def",
+          b: "rem",
+          titre: "le mot « sophisme » chez Aristote",
+          t: "Aristote définit le mot en passant, dans une classification des raisonnements (*Topiques* VIII, 11, 162a) : le **philosophème** est un raisonnement démonstratif, l'**épichérème** un raisonnement dialectique, le **sophisme** un raisonnement éristique (qui ne vise que la victoire apparente), l'**aporème** un raisonnement dialectique qui conclut à une contradiction (d'où le mot « aporie »). Le sophisme n'est donc pas d'abord une faute de forme : c'est un raisonnement mis au service d'une fin, gagner, qui n'est pas celle de la discussion. Sur l'éristique et la sophistique, voir « La dialectique d'Aristote : endoxe, problème, instruments » (logique « Syllogistique »).",
+        },
+        {
+          b: "rem",
           titre: "les cinq buts du sophiste (Réfutations sophistiques, 3)",
-          t: "Aristote distingue ce que veut obtenir celui qui argumente de mauvaise foi : (1) **réfuter** l'adversaire ; (2) lui faire dire une **fausseté** ; (3) l'amener à un **paradoxe** (une thèse contraire à l'opinion reçue) ; (4) lui faire commettre un **solécisme** (une faute de langage, au sens de Réf. soph. 14) ; (5) le faire **radoter**, c'est-à-dire répéter inutilement la même chose. Les deux premiers sont les plus graves, et les sophismes qui suivent en sont les outils.",
+          t: "Celui qui argumente de mauvaise foi vise, du plus fort au plus faible, à réfuter l'adversaire, à lui faire dire une fausseté, à l'amener à un paradoxe, à un solécisme ou au radotage. Ces cinq buts sont expliqués dans « La dialectique d'Aristote : endoxe, problème, instruments », définition « les inconvénients où l'on accule une position » (logique « Syllogistique ») ; les sophismes qui suivent en sont les outils.",
         },
         {
           b: "h",
@@ -176,26 +211,30 @@ export const sophismes: Chapitre = {
         arist(
           "Composition",
           "On prend ensemble ce qui doit rester séparé : une propriété vraie *séparément* est dite vraie de l'ensemble.",
-          "Aristote : « il est possible, à celui qui est assis, de marcher » est vrai au sens divisé (celui qui est assis peut, plus tard, marcher) et faux au sens composé (marcher en étant assis).",
+          "Aristote : « il est possible, à celui qui est assis, de marcher » est vrai au sens divisé (celui qui est assis peut, plus tard, marcher) et faux au sens composé (marcher en étant assis). Transposé : « celui qui ne sait pas nager peut nager » est vrai au sens divisé (il peut apprendre, puis nager), faux au sens composé (nager tout en ne sachant pas nager).",
           "Rétablir la séparation, en ajoutant l'adverbe ou la portée qui manquait. Ce n'est pas le sophisme moderne « de composition » (des parties au tout), qui est un autre mécanisme : voir plus bas.",
+          { forme: "« Il est possible que celui qui fait *A* fasse *B* » (vrai au sens divisé : il peut faire *B* plus tard) est pris au sens composé : « il est possible de faire *B* en faisant *A* ».", trompe: "Les mots sont exactement les mêmes : seul leur regroupement change, et l'oreille ne l'entend pas." },
         ),
         arist(
           "Division",
           "L'inverse : on sépare ce qui doit rester ensemble.",
           "« Ce cordonnier est un bon cordonnier ; donc il est bon, et il est cordonnier ; donc c'est un homme bon. » (Exemple moderne ; celui d'Aristote, cinq pair et impair, est dans le chapitre « L'Organon, la dialectique et les sophismes ».)",
           "Distinguer le sens collectif (le tout, ensemble) du sens distributif (chacun). Là aussi, rapprocher le sens moderne de division (du tout aux parties), qui est voisin sans être identique.",
+          { forme: "« *X* est *A* en tant que *B* » (bon en tant que cordonnier) devient « *X* est *A* » et « *X* est *B* », comme si chaque mot valait seul.", trompe: "Séparer les mots semble ne rien changer ; or « bon » qualifiait « cordonnier », non l'homme." },
         ),
         arist(
           "Accentuation (*prosôidia*)",
           "Le même texte écrit se lit de deux façons selon l'accent, l'aspiration, la ponctuation ou l'intonation.",
           "« Je n'ai jamais dit que tu avais pris mon vélo. » Accentué sur « jamais », sur « dit », sur « tu », sur « mon », la phrase change de sens à chaque fois : elle laisse entendre que quelqu'un d'autre l'a pris, ou que je l'ai pensé sans le dire.",
           "Restituer la lecture voulue : en français, la ponctuation et l'intonation font ce travail. Le versant moderne est la **citation tronquée** ou isolée de son contexte.",
+          { forme: "Un texte, lu avec un autre accent, une autre pause ou une autre ponctuation, dit autre chose ; on attribue cette seconde lecture à son auteur.", trompe: "À l'écrit, l'intonation manque ; et une citation coupée garde les mots exacts : chacun peut vérifier qu'ils ont bien été dits." },
         ),
         arist(
           "Forme d'expression (*figura dictionis*)",
           "La ressemblance grammaticale de deux expressions fait prendre une chose d'une catégorie pour une chose d'une autre : une qualité pour une substance, une action pour un état.",
-          "Aristote y range l'argument du « troisième homme » : le nom « homme » a la forme d'un nom d'individu, alors qu'il désigne une espèce ; on est tenté de poser un homme de plus qui serait *l'Homme en soi* (Réfutations sophistiques, 22).",
+          "Aristote y range l'argument du « troisième homme » : le nom « homme » a la forme d'un nom d'individu, alors qu'il désigne une espèce ; on est tenté de poser un homme de plus qui serait *l'Homme en soi* (Réfutations sophistiques, 22). Dans la vie courante : « le marché a décidé de punir cette entreprise » donne au marché la forme d'une personne qui veut ; on se met à chercher ses intentions, alors qu'il n'est que l'effet de milliers de décisions indépendantes.",
           "Mettre au jour la différence de catégorie que la forme grammaticale cache. Aristote y voit un mécanisme du langage : les mots sont moins nombreux que les choses.",
+          { forme: "Le mot *M* a la forme grammaticale d'un nom de chose (ou d'action). Donc *M* désigne une chose (ou une action).", trompe: "La grammaire range sous les mêmes formes des choses de catégories différentes : on prend la ressemblance des mots pour une ressemblance des choses." },
         ),
         {
           b: "h",
@@ -212,6 +251,7 @@ export const sophismes: Chapitre = {
           "On passe d'une vérité qui n'est vraie qu'à certains égards à une vérité simple, ou l'inverse.",
           "« Cet Éthiopien est blanc par les dents ; donc il est blanc et il n'est pas blanc. » (Exemple d'Aristote, transposé : « ce pull est vert à moitié, donc il est vert et n'est pas vert. ») Dans une version morale : « il est bon de donner à qui demande ; donc il faut donner un couteau à celui qui en veut un pour tuer. »",
           "Rétablir la restriction (sous quel rapport, en quel temps, dans quel but) : sans elle, il n'y a pas de véritable contradiction. Ses héritiers modernes sont l'« accident » des manuels (appliquer une règle générale à un cas où une exception évidente s'impose, *a dicto simpliciter*) et sa converse (la généralisation hâtive) : voir l'encadré « Accident et *secundum quid* » plus bas.",
+          { forme: "*X* est *P* sous un certain rapport. Donc *X* est *P* absolument. (Ou l'inverse.)", trompe: "La restriction (« par les dents », « la nuit », « à un ami devenu furieux ») est un petit mot qu'on laisse tomber sans s'en apercevoir." },
         ),
         arist(
           "Ignorance de la réfutation (*ignoratio elenchi*)",
@@ -230,6 +270,7 @@ export const sophismes: Chapitre = {
           "On prend la consécution pour une équivalence : parce que A entraîne B, on croit que B entraîne A.",
           "« Si l'on a une grippe, on a de la fièvre ; il a de la fièvre ; donc il a la grippe. »",
           "Montrer que B peut avoir d'autres causes que A. C'est l'**affirmation du conséquent**, sophisme formel : voir « Arguments valides et sophismes formels » dans la logique propositionnelle.",
+          { forme: "Si *A*, alors *B*. Or *B*. Donc *A*.", trompe: "Beaucoup de « si » de la vie courante fonctionnent comme des « si et seulement si » ; on croit que la conséquence se renverse." },
         ),
         {
           b: "ex",
@@ -241,6 +282,7 @@ export const sophismes: Chapitre = {
           "On tient pour cause ce qui n'en est pas une. Aristote le localise surtout dans la réduction à l'absurde : on conclut à l'absurdité de la thèse alors que l'absurdité vient d'une autre prémisse.",
           "« On a supprimé les devoirs du week-end et les résultats ont baissé : supprimons donc… » Mais d'autres changements ont eu lieu cette année-là.",
           "Montrer que l'absurde ne vient pas de la thèse qu'on prétend réfuter, ou que la cause alléguée n'est pas la cause. Ses héritiers modernes sont *post hoc*, *cum hoc* et la cause unique.",
+          { forme: "La thèse *T*, jointe à la prémisse *P*, mène à une absurdité ; on conclut que *T* est fausse, alors que l'absurdité vient de *P*.", trompe: "Dans une réduction à l'absurde, on regarde la thèse visée, non les prémisses ajoutées : l'absurdité semble lui revenir." },
         ),
         arist(
           "Plusieurs questions réunies en une (question multiple)",
@@ -273,7 +315,7 @@ export const sophismes: Chapitre = {
         {
           b: "rem",
           titre: "tous les sophismes tiennent-ils à une seule faute ?",
-          t: "Aristote tente (Réf. soph. 6) de tout ramener à la méconnaissance de la définition de la réfutation. C'est une thèse théorique, qui n'empêche pas de classer les sophismes par leur mécanisme, et qui ne dit pas que chacun est un hors-sujet. Aristote attend aussi que **l'élève** apprenne à les résoudre en les distinguant, non pas seulement à les nommer.",
+          t: "Aristote tente (Réf. soph. 6) de tout ramener à la méconnaissance de la définition de la réfutation : c'est une thèse théorique, discutée dans « L'Organon, la dialectique et les sophismes » (logique « Syllogistique »). Pour la pratique, retiens qu'il attend de **l'élève** qu'il apprenne à résoudre les sophismes en les distinguant, non pas seulement à les nommer.",
         },
         {
           b: "h",
@@ -312,6 +354,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : la raison avancée ne se rapporte pas au point de vue en cause. Aristote le range parmi les sophismes hors du discours.",
           "Une réponse partielle qui **précise** la question peut être utile : « avant de fixer la durée, demandons à quoi servent les devoirs ». Elle est légitime si elle annonce ce qu'elle fait et revient à la thèse.",
           "Reformule la thèse en une phrase, demande si la réponse la contredit (« Je suis d'accord avec ce que tu dis ; cela ne touche pas ce que je soutiens, qui est… »), puis reviens à la question.",
+          { forme: "On discute la thèse *T*. Je prouve avec soin *U*, voisine de *T* mais différente, et je fais comme si *T* était réglée.", trompe: "La preuve de *U* est souvent bonne et parle du même sujet : l'auditeur retient qu'un argument solide a été donné, sans vérifier qu'il touche la thèse." },
         ),
         {
           b: "rem",
@@ -330,6 +373,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence**, et en pratique de **clôture** : la question posée reste sans réponse.",
           "Un détour qui **éclaire** la question n'est pas une diversion (replacer le budget dans la politique sportive). On le reconnaît à ce qu'on revient à la question.",
           "Note poliment la digression (« c'est une autre question, je la discute volontiers ensuite ») et reposer exactement la question restée sans réponse. Le public retient surtout la question qui reste en suspens.",
+          { forme: "On me pose la question *Q*. Je parle de *R*, plus agréable ou plus intéressant. *Q* reste sans réponse.", trompe: "Le nouveau sujet capte l'attention (émotion, nouveauté, flatterie), et une conversation suit volontiers ce qui intéresse : on oublie qu'une question attendait sa réponse." },
         ),
         fal(
           "Homme de paille",
@@ -338,6 +382,7 @@ export const sophismes: Chapitre = {
           "Règle du **point de vue** : l'attaque doit porter sur le point de vue réellement avancé. C'est aussi la règle de la **prémisse implicite** quand on prête des engagements non pris.",
           "**Reformuler** pour vérifier : « Si je te comprends bien, tu dis que… ? » est honnête si l'autre peut confirmer ou corriger. Le contraire de l'homme de paille est l'**homme d'acier** (ou de fer) : reconstruire la meilleure version de la thèse adverse avant de la discuter (principe de charité).",
           "Corrige calmement, restitue ta thèse mot pour mot, demande : « Est-ce bien cela que tu réfutes ? » Si le sophisme a été commis devant un public, résume ta position en une phrase. Le principe de charité et les gestes de réponse à une objection sont développés dans le chapitre « Réfuter et répondre aux objections ».",
+          { forme: "Tu soutiens *T*. Je te prête *T′*, plus extrême ou plus faible. Je réfute *T′*, et je conclus que *T* est réfutée.", trompe: "*T′* ressemble à *T*, et la réfutation de *T′* est souvent réelle : le public, qui n'a pas toujours entendu la thèse exacte, voit une victoire. Résumer l'autre est inévitable, et un résumé qui déforme se remarque mal." },
         ),
         {
           b: "h",
@@ -350,6 +395,7 @@ export const sophismes: Chapitre = {
           "Règle de **liberté** : on ne doit pas empêcher l'autre de mettre en doute un point de vue. Le dialogue de persuasion est remplacé par un rapport de force.",
           "**Avertir d'une conséquence** n'est pas menacer : « si nous ne livrons pas à temps, la pénalité du contrat s'appliquera » décrit un fait que le locuteur ne choisit pas de provoquer. La menace est une conséquence que le locuteur *impose*.",
           "Nomme le changement de nature de l'échange (« tu ne me donnes pas une raison, tu me fais pression »), sépare la décision de fond de la pression, et garde trace de ce qui a été dit.",
+          { forme: "Si tu refuses *T*, il t'arrivera *M*, un mal que je peux causer. Donc accepte *T*.", trompe: "La menace ne convainc pas : elle fait céder. Elle se présente souvent comme une simple information sur les conséquences, et la peur fait confondre « j'ai intérêt à dire oui » avec « c'est vrai »." },
         ),
         fal(
           "Appel à la pitié (*ad misericordiam*)",
@@ -358,6 +404,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** (et parfois de **liberté**, quand la pitié sert de pression).",
           "La compassion est **pertinente** quand la question est précisément de savoir s'il faut aider ou atténuer : circonstances atténuantes en droit, aide sociale, report d'échéance. L'émotion qui transmet un **fait pertinent** (la souffrance) est un argument.",
           "Reconnais l'émotion (« je comprends que ce soit dur »), sépare-la de la question (« la note ne mesure pas cela »), puis propose la bonne voie (session de rattrapage, aide, délai).",
+          { forme: "*X* est dans une situation pénible. Donc il faut admettre *T*, qui avantagerait *X*.", trompe: "La compassion est un bon sentiment, et refuser paraît dur : l'émotion déplace la question de « est-ce mérité ? » vers « est-ce triste ? »." },
         ),
         fal(
           "Appel aux émotions et description chargée",
@@ -366,6 +413,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : l'émotion signale un enjeu, elle n'en donne ni la taille ni la fréquence. Quand un mot chargé tient lieu de définition, c'est aussi la règle de l'**usage** qui est en cause.",
           "L'émotion est légitime quand elle porte un **fait pertinent** (la souffrance d'une victime est une raison de s'en préoccuper), et un récit vivant peut faire comprendre un chiffre, pourvu qu'il soit annoncé comme illustration.",
           "Remets les ordres de grandeur (combien de cas, sur combien de personnes, comparés à quoi) et sépare l'émotion de l'argument : « ce cas me touche ; que disent tous les cas ? »",
+          { forme: "Voici un cas frappant, décrit en détail, sans chiffre ni comparaison. Donc *T*.", trompe: "Un cas vivant se retient mieux qu'une statistique, et l'on juge la fréquence d'un phénomène à la facilité avec laquelle un exemple vient à l'esprit (l'heuristique de disponibilité, étudiée par Tversky et Kahneman)." },
         ),
         {
           b: "h",
@@ -378,6 +426,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : l'opinion commune est un schéma présomptif dont la question critique (« l'opinion commune a-t-elle de bonnes raisons ? ») est esquivée.",
           "Le nombre compte quand la question **est** celle de la popularité (« le plus vendu »), de la convention (la langue, la route), ou quand beaucoup de personnes **indépendantes** jugent chacune avec une chance d'avoir raison supérieure à un demi : c'est le **théorème du jury de Condorcet** (1785). Si chacun a une probabilité p > 1/2 d'être juste, indépendamment des autres, la majorité a une probabilité croissante d'avoir raison à mesure que le nombre de votants augmente.",
           "Demande les **raisons** de ceux qui adhèrent, et teste l'indépendance (ils ont tous lu le même article ?). Rappelle des cas où la majorité s'est trompée (la Terre plate, la saignée comme remède).",
+          { forme: "Beaucoup de gens (ou les gens importants) croient *T*. Donc *T* est vraie, ou bonne.", trompe: "Suivre l'avis général est souvent une bonne habitude, et s'y opposer coûte : le nombre donne l'impression que d'autres ont déjà vérifié les raisons." },
         ),
         fal(
           "Appel à l'autorité (*ad verecundiam*)",
@@ -386,6 +435,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : le schéma de l'opinion d'expert est appliqué sans poser ses questions critiques (domaine, fiabilité, consensus, preuves).",
           "L'appel à l'expert est **légitime** quand ses questions critiques sont satisfaites (voir le chapitre « Les schémas d'argumentation, un par un »). Le problème n'est pas de s'appuyer sur un expert, mais de le faire sans l'examiner.",
           "Pose les questions du schéma : « Dans quel domaine est-il expert ? Que disent les autres spécialistes de ce domaine ? A-t-il un intérêt ? Quelles sont ses preuves ? » Puis demande l'argument lui-même.",
+          { forme: "*E* dit que *T*. *E* est célèbre ou titré. Donc *T*. (On ne vérifie pas que *E* est compétent sur *T*.)", trompe: "Croire les experts est d'ordinaire raisonnable ; la célébrité, l'uniforme ou un titre obtenu dans un autre domaine imitent les signes de la compétence." },
         ),
         fal(
           "Appel au sens commun",
@@ -394,6 +444,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (l'opinion commune) : le schéma est appliqué sans ses questions critiques. Le bon sens sert à repérer l'absurde grossier ; il n'est pas un critère de fiabilité pour une question technique (immunologie, climat, statistiques), et ce qui paraît de bon sens change avec les époques (la Terre immobile).",
           "Le bon sens est un **garde-fou** légitime contre l'absurde manifeste (un calcul qui donnerait un fleuve de mille mètres de profondeur) et un point de départ quand on n'a pas d'expert sous la main. C'est un indice, non un verdict.",
           "Demande : « le bon sens de qui, sur quelle base, face à quelle compétence ? » Remplace-le par les questions critiques de l'expert ou par un test.",
+          { forme: "Le bon sens dit que *T*. Donc *T*, et aucune étude n'est nécessaire.", trompe: "Il flatte l'auditeur (chacun se croit doué de bon sens) et dispense d'un examen fastidieux ; il réussit pour les questions simples, d'où une confiance qu'on étend à tort aux questions techniques." },
         ),
         fal(
           "Appel aux conséquences (sur la vérité)",
@@ -402,6 +453,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : les conséquences d'une thèse ne sont pas des raisons de croire qu'elle est vraie (elles sont des raisons de **vouloir** qu'elle le soit).",
           "Les conséquences sont **pertinentes pour l'action** : décider de faire ou non une chose d'après ses effets est le schéma des conséquences (voir le chapitre « Les schémas d'argumentation, un par un »).",
           "Distingue « est-ce vrai ? » de « que faire si c'est vrai ? ». Accepte de discuter les deux, dans cet ordre.",
+          { forme: "Si *T* était vraie, ce serait terrible (ou merveilleux). Donc *T* est fausse (ou vraie).", trompe: "Il s'appuie sur notre désir que le monde soit comme nous le voulons. Il ressemble aussi au schéma légitime des conséquences, qui vaut pour décider d'une action." },
         ),
         {
           b: "h",
@@ -414,6 +466,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** (le trait de la personne ne se rapporte pas à la thèse) et de **liberté** (l'empoisonnement du puits empêche d'être entendu).",
           "Quand la discussion porte sur la **crédibilité** (un témoin, un expert, un titulaire de mandat), l'attaque est pertinente : un parjure passé affecte la crédibilité d'un témoin ; un intérêt financier affecte celle d'un évaluateur. La condition est la **proportion** : on conclut « moins crédible », non « faux ». Au sens de Locke, l'*ad hominem* est aussi l'argument qui tire les conséquences de ce que l'adversaire a lui-même admis (voir le chapitre « Débattre : l'art de la controverse »).",
           "« Mon passé est une chose, mon argument en est une autre. Quelle ligne du rapport est inexacte ? » Accepte l'examen de l'intérêt (« vérifiez mes chiffres ») et ramène la discussion sur la thèse.",
+          { forme: "*A* soutient *T*. *A* a tel défaut (un vice, un intérêt, une appartenance). Donc *T* est fausse.", trompe: "Juger la source est souvent raisonnable (on se méfie d'un menteur connu), et l'attaque personnelle fait spectacle : on glisse de « *A* est moins crédible » à « ce que dit *A* est faux »." },
         ),
         {
           b: "ex",
@@ -427,6 +480,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : l'incohérence de l'accusateur ne rend pas la critique fausse. Le retard reste un retard.",
           "Le *tu quoque* est un coup légitime pour montrer que l'accusateur n'est **pas sincère** ou que **sa position est intenable** (il applique à l'autre une règle qu'il refuse pour lui). Il met l'adversaire devant un dilemme : changer de conduite ou de principe. Il ne prouve pas que la thèse soit fausse.",
           "Concède la part vraie (« tu as raison, je dois aussi être à l'heure ») et recentre (« mais la réunion commence à neuf heures et cela coûte au groupe »). La concession désarme le procédé ; le retournement d'un argument contre son auteur est présenté dans le chapitre « Réfuter et répondre aux objections ».",
+          { forme: "Tu me reproches *F*. Toi aussi, tu fais *F*. Donc ton reproche ne vaut rien.", trompe: "L'incohérence de l'accusateur est réelle et choquante ; elle donne l'impression d'un match nul, alors que la critique reste entière." },
         ),
         {
           b: "ex",
@@ -440,6 +494,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : la fréquence d'un comportement ne dit rien de sa valeur ; la faute confond la **norme** et la **moyenne**. Elle prolonge le *tu quoque* (« les autres font pareil »), d'où son nom : on commet la faute, puis on la justifie par la faute des autres.",
           "Une pratique répandue peut **atténuer le blâme** (pression du milieu, règle jamais appliquée, ignorance de la règle), non l'effacer. La notion utile est celle d'acte **surérogatoire** (au-delà du devoir) : le devoir n'est pas la moyenne, et faire mieux que le devoir est louable sans être obligatoire.",
           "Sépare l'explication (pourquoi beaucoup le font) de la justification (pourquoi c'est permis) : « que beaucoup le fassent explique la tentation ; cela le rend-il juste ? » Le chapitre « Les schémas d'argumentation, un par un » traite le schéma de l'opinion commune dont c'est la version fautive.",
+          { forme: "Beaucoup de gens font *F*. Donc *F* est permis, ou n'est pas si grave.", trompe: "Ce que tout le monde fait paraît normal, et l'on confond le normal (le fréquent) et la norme (ce qui doit être) ; on se sent aussi moins coupable en nombreuse compagnie." },
         ),
         fal(
           "Sophisme génétique",
@@ -448,6 +503,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : l'origine d'une thèse n'est pas une raison de la croire fausse ou vraie.",
           "L'origine est un **indice de fiabilité** pour une source : la provenance d'un document, la méthode qui a produit un résultat, la fabrique d'une photographie. On y recourt en critique des sources. Elle est un indice, non une preuve.",
           "« D'où vient cette méthode importe moins que ce qu'elle donne : regardons les résultats. » Propose un critère indépendant de l'origine.",
+          { forme: "*T* vient de *O* (une source décriée, ou admirée). Donc *T* est fausse (ou vraie).", trompe: "L'origine est parfois un bon indice : une source fiable produit en général des énoncés fiables. On transforme cet indice en verdict." },
         ),
         fal(
           "Le « et alors ? »",
@@ -456,6 +512,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** et de **clôture** : un point de vue défendu avec succès ne doit plus être mis en doute sans raison ; celui qui nie la pertinence d'une prémisse doit à son tour dire pourquoi.",
           "Demander « et alors ? » est **légitime** quand on conteste la pertinence : c'est la question critique « en quoi ce fait soutient-il cette conclusion ? ». Elle devient fautive quand elle tient lieu de réponse.",
           "Explicite le garant que tu supposais : « Cela compte parce que si toutes les filiales dépassent leur budget, la méthode de prévision est en cause, donc le budget que vous proposez aussi. » Tu retrouves la charge de la preuve en rendant le lien visible.",
+          { forme: "Tu établis le fait *F*. — Et alors ? (On ne dit pas pourquoi *F* ne compterait pas.)", trompe: "La réplique est brève et donne un air de supériorité ; elle semble renvoyer à l'autre toute la charge, alors qu'elle n'a rien montré." },
         ),
         fal(
           "Juger le fond par la forme",
@@ -464,6 +521,7 @@ export const sophismes: Chapitre = {
           "Règle de **pertinence** : l'apparence est un indice très faible de compétence. On confond l'effet de l'**ethos** (réel en rhétorique : il persuade) avec la **valeur de l'argument**.",
           "L'apparence compte quand elle fait partie de la question (la clarté d'un exposé pour une conférence, un uniforme qui atteste une fonction) ; le soin est un indice faible, non nul, de sérieux.",
           "Sépare la manière de la matière : « laissons la tenue et regardons ce qui est dit : quelle preuve, quelle source ? » Contre toi-même : demande-toi si le même propos, présenté autrement, te convaincrait autant.",
+          { forme: "*A* présente bien (ou mal). Donc ce que dit *A* est fiable (ou ne l'est pas).", trompe: "L'apparence se perçoit en un instant, l'argument demande un effort ; l'aisance ressemble à la compétence et la maladresse à l'ignorance." },
         ),
         fal(
           "Appel à l'ancienneté et à la nouveauté",
@@ -472,6 +530,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : l'ancienneté et la nouveauté sont des indices que rien ne relie à la justesse.",
           "Une institution qui a **survécu** longtemps a peut-être une raison d'être qu'on ignore. G. K. Chesterton (*The Thing*, 1929) en a tiré l'image de la **barrière** : avant de supprimer une barrière dont on ne voit pas l'utilité, cherche pourquoi on l'a posée. La règle est de prudence, non une preuve. Même chose pour le neuf : une technologie récente peut résoudre un problème précis.",
           "Demande **quelle raison** justifie la pratique ancienne ou le produit récent, et ce qu'on perdrait ou gagnerait en changeant.",
+          { forme: "*T* est ancienne (ou nouvelle). Donc *T* est bonne.", trompe: "Chaque version s'appuie sur une demi-vérité : ce qui a duré a souvent fait ses preuves, ce qui est nouveau corrige parfois l'ancien." },
         ),
         fal(
           "Les arguments de vente : nature, exotisme, rareté, ancienneté, nouveauté, popularité",
@@ -480,6 +539,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (signe, cause) : une propriété du produit est invoquée là où une cause externe (la publicité) suffit. L'appel à la nature, à l'ancienneté, à la nouveauté, au peuple et à l'autorité (fiches voisines) en sont des cas ; on y ajoute l'appel à l'exotisme (lointain donc puissant) et à la rareté (peu de pots donc précieux).",
           "Une caractéristique est un **indice** quand un lien est établi : un produit rare peut être cher par coût réel, un remède ancien peut avoir résisté à l'usage.",
           "Pose la question critique : « une autre explication de cette caractéristique est-elle disponible (publicité, intérêt du vendeur) ? » Puis demande une mesure indépendante de l'effet (essai comparé, composition).",
+          { forme: "Le produit a la caractéristique *C* (naturel, rare, lointain…). Donc il a la qualité *Q* (efficace, précieux…).", trompe: "*C* évoque *Q* par association d'idées (le rare évoque le précieux, le lointain le mystérieux) ; on oublie qu'une autre cause, l'intérêt du vendeur, explique pourquoi on nous montre *C*." },
         ),
       ],
     },
@@ -500,15 +560,16 @@ export const sophismes: Chapitre = {
           "Prendre pour prémisse ce qu'on veut prouver, sous la même forme ou sous une forme déguisée ; ou prouver A par B et B par A.",
           "« Ce sondage est fiable, car l'institut qui l'a fait est fiable ; et l'institut est fiable, la preuve : ses sondages, comme celui-ci, se révèlent toujours exacts. »",
           "Règle du **point de départ** : on ne présente pas comme acceptée une prémisse qui ne l'est pas, et ici l'interlocuteur l'accepterait seulement s'il acceptait déjà la conclusion. Formellement l'argument est **valide** (si la prémisse est vraie, la conclusion l'est), mais il n'est pas persuasif : il ne fournit aucune raison indépendante.",
-          "Un **ensemble** de croyances qui se soutiennent mutuellement (justification **cohérentiste**) n'est pas circulaire au sens vicieux : chacune est soutenue par plusieurs autres, et l'ensemble par ce qu'on sait du monde. La circularité fautive est celle où la prémisse n'a aucune autre justification que la conclusion.",
+          "Un **ensemble** de croyances qui se soutiennent mutuellement (justification **cohérentiste**) n'est pas circulaire au sens vicieux : chacune est soutenue par plusieurs autres, et l'ensemble par ce qu'on sait du monde. La circularité fautive est celle où la prémisse n'a aucune autre justification que la conclusion. Un cercle long n'est pas vide non plus. En mathématiques, on montre souvent que trois conditions sont équivalentes en bouclant : la première entraîne la deuxième, la deuxième la troisième, la troisième la première. La boucle ne prouve aucune des trois ; elle apprend qu'elles tiennent ou tombent ensemble. Plus le cercle est long et passe par des énoncés qu'on peut contrôler un à un, plus il informe ; il ne justifie pas pour autant son point de départ.",
           "Fais le **test d'indépendance** : « Accepterais-tu cette prémisse si tu ne croyais pas déjà la conclusion ? » Demande une raison qui ne suppose pas la conclusion.",
+          { forme: "*T*, parce que *P* ; or *P* n'a d'autre appui que *T*, ou *P* est *T* dit en d'autres mots.", trompe: "La conclusion revient sous un autre vocabulaire, ou au bout d'une longue chaîne : plus la boucle est longue et plus les mots changent, moins on voit qu'on est revenu au départ. Et rien ne cloche dans la forme, qui est valide." },
         ),
         {
           b: "rem",
           titre: "la pétition de principe chez Aristote, et le diallèle",
           t: [
             "Aristote l'étudie sous deux angles. Dans la **discussion dialectique** (*Topiques* VIII, 13), c'est la faute du demandeur qui se fait accorder par le répondant la thèse même qu'il veut établir, ou un énoncé équivalent. Dans la **preuve** (*Premiers Analytiques* II, 16 ; *Réfutations sophistiques* 5), c'est la faute de tenir pour acquis ce qu'on doit prouver. La seconde est plus large que la première. Luca Castagnoli lui a consacré une étude.",
-            "Le mot grec que le français rend par « pétition » veut dire à la lettre « se faire accorder le propos initial » (*to en archè aiteisthai*) : la traduction usuelle est trompeuse. Pour le **répondant**, la leçon pratique est de ne pas concéder trop facilement une prémisse utile, qui risque de redire la conclusion en d'autres termes. Une telle demande n'apporte aucune attaque médiate : elle redemande, au mieux en termes plus clairs, la question initiale. Le répondant doit la signaler (« c'est trop proche du propos : la poser détruirait ce que j'ai posé d'abord ») ; si les deux parties s'entendent sur l'énoncé, il n'y avait pas de problème.",
+            "Le mot grec que le français rend par « pétition » veut dire à la lettre « se faire accorder le propos initial » (*to en archè aiteisthai*) : la traduction usuelle est trompeuse. Pour le **répondant**, la leçon pratique est de ne pas concéder trop facilement une prémisse utile, qui risque de redire la conclusion en d'autres termes. Une telle demande n'apporte aucune attaque médiate : elle redemande, au mieux en termes plus clairs, la question initiale. Le répondant doit la signaler (la formule qu'Aristote lui prête est donnée dans « Le jeu dialectique : questionneur et répondant », logique « Syllogistique ») ; si les deux parties s'entendent sur l'énoncé, il n'y avait pas de problème.",
             "Quand la preuve tourne en cercle (A prouvé par B, B par A), les sceptiques grecs parlent de **diallèle** et en font l'un des modes d'Agrippa (voir « Justifier une thèse : de la preuve à la démonstration dialectique »). Certains cercles sont inévitables (justifier la logique avec la logique) : ce n'est plus une faute de raisonnement, c'est un problème de fondation.",
           ],
         },
@@ -519,6 +580,7 @@ export const sophismes: Chapitre = {
           "Règle du **point de départ** et de l'**usage** : une prémisse est présentée comme acquise alors qu'elle est contestée ; la forme interrogative la protège de la discussion.",
           "Une question à présupposé est légitime quand le présupposé est **acquis** pour les deux interlocuteurs : « quand terminerez-vous le chantier que vous avez promis pour mars ? » Il suffit que l'autre ait déjà admis le fait.",
           "Refuse le présupposé et traite-le séparément : « Je ne retarde pas ce chantier ; voici le calendrier réel. » Ou sépare les questions (Aristote) : « Vous demandez deux choses. D'abord… ; ensuite… »",
+          { forme: "Depuis quand (ou pourquoi) fais-tu *F* ? La question présuppose « tu fais *F* », qui n'est pas établi.", trompe: "Une question semble ne rien affirmer : on répond à ce qu'elle demande sans voir ce qu'elle suppose, et refuser de répondre paraît suspect." },
         ),
         fal(
           "Faux dilemme (fausse alternative)",
@@ -527,14 +589,16 @@ export const sophismes: Chapitre = {
           "Règle du **point de départ** : la disjonction « soit A soit B » est une prémisse qui n'est pas acceptable. Formellement, de $p ∨ q$ et $¬p$ on tire $q$ (syllogisme disjonctif, valide) : c'est la prémisse $p ∨ q$ qui est fausse.",
           "Le dilemme est **légitime** quand l'alternative est **exhaustive** : $p ∨ ¬p$ est une tautologie. Ou quand l'on démontre que les options sont les seules, par exemple parce que les autres sont exclues par une contrainte.",
           "Nomme l'option oubliée (« une troisième voie existe : étaler la baisse sur trois ans »). Pour un dilemme à deux branches, tu peux aussi le **retourner** (montre que l'une des branches mène à la thèse adverse).",
+          { forme: "Ou bien *A*, ou bien *B*. Pas *A*. Donc *B*. (D'autres options existent pourtant.)", trompe: "Deux options se pensent plus facilement que dix ; la forme est valide, et l'urgence (« il faut choisir ») dissuade de chercher la troisième voie." },
         ),
         fal(
           "Renversement de la charge de la preuve",
           "Exiger de l'autre qu'il réfute une affirmation au lieu de la prouver soi-même.",
           "« Je dis que ce complément améliore la mémoire. Prouvez-moi que ce n'est pas le cas ! »",
           "Règle de la **charge de la preuve** : celui qui avance un point de vue doit le défendre s'il en est requis.",
-          "La charge **se déplace** légitimement : quand une preuve initiale suffisante est avancée, c'est à l'autre de répondre. Le droit fixe des **présomptions** (innocent jusqu'à preuve contraire, bonne foi) qui répartissent la charge d'avance. La charge n'est pas toujours sur celui qui affirme, mais sur celui qui sort du statut présumé.",
+          "La charge **se déplace** légitimement quand une raison suffisante a été avancée, ou quand une présomption la fixe d'avance (innocence, bonne foi) : elle pèse sur qui s'écarte de la position présumée, non sur qui affirme par principe. Le détail est dans « Réfuter et répondre aux objections », section « La charge de la preuve ».",
           "« C'est à celui qui affirme d'établir ; je suis prêt à examiner ta preuve. » Demande quel genre de preuve te ferait changer d'avis, et quel genre ferait changer d'avis ton interlocuteur.",
+          { forme: "J'affirme *T*. Prouve-moi que *T* est faux ; sinon, *T* tient.", trompe: "Il est souvent plus difficile de montrer qu'une chose n'est pas que de l'affirmer ; celui qui ne réfute pas sur-le-champ paraît battu." },
         ),
         {
           b: "rem",
@@ -548,6 +612,7 @@ export const sophismes: Chapitre = {
           "Règle de **clôture** et de **charge de la preuve** : l'absence de réfutation ne vaut pas défense réussie.",
           "L'argument d'ignorance est **légitime** quand la recherche aurait **trouvé** la trace si le fait avait existé (« si le médicament avait cet effet secondaire, les essais l'auraient montré ») : voir le schéma d'ignorance du chapitre « Les schémas d'argumentation, un par un ».",
           "Demande : « A-t-on cherché ? Avec quelle sensibilité ? Un effet de cette taille aurait-il été détecté ? » Ajoute : « L'absence d'étude n'est pas une absence d'effet. » La charge de la preuve et ses déplacements sont traités dans le chapitre « Réfuter et répondre aux objections ».",
+          { forme: "Personne n'a prouvé que *T* est fausse. Donc *T* est vraie. (Ou : personne n'a prouvé *T* ; donc *T* est fausse.)", trompe: "L'absence de preuve contraire ressemble à une confirmation ; et quand une recherche sérieuse aurait dû trouver, elle en est vraiment une : cette forme légitime brouille la frontière." },
         ),
         {
           b: "piege",
@@ -569,18 +634,36 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : le schéma du gaspillage est appliqué sans demander si l'effort passé a une valeur pour la suite.",
           "Le gaspillage est un argument légitime quand l'effort passé **conserve de la valeur** pour la suite (ouvrage partiellement construit, savoir acquis, engagement envers des tiers).",
           "Pose la question de l'avenir : « Si nous partions de zéro aujourd'hui, choisirions-nous ce projet ? » Ce qui est dépensé est dépensé : décidons sur ce qui reste.",
+          { forme: "J'ai déjà investi *I* dans *X*. Donc je dois continuer *X*.", trompe: "Abandonner donne le sentiment de perdre ce qu'on a dépensé, et nous supportons mal les pertes ; continuer semble « rentabiliser » ce qui est déjà perdu." },
         ),
         {
           b: "h",
           t: "Protéger sa thèse contre toute objection",
         },
+        {
+          b: "p",
+          t: "Une thèse peut être mise à l'abri dès sa formulation (l'argument irréfutable), ou après coup, quand un contre-exemple la menace : on change la définition (le vrai Écossais), on réclame une exception (le plaidoyer spécial), on ajoute une hypothèse (le sauvetage *ad hoc*), on change les critères (déplacer les buts). Dans tous les cas, la thèse cesse de pouvoir perdre, donc de pouvoir rien affirmer qu'on puisse examiner.",
+        },
+        fal(
+          "Argument irréfutable (une thèse immunisée par construction)",
+          "Présenter comme un fait d'expérience une thèse formulée de telle sorte qu'aucune observation concevable ne puisse la démentir : chaque échec est d'avance expliqué par une clause de la thèse elle-même.",
+          "« Ce bracelet magnétique soulage la douleur de ceux qui y croient vraiment. — Il ne m'a rien fait. — C'est que tu n'y croyais pas assez. » On ne peut pas distinguer « le bracelet n'agit pas » de « je n'y crois pas assez » : aucune observation ne départage les deux.",
+          "Règle de l'**usage** et de la **charge de la preuve** : une thèse qui promet un effet observable doit dire ce qui la démentirait ; sinon elle n'affirme rien qu'on puisse examiner, et son défenseur n'a jamais à la retirer (règle de **clôture**). Karl Popper (*Conjectures et réfutations*, 1963) notait que l'irréfutabilité passe souvent pour une vertu d'une théorie, alors qu'elle est un défaut (voir « Réfutabilité, démarcation et critique de la falsification », section « Le problème de la démarcation et la pseudo-science », du domaine « Philosophie des sciences » (espace « Philosophie »)).",
+          "Beaucoup d'énoncés ne sont pas réfutables par l'observation sans être des sophismes : les vérités logiques et mathématiques, les principes moraux, les thèses métaphysiques ne prétendent pas prédire une expérience. Ils se discutent par d'autres moyens : la preuve, la cohérence, la comparaison avec les positions rivales (voir « Justifier une thèse : de la preuve à la démonstration dialectique »). Le sophisme est de présenter comme empirique (« ça marche ») une thèse qu'on a rendue sourde à toute expérience.",
+          "Demande ce qui distinguerait les deux cas : « Qu'observerait-on si le bracelet n'agissait pas ? Comment saurais-tu, avant l'essai, si quelqu'un y croit assez ? » Propose un test dont le critère est fixé à l'avance, par exemple un essai à l'aveugle où personne ne sait qui porte le vrai bracelet. Si aucun test n'est accepté, constate calmement que la thèse ne dit plus rien de vérifiable.",
+          {
+            forme: "*T* produit l'effet *E*, sauf si la condition *C* manque ; et l'on ne reconnaît que *C* manque qu'à l'absence de *E*.",
+            trompe: "La thèse ne perd jamais, ce qui ressemble à de la force ; chaque échec, loin de la gêner, semble la confirmer (« tu vois bien qu'il faut y croire »). Il faut un effort pour remarquer qu'une thèse qui s'accorde avec tout ne dit rien.",
+          },
+        ),
         fal(
           "« Aucun vrai Écossais »",
           "Quand un contre-exemple menace une généralisation, modifier après coup la définition pour l'exclure.",
           "« Aucun vrai Lyonnais ne mange de pizza à l'ananas. — Mon cousin, né à Lyon, en mange. — Alors ce n'est pas un vrai Lyonnais. »",
           "Règle du **point de départ** et de l'**usage** : une définition fixée après le contre-exemple, pour l'exclure, rend la thèse irréfutable, donc vide.",
-          "Préciser une définition **est** parfois légitime : Lakatos (*Preuves et réfutations*, 1976) a montré que les mathématiciens affinent leurs concepts devant les contre-exemples. La condition est que la modification soit **justifiée indépendamment** du contre-exemple, annoncée, et qu'elle laisse à la thèse un contenu.",
+          "Préciser une définition **est** parfois légitime : Lakatos (*Preuves et réfutations*, 1976) a montré que les mathématiciens affinent leurs concepts devant les contre-exemples. La condition est que la modification soit **justifiée indépendamment** du contre-exemple, annoncée, et qu'elle laisse à la thèse un contenu. Un second test juge la sous-catégorie elle-même : est-elle **prédictive** ? Si le critère qui définit les « vrais *X* » va de pair avec beaucoup d'autres traits, indépendants du contre-exemple (savoir que quelqu'un le remplit permet de deviner bien d'autres choses de lui), la sous-catégorie existe aussi objectivement que la catégorie large, et la distinguer n'est plus un sophisme. C'est l'idée des « espèces réelles » de John Stuart Mill (*Système de logique*, 1843) : des classes dont les membres partagent une foule de propriétés qu'aucune définition n'épuise. Une sous-catégorie qui ne regroupe rien d'autre que ceux qui confirment la thèse est taillée sur mesure.",
           "Demande le critère **avant** d'examiner les cas : « Qu'est-ce qui ferait de quelqu'un un vrai Lyonnais ? Qu'est-ce qui te ferait abandonner la thèse ? » Si rien ne le peut, la thèse n'affirme rien.",
+          { forme: "Aucun *X* ne fait *F*. — Voici un *X* qui fait *F*. — Alors ce n'est pas un vrai *X*.", trompe: "Toute catégorie a des cas typiques et des cas limites, et il paraît raisonnable de préciser ce qu'on entendait. Mais la précision arrive après le contre-exemple et ne sert qu'à l'écarter." },
         ),
         fal(
           "Plaidoyer spécial",
@@ -589,6 +672,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (le cas exceptionnel) et **règle de justice** : on traite autrement deux cas sans montrer de différence qui compte.",
           "Une exception **motivée et bornée** est légitime : le chien guide dans l'immeuble qui interdit les animaux.",
           "« Quel trait de ce cas justifie l'exception ? Si je trouve un autre cas qui a ce trait, doit-on lui accorder la même ? » Le test de la **symétrie** met le plaideur face à la règle qu'il a posée.",
+          { forme: "La règle *R* vaut pour tous. Mais mon cas *C* est différent. (On ne dit pas quel trait pertinent le distingue.)", trompe: "Chacun connaît mieux les particularités de son propre cas ; elles paraissent décisives à qui les vit, même quand elles ne changent rien à ce que vise la règle." },
         ),
         {
           b: "ex",
@@ -600,8 +684,9 @@ export const sophismes: Chapitre = {
           "Ajouter, après un échec, une hypothèse auxiliaire qui n'a d'autre justification que de sauver la thèse.",
           "Un horoscope promet une rencontre heureuse. Rien n'arrive : « Elle a eu lieu, mais tu ne l'as pas remarquée. »",
           "Règle de la **charge de la preuve** et de la **clôture** : un point de vue qui n'a pas résisté doit être retiré. Popper parlait de stratagèmes conventionnalistes, que ses successeurs ont appelés **stratagèmes immunisants**.",
-          "Une hypothèse auxiliaire est **légitime** si elle est **testable indépendamment** : en 1846, Le Verrier (et Adams) expliquent l'anomalie de l'orbite d'Uranus par une planète inconnue ; Neptune est trouvée à l'endroit prédit. En revanche, la planète Vulcain, proposée de même pour Mercure, n'a jamais été trouvée : l'anomalie a reçu une autre explication (la relativité générale).",
+          "Une hypothèse auxiliaire est **légitime** si elle est **testable indépendamment**, comme la planète inconnue postulée pour expliquer l'orbite d'Uranus, que l'on trouve en 1846 à l'endroit prédit : Neptune. L'histoire, et son contraire (Vulcain, jamais observée), est racontée dans « Évaluer un argument », exemple « Neptune réussit, Vulcain échoue » (section « Évaluer un témoignage, une autorité, une explication »).",
           "Demande : « Quel test indépendant pourrait montrer que ton hypothèse supplémentaire est fausse ? Qu'aurait-il fallu observer pour que tu abandonnes ta thèse ? »",
+          { forme: "*T* prédit *O*. On observe le contraire de *O*. J'ajoute *H*, qui explique l'échec et n'a pas d'autre appui. Donc *T* tient.", trompe: "Ajouter une hypothèse auxiliaire est une pratique normale des sciences : le sauvetage en a l'air, mais l'hypothèse ajoutée ne peut être mise à l'épreuve ailleurs." },
         ),
         fal(
           "Déplacer les buts",
@@ -610,6 +695,7 @@ export const sophismes: Chapitre = {
           "Règle de **clôture** : un point de vue défendu avec succès ne doit plus être mis en doute selon les mêmes critères.",
           "Préciser un critère est légitime quand on découvre que le critère annoncé était **mal défini**, à condition de le **dire** et de **justifier** le changement.",
           "Rappelle le critère convenu (« nous étions d'accord sur trois sources »), demande de le **fixer par écrit** et de dire ce qu'il manque exactement. Au besoin, fais-le noter avant de produire les preuves.",
+          { forme: "Montre-moi *C* et je l'admettrai. — Voici *C*. — Il me faut maintenant *C′*.", trompe: "Chaque nouvelle exigence, prise seule, paraît raisonnable (plus de rigueur, plus de neutralité) ; on ne voit pas qu'aucune preuve ne pourra jamais suffire." },
         ),
         {
           b: "ex",
@@ -623,6 +709,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** : la position médiane doit être justifiée comme les autres ; la place sur l'axe n'est pas un argument.",
           "Le milieu est légitime quand les **données** désignent une valeur intermédiaire (une dose optimale, un compromis de coût) ou quand la décision porte sur un partage de ressources.",
           "Place les positions sur un axe et demande : « Quelle donnée indique que l'optimum est au milieu ? » La modération n'est pas une preuve.",
+          { forme: "Les uns disent *A*, les autres *B*. Donc la vérité est entre *A* et *B*.", trompe: "La modération passe pour une vertu, et le compromis est souvent sage pour décider ensemble ; on confond ce qu'il est prudent de décider avec ce qui est vrai." },
         ),
         fal(
           "Pente glissante abusive",
@@ -631,6 +718,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : le schéma de la pente glissante est appliqué sans ses questions critiques (maillons, arrêts possibles, gravité du terme).",
           "La pente est **légitime** quand chaque maillon est étayé et qu'aucun arrêt n'est possible : voir le chapitre « Les schémas d'argumentation, un par un ».",
           "Demande le mécanisme de **chaque** pas : « Pourquoi le premier entraînerait-il le deuxième ? Qu'est-ce qui empêcherait de s'arrêter à une règle claire ? » Multiplie les probabilités : cinq maillons à 0,9 donnent 0,59. Quand on n'énonce que le terme de la chaîne (« tu seras malheureux toute ta vie »), c'est l'effet « peau de chagrin » : redescends la chaîne en demandant à chaque étape sa justification.",
+          { forme: "Si *A*, alors *B* ; si *B*, alors *C* ; et ainsi de suite jusqu'à *Z*, un désastre. Donc pas *A*. (Les maillons ne sont pas justifiés.)", trompe: "Chaque pas, pris seul, semble plausible, et la catastrophe finale fait peur ; on ne multiplie pas les probabilités des maillons, dont le produit s'effondre vite." },
         ),
         {
           b: "h",
@@ -656,6 +744,7 @@ export const sophismes: Chapitre = {
           "Règle de **validité** (après explicitation) et du **point de départ** : l'argument est un enthymème dont la prémisse manquante est une norme, non justifiée.",
           "Ajoute la prémisse normative **explicitement** : « on doit éviter les souffrances inutiles », « on doit faire ce que les autres espèces font » : l'argument devient valide, et la discussion se déplace sur la norme, où elle doit se faire.",
           "Demande la prémisse cachée : « Quelle règle te permet de passer de ce constat à cette obligation ? » Puis discute **cette règle**.",
+          { forme: "Les choses sont ainsi (un constat). Donc elles doivent être ainsi (une prescription).", trompe: "La norme manquante paraît évidente à qui la partage (« ce qui est naturel est bien ») ; on ne remarque pas qu'on est passé du constat à la prescription." },
         ),
         fal(
           "Appel à la nature (et à son contraire)",
@@ -664,6 +753,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** et de la **pertinence** : « naturel » n'est pas un critère de sécurité ni de valeur.",
           "Le naturel est un **indice** de longue expérience (des aliments consommés depuis des siècles) ou de la fonction d'un organe (la définition aristotélicienne par la fonction). C'est un indice faible.",
           "Donne des contre-exemples naturels dangereux (champignons, digitale) et demande de préciser le sens de « naturel ». Passe aux données (dose, effets mesurés).",
+          { forme: "*X* est naturel. Donc *X* est bon, ou sans danger. (Ou : *X* est artificiel ; donc *X* est mauvais.)", trompe: "« Naturel » évoque le sain, le pur, l'équilibre, et beaucoup de choses naturelles sont en effet bienfaisantes ; on oublie les poisons et les maladies, eux aussi naturels." },
         ),
         {
           b: "h",
@@ -676,6 +766,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** et de la **clôture** : on avance une position forte sans payer la charge, et la confiance n'est pas indexée sur les raisons.",
           "Le **fidéisme réfléchi** n'est pas ce sophisme : la foi comme confiance dans un témoignage, comme engagement pratique ou comme choix quand les raisons ne tranchent pas, s'argumente autrement (sur la fiabilité du témoin, l'enjeu, le coût de l'erreur). Le sophisme est la certitude affichée **malgré** l'aveu de raisons insuffisantes.",
           "Applique le test : « qu'est-ce qui me ferait baisser ma confiance ? » Si rien ne le peut, la confiance ne dépend pas des raisons. Demande quel degré de certitude l'autre juge justifié par ce qu'il vient de dire.",
+          { forme: "Je n'ai pas de preuve de *T* (ou les preuves vont contre). Pourtant je suis certain de *T*.", trompe: "L'assurance impressionne et se communique, et la constance dans une croyance est souvent admirée comme une fidélité." },
         ),
         fal(
           "Appel à l'improbabilité",
@@ -684,6 +775,7 @@ export const sophismes: Chapitre = {
           "Règle de la **clôture** et du **schéma d'argument** (meilleure explication) : une explication n'est préférable que si elle est **plus probable** que le hasard ou l'événement ordinaire ; sinon on remplace un mystère par un mystère plus grand. Voir « Évaluer un argument » pour la comparaison des explications.",
           "Une explication improbable peut être la meilleure quand toutes les autres le sont **encore moins** ; elle doit alors être testée, car un fait aussi étrange appelle des conséquences vérifiables.",
           "Compare les explications entre elles, non à zéro : « que vaut l'explication ordinaire (hasard, erreur, coutume) ? » Si aucune ne tient, suspends ton jugement : « on ne sait pas encore » est une réponse honnête.",
+          { forme: "*E* est très improbable et inexpliqué. Donc *X*, une cause extraordinaire, l'a produit.", trompe: "Un fait étrange semble exiger une cause étrange ; et il est inconfortable de dire « on ne sait pas » : une explication, même plus invraisemblable, rassure." },
         ),
         fal(
           "« À chacun sa vérité » (relativisme épistémologique)",
@@ -692,6 +784,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** et de la **clôture** : on se protège de toute objection en niant que les objections puissent compter. La thèse confond le **goût** (variable) et le **fait** (l'efficacité d'un traitement), que des méthodes départagent (essais contrôlés, reproductibilité). Elle est intenable dans la vie courante : personne ne traverse la rue selon « sa » vérité sur les voitures.",
           "Le relativisme est légitime pour les **goûts**, les conventions et tout ce qui se dit « d'un point de vue » (indexé à un cadre, une époque, un repère). Un désaccord de goût n'est pas un désaccord de fait.",
           "Distingue les deux sortes de désaccord, puis pose la question de la méthode : « qu'est-ce qui te ferait changer d'avis ? » Retourne la thèse : « toute vérité est relative » serait elle-même relative, et ne s'imposerait donc à personne (voir la rétorsion, dans « Réfuter et répondre aux objections »).",
+          { forme: "Tu crois *T*, je crois le contraire : à chacun sa vérité. Donc aucune objection ne peut m'atteindre.", trompe: "Il s'appuie sur une vertu réelle (la tolérance) et sur un fait réel (les goûts diffèrent), et il clôt la discussion sur un ton aimable." },
         ),
         fal(
           "Solution parfaite (nirvana) et utopisme",
@@ -700,6 +793,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** (comparaison) : la comparaison pertinente porte sur **l'état actuel** et les options réelles, non sur un idéal. Des deux côtés on viole l'exigence de peser gains et coûts.",
           "Exiger un gain **substantiel** avant de payer un coût élevé est raisonnable ; refuser une petite mesure peu coûteuse parce qu'elle est partielle ne l'est pas.",
           "Compare gains et coûts réels de **chaque** option, y compris ne rien faire : « de combien la situation s'améliore-t-elle, à quel prix, par rapport à l'état actuel ? »",
+          { forme: "La mesure *M* ne résout pas tout le problème. Donc *M* ne vaut rien. (Utopisme : le changement *U* supprimerait le problème ; donc il faut *U*, quel qu'en soit le prix.)", trompe: "On compare une mesure réelle à un idéal qu'elle n'atteindra jamais : l'idéal fait paraître dérisoire un vrai progrès, ou fait accepter un prix démesuré." },
         ),
         fal(
           "Précautionnisme et rassurisme",
@@ -708,6 +802,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (conséquences) : on pèse des conséquences sans en mesurer la probabilité, l'ampleur ni la dynamique.",
           "Le **principe de précaution** est légitime quand le risque est plausible, grave et irréversible, et que l'attente le laisserait grandir : il déplace la charge sur qui propose l'action (voir « Réfuter et répondre aux objections »). Minimiser un risque est légitime quand on a mesuré qu'il est petit.",
           "Demande les **probabilités**, les **amplitudes**, la **réversibilité** et la **dynamique** (stable ou croissant) du risque, puis compare-le au risque de l'option contraire.",
+          { forme: "Un risque est concevable. Donc refusons. (Rassurisme : ce risque est plus petit que tel autre ; donc ignorons-le.)", trompe: "Le premier s'appuie sur la prudence, le second sur le calme : deux attitudes estimables, qui dispensent de mesurer le risque (probabilité, ampleur, dynamique)." },
         ),
       ],
     },
@@ -726,6 +821,7 @@ export const sophismes: Chapitre = {
           "Règle de l'**usage** : la conclusion ne suit que si le terme garde son sens ; l'argument a en réalité quatre termes (sophisme dit « des quatre termes »).",
           "L'ambiguïté est **légitime** dans le jeu de mots, la métaphore, l'humour, ou quand le glissement de sens est **annoncé** et justifié. On peut même s'en servir pour **éclairer** (analogie), pourvu qu'on ne la fasse pas porter la conclusion.",
           "Demande de **définir** le terme, puis de vérifier qu'il garde ce sens dans chaque prémisse : « Au sens de la première phrase, la conclusion ne suit pas ; au sens de la seconde, la première prémisse est fausse. »",
+          { forme: "*M*, au premier sens, a la propriété *P*. *X* est *M*, au second sens. Donc *X* a *P*.", trompe: "Le mot est le même, et l'oreille suit le mot, non le sens ; le glissement se fait souvent entre deux phrases éloignées l'une de l'autre." },
         ),
         fal(
           "Amphibolie",
@@ -734,6 +830,7 @@ export const sophismes: Chapitre = {
           "Règle de l'**usage** et de la **prémisse implicite** : on prête à l'autre ou on s'attribue une lecture qui n'est pas la seule possible.",
           "Une phrase ambiguë n'est pas fautive en soi : le sophisme est de **tirer parti** de l'ambiguïté. L'ambiguïté dans un texte de loi se tranche par l'interprétation (but, travaux préparatoires).",
           "Expose les lectures possibles, puis demande lesquelles l'adversaire retient et pourquoi : grammaire, contexte, intention du texte.",
+          { forme: "La phrase *S* se lit de deux façons. Je retiens celle qui m'arrange, comme si c'était la seule.", trompe: "On lit spontanément une seule construction et l'on ne voit pas l'autre ; celui qui exploite l'ambiguïté peut toujours dire qu'il a « lu le texte »." },
         ),
         {
           b: "h",
@@ -759,6 +856,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** (après explicitation) : la prémisse implicite « la propriété se transmet des parties au tout (ou du tout aux parties) » est fausse pour cette propriété.",
           "Certaines propriétés se transmettent : le **poids** du tout est la somme des poids des parties ; toutes les pièces d'un meuble sont en chêne, donc le meuble est en chêne. On distingue les propriétés **additives** (poids), **héréditaires** (matière) et **émergentes** (harmonie, rentabilité). La méréologie étudie ce qu'on peut tirer des parties au tout (voir la logique « Méréologie »).",
           "Demande si la propriété est de celles qui se transmettent, avec un contre-exemple parallèle : « Onze excellents joueurs ne font pas toujours une excellente équipe ; un excellent pays n'a pas que des excellents habitants. »",
+          { forme: "Chaque partie a *P*. Donc le tout a *P*. (Division : le tout a *P* ; donc chaque partie a *P*.)", trompe: "Beaucoup de propriétés passent bien des parties au tout (le poids, la matière) ; on étend cette expérience à des propriétés qui ne passent pas." },
         ),
         fal(
           "Parties et tout : l'erreur de catégorie et son inverse",
@@ -767,6 +865,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** (après explicitation) et du **schéma d'argument** (cause) : on attribue la propriété ou le pouvoir causal au mauvais niveau. L'expression « erreur de catégorie » est prise ici au sens large ; elle n'est pas celle de Gilbert Ryle (*La notion d'esprit*, 1949), qui traite un concept d'un type logique comme s'il était d'un autre, par exemple chercher « l'université » en plus des facultés, des bibliothèques et des bâtiments.",
           "Les deux explications sont légitimes à leur niveau : un phénomène d'ensemble peut s'expliquer par les interactions entre parties (la fourmilière sans chef), et un choix individuel peut être réellement façonné par le milieu. Il faut montrer, cas par cas, quelle direction pèse le plus.",
           "Demande : « à quel niveau cette propriété existe-t-elle ? » Teste en retirant ou en remplaçant une partie (le tout garde-t-il sa propriété ?) et cherche les contraintes dans les deux sens. Pour ce qui se transmet ou non entre parties et tout, voir la fiche « Composition et division » ci-dessus.",
+          { forme: "Le tout a *P*. Donc une partie précise doit avoir *P*. (Inverse : ce choix d'une personne s'explique forcément par le système.)", trompe: "Nous cherchons spontanément un responsable unique (un chef, une cause) ; une organisation sans chef, ou un choix sans cause d'ensemble, nous semble improbable." },
         ),
         {
           b: "histoire",
@@ -778,8 +877,9 @@ export const sophismes: Chapitre = {
           "Définir un terme de façon à ce que la conclusion soit acquise, ou le redéfinir en cours de route sans le dire.",
           "Un assureur : « Un accident est un événement imprévisible. Votre fuite était prévisible : ce n'est donc pas un accident, et le contrat ne couvre rien. »",
           "Règle du **point de départ** et de l'**usage** : la définition est choisie pour la conclusion. Stevenson (1944) appelle **persuasives** les définitions qui, en prétendant décrire, orientent l'attitude.",
-          "Une **définition stipulative** est légitime quand on l'annonce et qu'on l'applique partout (« j'appellerai ici « accident » tout sinistre non voulu par l'assuré »). La définition lexicale suit l'usage reconnu.",
+          "Une **définition stipulative** est légitime quand on l'annonce et qu'on l'applique partout (« j'appellerai ici « accident » tout sinistre non voulu par l'assuré »). La définition lexicale suit l'usage reconnu. Même annoncée, pourtant, une redéfinition qui s'écarte beaucoup de l'usage crée souvent la confusion. « J'appelle drogue toute substance qui modifie l'humeur ; le café est donc une drogue. » La conclusion sera entendue au sens ordinaire (une substance dangereuse et interdite) : c'est une **équivoque** ; et l'on finira par reprocher à qui défend le café de « défendre la drogue » : c'est un **homme de paille**. Une stipulation honnête choisit, si elle le peut, un mot neuf, ou rappelle son sens à chaque emploi.",
           "Reviens à une définition que les deux parties reconnaissent (le dictionnaire, le texte du contrat), avant d'en tirer une conclusion. Teste la définition sur un cas non controversé.",
+          { forme: "Par définition, *M* veut dire *D* (une définition choisie pour la cause). Or *X* n'est pas *D*. Donc *X* n'est pas *M*.", trompe: "Une définition a l'air neutre et technique : on l'accepte au moment où elle est posée, sans voir qu'elle contient déjà la conclusion." },
         ),
         fal(
           "Sophisme du continuum (de la barbe, du tas)",
@@ -788,7 +888,16 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : l'inférence de « pas de frontière nette » à « pas de différence » est fausse. C'est le principe qui fait le **paradoxe du sorite** (Eubulide).",
           "Une frontière **vague** est une frontière réelle : il existe des cas clairs de part et d'autre. On peut refuser d'exiger un seuil net (logiques floues, supervaluationnisme, épistémicisme de Williamson : il n'y a pas de solution consensuelle, voir les logiques « Logique floue » et « Logiques multivaluées »).",
           "Prends des cas clairs aux deux bouts (midi, minuit). Reconnais qu'il existe une zone grise sans en conclure que tout se vaut, et propose des critères de degré.",
+          { forme: "Entre *A* et *B*, il n'y a pas de point de passage net. Donc il n'y a pas de différence entre *A* et *B*.", trompe: "Il est vrai qu'aucune frontière nette n'existe et que chaque petit pas est insignifiant ; l'argument glisse de « pas de ligne précise » à « pas de différence »." },
         ),
+        {
+          b: "ex",
+          titre: "le tas d'Eubulide, et un mot flou pour une décision tout ou rien",
+          t: [
+            "Le paradoxe : un grain de sable ne fait pas un tas ; ajouter un grain à ce qui n'est pas un tas n'en fait jamais un ; donc aucun nombre de grains ne fait un tas. Chaque prémisse paraît vraie, la conclusion est fausse. Une des réponses, celle des théories par degrés, **reformule la seconde prémisse** : ajouter un grain ne fait pas passer de « non-tas » à « tas », il rend « c'est un tas » un tout petit peu plus vrai ; chaque prémisse est presque vraie, et mille presque-vérités enchaînées ne transmettent plus rien. Ce n'est qu'une solution parmi d'autres (voir « Le vague et les degrés », définition « le sorite en degrés », dans la logique « Logique floue »).",
+            "La leçon pratique est ailleurs. Une piscine offre l'entrée gratuite « aux enfants », sans fixer d'âge. Un garçon de dix-sept ans réclame la gratuité : « Où que vous placiez la limite entre l'enfance et l'âge adulte, elle sera arbitraire. » Il a raison sur la limite et tort sur la conséquence : il y a bien une différence entre un enfant et un adulte. Mais la première faute est celle de la piscine, qui a suspendu une décision tout ou rien (payer ou non) à un mot flou. Quand la décision est binaire, il faut un **seuil net**, même un peu arbitraire : sa place exacte importe moins que son existence, et un seuil arbitraire n'est pas pour autant injustifié.",
+          ],
+        },
         fal(
           "L'homme masqué (substitution dans un contexte de savoir)",
           "Remplacer dans une phrase un terme par un autre qui désigne la même chose, alors que le contexte (savoir, croyance, désir) interdit cette substitution.",
@@ -796,6 +905,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : l'inférence suppose que « sait que… » est extensionnel, c'est-à-dire que des termes de même référence y sont interchangeables. Ce n'est pas le cas des contextes intensionnels.",
           "La substitution est valide dans les contextes **extensionnels** (« Marie est médecin » donne « la voisine est médecin »). Voir la logique « Logique épistémique » pour la sémantique du savoir.",
           "Montre que la substitution change le sens : « Lois Lane sait que Superman vole ; Superman est Clark Kent ; ce n'est pas pour autant qu'elle sait que Clark Kent vole. »",
+          { forme: "*S* sait que *a* est *P*. Or *a* est *b*. Donc *S* sait que *b* est *P*.", trompe: "Remplacer un nom par un autre nom de la même chose marche partout ailleurs (« Marie est médecin » donne « la voisine est médecin ») ; on oublie que « savoir que » dépend de la manière de désigner." },
         ),
         fal(
           "Réification",
@@ -804,6 +914,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** (après explicitation) : on passe de « le modèle dit » à « la chose est ». C'est un mélange des niveaux du modèle et du réel, voisin de la confusion entre ce que l'on sait d'une chose et la chose elle-même (niveaux épistémique et ontologique, comme dans l'homme masqué).",
           "Un modèle est un **outil légitime** pour décider, quand on sait ce qu'il laisse de côté et qu'on le dit ; ses prédictions peuvent être testées.",
           "Pose la question critique : « que laisse de côté ce modèle ? » Cherche un cas où l'indicateur est bon et la chose mauvaise, ou l'inverse.",
+          { forme: "L'indicateur (ou le modèle) dit *P*. Donc la chose est *P*.", trompe: "Un chiffre ou un modèle paraît objectif et précis ; on oublie ce qu'il laisse de côté, alors qu'il a été conçu pour simplifier." },
         ),
         fal(
           "Langage obscur : jargon et métaphore déguisée",
@@ -812,6 +923,7 @@ export const sophismes: Chapitre = {
           "Règle de l'**usage** : plus le message est obscur, plus il admet d'interprétations. Chaque auditeur comprend à sa façon ; le contradicteur ne peut réfuter sans risquer de réfuter une version qu'on n'a pas voulue (**homme de paille**), et l'adepte a l'impression d'avoir compris quelque chose. C'est l'une des manœuvres du « flot de paroles » (voir « Débattre : l'art de la controverse »).",
           "Le vocabulaire technique est **légitime** dans son domaine, quand il est défini ; une métaphore éclaire quand elle est annoncée comme telle et ne porte pas la conclusion.",
           "Demande une reformulation en mots courants, puis un **exemple qui permettrait de se tromper** : « qu'observerait-on si c'était faux ? » Ne feins pas de comprendre.",
+          { forme: "Un énoncé dont le sens n'est pas fixé, qu'on ne peut donc ni vérifier ni réfuter, est présenté comme une raison de *T*.", trompe: "L'obscurité passe pour de la profondeur : chacun y met le sens qui lui convient, et personne n'ose avouer qu'il n'a pas compris." },
         ),
         fal(
           "Surinterprétation sémantique (étymologie, jeu de mots, numérologie)",
@@ -820,6 +932,7 @@ export const sophismes: Chapitre = {
           "Règle de la **pertinence** : une étymologie renseigne sur l'histoire d'un mot, non sur la nature de ce qu'il désigne (c'est le **sophisme étymologique**). « Muscle » vient du latin *musculus*, « petite souris » : cela ne dit rien des muscles.",
           "L'étymologie est utile pour **comprendre l'histoire d'un concept** et repérer un glissement de sens ; elle reste une indication à vérifier, jamais une preuve sur la chose.",
           "Demande : « quel lien y a-t-il entre l'histoire du mot et la chose ? » Montre un autre mot, de même étymologie, qui ne vérifie pas la thèse, ou une même chose désignée par des mots d'origines différentes.",
+          { forme: "Le mot *M* (son origine, sa sonorité, sa valeur numérique) évoque *E*. Donc la chose que *M* désigne est *E*.", trompe: "Le rapprochement de mots surprend et donne l'impression d'un secret découvert : le plaisir de la trouvaille tient lieu de preuve." },
         ),
         fal(
           "Abstraction en cascade (et effet « peau de chagrin »)",
@@ -828,6 +941,7 @@ export const sophismes: Chapitre = {
           "Deux fautes. (1) Beaucoup de catégories sont **graduelles** : « avoir tenu un propos raciste » n'est pas « être raciste », et l'appartenance n'est pas binaire. (2) Des pas probables à 90 % chacun donnent, par multiplication, une chaîne bien moins probable : quatre pas donnent 0,9 × 0,9 × 0,9 × 0,9 = 0,6561, soit environ 66 %. La mécanique est celle de la pente glissante abusive (voir cette fiche).",
           "Une chaîne d'imputation est légitime quand **chaque maillon** est étayé et son degré dit : on distingue l'imputation fondée de l'imputation en chaîne.",
           "Redescends la chaîne pas à pas et demande, pour chaque maillon, la justification, la probabilité ou le degré : « de A à B, sur quoi repose le passage ? »",
+          { forme: "*a* est dans *A* ; *A* est dans *B* ; *B* est dans *C*. Donc *a* est sûrement dans *C*. (Chaque appartenance n'est pourtant que probable ou partielle.)", trompe: "Chaque pas paraît évident pris seul, et souvent seule la conclusion est dite ; la logique des classes, valide quand l'appartenance est nette, prête son autorité à une chaîne de passages incertains." },
         ),
       ],
     },
@@ -850,6 +964,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : l'exemple ne soutient la généralisation qu'avec un échantillon suffisant et typique.",
           "L'induction est **légitime** avec un échantillon assez grand et tiré au hasard. Pour une proportion, la marge d'erreur approximative à 95 % est de l'ordre de 1/√n : pour n = 400, environ 5 points ; pour n = 1 000, environ 3 points.",
           "Demande la **taille** et le **mode de sélection** de l'échantillon ; propose un contre-exemple et l'ordre de grandeur de l'incertitude.",
+          { forme: "Quelques *X* observés ont *P*. Donc tous les *X*, ou la plupart, ont *P*. (L'échantillon est trop petit.)", trompe: "Quelques cas vécus ou proches parlent plus que des statistiques, et notre esprit généralise vite, ce qui est souvent utile et parfois faux." },
         ),
         fal(
           "Biais d'échantillonnage",
@@ -858,6 +973,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : l'échantillon n'est pas représentatif de la population visée.",
           "Un échantillon **volontairement ciblé** est légitime pour une question qui porte sur ce groupe (un sondage auprès des abonnés pour savoir ce que pensent les abonnés).",
           "Demande qui a été interrogé, comment, et qui manque. Le nombre de réponses ne remplace pas le tirage.",
+          { forme: "Dans l'échantillon, choisi autrement qu'au hasard, *P* domine. Donc *P* domine dans toute la population.", trompe: "Le grand nombre de réponses impressionne et masque la manière dont elles ont été recueillies : on oublie de demander qui n'a pas été interrogé." },
         ),
         fal(
           "Cueillette de cerises",
@@ -866,6 +982,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (l'exemple) et de la **suffisance** : le tri des données est lui-même un argument, jamais annoncé.",
           "On peut **choisir des cas typiques** pour illustrer un résultat déjà établi sur l'ensemble, à condition de le dire.",
           "Demande : « Combien de cas au total ? Combien soutiennent ta thèse, combien la contredisent ? » Cherche les données absentes et la source complète.",
+          { forme: "Voici des cas favorables à *T*, et seulement eux. Donc *T*.", trompe: "Chaque cas montré est réel et vérifiable ; ce qui manque ne se voit pas, et l'on juge sur ce qu'on nous présente." },
         ),
         fal(
           "Tireur d'élite texan",
@@ -874,6 +991,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : une hypothèse est confirmée par des données **différentes** de celles qui l'ont suggérée. Une hypothèse formulée après coup n'a pas été testée.",
           "Les groupes inattendus **suggèrent** des hypothèses : ils sont un point de départ légitime, pourvu qu'on les teste ensuite sur d'autres données.",
           "Demande : « Avais-tu formulé cette hypothèse avant de voir les données ? Combien d'autres regroupements aurais-tu pu remarquer ? » Propose de tester sur un nouvel échantillon.",
+          { forme: "Je cherche dans les données un regroupement, je le trouve, et je le présente comme ce que mon hypothèse prédisait.", trompe: "Nous voyons des motifs partout, même dans le hasard ; un regroupement frappe, et l'on oublie combien d'autres on aurait pu remarquer." },
         ),
         fal(
           "Biais du survivant",
@@ -882,6 +1000,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : l'échantillon est filtré par ce qu'on cherche à expliquer.",
           "Le survivant est **légitime** quand la question est celle des survivants (qu'ont en commun les entreprises qui durent ?). Le sophisme tient à l'omission de la sélection.",
           "Demande : « Que sont devenus ceux qu'on ne voit pas ? » Cherche les cas éliminés avant l'observation.",
+          { forme: "Ceux qui ont passé la sélection ont *P*. Donc *P* fait passer la sélection.", trompe: "Seuls les survivants sont visibles et racontent leur histoire ; les éliminés ne témoignent pas." },
         ),
         {
           b: "h",
@@ -894,6 +1013,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** (calcul) : c'est le théorème de Bayes qui est violé, la probabilité d'avoir la maladie sachant le test est confondue avec celle d'un test positif sachant la maladie.",
           "L'indice est un excellent guide quand la **fréquence de base** est élevée, ou quand des tests successifs et indépendants se cumulent : le taux de base compte autant que la qualité du test.",
           "Raisonne en **fréquences** naturelles (« sur 100 000 personnes… ») plutôt qu'en pourcentages, comme dans le chapitre « Évaluer un argument ». Demande : « Combien de personnes dans cette population ont la propriété avant tout test ? »",
+          { forme: "Le test est très fiable. Il est positif. Donc *H* est très probable. (On ne regarde pas si *H* est rare.)", trompe: "La fiabilité du test est un chiffre précis et parlant ; la fréquence de départ est abstraite et semble sans rapport avec le cas qu'on a sous les yeux." },
         ),
         fal(
           "Sophisme du procureur",
@@ -902,6 +1022,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : *P*(preuve | innocent) n'est pas *P*(innocent | preuve). Dans l'affaire Sally Clark (condamnée en 1999, acquittée en 2003 en appel), on avait avancé « une chance sur 73 millions » que deux enfants d'une même famille meurent de mort subite, en élevant au carré une probabilité de 1/8 543 comme si les deux événements étaient indépendants : une seconde erreur, car la génétique ou l'environnement familial les lie.",
           "La preuve génétique est un indice **fort** dès qu'elle s'ajoute à d'autres éléments qui ont réduit la population des suspects : le raisonnement bayésien combine tous les indices.",
           "Distingue les deux probabilités, nomme la population de référence et demande le **rapport de vraisemblance** : combien de fois la preuve est-elle plus probable si l'accusé est coupable que s'il est innocent ?",
+          { forme: "Si l'accusé était innocent, cette preuve serait très improbable. Donc il est très improbable qu'il soit innocent.", trompe: "Les deux phrases se ressemblent et l'oreille les confond ; le chiffre minuscule (« un sur un million ») frappe et semble parler de l'accusé lui-même." },
         ),
         {
           b: "rem",
@@ -915,6 +1036,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : *P*(A et B) ≤ *P*(A) : une conjonction n'est jamais plus probable que l'un de ses conjoints. Le détail ajouté rend le récit plus plausible, non plus probable.",
           "Une conjonction peut être plus **informative** et mieux **confirmée** sans être plus probable. La plausibilité narrative est une qualité d'une explication, non une probabilité.",
           "Pose la question sous forme de **fréquence** (« sur cent personnes comme Linda… ») ; montre que (b) est un cas particulier de (a). Du même ordre : enchaîner cinq inférences à 0,9 chacune ne donne que 0,59 de probabilité d'ensemble (voir « Évaluer un argument »).",
+          { forme: "*A* et *B* ensemble sont plus probables que *A* seul.", trompe: "Un détail qui colle au portrait rend le récit plus cohérent, donc plus crédible : on juge la ressemblance au portrait au lieu de la probabilité (l'heuristique de représentativité de Tversky et Kahneman)." },
         ),
         fal(
           "Sophisme du joueur et « main chaude »",
@@ -923,6 +1045,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : des tirages indépendants n'ont pas de mémoire ; la probabilité du onzième est 1/2 quel que soit le passé.",
           "Quand les événements ne sont **pas indépendants** (tirage sans remise, forme d'un athlète, mauvais temps persistant), le passé informe. Gilovich, Vallone et Tversky (1985) ont soutenu que la « main chaude » au basket était illusoire ; Miller et Sanjurjo (2018) ont montré que leur analyse comportait un biais et qu'un effet existe peut-être. La question est empirique, non de logique.",
           "Demande si les événements sont indépendants : pour une pièce, oui, et la probabilité du suivant est 1/2. Distingue la fréquence **à long terme** (qui tend vers 1/2) de la fréquence du prochain tirage.",
+          { forme: "Après une série de *A*, *B* est dû (joueur). Après une série de *A*, *A* va continuer (main chaude).", trompe: "Nous attendons que le hasard « s'équilibre » même sur de courtes séries, ou nous voyons des tendances dans des suites qui n'en ont pas." },
         ),
         fal(
           "Régression vers la moyenne",
@@ -931,6 +1054,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (cause à effet) : on ignore l'explication concurrente (le simple retour à la moyenne).",
           "La régression n'exclut pas un effet réel : une comparaison avec un **groupe témoin** non réprimandé permet de le mesurer.",
           "Demande : « Que se serait-il passé sans l'intervention ? As-tu un groupe de comparaison ? »",
+          { forme: "Après un résultat extrême, on a fait *I*. Le résultat suivant est plus ordinaire. Donc *I* a marché.", trompe: "On intervient justement après les extrêmes, qui sont le plus souvent suivis de valeurs plus ordinaires : l'amélioration a lieu, et l'on en crédite l'intervention." },
         ),
         {
           b: "h",
@@ -943,6 +1067,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (cause à effet) : la succession est une condition nécessaire de la cause (la cause précède l'effet), non suffisante. Aristote l'appelle la non-cause prise pour cause.",
           "Une **chronologie** est un indice causal, surtout avec un mécanisme plausible, un début net et l'absence d'autres explications (critère de temporalité de Hill).",
           "Demande le mécanisme et la comparaison : « Que se passe-t-il ailleurs, chez les autres ? Quels autres changements ont eu lieu ? » La méthode positive pour établir une cause est dans le chapitre « Évaluer un argument ».",
+          { forme: "*A* est arrivé, puis *B*. Donc *A* a causé *B*.", trompe: "La cause précède bien l'effet, et l'esprit relie spontanément ce qui se suit : la succession est un vrai indice, qu'on prend pour une preuve." },
         ),
         fal(
           "*Cum hoc ergo propter hoc* (avec donc à cause de) et inversion de causalité",
@@ -951,6 +1076,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : la corrélation n'est pas la cause ; trois explications concurrentes (cause inverse, cause commune, hasard) ne sont pas examinées.",
           "La corrélation est un **indice** : un grand nombre d'études concordantes, un gradient dose-effet, un mécanisme et un essai randomisé la transforment en preuve de cause.",
           "Demande dans quel sens va le lien, si une troisième variable explique les deux, si l'association tient sur d'autres données. L'**expérience contrôlée** tranche.",
+          { forme: "*A* et *B* varient ensemble. Donc *A* cause *B*.", trompe: "Une corrélation chiffrée a l'air scientifique, et l'on choisit le sens du lien qui raconte la meilleure histoire." },
         ),
         {
           b: "rem",
@@ -964,6 +1090,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : une cause **nécessaire** ou **suffisante** est confondue avec une cause **contributive**.",
           "Une cause peut être **dominante** : on peut dire que l'une des causes pèse plus que les autres si la comparaison est faite avec des données.",
           "Liste les autres facteurs et demande leur poids : « Quelle part de l'effet attribues-tu à ce facteur ? »",
+          { forme: "*C* a contribué à *E*. Donc *C* est la cause de *E*.", trompe: "Une cause unique fait un récit simple, un responsable désigné, un remède unique ; plusieurs causes mêlées sont difficiles à penser ensemble." },
         ),
         fal(
           "Effet « atchoum » (coïncidence prise pour corrélation)",
@@ -972,6 +1099,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (cause) : un seul cas ne fait pas une régularité. Richard Monvoisin lui donne le nom d'« atchoum » pour éviter la locution latine ; l'idée de « synchronicité » (Jung), qui donne un sens à la coïncidence, ne change pas la faute.",
           "Une coïncidence peut être le **premier signe** d'une cause réelle : elle devient un indice quand elle se répète dans des conditions contrôlées.",
           "Demande : « combien de fois cela s'est-il produit ensemble, et combien de fois chacun s'est-il produit sans l'autre ? » Évalue la probabilité qu'une telle coïncidence arrive par hasard.",
+          { forme: "*A* et *B* sont arrivés ensemble une fois. Donc *A* et *B* sont liés.", trompe: "La coïncidence frappe la mémoire, alors que les innombrables fois où *A* arrive sans *B* passent inaperçues." },
         ),
         fal(
           "Prophétie autoréalisatrice",
@@ -980,6 +1108,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (prédiction) et du **point de départ** : on présente l'événement comme la **confirmation** de l'annonce, alors que c'est l'annonce qui l'a causé ; la conclusion était déjà dans la manière d'agir, d'où une parenté avec la pétition de principe.",
           "Une prévision peut être **exacte et fondée** sans être autoréalisatrice (l'annonce d'un orage ne le provoque pas). Une prophétie autoréalisatrice peut aussi être assumée comme telle : un objectif annoncé qui mobilise une équipe.",
           "Demande : « l'événement aurait-il eu lieu sans l'annonce ? » Compare avec des cas où l'annonce n'a pas été faite ou pas crue.",
+          { forme: "On annonce *E*. Parce qu'ils y croient, les gens agissent de façon à produire *E*. *E* arrive, et l'on en conclut que l'annonce était une bonne prévision.", trompe: "L'événement arrive bel et bien : la prédiction paraît confirmée, et l'on ne voit pas que l'annonce elle-même en est la cause." },
         ),
         fal(
           "Prophétie autodestructrice",
@@ -988,6 +1117,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (cause) : l'absence de l'événement ne prouve pas que l'alerte était fausse (c'est le **paradoxe de la prévention**) ; on ne compare pas à ce qui se serait passé sans mesures.",
           "Une alerte peut vraiment être **exagérée** : elle se juge à la qualité de son modèle, de ses hypothèses, et à ce qu'ont observé d'autres régions ou périodes sans mesures.",
           "Compare au **scénario sans mesures** : modèles, régions sans mesures, précédents. Demande : « qu'aurait-on dû observer si l'alerte était fausse ? »",
+          { forme: "On annonce *E*. On prend des mesures pour l'empêcher. *E* n'arrive pas, et l'on en conclut que l'annonce était fausse.", trompe: "Ce qui n'arrive pas ne se voit pas : la réussite d'une prévention ressemble à une fausse alerte." },
         ),
         fal(
           "Ignorer la structure (« modo hoc »)",
@@ -996,6 +1126,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** (après explicitation) : on suppose les éléments interchangeables. Dans un système complexe, certains cataclysmes le perturbent à peine, alors qu'un dérèglement mineur mais ciblé peut le détruire.",
           "Pour des éléments vraiment **interchangeables** (les litres d'un réservoir), raisonner en quantité est exact.",
           "Pose la question critique : « les éléments sont-ils interchangeables, ou jouent-ils des rôles critiques ? » Cherche l'élément dont la perte fait tout tomber.",
+          { forme: "Il ne manque que *n* % des éléments. Donc l'ensemble n'est diminué que de *n* %.", trompe: "Le pourcentage est simple et rassurant ; raisonner sur l'arrangement exige de connaître le rôle de chaque pièce." },
         ),
         fal(
           "Responsabilité fallacieuse (bouc émissaire et blanchiment)",
@@ -1004,6 +1135,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** (cause) : mesurer une responsabilité suppose deux questions, que pouvait-on raisonnablement **prévoir** ? quel **effort** aurait suffi ? Le bouc émissaire gonfle le pouvoir de l'accusé, le blanchiment gonfle le coût de l'effort. Ces fautes naissent d'arguments causaux fallacieux.",
           "Un reproche est **fondé** quand la conséquence était prévisible et qu'un effort raisonnable l'aurait évitée ; une excuse est fondée quand l'effort requis était réellement hors de portée.",
           "Pose les deux questions, avec des faits : « qu'était-il raisonnable d'anticiper ? Quel effort précis aurait changé le résultat, et à quel coût ? »",
+          { forme: "*E* est arrivé ; un petit effort de *A* l'aurait évité ; donc *A* est coupable (bouc émissaire). Seul un effort énorme aurait évité *E* ; donc *A* n'y est pour rien (blanchiment).", trompe: "Après coup, on connaît le résultat et tout semble avoir été prévisible (le biais rétrospectif) ; dans l'autre sens, on grossit l'effort pour se dispenser de le faire." },
         ),
         {
           b: "rem",
@@ -1027,6 +1159,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** et de **liberté** : le temps de réponse nécessaire excède le temps de parole ; l'asymétrie d'effort est telle que l'adversaire ne peut répondre à tout.",
           "Aucune. Une liste de points est légitime si chaque point est étayé et si l'on permet l'examen, un par un.",
           "Ne cours pas derrière chaque affirmation : regroupe, réfute à fond les deux ou trois points décisifs et demande son meilleur argument. Le détail des parades (regrouper, exiger les sources, expliquer au tiers) est dans « Débattre : l'art de la controverse ».",
+          { forme: "Voici vingt affirmations. Tu n'as répondu qu'à trois. Donc les dix-sept autres tiennent.", trompe: "Le nombre impressionne, et une affirmation sans réponse passe pour une concession ; or réfuter prend bien plus de temps qu'affirmer." },
         ),
         fal(
           "Motte et bailey (tertre et donjon)",
@@ -1035,6 +1168,7 @@ export const sophismes: Chapitre = {
           "Règle du **point de vue** : celui qui avance un point de vue doit le défendre tel qu'il l'a avancé ; en changeant de point de vue il esquive la charge de la preuve.",
           "On peut **préciser** sa thèse devant une objection, à condition de le **dire** : « je retire la version forte, je maintiens la faible ».",
           "Demande à l'adversaire de **choisir** : « Défends-tu la thèse forte ou la thèse faible ? » S'il choisit la faible, note qu'il a abandonné la forte ; s'il choisit la forte, discute-la. Écris les deux formulations.",
+          { forme: "J'avance *T*, forte. Attaqué, je me replie sur *t*, faible et évidente. L'attaque passée, je reviens à *T*.", trompe: "Les deux thèses emploient souvent les mêmes mots ; celui qui attaque *T* semble attaquer l'évidence *t*, et passe pour un homme de mauvaise foi." },
         ),
         fal(
           "Appel à Galilée",
@@ -1043,6 +1177,7 @@ export const sophismes: Chapitre = {
           "Règle du **schéma d'argument** : on invoque un schéma (comparaison avec un précédent) sans ses questions critiques ; la proposition « rejeté donc juste » est fausse. Carl Sagan ironisait : on a aussi ri de Bozo le clown.",
           "Une thèse minoritaire peut être juste : l'histoire en donne des exemples. Ce qui la rend défendable, ce sont ses **preuves**, non le rejet qu'elle subit.",
           "Rappelle que Galilée avait des observations reproductibles, et demande les tiennes : « Quelles preuves ? Quelle expérience peut te donner tort ? »",
+          { forme: "On rejette *T*. On rejetait aussi Galilée, qui avait raison. Donc *T* est juste.", trompe: "L'histoire du savant persécuté touche et flatte le rôle de l'incompris ; elle fait oublier tous les rejetés qui avaient tort." },
         ),
         fal(
           "Appel au sophisme (le sophisme du sophisme)",
@@ -1051,6 +1186,7 @@ export const sophismes: Chapitre = {
           "Règle de la **validité** : de « l'argument est mauvais » on ne tire pas « la conclusion est fausse » : elle peut être soutenue par d'autres raisons.",
           "Montrer qu'un argument est mauvais est légitime ; cela **déplace la charge de la preuve** vers celui qui défend la thèse.",
           "Dis : « Tu as raison de dire que cet argument est faible ; reste à examiner si la conclusion peut être soutenue autrement. » Propose les meilleurs arguments pour la thèse.",
+          { forme: "Ton argument pour *T* est fallacieux. Donc *T* est fausse.", trompe: "Démonter un argument donne le sentiment d'avoir gagné le débat ; on oublie que la thèse pouvait avoir d'autres appuis." },
         ),
         fal(
           "Répétition (*ad nauseam*)",
@@ -1059,6 +1195,7 @@ export const sophismes: Chapitre = {
           "Règle de la **charge de la preuve** : la répétition ne fournit aucune raison supplémentaire. Elle joue sur l'effet de familiarité (ce qu'on a souvent entendu paraît vrai).",
           "Répéter une **conclusion** à la fin d'un exposé (la péroraison) est un procédé légitime de rhétorique : il récapitule, il n'établit pas.",
           "Fais constater : « Tu as redit ta thèse trois fois ; je n'ai entendu aucune raison nouvelle. Quelle est la raison ? » Note-la au compte rendu.",
+          { forme: "*T*. *T*. *T*. (Aucune raison nouvelle n'est donnée.)", trompe: "Ce qu'on entend souvent devient familier, et le familier paraît vrai : c'est l'effet de vérité illusoire, étudié par les psychologues depuis la fin des années 1970." },
         ),
       ],
     },
@@ -1140,6 +1277,8 @@ export const sophismes: Chapitre = {
             "Un sophisme est un argument qui paraît bon sans l'être : il viole une règle de la discussion critique. Invalide n'est pas fallacieux, et fallacieux n'est pas invalide.",
             "Les treize sophismes d'Aristote : six dans l'expression (homonymie, amphibolie, composition, division, accentuation, forme d'expression), sept hors de l'expression (accident, *secundum quid*, ignorance de la réfutation, pétition de principe, conséquent, non-cause, questions multiples). Les arabes en font des fautes de *lafẓ* et de *maʿnā*.",
             "Presque chaque sophisme a une **forme légitime** : le schéma sans ses questions critiques en est la version fautive.",
+            "Chaque sophisme a **sa forme** (un squelette qu'on reconnaît sous d'autres habits) et **une raison de tromper** (il ressemble à un bon argument, ou il flatte un penchant) : on le commet souvent de bonne foi.",
+            "Une thèse qu'aucune observation ne peut démentir (l'**argument irréfutable**) ne dit rien de vérifiable ; ce n'est un sophisme que si elle se présente comme un fait d'expérience.",
             "Répondre : prémisse cachée, critère nommé, analogie parallèle, question critique, reformulation, concession et recentrage.",
             "Pertinence : hors sujet, diversion, homme de paille, force, pitié, peuple, autorité, personne, tradition. Présomption : pétition, question piège, faux dilemme, charge de la preuve, ignorance, immunisation. Langage : équivoque, amphibolie, composition, définition, continuum, substitution. Données : échantillon, base, conjonction, cause. Procédés : mitraille, motte et bailey, Galilée, répétition.",
             "Ne confonds pas appel à la nature, sophisme naturaliste de Moore et loi de Hume.",
@@ -1510,5 +1649,75 @@ export const sophismes: Chapitre = {
     ]),
     vf("g79", 2, ["homonymie"], "Le mot « aucun » a toujours eu en français un sens négatif.", false, "En ancien français, et dans « d'aucuns », il garde le sens de « quelqu'un, quelques-uns ». Deux interlocuteurs peuvent croire s'accorder sur un mot qu'ils n'entendent pas de la même façon : d'où l'intérêt de fixer le sens avant de discuter."),
     vf("g51", 2, ["cascade"], "L'effet « peau de chagrin » consiste à n'énoncer que le bout d'une chaîne d'appartenances (« M est raciste »), en laissant le public reconstituer à rebours le chemin qui y mène.", true, "C'est la manœuvre : la conclusion finale seule est entendue, et les maillons (propos, amitié, appartenance) ne sont ni exhibés ni justifiés. On y répond en redescendant la chaîne pas à pas."),
+
+    qcm("g82", 1, ["irrefutable"], "« Ce porte-bonheur protège ceux qui le portent avec une confiance sincère ; s'il t'arrive malheur, c'est que ta confiance faiblissait. » Quel est le défaut ?", [
+      o("Un argument irréfutable : tout échec est expliqué d'avance par une clause de la thèse, si bien qu'aucune observation ne peut la démentir.", "On ne peut pas distinguer « le porte-bonheur n'agit pas » de « ta confiance faiblissait » : la thèse s'accorde avec tout, donc ne dit rien de vérifiable.", true),
+      o("Une pente glissante.", "Aucune chaîne de conséquences n'est annoncée."),
+      o("Un appel au peuple.", "Personne n'invoque le nombre de ceux qui y croient."),
+    ]),
+    vf("g96", 1, ["pertinence"], "L'homme de paille trompe d'autant mieux que la réfutation de la version déformée est souvent réelle.", true, "La caricature est vraiment réfutée ; ce qui est faux, c'est le passage à la thèse réelle, qui n'a pas été touchée. Le public, qui n'a pas toujours entendu la thèse exacte, voit une victoire."),
+    qcm("g91", 1, ["personne"], "Quelle est la forme de l'*ad hominem* ?", [
+      o("*A* soutient *T* ; *A* a tel défaut ; donc *T* est fausse.", "On passe d'un trait de la personne à la fausseté de sa thèse.", true),
+      o("Beaucoup de gens croient *T* ; donc *T* est vraie.", "C'est la forme de l'appel au peuple."),
+      o("Si *T* était vraie, ce serait terrible ; donc *T* est fausse.", "C'est la forme de l'appel aux conséquences."),
+    ]),
+    qcm("g88", 2, ["langage"], "Une piscine offre l'entrée gratuite « aux enfants », sans fixer d'âge. Un garçon de dix-sept ans la réclame : « toute limite serait arbitraire ». Que retenir ?", [
+      o("Il a tort de conclure qu'il n'y a pas de différence entre un enfant et un adulte ; mais la première faute est celle de la piscine, qui a lié une décision tout ou rien à un mot flou : il fallait un seuil net.", "L'absence de frontière précise ne supprime pas la différence (sophisme du continuum) ; et une décision binaire demande un seuil, même un peu arbitraire.", true),
+      o("Il a raison : puisque toute limite est arbitraire, il n'y a pas de différence entre un enfant et un adulte.", "C'est le sophisme du continuum : de l'absence de ligne nette, on conclut à l'absence de différence."),
+      o("La piscine doit renoncer à tout tarif réduit.", "Le remède est de fixer un seuil (par exemple un âge), non de supprimer la mesure."),
+    ]),
+    qcm("g92", 2, ["presomption"], "Pourquoi une pétition de principe est-elle souvent difficile à repérer ?", [
+      o("La conclusion revient sous d'autres mots ou au bout d'une longue chaîne, et la forme de l'argument est valide.", "Rien ne cloche dans la forme : il faut voir que la prémisse n'a d'autre appui que la conclusion.", true),
+      o("Parce que sa forme est invalide d'une manière qu'on ne sait pas calculer.", "Au contraire : « p, donc p » est valide ; le défaut est de dialogue, non de forme."),
+      o("Parce qu'elle n'apparaît que dans des textes très anciens.", "Elle est de toutes les époques : un sondage, un journal ou un institut qui se garantissent eux-mêmes en donnent des exemples récents."),
+    ]),
+    qcm("g93", 2, ["echantillon"], "Pourquoi le biais du survivant est-il si convaincant ?", [
+      o("Seuls ceux qui ont passé la sélection sont visibles et racontent leur histoire ; les éliminés ne témoignent pas.", "On juge sur un échantillon filtré par ce qu'on veut expliquer, sans voir le filtre.", true),
+      o("Parce que les survivants mentent sur leur réussite.", "Ils peuvent dire vrai : c'est l'absence des autres qui fausse la conclusion."),
+      o("Parce que l'échantillon est toujours trop petit.", "Il peut être grand : le problème est sa sélection, non sa taille."),
+    ]),
+    {
+      id: "g94",
+      niveau: 2,
+      notions: ["aristote-hors", "formels"],
+      type: "validite",
+      consigne: "Le sophisme du conséquent : « s'il a la grippe ($p$), il a de la fièvre ($q$) ; il a de la fièvre ; donc il a la grippe ». L'argument est-il valide ?",
+      premisses: ["p → q", "q"],
+      conclusion: "p",
+      explication: "Non : $p$ faux et $q$ vrai rendent les prémisses vraies et la conclusion fausse (la fièvre a une autre cause). C'est l'affirmation du conséquent : on croit que « si $p$, alors $q$ » se renverse.",
+    },
+    qcm("g97", 2, ["aristote-langue"], "D'où vient l'illusion, selon Aristote (*Réfutations sophistiques*, 7), dans les sophismes d'homonymie et d'amphibolie ?", [
+      o("De ce qu'on ne sait pas distinguer ce qui se dit en plusieurs sens.", "Tant que les sens d'un mot ou d'une phrase ne sont pas séparés, on croit raisonner sur une seule chose.", true),
+      o("De ce qu'on ignore les règles du syllogisme.", "La forme peut être correcte : c'est le double sens qui trompe."),
+      o("De la mauvaise foi de celui qui parle.", "Aristote classe les sophismes par leur mécanisme, non par l'intention : on peut s'y tromper de bonne foi."),
+    ]),
+    vf("g83", 3, ["irrefutable"], "Toute thèse qu'aucune observation ne peut démentir est un sophisme.", false, "Les vérités mathématiques, les principes moraux ou les thèses métaphysiques ne prétendent pas prédire une expérience : ils se discutent par la preuve, la cohérence ou la comparaison des positions. Le sophisme est de présenter comme empirique (« ça marche ») une thèse qu'on a rendue sourde à toute expérience."),
+    qcm("g86", 3, ["langage"], "« J'appelle « drogue » toute substance qui modifie l'humeur ; le café est donc une drogue, et tu en offres à tes invités ! » La définition a été annoncée : où est la faute ?", [
+      o("Le sens ordinaire du mot (une substance dangereuse et interdite) revient dans le reproche : la redéfinition, même explicite, produit une équivoque.", "Le mot a changé de sens entre la définition et le reproche : la conclusion ne suit qu'au sens stipulé, et le reproche n'a de poids qu'au sens courant.", true),
+      o("Il n'y en a aucune : une définition annoncée ne peut jamais tromper.", "Elle trompe dès qu'on revient, sans le dire, au sens courant."),
+      o("C'est une pente glissante.", "Aucune chaîne de conséquences n'est en cause : c'est le sens du mot qui glisse."),
+    ]),
+    qcm("g90", 3, ["def-sophisme"], "Dans les *Topiques* (VIII, 11), qu'est-ce qu'Aristote appelle un « sophisme » ?", [
+      o("Un raisonnement éristique, qui ne vise que la victoire apparente.", "C'est sa définition : le philosophème est démonstratif, l'épichérème dialectique, le sophisme éristique, et l'aporème, dialectique, conclut à une contradiction.", true),
+      o("Un raisonnement démonstratif.", "C'est le philosophème."),
+      o("Un raisonnement dialectique qui conclut à une contradiction.", "C'est l'aporème, d'où vient le mot « aporie »."),
+    ]),
+    nb("g95", 3, ["causes"], "Une pente glissante annonce cinq maillons, chacun probable à 80 % et indépendant des autres. Quelle est, en pourcentage arrondi à l'unité, la probabilité que toute la chaîne se réalise ?", 33, "0,8 × 0,8 × 0,8 × 0,8 × 0,8 = 0,32768, soit environ 33 % : chaque pas paraît probable, mais la chaîne entière est plutôt improbable. C'est ce qui rend la pente glissante trompeuse : on ne multiplie pas les probabilités des maillons."),
+    qcm("g84", 4, ["irrefutable", "immunisation"], "Quelle différence y a-t-il entre l'argument irréfutable et le sauvetage *ad hoc* ?", [
+      o("L'argument irréfutable est immunisé dès sa formulation ; le sauvetage *ad hoc* immunise après coup, par une hypothèse ajoutée quand la thèse a échoué.", "Les deux mettent la thèse hors d'atteinte, mais pas au même moment : l'un est construit pour ne jamais perdre, l'autre répare une défaite.", true),
+      o("Il n'y en a aucune : ce sont deux noms du même procédé.", "Le moment diffère (avant tout test, ou après un échec), et le sauvetage passe par une hypothèse nouvelle."),
+      o("Le sauvetage *ad hoc* change la définition d'un mot ; l'argument irréfutable, non.", "Changer la définition après un contre-exemple, c'est le « vrai Écossais » ; le sauvetage ajoute une hypothèse."),
+    ]),
+    qcm("g87", 4, ["immunisation", "legitime"], "« Un vrai marin ne craint pas la mer. — Mon oncle, marin depuis trente ans, la craint. — Alors ce n'est pas un vrai marin. » À quelle condition parler de « vrais marins » ne serait-il pas un sophisme ?", [
+      o("Si la catégorie était définie à l'avance, indépendamment du contre-exemple, et qu'elle prédisait beaucoup d'autres traits : savoir que quelqu'un en fait partie permettrait de deviner bien d'autres choses de lui.", "Une sous-catégorie prédictive existe objectivement ; une sous-catégorie fabriquée pour exclure l'oncle ne regroupe que ceux qui confirment la thèse.", true),
+      o("Si celui qui parle est lui-même marin.", "Sa qualité ne change rien : c'est la définition de la catégorie qui est en cause."),
+      o("Jamais : toute sous-catégorie est un sophisme.", "Distinguer des sous-catégories est souvent légitime (Lakatos) ; la faute est de les tailler après coup pour sauver une thèse."),
+    ]),
+    vf("g89", 4, ["presomption"], "En mathématiques, montrer que trois conditions s'entraînent en boucle (la première la deuxième, la deuxième la troisième, la troisième la première) est une pétition de principe sans valeur.", false, "La boucle ne prouve aucune des trois conditions, mais elle établit qu'elles sont équivalentes : elles tiennent ou tombent ensemble. Un cercle long, passant par des étapes contrôlables, informe ; il ne justifie pas son point de départ."),
+    qcm("g85", 5, ["irrefutable", "repondre"], "« Ce bracelet soulage ceux qui y croient vraiment. » Quelle est la meilleure réponse ?", [
+      o("Proposer un essai à l'aveugle, dont le critère de réussite est fixé à l'avance, et demander ce qu'on observerait si le bracelet n'agissait pas.", "On rend la thèse vérifiable ; si son défenseur refuse tout test, on constate qu'elle ne dit plus rien d'examinable.", true),
+      o("Dire qu'on n'y croit pas, donc qu'il ne marchera pas sur soi.", "C'est entrer dans le jeu de la thèse : l'échec serait aussitôt expliqué par le manque de foi."),
+      o("Déclarer la thèse fausse, puisqu'elle est irréfutable.", "Irréfutable ne veut pas dire faux : la thèse n'est pas démontrée fausse, elle est soustraite à l'examen ; c'est cela qu'il faut faire voir."),
+    ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

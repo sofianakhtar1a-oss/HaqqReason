@@ -70,9 +70,11 @@ export const refuter: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Incomplétude, insuffisance", t: "Une théorie de la physique quantique prétend rendre compte de toutes les interactions fondamentales mais n'intègre pas la gravité : elle n'est pas fausse, elle est incomplète au regard de sa propre prétention." },
-            { titre: "Justification indigente", t: "Le Yéti n'est pas réfuté ; mais on n'en a capturé aucun spécimen, et les témoignages sont vagues et contradictoires : la croyance est sans appui suffisant." },
-            { titre: "Imprécision", t: "Les prédictions d'un astrologue sont si approximatives qu'elles ne satisfont pas à ses propres prétentions : elles ne peuvent pas être mises à l'épreuve." },
+            { titre: "Une réfutation", t: "La position est fausse, ou incompatible avec des observations : on a mesuré autre chose que ce qu'elle prédit. C'est l'espèce la plus connue, non la seule." },
+            { titre: "Une incomplétude", t: "La position n'exploite pas toutes les possibilités de ses propres prémisses : elle s'arrête en chemin et laisse sans réponse des questions qu'elle pourrait traiter." },
+            { titre: "Une insuffisance", t: "Elle est juste, voire complète, mais ne rend pas compte de tout ce dont elle prétend rendre compte. Le modèle standard de la physique des particules décrit trois des quatre interactions fondamentales, mais n'intègre pas la gravité : rapporté à l'ambition de tout décrire, il est insuffisant, sans être faux." },
+            { titre: "Une justification indigente", t: "Le Yéti n'est pas réfuté ; mais on n'en a capturé aucun spécimen, et les témoignages sont vagues et contradictoires : la croyance est sans appui suffisant." },
+            { titre: "Une imprécision", t: "Les prédictions d'un astrologue sont si approximatives qu'elles ne peuvent pas être mises à l'épreuve : elles satisfont à peine ce qu'elles prétendent. Le défaut de « scientificité » au sens de Popper (une position qui s'immunise contre la critique) est ainsi une objection pertinente." },
           ],
         },
         {
@@ -171,6 +173,18 @@ export const refuter: Chapitre = {
         },
         {
           b: "ex",
+          titre: "pas à pas : l'ornithorynque",
+          t: [
+            "Thèse : « Tous les mammifères mettent au monde des petits vivants. »",
+            "**1. Ce que dit la thèse.** « Tous » : un seul cas contraire suffit.",
+            "**2. Un cas dans la portée, qui la viole.** L'ornithorynque est un mammifère (il a des poils et allaite ses petits), et il pond des œufs. Une poule ne conviendrait pas : elle pond, mais n'est pas un mammifère, donc elle est hors de la portée de la thèse.",
+            "**3. Un cas incontestable.** L'ornithorynque est classé parmi les mammifères, et sa ponte, longtemps discutée par les naturalistes, est établie depuis 1884 : aucun zoologiste ne la conteste.",
+            "**4. L'incompatibilité dite en clair.** « Ta thèse dit que tout mammifère met au monde des petits vivants ; or l'ornithorynque, qui est un mammifère, pond des œufs. »",
+            "**5. La parade prévue.** « Ce n'est pas un vrai mammifère » écarterait le monstre sans raison : il a les traits qui définissent la classe. La parade honnête est de **restreindre** la thèse (« tous les mammifères, sauf les monotrèmes : l'ornithorynque et les échidnés ») : elle y perd en généralité et y gagne en vérité.",
+          ],
+        },
+        {
+          b: "ex",
           titre: "la formule d'Euler",
           t: "Pour un polyèdre convexe, le nombre de sommets, moins le nombre d'arêtes, plus le nombre de faces, vaut 2 (un cube : 8 − 12 + 6 = 2). Un « cadre » polyédrique troué, comme un cadre de tableau, a pour somme 0 : c'est un contre-exemple à la formule telle qu'on l'énonçait pour « tous les polyèdres ». Les mathématiciens ont **restreint la thèse** (polyèdres convexes, puis simplement connexes) et **précisé le concept** de polyèdre, en justifiant ces choix par la topologie : ni monstre écarté d'un revers de main, ni abandon de la formule.",
         },
@@ -190,7 +204,7 @@ export const refuter: Chapitre = {
         },
         {
           b: "p",
-          t: "La forme logique de la réduction à l'absurde est donnée dans « Arguments valides et sophismes formels » (voir aussi le *qiyās al-khalf* dans « Induction, analogie, absurde » de la logique arabe). Comme tactique de réfutation, elle prend la thèse adverse **au sérieux** pour mieux en montrer le prix : on suppose la thèse, on y ajoute des engagements que l'adversaire accepte, on en tire une conséquence qu'il ne peut accepter.",
+          t: "**En une phrase** : tu fais semblant d'accepter la thèse de l'autre, pour lui montrer où elle le mène, jusqu'à une conséquence qu'il refuse lui-même. La forme logique de la réduction à l'absurde est donnée dans « Arguments valides et sophismes formels » (voir aussi le *qiyās al-khalf* dans « Induction, analogie, absurde » de la logique arabe). Comme tactique de réfutation, elle prend la thèse adverse **au sérieux** pour mieux en montrer le prix : on suppose la thèse, on y ajoute des engagements que l'adversaire accepte, on en tire une conséquence qu'il ne peut accepter.",
         },
         {
           b: "liste",
@@ -207,7 +221,18 @@ export const refuter: Chapitre = {
           b: "argument",
           premisses: ["p → q", "q → r", "¬r"],
           conclusion: "¬p",
-          legende: "La structure d'une réduction à l'absurde en chaîne : $p$ (la thèse visée) entraîne $q$, qui entraîne $r$ ; or l'adversaire refuse $r$ ; donc il doit refuser $p$. La forme est valide (syllogisme hypothétique, puis modus tollens) ; tout le travail est de rendre acceptables les deux conditionnelles et le refus de $r$.",
+          legende: "La structure d'une réduction à l'absurde en chaîne. $p → q$ se lit « si p, alors q », et $¬r$ « non r » (r est faux). $p$ (la thèse visée) entraîne $q$, qui entraîne $r$ ; or l'adversaire refuse $r$ ; donc il doit refuser $p$. La forme est valide (syllogisme hypothétique, puis modus tollens) ; tout le travail est de rendre acceptables les deux conditionnelles et le refus de $r$.",
+        },
+        {
+          b: "ex",
+          titre: "pas à pas : « ne rien croire sans l'avoir vérifié soi-même »",
+          t: [
+            "**1. La proposition visée.** Ton interlocuteur soutient : « On ne doit rien croire qu'on n'ait vérifié soi-même. »",
+            "**2. Ses engagements.** Il croit connaître sa date de naissance ; il croit que la Terre tourne autour du Soleil ; il prend les médicaments que lui prescrit son médecin. Ce sont ses croyances, non les tiennes : il ne les reniera pas.",
+            "**3. La déduction, pas à pas.** Sa date de naissance, il ne l'a pas vérifiée lui-même : il était trop jeune pour s'en souvenir, et il la tient de ses parents et d'un acte d'état civil. Selon sa thèse, il ne devrait donc pas la croire. Il en va de même pour le mouvement de la Terre et pour la composition de ses médicaments.",
+            "**4. L'inacceptable, pour lui.** Il croit sa date de naissance, et il a raison de la croire : il juge lui-même absurde d'en douter.",
+            "**5. La conclusion.** Il doit abandonner sa thèse, ou la restreindre : « on ne doit rien croire **sans raison suffisante** », un témoignage fiable comptant parmi les raisons. La thèse restreinte est défendable, et c'est elle que la réduction l'a obligé à formuler.",
+          ],
         },
         {
           b: "ex",
@@ -220,6 +245,7 @@ export const refuter: Chapitre = {
           t: [
             "« Chacun devrait pouvoir refuser de payer un impôt dont il désapprouve l'emploi. » Réduction : si chacun le pouvait, aucun impôt ne serait jamais perçu, et l'on ne pourrait financer ni école, ni justice, ni défense. Or l'adversaire tient aux écoles. Il doit renoncer au principe, ou le restreindre.",
             "Parades classiques : **restreindre** (« seulement pour les dépenses contraires à la conscience ») ; **distinguer** (désapprouver n'est pas refuser) ; **assumer** (« oui, un État minimal »).",
+            "Assumer n'est pas réservé aux cas d'école. Benjamin Constant objectait à Kant qu'un devoir absolu de véracité obligerait à dire la vérité à l'assassin qui demande où se cache notre ami ; Kant a maintenu en 1797 qu'on ne doit pas mentir, même alors. Pour lui, l'« absurde » n'en était pas un : la réduction ne vaut que contre celui qui refuse la conséquence.",
           ],
         },
         {
@@ -258,7 +284,7 @@ export const refuter: Chapitre = {
         {
           b: "piege",
           titre: "les faux absurdes",
-          t: "Deux fautes menacent la méthode. **La conséquence n'est pas vraiment entraînée** : « si on autorise cela, on finira par tout autoriser » est une pente glissante, non une réduction (voir le chapitre « Les sophismes : les reconnaître, y répondre »). **L'absurde est de goût** : une conséquence qui ne plaît pas n'est pas pour autant contradictoire ni inacceptable pour l'adversaire. Pour que la réduction pèse, l'inacceptabilité doit être **reconnue par lui**, non seulement par toi.",
+          t: "Deux fautes menacent la méthode. **La conséquence n'est pas vraiment entraînée** : « si on autorise cela, on finira par tout autoriser » est une pente glissante, non une réduction (voir le chapitre « Les sophismes : les reconnaître, y répondre »). **L'absurde est de goût** : une conséquence qui ne plaît pas n'est pas pour autant contradictoire ni inacceptable pour l'adversaire. Pour que la réduction pèse, l'inacceptabilité doit être **reconnue par lui**, non seulement par toi. Aristote le conseillait déjà : dans un dialogue, préfère la preuve directe quand elle est possible, car l'adversaire refuse souvent de reconnaître l'impossibilité de la conséquence (*Topiques* VIII, 2 ; voir « La dialectique d'Aristote : endoxe, problème, instruments », remarque « voie directe ou voie indirecte ? », dans la logique « Syllogistique »).",
         },
       ],
     },
@@ -367,7 +393,7 @@ export const refuter: Chapitre = {
         {
           b: "histoire",
           titre: "concedo, nego, distinguo",
-          t: "Dans la *disputatio* scolastique, le répondant dispose de répliques réglées : **concedo** (je concède), **nego** (je nie), **distinguo** (je distingue), **transeat** (qu'elle passe : je ne conteste pas ce point pour l'instant), **nego consequentiam** (je nie que la conséquence suive : c'est la coupure). Une réplique complète tient en une phrase : « Je concède la majeure ; je distingue la mineure : au sens A, je concède ; au sens B, je nie ; donc la conclusion ne suit pas. » Les *obligationes* (voir « Dialogue et dialectique ») sont une autre mise en forme du même jeu.",
+          t: "Les répliques réglées de la *disputatio* scolastique (*concedo*, *nego*, *distinguo*, *transeat*) sont présentées dans « Débattre : l'art de la controverse », section « Le jadal des juristes et la disputatio médiévale ». Retiens-en deux choses pour réfuter : *nego consequentiam* (« je nie que la conséquence suive ») est le nom scolastique de la coupure ; et un distinguo complet tient en une phrase : « Je concède la majeure ; je distingue la mineure : au sens A, je la concède ; au sens B, je la nie ; donc la conclusion ne suit pas. » Les *obligationes* (voir « Dialogue et dialectique ») sont une autre mise en forme du même jeu.",
         },
         {
           b: "liste",
@@ -378,6 +404,18 @@ export const refuter: Chapitre = {
             "**Dis pour chaque sens** si la prémisse est vraie et si la conclusion en découle.",
             "**Montre le dilemme de l'adversaire** : dans le sens où la prémisse est vraie, la conclusion ne suit pas ; dans le sens où la conclusion suit, la prémisse n'est pas établie.",
             "**Réponds ensuite à la version la plus forte** (charité) : une fois les sens distingués, ne te contente pas de dire qu'il y a équivoque.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "pas à pas : « j'ai le droit de donner mon avis »",
+          t: [
+            "« Tout le monde a le droit de donner son avis ; donc mon avis sur ce diagnostic vaut celui du médecin. »",
+            "**1. Le terme charnière.** « Avoir droit à son avis » : c'est lui qui fait passer de la prémisse à la conclusion.",
+            "**2. Les deux sens.** (A) Avoir le **droit de parler** : personne ne peut me faire taire. (B) Avoir un avis qui **vaut autant** que celui d'un autre : il mérite la même confiance.",
+            "**3. Prémisse et conclusion, sens par sens.** Au sens A, la prémisse est vraie, mais la conclusion ne suit pas : le droit de parler ne donne pas la compétence. Au sens B, la conclusion suivrait, mais la prémisse est fausse : un avis ne vaut pas un autre sur une question qui demande un savoir.",
+            "**4. Le dilemme de l'adversaire.** « Si tu parles du droit de parler, je te l'accorde, mais ton avis ne vaut pas pour autant celui du médecin ; si tu parles de la valeur des avis, je ne t'accorde pas que tous se valent. »",
+            "**5. La version forte.** Peut-être veut-il dire autre chose de plus juste : qu'un patient a le droit d'être écouté et de demander un second avis. Réponds à cela, qui est défendable.",
           ],
         },
         {
@@ -603,7 +641,7 @@ export const refuter: Chapitre = {
             { titre: "« Prouve-moi que c'est faux. »", t: "Après avoir affirmé sans raison. La charge pèse sur celui qui a affirmé : c'est à lui d'avancer ses raisons." },
             { titre: "« Tu n'as pas prouvé que ça n'existe pas, donc ça existe. »", t: "Appel à l'ignorance : l'absence de réfutation ne vaut pas confirmation. Elle montre au plus que la thèse n'est pas **réfutée** ; elle reste **sans appui**." },
             { titre: "« Qui es-tu pour en douter ? »", t: "On confond le droit de douter, qui n'exige pas de raison, avec l'affirmation du contraire, qui en exige." },
-            { titre: "« Prouve-moi cela, et cela, et encore cela… »", t: "L'abus **inverse** : exiger une preuve de chaque prémisse, à l'infini. Toute demande de preuve peut se répéter, et l'on retombe sur le **trilemme** : la régression à l'infini, le cercle, ou l'arrêt dogmatique sur un point qu'on ne justifie pas. Les sceptiques antiques (Agrippa, relayé par Sextus Empiricus, en a formulé cinq modes) le connaissaient ; Hans Albert l'a nommé « trilemme de Münchhausen » (1968). Il fait qu'une preuve **s'arrête** quelque part : sur ce que les parties acceptent (voir « Justifier une thèse : de la preuve à la démonstration dialectique »). Une demande de preuve légitime a une **raison de douter** : Peirce (1868) rappelait qu'on ne doit pas feindre de douter en philosophie de ce dont on ne doute pas en son cœur." },
+            { titre: "« Prouve-moi cela, et cela, et encore cela… »", t: "L'abus **inverse** : exiger une preuve de chaque prémisse, à l'infini. Toute demande de preuve peut se répéter, et l'on retombe sur le **trilemme de Münchhausen** (régression à l'infini, cercle ou arrêt dogmatique : voir « Justifier une thèse : de la preuve à la démonstration dialectique ») ; une preuve **s'arrête** donc quelque part, sur ce que les parties acceptent. Une demande de preuve légitime a une **raison de douter** : Peirce (1868) rappelait qu'on ne doit pas feindre de douter en philosophie de ce dont on ne doute pas en son cœur." },
           ],
         },
         {
@@ -1116,5 +1154,42 @@ export const refuter: Chapitre = {
       o("Réécrire ses croyances dans les siennes en supprimant ce qui ne s'y plie pas.", "Ce serait mettre des mots dans sa bouche, l'inverse de la charité."),
     ]),
     vf("r60", 3, ["charge"], "Celui qui prétend qu'une justification ultime et définitive est possible n'a rien à prouver : c'est à ses critiques de montrer que toute fondation reste provisoire.", false, "Il avance une thèse très forte, qui s'écarte de la position présumée de nos connaissances finies : la charge de la preuve pèse sur celui qui prétend à l'absolu."),
+
+    qcm("r61", 1, ["contre-exemple"], "« Tous les mammifères mettent au monde des petits vivants. » Lequel de ces cas est un contre-exemple ?", [
+      o("L'ornithorynque : c'est un mammifère, et il pond des œufs.", "Il entre dans la portée de la thèse (c'est un mammifère) et il la viole (il pond) : un seul cas de ce genre suffit contre « tous ».", true),
+      o("La poule : elle pond des œufs.", "Elle n'est pas un mammifère : elle est hors de la portée de la thèse, qui ne dit rien des oiseaux."),
+      o("La baleine : elle vit dans l'eau.", "C'est bien un mammifère, mais elle met au monde des petits vivants : elle confirme la thèse au lieu de la violer."),
+    ]),
+    qcm("r62", 2, ["contre-exemple"], "Devant l'ornithorynque, ton interlocuteur répond : « ce n'est pas un vrai mammifère ». Que penser de cette parade ?", [
+      o("Elle écarte le monstre sans raison indépendante, car l'ornithorynque a les traits qui définissent les mammifères ; la parade honnête est de restreindre la thèse.", "Exclure un cas gênant par définition, sans motif propre, rend la thèse infalsifiable ; la restreindre la rend plus étroite, mais vraie.", true),
+      o("Elle est toujours légitime : on peut définir les mots comme on veut.", "Une définition changée pour le seul besoin de la thèse, c'est le « vrai Écossais »."),
+      o("Elle réfute le contre-exemple.", "Elle ne le réfute pas : elle le déclare hors jeu, sans raison qui tienne à autre chose que la thèse."),
+    ]),
+    qcm("r63", 2, ["absurde"], "« On ne doit rien croire qu'on n'ait vérifié soi-même. » Quelle conséquence, tirée des engagements de celui qui le soutient, réduit sa thèse à l'absurde ?", [
+      o("Il ne devrait pas croire sa propre date de naissance, qu'il tient de ses parents et de l'état civil, alors qu'il juge absurde d'en douter.", "La conséquence découle de sa thèse et de ce qu'il admet, et il la refuse lui-même : il doit abandonner ou restreindre sa thèse.", true),
+      o("Vérifier soi-même prend beaucoup de temps.", "C'est un inconvénient, non une absurdité : il peut l'accepter sans renoncer à sa thèse."),
+      o("Les savants se trompent parfois.", "Cela ne découle pas de sa thèse, et lui donnerait plutôt une raison de vérifier."),
+    ]),
+    {
+      id: "r64",
+      niveau: 2,
+      notions: ["absurde"],
+      type: "validite",
+      consigne: "Soit $p$ : « on ne doit rien croire qu'on n'ait vérifié soi-même », et $q$ : « je ne dois pas croire ma date de naissance ». Si $p$, alors $q$ ; or $q$ est faux, puisqu'il est raisonnable de croire sa date de naissance. Peut-on conclure $¬p$ ?",
+      premisses: ["p → q", "¬q"],
+      conclusion: "¬p",
+      explication: "Oui : c'est le modus tollens. Si $p$ entraîne $q$ et que $q$ est faux, $p$ ne peut pas être vrai. Toute la force de la réduction tient à ce que l'adversaire admet lui-même les deux prémisses.",
+    },
+    qcm("r65", 3, ["distinguer"], "« Tout le monde a le droit de donner son avis ; donc mon avis sur ce diagnostic vaut celui du médecin. » Quel distinguo désamorce l'argument ?", [
+      o("Le droit de parler, que chacun a, et la valeur d'un avis, qui dépend de la compétence : au premier sens la conclusion ne suit pas, au second la prémisse est fausse.", "Aucun des deux sens ne rend à la fois la prémisse vraie et la conclusion valable : l'argument ne tient que par glissement.", true),
+      o("L'avis du médecin et celui du pharmacien.", "Ce n'est pas le terme charnière : l'argument glisse sur « avoir le droit de donner son avis »."),
+      o("Aucun : l'argument est valide et ses prémisses sont vraies.", "La prémisse n'est vraie qu'au sens du droit de parler, où la conclusion ne suit pas."),
+    ]),
+    qcm("r67", 3, ["objection"], "Le modèle standard de la physique des particules décrit trois des quatre interactions fondamentales, mais pas la gravité. Rapportée à l'ambition de tout décrire, quelle objection lui fait-on ?", [
+      o("Une insuffisance : il est juste, mais ne rend pas compte de tout ce dont il prétendrait rendre compte.", "L'objection ne dit pas qu'il est faux : elle dit qu'il ne tient pas toute sa promesse.", true),
+      o("Une réfutation : il est faux.", "Rien de ce qu'il décrit n'est démenti ; il lui manque un domaine, ce qui est autre chose."),
+      o("Une imprécision : ses prédictions sont trop vagues pour être testées.", "Ses prédictions sont au contraire très précises et très bien vérifiées."),
+    ]),
+    vf("r66", 3, ["absurde"], "Quand Benjamin Constant lui objecta qu'un devoir absolu de véracité obligerait à dire la vérité à un assassin, Kant restreignit son principe.", false, "Kant a assumé la conséquence (1797) : on ne doit pas mentir, même à l'assassin. Une réduction à l'absurde ne contraint que celui qui refuse la conséquence ; à qui l'assume, elle impose seulement d'en payer le prix."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };
