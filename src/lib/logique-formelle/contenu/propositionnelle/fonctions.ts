@@ -38,11 +38,19 @@ export const fonctions: Chapitre = {
           t: "Jusqu'ici, tu as manipulé des *formules*, des suites de symboles. Ce chapitre prend du recul : ce qui compte pour la vérité, ce n'est pas la façon dont la formule est écrite, mais **ce qu'elle fait** — quelle valeur elle rend pour chaque combinaison de valeurs de ses variables. On met 0 pour faux et 1 pour vrai.",
         },
         {
+          b: "ex",
+          titre: "la lampe du couloir",
+          t: [
+            "Dans un couloir, une lampe est commandée par deux interrupteurs, un à chaque bout : c'est le montage « va-et-vient ». Basculer l'un ou l'autre change toujours l'état de la lampe. Dès qu'on connaît la position des deux interrupteurs, on connaît l'état de la lampe : rien d'autre n'intervient, ni l'heure, ni la personne qui appuie.",
+            "Note 1 pour « en haut » et 0 pour « en bas », 1 pour « allumée » et 0 pour « éteinte ». Si le câblage allume la lampe quand les deux interrupteurs sont en bas, la lampe suit cette règle : (0, 0) donne 1, (0, 1) donne 0, (1, 0) donne 0, (1, 1) donne 1. Ces quatre réponses forment la fonction de vérité de $p ↔ q$. Une **fonction de vérité** n'est rien d'autre : une règle qui, à des entrées valant 0 ou 1, fait correspondre une sortie valant 0 ou 1, sans rien regarder d'autre.",
+          ],
+        },
+        {
           b: "def",
           titre: "fonction de vérité",
           t: [
             "Soit $φ$ une formule dont les variables sont parmi p₁, …, pₙ. Sa **fonction de vérité** associe à chaque suite de $n$ valeurs (a₁, …, aₙ) de {0, 1} la valeur de $φ$ quand $pᵢ$ prend la valeur $aᵢ$. C'est ce que la table de vérité de $φ$ représente : une ligne par suite d'arguments, la dernière colonne donnant le résultat.",
-            "Une fonction de vérité à $n$ arguments est donc une application de {0, 1}^n dans {0, 1}.",
+            "Une fonction de vérité à $n$ arguments est donc une application de {0, 1}ⁿ dans {0, 1}. On lit « de {0, 1} puissance *n* dans {0, 1} » : elle prend une suite de *n* valeurs, chacune 0 ou 1, et rend une seule valeur, 0 ou 1. On écrit *f*(1, 0) = 0, qu'on lit « *f* de 1, 0 vaut 0 » : pour la première entrée 1 et la seconde 0, la fonction rend 0. C'est l'usage des fonctions en mathématiques (la fonction carré associe 9 à 3), avec des entrées et une sortie qui ne prennent que deux valeurs.",
           ],
         },
         {
@@ -50,9 +58,28 @@ export const fonctions: Chapitre = {
           t: "Deux formules sont **équivalentes** exactement quand elles ont la même fonction de vérité (sur les mêmes variables ; on peut toujours ajouter des variables muettes). Chaque fonction est donc représentée par une infinité de formules : $p$, $¬¬p$, $p ∧ p$, $p ∨ (p ∧ q)$… ont la même fonction à une variable, l'identité.",
         },
         {
+          b: "ex",
+          titre: "calculer une fonction de vérité, pas à pas",
+          t: [
+            "Prenons $¬p ∨ q$. Pour chaque suite d'entrées (p, q), on calcule d'abord $¬p$, puis la disjonction. (0, 0) : $¬p$ vaut 1, donc la disjonction vaut 1. (0, 1) : 1 ou 1, donc 1. (1, 0) : $¬p$ vaut 0 et $q$ vaut 0, donc 0. (1, 1) : 0 ou 1, donc 1.",
+            "La fonction de vérité de $¬p ∨ q$ rend donc 1, 1, 0, 1 dans cet ordre : c'est celle de $p → q$, qui n'est fausse que pour (1, 0). Deux écritures, une seule fonction : les deux formules sont équivalentes.",
+          ],
+        },
+        {
+          b: "table",
+          f: ["¬p ∨ q", "p → q"],
+          colonnes: "toutes",
+          legende: "Les deux colonnes finales sont identiques : $¬p ∨ q$ et $p → q$ ont la même fonction de vérité.",
+        },
+        {
+          b: "piege",
+          titre: "une valeur, une ligne, une fonction",
+          t: "La **valeur** de $p ∧ q$ pour p = 1 et q = 1 est un seul nombre, 1 : c'est une ligne de la table. La **fonction** de vérité est la colonne entière, la liste des valeurs pour toutes les entrées. Deux formules peuvent avoir la même valeur sur une ligne sans avoir la même fonction : $p ∧ q$ et $p ∨ q$ valent toutes deux 1 pour (1, 1), mais diffèrent pour (1, 0). Elles n'ont la même fonction que si elles coïncident sur **toutes** les lignes.",
+        },
+        {
           b: "def",
           titre: "connecteur",
-          t: "Un **connecteur** à $n$ places est un symbole associé à une fonction de vérité à $n$ arguments. $¬$ est un connecteur à une place, $∧$ un connecteur à deux places, $⊤$ et $⊥$ des connecteurs à zéro place (des constantes).",
+          t: "Un **connecteur** à $n$ places est un symbole associé à une fonction de vérité à $n$ arguments. $¬$ est un connecteur à une place, $∧$ un connecteur à deux places, $⊤$ et $⊥$ des connecteurs à zéro place (des constantes). Rien n'empêche d'inventer un connecteur à trois places, par exemple « exactement deux de $p$, $q$, $r$ sont vraies » ; la section « Systèmes complets : la preuve par la forme normale » montrera qu'on n'en a jamais besoin, car $¬$, $∧$ et $∨$ suffisent à écrire toutes les fonctions.",
         },
         {
           b: "h",
@@ -60,7 +87,7 @@ export const fonctions: Chapitre = {
         },
         {
           b: "p",
-          t: "Une table à $n$ variables a 2ⁿ lignes (deux choix par variable, indépendants). Pour chaque ligne, on choisit librement le résultat, 0 ou 1. Il y a donc 2^(2ⁿ) façons de remplir la colonne finale.",
+          t: "Une table à $n$ variables a 2ⁿ lignes (deux choix par variable, indépendants). Pour chaque ligne, on choisit librement le résultat, 0 ou 1. Il y a donc 2^(2ⁿ) façons de remplir la colonne finale. Pour une seule variable : deux lignes (p = 0, puis p = 1), donc quatre colonnes possibles, 00, 01, 10 et 11, qui sont la constante fausse, l'identité, la négation et la constante vraie.",
         },
         {
           b: "thm",
@@ -82,6 +109,14 @@ export const fonctions: Chapitre = {
         {
           b: "rem",
           t: "Attention à l'écriture : 2^(2ⁿ) se lit « deux puissance (deux puissance $n$) », et non (2²)ⁿ = 4ⁿ. La croissance est *doublement exponentielle* : c'est la raison pour laquelle on ne peut pas, dès que $n$ dépasse quelques unités, énumérer toutes les fonctions, et pourquoi on cherche des formules compactes.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une fonction de vérité associe à chaque suite d'entrées 0 ou 1 une sortie 0 ou 1 ; la colonne finale d'une table l'écrit en entier.",
+            "Une formule a une seule fonction de vérité ; une fonction a une infinité de formules, toutes équivalentes entre elles.",
+            "Deux formules qui coïncident sur une ligne n'ont pas pour autant la même fonction : il faut qu'elles coïncident sur toutes.",
+          ],
         },
       ],
     },
@@ -264,7 +299,7 @@ export const fonctions: Chapitre = {
         {
           b: "rem",
           titre: "économie contre commodité",
-          t: "Choisir les connecteurs d'un langage, c'est arbitrer entre **économie** (peu de symboles, preuves de propriétés plus courtes) et **commodité** (phrases brèves et lisibles). Ajouter $⊕$ allège certaines écritures, mais il faut en retenir la table et les lois. Les langues naturelles ont fait le même compromis : elles ont des mots pour la négation, « et », « ou », « si », sans en avoir pour chacune des seize fonctions binaires. Les autres ne sont pas impossibles à dire, mais elles sont moins utiles : les logiciens ont gardé les connecteurs que la langue avait déjà isolés.",
+          t: "Le même compromis entre économie et commodité explique que le langage garde sept connecteurs binaires plutôt que seize, et que les langues n'aient un mot simple que pour quelques combinaisons (« et », « ou », « si », « ni… ni ») : voir l'introduction du chapitre « Les connecteurs, un par un ».",
         },
         {
           b: "histoire",
@@ -320,6 +355,15 @@ export const fonctions: Chapitre = {
           b: "histoire",
           titre: "Emil Post",
           t: "Le logicien américain Emil Post étudie dès sa thèse (1920, publiée en 1921) les tables de vérité et prouve la complétude de la logique propositionnelle. Son classement complet de toutes les familles de fonctions de vérité closes par composition (le *treillis de Post*, qui compte une infinité dénombrable de familles) date de 1941. Le critère à cinq classes qu'on énonce ici en est un corollaire.",
+        },
+        {
+          b: "rem",
+          titre: "le treillis de Post et ses cinq clones maximaux",
+          t: [
+            "L'intersection de deux clones, et même d'une famille quelconque de clones, est encore un clone : elle contient les projections, et composer des fonctions qui sont dans chacun des clones donne une fonction qui est dans chacun. Rangés par inclusion, les clones forment donc un **treillis complet** : toute famille de clones a une plus grande borne inférieure (son intersection) et une plus petite borne supérieure (le clone engendré par leur réunion). C'est le **treillis de Post**.",
+            "Juste sous le clone de toutes les fonctions se trouvent exactement **cinq clones maximaux** : T₀, T₁, S, M et L, les cinq classes définies au début de cette section. Un clone est maximal quand le seul clone qui le contient strictement est celui de toutes les fonctions. Un ensemble incomplet de connecteurs engendre un clone plus petit que le tout, donc contenu dans l'un des cinq : le critère de Post dit exactement qu'un ensemble est complet si et seulement s'il n'est contenu dans aucun clone maximal.",
+            "Le treillis sert aussi à mesurer la difficulté du calcul. La dichotomie de Lewis (1979) dit que SAT, restreint aux formules écrites sur une base $B$, est NP-complet si le clone [$B$] contient la non-implication $p ∧ ¬q$, et polynomial sinon, sans cas intermédiaire : la difficulté ne dépend que du clone engendré (l'énoncé et son contexte sont au chapitre « Résolution et SAT », section « Complexité de SAT en détail »).",
+          ],
         },
         {
           b: "h",

@@ -22,7 +22,8 @@ export const tautologies: Chapitre = {
     { id: "conjonction-taut", nom: "Conjonction et disjonction de tautologies" },
     { id: "contenu-info", nom: "Contenu informatif, falsifiabilité" },
     { id: "simplifier", nom: "Simplifier, factoriser et développer sur des formules complexes" },
-    { id: "de-morgan-une", nom: "Une loi de De Morgan suffit ; dualité, idempotence" },
+    { id: "de-morgan-une", nom: "Une loi de De Morgan suffit ; idempotence" },
+    { id: "dualite", nom: "Formule duale et principe de dualité" },
     { id: "bicond-assoc", nom: "Biconditionnel : associativité et réécritures" },
     { id: "transitivite", nom: "Transitivité, disjonction des cas, déplacement d'une alternative" },
     { id: "impl-et-ou", nom: "L'implication dite avec ∧ et ∨ ; absorption conditionnelle" },
@@ -43,8 +44,8 @@ export const tautologies: Chapitre = {
           b: "def",
           titre: "tautologie, contradiction, contingence",
           t: [
-            "Une formule est une **tautologie** (ou formule **valide**) quand elle est vraie pour **toutes** les valuations. On écrit $⊨ φ$ : le signe $⊨$, « a pour conséquence », sans aucune prémisse à sa gauche (le chapitre « Conséquence et équivalence » l'explique).",
-            "Elle est une **contradiction** (ou formule **antilogique**, **insatisfiable**) quand elle est fausse pour **toutes** les valuations.",
+            "Une formule est une **tautologie** (ou formule **valide**) quand elle est vraie pour **toutes** les valuations. On écrit $⊨ φ$, qu'on lit « $φ$ est valide » ou « $φ$ est une tautologie » : c'est le signe de la conséquence, $⊨$, sans aucune prémisse à sa gauche (le chapitre « Conséquence et équivalence » l'explique).",
+            "Elle est une **contradiction** (on dit aussi une **antilogie**, une formule **antilogique** ou **insatisfiable**) quand elle est fausse pour **toutes** les valuations.",
             "Elle est **contingente** quand elle est vraie pour certaines valuations et fausse pour d'autres.",
           ],
         },
@@ -143,7 +144,7 @@ export const tautologies: Chapitre = {
           titre: "ensemble satisfiable",
           t: [
             "Un ensemble $Γ$ de formules est **satisfiable** quand il existe **une même** valuation qui rend vraies **toutes** ses formules à la fois. Il est **insatisfiable** sinon.",
-            "On dit aussi **cohérent** (sémantiquement) ou **consistant** : c'est le sens qu'on lui donne dans ce cours ; en théorie de la démonstration, « cohérent » a un autre sens, syntaxique, que le chapitre sur la déduction naturelle précisera.",
+            "On dit aussi **cohérent** ou **consistant** ; ces deux mots ont un second sens, syntaxique, que présente le chapitre « Conséquence et équivalence » (section « Ensembles cohérents et conséquences d'un ensemble »).",
           ],
         },
         {
@@ -188,7 +189,7 @@ export const tautologies: Chapitre = {
           b: "histoire",
           titre: "les trois principes de la tradition aristotélicienne",
           t: [
-            "Aristote (*Métaphysique*, livre Gamma) formule deux principes que la tradition a répétés pendant vingt siècles : **la non-contradiction** (une chose ne peut à la fois être et ne pas être, sous le même rapport) et **le tiers exclu** (entre l'affirmation et la négation, il n'y a pas de milieu). La tradition scolastique y ajoute **l'identité** (une chose est ce qu'elle est) et parle des « trois principes » de la pensée.",
+            "Aristote (*Métaphysique*, livre Gamma) formule deux principes que la tradition a répétés pendant vingt siècles : **la non-contradiction** (une chose ne peut à la fois être et ne pas être, sous le même rapport) et **le tiers exclu** (entre l'affirmation et la négation, il n'y a pas de milieu). La tradition y ajoute ensuite **l'identité** (une chose est ce qu'elle est) et parle des « trois principes » de la pensée.",
             "La logique propositionnelle les traduit par des tautologies. Elles ne sont pas des « axiomes » du calcul des tables de vérité : on les **démontre** par la table.",
           ],
         },
@@ -366,8 +367,47 @@ export const tautologies: Chapitre = {
           t: "Certains manuels appellent *principe de tautologie* la règle qui dit que $p$ équivaut à $p ∧ p$ et à $p ∨ p$. C'est l'**idempotence** de la conjonction et de la disjonction, et c'est le meilleur nom. « Tautologie » désigne ici la répétition d'une même formule, non la formule vraie sous toute valuation. Le nom se défend pourtant : répéter une phrase ne dit rien de plus, ce qui est manifestement tautologique au sens de la rhétorique ; et toute règle valide $p ⊨ q$ correspond à une tautologie, $p → q$ (chapitre « Conséquence et équivalence »).",
         },
         {
-          b: "rem",
-          t: "Ces lois vont par **paires duales**. Si l'on échange partout $∧$ et $∨$, ainsi que $⊤$ et $⊥$, dans une formule $φ$ faite de $¬$, $∧$, $∨$, $⊤$, $⊥$ et de variables, on obtient sa **duale**. Toute équivalence reste vraie quand on prend les duales de ses deux côtés : la distributivité de $∧$ sur $∨$ donne celle de $∨$ sur $∧$, l'idempotence de $∧$ celle de $∨$, l'absorption $p ∧ (p ∨ q) ≡ p$ donne $p ∨ (p ∧ q) ≡ p$. La raison : la duale de $φ$ équivaut à $¬φ$ où chaque variable est remplacée par sa négation, ce qu'on établit par induction grâce aux lois de De Morgan.",
+          b: "h",
+          t: "Le principe de dualité",
+        },
+        {
+          b: "p",
+          t: "Ces lois vont par **paires** : chaque loi de $∧$ a sa jumelle pour $∨$, qu'on obtient en échangeant les deux connecteurs. Ce n'est pas une coïncidence, mais un théorème, qui dispense de démontrer une loi sur deux.",
+        },
+        {
+          b: "def",
+          titre: "formule duale",
+          t: "Soit $φ$ une formule écrite avec $¬$, $∧$, $∨$, $⊤$, $⊥$ et des lettres. Sa **duale**, qu'on note φᵈ (lis « φ duale »), s'obtient en échangeant partout $∧$ et $∨$, ainsi que $⊤$ et $⊥$, sans toucher ni aux lettres ni aux négations. Par exemple, la duale de $p ∧ (¬q ∨ ⊥)$ est $p ∨ (¬q ∧ ⊤)$.",
+        },
+        {
+          b: "thm",
+          nom: "principe de dualité",
+          t: [
+            "(1) φᵈ équivaut à la négation de la formule obtenue en remplaçant, dans $φ$, chaque lettre par sa négation.",
+            "(2) Si $φ ≡ ψ$, alors φᵈ ≡ ψᵈ : une équivalence reste vraie quand on prend les duales de ses deux membres.",
+            "(3) $φ$ est une tautologie si et seulement si φᵈ est une contradiction.",
+            "(4) Si $φ ⊨ ψ$, alors ψᵈ ⊨ φᵈ : la dualité renverse le sens de la conséquence.",
+          ],
+          preuve: [
+            "(1) Par induction sur $φ$. Pour une lettre $p$, la duale est $p$ et la formule à comparer est $¬¬p$, qui lui équivaut. Pour les constantes, $¬⊤ ≡ ⊥$ et $¬⊥ ≡ ⊤$. Pour une négation, l'hypothèse d'induction passe sous le $¬$. Pour une conjonction, la duale est la disjonction des duales, équivalente par hypothèse d'induction à une disjonction de deux négations, donc, par De Morgan, à la négation d'une conjonction ; la disjonction se traite de même.",
+            "(2), (3) et (4) s'en déduisent. Remplacer chaque lettre par sa négation est une substitution uniforme : elle conserve l'équivalence, la validité et la conséquence (section « Substituer : de la lettre à la formule », plus bas). Il reste à nier : deux formules équivalentes ont des négations équivalentes ; la négation d'une tautologie est une contradiction ; et $φ ⊨ ψ$ donne $¬ψ ⊨ ¬φ$, ce qui renverse le sens.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la dualité au travail",
+          t: [
+            "La distributivité de $∧$ sur $∨$ donne celle de $∨$ sur $∧$ ; l'absorption $p ∧ (p ∨ q) ≡ p$ donne $p ∨ (p ∧ q) ≡ p$ ; l'idempotence de $∧$ donne celle de $∨$ ; $p ∧ ⊤ ≡ p$ donne $p ∨ ⊥ ≡ p$.",
+            "Le tiers exclu $p ∨ ¬p$, une tautologie, a pour duale $p ∧ ¬p$, une contradiction (point 3). Et de $p ∧ (q ∨ r) ⊨ p$, le point 4 tire $p ⊨ p ∨ (q ∧ r)$ : le sens s'est inversé.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "la duale n'est pas la négation",
+          t: [
+            "La négation de $p ∧ ¬q$ est $¬p ∨ q$ : on échange les connecteurs **et** on nie les lettres (c'est De Morgan). Sa duale est $p ∨ ¬q$ : on échange seulement. Les deux ne coïncident pas ; le point 1 du théorème dit exactement ce qui les sépare.",
+            "La dualité ne voit que $¬$, $∧$, $∨$, $⊤$ et $⊥$. Une formule qui contient $→$ ou $↔$ doit d'abord être réécrite : $p → q$ devient $¬p ∨ q$, dont la duale est $¬p ∧ q$, et non $q → p$.",
+          ],
         },
         {
           b: "retenir",
@@ -375,6 +415,7 @@ export const tautologies: Chapitre = {
             "De Morgan : on nie chaque membre **et** on échange $∧$ et $∨$.",
             "$∧$ et $∨$ sont commutatifs, associatifs, idempotents, et se distribuent **l'un sur l'autre**.",
             "$→$ n'est ni commutative ni associative.",
+            "Dualité : en échangeant $∧$ et $∨$, $⊤$ et $⊥$, une équivalence donne une équivalence, une tautologie une contradiction, et la conséquence change de sens.",
           ],
         },
       ],
@@ -430,6 +471,11 @@ export const tautologies: Chapitre = {
           preuve: "$(p ∨ q) → r ≡ ¬(p ∨ q) ∨ r ≡ (¬p ∧ ¬q) ∨ r ≡ (¬p ∨ r) ∧ (¬q ∨ r) ≡ (p → r) ∧ (q → r)$ : définition de $→$, De Morgan, distributivité, définition de $→$.",
         },
         {
+          b: "ex",
+          titre: "un « ou » dans la condition devient un « et » entre deux règles",
+          t: "« Les élèves inscrits en théâtre ou en danse montent sur scène au gala » revient à « les inscrits en théâtre montent sur scène, et les inscrits en danse aussi » : pour chaque élève, avec $p$ = « il est inscrit en théâtre », $q$ = « il est inscrit en danse » et $r$ = « il monte sur scène », $(p ∨ q) → r ≡ (p → r) ∧ (q → r)$. Garder le « ou » serait une faute : $(p → r) ∨ (q → r)$ équivaut à $(p ∧ q) → r$, une règle qui ne viserait plus que les élèves inscrits dans les deux ateliers.",
+        },
+        {
           b: "thm",
           nom: "déplacer une alternative en hypothèse",
           t: "$p → (q ∨ r) ≡ (p ∧ ¬q) → r$.",
@@ -458,6 +504,7 @@ export const tautologies: Chapitre = {
             "Si $p → q$ est vraie, alors $p ∧ q$ équivaut à $p$ ($q$ n'ajoute rien) et $p ∨ q$ équivaut à $q$ ($p$ est englobée). Autrement dit, $(p → q) → ((p ∧ q) ↔ p)$ et $(p → q) → ((p ∨ q) ↔ q)$ sont des tautologies.",
             "Exemple avec des nombres : « x < 2 » entraîne « x < 5 », donc « x < 2 et x < 5 » se réduit à « x < 2 » et « x < 2 ou x < 5 » à « x < 5 ». De même, si B ⇒ A, alors « A ou B » se réduit à A et « A et B » à B (« x ≤ 6 ou x ≤ 3 » se réduit à « x ≤ 6 »). C'est l'inclusion d'ensembles : A ⊆ B si et seulement si A ∩ B = A si et seulement si A ∪ B = B.",
             "De même $(¬q → p) → (p ∨ q)$ est une tautologie : c'est la définition de $→$ par $∨$ lue à l'envers.",
+            "Enfin, si $p → ¬q$ est vraie (les deux conditions s'excluent), $p ∧ q$ n'est jamais vraie : « x < 2 et x > 5 » ne décrit aucun réel. C'est l'équivalence $p → ¬q ≡ ¬(p ∧ q)$ : « l'une exclut l'autre » veut dire « pas les deux à la fois ».",
           ],
         },
         {
@@ -485,7 +532,7 @@ export const tautologies: Chapitre = {
         },
         {
           b: "rem",
-          t: "Cette loi justifie la preuve par l'absurde sous la forme « supposons $¬p$ et montrons que cela mène à $p$ ». Aristote la connaissait déjà dans les *Premiers Analytiques* ; le jésuite Christophorus Clavius (XVIᵉ siècle), commentateur d'Euclide, l'a employée, d'où le nom de « théorème de Clavius ». Comme la loi de Peirce, elle n'est pas démontrable en logique intuitionniste : elle équivaut, en présence des autres lois intuitionnistes, au tiers exclu.",
+          t: "Cette loi justifie la preuve par l'absurde sous la forme « supposons $¬p$ et montrons que cela mène à $p$ ». Son schéma apparaît dans un fragment du *Protreptique* d'Aristote, connu par des commentateurs plus tardifs : s'il faut philosopher, il faut philosopher ; s'il ne le faut pas, il faut encore philosopher pour le montrer ; donc il faut philosopher. Dans les *Premiers Analytiques* (II, 4), Aristote soutient au contraire qu'une même chose ne peut pas découler à la fois d'une proposition et de sa négation, idée que reprennent les logiques connexives. Le jésuite Christophorus Clavius (XVIᵉ siècle), commentateur d'Euclide, l'a employée, d'où le nom de « théorème de Clavius » ; on dit aussi *consequentia mirabilis*. Comme la loi de Peirce, elle n'est pas démontrable en logique intuitionniste : elle équivaut, en présence des autres lois intuitionnistes, au tiers exclu.",
         },
         {
           b: "h",
@@ -500,7 +547,7 @@ export const tautologies: Chapitre = {
           items: [
             { titre: "Le vrai est impliqué par tout", t: "$q → (p → q)$ et son cas particulier $p → (q → p)$. Une vérité est conséquence de n'importe quoi." },
             { titre: "Le faux implique tout", t: "$¬p → (p → q)$ et $⊥ → p$. D'une fausseté, tout découle (*ex falso quodlibet*)." },
-            { titre: "Deux phrases, l'une implique l'autre", t: "$(p → q) ∨ (q → p)$ est une tautologie : de deux propositions quelconques, la première implique la seconde, ou l'inverse." },
+            { titre: "Deux phrases, l'une implique l'autre", t: "$(p → q) ∨ (q → p)$ est une tautologie : de deux propositions quelconques, la première implique la seconde, ou l'inverse (preuve au chapitre « Les connecteurs, un par un », théorème « De deux implications opposées, l'une est toujours vraie »)." },
             { titre: "Variante", t: "$(p → q) ∨ (q → r)$ aussi, et même $(p → q) ∨ (p → ¬q)$." },
           ],
         },
@@ -517,12 +564,6 @@ export const tautologies: Chapitre = {
             "« S'il fait beau, alors (si tu viens, il fait beau) » : vraie, quelle que soit la météo, par $p → (q → p)$.",
             "« Au moins l'une de ces deux phrases est vraie : “si l'eau bout à 100 °C, le Soleil brille” ; “si le Soleil brille, l'eau bout à 100 °C” » : c'est vrai, bien que bizarre, par $(p → q) ∨ (q → p)$.",
           ],
-        },
-        {
-          b: "thm",
-          nom: "de deux propositions, l'une implique l'autre",
-          t: "$(p → q) ∨ (q → p)$ est une tautologie.",
-          preuve: "Par cas sur $p$. Si $p$ est faux, $p → q$ est vraie, donc la disjonction l'est. Si $p$ est vrai, $q → p$ est vraie, donc la disjonction l'est.",
         },
         {
           b: "piege",
@@ -564,22 +605,19 @@ export const tautologies: Chapitre = {
           ],
         },
         {
-          b: "def",
-          titre: "substitution : la définition par récursion",
-          t: [
-            "Une substitution σ associe une formule à chaque variable. Son effet sur une formule se définit par récursion sur la structure de celle-ci : subst(⊤, σ) = ⊤ ; subst(⊥, σ) = ⊥ ; subst(p, σ) = σ(p) pour une variable p ; subst(¬φ, σ) = ¬ subst(φ, σ) ; subst(φ ∧ ψ, σ) = subst(φ, σ) ∧ subst(ψ, σ), et de même pour ∨, → et ↔.",
-            "La substitution est **simultanée** : toutes les variables sont remplacées à la fois, et les lettres qui figurent dans les formules σ(p) ne sont pas remplacées de nouveau.",
-          ],
+          b: "rem",
+          titre: "rappel : la définition par récursion",
+          t: "Une substitution σ associe une formule σ(p) à certaines lettres ; on note φσ le résultat de son application à $φ$. Elle se définit par récursion (pσ = σ(p) pour une lettre, (¬φ)σ = ¬(φσ), (φ ∗ ψ)σ = (φσ) ∗ (ψσ) pour un connecteur binaire ∗) et elle est **simultanée** : les lettres apportées par σ ne sont pas remplacées de nouveau. Le détail est au chapitre « Le langage des propositions », section « Induction structurelle : définir et prouver ».",
         },
         {
           b: "ex",
           titre: "une substitution simultanée",
-          t: "Soit $φ$ la formule $p → (q ∧ r)$ et σ définie par σ(p) = $p ∧ q$, σ(q) = $p → (s ∧ t)$, σ(r) = $s ↔ t$. Alors subst(φ, σ) est $(p ∧ q) → ((p → (s ∧ t)) ∧ (s ↔ t))$. Le $p$ qui figure dans σ(q) reste $p$, bien que σ(p) soit défini : on ne substitue pas deux fois.",
+          t: "Soit $φ$ la formule $p → (q ∧ r)$ et σ définie par σ(p) = $p ∧ q$, σ(q) = $p → (s ∧ t)$, σ(r) = $s ↔ t$. Alors φσ est $(p ∧ q) → ((p → (s ∧ t)) ∧ (s ↔ t))$. Le $p$ qui figure dans σ(q) reste $p$, bien que σ(p) soit défini : on ne substitue pas deux fois.",
         },
         {
           b: "thm",
           nom: "théorème de substitution",
-          t: "Toute instance d'une tautologie est une tautologie. Toute instance d'une contradiction est une contradiction. Toute instance d'une équivalence est une équivalence.",
+          t: "Toute instance d'une tautologie est une tautologie. Toute instance d'une contradiction est une contradiction. Et si deux formules sont équivalentes, une même substitution, appliquée à l'une et à l'autre, donne deux formules équivalentes (voir le chapitre « Conséquence et équivalence », section « Remplacer, enchaîner, démontrer sans table »).",
           preuve: "Soit $σ$ la substitution et $φ'$ l'instance de $φ$. Pour toute valuation $v$, considérons la valuation $v'$ qui donne à chaque variable $x$ la valeur de σ(x) sous $v$. Alors $φ'$ vaut sous $v$ ce que $φ$ vaut sous $v'$ (par récurrence sur la structure de $φ$). Si $φ$ est vraie sous toutes les valuations, elle l'est sous $v'$, donc $φ'$ est vraie sous $v$ ; ceci pour tout $v$.",
         },
         {
@@ -597,7 +635,7 @@ export const tautologies: Chapitre = {
         },
         {
           b: "p",
-          t: "La preuve du théorème de substitution porte sur ce **lemme** : sous toute valuation $v$, la valeur de subst(φ, σ) est la valeur de $φ$ sous la valuation $v'$ qui donne à chaque lettre $p$ la valeur de σ(p) sous $v$. Par récurrence sur $φ$. Pour une lettre $p$, subst(p, σ) est σ(p), dont la valeur est, par définition de $v'$, celle de $p$ sous $v'$. Pour une négation, la valeur de ¬subst(φ, σ) sous $v$ est la négation de celle de subst(φ, σ), donc de celle de $φ$ sous $v'$, c'est-à-dire la valeur de ¬φ sous $v'$. Pour un connecteur binaire, la valeur est la combinaison des valeurs des deux morceaux, qui sont, par hypothèse de récurrence, celles de $φ$ et de $ψ$ sous $v'$. Le même lemme donne la stabilité de la conséquence par substitution (chapitre « Conséquence et équivalence »).",
+          t: "La preuve du théorème de substitution porte sur ce **lemme** : sous toute valuation $v$, la valeur de φσ est la valeur de $φ$ sous la valuation $v'$ qui donne à chaque lettre $p$ la valeur de σ(p) sous $v$. Par récurrence sur $φ$. Pour une lettre $p$, pσ est σ(p), dont la valeur est, par définition de $v'$, celle de $p$ sous $v'$. Pour une négation, la valeur de (¬φ)σ = ¬(φσ) sous $v$ est la négation de celle de φσ, donc de celle de $φ$ sous $v'$, c'est-à-dire la valeur de ¬φ sous $v'$. Pour un connecteur binaire, la valeur est la combinaison des valeurs des deux morceaux, qui sont, par hypothèse de récurrence, celles de $φ$ et de $ψ$ sous $v'$. Le même lemme donne la stabilité de la conséquence par substitution (chapitre « Conséquence et équivalence »).",
         },
         {
           b: "rem",
@@ -620,6 +658,14 @@ export const tautologies: Chapitre = {
         {
           b: "evaluateur",
           f: "(p → q) ∧ (q → r) → (p → r)",
+        },
+        {
+          b: "ex",
+          titre: "une contradiction cachée, pas à pas",
+          t: [
+            "Quel est le statut de $(p → q) ∧ (p ∧ ¬q)$ ? Quatre lignes : VV, VF, FV, FF. La colonne de $p → q$ est V, F, V, V ; celle de $p ∧ ¬q$ est F, V, F, F (vraie seulement quand $p$ est vrai et $q$ faux). La conjonction demande les deux à la fois : F, F, F, F.",
+            "Que des F : c'est une contradiction. On pouvait le prévoir, car le second membre décrit exactement le seul cas où le premier est faux ($p ∧ ¬q$ équivaut à $¬(p → q)$) : les deux ne sont jamais vrais ensemble.",
+          ],
         },
         {
           b: "h",
@@ -741,6 +787,15 @@ export const tautologies: Chapitre = {
       affirmation: "Une phrase qui est vraie à toute époque est forcément une vérité nécessaire.",
       juste: false,
       pourquoi: "« Les planètes du système solaire sont au nombre de huit » est vraie aujourd'hui et demain, mais le système aurait pu être autre : elle est contingente. Nécessaire veut dire vrai dans tous les cas possibles, pas seulement à tous les moments réels.",
+    },
+    {
+      id: "m38",
+      niveau: 1,
+      notions: ["vocabulaire", "statuts"],
+      type: "vraifaux",
+      affirmation: "Une antilogie (ou formule antilogique) est une formule fausse sous toute valuation : c'est un autre nom de la contradiction.",
+      juste: true,
+      pourquoi: "Le mot vient du grec *antilogia*, « contradiction ». Une antilogie, comme $p ∧ ¬p$, est l'inverse d'une tautologie, qui est vraie sous toute valuation.",
     },
     {
       id: "t6",
@@ -1012,6 +1067,43 @@ export const tautologies: Chapitre = {
       pourquoi: "La substitution est simultanée : chaque lettre est remplacée une fois, et les lettres introduites ne sont pas remplacées de nouveau. $p$ devient $q$ et $q$ devient $p$.",
     },
     {
+      id: "m34",
+      niveau: 2,
+      notions: ["dualite"],
+      type: "qcm",
+      question: "Quelle est la duale de $(p ∨ ¬q) ∧ ⊤$ ?",
+      options: [
+        { t: "$(p ∧ ¬q) ∨ ⊥$", juste: true, pourquoi: "On échange $∨$ et $∧$, puis $⊤$ et $⊥$ ; les lettres et leurs négations ne bougent pas." },
+        { t: "$(¬p ∧ q) ∨ ⊥$", pourquoi: "Ici on a en plus nié les lettres : on obtient une formule équivalente à la négation de la formule de départ, non sa duale." },
+        { t: "$(p ∧ ¬q) ∨ ⊤$", pourquoi: "Les connecteurs sont bien échangés, mais la constante aussi doit l'être : $⊤$ devient $⊥$." },
+        { t: "$(p ∨ ¬q) ∧ ⊥$", pourquoi: "Seule la constante a changé : il faut aussi échanger $∧$ et $∨$." },
+      ],
+    },
+    {
+      id: "m40",
+      niveau: 2,
+      notions: ["statuts", "lois-binaires"],
+      type: "statut",
+      formule: "¬(p → (q ∨ q))",
+      explication: "$q ∨ q$ se réduit à $q$ (idempotence) ; la formule équivaut à $¬(p → q)$, c'est-à-dire à $p ∧ ¬q$ : vraie sur une seule ligne, elle est contingente.",
+    },
+    {
+      id: "m43",
+      niveau: 2,
+      notions: ["tester", "statuts"],
+      type: "statut",
+      formule: "(p ↔ q) ∧ (p ⊕ q)",
+      explication: "Le biconditionnel demande deux valeurs égales, le ou exclusif deux valeurs différentes : aucune ligne ne satisfait les deux, la formule est une contradiction.",
+    },
+    {
+      id: "m39",
+      niveau: 2,
+      notions: ["statuts", "constantes"],
+      type: "statut",
+      formule: "p ∨ (¬p ↔ p)",
+      explication: "Elle ressemble au tiers exclu, mais $¬p ↔ p$ est une contradiction : une formule n'a jamais la même valeur que sa négation. Il reste $p ∨ ⊥$, c'est-à-dire $p$ : la formule est contingente.",
+    },
+    {
       id: "t13",
       niveau: 3,
       notions: ["lois-binaires"],
@@ -1277,6 +1369,41 @@ export const tautologies: Chapitre = {
       pourquoi: "Un ∀ ne se distribue pas sur un ∨ : 2 est pair, 3 est impair, donc chaque entier est pair ou impair sans que tous soient pairs ni que tous soient impairs. C'est aussi le piège de $(A ⇒ B) ∨ (B ⇒ A)$ avec des propriétés des entiers.",
     },
     {
+      id: "m35",
+      niveau: 3,
+      notions: ["dualite", "de-morgan"],
+      type: "equivalence",
+      a: "p ∨ (q ∧ ¬r)",
+      b: "¬(¬p ∧ (¬q ∨ ¬¬r))",
+      explication: "La première formule est la duale de $p ∧ (q ∨ ¬r)$ ; la seconde est la négation de cette même formule où chaque lettre a été niée. Le point 1 du principe de dualité dit qu'elles sont équivalentes ; De Morgan et la double négation le confirment pas à pas.",
+    },
+    {
+      id: "m36",
+      niveau: 3,
+      notions: ["dualite", "statuts"],
+      type: "vraifaux",
+      affirmation: "La duale d'une tautologie est encore une tautologie.",
+      juste: false,
+      pourquoi: "C'est une contradiction (point 3 du principe de dualité) : la duale du tiers exclu $p ∨ ¬p$ est $p ∧ ¬p$.",
+    },
+    {
+      id: "m41",
+      niveau: 3,
+      notions: ["transitivite"],
+      type: "equivalence",
+      a: "(p ∨ q) → r",
+      b: "(p → r) ∨ (q → r)",
+      explication: "Garder le « ou » est une faute : la seconde formule équivaut à $(p ∧ q) → r$. Avec $p$ vrai, $q$ faux et $r$ faux, la première est fausse et la seconde vraie. La bonne réécriture est $(p → r) ∧ (q → r)$.",
+    },
+    {
+      id: "m42",
+      niveau: 3,
+      notions: ["impl-et-ou"],
+      type: "statut",
+      formule: "(p → ¬q) ↔ ¬(p ∧ q)",
+      explication: "« L'une exclut l'autre » et « pas les deux à la fois » disent la même chose : $p → ¬q ≡ ¬p ∨ ¬q ≡ ¬(p ∧ q)$. C'est le cas « impossible » de l'absorption conditionnelle.",
+    },
+    {
       id: "t16",
       niveau: 4,
       notions: ["lois-implication", "tester"],
@@ -1345,6 +1472,18 @@ export const tautologies: Chapitre = {
         { t: "Pour tout *n*, ou bien (*n* impair ⇒ *n* premier), ou bien (*n* premier ⇒ *n* impair).", juste: true, pourquoi: "C'est une instance de $(A → B) ∨ (B → A)$ pour chaque *n* : pour 9, la seconde branche ; pour 2, la première." },
         { t: "Tout entier impair est premier, ou tout entier premier est impair.", pourquoi: "Faux : 9 est impair et non premier ; 2 est premier et non impair. Le ∀ ne se distribue pas sur le ∨." },
         { t: "Aucune des deux : la propriété dépend de *n*.", pourquoi: "La première phrase est vraie pour chaque *n*, quel qu'il soit." },
+      ],
+    },
+    {
+      id: "m37",
+      niveau: 4,
+      notions: ["dualite"],
+      type: "qcm",
+      question: "On sait que $p ∧ (q ∨ r) ⊨ p$. Que donne le principe de dualité ?",
+      options: [
+        { t: "$p ⊨ p ∨ (q ∧ r)$", juste: true, pourquoi: "On prend les duales des deux membres et on inverse le sens : la duale de $p$ est $p$, celle de $p ∧ (q ∨ r)$ est $p ∨ (q ∧ r)$." },
+        { t: "$p ∨ (q ∧ r) ⊨ p$", pourquoi: "C'est oublier que la dualité renverse le sens de la conséquence ; d'ailleurs, avec $p$ faux et $q$, $r$ vrais, la prémisse est vraie et la conclusion fausse." },
+        { t: "$p ⊨ p ∧ (q ∨ r)$", pourquoi: "On a renversé le sens sans prendre la duale ; avec $p$ vrai et $q$, $r$ faux, la conclusion est fausse." },
       ],
     },
     {

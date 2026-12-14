@@ -25,7 +25,7 @@ export const arguments_: Chapitre = {
     { id: "analogie", nom: "Réfuter par une analogie logique" },
     { id: "val-verite", nom: "Validité et vérité : quatre combinaisons, une seule exclue" },
     { id: "popper", nom: "La méthode du contre-exemple selon Popper" },
-    { id: "forme-complexe", nom: "Reconnaître une forme sous des constituants complexes" },
+    { id: "forme-complexe", nom: "Reconnaître une forme sous des constituants complexes ou niés" },
     { id: "deux-deductions", nom: "Ce qu'une implication ou une équivalence vraie autorise" },
     { id: "equivoque", nom: "Forme correcte, équivoque dans les mots" },
     { id: "hypothese-acquise", nom: "Ne pas prendre l'antécédent pour acquis" },
@@ -34,6 +34,7 @@ export const arguments_: Chapitre = {
     { id: "identifier", nom: "Dire si l'on utilise l'implication ou sa contraposée" },
     { id: "arith", nom: "Raisonnement correct, règle générale vraie ou fausse" },
     { id: "puzzle", nom: "Problèmes d'implications : énumérer les cas" },
+    { id: "echec", nom: "Ne pas trouver la forme : traduction, chaîne manquée ou argument invalide" },
   ],
   sections: [
     {
@@ -42,7 +43,7 @@ export const arguments_: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le chapitre précédent a défini la validité comme l'absence de contre-exemple. Les logiciens ont depuis longtemps donné des **noms** aux formes valides les plus fréquentes, pour les reconnaître d'un coup d'œil. Chacune est un **schéma** : on peut y remplacer les lettres par n'importe quelles formules, et le résultat reste valide (substitution uniforme). Chacune est aussi *vérifiable* par la table de vérité ou la méthode abrégée.",
+          t: "Le chapitre précédent a défini la validité comme l'absence de contre-exemple. Les logiciens ont depuis longtemps donné des **noms** aux formes valides les plus fréquentes, pour les reconnaître d'un coup d'œil. Reconnaître une forme, c'est oublier de quoi parle l'argument pour n'en garder que le squelette : des lettres à la place des propositions, et les mots logiques (chapitre « Raisonner, argumenter, valider », section « La forme logique »). Chaque forme est un **schéma** : on peut y remplacer les lettres par n'importe quelles formules, et le résultat reste valide (substitution uniforme). Chacune est aussi *vérifiable* par la table de vérité ou la méthode abrégée. On l'écrit en colonne : les prémisses l'une sous l'autre, un trait, puis la conclusion, précédée de $∴$ (« donc ») ; sur une ligne, « $p → q$, $p$ ; donc $q$ ».",
         },
         {
           b: "h",
@@ -101,6 +102,15 @@ export const arguments_: Chapitre = {
           ],
         },
         {
+          b: "piege",
+          titre: "une négation dans la phrase n'est pas une négation de l'antécédent",
+          t: [
+            "« S'il ne pleut pas, nous sortons ; il ne pleut pas ; donc nous sortons. » La phrase contient une négation, mais ce n'est pas une négation de l'antécédent : l'antécédent est « il ne pleut pas », et la seconde prémisse l'**affirme**. Avec $p$ = « il pleut » et $q$ = « nous sortons », l'argument s'écrit $¬p → q$, $¬p$ ; donc $q$ : un modus ponens, où $φ$ est $¬p$.",
+            "De même, « S'il pleut, nous ne sortons pas ; nous sortons ; donc il ne pleut pas » est un modus tollens : le conséquent est « nous ne sortons pas », $¬q$, et la seconde prémisse le **nie**. À l'inverse, « S'il ne pleut pas, nous sortons ; il pleut ; donc nous ne sortons pas » nie l'antécédent $¬p$ : c'est le sophisme.",
+            "Méthode : repère l'antécédent et le conséquent **tels qu'ils sont écrits**, négations comprises, puis demande-toi si l'autre prémisse affirme ou nie l'un d'eux. Le nom de la forme dépend de ce geste, non du nombre de « ne… pas ».",
+          ],
+        },
+        {
           b: "h",
           t: "Le raisonnement disjonctif et conjonctif",
         },
@@ -136,6 +146,14 @@ export const arguments_: Chapitre = {
         {
           b: "rem",
           t: "L'addition surprend : « Il pleut ; donc il pleut ou la Terre est plate. » C'est valide, parce qu'une disjonction ne demande que l'un des membres. Elle est utile en mathématiques : on y recourt pour atteindre la forme d'une conclusion (de $p$ on passe à $p ∨ q$ avant d'appliquer un autre argument). Elle n'est pas une information nouvelle, mais un affaiblissement.",
+        },
+        {
+          b: "ex",
+          titre: "en algèbre, sans les nommer",
+          t: [
+            "On cherche les réels *x* positifs tels que (*x* − 2)(*x* + 5) = 0. Un produit est nul si et seulement si l'un de ses facteurs l'est : « *x* − 2 = 0 ou *x* + 5 = 0 ». Or *x* est positif, donc *x* + 5 n'est pas nul. Le syllogisme disjonctif donne *x* − 2 = 0, c'est-à-dire *x* = 2.",
+            "De même, de « *a* = 0 et *b* = 0 », on tire *a* = 0 : c'est la simplification. Les démonstrations mathématiques enchaînent ainsi des formes valides sans les nommer ; savoir les reconnaître permet de contrôler chaque pas.",
+          ],
         },
         {
           b: "h",
@@ -221,12 +239,9 @@ export const arguments_: Chapitre = {
           t: "En logique classique, les deux formes — conclure $¬φ$ après avoir réfuté $φ$, ou conclure $φ$ après avoir réfuté $¬φ$ — sont valides. Les intuitionnistes n'acceptent que la première : supprimer une double négation ($¬¬φ$ donne $φ$) n'est pas, pour eux, un pas automatique. Cette nuance reparaît au chapitre de la déduction naturelle, où la règle de réduction à l'absurde est une règle à part.",
         },
         {
-          b: "ex",
-          titre: "valide, prémisses fausses, conclusion vraie",
-          t: [
-            "« Toutes les planètes tournent autour de la Terre ; la Lune est une planète ; donc la Lune tourne autour de la Terre. » La forme est valide (celle du syllogisme *Barbara*) ; les deux prémisses sont fausses ; la conclusion est vraie, par accident (la Lune est un satellite de la Terre).",
-            "Validité et vérité sont indépendantes. Un argument valide peut avoir (prémisses vraies, conclusion vraie), (prémisses fausses, conclusion vraie) ou (prémisses fausses, conclusion fausse). **Seule** la combinaison (prémisses vraies, conclusion fausse) lui est interdite, et c'est exactement ce qui définit l'invalidité : une règle qui peut mener du vrai au faux est invalide.",
-          ],
+          b: "rem",
+          titre: "rappel : validité et vérité",
+          t: "Une forme valide ne garantit rien quand les prémisses sont fausses : « Toutes les planètes tournent autour de la Terre ; la Lune est une planète ; donc la Lune tourne autour de la Terre » est valide, à prémisses fausses et à conclusion vraie (par accident). Seule la combinaison prémisses vraies, conclusion fausse est interdite à un argument valide ; les quatre cas sont détaillés au chapitre « Raisonner, argumenter, valider », section « La validité ».",
         },
         {
           b: "retenir",
@@ -315,7 +330,7 @@ export const arguments_: Chapitre = {
         {
           b: "piege",
           titre: "prendre l'antécédent pour acquis",
-          t: "« Si $D₁$ est inclus dans $D₂$, alors aire($D₁$) ≤ aire($D₂$). On sait que aire($D₁$) > aire($D₂$). Que dire ? » Réponse correcte, par modus tollens : $D₁$ n'est pas inclus dans $D₂$. Erreur observée : répondre « ce n'est pas possible » parce qu'on prend l'inclusion pour acquise. Un conditionnel n'affirme pas son antécédent ; il dit seulement que l'antécédent et la négation du conséquent ne vont pas ensemble.",
+          t: "« Si $D₁$ est inclus dans $D₂$, alors aire($D₁$) ≤ aire($D₂$). On sait que aire($D₁$) > aire($D₂$). Que dire ? » Réponse correcte, par modus tollens : $D₁$ n'est pas inclus dans $D₂$. Erreur observée : répondre « ce n'est pas possible » parce qu'on prend l'inclusion pour acquise. Les didacticiens (Durand-Guerrier) y voient une conception répandue : **affirmer un conditionnel, ce serait affirmer son antécédent**. Elle vient de l'usage scolaire du modus ponens : en classe, on applique presque toujours un théorème « si A alors B » à une figure où A est donné, si bien que « si A » finit par sonner comme « A est vrai ». Or un conditionnel n'affirme pas son antécédent ; il dit seulement que l'antécédent et la négation du conséquent ne vont pas ensemble.",
         },
         {
           b: "piege",
@@ -460,6 +475,11 @@ export const arguments_: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "quand aucune forme connue n'apparaît",
+          t: "Si tu ne vois pas comment la conclusion découle des prémisses, trois explications sont possibles : (1) tu as mal traduit l'argument (un « seulement si » retourné, une négation mal placée) ; (2) l'argument est valide, mais la chaîne de formes qui le montre t'échappe encore ; (3) l'argument est invalide. L'échec de ta recherche ne tranche pas. En logique propositionnelle, la table de vérité ou la méthode abrégée tranche toujours entre (2) et (3) : un contre-exemple établit l'invalidité, son absence la validité. Au premier ordre, il n'existe plus de test de ce genre qui réponde dans tous les cas (voir le chapitre « La déduction naturelle du premier ordre » de la logique des prédicats).",
+        },
+        {
           b: "h",
           t: "Les pièges de la traduction",
         },
@@ -469,7 +489,7 @@ export const arguments_: Chapitre = {
             { titre: "Prémisse sous-entendue", t: "« Il a raté son train, donc il sera en retard » est un **enthymème** : il manque « s'il rate son train, il sera en retard ». À restituer avant de tester ; on juge alors si cette prémisse est acceptable." },
             { titre: "Le « seulement si »", t: "« Je sortirai seulement s'il fait beau » se traduit par $p → q$ où $p$ = je sortirai et $q$ = il fait beau, **pas** par $q → p$." },
             { titre: "Le « ou » ambigu", t: "Inclusif ou exclusif : le contexte tranche. En cas de doute, formalise en inclusif et vérifie si l'argument survit à l'exclusif." },
-            { titre: "Un mot, deux propositions", t: "« Ali et Omar sont frères » est atomique (la relation lie les deux) ; « Ali et Omar sont grands » est une conjonction. Le chapitre sur la logique des prédicats lèvera cette difficulté." },
+            { titre: "Un mot, deux propositions", t: "« Ali et Omar sont frères » est atomique (la relation lie les deux) ; « Ali et Omar sont grands » est une conjonction. Voir le piège « un « et » qui n'en est pas un » du chapitre « Le langage des propositions » ; la logique des prédicats analyse ces relations." },
           ],
         },
         {
@@ -487,6 +507,11 @@ export const arguments_: Chapitre = {
             "Quatre cartes portent une lettre d'un côté et un nombre de l'autre. Tu vois : E, K, 4, 7. Règle : « si une carte porte une voyelle d'un côté, elle porte un nombre pair de l'autre ». Quelles cartes faut-il retourner pour vérifier la règle ?",
             "**E** (si le dos est impair, la règle est violée) et **7** (si le dos est une voyelle, elle est violée : c'est la contraposée, « pas pair ⇒ pas voyelle »). **K** est sans objet : la règle ne dit rien des consonnes (l'antécédent est faux). **4** est sans objet aussi : un 4 avec une consonne au dos ne contredit rien ; il faudrait la réciproque « pair ⇒ voyelle » pour qu'il compte. L'erreur la plus fréquente est de retourner E et 4 : on cherche des cas qui confirment, au lieu de chercher un contre-exemple.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "règle arbitraire, contrat social",
+          t: "La même forme est bien mieux traitée quand la règle est un **contrat social**, une permission ou une obligation (« pour boire de la bière, il faut avoir plus de 18 ans »), que quand elle est **arbitraire** (voyelle, nombre pair). Dans les expériences de Griggs et Cox (1982), une large majorité choisit les bonnes vérifications dans la version sociale, une petite minorité dans la version abstraite. Selon l'hypothèse de Leda Cosmides (1989), nous serions doués pour repérer les tricheurs : chercher qui enfreint un contrat, c'est chercher le contre-exemple. Une promesse (« si tu résous l'exercice, tu auras une récompense ») est un contrat du même genre : chacun sait quand elle est rompue. La forme logique ne change pas ; c'est la familiarité de la situation qui aide à voir le cas qui réfute.",
         },
         {
           b: "p",
@@ -523,7 +548,7 @@ export const arguments_: Chapitre = {
         },
         {
           b: "rem",
-          t: "Les logiques **paraconsistantes** rejettent l'explosion pour pouvoir raisonner avec des informations contradictoires sans que tout devienne conséquence ; elles sacrifient pour cela l'un des schémas élémentaires (en général le syllogisme disjonctif). On les rencontre au chapitre des logiques non classiques.",
+          t: "Les logiques **paraconsistantes** rejettent l'explosion pour pouvoir raisonner avec des informations contradictoires sans que tout devienne conséquence ; elles sacrifient pour cela l'un des schémas élémentaires (en général le syllogisme disjonctif). Voir, dans les logiques paraconsistantes, le chapitre « L'explosion et son refus », qui retrace aussi l'histoire de cet argument.",
         },
         {
           b: "retenir",
@@ -859,6 +884,42 @@ export const arguments_: Chapitre = {
       premisses: ["((p ∧ ¬q) ∨ r) → (s ∨ t)", "(p ∧ ¬q) ∨ r"],
       conclusion: "s ∨ t",
       explication: "C'est un modus ponens, avec $φ$ = $(p ∧ ¬q) ∨ r$ et $ψ$ = $s ∨ t$ : l'antécédent de la première prémisse est mot pour mot la seconde.",
+    },
+    {
+      id: "r28",
+      niveau: 2,
+      notions: ["forme-complexe", "mp"],
+      type: "validite",
+      premisses: ["¬p → q", "¬p"],
+      conclusion: "q",
+      consigne: "« S'il ne pleut pas, nous sortons ; il ne pleut pas ; donc nous sortons » ($p$ : il pleut ; $q$ : nous sortons). L'argument est-il valide ?",
+      explication: "C'est un modus ponens : l'antécédent est $¬p$, et la seconde prémisse l'affirme. La négation fait partie de l'antécédent ; elle ne fait pas de l'argument une négation de l'antécédent.",
+    },
+    {
+      id: "r29",
+      niveau: 2,
+      notions: ["forme-complexe", "mt"],
+      type: "qcm",
+      question: "« S'il pleut, nous ne sortons pas. Nous sortons. Donc il ne pleut pas. » Quelle est la forme de ce raisonnement ?",
+      options: [
+        { t: "Un modus tollens (valide).", juste: true, pourquoi: "Le conséquent est « nous ne sortons pas » ; la seconde prémisse le nie. Avec $p$ = il pleut et $q$ = nous sortons : $p → ¬q$, $q$ ; donc $¬p$." },
+        { t: "Une négation de l'antécédent (sophisme).", pourquoi: "La conclusion nie l'antécédent, mais aucune prémisse ne le nie : la seconde prémisse porte sur le conséquent." },
+        { t: "Une affirmation du conséquent (sophisme).", pourquoi: "« Nous sortons » n'affirme pas le conséquent « nous ne sortons pas » : il le nie." },
+        { t: "Un modus ponens (valide).", pourquoi: "Le modus ponens affirme l'antécédent ; ici, aucune prémisse n'affirme « il pleut »." },
+      ],
+    },
+    {
+      id: "r31",
+      niveau: 2,
+      notions: ["sd", "simpl-adj-add"],
+      type: "qcm",
+      question: "On sait que « *x* − 1 = 0 ou *x* + 3 = 0 », et que *x* > 0. Quelle forme valide permet alors de conclure *x* − 1 = 0 ?",
+      options: [
+        { t: "Le syllogisme disjonctif.", juste: true, pourquoi: "Comme *x* > 0, *x* + 3 n'est pas nul : on a « A ou B » et « non-B », donc A, c'est-à-dire *x* − 1 = 0." },
+        { t: "Le modus ponens.", pourquoi: "Aucune prémisse n'est un conditionnel dont on affirmerait l'antécédent : la prémisse utile est une disjonction." },
+        { t: "L'addition.", pourquoi: "L'addition affaiblit (de A, on tire A ou B) ; ici, on part d'une disjonction et on en élimine un membre." },
+        { t: "La simplification.", pourquoi: "La simplification défait une conjonction ; la prémisse utile est une disjonction." },
+      ],
     },
     {
       id: "a12",
@@ -1211,6 +1272,55 @@ export const arguments_: Chapitre = {
       pourquoi: "Il dit seulement que A et la négation de B ne vont pas ensemble. Il peut être vrai avec A faux ; le modus ponens exige qu'on pose A en plus, et le modus tollens permet de conclure que A est faux.",
     },
     {
+      id: "r30",
+      niveau: 3,
+      notions: ["forme-complexe", "antec"],
+      type: "validite",
+      premisses: ["¬p → q", "p"],
+      conclusion: "¬q",
+      consigne: "« S'il ne pleut pas, nous sortons ; il pleut ; donc nous ne sortons pas » ($p$ : il pleut ; $q$ : nous sortons). L'argument est-il valide ?",
+      explication: "L'antécédent est $¬p$, et la seconde prémisse $p$ le nie : c'est une négation de l'antécédent, invalide. Contre-exemple : il pleut ($p$ vrai) et nous sortons quand même ($q$ vrai).",
+    },
+    {
+      id: "r32",
+      niveau: 3,
+      notions: ["wason"],
+      type: "vraifaux",
+      affirmation: "La tâche de Wason est mieux réussie avec une règle de contrat social (« pour boire de la bière, il faut avoir plus de 18 ans ») parce que sa forme logique y est différente.",
+      juste: false,
+      pourquoi: "La forme est la même, $p → q$ : on vérifie le cas qui affirme $p$ et celui qui nie $q$. Ce qui change, c'est la familiarité de la situation : chercher qui enfreint un contrat, c'est chercher le contre-exemple, ce que l'on fait d'instinct.",
+    },
+    {
+      id: "r33",
+      niveau: 3,
+      notions: ["echec"],
+      type: "qcm",
+      question: "Tu cherches en vain une chaîne de formes valides qui mène des prémisses d'un argument propositionnel à sa conclusion. Que peux-tu en conclure ?",
+      options: [
+        { t: "Rien encore : la traduction peut être fausse, ou la chaîne t'échapper ; une table ou la méthode abrégée tranchera.", juste: true, pourquoi: "L'échec d'une recherche ne prouve pas l'invalidité. En logique propositionnelle, le test tranche : un contre-exemple prouve l'invalidité, son absence la validité." },
+        { t: "L'argument est invalide.", pourquoi: "Un argument valide peut demander une chaîne longue ou astucieuse : ne pas la trouver ne prouve rien." },
+        { t: "L'argument est valide, mais mal écrit.", pourquoi: "Rien ne permet de le dire : l'argument peut aussi être invalide, et seul le test le dira." },
+      ],
+    },
+    {
+      id: "r34",
+      niveau: 3,
+      notions: ["echec"],
+      type: "vraifaux",
+      affirmation: "En logique propositionnelle, on peut toujours décider par un calcul fini si un argument est valide.",
+      juste: true,
+      pourquoi: "La table de vérité n'a qu'un nombre fini de lignes (2ⁿ pour $n$ lettres) : on les examine toutes et l'on cherche un contre-exemple. Au premier ordre, aucune procédure de ce genre ne répond dans tous les cas.",
+    },
+    {
+      id: "r36",
+      niveau: 3,
+      notions: ["puzzle"],
+      type: "nombre",
+      question: "Trois réels *u*, *v*, *w* : l'un est strictement négatif, l'un est nul, l'un est strictement positif. (1) Si *v* est nul, alors *u* est positif. (2) Si *v* est positif, alors *w* est nul. (3) Si *u* n'est pas nul, alors *w* est positif. Sur les six répartitions possibles des trois signes, combien rendent vraies les trois implications ?",
+      reponse: 1,
+      pourquoi: "Seule la répartition *u* nul, *v* négatif, *w* positif convient : ses trois antécédents sont faux, donc les trois implications sont vraies. Chacune des cinq autres rend un antécédent vrai et le conséquent correspondant faux.",
+    },
+    {
       id: "a29",
       niveau: 4,
       notions: ["reperer"],
@@ -1275,6 +1385,19 @@ export const arguments_: Chapitre = {
       affirmation: "Si, en supposant tour à tour vrai l'antécédent de chaque implication, on aboutit à chaque fois à une contradiction, alors le problème n'a pas de solution.",
       juste: false,
       pourquoi: "Il reste le cas où tous les antécédents sont faux : chaque implication est alors vraie. Dans le problème des jetons, c'est la seule solution.",
+    },
+    {
+      id: "r35",
+      niveau: 4,
+      notions: ["puzzle", "antec"],
+      type: "qcm",
+      question: "Trois réels *u*, *v*, *w* : l'un est strictement négatif, l'un est nul, l'un est strictement positif. (1) Si *v* est nul, alors *u* est positif. (2) Si *v* est positif, alors *w* est nul. (3) Si *u* n'est pas nul, alors *w* est positif. Quelle répartition respecte les trois implications ?",
+      options: [
+        { t: "*u* nul, *v* négatif, *w* positif.", juste: true, pourquoi: "*v* n'est ni nul ni positif et *u* est nul : les trois antécédents sont faux, donc les trois implications sont vraies. C'est la seule répartition qui convient." },
+        { t: "*u* négatif, *v* nul, *w* positif.", pourquoi: "*v* est nul, donc (1) exige que *u* soit positif : (1) est fausse." },
+        { t: "*u* positif, *v* nul, *w* négatif.", pourquoi: "*u* n'est pas nul, donc (3) exige que *w* soit positif : (3) est fausse." },
+        { t: "Aucune : supposer vrai l'antécédent de (1), puis de (2), puis de (3) mène chaque fois à une contradiction.", pourquoi: "C'est l'erreur classique : ces trois essais montrent seulement qu'aucun antécédent ne peut être vrai. Reste le cas où ils sont tous faux, qui rend les trois implications vraies." },
+      ],
     },
     {
       id: "a43",

@@ -138,6 +138,19 @@ export const raisonner: Chapitre = {
             "L'objection : l'absence de langage n'interdit pas la pensée, elle rend seulement difficile de la lui attribuer. La thèse reste donc discutée ; elle explique en tout cas pourquoi la logique, science de la forme des phrases, se prétend aussi science du raisonnement.",
           ],
         },
+        {
+          b: "rem",
+          titre: "apprendre la logique : un savoir-faire",
+          t: "La logique s'apprend comme une langue ou un instrument : en pratiquant. Suivre une correction n'est pas savoir faire l'exercice ; refais-le seul, puis fais-en d'autres, jusqu'à ce que les gestes deviennent des habitudes. La difficulté est surtout affaire de coup d'œil : reconnaître une même forme sous des mots différents, comme on apprend à reconnaître un oiseau ou une feuille d'arbre à l'aide d'un guide. Tu sais d'ailleurs déjà beaucoup sans le savoir : tu emploies correctement « si », « ou », « tous » ; le cours rend explicite ce savoir-faire. D'où une règle pour traduire une phrase en formule : commence par dire clairement, en français, ce qu'elle affirme.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un argument : des prémisses, et une conclusion présentée comme leur suite ; « donc », « car », « puisque » aident à les repérer, sans remplacer la lecture du sens.",
+            "La logique étudie le lien entre les prémisses et la conclusion, non la vérité des prémisses.",
+            "Deux piliers : le langage (quelles phrases on forme) et le raisonnement (quels passages sont permis).",
+          ],
+        },
       ],
     },
     {
@@ -155,7 +168,12 @@ export const raisonner: Chapitre = {
         },
         {
           b: "p",
-          t: "La logique classique repose sur le **principe de bivalence** : toute proposition a exactement une valeur de vérité, vrai ou faux. Certaines logiques étudiées plus loin y renoncent (les logiques multivaluées, la logique floue) ; pour l'instant, on le garde.",
+          t: "La logique classique repose sur le **principe de bivalence** : toute proposition a exactement une **valeur de vérité**, le vrai ou le faux, qu'on note V et F. Pense à un interrupteur : allumé ou éteint, jamais les deux à la fois, jamais entre les deux. Des logiques étudiées plus loin s'écartent de ce principe, de deux façons. Les unes admettent des phrases **ni vraies ni fausses**, ou vraies à un certain degré (logiques multivaluées, logique floue). Les autres admettent des phrases **à la fois vraies et fausses** : c'est le cas de la logique LP de Graham Priest, une logique dite paraconsistante, et Priest voit dans la phrase du menteur, « cette phrase est fausse », un exemple de telle phrase (voir le chapitre « La logique LP de Priest » de la logique « Logiques paraconsistantes »). Pour l'instant, on garde la bivalence.",
+        },
+        {
+          b: "rem",
+          titre: "phrase et proposition",
+          t: "Une phrase appartient à une langue ; la proposition est ce qu'elle dit. « La neige est blanche » et « Snow is white » sont deux phrases, mais elles expriment la même proposition. À l'inverse, une phrase ambiguë en exprime plusieurs : « L'avocat est mûr » parle d'un fruit prêt à manger, ou d'un homme de loi d'âge mûr (d'autres ambiguïtés sont rangées au chapitre « Traduire le français en formules »). Ce que sont au juste les propositions (des pensées, des sens, des ensembles de situations ?), et même s'il faut admettre qu'il en existe, reste discuté. La logique n'a pas à trancher : elle travaille sur des phrases dont le sens est fixé, une lecture à la fois.",
         },
         {
           b: "rem",
@@ -203,7 +221,16 @@ export const raisonner: Chapitre = {
         },
         {
           b: "rem",
-          t: "Énoncer une proposition, c'est l'affirmer : un acte d'assertion, au sens des actes de langage d'Austin (dire, c'est parfois agir : poser, supposer, promettre). Frege marquait cette affirmation par un signe de jugement, qui distingue la proposition simplement considérée de la proposition affirmée vraie ; ce trait est l'ancêtre du signe $⊢$ de démontrabilité.",
+          t: "Énoncer une proposition, c'est l'affirmer : un acte d'assertion, au sens des actes de langage d'Austin (dire, c'est parfois agir : poser, supposer, promettre ; voir le chapitre « Actes de langage, implicature et communication » du domaine « Philosophie du langage », espace « Philosophie »). Frege marquait cette affirmation par un signe de jugement, qui distingue la proposition simplement considérée de la proposition affirmée vraie ; ce trait est l'ancêtre du signe $⊢$ de démontrabilité.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une proposition est vraie ou fausse, même quand on ignore laquelle ; une question, un ordre, une exclamation n'en sont pas.",
+            "Bivalence : en logique classique, toute proposition a exactement une des deux valeurs, V ou F.",
+            "Plusieurs phrases peuvent exprimer la même proposition ; une phrase ambiguë en exprime plusieurs.",
+            "Le discours (« soit… », « supposons… », « donc ») organise les propositions sans en être.",
+          ],
         },
       ],
     },
@@ -222,6 +249,14 @@ export const raisonner: Chapitre = {
         {
           b: "p",
           t: "La validité ne dit rien de la vérité des prémisses. Elle dit seulement : *si* elles sont vraies, la conclusion l'est aussi. C'est une garantie conditionnelle, comme une machine qui ne fabrique jamais de faux à partir du vrai.",
+        },
+        {
+          b: "ex",
+          titre: "tester un argument, pas à pas",
+          t: [
+            "« Tous les chats sont des mammifères. Félix est un mammifère. Donc Félix est un chat. » (1) Suppose les prémisses vraies. (2) Cherche une situation où, malgré cela, la conclusion est fausse : Félix est un chien. Tous les chats sont bien des mammifères, Félix aussi, et pourtant Félix n'est pas un chat. (3) Tu tiens un contre-exemple : l'argument n'est pas valide.",
+            "« Tous les chats sont des mammifères. Félix est un chat. Donc Félix est un mammifère. » Essaie de rendre la conclusion fausse : Félix n'est pas un mammifère. Mais alors, puisque tous les chats en sont, Félix n'est pas un chat, ce qui contredit la seconde prémisse. Aucune situation ne rend les prémisses vraies et la conclusion fausse : l'argument est valide.",
+          ],
         },
         {
           b: "cartes",
@@ -279,7 +314,7 @@ export const raisonner: Chapitre = {
         },
         {
           b: "p",
-          t: "Valider ne force donc à accepter la conclusion que si l'on accepte les prémisses. Si l'on retire une prémisse $p$ d'un argument valide et qu'on en fait l'antécédent d'une conclusion conditionnelle (« si $p$, alors la conclusion »), l'argument reste valide mais ne prouve plus rien d'absolu tant que la condition n'est pas établie : on peut tout lui accorder sans rien avoir concédé. Distingue « valide » (la forme est bonne) et « prouve la conclusion » (en outre, les prémisses sont vraies).",
+          t: "Valider ne force donc à accepter la conclusion que si l'on accepte les prémisses. Si l'on retire une prémisse, notée $p$ (une lettre qui tient la place d'une proposition), d'un argument valide et qu'on en fait la condition d'une conclusion conditionnelle (« si $p$, alors la conclusion »), l'argument reste valide mais ne prouve plus rien d'absolu tant que la condition n'est pas établie : on peut tout lui accorder sans rien avoir concédé. Distingue « valide » (la forme est bonne) et « prouve la conclusion » (en outre, les prémisses sont vraies).",
         },
         {
           b: "retenir",
@@ -307,7 +342,7 @@ export const raisonner: Chapitre = {
             { titre: "Prémisse vraie, conclusion vraie, passage valide", t: "Tout multiple de 4 est pair ; 12 est multiple de 4 ; donc 12 est pair." },
             { titre: "Prémisse fausse, conclusion vraie, passage valide", t: "Tout multiple de 4 est pair ; 14 est multiple de 4 (faux) ; donc 14 est pair (vrai)." },
             { titre: "Prémisse fausse, conclusion fausse, passage valide", t: "Tout multiple de 4 est pair ; 13 est multiple de 4 (faux) ; donc 13 est pair (faux)." },
-            { titre: "Prémisse vraie, conclusion vraie, passage non valide", t: "Tout multiple de 4 est pair ; 12 est pair ; donc 12 est multiple de 4. Tout est vrai, mais 14 est pair sans être multiple de 4 : c'est l'affirmation du conséquent." },
+            { titre: "Prémisse vraie, conclusion vraie, passage non valide", t: "Tout multiple de 4 est pair ; 12 est pair ; donc 12 est multiple de 4. Tout est vrai, mais 14 est pair sans être multiple de 4 : c'est l'affirmation du conséquent, une faute étudiée plus bas (section « La forme logique »)." },
           ],
         },
         {
@@ -320,7 +355,7 @@ export const raisonner: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour écrire un argument en colonne, on place les prémisses l'une sous l'autre et on précède la conclusion du signe $∴$, lu « donc » ou « par conséquent ». En ligne, on sépare les prémisses par des virgules : $p ∨ q, ¬p ∴ q$.",
+          t: "Pour écrire un argument en colonne, on place les prémisses l'une sous l'autre et on précède la conclusion du signe $∴$, lu « donc » ou « par conséquent ». En ligne, on sépare les prémisses par des virgules : $p ∨ q, ¬p ∴ q$, qui se lit « $p$ ou $q$ ; non $p$ ; donc $q$ » (le signe $∨$ se lit « ou », le signe $¬$ « non »).",
         },
         {
           b: "argument",
@@ -331,9 +366,9 @@ export const raisonner: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "$→$ : un connecteur", t: "Il vit à l'intérieur d'une prémisse, comme « si… alors » dans une phrase : $p → q$ est une formule, vraie ou fausse." },
-            { titre: "$∴$ : le rôle d'une phrase", t: "Il indique seulement quelle phrase est la conclusion. Il appartient au métalangage : ce n'est pas un connecteur, il ne se combine pas avec $∧$ ou $→$." },
-            { titre: "$⊨$ : la conséquence", t: "Il affirme qu'une conclusion découle de prémisses : $p ∧ q ⊨ p$. Il ne se confond ni avec $∴$ (qui présente un argument sans l'affirmer valide) ni avec $→$." },
+            { titre: "$→$ : un connecteur", t: "Il vit à l'intérieur d'une prémisse, comme « si… alors » dans une phrase : $p → q$ se lit « si $p$, alors $q$ » ; c'est une formule, vraie ou fausse." },
+            { titre: "$∴$ : le rôle d'une phrase", t: "Il indique seulement quelle phrase est la conclusion. Il appartient au métalangage : ce n'est pas un connecteur, il ne se combine pas avec $∧$ (« et ») ou $→$." },
+            { titre: "$⊨$ : la conséquence", t: "Il affirme qu'une conclusion découle de prémisses : $p ∧ q ⊨ p$ se lit « $p$ et $q$ a pour conséquence $p$ ». Il ne se confond ni avec $∴$ (qui présente un argument sans l'affirmer valide) ni avec $→$." },
           ],
         },
         {
@@ -463,6 +498,14 @@ export const raisonner: Chapitre = {
           titre: "un argument bien choisi ne prouve rien",
           t: "Trouver un argument de la forme dont la conclusion est vraie ne montre pas que la forme est valide : il faudrait que **tous** les arguments de cette forme le soient. Un seul contre-exemple suffit à réfuter ; aucun exemple ne suffit à prouver.",
         },
+        {
+          b: "retenir",
+          t: [
+            "La forme d'un argument : ce qui reste quand on remplace ses propositions par des lettres, en gardant les mots logiques ; la substitution est uniforme.",
+            "Une forme est valide quand tous les arguments de cette forme le sont ; un seul contre-exemple la réfute.",
+            "La validité d'un argument dépend de ce qu'on compte comme cas ; la logique des propositions ne voit que la forme.",
+          ],
+        },
       ],
     },
     {
@@ -499,6 +542,13 @@ export const raisonner: Chapitre = {
           b: "rem",
           t: "L'abduction n'est pas qu'une inférence de sens commun : c'est aussi un mode de **création** en sciences et même en mathématiques. Elle fait former des hypothèses et des cadres nouveaux : on choisit un axiome ou une définition parce qu'ils rendraient compte de ce qu'on veut établir. La justification vient ensuite et elle est, elle, déductive (une démonstration) ou expérimentale. L'image d'une mathématique « purement déductive » confond la découverte et la preuve.",
         },
+        {
+          b: "retenir",
+          t: [
+            "Déduction : la conclusion est garantie par les prémisses. Induction, prédiction, abduction : elle est seulement rendue plausible.",
+            "Non valide ne veut pas dire mauvais : la science vit de bonnes inductions et de bonnes hypothèses.",
+          ],
+        },
       ],
     },
     {
@@ -527,7 +577,7 @@ export const raisonner: Chapitre = {
           titre: "la vache dans le désert",
           t: [
             "Dictionnaire : $p$ = « la vache vit dans un désert sans herbe » ; $q$ = « la vache a ou aura faim » ; $r$ = « la vache va mourir de faim ». On sait $p$ et $p → q$ : peut-on en déduire $r$ ?",
-            "Non : la valuation $p$ vrai, $q$ vrai, $r$ faux rend $p$ et $p → q$ vraies et $r$ fausse. Ce qui manque n'est pas de la logique, mais une connaissance : « qui a faim sans autre nourriture meurt de faim ». Si l'on ajoute l'hypothèse $q → r$, alors $r$ découle de $p$, $p → q$ et $q → r$, par deux modus ponens. La logique ne devine pas les hypothèses cachées ; elle montre ce qu'il faut ajouter.",
+            "Non : le cas $p$ vrai, $q$ vrai, $r$ faux (on dira une **valuation** : un choix de valeurs pour les lettres) rend $p$ et $p → q$ vraies et $r$ fausse. Ce qui manque n'est pas de la logique, mais une connaissance : « qui a faim sans autre nourriture meurt de faim ». Savoir ce qu'est un désert n'y aide pas : le calcul n'entre pas dans les atomes, et $p$ n'est pour lui qu'une lettre. Si l'on ajoute l'hypothèse $q → r$, alors $r$ découle de $p$, $p → q$ et $q → r$, par deux modus ponens. La logique ne devine pas les hypothèses cachées ; elle montre ce qu'il faut ajouter. Plutôt que de forcer la déduction, on écrit la prémisse sous-entendue : un argument qui en laisse une implicite s'appelle un enthymème (voir la carte « Prémisse sous-entendue » du chapitre « Arguments valides et sophismes formels »).",
           ],
         },
         {
@@ -558,11 +608,19 @@ export const raisonner: Chapitre = {
         },
         {
           b: "p",
-          t: "Pourquoi plusieurs logiques ? Parce qu'on peut vouloir codifier des discours de nature différente. Un discours qui n'autorise que des constats (« il pleut », « il fait beau ») n'a besoin d'aucun connecteur ; un discours qui autorise des hypothèses (« s'il pleut, le sol est mouillé ») demande des mots comme « si… alors ». À chaque type de discours correspond sa codification ; c'est pourquoi ce site étudie plusieurs logiques (modales, temporelles, floues…). On peut voir une logique de deux façons : comme une restriction du langage courant (on ne garde que quelques tournures, parfaitement réglées) ou comme sa formalisation (on remplace ces tournures par des symboles). Les deux points de vue décrivent la même chose.",
+          t: "Pourquoi plusieurs logiques ? Parce qu'on peut vouloir codifier des discours de nature différente. Un discours qui n'autorise que des constats (« il pleut », « il fait beau ») n'a besoin d'aucun connecteur ; un discours qui autorise des hypothèses (« s'il pleut, le sol est mouillé ») demande des mots comme « si… alors ». À chaque type de discours correspond sa codification ; c'est pourquoi ce site étudie plusieurs logiques (modales, temporelles, floues…). On peut voir une logique de deux façons : comme une restriction du langage courant (on ne garde que quelques tournures, parfaitement réglées) ou comme sa formalisation (on remplace ces tournures par des symboles). Les deux points de vue décrivent la même chose. À l'opposé, certains philosophes, comme Quine, ont vu dans une seule logique, celle du premier ordre, une « notation canonique » où trouverait place tout ce qui se dit littéralement du monde (voir la remarque « une notation canonique ? » du chapitre « Au-delà des propositions » de la logique des prédicats).",
         },
         {
           b: "rem",
           t: "La physique quantique a suscité l'idée d'une « logique quantique » non distributive (Birkhoff et von Neumann, 1936). Mais discuter si elle est nécessaire, et en quoi elle diffère de la logique classique, suppose de maîtriser cette dernière : les logiques non classiques se comprennent par écart avec la logique classique.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Modéliser : formaliser, calculer, interpréter.",
+            "La logique garantit la transmission de la vérité des hypothèses à la conclusion, non l'adéquation des hypothèses à la réalité.",
+            "Une logique est une codification (langage, vérité, enchaînements permis) ; on la choisit selon le discours à décrire.",
+          ],
         },
       ],
     },
@@ -599,7 +657,7 @@ export const raisonner: Chapitre = {
           titre: "langue naturelle et langue formelle",
           t: [
             "Une **langue naturelle** (français, arabe, anglais) s'est constituée par l'usage, avant toute théorie. Ses mots sont polysémiques et ses phrases souvent ambiguës (« Marie a vu l'homme avec la longue-vue » : qui a la longue-vue ?), ce qui interdit en général de la formaliser entièrement.",
-            "Une **langue formelle** (celle de la logique, des mathématiques) est fabriquée à partir d'une théorie choisie à l'avance : alphabet et règles de formation explicites, chaque formule n'a qu'une lecture (elle est **univoque**), son sens est réduit à ce que la théorie exige, et une machine peut la traiter. Le chemin est l'inverse de celui d'une langue naturelle : la théorie d'abord, l'usage ensuite. C'est pourquoi traduire du français vers une formule suppose toujours un choix d'interprétation (chapitre « Traduire le français en formules »).",
+            "Une **langue formelle** (celle de la logique, des mathématiques) est fabriquée à partir d'une théorie choisie à l'avance : alphabet et règles de formation explicites, chaque formule n'a qu'une lecture (elle est **univoque**), son sens est réduit à ce que la théorie exige, et une machine peut la traiter. Le chemin est l'inverse de celui d'une langue naturelle : la théorie d'abord, l'usage ensuite. C'est pourquoi traduire du français vers une formule suppose toujours un choix d'interprétation (chapitre « Traduire le français en formules »). Entre la phrase et la formule, il existe d'ailleurs des écritures intermédiaires, à demi formalisées (voir « Trois registres pour un même énoncé » au chapitre « Traduire en langage du premier ordre » de la logique des prédicats).",
           ],
         },
         {
@@ -609,7 +667,7 @@ export const raisonner: Chapitre = {
         {
           b: "histoire",
           titre: "les symboles ne sont pas l'essentiel",
-          t: "Les textes mathématiques anciens (babyloniens, grecs, arabes : l'algèbre d'al-Khwārizmī, au IXᵉ siècle, est écrite en phrases) sont rédigés avec des mots, des nombres et des figures. L'écriture algébrique symbolique vient bien plus tard (Viète, XVIᵉ siècle ; Descartes, 1637) ; elle a accéléré les progrès, mais on pourrait exprimer les mêmes propositions en langue ordinaire. Ce qui compte, c'est la structure logique, non la graphie.",
+          t: "Les mathématiques se sont longtemps écrites en phrases ; l'écriture symbolique, venue tard, a accéléré les progrès sans changer ce qu'on dit (voir l'encadré « des phrases aux symboles » du chapitre « Le langage des propositions »). Ce qui compte, c'est la structure logique, non la graphie.",
         },
         {
           b: "def",
@@ -643,6 +701,14 @@ export const raisonner: Chapitre = {
         {
           b: "rem",
           t: "On utilise la logique sans le savoir : on emploie « ou », « si… alors », « pour tout » comme des **outils** pour démontrer. L'étudier consiste à en faire des **objets** : leur donner des définitions, des lois, des preuves. C'est le passage de l'usage à la connaissance explicite, selon la distinction outil/objet de Régine Douady.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Usage : le mot désigne la chose ; mention (entre guillemets) : on parle du mot lui-même.",
+            "Langage-objet : les formules qu'on étudie ; métalangage : la langue qui en parle, avec $⊨$ et les lettres $φ$, $ψ$.",
+            "Syntaxe : la forme ; sémantique : le sens et la vérité ; pragmatique : l'usage.",
+          ],
         },
       ],
     },
@@ -701,6 +767,7 @@ export const raisonner: Chapitre = {
           items: [
             "**Pour aller plus loin** : Aristote, *Organon* ; Arnauld et Nicole, *La Logique ou l'Art de penser* (1662) ; Leibniz, *Generales Inquisitiones* (1686) ; Boole, *The Mathematical Analysis of Logic* (1847) et *An Investigation of the Laws of Thought* (1854) ; Frege, *Begriffsschrift* (1879) ; Couturat, *L'Algèbre de la logique* (1905) ; Gentzen, *Untersuchungen über das logische Schließen* (1934-1935) ; Blanché, *La Logique et son histoire d'Aristote à Russell* (1970) ; Cori et Lascar, *Logique mathématique*.",
             "Sur les rapports entre logique et langage : Ducrot, *Logique et linguistique* (1966) et *Dire et ne pas dire* (1972) ; Austin, *Quand dire, c'est faire* : dire peut être agir (promettre, supposer, poser), ce qu'on rencontre dans « soit *x*… » ou « supposons… ».",
+            "**Pour s'initier**, en français : Quine, *Méthodes de logique*, très didactique ; F. Rivenc, *Introduction à la logique*, écrite pour des philosophes ; P. Gochet et P. Gribomont, *Logique*, très complet ; R. Lalement, *Logique, réduction, résolution*, tourné vers l'informatique.",
           ],
         },
       ],
@@ -826,6 +893,27 @@ export const raisonner: Chapitre = {
       affirmation: "Étudier la logique garantit de mieux raisonner dans tous les domaines de la vie.",
       juste: false,
       pourquoi: "Ce qu'on apprend dans un domaine ne se transfère pas spontanément ailleurs : nous cloisonnons nos acquis. Le gain réaliste est une sensibilité accrue aux raisonnements défectueux, surtout quand le problème rappelle le cadre formel.",
+    },
+    {
+      id: "r20",
+      niveau: 1,
+      notions: ["validite", "contre-exemple"],
+      type: "qcm",
+      question: "« Tous les chats sont des mammifères. Médor est un mammifère. Donc Médor est un chat. » Quelle situation est un contre-exemple à cet argument ?",
+      options: [
+        { t: "Médor est un chien.", juste: true, pourquoi: "Les deux prémisses restent vraies (les chats sont des mammifères, Médor aussi) et la conclusion est fausse : c'est exactement un contre-exemple, qui montre que l'argument n'est pas valide." },
+        { t: "Médor est un chat.", pourquoi: "La conclusion est alors vraie : un contre-exemple demande des prémisses vraies et une conclusion fausse." },
+        { t: "Médor est une sardine.", pourquoi: "La seconde prémisse devient fausse (une sardine n'est pas un mammifère) : un contre-exemple doit rendre toutes les prémisses vraies." },
+      ],
+    },
+    {
+      id: "r21",
+      niveau: 1,
+      notions: ["pourquoi-formaliser"],
+      type: "vraifaux",
+      affirmation: "Avoir compris la correction d'un exercice de logique suffit pour savoir le refaire.",
+      juste: false,
+      pourquoi: "La logique est un savoir-faire : suivre une correction n'est pas la produire. Il faut refaire l'exercice seul, puis d'autres, jusqu'à reconnaître les formes d'un coup d'œil.",
     },
     {
       id: "r17",
@@ -1184,6 +1272,31 @@ export const raisonner: Chapitre = {
         { t: "Écrire « 3 + ∀ = 5 », qui n'est pas une phrase bien construite.", juste: true, pourquoi: "La syntaxe étudie la forme des expressions : celle-ci n'est pas bien formée, on ne peut même pas se demander si elle est vraie." },
         { t: "Affirmer « 2 + 2 = 5 », qui est bien construite mais fausse.", pourquoi: "C'est une question de sens et de vérité : sémantique." },
         { t: "Répondre « il est six heures » à quelqu'un qui demande qui a gagné.", pourquoi: "La phrase est bien formée et vraie ou fausse ; elle est hors de propos dans la situation : pragmatique." },
+      ],
+    },
+    {
+      id: "r22",
+      niveau: 2,
+      notions: ["proposition"],
+      type: "qcm",
+      question: "Que dire des phrases « La neige est blanche » et « Snow is white » ?",
+      options: [
+        { t: "Ce sont deux phrases différentes, qui expriment la même proposition.", juste: true, pourquoi: "Une phrase appartient à une langue ; la proposition est ce qu'elle dit. Ici les mots changent, mais ce qui est affirmé, et ce qui le rendrait vrai, est le même." },
+        { t: "C'est une seule phrase, écrite dans deux langues.", pourquoi: "Ce sont deux suites de mots différentes, donc deux phrases ; ce qu'elles ont en commun est leur contenu, la proposition." },
+        { t: "Ce sont deux propositions différentes, puisque les mots diffèrent.", pourquoi: "Les mots diffèrent, mais pas ce qui est affirmé : les deux phrases sont vraies exactement dans les mêmes situations." },
+      ],
+    },
+    {
+      id: "r23",
+      niveau: 2,
+      notions: ["proposition"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Une logique renonce au principe de bivalence. Que peut-elle admettre ?",
+      options: [
+        { t: "Des phrases ni vraies ni fausses, ou vraies à un certain degré.", juste: true, pourquoi: "C'est le choix des logiques multivaluées et de la logique floue." },
+        { t: "Des phrases à la fois vraies et fausses.", juste: true, pourquoi: "C'est le choix de certaines logiques paraconsistantes, comme la logique LP de Priest." },
+        { t: "Des phrases vraies dans une situation et fausses dans une autre.", pourquoi: "Cela n'a rien à voir avec la bivalence : en logique classique aussi, « il pleut » est vraie un jour de pluie et fausse un jour sec. La bivalence dit seulement que, dans une situation donnée, la phrase a exactement une des deux valeurs." },
       ],
     },
     {

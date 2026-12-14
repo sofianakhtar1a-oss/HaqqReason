@@ -9,6 +9,7 @@ export const consequence: Chapitre = {
     { id: "contre-exemple", nom: "Contre-exemple et ligne critique" },
     { id: "validite-table", nom: "Valider un argument par la table ou par la méthode abrégée" },
     { id: "deduction-semantique", nom: "Lien avec l'implication : Γ, φ ⊨ ψ ssi Γ ⊨ φ → ψ" },
+    { id: "refutation", nom: "Conséquence et réfutation : Γ ⊨ φ ssi Γ ∪ {¬φ} est insatisfiable" },
     { id: "equivalence", nom: "Équivalence logique φ ≡ ψ" },
     { id: "equiv-bicond", nom: "≡ (métalangage) contre ↔ (langage-objet)" },
     { id: "proprietes", nom: "Réflexivité, monotonie, coupure" },
@@ -18,6 +19,8 @@ export const consequence: Chapitre = {
     { id: "coherence", nom: "Ensembles cohérents et conséquences d'un ensemble" },
     { id: "preuve-semantique", nom: "Contraposition et preuve par cas pour ⊨" },
     { id: "substitution-conseq", nom: "Stabilité de ⊨ par substitution" },
+    { id: "substitution-equiv", nom: "Substitution uniforme dans une équivalence : les lois sont des schémas" },
+    { id: "interpolation", nom: "Interpolation : un intermédiaire écrit dans le vocabulaire commun" },
     { id: "decision", nom: "Décider Γ ⊨ φ : finitude et coût" },
     { id: "cinq-signes", nom: "Cinq signes proches : →, ⊃, ⇒, ⊨, ⊢ (et ⇔)" },
     { id: "emplois-sat", nom: "Les emplois de ⊨ : v ⊨ φ, Γ ⊨ φ, ⊨ φ" },
@@ -40,14 +43,14 @@ export const consequence: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le chapitre sur le raisonnement a défini la validité d'un argument : impossible d'avoir des prémisses vraies et une conclusion fausse. Maintenant qu'on dispose de valuations, cette définition devient **calculable**. « Impossible » veut dire : « sous aucune valuation ».",
+          t: "Le chapitre sur le raisonnement a défini la validité d'un argument : impossible d'avoir des prémisses vraies et une conclusion fausse. Par exemple, « si la porte est fermée à clé, Paul a la clé » et « Paul n'a pas la clé » ont pour conséquence « la porte n'est pas fermée à clé » : aucune situation ne rend vraies les deux premières phrases et fausse la troisième. Maintenant qu'on dispose de valuations, cette définition devient **calculable**. « Impossible » veut dire : « sous aucune valuation ».",
         },
         {
           b: "def",
           titre: "conséquence sémantique",
           t: [
-            "Soit $Γ$ un ensemble de formules (les prémisses) et $φ$ une formule. On dit que $φ$ est une **conséquence (sémantique)** de $Γ$, et on écrit **$Γ ⊨ φ$**, quand **toute** valuation qui rend vraies toutes les formules de $Γ$ rend aussi $φ$ vraie.",
-            "On écrit $Γ ⊭ φ$ quand ce n'est pas le cas. Pour un petit nombre de prémisses, on écrit $ψ₁, ψ₂ ⊨ φ$ en listant les prémisses. Quand il n'y en a qu'une, on omet les accolades : $ψ ⊨ φ$ veut dire ${ψ} ⊨ φ$ (et de même pour $⊢$ : $ψ ⊢ φ$).",
+            "Soit $Γ$ (la lettre grecque gamma majuscule) un ensemble de formules, les prémisses, et $φ$ une formule. On dit que $φ$ est une **conséquence (sémantique)** de $Γ$, et on écrit **$Γ ⊨ φ$**, qu'on lit « $Γ$ entraîne $φ$ » ou « $φ$ est conséquence de $Γ$ », quand **toute** valuation qui rend vraies toutes les formules de $Γ$ rend aussi $φ$ vraie.",
+            "On écrit $Γ ⊭ φ$ (« $Γ$ n'entraîne pas $φ$ ») quand ce n'est pas le cas. Pour un petit nombre de prémisses, on écrit $ψ₁, ψ₂ ⊨ φ$ en listant les prémisses. Quand il n'y en a qu'une, on omet les accolades : $ψ ⊨ φ$ veut dire ${ψ} ⊨ φ$ (et de même pour $⊢$ : $ψ ⊢ φ$).",
           ],
         },
         {
@@ -87,7 +90,7 @@ export const consequence: Chapitre = {
         },
         {
           b: "p",
-          t: "Comme pour une tautologie, on peut éviter la table : on **suppose** les prémisses vraies et la conclusion fausse, puis on propage. Une contradiction montre qu'il n'existe aucun contre-exemple : l'argument est valide. Une valuation qui résiste est un contre-exemple, qu'on lit directement.",
+          t: "Rappel (chapitre « Tables de vérité et valuations », section « La méthode abrégée : raisonner par l'absurde ») : on **suppose** les prémisses vraies et la conclusion fausse, puis on propage ; une contradiction prouve la validité, une valuation qui résiste est un contre-exemple. Deux applications :",
         },
         {
           b: "ex",
@@ -120,7 +123,7 @@ export const consequence: Chapitre = {
         {
           b: "rem",
           titre: "comment se nomment et se lisent ⊨ et ⊢",
-          t: "En anglais, $⊨$ s'appelle *double turnstile* (« tourniquet double ») et $⊢$ *turnstile* (« tourniquet »). On lit $Γ ⊨ φ$ « $Γ$ entraîne $φ$ » ou « $φ$ est conséquence de $Γ$ » ; pour une valuation seule, $v ⊨ φ$ se lit « $v$ rend $φ$ vraie » ou « $v$ est un modèle de $φ$ ». On lit $Γ ⊢ φ$ « $Γ$ prouve $φ$ » ou « $φ$ se démontre à partir de $Γ$ ». Pour ne pas les mélanger : la barre **double** rappelle la vérité (la sémantique), la barre **simple** la démonstration (la syntaxe).",
+          t: "En anglais, $⊨$ s'appelle *double turnstile* (« tourniquet double ») et $⊢$ *turnstile* (« tourniquet »). La lecture de $Γ ⊨ φ$ est donnée dans la définition ; celle de $v ⊨ φ$ (« $v$ satisfait $φ$ ») au chapitre « Tables de vérité et valuations ». On lit $Γ ⊢ φ$ « $Γ$ prouve $φ$ » ou « $φ$ se démontre à partir de $Γ$ ». Pour ne pas les mélanger : la barre **double** rappelle la vérité (la sémantique), la barre **simple** la démonstration (la syntaxe).",
         },
         {
           b: "rem",
@@ -130,7 +133,7 @@ export const consequence: Chapitre = {
         {
           b: "rem",
           titre: "la validité préserve la vérité, elle ne la garantit pas",
-          t: "Un argument valide ne dit pas que ses prémisses sont vraies : il dit que, *si* elles le sont, la conclusion l'est aussi. Deux conséquences. (1) D'un argument valide à prémisses vraies, la conclusion est vraie. (2) Si la conclusion d'un argument valide est fausse, l'une au moins des prémisses est fausse : c'est la contraposée de la définition (le *modus tollens*, généralisé à plusieurs prémisses). Savoir qu'un argument est valide n'apprend donc rien sur la vérité de sa conclusion tant qu'on ignore celle des prémisses ; le chapitre « Arguments valides et sophismes formels » donne un exemple de validité à prémisses fausses.",
+          t: "Rappel (chapitre « Raisonner, argumenter, valider », section « La validité ») : un argument valide transmet la vérité de ses prémisses à sa conclusion, il ne la garantit pas ; on le dit valide ou non, jamais vrai ou faux. La définition donne aussitôt une conséquence : si la conclusion d'un argument valide est fausse, l'une au moins de ses prémisses est fausse (c'est le *modus tollens*, généralisé à plusieurs prémisses).",
         },
         {
           b: "def",
@@ -164,6 +167,11 @@ export const consequence: Chapitre = {
         {
           b: "p",
           t: "C'est donc le même signe à chaque fois, avec le même sens (« rend vraie », « entraîne la vérité de ») ; seul change ce qu'on met à sa gauche : une valuation, un ensemble de formules, rien, une structure."
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient cette définition",
+          t: "Définir la conséquence par « toute situation qui rend vraies les prémisses rend vraie la conclusion » remonte à Bernard Bolzano (*Wissenschaftslehre*, 1837) : une proposition se déduit d'autres, relativement à certaines idées qu'on fait varier, quand toute variation de ces idées qui rend les prémisses vraies rend aussi la conclusion vraie. Alfred Tarski en donne la forme moderne dans « Sur le concept de conséquence logique » (1936) : une phrase est conséquence d'un ensemble de phrases quand tout modèle de l'ensemble est un modèle de la phrase. Les valuations de ce chapitre sont les modèles de la logique propositionnelle.",
         },
         {
           b: "retenir",
@@ -202,6 +210,11 @@ export const consequence: Chapitre = {
             "Le modus ponens $p → q, p ⊨ q$ correspond à la tautologie $((p → q) ∧ p) → q$.",
             "L'affirmation du conséquent $p → q, q ⊨ p$ correspond à $((p → q) ∧ q) → p$, qui n'est pas une tautologie : elle est fausse pour $p$ faux, $q$ vrai.",
           ],
+        },
+        {
+          b: "histoire",
+          titre: "loi ou règle : une vieille question",
+          t: "Les stoïciens tenaient déjà un argument pour **concluant** quand son conditionnel associé, de la conjonction des prémisses vers la conclusion, est vrai ; mais leur conditionnel n'était pas toujours notre $→$, et le résultat dépend du critère retenu (chapitre « La logique des stoïciens », section « Les thèmes et l'analyse des arguments »). On a aussi opposé les *lois* d'Aristote, énoncées en « si… alors », aux *règles* des stoïciens, énoncées en « …, donc … » : c'est la lecture de Łukasiewicz, que Corcoran et Smiley contestent pour Aristote (chapitre « La syllogistique dans la logique moderne », section « Une syllogistique axiomatique »). En logique classique, le théorème de la déduction sémantique fait se correspondre les deux points de vue : à la règle valide « de $φ$, tirer $ψ$ » répond la loi $φ → ψ$, qui est une tautologie, et réciproquement.",
         },
         {
           b: "thm",
@@ -251,7 +264,7 @@ export const consequence: Chapitre = {
             },
             {
               titre: "⇒ : le « implique » du métalangage",
-              t: "Relie deux énoncés sur les formules : « si $φ$ est une tautologie, alors $φ ∨ ψ$ en est une » s'écrit avec ⇒. Ce n'est pas une formule, elle n'a pas de table. On l'emploie aussi en mathématiques pour tout « si… alors » de la langue."
+              t: "Relie deux énoncés sur les formules, comme on l'a défini plus haut (encadré « ⇒ et ⇔ ») ; ce n'est pas une formule, et il n'a pas de table."
             },
             {
               titre: "$⊨$ : la conséquence sémantique",
@@ -407,7 +420,42 @@ export const consequence: Chapitre = {
         },
         {
           b: "rem",
+          t: "Les logiques de la **pertinence** refusent ces deux propriétés, qu'elles rangent parmi les paradoxes de l'implication (chapitre « Les paradoxes de l'implication » des logiques de la pertinence) ; les logiques **paraconsistantes** refusent la première (chapitre « Arguments valides et sophismes formels »).",
+        },
+        {
+          b: "h",
+          t: "Ce que prémisse et conclusion partagent : l'interpolation",
+        },
+        {
+          b: "thm",
+          nom: "théorème d'interpolation",
+          t: "Si $φ ⊨ ψ$, il existe une formule $θ$, écrite avec les seules lettres communes à $φ$ et à $ψ$ (avec $⊤$ ou $⊥$ s'il n'y en a aucune), telle que $φ ⊨ θ$ et $θ ⊨ ψ$. On l'appelle un **interpolant** : elle dit, dans le vocabulaire commun, ce que la prémisse transmet à la conclusion.",
+          preuve: "Soit $θ$ la disjonction des formules obtenues en remplaçant dans $φ$ les lettres absentes de $ψ$ par $⊤$ ou par $⊥$, de toutes les façons possibles. Une valuation qui rend $φ$ vraie rend vraie celle de ces formules qui correspond à ses propres valeurs : $φ ⊨ θ$. Une valuation qui rend vraie l'une d'elles peut être modifiée sur les lettres propres à $φ$ de façon à rendre $φ$ vraie ; la valuation modifiée rend alors $ψ$ vraie, et comme ces lettres n'apparaissent pas dans $ψ$, la valuation de départ la rendait déjà vraie : $θ ⊨ ψ$.",
+        },
+        {
+          b: "ex",
+          titre: "trouver un interpolant",
+          t: [
+            "$p ∧ q ⊨ q ∨ r$ : la seule lettre commune est $q$, et $θ$ = $q$ convient, puisque $p ∧ q ⊨ q$ et $q ⊨ q ∨ r$.",
+            "Cas extrême : si $φ$ et $ψ$ n'ont aucune lettre commune, l'interpolant équivaut à $⊤$ ou à $⊥$. Si c'est $⊥$, alors $φ ⊨ ⊥$ : $φ$ est une contradiction. Si c'est $⊤$, alors $⊤ ⊨ ψ$ : $ψ$ est une tautologie. Hors de ces deux cas d'explosion, il n'y a donc pas de conséquence sans lettre commune ; les logiques de la pertinence exigent ce partage même dans ces deux cas (chapitre « Le partage des variables »).",
+          ],
+        },
+        {
+          b: "rem",
+          t: "William Craig a démontré ce théorème en 1957, pour la logique du premier ordre ; en propositionnel, la preuve ci-dessus suffit. Le chapitre « Le calcul des séquents » montre comment lire un interpolant dans une preuve sans coupure.",
+        },
+        {
+          b: "rem",
           t: "Tout ce chapitre est **sémantique** : $⊨$ parle de valuations. Les chapitres sur les systèmes de preuve introduiront une notion **syntaxique**, $⊢$ (« est démontrable »), définie par des règles ; la métathéorie montrera qu'en logique propositionnelle les deux coïncident (correction et complétude).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Réflexivité, monotonie, coupure : on garde ce qu'on a établi, on peut ajouter des prémisses, on peut se servir d'un lemme.",
+            "Un ensemble insatisfiable entraîne tout ; une tautologie est entraînée par tout.",
+            "La substitution uniforme transmet la validité, pas l'invalidité.",
+            "Si $φ ⊨ ψ$, un interpolant écrit dans leur vocabulaire commun fait le lien.",
+          ],
         },
       ],
     },
@@ -416,9 +464,13 @@ export const consequence: Chapitre = {
       titre: "L'équivalence logique",
       blocs: [
         {
+          b: "p",
+          t: "Deux formules équivalentes disent **la même chose avec d'autres mots** : elles sont vraies exactement dans les mêmes situations. « Si tu ne te dépêches pas, tu rates le bus » et « tu te dépêches, ou tu rates le bus » ne peuvent jamais avoir des valeurs différentes : avec $p$ = « tu te dépêches » et $q$ = « tu rates le bus », $¬p → q ≡ p ∨ q$.",
+        },
+        {
           b: "def",
           titre: "équivalence logique",
-          t: "Deux formules $φ$ et $ψ$ sont **logiquement équivalentes**, ce qu'on note **$φ ≡ ψ$**, quand elles ont la même valeur de vérité sous **toute** valuation. Autrement dit : mêmes colonnes finales, mêmes modèles.",
+          t: "Deux formules $φ$ et $ψ$ sont **logiquement équivalentes**, ce qu'on note **$φ ≡ ψ$** (lis « $φ$ est équivalente à $ψ$ » ; $φ ≢ ψ$ se lit « $φ$ n'est pas équivalente à $ψ$ »), quand elles ont la même valeur de vérité sous **toute** valuation. Autrement dit : mêmes colonnes finales, mêmes modèles.",
         },
         {
           b: "thm",
@@ -437,12 +489,8 @@ export const consequence: Chapitre = {
           t: "$≡$ contre $↔$",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "$↔$ (biconditionnel)", t: "Un **connecteur** du langage-objet. $p ↔ q$ est une formule : elle a une table, tantôt vraie, tantôt fausse selon la valuation." },
-            { titre: "$≡$ (équivalence logique)", t: "Une **relation** entre deux formules, énoncée en **métalangage**. « $p ≡ q$ » n'est pas une formule : c'est une phrase **vraie** ou **fausse** (ici fausse), indépendamment de toute valuation." },
-            { titre: "Le lien", t: "$φ ≡ ψ$ si et seulement si $φ ↔ ψ$ est **une tautologie**." },
-          ],
+          b: "p",
+          t: "Rappel (chapitre « Les connecteurs, un par un », piège « $↔$ n'est pas $≡$ ») : $↔$ est un **connecteur**, et $p ↔ q$ une formule de plus, vraie ou fausse selon la valuation ; $≡$ est une **relation** du métalangage entre deux formules, et « $p ≡ q$ » une phrase sur ces formules, vraie ou fausse (ici fausse) indépendamment de toute valuation. Le lien est le point (3) du théorème ci-dessus : $φ ≡ ψ$ si et seulement si $φ ↔ ψ$ est **une tautologie**.",
         },
         {
           b: "rem",
@@ -522,6 +570,16 @@ export const consequence: Chapitre = {
           t: "Dans la formule $r ∧ (p → q)$, on ne peut pas remplacer $p → q$ par $q → p$ « parce que ça revient au même » : ces deux formules ne sont pas équivalentes. De même, savoir que $p$ et $q$ sont tous deux vrais sous la valuation courante ne permet pas de remplacer $p$ par $q$ : seule l'équivalence **logique** garantit le remplacement.",
         },
         {
+          b: "thm",
+          nom: "substitution uniforme dans une équivalence",
+          t: "Si $φ ≡ ψ$, alors φσ ≡ ψσ pour toute substitution σ : en remplaçant partout chaque lettre choisie par une même formule, des deux côtés à la fois, on obtient encore deux formules équivalentes.",
+          preuve: "$φ ≡ ψ$ veut dire que $φ ↔ ψ$ est une tautologie. Or appliquer σ à $φ ↔ ψ$ donne φσ ↔ ψσ, et toute instance d'une tautologie est une tautologie (chapitre « Tautologies, contradictions, contingences », théorème de substitution).",
+        },
+        {
+          b: "p",
+          t: "Ce théorème fait des lois des **schémas**. Une table à deux lignes établit $¬¬p ≡ p$ ; la substitution donne aussitôt $¬¬(q → r) ≡ q → r$, dont la table aurait quatre lignes, et $¬¬(p ∧ q ∧ r ∧ s) ≡ p ∧ q ∧ r ∧ s$, qui en demanderait seize. La petite table ne montre pas directement ces équivalences, qui n'ont pas les mêmes lettres, mais le théorème dispense de dresser les grandes. C'est lui qui permet, dans les chaînes ci-dessous, d'appliquer la définition de $→$ à $q → r$ là où la loi dit $q$.",
+        },
+        {
           b: "h",
           t: "Une chaîne d'équivalences",
         },
@@ -539,6 +597,12 @@ export const consequence: Chapitre = {
             "$≡ ¬(p ∧ q) ∨ r$ (De Morgan).",
             "$≡ (p ∧ q) → r$ (définition de $→$).",
           ],
+        },
+        {
+          b: "table",
+          f: ["((p ∧ q) → ¬r) ↔ (p → (q → ¬r))"],
+          colonnes: "toutes",
+          legende: "La même loi contrôlée par la table, sur l'une de ses instances ($¬r$ à la place de $r$) : huit lignes, une colonne par sous-formule, et une colonne finale toute vraie. La chaîne, elle, valait d'un coup pour toutes les instances.",
         },
         {
           b: "ex",
@@ -575,10 +639,10 @@ export const consequence: Chapitre = {
             { titre: "Cond : le conditionnel", t: "$p → q ≡ ¬p ∨ q$ ; $¬(p → q) ≡ p ∧ ¬q$." },
             { titre: "Bicond : le biconditionnel", t: "$p ↔ q ≡ (p → q) ∧ (q → p)$." },
             { titre: "DeM : De Morgan", t: "$¬(p ∧ q) ≡ ¬p ∨ ¬q$ ; $¬(p ∨ q) ≡ ¬p ∧ ¬q$." },
-            { titre: "Comm : commutativité", t: "$p ∨ q ≡ q ∨ p$ ; $p ∧ q ≡ q ∧ p$." },
+            { titre: "Com : commutativité", t: "$p ∨ q ≡ q ∨ p$ ; $p ∧ q ≡ q ∧ p$." },
             { titre: "Assoc : associativité", t: "$p ∨ (q ∨ r) ≡ (p ∨ q) ∨ r$ ; $p ∧ (q ∧ r) ≡ (p ∧ q) ∧ r$." },
             { titre: "Dist : distributivité", t: "$p ∧ (q ∨ r) ≡ (p ∧ q) ∨ (p ∧ r)$ ; $p ∨ (q ∧ r) ≡ (p ∨ q) ∧ (p ∨ r)$." },
-            { titre: "Id : idempotence", t: "$p ∨ p ≡ p$ ; $p ∧ p ≡ p$." },
+            { titre: "Id : idempotence", t: "$p ∨ p ≡ p$ ; $p ∧ p ≡ p$. Copi et Heil l'appellent Taut, nom repris au chapitre « La déduction naturelle »." },
             { titre: "Abs : absorption", t: "$p ∧ (p ∨ q) ≡ p$ ; $p ∨ (p ∧ q) ≡ p$." },
             { titre: "Simp : simplification par une tautologie ou une contradiction", t: "$p ∧ (q ∨ ¬q) ≡ p$ ; $p ∨ (q ∧ ¬q) ≡ p$ ; $p ∨ (q ∨ ¬q) ≡ q ∨ ¬q$ ; $p ∧ (q ∧ ¬q) ≡ q ∧ ¬q$. Une tautologie est neutre pour $∧$ et absorbante pour $∨$ ; une contradiction est neutre pour $∨$ et absorbante pour $∧$." },
           ],
@@ -593,6 +657,7 @@ export const consequence: Chapitre = {
             "On peut remplacer une sous-formule par une équivalente : la formule globale reste équivalente.",
             "Une chaîne d'équivalences justifiées par des lois prouve une équivalence sans table.",
             "Seule l'équivalence logique autorise le remplacement : l'égalité de valeur sous une seule valuation, non.",
+            "Substituer uniformément, des deux côtés, garde l'équivalence : une loi vaut pour toutes ses instances.",
           ],
         },
       ],
@@ -700,7 +765,7 @@ export const consequence: Chapitre = {
         {
           b: "def",
           titre: "cas",
-          t: "Dire qu'une phrase B est conséquence des phrases A₁, …, Aₙ, c'est dire qu'il n'existe **aucun cas** où tous les Aᵢ sont vrais sans que B le soit. Cette définition reste provisoire tant qu'on n'a pas dit ce qu'est un cas : en logique propositionnelle, c'est une valuation ; au premier ordre, une structure ; en logique modale, un monde d'un modèle ; pour une phrase du français, une situation possible, ce qui rend le jugement plus délicat.",
+          t: "Dire qu'une phrase B est conséquence des phrases A₁, …, Aₙ, c'est dire qu'il n'existe **aucun cas** où tous les Aᵢ sont vrais sans que B le soit. Cette définition reste provisoire tant qu'on n'a pas dit ce qu'est un cas : en logique propositionnelle, c'est une valuation ; au premier ordre, une structure ; en logique modale, un monde d'un modèle ; pour une phrase du français, une situation possible (pour un énoncé de géométrie, une figure), ce qui rend le jugement plus délicat.",
         },
         {
           b: "cartes",
@@ -874,6 +939,27 @@ export const consequence: Chapitre = {
       affirmation: "Quand il n'y a qu'une prémisse, on peut écrire $φ ⊨ ψ$ au lieu de ${φ} ⊨ ψ$.",
       juste: true,
       pourquoi: "C'est la convention de la prémisse unique : on omet les accolades. Elle vaut aussi pour $⊢$.",
+    },
+    {
+      id: "c62",
+      niveau: 1,
+      notions: ["notations", "consequence-def"],
+      type: "qcm",
+      question: "Comment lit-on $p ∧ q ⊨ p$ ?",
+      options: [
+        { t: "« $p ∧ q$ entraîne $p$ » : toute valuation qui rend $p ∧ q$ vraie rend $p$ vraie.", juste: true, pourquoi: "C'est la lecture de $⊨$ : la formule de droite est conséquence de celle de gauche. C'est vrai ici : si $p ∧ q$ est vraie, $p$ l'est." },
+        { t: "« Si $p ∧ q$, alors $p$ », comme le connecteur $→$ à l'intérieur d'une formule.", pourquoi: "$⊨$ n'est pas un connecteur : « $p ∧ q ⊨ p$ » est une phrase sur deux formules, qui porte sur toutes les valuations, et non la formule $(p ∧ q) → p$, même si les deux se correspondent (théorème de la déduction sémantique)." },
+        { t: "« $p ∧ q$ est équivalente à $p$ ».", pourquoi: "L'équivalence demanderait aussi que $p$ entraîne $p ∧ q$, ce qui est faux (prendre $p$ vrai et $q$ faux)." },
+      ],
+    },
+    {
+      id: "c63",
+      niveau: 1,
+      notions: ["equivalence", "equiv-bicond"],
+      type: "vraifaux",
+      affirmation: "L'écriture $p → q ≡ ¬p ∨ q$ se lit « $p → q$ est équivalente à $¬p ∨ q$ » : les deux formules ont la même valeur sous toute valuation.",
+      juste: true,
+      pourquoi: "Le signe $≡$ relie deux formules et dit qu'elles ont la même colonne finale. C'est le cas ici : l'implication et la disjonction ne sont fausses, l'une comme l'autre, que pour $p$ vrai et $q$ faux.",
     },
     {
       id: "c4",
@@ -1228,6 +1314,48 @@ export const consequence: Chapitre = {
       affirmation: "Pour vérifier que deux phrases sont des paraphrases l'une de l'autre, on cherche une situation où l'une est vraie et l'autre fausse ; si on n'en trouve pas, ce sont des paraphrases.",
       juste: true,
       pourquoi: "C'est le contre-exemple appliqué à l'équivalence : deux phrases équivalentes sont vraies dans les mêmes situations, donc aucune situation ne les sépare.",
+    },
+    {
+      id: "c50",
+      niveau: 2,
+      notions: ["refutation", "coherence"],
+      type: "qcm",
+      question: "Pour savoir si $p → q, q → r ⊨ p → r$, on peut chercher si un certain ensemble a un modèle. Lequel ?",
+      options: [
+        { t: "{$p → q$, $q → r$, $¬(p → r)$}", juste: true, pourquoi: "On garde les prémisses et on nie la conclusion : l'argument est valide si et seulement si cet ensemble est insatisfiable (théorème « conséquence et réfutation »)." },
+        { t: "{$p → q$, $q → r$, $p → r$}", pourquoi: "Cet ensemble est satisfiable (trois lettres fausses conviennent), ce qui ne dit rien de la validité : il faut nier la conclusion, non l'ajouter telle quelle." },
+        { t: "{$¬(p → q)$, $¬(q → r)$, $p → r$}", pourquoi: "Ici on a nié les prémisses et gardé la conclusion : c'est l'inverse de ce que demande le théorème." },
+      ],
+    },
+    {
+      id: "c54",
+      niveau: 2,
+      notions: ["substitution-equiv"],
+      type: "vraifaux",
+      affirmation: "Pour savoir que $¬¬(p ∧ q) ≡ p ∧ q$, il faut dresser une table à quatre lignes.",
+      juste: false,
+      pourquoi: "C'est une instance de $¬¬p ≡ p$, obtenue en substituant $p ∧ q$ à $p$ des deux côtés. La table à deux lignes de la loi suffit : la substitution uniforme garantit l'équivalence de toutes ses instances.",
+    },
+    {
+      id: "c56",
+      niveau: 2,
+      notions: ["substitution-equiv", "equivalence"],
+      type: "equivalence",
+      a: "(p ∨ q) → (r ∧ s)",
+      b: "¬(p ∨ q) ∨ (r ∧ s)",
+      explication: "C'est la définition de $→$, $p → q ≡ ¬p ∨ q$, où l'on a substitué $p ∨ q$ à $p$ et $r ∧ s$ à $q$ : l'équivalence est acquise sans dresser la table à seize lignes.",
+    },
+    {
+      id: "c57",
+      niveau: 2,
+      notions: ["langue", "contre-exemple"],
+      type: "qcm",
+      question: "Quelle figure réfute le raisonnement « le quadrilatère ABCD a ses quatre côtés de même longueur, donc c'est un carré » ?",
+      options: [
+        { t: "Un losange qui n'est pas un carré.", juste: true, pourquoi: "Ses quatre côtés sont égaux (la prémisse est vraie) et ce n'est pas un carré (la conclusion est fausse) : ce cas réfute, comme une ligne de table qui rend les prémisses vraies et la conclusion fausse." },
+        { t: "Un carré.", pourquoi: "La prémisse et la conclusion y sont vraies : c'est un exemple, qui ne réfute rien et ne prouve rien." },
+        { t: "Un rectangle qui n'est pas un carré.", pourquoi: "Ses côtés ne sont pas tous égaux : la prémisse est fausse, le cas est hors-sujet et ne réfute rien." },
+      ],
     },
     {
       id: "c9",
@@ -1699,6 +1827,79 @@ export const consequence: Chapitre = {
       ],
     },
     {
+      id: "c64",
+      niveau: 3,
+      notions: ["chaines", "equiv-bicond"],
+      type: "table",
+      formules: ["((p → q) ∧ (p → r)) ↔ (p → (q ∧ r))"],
+      colonnes: "toutes",
+      consigne: "Contrôle par la table, colonne par colonne, l'équivalence que la section « Remplacer, enchaîner, démontrer sans table » établit par une chaîne : la colonne finale doit être toute vraie.",
+    },
+    {
+      id: "c51",
+      niveau: 3,
+      notions: ["refutation", "contre-exemple"],
+      type: "nombre",
+      question: "Combien de valuations de $p$, $q$, $r$ rendent vraies à la fois $p → q$, $q → r$ et $¬(p → r)$ ?",
+      reponse: 0,
+      pourquoi: "$¬(p → r)$ demande $p$ vrai et $r$ faux ; alors $p → q$ force $q$ vrai, puis $q → r$ force $r$ vrai : contradiction. L'ensemble n'a aucun modèle, donc, par le théorème de réfutation, $p → q, q → r ⊨ p → r$.",
+    },
+    {
+      id: "c55",
+      niveau: 3,
+      notions: ["substitution-equiv"],
+      type: "qcm",
+      question: "On sait que $p → q ≡ ¬p ∨ q$. Laquelle de ces équivalences s'en déduit par substitution uniforme ?",
+      options: [
+        { t: "$(r ∧ s) → ¬r ≡ ¬(r ∧ s) ∨ ¬r$", juste: true, pourquoi: "On a substitué $r ∧ s$ à $p$ et $¬r$ à $q$, des deux côtés à la fois : c'est une instance de la loi." },
+        { t: "$(r ∧ s) → ¬r ≡ ¬r ∧ s ∨ ¬r$", pourquoi: "La négation doit porter sur toute la formule substituée, $¬(r ∧ s)$, et non sur $r$ seul. Ce n'est d'ailleurs pas une équivalence : avec $r$ vrai et $s$ faux, les deux membres diffèrent." },
+        { t: "$q → p ≡ ¬p ∨ q$", pourquoi: "On a échangé $p$ et $q$ d'un seul côté : ce n'est pas une substitution uniforme. Échanger les deux lettres partout donnerait $q → p ≡ ¬q ∨ p$." },
+      ],
+    },
+    {
+      id: "c58",
+      niveau: 3,
+      notions: ["plus-fort", "langue"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Pour un réel *x*, on considère A : « *x*² = 4 », B : « *x* = 2 », C : « *x* = 2 ou *x* = −2 ». Lesquelles de ces affirmations sont vraies pour tout réel *x* ?",
+      options: [
+        { t: "B entraîne A.", juste: true, pourquoi: "Si *x* = 2, alors *x*² = 4. B est plus forte que A : elle est vraie dans moins de cas." },
+        { t: "A et C sont équivalentes.", juste: true, pourquoi: "Les réels dont le carré vaut 4 sont exactement 2 et −2 : A et C sont vraies pour les mêmes *x*." },
+        { t: "A entraîne B.", pourquoi: "*x* = −2 rend A vraie et B fausse : c'est un contre-exemple." },
+        { t: "C entraîne B.", pourquoi: "*x* = −2 rend C vraie et B fausse : le « ou » de C laisse une autre possibilité." },
+      ],
+    },
+    {
+      id: "c59",
+      niveau: 3,
+      notions: ["validite-table", "consequence-def"],
+      type: "validite",
+      premisses: ["¬(p ∨ (q ∨ r))"],
+      conclusion: "¬r",
+      explication: "Nier une disjonction, c'est nier chacun de ses membres (De Morgan) : la prémisse donne $¬p$, $¬q$ et $¬r$.",
+    },
+    {
+      id: "c60",
+      niveau: 3,
+      notions: ["validite-table", "contre-exemple"],
+      type: "validite",
+      premisses: ["¬(p ∧ (q ∨ r))"],
+      conclusion: "¬r",
+      explication: "Nier une conjonction n'oblige à nier qu'un de ses membres : avec $p$ faux, la prémisse est vraie quel que soit $r$. Contre-exemple : $p$ faux et $r$ vrai.",
+    },
+    {
+      id: "c61",
+      niveau: 3,
+      notions: ["coherence"],
+      type: "qcm",
+      question: "Lequel de ces deux ensembles est cohérent ?",
+      options: [
+        { t: "{$¬(p ∨ q)$, $¬q$, $q → p$}", juste: true, pourquoi: "$p$ et $q$ faux rendent les trois formules vraies : $¬(p ∨ q)$ et $¬q$ directement, $q → p$ parce que son antécédent est faux." },
+        { t: "{$¬(p ∨ q)$, $r$, $r → p$}", pourquoi: "$¬(p ∨ q)$ force $p$ faux, tandis que $r$ et $r → p$ forcent $p$ vrai : aucune valuation ne satisfait les trois formules, l'ensemble est incohérent." },
+      ],
+    },
+    {
       id: "c36",
       niveau: 4,
       notions: ["coherence", "consequence-def"],
@@ -1797,6 +1998,19 @@ export const consequence: Chapitre = {
       explication: "Au sens « capable de mourir », les cinq ensembles seraient possibles : un homme capable de mourir peut ne jamais mourir. Il faut fixer le sens des mots avant de décider.",
     },
     {
+      id: "c52",
+      niveau: 4,
+      notions: ["interpolation"],
+      type: "qcm",
+      question: "On a $p ∧ q ⊨ q ∨ r$. Laquelle de ces formules est un interpolant, c'est-à-dire une formule écrite avec les seules lettres communes, entraînée par la prémisse et qui entraîne la conclusion ?",
+      options: [
+        { t: "$q$", juste: true, pourquoi: "$q$ est la seule lettre commune ; $p ∧ q ⊨ q$ et $q ⊨ q ∨ r$." },
+        { t: "$p$", pourquoi: "$p$ n'apparaît pas dans la conclusion ; d'ailleurs $p$ n'entraîne pas $q ∨ r$ (prendre $p$ vrai, $q$ et $r$ faux)." },
+        { t: "$q ∧ r$", pourquoi: "$r$ n'apparaît pas dans la prémisse ; d'ailleurs $p ∧ q$ n'entraîne pas $q ∧ r$ (prendre $r$ faux)." },
+        { t: "$¬q$", pourquoi: "Sous toute valuation qui rend $p ∧ q$ vraie, $¬q$ est fausse : la prémisse n'entraîne pas cette formule." },
+      ],
+    },
+    {
       id: "c40",
       niveau: 5,
       notions: ["equiv-bicond", "chaines"],
@@ -1812,6 +2026,15 @@ export const consequence: Chapitre = {
       type: "statut",
       formule: "((p → q) → p) → p",
       explication: "C'est la loi de Peirce, une tautologie classique. Si $p$ est vraie, la conclusion est vraie. Si $p$ est fausse, $p → q$ est vraie, donc $(p → q) → p$ est fausse, et l'implication globale est vraie. Elle équivaut, par la déduction sémantique, à $(p → q) → p ⊨ p$ ; on ne peut pas la démontrer en logique intuitionniste.",
+    },
+    {
+      id: "c53",
+      niveau: 5,
+      notions: ["interpolation", "explosion"],
+      type: "vraifaux",
+      affirmation: "Si $φ ⊨ ψ$ et que $φ$ et $ψ$ n'ont aucune lettre commune, alors $φ$ est une contradiction ou $ψ$ est une tautologie.",
+      juste: true,
+      pourquoi: "L'interpolant ne peut alors contenir que $⊤$ ou $⊥$ : s'il équivaut à $⊥$, $φ$ entraîne $⊥$ ; s'il équivaut à $⊤$, $ψ$ est vraie partout. Directement : si $φ$ avait un modèle et $ψ$ un contre-modèle, on les recollerait (leurs lettres sont distinctes) en une valuation qui rend $φ$ vraie et $ψ$ fausse, contre l'hypothèse.",
     },
   ],
 };

@@ -54,7 +54,7 @@ export const langage: Chapitre = {
           titre: "bien formée, vraie, fausse",
           t: [
             "Pour qu'une expression soit vraie ou fausse, il faut deux choses : qu'elle soit **bien construite** (sa syntaxe respecte les règles de la langue) et qu'elle ait un **sens** qui décide de sa vérité. « Le Soleil est carré » est bien construite et fausse ; « la Terre est ronde » est bien construite et (à peu près) vraie ; « 1 = 2 + » est mal construite : elle n'est ni vraie ni fausse, elle ne dit rien.",
-            "Certains auteurs appellent **assertion** une telle phrase bien construite à laquelle on peut attribuer une valeur de vérité ; d'autres réservent le mot au couple formé d'une proposition et de sa valeur : « 3 > 5 » est une proposition, « 3 > 5, et c'est faux » une assertion. Le mot n'a pas partout le même sens et on peut s'en passer : ici, on dit **proposition**, et l'on suppose, comme la logique classique, que chacune est vraie ou fausse (voir le chapitre « Raisonner, argumenter, valider »). Un énoncé qui contient une variable non fixée (« n est pair ») n'est ni vrai ni faux tant qu'on n'a pas choisi la valeur de n : on l'appelle parfois **fonction propositionnelle**, et c'est la logique des prédicats qui le traite.",
+            "Certains auteurs appellent **assertion** une telle phrase bien construite à laquelle on peut attribuer une valeur de vérité ; d'autres réservent le mot au couple formé d'une proposition et de sa valeur : « 3 > 5 » est une proposition, « 3 > 5, et c'est faux » une assertion ; d'autres enfin appellent proposition un énoncé dont on ne sait pas encore s'il est vrai, qui devient une assertion une fois démontré ou réfuté (voir la remarque « proposition, assertion, conjecture » du chapitre « Raisonnements mathématiques » de la logique des prédicats). Le mot n'a pas partout le même sens et on peut s'en passer : ici, on dit **proposition**, et l'on suppose, comme la logique classique, que chacune est vraie ou fausse (voir le chapitre « Raisonner, argumenter, valider »). Un énoncé qui contient une variable non fixée (« n est pair ») n'est ni vrai ni faux tant qu'on n'a pas choisi la valeur de n : on l'appelle parfois **fonction propositionnelle**, et c'est la logique des prédicats qui le traite.",
           ],
         },
         {
@@ -63,6 +63,7 @@ export const langage: Chapitre = {
           t: [
             "Écrire $p ∧ q$, ce n'est pas affirmer que $p$ et $q$ sont vraies : c'est écrire une proposition, qui peut être fausse. On ne dit pas que $p$ et $q$ « doivent » être vraies ; on dit que $p ∧ q$ est vraie dans les seuls cas où $p$ et $q$ le sont toutes les deux. La condition porte sur la valeur de la proposition composée, jamais sur celle de ses constituants.",
             "De même, $¬p$ n'est pas l'expression « $p$ est fausse » : c'est une proposition, vraie quand $p$ est fausse et fausse quand $p$ est vraie, que l'on peut donc nier à son tour. Enfin, en probabilités, on parle d'**événements**, qui sont des parties d'un univers : « A et B » est l'événement A ∩ B, « A ou B » l'événement A ∪ B ; un événement se réalise ou non, alors qu'une proposition est vraie ou fausse. Les deux langages se ressemblent, mais ils ne parlent pas des mêmes objets.",
+            "C'est pourquoi une **loi** ne s'énonce pas en écrivant seulement sa formule. Écrire $(q → p) → ((p ∨ q) ↔ p)$, c'est écrire une proposition, sans dire si elle est vraie pour toutes les valeurs de $p$ et de $q$ ou seulement pour certaines. Pour dire qu'elle est vraie **dans tous les cas**, il faut le dire dans le métalangage : $⊨ (q → p) → ((p ∨ q) ↔ p)$, ou « cette formule est une tautologie » (chapitre « Tautologies, contradictions, contingences »). Le premier $→$ fait partie de la formule ; le « toujours vrai » n'y est pas écrit.",
           ],
         },
         {
@@ -81,7 +82,7 @@ export const langage: Chapitre = {
         {
           b: "rem",
           t: [
-            "Une proposition parle des objets, jamais de celui qui parle ni du texte. « Soit x un réel positif » (je prends un réel positif et je l'appelle x), « on suppose que n est pair », « je pense que n est pair », « il suffit de montrer que… », « le théorème 3.5.2 est évident » appartiennent au **discours** qui accompagne le langage mathématique, non au langage lui-même : on ne peut ni les déclarer vraies ou fausses ni former leur négation.",
+            "Rappel : une proposition parle des objets, jamais de celui qui parle ni du texte ; « soit x un réel positif » ou « il suffit de montrer que… » appartiennent au **discours**, ni vrai ni faux (voir la définition « langage et discours » du chapitre « Raisonner, argumenter, valider », section « Les propositions »).",
             "La langue naturelle a, elle aussi, ses règles de syntaxe ; les mathématiciens ne les respectent pas toujours, ni celles de leur propre langage, par des abus de notation : écrire « x ∈ ℝ, x² ⩾ 0 » sans connecteur, ou « f(x) = x² est une fonction » alors que f(x) est une valeur, non une fonction. Entre gens qui savent ce qu'ils veulent dire, ces écarts passent ; un langage formel, lui, ne les tolère pas, et c'est tout son intérêt.",
           ],
         },
@@ -123,12 +124,18 @@ export const langage: Chapitre = {
           t: [
             "Pour ne pas se tromper de frontière entre l'atome et le connecteur, écris la phrase en mettant les atomes entre guillemets et les mots logiques dehors. « Le tableau n'est pas propre » devient non(« le tableau est propre »), et non un atome « le tableau n'est pas propre » qui aurait avalé sa négation ; « si le tableau est propre, alors je n'ai pas écrit dessus » devient si « le tableau est propre » alors non(« j'ai écrit sur le tableau »).",
             "Tout ce qui est entre guillemets est opaque pour le calcul, tout ce qui est dehors est connecteur. Il ne reste qu'à remplacer chaque phrase guillemetée par sa lettre : $¬p$, puis $p → ¬q$.",
+            "Même méthode pour d'autres tournures. « La porte n'est pas fermée et la lampe n'est pas allumée » devient non(« la porte est fermée ») et non(« la lampe est allumée »), soit $¬p ∧ ¬q$. Une négation peut aussi se cacher dans un mot comme « personne » ou « jamais » : « si la porte n'est pas fermée, alors personne n'est sorti » s'écrit (si non(« la porte est fermée »), alors non(« quelqu'un est sorti »)), soit $¬p → ¬r$. Garder « personne n'est sorti » comme atome ne serait pas faux, mais cacherait au calcul une négation dont il pourrait avoir besoin, par exemple pour relier cette phrase à « quelqu'un est sorti ».",
           ],
         },
         {
           b: "def",
           titre: "substrat",
           t: "Le **substrat** d'un langage propositionnel est le langage dans lequel s'expriment ses propositions atomiques : le français, ou un langage plus codifié, comme des formules d'arithmétique (« 7 est premier »). Le calcul propositionnel ne regarde jamais à l'intérieur du substrat : il ne connaît que les briques et les règles qui les assemblent. Remplacer le substrat n'altère donc pas le calcul.",
+        },
+        {
+          b: "rem",
+          titre: "le menteur ne trouve pas de place ici",
+          t: "« Cette phrase est fausse » ressemble à une brique comme une autre. Donne-lui la lettre $p$ : la phrase dit d'elle-même qu'elle est fausse, donc $p$ devrait avoir la valeur de $¬p$, autrement dit $p ↔ ¬p$ devrait être vraie. Or aucune valuation ne rend $p ↔ ¬p$ vraie : c'est une contradiction. Le langage propositionnel ne peut donc pas accueillir cette phrase comme un atome ordinaire, et il n'a aucun moyen d'écrire qu'une formule parle d'elle-même : le paradoxe tient à cette **autoréférence**, que ce langage ne connaît pas. Voir le chapitre « Le Menteur et ses variantes » de la logique « Paradoxes et vérité ».",
         },
         {
           b: "def",
@@ -157,8 +164,9 @@ export const langage: Chapitre = {
           b: "def",
           titre: "métavariable et schéma",
           t: [
-            "Les lettres grecques $φ$, $ψ$, $χ$ ne sont pas des variables du langage : ce sont des **métavariables**, des lettres du métalangage qui désignent une formule *quelconque*. Une écriture qui en contient, comme $φ → (ψ → φ)$, est un **schéma** de formules.",
+            "Les lettres grecques $φ$, $ψ$, $χ$ ne sont pas des variables du langage : ce sont des **métavariables**, des lettres du métalangage qui désignent une formule *quelconque*. Une écriture qui en contient, comme $φ → (ψ → φ)$, est un **schéma** de formules ; elle se lit « phi implique (psi implique phi) ».",
             "On obtient une **instance** du schéma en remplaçant chaque métavariable par une formule, la même formule à chaque endroit où elle apparaît.",
+            "L'idée est celle de l'algèbre : dans l'identité (a + b)² = a² + 2ab + b², les lettres a et b tiennent la place de nombres quelconques, et l'identité vaut pour tous à la fois. De même, un schéma parle de toutes les formules qu'on peut mettre à la place de $φ$ et de $ψ$.",
           ],
         },
         {
@@ -166,6 +174,14 @@ export const langage: Chapitre = {
           t: [
             "Instances de $φ → (ψ → φ)$ : $p → (q → p)$ ; $(p ∧ q) → (¬r → (p ∧ q))$ ; $p → (p → p)$ (rien n'oblige à prendre des formules différentes).",
             "Ne sont pas des instances : $p → (q → r)$ (la dernière lettre devrait redonner la première) et $(p → q) → p$ (la forme n'est pas la même).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "que désigne au juste « $¬φ$ » ?",
+          t: [
+            "Puisque $φ$ n'est pas une formule mais le nom d'une formule quelconque, $¬φ$ ne désigne pas la suite des deux signes « ¬ » et « φ » : une lettre grecque n'est même pas un symbole du langage. Par convention, $¬φ$ se lit « le résultat de la **concaténation** de $¬$ et de $φ$ » : la formule qu'on obtient en écrivant $¬$, puis la formule que désigne $φ$. De même, (φ ∧ ψ) est la formule qu'on obtient en écrivant une parenthèse, la formule $φ$, le signe $∧$, la formule $ψ$ et une parenthèse.",
+            "Cette lecture évite une erreur : si $φ$ désigne $p ∧ q$, qui s'écrit $(p ∧ q)$ en écriture stricte, alors $¬φ$ est $¬(p ∧ q)$, et non $¬p ∧ q$. Des guillemets ne conviendraient pas : « ¬φ » entre guillemets désignerait la suite de signes elle-même, qui n'est pas une formule. Quine a proposé pour ces écritures des quasi-guillemets (des coins : ⌜¬φ⌝) ; la plupart des livres, comme celui-ci, s'en passent par convention.",
           ],
         },
         {
@@ -181,7 +197,7 @@ export const langage: Chapitre = {
             { titre: "σ, θ, τ (sigma, thêta, tau)", t: "Une substitution (σ, θ) ; au premier ordre, un terme ou une signature (τ, σ)." },
             { titre: "ν, μ (nu, mu)", t: "Une valuation, parfois une mesure ou un point fixe, selon le contexte. Ne confonds pas ν avec la lettre v." },
             { titre: "ε, δ (epsilon, delta)", t: "Des quantités positives arbitrairement petites, en analyse (énoncés de limites). Dans « pour tout ε > 0 », ε n'est pas une formule." },
-            { titre: "λ, ω (lambda, oméga)", t: "λ : l'abstraction du lambda-calcul ; ω : le premier ordinal infini (l'ensemble des entiers vu comme ordinal). Ne confonds pas ω avec la lettre w." },
+            { titre: "λ, ω (lambda, oméga)", t: "λ : l'abstraction du lambda-calcul, qui désigne une fonction sans lui donner de nom : λx. x² est la fonction x ↦ x² (en Python, lambda x: x * x) ; voir le chapitre « Preuves et programmes » de la logique intuitionniste. ω : le premier ordinal infini (l'ensemble des entiers vu comme ordinal). Ne confonds pas ω avec la lettre w." },
           ],
         },
         {
@@ -545,7 +561,7 @@ export const langage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Une formule doit avoir **un seul sens**. Si $p ∨ q ∧ r$ pouvait se lire de deux façons, on ne saurait pas calculer sa valeur. Il faut donc s'assurer que la définition inductive ne produit jamais deux constructions différentes pour la même suite de symboles. C'est le théorème de lecture unique.",
+          t: "Une formule doit avoir **un seul sens**. Si $p ∨ q ∧ r$ pouvait se lire de deux façons, on ne saurait pas calculer sa valeur. Il faut donc s'assurer que la définition inductive ne produit jamais deux constructions différentes pour la même suite de symboles. C'est le théorème de lecture unique. Ses deux preuves sont les plus techniques du chapitre : à la première lecture, retiens les énoncés et passe directement à leurs conséquences.",
         },
         {
           b: "thm",
@@ -588,7 +604,7 @@ export const langage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Comme toute formule s'obtient en un nombre fini d'étapes à partir des atomes, et se lit d'une seule façon, on peut raisonner sur toutes les formules à la fois en suivant leur construction. C'est l'analogue, pour les formules, de la récurrence sur les entiers.",
+          t: "Comme toute formule s'obtient en un nombre fini d'étapes à partir des atomes, et se lit d'une seule façon, on peut raisonner sur toutes les formules à la fois en suivant leur construction. C'est l'analogue, pour les formules, de la récurrence sur les entiers. L'idée est simple : si toutes les briques de base ont une propriété, et si chaque façon de les coller la conserve, tout ce qu'on construit l'a. Si tous les ingrédients sont sans gluten et qu'aucune étape de la recette n'en ajoute, le gâteau est sans gluten, quelle que soit la longueur de la recette.",
         },
         {
           b: "thm",
@@ -600,6 +616,10 @@ export const langage: Chapitre = {
           b: "def",
           titre: "définition par récursion",
           t: "Pour **définir** une fonction f sur les formules, il suffit de dire sa valeur sur les atomes, puis, pour chaque connecteur, comment obtenir f($¬φ$) à partir de f($φ$) et f((φ ∗ ψ)) à partir de f($φ$) et f($ψ$). La lecture unique garantit qu'il y a exactement une telle fonction.",
+        },
+        {
+          b: "p",
+          t: "Les mesures définies plus bas emploient quelques signes de la théorie des ensembles. Si tu ne les connais pas, voici l'essentiel :",
         },
         {
           b: "cartes",
@@ -654,6 +674,12 @@ export const langage: Chapitre = {
             "« En même temps » veut dire qu'on ne substitue pas de nouveau dans le résultat : [q/p, p/q] échange $p$ et $q$ dans $p → q$ pour donner $q → p$, et non $q → q$. De même, [¬q/p] appliquée à $p ∨ (p → r)$ donne $¬q ∨ (¬q → r)$.",
           ],
         },
+        {
+          b: "p",
+          t: "Sur l'arbre, substituer, c'est greffer : chaque feuille $p$ est remplacée par l'arbre entier de la formule qu'on met à sa place, et le reste ne bouge pas. Voici l'arbre de $p ∨ (p → r)$, puis celui du résultat de [¬q/p] : les deux feuilles $p$ sont devenues deux copies de l'arbre de $¬q$.",
+        },
+        { b: "arbre", f: "p ∨ (p → r)" },
+        { b: "arbre", f: "¬q ∨ (¬q → r)" },
         {
           b: "piege",
           titre: "substituer une lettre n'est pas remplacer une sous-formule",
@@ -832,6 +858,15 @@ export const langage: Chapitre = {
             "$(p ∧ q) → r$ devient CKpqr : on écrit d'abord le principal, C, puis la traduction de $p ∧ q$ (Kpq), puis celle de $r$. En revanche $p ∧ (q → r)$ devient KpCqr : la place des lettres suffit à dire le regroupement, sans parenthèses.",
             "$(p → q) ∧ (¬q → ¬p)$ devient KCpqCNqNp.",
           ],
+        },
+        {
+          b: "p",
+          t: "La notation polonaise se lit directement sur l'arbre de la formule. Parcours l'arbre en partant de la racine et en descendant toujours d'abord à gauche, et note chaque nœud **la première fois** que tu le rencontres : la racine vient en premier, puis tout le sous-arbre gauche, puis tout le sous-arbre droit. Ce **parcours préfixe** de l'arbre donne exactement l'écriture polonaise. Si tu notes au contraire chaque nœud **après** ses sous-arbres (parcours suffixe), tu obtiens la notation inverse, présentée plus bas ; l'écriture usuelle place le connecteur **entre** ses deux sous-arbres (parcours infixe), et c'est la seule des trois qui a besoin de parenthèses. Comme chaque symbole annonce combien d'arguments il attend, une machine lit l'écriture préfixe sans jamais revenir en arrière ni chercher de parenthèse fermante.",
+        },
+        {
+          b: "arbre",
+          f: "(p ∧ q) → ¬r",
+          legende: "Parcours préfixe : $→$, $∧$, $p$, $q$, $¬$, $r$, d'où CKpqNr. Parcours suffixe : $p$, $q$, $∧$, $r$, $¬$, $→$, d'où « p q ∧ r ¬ → ».",
         },
         {
           b: "p",
@@ -1394,6 +1429,28 @@ export const langage: Chapitre = {
       pourquoi: "Le premier symbole est le connecteur principal : CNpq est $¬p → q$ (une implication), NCpq est $¬(p → q)$ (une négation). Leurs tables sont différentes.",
     },
     {
+      id: "a53",
+      niveau: 2,
+      notions: ["decoupage", "atomes"],
+      type: "formaliser",
+      phrase: "Si le colis n'est pas arrivé, alors personne n'a sonné.",
+      dictionnaire: { p: "le colis est arrivé", q: "quelqu'un a sonné" },
+      attendue: "¬p → ¬q",
+      explication: "Mets d'abord les atomes entre guillemets : (si non(« le colis est arrivé »), alors non(« quelqu'un a sonné »)). « Personne n'a sonné » cache une négation : c'est non(« quelqu'un a sonné »).",
+    },
+    {
+      id: "a51",
+      niveau: 2,
+      notions: ["polonaise", "arbre"],
+      type: "qcm",
+      question: "Quelle façon de parcourir l'arbre d'une formule donne son écriture polonaise (préfixe) ?",
+      options: [
+        { t: "Noter chaque nœud avant ses sous-arbres : la racine, puis tout le sous-arbre gauche, puis tout le sous-arbre droit.", juste: true, pourquoi: "C'est le parcours préfixe : le connecteur principal vient en premier, puis la traduction de chacun de ses arguments, comme dans CKpqr." },
+        { t: "Noter chaque nœud après ses sous-arbres.", pourquoi: "C'est le parcours suffixe : il donne la notation polonaise inverse, où le connecteur principal vient en dernier (« p q ∧ r → »)." },
+        { t: "Noter d'abord toutes les feuilles de gauche à droite, puis tous les connecteurs.", pourquoi: "On perdrait la structure : $(p ∧ q) → r$ et $p ∧ (q → r)$ donneraient la même suite de lettres et de connecteurs." },
+      ],
+    },
+    {
       id: "a9",
       niveau: 3,
       notions: ["fbf", "sous-formules"],
@@ -1662,6 +1719,36 @@ export const langage: Chapitre = {
       affirmation: "Si l'on remplace le français par un langage plus codifié (des formules d'arithmétique) pour exprimer les propositions atomiques, le calcul propositionnel change.",
       juste: false,
       pourquoi: "Le calcul ne regarde jamais à l'intérieur du substrat : il ne connaît que les atomes et les règles qui les assemblent. Changer de substrat n'altère pas le calcul.",
+    },
+    {
+      id: "a52",
+      niveau: 3,
+      notions: ["metavariables"],
+      type: "qcm",
+      question: "La métavariable $φ$ désigne la formule $p ∧ q$. Quelle formule désigne $¬φ$ ?",
+      options: [
+        { t: "$¬(p ∧ q)$", juste: true, pourquoi: "$¬φ$ est la concaténation de $¬$ et de la formule désignée par $φ$, qui s'écrit $(p ∧ q)$ en écriture stricte : la négation porte sur toute la conjonction." },
+        { t: "$¬p ∧ q$", pourquoi: "Ici la négation ne porte que sur $p$ : on a oublié que $φ$ désigne la formule entière, avec ses parenthèses d'écriture stricte." },
+        { t: "La suite des deux signes « ¬ » et « φ ».", pourquoi: "La lettre $φ$ n'est pas un symbole du langage : $¬φ$ désigne la formule obtenue en plaçant $¬$ devant la formule que $φ$ désigne." },
+      ],
+    },
+    {
+      id: "n35",
+      niveau: 3,
+      notions: ["assertion"],
+      type: "vraifaux",
+      affirmation: "Écrire la formule $(q → p) → ((p ∨ q) ↔ p)$ suffit à affirmer qu'elle est vraie quelles que soient les valeurs de $p$ et de $q$.",
+      juste: false,
+      pourquoi: "Écrire une formule, c'est écrire une proposition, sans rien dire de sa vérité. Pour affirmer qu'elle est vraie dans tous les cas, il faut le dire dans le métalangage : $⊨ (q → p) → ((p ∨ q) ↔ p)$, ou « c'est une tautologie » (ce qui est d'ailleurs le cas ici).",
+    },
+    {
+      id: "n36",
+      niveau: 3,
+      notions: ["decoupage", "atomes"],
+      type: "vraifaux",
+      affirmation: "Le paradoxe du menteur (« cette phrase est fausse ») montre que la logique propositionnelle est contradictoire.",
+      juste: false,
+      pourquoi: "Il montre seulement qu'on ne peut pas traiter cette phrase comme un atome ordinaire : si $p$ la représente, il faudrait que $p ↔ ¬p$ soit vraie, et aucune valuation ne la rend vraie. Le langage propositionnel, qui n'a aucun moyen d'autoréférence, n'est pas touché.",
     },
     {
       id: "a18",

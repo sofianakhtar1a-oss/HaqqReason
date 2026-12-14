@@ -48,6 +48,14 @@ export const deductionNaturelle: Chapitre = {
           t: "Vérifier une preuve ne demande **jamais** de savoir si les formules sont vraies ou fausses : on contrôle seulement que chaque ligne découle des précédentes par une règle, d'après la forme des formules. Si les preuves établissent pourtant des vérités, c'est que les règles ont été choisies pour ne mener que du vrai au vrai : c'est la **correction** du système (voir le chapitre « La correction » de la logique « Métathéorie »).",
         },
         {
+          b: "piege",
+          titre: "« par récurrence » : une induction qui n'a rien d'inductif",
+          t: [
+            "La correction se démontre **par récurrence** (on dit aussi *par induction*) sur la longueur des preuves. On montre que chaque ligne est conséquence des prémisses et des hypothèses encore ouvertes là où elle se trouve. C'est vrai de la première ligne ; et si c'est vrai de toutes les lignes précédentes, la règle qui justifie la ligne suivante le lui transmet. C'est donc vrai de toutes les lignes, si longue que soit la preuve.",
+            "Cette **induction mathématique** est une déduction : sa conclusion est certaine, parce que le premier pas et le passage d'une ligne à la suivante sont démontrés pour **tous** les cas. Elle n'a rien de commun avec le **raisonnement inductif** du chapitre « Raisonner, argumenter, valider », qui généralise à partir de cas observés (« les cent premiers essais ont réussi, donc le suivant réussira ») et peut se tromper. Le même mot nomme deux démarches opposées. La version qui suit la construction des formules s'appelle **induction structurelle** (chapitre « Le langage des propositions »).",
+          ],
+        },
+        {
           b: "def",
           titre: "principe de la forme, schéma de règle",
           t: [
@@ -155,7 +163,17 @@ export const deductionNaturelle: Chapitre = {
           titre: "hypothèse et sous-preuve",
           t: [
             "Une **hypothèse** ouvre une **sous-preuve** : on décale les lignes vers la droite, derrière une barre, à partir de l'hypothèse. La sous-preuve se **ferme** quand on revient au niveau précédent : une règle (→I, ¬I, ∨E…) en tire alors une conclusion qui ne dépend plus de l'hypothèse.",
+            "Tant que sa sous-preuve n'est pas fermée, l'hypothèse est **ouverte** (on dit aussi *active*) : tout ce qu'on écrit dessous dépend d'elle. Quand la règle de fermeture s'applique, l'hypothèse est **déchargée** : la conclusion obtenue ne dépend plus d'elle.",
             "Les sous-preuves peuvent s'emboîter : une hypothèse peut être faite dans une sous-preuve, ouvrant une sous-preuve plus profonde.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une hypothèse, de l'ouverture à la décharge",
+          t: [
+            "« Imaginons que je rate le train de 8 h. Je prendrai alors le car de 8 h 30, qui arrive à midi. Donc, si je rate le train, j'arrive à midi. » Les deux premières phrases ne sont pas des affirmations : personne ne dit que tu rateras le train. La dernière en est une, et elle reste vraie que tu attrapes le train ou non.",
+            "Une image : ouvrir une hypothèse, c'est entrer dans une **bulle** « imaginons que… ». Dans la bulle, tu peux te servir de tout ce qui est établi dehors (les prémisses) et, en plus, de la supposition. Ce que tu obtiens dans la bulle ne vaut que dans la bulle. Pour en sortir, tu n'emportes qu'un résultat qui garde la trace de son origine : « si (la supposition), alors (ce que j'ai obtenu) ». Décharger l'hypothèse, c'est crever la bulle en ne gardant que ce souvenir.",
+            "En Fitch, la bulle est la sous-preuve en retrait, derrière sa barre verticale. L'hypothèse en est la première ligne ; la règle qui ferme la bulle (→I, ¬I, ∨E…) écrit son résultat au niveau du dehors.",
           ],
         },
         {
@@ -268,6 +286,10 @@ export const deductionNaturelle: Chapitre = {
           t: "Un théorème, au sens étroit, est une formule démontrée sans aucune prémisse : $⊢ φ$. Comme il n'y a pas de prémisse, la première ligne de la preuve est **nécessairement une hypothèse** : on emploie →I (théorème conditionnel), ¬I (théorème négatif) ou RAA (théorème disjonctif ou atomique), souvent mêlées.",
         },
         {
+          b: "p",
+          t: "Sans prémisse, un théorème ne dépend d'aucun fait : il est vrai par sa seule forme. Compare $p ∨ ¬p$ (« il pleut ou il ne pleut pas »), qu'aucune observation ne peut démentir, et $p$ (« il pleut »), qui ne s'établit qu'à partir de prémisses tirées de l'observation. Il en va de même en géométrie : le théorème de Pythagore découle des seuls axiomes, alors que la longueur de la diagonale d'un terrain précis demande, en plus, les mesures de ce terrain. C'est une vérité de fait, pas un théorème.",
+        },
+        {
           b: "preuve",
           premisses: [],
           conclusion: "¬(p ∧ ¬p)",
@@ -339,14 +361,18 @@ export const deductionNaturelle: Chapitre = {
           t: "Chaque connecteur a sa paire de règles. On les donne ici avec leurs conditions exactes ; les règles pour la négation, l'absurde et ⊥ sont à la section suivante. Un fil conducteur : pour chaque connecteur, la règle d'introduction dit comment **démontrer** une formule de cette forme (la position de celui qui construit la preuve) ; la règle d'élimination dit comment **s'en servir** quand on la possède (la position de celui qui l'utilise).",
         },
         {
+          b: "p",
+          t: "Les noms se lisent en toutes lettres. « ∧I » se lit « introduction de la conjonction » (ou, plus court, « et-introduction ») et « ∧E » « élimination de la conjonction » ; de même « ∨I », « →E » (« élimination de l'implication »), « ↔I » ou « ¬E ». La lettre I annonce qu'on **fabrique** une formule de ce connecteur ; la lettre E, qu'on **se sert** d'une formule qui l'a déjà.",
+        },
+        {
           b: "h",
           t: "Conjonction : ∧I et ∧E",
         },
         {
           b: "cartes",
           items: [
-            { titre: "∧I (introduction)", t: "De $φ$ et de $ψ$, déjà prouvées et accessibles, on tire $φ ∧ ψ$ (ou $ψ ∧ φ$)." },
-            { titre: "∧E (élimination)", t: "De $φ ∧ ψ$, on tire $φ$, ou bien $ψ$. Deux versions, une pour chaque membre." },
+            { titre: "∧I (introduction)", t: "De $φ$ et de $ψ$, déjà prouvées et accessibles, on tire $φ ∧ ψ$ (ou $ψ ∧ φ$). Intuition : pour affirmer « il pleut et il vente », il faut pouvoir affirmer chacune des deux choses." },
+            { titre: "∧E (élimination)", t: "De $φ ∧ ψ$, on tire $φ$, ou bien $ψ$. Deux versions, une pour chaque membre. Intuition : qui a établi « il pleut et il vente » a établi, en particulier, qu'il pleut." },
           ],
         },
         {
@@ -361,7 +387,7 @@ export const deductionNaturelle: Chapitre = {
           b: "cartes",
           items: [
             { titre: "∨I (introduction)", t: "De $φ$, on tire $φ ∨ ψ$ (ou $ψ ∨ φ$), pour **n'importe quelle** formule $ψ$. Si c'est vrai, « ceci ou n'importe quoi » l'est aussi." },
-            { titre: "∨E (élimination, par cas)", t: "De $φ ∨ ψ$, d'une sous-preuve qui suppose $φ$ et arrive à $χ$, et d'une autre qui suppose $ψ$ et arrive à la **même** formule $χ$, on tire $χ$. Quel que soit le cas qui se réalise, $χ$ s'ensuit." },
+            { titre: "∨E (élimination, par cas)", t: "De $φ ∨ ψ$, d'une sous-preuve qui suppose $φ$ et arrive à $χ$, et d'une autre qui suppose $ψ$ et arrive à la **même** formule $χ$, on tire $χ$. Quel que soit le cas qui se réalise, $χ$ s'ensuit. Intuition : « je rentre en bus ou en métro ; en bus, j'arrive après 19 h ; en métro aussi ; donc j'arrive après 19 h »." },
           ],
         },
         {
@@ -399,8 +425,8 @@ export const deductionNaturelle: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "→I (preuve conditionnelle)", t: "D'une sous-preuve qui suppose $φ$ et arrive à $ψ$, on tire $φ → ψ$. C'est la règle qui ferme l'hypothèse $φ$." },
-            { titre: "→E (modus ponens)", t: "De $φ → ψ$ et de $φ$, on tire $ψ$. Nom complet : *modus ponendo ponens* (« le mode qui, en posant l'antécédent, pose le conséquent »)." },
+            { titre: "→I (preuve conditionnelle)", t: "D'une sous-preuve qui suppose $φ$ et arrive à $ψ$, on tire $φ → ψ$. C'est la règle qui ferme l'hypothèse $φ$. Intuition : c'est la bulle « imaginons que… » de la section précédente, crevée en gardant « si $φ$, alors $ψ$ »." },
+            { titre: "→E (modus ponens)", t: "De $φ → ψ$ et de $φ$, on tire $ψ$. Nom complet : *modus ponendo ponens* (« le mode qui, en posant l'antécédent, pose le conséquent »). Intuition : « s'il gèle, la route glisse ; il gèle ; donc la route glisse »." },
           ],
         },
         {
@@ -414,8 +440,8 @@ export const deductionNaturelle: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "↔I (introduction)", t: "De deux sous-preuves, l'une qui suppose $φ$ et arrive à $ψ$, l'autre qui suppose $ψ$ et arrive à $φ$, on tire $φ ↔ ψ$." },
-            { titre: "↔E (élimination)", t: "De $φ ↔ ψ$ et de $φ$, on tire $ψ$ ; de $φ ↔ ψ$ et de $ψ$, on tire $φ$." },
+            { titre: "↔I (introduction)", t: "De deux sous-preuves, l'une qui suppose $φ$ et arrive à $ψ$, l'autre qui suppose $ψ$ et arrive à $φ$, on tire $φ ↔ ψ$. Intuition : pour établir « un entier est pair si et seulement si son carré l'est », on démontre les deux sens, chacun à part." },
+            { titre: "↔E (élimination)", t: "De $φ ↔ ψ$ et de $φ$, on tire $ψ$ ; de $φ ↔ ψ$ et de $ψ$, on tire $φ$. Intuition : un biconditionnel est un pont à double sens, qu'on franchit dans un sens ou dans l'autre." },
           ],
         },
         {
@@ -554,9 +580,9 @@ export const deductionNaturelle: Chapitre = {
         },
         {
           b: "piege",
-          titre: "la maxime « le faux implique n'importe quoi »",
+          titre: "⊥E demande une contradiction déjà dérivée",
           t: [
-            "Elle ne dit **pas** qu'une proposition simplement fausse permet de tout déduire : il existe des propositions fausses, et nul n'en tire tout. Ce qui permet de tout tirer, c'est d'avoir **dérivé** $⊥$, c'est-à-dire une contradiction, dans la preuve. Dans le sens démonstratif, « $φ$ implique $ψ$ » veut dire : de $φ$ on sait construire une preuve de $ψ$ ; pour une hypothèse $φ$ qui mène à $⊥$, c'est vrai de toute $ψ$.",
+            "La maxime « le faux implique n'importe quoi » est discutée au chapitre « Les connecteurs, un par un » (section « « Si… alors » contre « donc » ») : une prémisse simplement fausse ne permet pas de tout déduire. Ce qui permet de tout tirer, c'est d'avoir **dérivé** $⊥$ dans la preuve. Dans le sens démonstratif, « $φ$ implique $ψ$ » veut dire : de $φ$ on sait construire une preuve de $ψ$ ; pour une hypothèse $φ$ qui mène à $⊥$, c'est vrai de toute $ψ$.",
             "D'où une mise en garde pratique : ⊥E semble puissante et l'on est tenté de l'employer partout, mais elle exige une ligne qui **est** $⊥$. Or $⊥$ ne s'obtient, par ¬E, que de deux lignes contradictoires : dans une sous-preuve dont l'hypothèse contredit ce qui précède, ou à partir de prémisses contradictoires.",
           ],
         },
@@ -600,7 +626,7 @@ export const deductionNaturelle: Chapitre = {
         },
         {
           b: "p",
-          t: "La règle ¬¬E est un cas particulier de RAA : de $¬¬p$, supposer $¬p$ donne aussitôt $⊥$ (par ¬E), donc $p$. On peut donc s'en passer ; on la garde parce qu'elle est commode. Elle se justifie aussi parce que, dans la langue, deux négations se compensent souvent. Pas toujours : « il n'est pas sans talent » (une litote) dit moins que « il a du talent ». La formalisation sacrifie cette nuance : en logique classique, $¬¬φ$ et $φ$ sont strictement équivalentes.",
+          t: "La règle ¬¬E est un cas particulier de RAA : de $¬¬p$, supposer $¬p$ donne aussitôt $⊥$ (par ¬E), donc $p$. On peut donc s'en passer ; on la garde parce qu'elle est commode. Elle vaut pour la négation logique, où $¬¬φ$ et $φ$ sont strictement équivalentes ; dans la langue, deux négations ne s'annulent pas toujours (« pas malheureux » ne veut pas dire « heureux ») : voir le chapitre « Les connecteurs, un par un », section « Bien nier : négation, contraire et forme négative ».",
         },
         {
           b: "h",
@@ -811,7 +837,7 @@ export const deductionNaturelle: Chapitre = {
         {
           b: "def",
           titre: "règle dérivée",
-          t: "Une **règle dérivée** est un raccourci : un schéma d'inférence qui n'est pas primitif, mais dont chaque emploi peut être remplacé par une preuve faite uniquement de règles de base. Elle **n'ajoute aucun pouvoir** : tout ce qu'on prouve avec elle se prouve sans elle. Elle abrège seulement. Sa justification est un **schéma de preuve** (avec des métavariables) qu'on lit comme une recette : pour toute formule mise à la place de $φ$ et pour toute ligne où l'on veut employer la règle, la recette fournit une vraie preuve de base.",
+          t: "Une **règle dérivée** est un raccourci : un schéma d'inférence qui n'est pas primitif, mais dont chaque emploi peut être remplacé par une preuve faite uniquement de règles de base. Elle **n'ajoute aucun pouvoir** : tout ce qu'on prouve avec elle se prouve sans elle. Elle abrège seulement. Sa justification est un **schéma de preuve** (avec des métavariables) qu'on lit comme une recette : pour toute formule mise à la place de $φ$ et pour toute ligne où l'on veut employer la règle, la recette fournit une vraie preuve de base. Même idée en calcul : si la règle « de x = y, tirer 2x = 2y » est donnée, l'appliquer deux fois justifie le raccourci « de x = y, tirer 4x = 4y », qui n'apprend rien de nouveau mais fait gagner une ligne.",
         },
         {
           b: "p",
@@ -961,6 +987,11 @@ export const deductionNaturelle: Chapitre = {
           legende: "Le détour par l'absurde, avec les dérivées MT, SD et DM : long, mais sans dilemme ni ∨E.",
         },
         {
+          b: "rem",
+          titre: "DC, puis Taut : la ruse des manuels sans Dil",
+          t: "Un manuel qui n'a que DC (deux conséquents qui peuvent différer) traite le cas d'un même conséquent par une ruse. De $p ∨ q$, $p → r$ et $q → r$, DC donne $r ∨ r$ ; puis Taut, l'idempotence $r ∨ r ≡ r$, donne $r$. Le Dil du vérificateur fait les deux pas d'un coup. Quand les deux conditionnels ne sont pas donnés tels quels, on les fabrique d'abord par deux preuves conditionnelles (voir la carte « Un lemme conditionnel » de la section « Stratégies pour trouver une preuve »), puis on applique le dilemme : c'est l'objet d'un exercice.",
+        },
+        {
           b: "h",
           t: "La réitération est dérivable",
         },
@@ -1052,6 +1083,8 @@ export const deductionNaturelle: Chapitre = {
             { titre: "Appliquer une règle à une sous-formule", t: "Une règle s'applique à la formule entière d'une ligne, par son connecteur principal. De $(p ∧ q) → r$, on ne tire rien par ∧E : cette formule est une implication. Pour exploiter $p ∧ q$, il faut qu'elle soit elle-même une ligne de la preuve." },
             { titre: "∨E avec des cas qui n'aboutissent pas à la même formule", t: "Les deux sous-preuves doivent finir par $χ$ exactement ; sinon la règle ne s'applique pas." },
             { titre: "Prémisse introduite en cours de route", t: "Seules les prémisses de l'énoncé s'écrivent au niveau 0. Pour supposer autre chose, ouvre une hypothèse." },
+            { titre: "Fermer dans le désordre", t: "Les sous-preuves s'emboîtent comme des poupées russes, ou comme des parenthèses : la **dernière** hypothèse ouverte est la **première** fermée. Si tu as supposé $p$, puis $q$, ferme d'abord la sous-preuve de $q$. Fermer celle de $p$ en laissant $q$ ouverte ferait dépendre la conclusion d'une hypothèse jamais déchargée." },
+            { titre: "Prendre ∨I à l'envers", t: "De $p$, on tire $p ∨ q$ ; mais de $p ∨ q$, on ne tire pas $p$ : on sait seulement que l'un des deux est vrai, sans savoir lequel. Pour se servir d'une disjonction, il faut ∨E (deux cas qui mènent à la même formule) ou, avec la négation d'un membre, SD." },
           ],
         },
         {
@@ -1114,6 +1147,10 @@ export const deductionNaturelle: Chapitre = {
         {
           b: "p",
           t: "Les règles de base $∧$, $∨$, $→$, $↔$, ¬I, ¬E et ⊥E forment un système qui définit la **logique intuitionniste** : celle de Brouwer et de Heyting (formalisée en 1930), pour qui « prouver » veut dire « construire ». La règle de **réduction à l'absurde** (RAA) est ce qui fait passer à la **logique classique** : avec elle, on obtient aussi ¬¬E et le tiers exclu, et inversement chacun de ces trois principes permet de retrouver les autres.",
+        },
+        {
+          b: "p",
+          t: "Un étage plus bas, si l'on retire aussi ⊥E, on trouve la **logique minimale** de Johansson (1937), où $⊥$ n'est qu'une formule comme les autres : une contradiction y donne encore n'importe quelle négation, mais plus n'importe quelle formule. Ces trois étages, et la loi de Peirce, principe classique écrit avec la seule flèche, sont présentés au chapitre « Comparer les systèmes de preuve » de la logique « Métathéorie » et au chapitre « La déduction naturelle intuitionniste ».",
         },
         {
           b: "rem",

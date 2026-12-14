@@ -61,13 +61,26 @@ export const connecteurs: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "lire une table comme la table d'une fonction",
+          t: "En mathématiques, la fonction « carré » associe à chaque nombre son carré : on lui donne 3, elle rend 9 ; les entrées possibles forment son domaine, les sorties son image. Un connecteur binaire fait de même avec des valeurs de vérité : on lui donne un couple, (V, V), (V, F), (F, V) ou (F, F), il rend V ou F. Son domaine n'a que quatre éléments, si bien qu'on peut écrire toute la fonction en quatre lignes : c'est sa table. Lis-la ligne par ligne : les premières colonnes décrivent un cas (une façon de donner V ou F aux lettres), la dernière dit ce que vaut la formule dans ce cas. Le chapitre « Tables de vérité et valuations » apprend à dresser la table d'une formule entière.",
+        },
+        {
           b: "rem",
           titre: "pourquoi la table, et non le mot",
           t: "Dire que $∧$ « se lit **et** » ne le définit pas : on expliquerait le symbole par le mot qu'il est censé traduire, et ce mot a ses propres usages, flottants (la suite le montre). La définition réelle est la table : pour chaque façon d'attribuer V ou F aux composantes, elle impose la valeur du tout, sans passer par le sens d'aucun mot français. Les mots de la langue ne servent plus qu'à *lire* le symbole ; leur écart avec lui (« mais », « ou » exclusif, « si » causal) est étudié dans la suite.",
         },
         {
           b: "p",
-          t: "Avec deux composantes, il y a quatre cas ; chaque cas peut recevoir V ou F ; on peut donc imaginer 2⁴ = 16 connecteurs binaires. Le langage en retient sept, plus $¬$ et les deux constantes. Les seize fonctions, et le fait que ces connecteurs suffisent à toutes les exprimer, seront étudiés dans le chapitre sur les fonctions de vérité. Voici d'abord chacun d'eux, avec sa fiche : glyphe, noms, lectures, table, expressions françaises, puis ses pièges.",
+          t: "Avec deux composantes, il y a quatre cas ; chaque cas peut recevoir V ou F ; on peut donc imaginer 2⁴ = 16 connecteurs binaires. Le langage en retient sept, plus $¬$ et les deux constantes. Pourquoi sept, et non deux ou seize ? C'est un compromis : chaque connecteur ajouté raccourcit certaines formules, mais charge la mémoire et allonge les règles. Les langues ont fait le même tri : elles n'ont un mot simple que pour quelques combinaisons utiles (« et », « ou », « si », « ni… ni »). Les seize fonctions, et le fait que ces connecteurs suffisent à toutes les exprimer, seront étudiés dans le chapitre sur les fonctions de vérité. Voici d'abord chacun d'eux, avec sa fiche : glyphe, noms, lectures, table, expressions françaises, puis ses pièges.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un connecteur fabrique une phrase à partir d'une ou de plusieurs phrases ; son arité est leur nombre.",
+            "Vérifonctionnel : la valeur du tout ne dépend que des valeurs des parties ; la table de vérité le définit, le mot français ne sert qu'à le lire.",
+            "Une table se lit ligne par ligne : un cas, puis la valeur de la formule dans ce cas.",
+          ],
         },
       ],
     },
@@ -108,7 +121,7 @@ export const connecteurs: Chapitre = {
         {
           b: "piege",
           titre: "la portée de la négation",
-          t: "$¬(p ∧ q)$ et $¬p ∧ ¬q$ ne disent pas la même chose. La première est vraie si l'un des deux au moins est faux ; la seconde exige que les deux le soient. Écrire en français « il n'est pas vrai que… » ou « il ne faut pas que… » suppose de décider jusqu'où va la négation, et la langue ne le dit pas toujours. Les lois de De Morgan, vues plus loin, les relient proprement.",
+          t: "$¬(p ∧ q)$ et $¬p ∧ ¬q$ ne disent pas la même chose. La première est vraie si l'un des deux au moins est faux ; la seconde exige que les deux le soient. Écrire en français « il n'est pas vrai que… » ou « il ne faut pas que… » suppose de décider jusqu'où va la négation, et la langue ne le dit pas toujours. Les lois de De Morgan, vues plus loin, les relient proprement ; un exemple avec les nombres (« n'est pas divisible par 6 ») se trouve au chapitre « Tables de vérité et valuations », section « Lire une table ».",
         },
         {
           b: "connecteur",
@@ -148,7 +161,8 @@ export const connecteurs: Chapitre = {
           titre: "« verte et rouge » : un « et » qui répartit ou qui réunit",
           t: [
             "« Cette chemise est verte et rouge » peut être vraie sans que la chemise soit entièrement verte ni entièrement rouge : le « et » porte ici sur des **parties** (un col vert, des manches rouges). Formaliser par $p ∧ q$, avec $p$ = « la chemise est verte » et $q$ = « la chemise est rouge », donnerait « entièrement verte et entièrement rouge », donc une phrase contradictoire. Deux remèdes : des lettres plus fines (« le col est vert », « les manches sont rouges »), ou admettre que la phrase n'a pas la forme qui convient à la logique propositionnelle.",
-            "Le même mot sert aussi à **réunir des collections** : « le groupe est formé des garçons et des filles », ou « la réunion de *A* et de *B* est l'ensemble des éléments de *A* et de ceux de *B* ». Ce « et » d'addition ne relie pas deux phrases, alors que « *x* est dans la réunion si et seulement si *x* est dans *A* ou dans *B* » emploie bien un connecteur. Pour le « et » qui relie deux noms dans une relation (« Marie et Paul se sont rencontrés »), voir le chapitre « Le langage des propositions ».",
+            "Le même mot sert aussi à **réunir des collections** : « le groupe est formé des garçons et des filles », ou « la réunion de *A* et de *B* est l'ensemble des éléments de *A* et de ceux de *B* ». Ce « et » d'addition (R. Cori parle de « et » d'adjonction) ne relie pas deux phrases, alors que « *x* est dans la réunion si et seulement si *x* est dans *A* ou dans *B* », c'est-à-dire dans au moins l'un des deux, emploie bien un connecteur. Pour le « et » qui relie deux noms dans une relation (« Marie et Paul se sont rencontrés »), voir le chapitre « Le langage des propositions ».",
+            "Reste le « et » d'**énumération** : « 1 et 3 sont les solutions de (*x* − 1)(*x* − 3) = 0 » ne se réduit pas à « 1 est solution » ET « 3 est solution ». L'article « les » ajoute que la liste est complète, si bien que la phrase dit trois choses : 1 est solution, 3 est solution, et toute solution vaut 1 ou 3. Le « et » de la phrase cache donc, dans sa dernière partie, un « ou ».",
           ],
         },
         {
@@ -213,6 +227,11 @@ export const connecteurs: Chapitre = {
           t: "Dans un jeu de 20 cartes, 8 sont vertes, 6 sont petites et 3 sont à la fois vertes et petites. Combien de cartes sont vertes ou petites ? Le « ou » est inclusif : on compte celles qui ont au moins l'une des deux propriétés, et les 3 cartes qui ont les deux ne doivent être comptées qu'une fois : 8 + 6 − 3 = 11. Les cartes ni vertes ni petites sont donc 20 − 11 = 9.",
         },
         {
+          b: "rem",
+          titre: "les connecteurs et les ensembles",
+          t: "Associe à chaque phrase l'ensemble des cas (ou des objets) qui la rendent vraie. Alors $∧$ correspond à l'**intersection** ∩, les cas communs aux deux ; $∨$ à la **réunion** ∪, les cas de l'une, de l'autre ou des deux, ce qui montre encore que $∨$ est inclusif ; $¬$ au **complémentaire**, les cas qui restent. Et une implication vraie dans **tous** les cas correspond à l'**inclusion** ⊆ : « tout multiple de 4 est pair » dit que l'ensemble des multiples de 4 est inclus dans celui des nombres pairs. C'est ce dictionnaire qui fait des diagrammes de Venn un outil de logique ; il est développé au chapitre « Tables de vérité et valuations » (l'ensemble Mod(φ) des valuations qui rendent une formule vraie) et, pour les objets, au chapitre « Structures et vérité » de la logique des prédicats (section « Prédicats et ensembles : le dictionnaire »).",
+        },
+        {
           b: "retenir",
           t: [
             "$¬$ contredit ; elle ne dit pas le contraire.",
@@ -233,7 +252,7 @@ export const connecteurs: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Pas de mot « non » devant la phrase", t: "« Et » et « ou » s'insèrent entre deux phrases. En français, on nie une phrase en modifiant le verbe (« ne… pas »), en changeant un mot (« impair » pour « pas pair ») ou en écrivant « il est faux que » ; aucun mot posé devant la phrase ne joue le rôle de $¬$, alors que certaines langues (le grec ancien, l'arabe) marquent la négation par une particule distincte. D'où la difficulté de repérer une négation : le $¬$ du logicien se lit « il est faux que »." },
+            { titre: "Pas de mot « non » devant la phrase", t: "« Et » et « ou » s'insèrent entre deux phrases. En français, on nie une phrase en modifiant le verbe (« ne… pas »), en changeant un mot (« impair » pour « pas pair ») ou en écrivant « il est faux que » ; aucun mot posé devant la phrase entière ne joue le rôle de $¬$. Les stoïciens, en grec, exigeaient au contraire, pour nier une proposition, qu'on place la particule négative en tête de toute la phrase (« non : il fait jour ») : elle jouait le rôle de notre $¬$. L'arabe dispose aussi d'un tel opérateur, d'après les travaux de V. Durand-Guerrier et I. Ben Kilani (2004). Le français mathématique place volontiers « non » devant un adjectif (« une fonction non continue », « un réel non nul »), jamais devant une proposition. D'où la difficulté de repérer une négation : le $¬$ du logicien se lit « il est faux que »." },
             { titre: "La négation n'est pas une fausseté quelconque", t: "La table de $¬$ dit que $¬p$ est fausse quand $p$ est vraie, mais $¬p$ est une phrase précise, construite à partir de $p$. La négation de « 6 > 5 » est « 6 ≤ 5 » (ou « il est faux que 6 > 5 »), et non « 2 × 3 = 7 », même si les deux sont fausses : deux phrases fausses ne sont pas la négation l'une de l'autre. On fabrique la négation par la forme, non en cherchant une phrase qui ait la bonne valeur." },
             { titre: "Forme négative et négation", t: "La grammaire demande parfois « la forme négative », pas la négation. De « je mange toujours des fruits », la négation est « je ne mange pas toujours de fruits » (il m'arrive de ne pas en manger) ; « je ne mange jamais de fruits » est une forme négative scolaire (toujours devient jamais), mais c'est le **contraire**, plus fort. Même mécanisme que pour « tous » et « aucun » (voir le piège sur « malheureux » plus haut) : le contraire est le plus grand écart possible, la contradictoire est le minimum nécessaire pour nier." },
             { titre: "Nier une relation", t: "Quand la phrase est une relation écrite avec un signe, on nie en barrant le signe ou en prenant le signe associé : la négation de *a* = *b* est *a* ≠ *b*, celle de *a* ∈ *A* est *a* ∉ *A*, celle de *a* < *b* est *a* ≥ *b* (et non *a* > *b*, qui oublie le cas d'égalité), celle de *a* ≤ *b* est *a* > *b*. Pour deux réels, exactement l'un des trois cas <, =, > a lieu, ce qui justifie ces règles. Plusieurs écritures peuvent dire la même négation (« 2 n'est pas pair » et « 2 est impair »), mais pas toujours : « *x* n'est pas pair » n'entraîne « *x* est impair » que si *x* est un entier." },
@@ -296,7 +315,7 @@ export const connecteurs: Chapitre = {
         },
         {
           b: "h",
-          t: "Six autres façons de se convaincre de la table",
+          t: "Sept autres façons de se convaincre de la table",
         },
         {
           b: "cartes",
@@ -307,6 +326,7 @@ export const connecteurs: Chapitre = {
             { titre: "Le dessin", t: "Un carré a un bord rouge ou bleu et un intérieur gris ou blanc ; l'énoncé est « si le bord est rouge, alors l'intérieur est gris ». Un seul dessin le viole : bord rouge, intérieur blanc. Si le bord est bleu, l'énoncé ne dit rien : il n'est démenti ni par l'intérieur gris, ni par le blanc. Bord rouge et intérieur gris : il est vérifié. Avec $p$ = « bord rouge » et $q$ = « intérieur gris », les quatre dessins redonnent la table. Le même dessin montre le piège de la réciproque : bord bleu et intérieur gris violent « si l'intérieur est gris, alors le bord est rouge »." },
             { titre: "Le crime", t: "Un crime a été commis à Lyon par une seule personne. « Si Paul est l'auteur, Paul était à Lyon au moment du crime » est sûrement vraie. Avec $p$ = « Paul est l'auteur » et $q$ = « Paul était à Lyon » : si $p$ est vrai, $q$ l'est forcément ; si $p$ est faux, on ne sait rien de $q$ (Paul peut être à Lyon ou ailleurs). La phrase reste vraie dans ces deux cas ; elle ne serait fausse que si Paul était l'auteur sans avoir été à Lyon. Seule la table de $→$ la rend vraie sur (V, V), (F, V), (F, F) et fausse sur (V, F)." },
             { titre: "L'urne", t: "Une urne contient des balles toutes de la même couleur, que tu ignores. Tu sais que « si la balle A est rouge, la balle B est rouge » est vraie, sans savoir de quelle couleur sont les balles. Si elles sont vertes, les deux composantes sont fausses et l'implication est vraie : c'est la ligne (F, F). Un conditionnel peut donc être vrai sans que ses composantes le soient, et sans qu'on connaisse leurs valeurs : il exprime un lien, non l'assertion de chacune." },
+            { titre: "La disjonction", t: "En mathématiques, pour démontrer « $r$ ou $q$ », on suppose $r$ faux et l'on démontre $q$ : établir « si non $r$, alors $q$ » revient à établir « $r$ ou $q$ ». Pour que cette méthode soit juste, « si $p$, alors $q$ » (avec $p$ = non $r$) doit avoir la même table que $¬p ∨ q$, « non $p$, ou $q$ » : vraie dès que $p$ est faux, et dès que $q$ est vrai. C'est exactement la table de $→$." },
           ],
         },
         {
@@ -314,6 +334,7 @@ export const connecteurs: Chapitre = {
           titre: "des mégariques aux logiciens modernes",
           t: [
             "La discussion est ancienne. Philon de Mégare (fin du IVᵉ siècle avant notre ère) soutient que le conditionnel n'est faux que lorsque l'antécédent est vrai et le conséquent faux : c'est exactement l'implication matérielle. Son maître Diodore Cronos exige davantage, que l'antécédent ne puisse *jamais* être vrai sans le conséquent. Le débat était tel, rapporte-t-on, que « même les corbeaux sur les toits croassent à propos des conditionnels vrais » (Callimaque, cité par Sextus Empiricus).",
+            "L'exemple de Diodore éclaire la querelle : « s'il fait jour, je discute » est vrai à certains moments (il fait jour et je discute, ou il fait nuit) et faux à d'autres (il fait jour et je me tais). Philon juge le conditionnel à un instant donné, entre deux propositions fixées : c'est notre $→$. Diodore le juge comme nous jugerions « à tout instant, s'il fait jour, je discute », une implication **universellement quantifiée** sur le temps, vraie ou fausse une fois pour toutes. Selon l'analyse de Z. Mesnil, les deux ne parlent donc pas du même objet, et seule la logique des prédicats sait les distinguer (voir la tâche du labyrinthe au chapitre « Raisonnements mathématiques » de la logique des prédicats, section « Le « pour tout » caché de l'implication »).",
             "Frege et Russell au XIXᵉ-XXᵉ siècle reprennent la version de Philon, qui suffit aux mathématiques.",
           ],
         },
@@ -354,6 +375,11 @@ export const connecteurs: Chapitre = {
           b: "ex",
           titre: "« Si tu as raison, je suis le pape »",
           t: "La langue courante emploie déjà des implications à antécédent faux, et c'est précisément pour cela qu'elle les emploie. « Si tu as raison, alors je suis le pape » est vraie parce que l'antécédent est faux, et on la prononce pour dire « tu as tort ». De même « je le ferai quand les poules auront des dents » : l'antécédent est impossible, la phrase est vraie que je fasse la chose ou non, et on l'emploie pour refuser. La ligne F → $q$ n'est donc pas une bizarrerie de logiciens.",
+        },
+        {
+          b: "rem",
+          titre: "une ligne qui ne va pas de soi, même pour des spécialistes",
+          t: "Si la ligne « antécédent faux » te gêne, tu n'es pas seul. J. et M. Rogalski (2004) ont interrogé, à Lille en 1999 et en 2001, des étudiants qui entraient en préparation au concours de professeur de mathématiques, sur des implications à prémisse fausse. Environ un sur cinq répondait comme la table (« vraie, puisque l'hypothèse est fausse ») ; un autre cinquième la jugeait absurde ou dénuée de sens ; et environ quatre sur dix la déclaraient fausse, « puisque l'hypothèse est fausse ». À l'inverse, dans une autre étude (thèse de V. Deloustal-Jorrand, 2004), seize étudiants de quatrième année sur dix-sept, qui avaient travaillé la table en séance, ont bien jugé des implications comme « 3 pair ⇒ 4 pair » : la ligne F → $q$ s'apprend.",
         },
         {
           b: "thm",
@@ -397,7 +423,10 @@ export const connecteurs: Chapitre = {
         {
           b: "rem",
           titre: "conditionnel ou implication ?",
-          t: "Beaucoup d'auteurs (Quine, dans *Méthodes de logique*) réservent le mot **conditionnel** à la formule « si $φ$ alors $ψ$ », objet du langage, et le mot **implication** à la relation entre deux formules selon laquelle ce conditionnel est valide ($φ ⊨ ψ$). Ici, on dit « implication » pour le connecteur $→$ et « conséquence » pour la relation $⊨$ (chapitre « Conséquence et équivalence »). Devant un livre qui distingue les deux, lis « conditionnel » là où nous disons « implication matérielle ».",
+          t: [
+            "Beaucoup d'auteurs (Quine, dans *Méthodes de logique*) réservent le mot **conditionnel** à la formule « si $φ$ alors $ψ$ », objet du langage, et le mot **implication** à la relation entre deux formules selon laquelle ce conditionnel est valide ($φ ⊨ ψ$). Ici, on dit « implication » pour le connecteur $→$ et « conséquence » pour la relation $⊨$ (chapitre « Conséquence et équivalence »). Devant un livre qui distingue les deux, lis « conditionnel » là où nous disons « implication matérielle ».",
+            "La grammaire va dans le sens de Quine. En français, « implique » et « entraîne » relient des noms (« la pluie entraîne des retards »), non des phrases : « il pleut implique la route est mouillée » n'est pas correct, il faut dire « le fait qu'il pleuve implique que la route soit mouillée ». Le verbe « implique » demande donc des noms de phrases : il parle des phrases, depuis le métalangage. Ainsi « $p ∧ q$ implique $p$ » n'affirme pas seulement que la formule $(p ∧ q) → p$ est vraie ; il affirme qu'elle l'est quelles que soient les valeurs de $p$ et de $q$, ce qui est la conséquence $p ∧ q ⊨ p$.",
+          ],
         },
         {
           b: "piege",
@@ -498,7 +527,7 @@ export const connecteurs: Chapitre = {
           b: "def",
           titre: "« $p$, donc $q$ »",
           t: [
-            "« $p$, donc $q$ » affirme **trois choses** : que $p$ est vrai ; que $q$ est vrai ; et que $q$ se tire de $p$ par un raisonnement correct (en général, parce qu'on dispose déjà de l'implication ou d'un théorème). C'est un **raisonnement**, non une proposition : on le dit correct ou incorrect, jamais vrai ou faux.",
+            "Rappel (chapitre « Raisonner, argumenter, valider », section « La validité ») : « $p$, donc $q$ » affirme trois choses, $p$, $q$ et le passage de l'un à l'autre ; c'est un **raisonnement**, correct ou incorrect, jamais vrai ou faux.",
             "« Si $p$ alors $q$ », elle, n'affirme ni $p$ ni $q$ : c'est une proposition (dès que $p$ et $q$ en sont), vraie ou fausse, qui exclut seulement le cas $p$ vrai et $q$ faux. « *n* = 4, donc *n* est pair » affirme que *n* vaut 4 et que *n* est pair ; « si *n* = 4, alors *n* est pair » ne dit rien de la valeur de *n*. De même, « si ABC est isocèle en A, alors ses angles en B et C sont égaux » est vraie sans que ABC soit isocèle, tandis que « ABC est isocèle en A, donc ses angles en B et C sont égaux » affirme les deux faits.",
           ],
         },
@@ -518,14 +547,14 @@ export const connecteurs: Chapitre = {
         {
           b: "piege",
           titre: "« faux implique faux » n'est pas un cheminement",
-          t: "On justifie parfois « faux implique faux est vrai » par « on part du faux, on arrive au faux, le chemin est cohérent ». C'est mélanger l'implication, proposition qu'on évalue ligne par ligne, et la déduction, cheminement qu'on suit. De même, la maxime « le faux implique n'importe quoi » est exacte mais trompeuse : elle laisse croire que le faux *produit* n'importe quoi, alors qu'elle dit seulement que les lignes (F, V) et (F, F) sont vraies, sans qu'aucune déduction s'ensuive (voir *ex falso quodlibet* plus haut). Ce que dit $p → q$, c'est qu'on n'a pas à la fois $p$ vrai et $q$ faux.",
+          t: "On justifie parfois « faux implique faux est vrai » par « on part du faux, on arrive au faux, le chemin est cohérent ». C'est mélanger l'implication, proposition qu'on évalue ligne par ligne, et la déduction, cheminement qu'on suit. De même, la maxime « le faux implique n'importe quoi » est exacte mais trompeuse : elle laisse croire que le faux *produit* n'importe quoi, alors qu'elle dit seulement que les lignes (F, V) et (F, F) sont vraies, sans qu'aucune déduction s'ensuive (voir *ex falso quodlibet* plus haut). Ce que dit $p → q$, c'est qu'on n'a pas à la fois $p$ vrai et $q$ faux. En particulier, d'une prémisse **seulement fausse**, on ne déduit pas n'importe quoi : « Paris est en Italie, donc 2 + 2 = 5 » n'est pas valide, puisqu'on peut concevoir un cas où Paris serait en Italie sans que 2 + 2 fasse 5. Ce qui permet de tout déduire, c'est une prémisse **contradictoire** (ou l'absurde $⊥$), vraie dans aucun cas : c'est la règle d'élimination de $⊥$ du chapitre « La déduction naturelle ».",
         },
         {
           b: "piege",
           titre: "la flèche dans les manuels et dans les copies",
           t: [
             "Les mathématiciens écrivent $p ⇒ q$ pour l'implication, et l'usage a détourné ce signe : il est devenu un « donc » écrit entre deux lignes de calcul (« *x*² = 4 ⇒ *x* = 2 », fausse comme implication, puisque *x* = −2 la réfute, mais qu'on lit « on en déduit »). Dans des textes scolaires français des années 1960, la flèche désigne souvent une déduction plutôt que le connecteur. On rencontre aussi, dans des copies, la flèche écrite à la place d'un « et » ou d'un « donc » pour passer d'une étape à la suivante : aucun de ces emplois n'est une implication.",
-            "En mathématiques, on écrit encore « $A ⇒ B ⇒ C$ » pour dire « *A* entraîne *B*, qui entraîne *C* » : c'est « $p → q$ et $q → r$ », soit $(p → q) ∧ (q → r)$, d'où l'on tire $p → r$ (transitivité). Ce n'est ni $(p → q) → r$ ni $p → (q → r)$, qui disent autre chose : avec $p$, $q$, $r$ tous faux, $p → (q → r)$ est vraie et $(p → q) → r$ est fausse. Pour éviter toute ambiguïté, enchaîne par « donc » ou écris les deux implications (voir le piège « $p → q → r$ n'est pas une chaîne de raisonnement » du chapitre « Le langage des propositions »).",
+            "En mathématiques, « A ⇒ B ⇒ C » abrège souvent « *A* entraîne *B*, qui entraîne *C* », c'est-à-dire $(p → q) ∧ (q → r)$, d'où l'on tire $p → r$ ; ce n'est pas la formule $p → q → r$ (voir le piège « $p → q → r$ n'est pas une chaîne de raisonnement » du chapitre « Le langage des propositions »). Écris les deux implications, ou enchaîne par « donc ».",
           ],
         },
         {
@@ -579,6 +608,11 @@ export const connecteurs: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "ce qu'une implication vraie permet de conclure",
+          t: "Rappel : si « s'il a plu cette nuit, la pelouse est mouillée » est vraie, apprendre qu'il a plu donne la pelouse mouillée (**modus ponens**), et la trouver sèche donne qu'il n'a pas plu (**modus tollens**, la contraposée au travail) ; dans les deux autres cas, on ne conclut rien (voir la remarque « ce qu'une implication vraie autorise » du chapitre « Arguments valides et sophismes formels », qui traite aussi l'équivalence). Le modus tollens n'a rien d'un raffinement savant : selon des travaux de psychologie cités par la didacticienne Viviane Durand-Guerrier, des enfants l'emploient dès huit ans.",
+        },
+        {
           b: "piege",
           titre: "affirmer le conséquent, nier l'antécédent",
           t: "Confondre l'implication et sa réciproque est la plus répandue des fautes de raisonnement : « S'il pleut, la rue est mouillée ; la rue est mouillée ; donc il pleut » (le camion-citerne est passé). Confondre avec l'inverse en est une autre : « S'il pleut, la rue est mouillée ; il ne pleut pas ; donc la rue n'est pas mouillée ». Ces deux fautes ont des noms et sont étudiées dans le chapitre sur les arguments.",
@@ -598,6 +632,7 @@ export const connecteurs: Chapitre = {
           t: [
             "« Si ce n'est pas le majordome, c'est le jardinier » s'écrit $¬p → q$, avec $p$ = « le majordome a fait le coup » et $q$ = « le jardinier a fait le coup ». Sa négation est $¬(¬p → q) ≡ ¬(p ∨ q) ≡ ¬p ∧ ¬q$ : ni l'un ni l'autre n'est coupable. C'est bien plus fort que ce qu'on entend d'ordinaire (« même si ce n'est pas le majordome, le jardinier n'est pas forcément coupable »), qui dit seulement que le lien n'est pas assuré : la négation d'un « si… alors » de la langue n'est pas un « si… alors » négatif.",
             "« Il n'est pas vrai que, si Paul est coupable, il a avoué » se symbolise $¬(p → q)$, avec $p$ = « Paul est coupable » et $q$ = « Paul a avoué », ce qui entraîne $p$ : on affirmerait que Paul est coupable ! La phrase voulait dire « si Paul est coupable, il n'a pas avoué », soit $p → ¬q$. Mais cette formule et $p → q$ sont toutes deux vraies quand $p$ est faux : ce sont encore les « paradoxes » de l'implication matérielle, et $→$ ne rend pas le « si » de la conversation.",
+            "L'effet est plus frappant quand l'antécédent est justement ce que l'on conteste. Un athée peut dire, sans se contredire : « Il est faux que, si Dieu existe, Il exauce les prières malveillantes. » Symbolisée $¬(p → q)$, avec $p$ = « Dieu existe », la phrase entraînerait $p$ : l'athée affirmerait l'existence de Dieu ! Avec $p → ¬q$ (« si Dieu existe, Il n'exauce pas les prières malveillantes »), le paradoxe disparaît, mais si $p$ est faux, $p → q$ est vraie elle aussi : la formalisation ne rend pas ce qu'il veut dire.",
           ],
         },
         {
@@ -647,10 +682,21 @@ export const connecteurs: Chapitre = {
         },
         {
           b: "piege",
+          titre: "$↔$ contre $→$ : un sens ou les deux",
+          t: "Avec $p$ = « tu as un billet » et $q$ = « tu peux entrer » : « si tu as un billet, tu peux entrer » ($p → q$) n'interdit pas d'entrer sans billet, avec une invitation par exemple ; « tu peux entrer si et seulement si tu as un billet » ($p ↔ q$) l'interdit. Les deux tables ne diffèrent que sur cette ligne, où $p$ est faux et $q$ vrai : $→$ y est vrai, $↔$ faux. Dans une définition mathématique, le « si » vaut « si et seulement si » ; ailleurs, ne l'ajoute pas de toi-même, même si la conversation le suggère souvent (voir « La perfection conditionnelle » au chapitre « Traduire le français en formules »).",
+        },
+        {
+          b: "table",
+          f: ["p → q", "p ↔ q"],
+          colonnes: "finales",
+          legende: "L'implication et le biconditionnel : seule la troisième ligne ($p$ faux, $q$ vrai) les distingue.",
+        },
+        {
+          b: "piege",
           titre: "$↔$ n'est pas $≡$",
           t: [
             "Le symbole $↔$ est un **connecteur** du langage : $p ↔ q$ est une formule, qui peut être vraie ou fausse selon la valuation (contingente si $p$ et $q$ sont des lettres indépendantes).",
-            "Le symbole $≡$ n'appartient pas au langage : il exprime, dans le métalangage, une **relation entre deux formules** : $φ ≡ ψ$ signifie que $φ$ et $ψ$ ont la même table, c'est-à-dire que $φ ↔ ψ$ est vraie dans tous les cas. Le lien est un théorème : $φ ≡ ψ$ si et seulement si $φ ↔ ψ$ est une tautologie. L'espace refuse d'ailleurs d'écrire $≡$ à l'intérieur d'une formule.",
+            "Le symbole $≡$, défini dans la section « Réciproque, contraposée, inverse », est une relation du métalangage entre deux formules ; l'espace refuse de l'écrire à l'intérieur d'une formule. Le lien entre les deux est un théorème : $φ ≡ ψ$ si et seulement si $φ ↔ ψ$ est une tautologie (chapitre « Conséquence et équivalence »).",
           ],
         },
         {
@@ -910,7 +956,7 @@ export const connecteurs: Chapitre = {
             },
             {
               titre: "Les constantes",
-              t: "$⊤$ et $⊥$ s'écrivent 1 et 0 dans les circuits et en algèbre de Boole, T et F ou true et false en programmation. Dans nos tables, V et F sont des **valeurs**, non des formules : ne les prends pas pour $⊤$ et $⊥$."
+              t: "$⊤$ et $⊥$ s'écrivent 1 et 0 dans les circuits et en algèbre de Boole, T et F ou true et false en programmation. Rappel : V et F sont des valeurs, non des formules (voir les fiches de $⊤$ et de $⊥$ plus haut, et « les deux valeurs de vérité et leurs noms » au chapitre « Tables de vérité et valuations »)."
             },
             {
               titre: "⇒ et ⇔ : trois emplois",
@@ -1034,6 +1080,27 @@ export const connecteurs: Chapitre = {
         { t: "Zéro : c'est un connecteur nullaire.", juste: true, pourquoi: "Une constante n'a besoin d'aucune phrase pour fabriquer une phrase : $⊤$ est déjà une formule." },
         { t: "Un : c'est un connecteur unaire, comme $¬$.", pourquoi: "$¬$ demande une phrase à nier ; $⊤$ n'en demande aucune." },
         { t: "Deux : c'est un connecteur binaire.", pourquoi: "Un connecteur binaire relie deux phrases ; $⊤$ n'en relie aucune." },
+      ],
+    },
+    {
+      id: "pr59",
+      niveau: 1,
+      notions: ["eq", "imp"],
+      type: "table",
+      formules: ["p → q", "p ↔ q"],
+      colonnes: "finales",
+      explication: "Les deux colonnes ne diffèrent que sur la ligne où $p$ est faux et $q$ vrai : l'implication y est vraie, le biconditionnel faux.",
+    },
+    {
+      id: "pr60",
+      niveau: 1,
+      notions: ["ou", "et"],
+      type: "qcm",
+      question: "Dans une classe, *A* est l'ensemble des élèves qui parlent arabe et *B* celui des élèves qui parlent anglais. Quels élèves rendent vraie la phrase « il parle arabe ou il parle anglais » ?",
+      options: [
+        { t: "Ceux de la réunion *A* ∪ *B*.", juste: true, pourquoi: "Le « ou » est inclusif : il suffit de parler l'une des deux langues, et ceux qui parlent les deux comptent aussi. La réunion contient exactement ces élèves." },
+        { t: "Ceux de l'intersection *A* ∩ *B*.", pourquoi: "L'intersection correspond au « et » : ce sont les élèves qui parlent les deux langues." },
+        { t: "Ceux de la réunion, sauf ceux qui parlent les deux langues.", pourquoi: "Ce serait le ou exclusif $⊕$ ; le « ou » ordinaire, $∨$, garde ceux qui parlent les deux." },
       ],
     },
     {
@@ -1600,6 +1667,73 @@ export const connecteurs: Chapitre = {
         { t: "Seulement pour $q$ vrai.", juste: true, pourquoi: "Le biconditionnel est vrai quand les deux valeurs coïncident : avec $p$ vrai, $q$ doit être vrai." },
         { t: "Seulement pour $q$ faux.", pourquoi: "Ce serait $p ⊕ q$ : le ou exclusif exige des valeurs différentes." },
         { t: "Pour les deux valeurs de $q$.", pourquoi: "C'est le cas de $p ∨ q$ quand $p$ est vrai, pas de $p ↔ q$." },
+      ],
+    },
+    {
+      id: "pr61",
+      niveau: 2,
+      notions: ["et"],
+      type: "qcm",
+      question: "« 2 et 5 sont les solutions de l'équation (*x* − 2)(*x* − 5) = 0. » Que dit exactement cette phrase ?",
+      options: [
+        { t: "2 est solution, 5 est solution, et l'équation n'en a pas d'autre.", juste: true, pourquoi: "L'article « les » ajoute que la liste est complète : toute solution vaut 2 ou 5. Le « et » de la phrase énumère ; la conjonction qu'il cache a trois membres, et le dernier contient un « ou »." },
+        { t: "2 est solution et 5 est solution.", pourquoi: "C'est vrai mais incomplet : « 2 et 5 sont des solutions » dirait cela ; « les solutions » dit en plus qu'il n'y en a pas d'autre." },
+        { t: "2 est solution ou 5 est solution.", pourquoi: "C'est bien plus faible : la phrase affirme les deux, et que ce sont les seules." },
+      ],
+    },
+    {
+      id: "pr62",
+      niveau: 2,
+      notions: ["et"],
+      type: "nombre",
+      question: "Combien d'entiers compris entre 0 et 20 (bornes comprises) sont à la fois pairs et multiples de 5 ?",
+      reponse: 3,
+      pourquoi: "« Pair et multiple de 5 » est une conjonction : il faut les deux propriétés. Ce sont 0, 10 et 20. Les entiers pairs ou multiples de 5 seraient bien plus nombreux : 11 pairs et 5 multiples de 5, dont 3 communs, soit 13.",
+    },
+    {
+      id: "pr63",
+      niveau: 2,
+      notions: ["ou", "refuter"],
+      type: "qcm",
+      question: "On sait que « *n* est pair ou *n* est multiple de 3 » est vraie, et que *n* est impair. Que peut-on conclure ?",
+      options: [
+        { t: "*n* est multiple de 3.", juste: true, pourquoi: "La disjonction est vraie et son premier membre est faux : le second est forcément vrai. C'est le syllogisme disjonctif." },
+        { t: "*n* n'est pas multiple de 3.", pourquoi: "Ce serait le cas si la disjonction était fausse ; elle est vraie, donc l'un de ses membres au moins l'est." },
+        { t: "Rien.", pourquoi: "Une disjonction vraie dont un membre est faux force l'autre : on conclut que *n* est multiple de 3." },
+      ],
+    },
+    {
+      id: "pr74",
+      niveau: 2,
+      notions: ["et", "refuter"],
+      type: "vraifaux",
+      affirmation: "Si « *n* est pair et *n* est multiple de 3 » est fausse et que *n* est pair, alors *n* n'est pas multiple de 3.",
+      juste: true,
+      pourquoi: "Une conjonction n'est fausse que si l'une de ses composantes l'est au moins. Ici la première est vraie : c'est donc la seconde qui est fausse.",
+    },
+    {
+      id: "pr64",
+      niveau: 2,
+      notions: ["eq", "imp"],
+      type: "qcm",
+      question: "Sur quelle ligne de leurs tables $p → q$ et $p ↔ q$ diffèrent-elles ?",
+      options: [
+        { t: "$p$ faux, $q$ vrai.", juste: true, pourquoi: "$p → q$ y est vraie, puisque son antécédent est faux ; $p ↔ q$ y est fausse, puisque les deux valeurs diffèrent." },
+        { t: "$p$ vrai, $q$ faux.", pourquoi: "Les deux formules y sont fausses." },
+        { t: "$p$ faux, $q$ faux.", pourquoi: "Les deux y sont vraies : $→$ parce que l'antécédent est faux, $↔$ parce que les deux valeurs sont les mêmes." },
+        { t: "$p$ vrai, $q$ vrai.", pourquoi: "Les deux y sont vraies." },
+      ],
+    },
+    {
+      id: "pr65",
+      niveau: 2,
+      notions: ["reciproque", "imp"],
+      type: "qcm",
+      question: "On sait que « s'il a plu cette nuit, la pelouse est mouillée » est vraie. Ce matin, la pelouse est sèche. Que peut-on conclure ?",
+      options: [
+        { t: "Il n'a pas plu cette nuit.", juste: true, pourquoi: "C'est le modus tollens : s'il avait plu, la pelouse serait mouillée ; elle ne l'est pas, donc il n'a pas plu. On applique la contraposée « si la pelouse est sèche, il n'a pas plu »." },
+        { t: "Il a plu cette nuit.", pourquoi: "S'il avait plu, la pelouse serait mouillée, d'après l'implication : elle est sèche, ce qui exclut la pluie." },
+        { t: "Rien : l'implication ne dit rien quand la pelouse est sèche.", pourquoi: "Elle dit quelque chose : elle exclut le cas « il a plu et la pelouse est sèche ». C'est quand la pelouse est mouillée, ou quand il n'a pas plu, qu'elle ne permet aucune conclusion." },
       ],
     },
     {
@@ -2193,6 +2327,81 @@ export const connecteurs: Chapitre = {
       pourquoi: "Sa loi de base est l'addition de classes sans élément commun : « les *x* sont des *y* ou des *z* » signifie à la rigueur « *y* sans *z*, ou *z* sans *y* ». Le ou inclusif s'est imposé ensuite.",
     },
     {
+      id: "pr66",
+      niveau: 3,
+      notions: ["paradoxes", "donc"],
+      type: "vraifaux",
+      affirmation: "De la prémisse fausse « Paris est en Italie », on peut déduire validement n'importe quelle conclusion.",
+      juste: false,
+      pourquoi: "L'implication « si Paris est en Italie, alors 2 + 2 = 5 » est vraie, puisque son antécédent est faux ; mais l'argument « Paris est en Italie, donc 2 + 2 = 5 » n'est pas valide : on peut concevoir un cas où Paris serait en Italie et où 2 + 2 ne ferait toujours pas 5. On ne peut tout déduire que de prémisses contradictoires, vraies dans aucun cas.",
+    },
+    {
+      id: "pr67",
+      niveau: 3,
+      notions: ["nier-pratique"],
+      type: "qcm",
+      question: "Pierre remarque qu'une fonction *f* vérifie *f*(0) = 4 et *f*(1) = 3, et il conclut : « *f* est décroissante. » Que vaut son raisonnement ?",
+      options: [
+        { t: "Ces deux valeurs prouvent seulement que *f* n'est pas croissante ; pour « décroissante », il faudrait comparer tous les couples de valeurs.", juste: true, pourquoi: "« *f* est croissante » dit que, pour tous *x* ≤ *y*, *f*(*x*) ≤ *f*(*y*). Sa négation demande un seul couple *x* ≤ *y* avec *f*(*x*) > *f*(*y*), et (0, 1) en est un. Mais « décroissante » est un autre énoncé universel, que deux valeurs ne prouvent pas." },
+        { t: "Il est correct : la valeur baisse entre 0 et 1.", pourquoi: "Deux valeurs ne disent rien des autres : *f* peut remonter ensuite, par exemple avec *f*(2) = 10. « Pas croissante » n'est pas « décroissante »." },
+        { t: "Il ne prouve rien du tout sur *f*.", pourquoi: "Il prouve quelque chose : *f* n'est pas croissante, puisque 0 ≤ 1 et *f*(0) > *f*(1). C'est la conclusion « décroissante » qui va trop loin." },
+      ],
+      explication: "Bonne méthode : établis d'abord que « *f* n'est pas croissante » est la négation de « *f* est croissante » ; puis demande-toi si elle équivaut à « *f* est décroissante ». Le contre-exemple *x* ↦ *x*² sur [−1 ; 1] montre que non.",
+    },
+    {
+      id: "pr68",
+      niveau: 3,
+      notions: ["cas-impl", "reciproque"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Règle d'un tournoi : « Tous les joueurs de l'équipe A portent un maillot vert. » Lesquelles de ces conclusions sont sûres ?",
+      options: [
+        { t: "Un joueur porte un maillot blanc : il n'est pas de l'équipe A.", juste: true, pourquoi: "S'il était de l'équipe A, il porterait un maillot vert. Il n'en porte pas : il n'est donc pas de l'équipe A (modus tollens)." },
+        { t: "Un joueur porte un maillot vert : il est de l'équipe A.", pourquoi: "La règle ne dit pas que seuls les joueurs de A portent du vert : un joueur d'une autre équipe peut en porter. Conclure serait affirmer le conséquent." },
+        { t: "Un joueur de l'équipe B ne porte pas de maillot vert.", pourquoi: "La règle ne dit rien des autres équipes : pour un joueur de B, c'est un hors-sujet, qui ne permet aucune conclusion. Conclure serait nier l'antécédent." },
+        { t: "Un joueur de l'équipe A a enfilé un coupe-vent : il porte un maillot vert dessous.", juste: true, pourquoi: "La prémisse est vraie pour lui : la règle s'applique, que le maillot se voie ou non (modus ponens)." },
+      ],
+    },
+    {
+      id: "pr69",
+      niveau: 3,
+      notions: ["cas-impl", "imp"],
+      type: "qcm",
+      question: "Un circuit a deux interrupteurs, S (positions S0, S1) et T (positions T0, T1). La lampe L2 n'est allumée qu'en (S1, T0) et en (S1, T1) ; la lampe L4 ne l'est qu'en (S0, T1). Que penser de la conjecture « si L4 est allumée, alors L2 est allumée » ?",
+      options: [
+        { t: "Elle est fausse : en (S0, T1), L4 est allumée et L2 éteinte.", juste: true, pourquoi: "C'est un contre-exemple : prémisse vraie, conclusion fausse. Aucun cas n'en est un exemple (les deux lampes ne sont jamais allumées ensemble), mais l'absence d'exemple ne compte pas : seul le contre-exemple décide." },
+        { t: "Elle est vraie : aucun cas ne montre L4 et L2 allumées ensemble, donc rien ne la contredit.", pourquoi: "Le cas (S0, T1) la contredit : L4 allumée, L2 éteinte. Ne pas avoir d'exemple, ce n'est pas ne pas avoir de contre-exemple." },
+        { t: "On ne peut pas trancher, faute d'exemple.", pourquoi: "Avec un nombre fini de cas, on tranche en les examinant tous : un seul contre-exemple rend la conjecture fausse, et il y en a un." },
+      ],
+      explication: "La conjecture « si L4 est allumée, alors L2 est éteinte » est, elle, vraie. Mais ce n'est pas cela qui réfute la première : $p → q$ et $p → ¬q$ peuvent être vraies ensemble, quand $p$ n'est jamais vrai. Ce qui la réfute, c'est le cas où L4 est allumée et L2 éteinte.",
+    },
+    {
+      id: "pr70",
+      niveau: 3,
+      notions: ["impl-libre", "cas-impl"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Chacune de ces phrases cache un « si… alors » valable pour tous les entiers. Lesquelles sont vraies ?",
+      options: [
+        { t: "Un multiple de 9 est un multiple de 3.", juste: true, pourquoi: "Elle dit : pour tout entier *n*, si *n* est multiple de 9, alors *n* est multiple de 3. C'est toujours le cas, puisque 9*k* = 3 × 3*k* : aucun contre-exemple." },
+        { t: "Un multiple de 3 est un multiple de 9.", pourquoi: "6 est multiple de 3 sans être multiple de 9 : un seul contre-exemple suffit, même si 9, 18 ou 27 en sont des exemples." },
+        { t: "Lorsqu'un entier est inférieur à 2, il est inférieur à 3.", juste: true, pourquoi: "« Lorsque » dit ici : pour tout entier *n*, si *n* < 2, alors *n* < 3. C'est toujours vrai." },
+        { t: "Les nombres pairs se terminent par 2.", pourquoi: "Elle dit : tout nombre pair se termine par 2. Or 4 est pair et se termine par 4 : contre-exemple." },
+      ],
+    },
+    {
+      id: "pr71",
+      niveau: 3,
+      notions: ["donc"],
+      type: "qcm",
+      question: "« 204 est divisible par 4 et par 6, donc 204 est divisible par 24. » Que dire de cette phrase ?",
+      options: [
+        { t: "C'est un raisonnement, et il est incorrect : 12 est divisible par 4 et par 6 sans l'être par 24.", juste: true, pourquoi: "« Donc » marque un raisonnement, qu'on juge correct ou incorrect. Le passage « divisible par 4 et par 6, donc par 24 » a un contre-exemple, 12 : il est incorrect. Sa conclusion est d'ailleurs fausse ici (204 = 24 × 8 + 12)." },
+        { t: "C'est une proposition vraie, puisque 204 est divisible par 4 et par 6.", pourquoi: "La vérité de la prémisse ne rend pas le passage correct ; et un raisonnement n'est pas vrai ou faux, il est correct ou incorrect." },
+        { t: "C'est une proposition fausse, puisque 204 n'est pas divisible par 24.", pourquoi: "On juge un « donc » sur la correction du passage, non sur une valeur de vérité. Le passage resterait incorrect avec une conclusion vraie, par exemple pour 48." },
+      ],
+    },
+    {
       id: "c23",
       niveau: 4,
       notions: ["reciproque", "imp"],
@@ -2330,6 +2539,35 @@ export const connecteurs: Chapitre = {
       connecteurs: ["↑"],
       consigne: "Écris une formule équivalente à $¬¬p$ qui n'utilise que le connecteur $↑$ (et la lettre $p$).",
       indice: "Réécris $¬p$ avec $p ↑ p$, puis recommence.",
+    },
+    {
+      id: "pr72",
+      niveau: 4,
+      notions: ["impl-libre", "imp"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Pour tous réels *a* et *b*, lesquelles de ces implications sont vraies ?",
+      options: [
+        { t: "Si *a*² = *b*², alors *a* = *b* ou *a* = −*b*.", juste: true, pourquoi: "*a*² − *b*² = (*a* − *b*)(*a* + *b*) ; si ce produit est nul, l'un des facteurs l'est : *a* = *b* ou *a* = −*b*." },
+        { t: "Si *a*² = *b*², alors *a* = *b*.", pourquoi: "Faux pour *a* = 1 et *b* = −1 : les carrés sont égaux, les nombres non. Un seul couple suffit à réfuter l'énoncé universel." },
+        { t: "Si *a* = −*b*, alors *a*² = *b*².", juste: true, pourquoi: "(−*b*)² = *b*² : aucun contre-exemple n'est possible." },
+        { t: "Si (*a* + *b*)² = 0, alors *a* = 0 ou *b* = 0.", pourquoi: "Faux pour *a* = 1 et *b* = −1 : (*a* + *b*)² = 0 sans qu'aucun des deux soit nul. La conclusion juste serait *a* = −*b*." },
+      ],
+    },
+    {
+      id: "pr73",
+      niveau: 4,
+      notions: ["impl-libre", "ou"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Pour tous réels *a* et *b*, lesquelles de ces implications sont vraies ?",
+      options: [
+        { t: "Si *a* × *b* = 0, alors *a* = 0 ou *b* = 0.", juste: true, pourquoi: "C'est la règle du produit nul : un produit de réels n'est nul que si l'un des facteurs l'est." },
+        { t: "Si *a* × *b* = 0, alors *a* = 0 et *b* = 0.", pourquoi: "Faux pour *a* = 0 et *b* = 5 : le produit est nul sans que *b* le soit. Le « et » exige les deux, le produit nul n'en demande qu'un." },
+        { t: "Si *a* < 0 et *b* = 0, alors *a* × *b* = 0.", juste: true, pourquoi: "Avec *b* = 0, le produit est nul quel que soit *a* : la condition *a* < 0 est même superflue." },
+        { t: "Si *a* < 0 et *b* = 0, alors *a* = 0 ou *b* = 0.", juste: true, pourquoi: "La prémisse contient *b* = 0, qui suffit à rendre la disjonction vraie : un « et » vrai rend vrai tout « ou » qui contient l'un de ses membres." },
+        { t: "Si *a* = 0 ou *b* = 0, alors *a* < 0 et *b* = 0.", pourquoi: "Faux pour *a* = 0 et *b* = 1 : la prémisse est vraie, mais ni *a* < 0 ni *b* = 0." },
+      ],
     },
     {
       id: "c38",

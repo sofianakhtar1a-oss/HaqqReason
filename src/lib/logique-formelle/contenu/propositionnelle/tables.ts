@@ -26,7 +26,7 @@ export const tables: Chapitre = {
     { id: "satisfaction", nom: "Satisfaction clause par clause (⊨ entre valuation et formule)" },
     { id: "une-ligne", nom: "Une ligne ou toutes les lignes ; lignes mauvaises" },
     { id: "reduction", nom: "Réduction aux constantes et analyse par cas" },
-    { id: "classement", nom: "Classer des cas n'est pas dresser une table de vérité" },
+    { id: "classement", nom: "Classer des cas n'est pas dresser une table ; passer en revue un nombre fini de cas" },
     { id: "necessaire", nom: "Vérité nécessaire, fausseté nécessaire, équivalence nécessaire" },
     { id: "evaluation", nom: "Évaluer sur l'arbre, comme un programme" },
   ],
@@ -44,7 +44,7 @@ export const tables: Chapitre = {
           titre: "valuation",
           t: [
             "Une **valuation** (on dit aussi *interprétation*, ou *affectation*) est une fonction $v$ qui attribue à chaque variable propositionnelle une **valeur de vérité** : V (vrai) ou F (faux).",
-            "On l'écrit « $p$ = V, $q$ = F, $r$ = V » ; on note v($p$) la valeur donnée à $p$. Une valuation décrit un *monde possible* : une façon dont les choses pourraient être, à ce qu'en voit la logique propositionnelle.",
+            "On l'écrit « $p$ = V, $q$ = F, $r$ = V » ; on note v($p$) la valeur donnée à $p$, ce qu'on lit « v de $p$ ». Une valuation décrit un *monde possible* : une façon dont les choses pourraient être, à ce qu'en voit la logique propositionnelle.",
           ],
         },
         {
@@ -61,14 +61,14 @@ export const tables: Chapitre = {
           titre: "les deux valeurs de vérité et leurs noms",
           t: [
             "Les deux valeurs de vérité, le Vrai et le Faux, s'appellent aussi **valeurs booléennes**, d'après George Boole. Selon les pays et les domaines, on les note V et F (français), T et F (anglais : *true*, *false*), ou 1 et 0 (informatique, électronique, algèbre de Boole, avec 1 pour le vrai). Ce sont les mêmes deux valeurs. Cet espace écrit V et F dans les tables des chapitres de logique, et 0 et 1 dans ceux des circuits et des formes normales.",
-            "V et F ne sont que des étiquettes qu'on place dans une table. Ne confonds pas la lettre F avec une lettre de phrase F d'un dictionnaire, ni le T anglais avec $⊤$ : T est une valeur, tandis que $⊤$ (qu'on lit « top », le T rappelant *True*) est une formule.",
+            "V et F ne sont que des étiquettes qu'on place dans une table. Ne confonds pas la lettre F avec une lettre de phrase F d'un dictionnaire, ni la valeur T (*true*) avec la formule $⊤$ : voir le piège « V et F ne sont pas $⊤$ et $⊥$ », section suivante.",
           ],
         },
         {
           b: "rem",
           titre: "conditions de vérité et valeur de vérité",
           t: [
-            "Les **conditions de vérité** d'une phrase sont les circonstances dans lesquelles elle est vraie ou fausse ; sa **valeur de vérité** est le fait qu'elle soit effectivement vraie ou fausse, ce qui dépend aussi de l'état du monde. On peut connaître les conditions sans connaître la valeur : « il y a un kilo d'or à moins d'un kilomètre du pôle nord de Vénus » est une phrase dont chacun comprend ce qui la rendrait vraie, mais dont personne ne connaît la valeur. Une table de vérité donne les conditions de vérité d'une formule ; une valuation fixe sa valeur.",
+            "Les **conditions de vérité** d'une phrase sont les circonstances dans lesquelles elle est vraie ou fausse ; sa **valeur de vérité** est le fait qu'elle soit effectivement vraie ou fausse, ce qui dépend aussi de l'état du monde. On peut connaître les conditions sans connaître la valeur : « il y a un kilo d'or à moins d'un kilomètre du pôle nord de Vénus » est une phrase dont chacun comprend ce qui la rendrait vraie, mais dont personne ne connaît la valeur. Une table de vérité donne les conditions de vérité d'une formule ; une valuation fixe sa valeur. Le monde réel est l'une des lignes de la table, mais la table ne dit pas laquelle : ce qu'on apprend du monde écarte des lignes (voir la définition « valuation et monde possible » au chapitre « Conséquence et équivalence »).",
             "On peut fixer la valeur d'une lettre de deux façons : indirectement, par la clé du dictionnaire (la lettre est vraie si « la tour Eiffel est à Paris » l'est), ou directement, en décrétant « $p$ est vraie ». Une valuation est une attribution directe, sans référence à un sens.",
           ],
         },
@@ -133,7 +133,10 @@ export const tables: Chapitre = {
         {
           b: "def",
           titre: "l'algèbre des valeurs",
-          t: "L'ensemble des deux valeurs se note B = {F, V} (certains auteurs écrivent {0, 1}, ou {⊥, ⊤}) ; on l'appelle l'**algèbre de Boole à deux éléments**. Les connecteurs y agissent comme des opérations : ¬ est une opération à un argument, ∧ et ∨ des opérations à deux arguments, qui se lisent *minimum* et *maximum* quand F = 0 et V = 1. En 0/1, ¬ est x ↦ 1 − x.",
+          t: [
+            "L'ensemble des deux valeurs se note B = {F, V} (certains auteurs écrivent {0, 1}, ou {⊥, ⊤}, en donnant alors aux valeurs les noms des constantes, ce que ce cours évite) ; on l'appelle l'**algèbre de Boole à deux éléments**. Les connecteurs y agissent comme des opérations : ¬ est une opération à un argument, ∧ et ∨ des opérations à deux arguments, qui se lisent *minimum* et *maximum* quand F = 0 et V = 1. En 0/1, ¬ est x ↦ 1 − x.",
+            "La définition récursive de la valeur devient alors un calcul sur des nombres : v($⊤$) = 1, v($⊥$) = 0, v($¬φ$) = 1 − v($φ$), v($φ ∧ ψ$) = min(v($φ$), v($ψ$)), v($φ ∨ ψ$) = max(v($φ$), v($ψ$)) ; et pour les autres connecteurs, v($φ → ψ$) = max(1 − v($φ$), v($ψ$)), v($φ ↔ ψ$) = 1 − |v($φ$) − v($ψ$)|, v($φ ⊕ ψ$) = |v($φ$) − v($ψ$)|, v($φ ↑ ψ$) = 1 − min(v($φ$), v($ψ$)), v($φ ↓ ψ$) = 1 − max(v($φ$), v($ψ$)).",
+          ],
         },
         {
           b: "rem",
@@ -149,7 +152,7 @@ export const tables: Chapitre = {
           b: "def",
           titre: "satisfaction, modèle, contre-modèle",
           t: [
-            "On dit que la valuation $v$ **satisfait** la formule $φ$, ou que $v$ est un **modèle** de $φ$, quand v($φ$) = V. On écrit $v ⊨ φ$ (la lettre $v$ avant le signe ; le chapitre « Conséquence et équivalence » compare cet emploi de $⊨$ avec les autres).",
+            "On dit que la valuation $v$ **satisfait** la formule $φ$, ou que $v$ est un **modèle** de $φ$, quand v($φ$) = V. On écrit $v ⊨ φ$, la lettre $v$ avant le signe, et on lit à voix haute « $v$ satisfait $φ$ » ou « $φ$ est vraie sous $v$ » ; $v ⊭ φ$ se lit « $v$ ne satisfait pas $φ$ ». Le chapitre « Conséquence et équivalence » compare cet emploi de $⊨$ avec les autres.",
             "Quand v($φ$) = F, on dit que $v$ est un **contre-modèle** de $φ$ (elle la *falsifie*). Un modèle d'un ensemble de formules est une valuation qui les rend toutes vraies.",
           ],
         },
@@ -282,6 +285,19 @@ export const tables: Chapitre = {
         },
         { b: "evaluateur", f: "(p ∨ q) → ¬(p ∧ r)" },
         {
+          b: "ex",
+          titre: "le même calcul, en 0 et 1",
+          t: [
+            "Avec F = 0 et V = 1, chaque nœud de l'arbre devient une opération sur des nombres : 1 − x pour $¬$, le minimum pour $∧$, le maximum pour $∨$ (définition « l'algèbre des valeurs », section précédente). Évaluons $(p ∧ q) ∨ (¬r ∧ s)$ sous $p$ = 1, $q$ = 0, $r$ = 0, $s$ = 1.",
+            "Les feuilles valent 1, 0, 0, 1. Puis $p ∧ q$ = min(1, 0) = 0 ; $¬r$ = 1 − 0 = 1 ; $¬r ∧ s$ = min(1, 1) = 1. Enfin la racine : max(0, 1) = 1. D'un seul tenant : max(min(1, 0), min(1 − 0, 1)) = 1 ; la formule est vraie sous cette valuation.",
+          ],
+        },
+        {
+          b: "arbre",
+          f: "(p ∧ q) ∨ (¬r ∧ s)",
+          legende: "Lis chaque nœud comme une opération : $∨$ prend le maximum, $∧$ le minimum, $¬$ calcule 1 − x.",
+        },
+        {
           b: "h",
           t: "Des raccourcis sûrs",
         },
@@ -313,6 +329,10 @@ export const tables: Chapitre = {
       titre: "Dresser une table de vérité",
       blocs: [
         {
+          b: "p",
+          t: "Une table de vérité est l'**inventaire de toutes les situations** : on essaie l'une après l'autre toutes les combinaisons de vrai et de faux pour les lettres, et on note chaque fois ce que vaut la formule. Comme aucune combinaison n'est oubliée, ce qu'on lit dans la table est sûr.",
+        },
+        {
           b: "def",
           titre: "table de vérité",
           t: "La **table de vérité** d'une formule est le tableau de ses valeurs pour **toutes** les valuations possibles de ses variables : chaque ligne est une valuation, chaque colonne une formule (les variables d'abord, puis les sous-formules, la formule entière en dernier).",
@@ -323,7 +343,7 @@ export const tables: Chapitre = {
         },
         {
           b: "p",
-          t: "Chaque variable a deux valeurs possibles, indépendamment des autres : pour n variables **distinctes**, il y a 2 × 2 × … × 2 = **2ⁿ** valuations. Les chiffres montent vite : 1 variable, 2 lignes ; 2 variables, 4 ; 3 variables, 8 ; 4 variables, 16 ; 5 variables, 32 ; 10 variables, 1 024.",
+          t: "Chaque variable a deux valeurs possibles, indépendamment des autres, comme chaque molette d'un cadenas qui n'aurait que deux positions : pour n variables **distinctes**, il y a 2 × 2 × … × 2 = **2ⁿ** valuations, autant que de codes pour un tel cadenas à n molettes. Les chiffres montent vite : 1 variable, 2 lignes ; 2 variables, 4 ; 3 variables, 8 ; 4 variables, 16 ; 5 variables, 32 ; 10 variables, 1 024.",
         },
         {
           b: "piege",
@@ -399,6 +419,24 @@ export const tables: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "construire pas à pas la table de $(p → q) ∧ ¬q$",
+          t: [
+            "**1. Les lignes.** Deux variables distinctes, $p$ et $q$ : 2² = 4 lignes, dans l'ordre VV, VF, FV, FF.",
+            "**2. Les colonnes.** Les sous-formules, de la plus simple à la plus complexe : $p → q$, puis $¬q$, enfin la formule entière, dont le connecteur principal est $∧$.",
+            "**3. La colonne de $p → q$.** Elle n'est fausse que si $p$ est vrai et $q$ faux, c'est-à-dire sur la ligne 2 : V, F, V, V.",
+            "**4. La colonne de $¬q$.** C'est la colonne de $q$ (V, F, V, F) inversée : F, V, F, V.",
+            "**5. La colonne finale.** Une conjonction n'est vraie que si ses deux membres le sont ; on compare donc, ligne par ligne, les deux colonnes qu'on vient de remplir : seule la ligne 4 a deux V. D'où F, F, F, V.",
+            "**6. La lecture.** Un seul V, sur la ligne où $p$ et $q$ sont faux : la formule est contingente, avec un seul modèle. Elle dit la même chose que $¬p ∧ ¬q$ : si $p$ entraîne $q$ et que $q$ est faux, $p$ est faux aussi (c'est le modus tollens).",
+          ],
+        },
+        {
+          b: "table",
+          f: ["(p → q) ∧ ¬q"],
+          colonnes: "toutes",
+          legende: "Vérifie chaque colonne : $p → q$ donne VFVV, $¬q$ donne FVFV, et la conjonction FFFV.",
+        },
+        {
           b: "retenir",
           t: [
             "2ⁿ lignes pour n variables distinctes ; première ligne tout à V.",
@@ -463,7 +501,7 @@ export const tables: Chapitre = {
         {
           b: "rem",
           titre: "vérité nécessaire",
-          t: "On dit aussi **vérité nécessaire** pour une formule vraie dans tous les cas (une tautologie), **fausseté nécessaire** pour une formule fausse dans tous les cas (une contradiction), et deux formules sont **nécessairement équivalentes** quand, dans chaque cas, elles sont toutes deux vraies ou toutes deux fausses. Les formules **contingentes** sont celles qui ne sont ni l'une ni l'autre. En logique des prédicats, on dit plutôt formule valide que tautologie.",
+          t: "On dit aussi **vérité nécessaire** (vraie dans tous les cas : une tautologie), **fausseté nécessaire** (une contradiction) et **nécessairement équivalentes** (même valeur dans chaque cas) ; ce vocabulaire est développé au chapitre « Conséquence et équivalence », section « La conséquence dans la langue : cas, possibilité, force ».",
         },
         {
           b: "ex",
@@ -473,7 +511,18 @@ export const tables: Chapitre = {
         {
           b: "piege",
           titre: "classer des cas n'est pas dresser une table de vérité",
-          t: "Pour tester une conjecture comme « si n est divisible par 4, alors n est pair », on classe parfois les entiers essayés en trois statuts : *exemple* (la condition et la conclusion sont vraies), *contre-exemple* (la condition est vraie, la conclusion fausse), *hors-sujet* (la condition est fausse). Ce tableau ressemble à une table de vérité sans en être une : sa dernière colonne n'est pas la valeur de vérité d'une proposition, mais le rôle du cas par rapport à l'implication ; il sert à vérifier qu'il n'y a pas de contre-exemple. Pour en faire la table de vérité de l'implication $p → q$, on remplace la dernière colonne par la valeur de l'implication : V pour un exemple et pour un hors-sujet, F pour un contre-exemple.",
+          t: "Rappel (chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet ») : pour tester « si n est divisible par 4, alors n est pair », on range les cas essayés en exemples, contre-exemples et hors-sujet. Ce classement ressemble à une table de vérité sans en être une : sa dernière colonne dit le rôle du cas, non une valeur de vérité. Pour retrouver la table de $p → q$, on y écrit V pour un exemple et pour un hors-sujet, F pour un contre-exemple.",
+        },
+        {
+          b: "ex",
+          titre: "un boîtier à six réglages : passer en revue tous les cas",
+          t: [
+            "Un boîtier a un sélecteur S à trois positions (1, 2, 3) et un bouton T à deux positions (haut, bas) : six réglages en tout. Quatre voyants : A s'allume quand S est sur 1 ; B quand S est sur 2 et T en haut ; C quand S est sur 3 ; D quand T est en haut. On suppose le matériel parfait : un voyant s'allume exactement quand sa règle le dit. Sans ce modèle fixé d'avance, on ne pourrait rien trancher.",
+            "Les voyants allumés, réglage par réglage : (1, haut) : A et D ; (1, bas) : A ; (2, haut) : B et D ; (2, bas) : aucun ; (3, haut) : C et D ; (3, bas) : C.",
+            "Conjecture « si D est allumé, alors C est éteint ». On classe les six réglages : (1, haut) et (2, haut) sont des exemples ; (3, haut) est un contre-exemple ; les trois réglages « bas » sont hors-sujet, puisque D y est éteint. Un seul contre-exemple suffit : la conjecture est fausse, bien que cinq réglages sur six ne la contredisent pas.",
+            "Conjecture « si B est allumé, alors D est allumé ». Un exemple, (2, haut), cinq hors-sujet, aucun contre-exemple : elle est vraie. Comme les réglages sont en nombre fini, les avoir tous passés en revue est une **preuve complète**, exactement comme une table de vérité, qui passe en revue les 2ⁿ valuations.",
+            "Les autres surprises de ce classement (une conjecture sans aucun exemple et pourtant fausse, une conjecture vraie « à vide ») sont détaillées au chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet ».",
+          ],
         },
         {
           b: "histoire",
@@ -613,7 +662,7 @@ export const tables: Chapitre = {
         },
         {
           b: "p",
-          t: "Au lieu de supposer la formule fausse, on peut remplacer une variable par $⊤$, puis par $⊥$, et simplifier : on explore un arbre de cas, comme avec la méthode abrégée, mais en écrivant des formules de plus en plus courtes. Les simplifications reposent sur des équivalences avec les constantes.",
+          t: "Au lieu de supposer la formule fausse, on peut remplacer une variable par $⊤$, puis par $⊥$, et simplifier : on explore un arbre de cas, comme avec la méthode abrégée, mais en écrivant des formules de plus en plus courtes. Deux cas suffisent : $φ$ est valide si et seulement si φ[⊤/p] et φ[⊥/p] le sont toutes deux, puisque $φ$ équivaut à (p ∧ φ[⊤/p]) ∨ (¬p ∧ φ[⊥/p]) (théorème « Substitution d'une constante », plus haut). Les simplifications reposent sur des équivalences avec les constantes.",
         },
         {
           b: "cartes",
@@ -756,6 +805,24 @@ export const tables: Chapitre = {
         { t: "La formule toujours vraie, un mot du langage.", pourquoi: "T est une valeur dans une table ; la formule toujours vraie est $⊤$, qu'on lit « top »." },
         { t: "Le mot « table ».", pourquoi: "Ce n'est pas une abréviation de « table »." },
       ],
+    },
+    {
+      id: "t49",
+      niveau: 1,
+      notions: ["table-complete", "lecture"],
+      type: "table",
+      formules: ["p ∧ ¬q"],
+      colonnes: "toutes",
+      consigne: "Quatre lignes : remplis d'abord la colonne de $¬q$ (la colonne de $q$ inversée), puis celle de la conjonction, vraie seulement quand ses deux membres le sont.",
+    },
+    {
+      id: "t51",
+      niveau: 1,
+      notions: ["satisfaction", "modele"],
+      type: "vraifaux",
+      affirmation: "L'écriture $v ⊨ p ∧ q$ se lit « $v$ satisfait $p ∧ q$ » : elle dit que la formule $p ∧ q$ est vraie sous la valuation $v$.",
+      juste: true,
+      pourquoi: "Devant le signe $⊨$ se trouve une valuation, derrière une formule : l'écriture affirme que cette valuation rend la formule vraie. Ce n'est pas une formule, mais une phrase sur une valuation et une formule.",
     },
     {
       id: "t2",
@@ -1002,6 +1069,33 @@ export const tables: Chapitre = {
         { t: "$⊤$", pourquoi: "Ce serait $φ ∨ ⊤$." },
         { t: "$⊥$", pourquoi: "Ce serait $φ ∧ ⊥$." },
       ],
+    },
+    {
+      id: "t50",
+      niveau: 2,
+      notions: ["table-complete", "ordre"],
+      type: "table",
+      formules: ["(p ∨ q) ∧ ¬p"],
+      colonnes: "toutes",
+      consigne: "Construis la table pas à pas : les quatre lignes dans l'ordre VV, VF, FV, FF ; puis la colonne de $p ∨ q$, celle de $¬p$, et enfin la conjonction.",
+    },
+    {
+      id: "t52",
+      niveau: 2,
+      notions: ["classement"],
+      type: "nombre",
+      question: "Le boîtier de la section « Lire une table » a six réglages : (1, haut) allume A et D ; (1, bas), A ; (2, haut), B et D ; (2, bas), aucun voyant ; (3, haut), C et D ; (3, bas), C. Pour la conjecture « si D est allumé, alors C est éteint », combien de réglages sont hors-sujet ?",
+      reponse: 3,
+      pourquoi: "Un réglage est hors-sujet quand la condition est fausse, ici quand D est éteint : c'est le cas des trois réglages où le bouton est en bas. Parmi les trois autres, (1, haut) et (2, haut) sont des exemples et (3, haut) un contre-exemple.",
+    },
+    {
+      id: "t54",
+      niveau: 2,
+      notions: ["algebre", "calcul"],
+      type: "nombre",
+      question: "Avec F = 0 et V = 1 ($¬$ : 1 − x ; $∧$ : minimum ; $∨$ : maximum), que vaut $(p ∨ q) ∧ ¬r$ sous $p$ = 0, $q$ = 1, $r$ = 1 ?",
+      reponse: 0,
+      pourquoi: "$p ∨ q$ vaut max(0, 1) = 1 ; $¬r$ vaut 1 − 1 = 0 ; la conjonction vaut min(1, 0) = 0 : la formule est fausse sous cette valuation.",
     },
     {
       id: "t7",
@@ -1273,6 +1367,34 @@ export const tables: Chapitre = {
       question: "En traitant ensemble tous les nœuds d'un même niveau de l'arbre, en combien d'étapes au plus calcule-t-on $((p ∧ q) ∨ ¬r) → s$ ?",
       reponse: 3,
       pourquoi: "La formule a pour hauteur 3 ($→$ au-dessus de $∨$, au-dessus de $p ∧ q$) : p ∧ q et ¬r à l'étape 1, la disjonction à l'étape 2, l'implication à l'étape 3.",
+    },
+    {
+      id: "t53",
+      niveau: 3,
+      notions: ["classement", "lecture"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Même boîtier : (1, haut) allume A et D ; (1, bas), A ; (2, haut), B et D ; (2, bas), aucun voyant ; (3, haut), C et D ; (3, bas), C. En passant en revue les six réglages, lesquelles de ces conjectures sont vraies ?",
+      options: [
+        { t: "Si B est allumé, alors D est allumé.", juste: true, pourquoi: "B ne s'allume qu'au réglage (2, haut), où D est allumé : un exemple, cinq hors-sujet, aucun contre-exemple." },
+        { t: "Si C est allumé, alors A est éteint.", juste: true, pourquoi: "C ne s'allume que lorsque le sélecteur est sur 3, et A est alors éteint : deux exemples, aucun contre-exemple." },
+        { t: "Si D est éteint, alors B est éteint.", juste: true, pourquoi: "D est éteint aux trois réglages « bas », et B l'est aussi à chacun d'eux : trois exemples, aucun contre-exemple." },
+        { t: "Si C est allumé, alors D est allumé.", pourquoi: "Au réglage (3, bas), C est allumé et D éteint : c'est un contre-exemple, et un seul suffit à rendre la conjecture fausse." },
+        { t: "Si A est éteint, alors B ou C est allumé.", pourquoi: "Au réglage (2, bas), A est éteint et aucun voyant ne brille : la condition est vraie et la conclusion fausse, c'est un contre-exemple." },
+      ],
+    },
+    {
+      id: "t55",
+      niveau: 3,
+      notions: ["algebre", "extension"],
+      type: "qcm",
+      question: "En 0 et 1, quelle expression calcule la valeur de $p ↔ q$ à partir de v($p$) et v($q$) ?",
+      options: [
+        { t: "1 − |v(p) − v(q)|", juste: true, pourquoi: "Elle vaut 1 quand les deux valeurs sont égales et 0 quand elles diffèrent : c'est exactement la table du biconditionnel." },
+        { t: "|v(p) − v(q)|", pourquoi: "Elle vaut 1 quand les deux valeurs diffèrent : c'est le ou exclusif $p ⊕ q$." },
+        { t: "min(v(p), v(q))", pourquoi: "C'est la conjonction : pour $p$ et $q$ tous deux faux, elle vaut 0, alors que $p ↔ q$ vaut 1." },
+        { t: "max(1 − v(p), v(q))", pourquoi: "C'est l'implication $p → q$ : pour $p$ faux et $q$ vrai, elle vaut 1, alors que $p ↔ q$ vaut 0." },
+      ],
     },
     {
       id: "t14",
