@@ -50,7 +50,7 @@ export const rhetorique: Chapitre = {
         {
           b: "histoire",
           titre: "d'un art décrié à une discipline",
-          t: "Au Vᵉ siècle avant notre ère, les sophistes enseignent l'art de bien parler, que Platon attaque dans le *Gorgias* comme un savoir-faire de flatterie, et dont il esquisse dans le *Phèdre* une version fondée sur la connaissance des âmes. Aristote (384-322) rédige sa *Rhétorique* en trois livres : le livre I traite des genres de discours et des preuves, le livre II des caractères, des passions et des lieux, le livre III du style et de l'ordre du discours. Il ouvre le traité en déclarant la rhétorique **antistrophe** (pendant, contrepartie) de la dialectique : toutes deux portent sur des questions que chacun peut aborder sans science particulière. Il la définit (I, 2) comme la faculté de découvrir, pour chaque sujet, **ce qui est propre à persuader**.",
+          t: "Au Vᵉ siècle avant notre ère, les sophistes enseignent l'art de bien parler, que Platon attaque dans le *Gorgias* comme un savoir-faire de flatterie, et dont il esquisse dans le *Phèdre* une version fondée sur la connaissance des âmes. Aristote (384-322) rédige sa *Rhétorique* en trois livres : le livre I traite des genres de discours et des preuves, le livre II des caractères, des passions et des lieux, le livre III du style et de l'ordre du discours. Il ouvre le traité en déclarant la rhétorique **antistrophe** (pendant, contrepartie) de la dialectique : toutes deux portent sur des questions que chacun peut aborder sans science particulière. Il la définit (I, 2, 1355b) comme la faculté de découvrir, pour chaque sujet, **ce qui est propre à persuader**.",
         },
         {
           b: "rem",
@@ -101,6 +101,10 @@ export const rhetorique: Chapitre = {
           t: "Aristote sépare les preuves **extra-techniques** (*atechnoi*), qu'on trouve toutes faites (témoins, contrats, aveux, serments, lois), et les preuves **techniques** (*entechnoi*), que l'orateur **construit** par son discours. Celles-ci sont de **trois sortes**.",
         },
         {
+          b: "p",
+          t: "L'intuition d'abord. Pour te faire changer d'avis, on peut s'y prendre de trois façons : te donner **confiance** en celui qui parle, te faire **ressentir** quelque chose, ou te donner des **raisons**. Un ami qui veut t'emmener voir un film fait les trois sans y penser : « J'ai vu tous les films de cette réalisatrice, et je sais ce que tu aimes » (confiance) ; « tu vas sortir de la salle le cœur léger » (émotion) ; « il a reçu trois prix, et la séance est à moitié prix le mardi » (raisons). Aristote donne un nom à chacune.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Ethos : le caractère de l'orateur", t: "Il persuade quand il paraît **digne de confiance**. Trois causes (II, 1) : la **sagesse pratique** (*phronēsis*, il sait de quoi il parle), la **vertu** (*aretē*, il est honnête) et la **bienveillance** (*eunoia*, il nous veut du bien). L'ethos se construit **dans** le discours : ce n'est pas la réputation préalable seule." },
@@ -115,6 +119,31 @@ export const rhetorique: Chapitre = {
             "« Je suis médecin urgentiste depuis vingt ans » : **ethos** (compétence).",
             "« Imaginez l'angoisse d'une mère qui attend seule, la nuit, devant des urgences fermées » : **pathos** (compassion, crainte).",
             "« Il y avait trois services d'urgence dans ce secteur il y a dix ans, il n'en reste qu'un ; les temps d'attente ont doublé » : **logos** (raison et donnée).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "analyser une publicité, pas à pas",
+          t: [
+            "Une affiche : un comédien en blouse blanche sourit devant un tube de dentifrice. Texte : « Recommandé par les dentistes. Pour le sourire de vos enfants. 9 utilisateurs sur 10 constatent des dents plus blanches en deux semaines. »",
+            "**1. Qui parle, et pourquoi lui ferais-je confiance ?** La blouse blanche et « recommandé par les dentistes » construisent un **ethos** de compétence. Mais le comédien n'est pas dentiste, et l'on ne sait ni quels dentistes ni combien : l'ethos est **emprunté**.",
+            "**2. Que me fait-on ressentir ?** « Le sourire de vos enfants » vise la tendresse et le souci des parents : c'est le **pathos**. L'émotion est réelle, mais elle ne dit rien de l'efficacité du produit.",
+            "**3. Quelle raison me donne-t-on ?** « 9 utilisateurs sur 10 » est le **logos**. Questions à poser : 9 sur 10 de combien de personnes, choisies comment, et « constatent » d'après une mesure ou d'après leur impression ?",
+            "**4. Bilan.** Les trois preuves sont là, et chacune est faible : une autorité vague, une émotion hors sujet, un chiffre invérifiable. On n'a pas montré que le dentifrice est mauvais ; on a montré que l'affiche ne prouve pas qu'il est bon.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "trois preuves, trois contrefaçons",
+          t: "Chaque preuve a sa contrefaçon : l'**ethos**, quand le costume remplace la compétence (la blouse blanche) ou qu'on attaque la personne au lieu de la thèse ; le **pathos**, quand l'émotion n'a pas de rapport avec ce qu'on juge ; le **logos**, quand on se contente de *paraître* démontrer, comme Aristote le dit déjà. Mais une preuve n'est pas fautive parce qu'elle est un ethos ou un pathos : faire confiance à un médecin compétent, être ému par une souffrance réelle, c'est raisonnable. Le critère est donné plus bas, dans la section « Persuader sans manipuler », et les contrefaçons ont leur fiche dans « Les sophismes : les reconnaître, y répondre ».",
+        },
+        {
+          b: "retenir",
+          titre: "les trois preuves",
+          t: [
+            "**Ethos** : la confiance qu'inspire l'orateur, construite dans le discours (sagesse pratique, vertu, bienveillance).",
+            "**Pathos** : l'état dans lequel on met l'auditoire ; légitime quand l'émotion correspond à la réalité dont on parle.",
+            "**Logos** : les raisons et les exemples ; on vérifie qu'ils prouvent vraiment, et pas seulement en apparence.",
           ],
         },
         {
@@ -199,6 +228,16 @@ export const rhetorique: Chapitre = {
           t: "Pour le **beau**, Aristote donne une espèce du même type : sont beaux les actes dont le contraire inspire de la honte, car c'est le laid, en paroles, en actes ou en intentions, dont on a honte (I, 9). On l'emploie surtout à l'éloge. Est-il beau de porter secours à un blessé sur la route ? Il suffit de se demander si le contraire, le laisser sans secours, inspire de la honte : oui ; l'acte est donc beau.",
         },
         {
+          b: "ex",
+          titre: "détruire avec la même espèce : faut-il toujours pardonner ?",
+          t: [
+            "L'espèce « ce dont le contraire est un mal est un bien » (I, 6) sert aussi à **détruire**. Thèse : « il est bon de pardonner », prise comme universelle (toujours, quoi qu'il arrive).",
+            "On cherche le contraire : **punir**. Est-ce un mal ? Pas toujours : punir l'auteur d'un crime grave est juste, donc bon.",
+            "Le contraire n'étant pas un mal, l'espèce ne permet pas d'établir la thèse ; et le lieu des contraires, qui demande que le contraire appartienne au contraire, la fait tomber : pardonner n'est pas bon **en toute circonstance**.",
+            "Pour sauver la thèse, il faut la restreindre (pardonner une offense légère, pardonner à qui se repent) : c'est le *distinguo* de « Réfuter et répondre aux objections ». Aristote ouvre d'ailleurs ce catalogue par une définition du bien (I, 6) : ce qu'on choisit pour lui-même, ce vers quoi tendent tous les êtres.",
+          ],
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Si le contraire est possible…", t: "Si l'un de deux contraires peut être, l'autre le peut aussi (II, 19). « S'il est possible de fermer ce service, il est possible de le rouvrir. »" },
@@ -224,12 +263,12 @@ export const rhetorique: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les rhéteurs latins organisent l'art autour de **cinq tâches** de l'orateur. On les trouve dans la *Rhétorique à Hérennius* (vers 85 avant notre ère, d'auteur inconnu), dans le *De l'invention* de Cicéron, puis dans l'*Institution oratoire* de Quintilien (fin du Iᵉʳ siècle de notre ère). Aristote traite explicitement l'invention, le style et l'ordre ; la mémoire est un apport latin.",
+          t: "Les rhéteurs latins organisent l'art autour de **cinq tâches** de l'orateur. On les trouve dans la *Rhétorique à Hérennius* (vers 85 avant notre ère, d'auteur inconnu ; I, 2, 3), dans le *De l'invention* de Cicéron (I, 7, 9), puis dans l'*Institution oratoire* de Quintilien (fin du Iᵉʳ siècle de notre ère ; III, 3). Aristote traite explicitement l'invention, le style et l'ordre ; la mémoire est un apport latin.",
         },
         {
           b: "rem",
           titre: "ce qu'Aristote traite, et ce qu'il laisse",
-          t: "Aristote traite l'invention (les preuves et les lieux, aux livres I et II), puis, au livre III, le style et l'ordre des parties du discours ; il note que l'**action** (la voix, le jeu) a beaucoup de force, mais n'en fait guère la théorie. La **mémoire** est un apport latin. Remarque : Aristote range la disposition parmi les nécessités du dialecticien lui-même (voir « Le jeu dialectique : questionneur et répondant »).",
+          t: "Aristote traite l'invention (les preuves et les lieux, aux livres I et II), puis, au livre III, le style et l'ordre des parties du discours. Au début de ce livre (III, 1, 1403b), il distingue trois objets : ce qui rend le discours croyable, l'expression, et l'**action** (la voix, le jeu), dont il note qu'elle a beaucoup de force mais qu'on n'en a pas encore fait la théorie ; il ne la fait guère lui-même. La **mémoire** est un apport latin. Remarque : Aristote range la disposition parmi les nécessités du dialecticien lui-même (voir « Le jeu dialectique : questionneur et répondant »).",
         },
         {
           b: "cartes",
@@ -285,7 +324,7 @@ export const rhetorique: Chapitre = {
         {
           b: "histoire",
           titre: "le Traité de l'argumentation (1958)",
-          t: "Chaïm Perelman (1912-1984), philosophe du droit à Bruxelles, et Lucie Olbrechts-Tyteca (1899-1987) publient en 1958 le *Traité de l'argumentation. La nouvelle rhétorique*. Contre l'idée que seules les mathématiques et les sciences empiriques relèvent de la raison, ils montrent que le droit, la morale et la philosophie disposent d'une **logique propre**, qui n'est pas la déduction. Ils reprennent Aristote (dialectique et rhétorique) pour l'étendre aux textes écrits et aux discours philosophiques. Le *Traité* est réédité à Bruxelles en 1976, et Perelman prolonge sa réflexion dans *L'Empire rhétorique. Rhétorique et argumentation* (1977).",
+          t: "Chaïm Perelman (1912-1984), philosophe du droit à Bruxelles, et Lucie Olbrechts-Tyteca (1899-1987) publient en 1958 le *Traité de l'argumentation. La nouvelle rhétorique*. Contre l'idée que seules les mathématiques et les sciences empiriques relèvent de la raison, ils montrent que le droit, la morale et la philosophie disposent d'une **logique propre**, qui n'est pas la déduction. Ils reprennent Aristote (dialectique et rhétorique) pour l'étendre aux textes écrits et aux discours philosophiques. Le *Traité* est réédité à Bruxelles en 1976, et Perelman prolonge sa réflexion dans *Le Champ de l'argumentation* (1970) et *L'Empire rhétorique. Rhétorique et argumentation* (1977).",
         },
         {
           b: "def",
@@ -333,34 +372,12 @@ export const rhetorique: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour relier des prémisses acceptées à la thèse, les auteurs recensent des **techniques**, rangées en trois familles de **liaison** (associer) auxquelles s'ajoute la **dissociation** (séparer). Le recensement recoupe en partie les schémas de Walton (voir « Les schémas d'argumentation, un par un ») : on ne le répète pas, on en donne la **carte**.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Quasi logiques", t: "Ils **ressemblent** à des raisonnements formels, mais leur force dépend de prémisses non formelles. **Incompatibilité** (« tu dis A et tu fais non-A »), **règle de justice** (traiter de la même façon les cas semblables), **réciprocité** (« fais à autrui… »), **transitivité** (« les amis de nos amis… »), **inclusion** (ce qui vaut du tout vaut des parties), **comparaison**, **probabilités**." },
-            { titre: "Fondés sur la structure du réel", t: "Ils utilisent les liens qu'on admet entre les choses. **Liaisons de succession** : cause et effet, argument **pragmatique** (juger par les conséquences), **gaspillage** (« on a trop investi pour abandonner »), **dépassement** (toujours plus loin). **Liaisons de coexistence** : la **personne et ses actes** (l'ethos), l'**autorité**, le **groupe et ses membres**, l'**acte et l'essence**, le **symbole**." },
-            { titre: "Qui fondent la structure du réel", t: "Ils **créent** la règle ou le lien. Par le cas particulier : l'**exemple** (il fonde une règle), l'**illustration** (elle appuie une règle déjà admise), le **modèle** et l'**anti-modèle**. Par l'**analogie** : « A est à B ce que C est à D », dont on distingue le **thème** (A : B, ce dont on parle) et le **phore** (C : D, ce par quoi on l'éclaire) ; la **métaphore** est une analogie condensée." },
-          ],
-        },
-        {
-          b: "ex",
-          titre: "règle de justice et analogie",
-          t: [
-            "**Règle de justice** : « Tu as sanctionné Léa pour ce retard. Maxime est arrivé aussi tard : sanctionne-le de même. » L'argument vaut si les deux cas sont bien de même catégorie : c'est la discussion réelle.",
-            "**Analogie** : « Un parti sans programme est à la politique ce qu'un navire sans cap est à la mer. » Le thème est le rapport parti-politique, le phore est le rapport navire-mer.",
-            "**Argument du gaspillage** : « Nous avons déjà dépensé tant pour ce chantier que l'abandonner serait tout perdre. » Perelman en note la force et le danger.",
-          ],
+          t: "Pour relier des prémisses acceptées à la thèse, Perelman et Olbrechts-Tyteca recensent des **techniques de liaison** (associer), en trois familles, auxquelles s'ajoute la **dissociation** (séparer). Rappel des trois familles : les arguments **quasi logiques** (incompatibilité, règle de justice, transitivité…) imitent le raisonnement formel sans en avoir la validité, car tout y repose sur des prémisses à discuter ; les arguments **fondés sur la structure du réel** s'appuient sur des liens admis, de **succession** (cause et effet, argument pragmatique) ou de **coexistence** (la personne et ses actes, l'autorité) ; les arguments qui **fondent la structure du réel** créent la règle ou le lien : l'**exemple** fonde une règle, l'**illustration** appuie une règle déjà admise, le **modèle** invite à imiter, l'**analogie** (« A est à B ce que C est à D ») éclaire un **thème** par un **phore**. Ce catalogue est développé, avec des exemples et les questions critiques de chaque argument, dans « Les schémas d'argumentation, un par un » (sections « Les arguments quasi logiques de Perelman » et « Ressemblance, cas et étiquettes ») : on ne le répète pas. Reste ici la technique propre à Perelman, qui n'est pas un schéma : la dissociation.",
         },
         {
           b: "def",
           titre: "dissociation des notions",
           t: "Quand une liaison gêne, on la **rompt** en **scindant une notion** en deux : un terme I (l'apparent, le moindre) et un terme II (le réel, le valorisé), le second servant de **règle** pour juger le premier. Le modèle est le couple **apparence / réalité** : « ce n'est pas du courage, c'est de la témérité ». Autres couples : opinion et science, la lettre et l'esprit, le moyen et la fin. Le geste diffère du simple *distinguo* du chapitre « Réfuter et répondre aux objections » : on **hiérarchise** les deux sens.",
-        },
-        {
-          b: "piege",
-          titre: "les « quasi logiques » ne sont pas des preuves",
-          t: "Leur force de persuasion vient de ce qu'elles **ressemblent** à de la logique. Mais les prémisses (« ces deux cas sont de même catégorie », « ces deux choses sont réciproques ») demandent l'adhésion de l'auditoire, donc la discussion. Une règle de justice dont on conteste l'identité des cas tombe.",
         },
         {
           b: "histoire",
@@ -626,6 +643,11 @@ export const rhetorique: Chapitre = {
       o("L'activité verbale visant à faire croire quelque chose à quelqu'un.", "C'est l'argumentation rhétorique, l'autre sens du mot."),
       o("L'étude des langues naturelles par la logique formelle.", "Ce n'est pas la définition de Ducrot."),
     ]),
+    qcm("r65", 1, ["preuves"], "Sur une affiche de dentifrice, on lit : « Recommandé par les dentistes. » À quelle preuve fait-on d'abord appel ?", [
+      o("À l'ethos : on emprunte la confiance qu'inspirent des spécialistes.", "La phrase vise la crédibilité de la source, non une émotion ni une raison tirée du produit.", true),
+      o("Au pathos.", "Aucune émotion n'est sollicitée ici : on invoque une compétence."),
+      o("Au logos.", "On n'avance ni raison ni donnée sur le produit lui-même : on se réclame d'une autorité, sans dire laquelle."),
+    ]),
     // Niveau 2
     qcm("r8", 2, ["genres"], "Un éloge funèbre relève de quel genre ?", [
       o("Le délibératif.", "Il ne conseille pas d'action."),
@@ -674,6 +696,12 @@ export const rhetorique: Chapitre = {
       o("Le plus et le moins.", "Aucune comparaison de degrés n'est faite."),
       o("Le jugement antérieur.", "Aucune décision passée n'est citée."),
     ]),
+    qcm("r66", 2, ["preuves"], "Une enfant veut un chien. Elle dit : (1) « J'ai nourri le poisson rouge tous les jours depuis un an » ; (2) « Regarde comme il est triste derrière la vitrine » ; (3) « Un chien fait marcher toute la famille, et marcher est bon pour la santé. » Quelles associations sont justes ?", [
+      o("(1) est un ethos : elle montre qu'elle est fiable.", "Elle construit sa crédibilité : on peut lui confier un animal.", true),
+      o("(2) est un pathos : elle veut faire éprouver de la pitié.", "La phrase décrit l'animal pour toucher, non pour prouver.", true),
+      o("(3) est un logos : elle avance une raison tirée des conséquences.", "C'est un raisonnement par les conséquences, appuyé sur un fait admis.", true),
+      o("(2) est un logos, puisqu'elle décrit un fait.", "Le fait est choisi pour émouvoir : sa fonction est le pathos, non la preuve."),
+    ], true),
     // Niveau 3
     qcm("r16", 3, ["enthymeme"], "Aristote raisonne : Pisistrate et Théagène ont demandé une garde avant de devenir tyrans ; Denys en demande une ; donc Denys vise la tyrannie. Quel type de raisonnement est-ce ?", [
       o("Un exemple (paradeigma) : d'un cas particulier à un autre.", "C'est l'induction rhétorique, qui va du semblable au semblable sans règle générale énoncée.", true),
@@ -744,6 +772,7 @@ export const rhetorique: Chapitre = {
       o("L'invention.", "Aristote la traite longuement : les preuves et les lieux occupent les livres I et II."),
       o("L'élocution (le style).", "Aristote la traite au livre III."),
     ]),
+    vf("r67", 3, ["preuves", "manipulation"], "Toute preuve par le pathos est une manipulation.", false, "Le pathos est légitime quand l'émotion correspond à la réalité dont on parle (la souffrance réelle d'un malade dans un débat sur la santé). Il devient manipulation quand l'émotion est hors sujet ou fabriquée, ou qu'elle sert à contourner le jugement."),
     // Niveau 4
     qcm("r27", 4, ["auditoire", "accord"], "Selon Perelman, quelle est la différence entre convaincre et persuader ?", [
       o("Convaincre vise l'auditoire universel, persuader un auditoire particulier.", "L'argumentation qui prétend valoir pour tout être de raison convainc ; celle qui ne vaut que pour un public précis persuade.", true),
@@ -818,6 +847,16 @@ export const rhetorique: Chapitre = {
       o("La garantie que la thèse est vraie.", "Aucun exposé ne donne cette garantie."),
     ], true),
     vf("r61", 4, ["khitaba"], "Selon le Mirqāt, la rhétorique sert à ordonner les affaires de ce monde et à faire accepter les règles religieuses relatives à l'au-delà.", true, "Le manuel y voit un art très utile, que les anciens sages ont employé dans leurs prêches à l'adresse de la foule."),
+    qcm("r68", 4, ["preuves"], "Dans l'affiche du dentifrice (un comédien en blouse blanche, « recommandé par les dentistes »), pourquoi l'ethos est-il faible ?", [
+      o("Il est emprunté : la blouse est un costume, et l'on ne sait ni quels dentistes ni combien recommandent le produit.", "La compétence est suggérée, non établie : c'est l'apparence de l'autorité.", true),
+      o("Parce qu'un ethos est toujours une manipulation.", "Faire confiance à une personne vraiment compétente est raisonnable ; c'est l'ethos sans garant qui est faible."),
+      o("Parce que l'affiche ne contient aucun chiffre.", "Elle en contient un (« 9 sur 10 ») ; et la faiblesse de l'ethos tient à la source, non aux chiffres."),
+    ]),
+    qcm("r69", 4, ["lieuxrhet", "lieux"], "Thèse : « il est toujours bon de pardonner ». On objecte que punir l'auteur d'un crime grave est juste. Qu'a-t-on fait ?", [
+      o("On a détruit la thèse universelle par le lieu des contraires : le contraire de pardonner n'est pas toujours un mal.", "L'espèce « ce dont le contraire est un mal est un bien » ne s'applique plus, et la thèse prise universellement tombe ; il faut la restreindre pour la sauver.", true),
+      o("On a établi que pardonner est toujours un mal.", "On a seulement montré que pardonner n'est pas bon en toute circonstance ; on n'a rien établi de tel."),
+      o("On a commis un homme de paille.", "La thèse attaquée est bien celle qui est avancée, avec son « toujours »."),
+    ]),
     // Niveau 5
     qcm("r36", 5, ["connecteurs", "echelles"], "« Le projet est cher, mais il est utile ; d'ailleurs même ses adversaires le reconnaissent. » Quelles analyses sont justes ?", [
       o("« Mais » donne l'avantage à « il est utile » : l'énoncé oriente vers l'adoption.", "Le segment qui suit « mais » l'emporte.", true),

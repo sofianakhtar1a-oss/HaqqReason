@@ -33,7 +33,10 @@ export const dialogue: Chapitre = {
     { id: "jeux-dung", nom: "Jeux de preuve pour les sémantiques de Dung" },
     { id: "hintikka", nom: "Jeux sémantiques de Hintikka et jeux dialogiques" },
     { id: "situation-arg", nom: "Situation argumentative, argumentation intérieure et dialogique (Plantin)" },
-    { id: "wolff-pratique", nom: "Pourquoi la dialectique : une pratique avant une doctrine, ses quatre fonctions (Wolff)" },
+    { id: "wolff-pratique", nom: "Pourquoi la dialectique : une pratique avant une doctrine (Wolff, Pelletier), ses quatre fonctions" },
+    { id: "niveaux-demande", nom: "Les deux niveaux de demande : le problème, puis les prémisses (Topiques, Robinson)" },
+    { id: "investigation", nom: "La dialectique, investigation permanente ; l'illusion d'évidence" },
+    { id: "dispute", nom: "Pourquoi un dialogue et une dispute : Pelletier, Viano, Calliclès, Schaerer" },
     { id: "trois-procedures", nom: "Science, dialectique, rhétorique : cadre, contradiction, personnes et fonctions (Wolff)" },
     { id: "democratique", nom: "Régime démocratique de vérité : qui parle n'est pas qui juge" },
     { id: "arbre-dialogue", nom: "Arbre de dialogue et marquage U/D (Amgoud et Cayrol)" },
@@ -208,6 +211,11 @@ export const dialogue: Chapitre = {
         },
         {
           b: "rem",
+          titre: "deux niveaux de demande",
+          t: "Les demandes ne sont pas toutes de même nature. La **première** fixe le problème : de préférence une question sur laquelle l'opinion ne penche d'aucun côté, ou dont les autorités et les arguments s'équilibrent (*Topiques* I, 11). Le répondeur y choisit sa branche en partie au flair, faute de raison décisive. Les demandes **suivantes** sont d'une autre sorte : le demandeur propose des prémisses que tous, la plupart ou les sages admettent, et le répondeur doit juger exactement de ce qui est admis. D'où deux fautes distinctes du répondeur, mal poser au départ et mal garder ensuite (voir « Le jeu dialectique : questionneur et répondant », remarque « les deux fautes du répondeur au départ »). Richard Robinson (*Plato's Earlier Dialectic*) fait le même constat chez le Socrate des premiers dialogues : une question **première**, vraiment douteuse, puis des questions **secondaires** dont la réponse naturelle est « oui », et qu'on ne refuse guère sans paraître déraisonnable. C'est la « marche d'escalier » du contre-interrogatoire (voir « Débattre : l'art de la controverse »).",
+        },
+        {
+          b: "rem",
           titre: "deux rôles séparés : la singularité de la dialectique grecque",
           t: "Dans la dialectique grecque, telle que Francis Wolff la décrit, le **répondant** défend une opinion posée au départ et ne répond que par oui ou par non ; le **questionneur** ne soutient aucune thèse propre (sa position est seulement la négation de celle du répondant) et ne dispose, pour bâtir son argumentation, que des propositions que l'autre lui a concédées une à une. Une discussion moderne mêle les deux rôles : chacun avance ses thèses, objecte, répond. La dialectique antique les **sépare**, et c'est ce qui la rend formalisable : on retrouve ces deux rôles et cette condition de victoire dans les obligationes, puis dans les dialogues de Lorenzen.",
         },
@@ -219,7 +227,7 @@ export const dialogue: Chapitre = {
         {
           b: "rem",
           titre: "la controverse dans la tradition arabe",
-          t: "La tradition arabe a ses propres arts de la controverse : le **jadal** (dialectique), appuyé sur la partie du manṭiq consacrée à la dialectique (voir le chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) »), et les traités d'**ādāb al-baḥth wa-l-munāẓara** (règles de la recherche et de la controverse), qui répartissent les rôles entre le demandeur (sāʾil) et le répondeur (mujīb) et règlent des coups comme le **manʿ** (refuser une prémisse), le **naqḍ** (opposer un contre-exemple) et la **muʿāraḍa** (opposer une thèse contraire). On peut rapprocher ces coups de la sape, de la coupure et de la réfutation du premier chapitre, sans les identifier.",
+          t: "La tradition arabe a ses propres arts de la controverse : le **jadal** (voir le chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) ») et l'**ādāb al-baḥth wa-l-munāẓara** (règles de la recherche et de la controverse). Ses rôles (le sāʾil qui interroge, le mujīb qui répond) et ses coups (**manʿ**, refuser une prémisse ; **naqḍ**, opposer un contre-exemple à la preuve ; **muʿāraḍa**, prouver une thèse contraire) sont détaillés dans « Débattre : l'art de la controverse ». On peut rapprocher ces coups de la sape, de la coupure et de la réfutation du premier chapitre, sans les identifier.",
         },
       ],
     },
@@ -240,6 +248,11 @@ export const dialogue: Chapitre = {
           b: "def",
           titre: "une pratique avant une doctrine",
           t: "Quand Platon et Aristote parlent de « l'art d'interroger et de répondre », ils renvoient à une **pratique sociale** que leurs contemporains connaissent, comme lorsqu'ils parlent de la cité ou de la tragédie. Parler de « la dialectique d'Aristote » est donc aussi mal formé que de parler de « la tragédie d'Aristote » : Aristote a écrit une *Poétique*, théorie d'un fait culturel qui existait avant lui. Ce qui existe, c'est une pratique, et sur elle des **positions** : sophistique, socratique, platonicienne, aristotélicienne. Conséquence de méthode : on lit les *Topiques* comme la mise en système d'un usage existant, non comme l'invention d'un art.",
+        },
+        {
+          b: "rem",
+          titre: "une activité naturelle, comme la marche (Pelletier)",
+          t: "Yvan Pelletier tire la même leçon d'une autre image. La dialectique n'est pas un jeu artificiel comme les échecs, dont les règles créent l'activité : c'est une activité **naturelle**, comme la marche, que chacun pratique avant toute théorie. Jacques Brunschwig, traducteur des *Topiques*, y voyait plutôt l'art de gagner à un jeu qu'on ne pratique plus. Mais la marche peut devenir un art (celui de l'acteur, du mannequin, de l'alpiniste) sans cesser d'être naturelle : de même, les règles des *Topiques* n'inventent pas la démarche rationnelle, elles l'aident à s'accomplir, parce que la raison est faible, ses objets difficiles et les problèmes sans nombre. Le traité s'adresse donc à quiconque cherche à penser juste, non aux seuls joueurs d'une époque révolue.",
         },
         {
           b: "rem",
@@ -288,13 +301,69 @@ export const dialogue: Chapitre = {
           t: "À la fin du *Sophiste* (268b), Platon oppose deux manières de contredire : celle des grandes réunions, en longs discours devant une foule, et celle des réunions privées, qui coupe le discours en arguments brefs et contraint l'interlocuteur à se contredire lui-même. Cette seconde manière, que les dialogues socratiques illustrent, est celle de l'*elenchos* dialectique.",
         },
         {
+          b: "histoire",
+          titre: "Calliclès, ou le danger du long discours",
+          t: "Dans le *Gorgias* (505d-506a), Calliclès, las de répondre, propose à Socrate de mener seul la discussion, en se posant les questions et en y répondant lui-même. Socrate accepte, en citant le mot d'Épicharme (dire seul ce que deux hommes disaient), mais il en marque le danger : il demande à tous les présents de jouer en eux-mêmes le rôle du répondeur et de le contredire s'il s'accorde une proposition contraire au réel, car il ne parle pas en homme qui sait ; si son objecteur paraît avoir raison, il sera le premier à céder. Le danger est celui du long discours, où l'on laisse passer plus aisément une proposition inacceptable : celui qui veut tromper le préfère, alors que la conversation à demandes brèves garde au répondeur son rôle de gardien. Socrate se bat pour cette forme dans le *Protagoras* (334c-338e), où il menace de quitter la discussion plutôt que d'écouter de longues réponses. Ce qu'on en tire pour le rôle du répondeur est au chapitre « Le jeu dialectique : questionneur et répondant ».",
+        },
+        {
+          b: "h",
+          t: "Pourquoi un dialogue, et pourquoi une dispute ? La lecture de Pelletier",
+        },
+        {
+          b: "p",
+          t: "Pelletier relève les traits que tout lecteur reconnaît dans une recherche dialectique : un problème, des opinions admises d'emblée, un dialogue de demandes et de réponses, des arguments pour et contre, de la combativité, une discussion, des ruses pour cacher où l'on va. Les commentateurs y voient souvent un fouillis né d'accidents historiques. Il soutient au contraire que chacun de ces traits découle de la **matière** de la dialectique, l'endoxe : une opinion admise, mais non évidente, dont il faut demander si elle est bien admise. Le cœur de la thèse (pourquoi deux rôles) est exposé dans « Le jeu dialectique : questionneur et répondant », section « Un jeu à deux rôles » ; on ajoute ici ce qui en découle pour le dialogue, la dispute et l'enquête.",
+        },
+        {
+          b: "rem",
+          titre: "qui commande : le dialogue ou la demande ?",
+          t: "Carlo Augusto Viano reconnaît que la dialectique a son champ dans le dialogue, mais il semble penser que le désir d'entrer en dialogue amène à donner aux prémisses la forme de questions. Pelletier renverse l'ordre des causes : c'est le besoin d'interroger chaque proposition sur sa qualité d'opinion admise qui oblige le dialecticien à dialoguer, non l'envie de faire participer l'autre. Walter Ong le dit à sa façon (*Fighting for Life*, 1981) : le modèle de la relation dialectique n'est pas la contradiction sèche de la logique formelle, mais la conversation, où chaque énoncé de l'un demande à être précisé par l'autre.",
+        },
+        {
+          b: "def",
+          titre: "investigation permanente",
+          t: [
+            "La dialectique est **investigatrice** par nature : Aristote la dit propre à l'examen (*Topiques* I, 2, 101b3), et Pelletier l'appelle « sceptique » au sens premier du grec *skepsis*, l'examen. Elle ne tient jamais un argument qui tranche pour de bon : chacune de ses prémisses, si large que soit l'autorité qui la garantit, reste hors de l'évidence. Thomas d'Aquin décrit cet état d'une raison qui penche tout entière d'un côté de la contradiction, **avec la crainte de l'autre** (prologue de son commentaire des *Seconds Analytiques*). Cette crainte passe des prémisses à la conclusion : l'enquête reste ouverte, prête à reprendre sur demande.",
+            "C'est l'attitude d'un bon médecin devant un diagnostic probable : il soigne selon l'hypothèse la plus plausible, mais la révise si un symptôme nouveau apparaît. Ce n'est donc pas l'incrédulité du sceptique au sens courant : le dialecticien adhère fermement à ce qu'il a examiné, il reste seulement prêt à rouvrir le débat. Sainte-Beuve se disait sceptique au sens d'**examinateur** autant que de douteur. Quand tout a été dit pour et contre, le choix final revient à un jugement bien disposé (voir « Le jeu dialectique : questionneur et répondant », remarque « euphuia : le flair de l'esprit »).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "un regard désenchanté, et la réponse",
+          t: "Jacques Brunschwig, dans l'introduction de sa traduction des *Topiques*, juge que le dialogue n'est pas au cœur de la vocation de l'esprit : en dialogue, la question « que t'en semble ? » remplace « qu'en est-il ? », le vrai et le faux deviennent l'accepté et le refusé, et l'accord de l'autre est un frein plus qu'un progrès. Pelletier répond qu'on sous-estime alors la difficulté de la démonstration scientifique : on croit qu'elle occupe tout le travail du philosophe, et l'on prend pour du mépris chaque passage où Aristote distingue la dialectique de la science par son besoin de demander ses principes.",
+        },
+        {
+          b: "rem",
+          titre: "une lecture irénique, et la réponse de Pelletier",
+          t: [
+            "Viano prête aux *Topiques* un projet **irénique** (pacifique) : retrouver, sous les conventions du langage qui font naître l'incohérence et le conflit, des structures constantes tirées des choses (compatibilité, incompatibilité, implication). Les lieux du genre et de l'espèce (livre II) en seraient le cœur, et le discours idéal, qui énoncerait l'ordre nécessaire des genres et des espèces, rendrait la discussion inutile.",
+            "Pelletier y voit la tentation de simplifier la vie de la raison, comme si un seul instrument, le plus parfait, dispensait de tous les autres. La matière endoxale est **incohérente par nature** : elle vient de l'inclination de la raison, non des choses, et une opinion parfaitement admise peut être fausse. Or bien des opinions admises sont contraires entre elles (*Rhétorique* II, 25, 1402a33-34), et du faux on tire aussi bien du vrai que du faux. Sur toute question, il y a donc des prémisses admises pour établir et d'autres pour détruire : les arguments pour et contre, et la discussion, ne sont pas une maladresse qu'une méthode meilleure supprimerait.",
+            "Comme on argumente mal contre soi, l'objection d'un autre devient un « aiguillon » (Pierre Aubenque) : c'est le motif psychologique que « Le jeu dialectique : questionneur et répondant » présente avec Valéry. Quant à la combativité de la dialectique, elle tient à l'asymétrie entre détruire et établir (voir « Débattre : l'art de la controverse », remarque « pourquoi éprouver est plus facile que bâtir »).",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "le dialogue, artifice ou élément premier ?",
+          t: "René Schaerer (*La Question platonicienne*, 1938) oppose deux usages du dialogue écrit. Chez Pascal ou chez Hume, la forme dialoguée est un **artifice** qui donne de la vie à des idées arrêtées d'avance ; chez Platon, le dialogue est l'élément **premier**, et une idée n'y prend son sens que par sa place dans l'échange. Pelletier va plus loin : ce n'est pas un choix d'écrivain, c'est la nature de la matière endoxale qui rend le dialogue nécessaire.",
+        },
+        {
+          b: "piege",
+          titre: "l'illusion d'évidence",
+          t: "On croit souvent tenir une évidence là où l'on n'a qu'une opinion **confortable**. La plupart des gens adhèrent à leurs principes parce qu'ils s'y sentent à l'aise (sur ce signe, voir « La dialectique d'Aristote : endoxe, problème, instruments », remarque « le signe et la chose signifiée »), puis invoquent une évidence qu'ils n'ont pas et leur accordent trop de certitude. Le progrès de la raison suit alors un mouvement de balancier : un **dogmatisme** de départ, puis, après quelques désillusions, un **scepticisme** désabusé qui ne croit plus à rien. On croit aussi avoir résolu une question par l'évidence quand on n'a obtenu qu'un accord entre des notions familières. Platon le dit sans ménagement : les opinions sans science, même les meilleures, sont aveugles (*République* VI, 506c). Le remède n'est ni de tout croire ni de tout rejeter : c'est de savoir qu'on est sur le terrain de l'opinion admise, et de la mettre à l'épreuve, ce que fait la dialectique.",
+        },
+        {
+          b: "rem",
+          titre: "se contenter du probable ?",
+          t: "Descartes ne voulait s'occuper que des objets dont on peut acquérir une connaissance certaine et indubitable (*Règles pour la direction de l'esprit*, II). Aristote est plus réaliste : mieux vaut entrevoir un peu des choses les plus hautes que connaître en détail des choses de peu (*Parties des animaux* I, 5), et l'homme cultivé ne demande en chaque matière que la rigueur qu'elle comporte (*Éthique à Nicomaque* I, 1094b). Refuser tout argument qui n'est pas une démonstration laisserait sans réponse la plupart des questions qui nous importent : la dialectique est la manière raisonnable de s'en occuper, sans prendre l'opinion pour une science.",
+        },
+        {
           b: "h",
           t: "Quelques autres repères",
         },
         {
           b: "cartes",
           items: [
-            { titre: "La division (diairesis)", t: "Platon en fait, dans le *Sophiste* et le *Politique*, la méthode qui partage un genre en espèces par des différences successives. Elle compte pour lui parmi les parties de l'art dialectique (*Phèdre* 265d-266b : rassembler et diviser). Les spécialistes discutent son statut : partie de la dialectique, ou simple logique de classification ? À rapprocher de la définition par genre et différence." },
+            { titre: "Socrate et la définition", t: "Aristote attribue à Socrate les raisonnements inductifs et la recherche de définitions universelles (*Métaphysique* M, 4, 1078b17-30). Socrate cherchait l'essence parce qu'elle est le point de départ des raisonnements : la dialectique n'était pas encore assez forte, dit Aristote, pour examiner les contraires sans partir de l'essence." },
+            { titre: "La division (diairesis)", t:"Platon en fait, dans le *Sophiste* et le *Politique*, la méthode qui partage un genre en espèces par des différences successives. Elle compte pour lui parmi les parties de l'art dialectique (*Phèdre* 265d-266b : rassembler et diviser). Les spécialistes discutent son statut : partie de la dialectique, ou simple logique de classification ? À rapprocher de la définition par genre et différence." },
             { titre: "Le danger de l'elenchos (République VII)", t: "Platon (537d-539d) met en garde contre la discussion confiée trop tôt aux jeunes gens : ils retournent l'*elenchos* en jeu de contradiction et finissent par douter de tout. Le *Gorgias* met en scène l'opposition de la rhétorique (flatterie, selon Socrate) et de la dialectique (examen de l'interlocuteur)." },
             { titre: "Les stoïciens", t: "Ils font de la dialectique, avec la rhétorique, une partie de la logique, elle-même partie de la philosophie, aux côtés de la physique et de l'éthique. L'idée de la réduction à l'impossible d'Aristote y est reprise sous une forme propositionnelle (voir « La logique des stoïciens »)." },
             { titre: "Une dialectique cynique", t: "Œnomaüs de Gadara (IIᵉ siècle de notre ère), philosophe cynique, s'attaque aux oracles et à la divination par une argumentation dialectique, dont Eusèbe de Césarée conserve des extraits : la dialectique n'est pas réservée aux écoles platonicienne et péripatéticienne." },
@@ -725,6 +794,7 @@ export const dialogue: Chapitre = {
             "Sophisme (conception pragmatique) : coup fautif qui viole une règle de la discussion critique tout en paraissant correct.",
             "Dialectique aristotélicienne : répondeur et demandeur ; obligationes : concedo, nego, dubito.",
             "Pourquoi la dialectique ? Pratique sociale née avec la rhétorique et la science (Wolff) ; deux rôles séparés, accord de l'autre comme seul garant du vrai.",
+            "Pourquoi un dialogue et une dispute ? Parce qu'il faut demander si une opinion est admise, et que les opinions admises se contredisent (Pelletier) : l'investigation reste ouverte, et la première demande (le problème) diffère des suivantes (les prémisses).",
             "Logique dialogique : P a une stratégie gagnante ssi la formule est valide ; règle formelle ; règle intuitionniste contre règle classique.",
             "Jeux de preuve : accepter un argument, c'est gagner un jeu d'attaques et de défenses ; l'arbre de dialogue marque U et D.",
             "Dialectique comparative (Panis) : exposée dans le chapitre « Justifier une thèse : de la preuve à la démonstration dialectique » ; la discussion rationnelle qui éprouve ses résultats, dans « Débattre : l'art de la controverse ».",
@@ -897,6 +967,40 @@ export const dialogue: Chapitre = {
     vf("w13", 2, ["types", "situation-arg"], "En négociation, une menace est un coup nécessairement fautif, comme dans une persuasion.", false, "Dans une persuasion, la menace viole la règle de liberté. En négociation, où l'on traite d'intérêts, offres, récompenses et menaces sont des coups admis : on juge un coup par le dialogue où il se joue."),
     acc("w14", 3, ["arbre-dialogue"], cad("abcdef", "ba ca db ec fd"), "a", "base", "sceptique"),
     acc("w15", 3, ["arbre-dialogue"], cad("abcde", "ba ca db ec"), "a", "base", "sceptique"),
-    nb("w16", 4, ["arbre-dialogue"], "Dans l'arbre de dialogue de a pour le cadre « b et c attaquent a ; d attaque b ; e attaque c ; f attaque d », combien de nœuds sont marqués U ?", 3, "Les feuilles e et f sont U ; d (fils U : f) est D ; c (fils U : e) est D ; b, dont le seul fils d est D, est U ; a, qui a un fils U (b), est D. Les nœuds U sont e, f et b : trois."),
+    qcm("g35", 2, ["niveaux-demande"], "Sur quoi porte, de préférence, la première demande d'un dialogue dialectique ?", [
+      o("Sur un problème où l'opinion ne penche d'aucun côté, ou dont les arguments s'équilibrent.", "La première demande fixe l'objet de la recherche (Topiques I, 11) ; le répondeur y choisit sa branche en partie au flair.", true),
+      o("Sur une prémisse que tous admettent.", "C'est le cas des demandes suivantes, qui fournissent les prémisses du raisonnement."),
+      o("Sur la conclusion que le demandeur veut obtenir.", "On ne demande jamais la conclusion : on l'énonce une fois les prémisses accordées."),
+    ]),
+    vf("g36", 3, ["niveaux-demande"], "Selon Robinson, les questions secondaires du Socrate des premiers dialogues sont tournées de façon que la réponse naturelle soit « oui ».", true, "Après la question première, vraiment douteuse, viennent des questions dont la réponse paraît évidente, qu'on ne refuse guère sans paraître déraisonnable : c'est la marche d'escalier du contre-interrogatoire."),
+    qcm("g37", 2, ["investigation"], "Pourquoi l'investigation dialectique reste-t-elle « permanente » ?", [
+      o("Parce que ses prémisses, admises mais non évidentes, laissent toujours la crainte que l'autre branche soit la vraie, et que cette crainte passe à la conclusion.", "Aucun argument dialectique ne tranche pour de bon : l'enquête reste prête à reprendre.", true),
+      o("Parce que le dialecticien doute de tout et n'adhère à rien.", "Il adhère fermement à ce qu'il a examiné ; il reste seulement prêt à rouvrir le débat."),
+      o("Parce que les règles du jeu interdisent de conclure.", "On conclut bien ; mais la conclusion garde la fragilité de ses prémisses."),
+    ]),
+    vf("g38", 3, ["investigation"], "Être « sceptique » au sens où Pelletier le dit de la dialectique, c'est refuser d'adhérer à quoi que ce soit.", false, "Il prend le mot au sens de l'examen (skepsis) : le dialecticien examine, adhère à ce qu'il a examiné, et reste prêt à rouvrir la question. Le sceptique au sens courant, qui ne croit à rien, est autre chose."),
+    qcm("g39", 4, ["investigation"], "Un étudiant déclare « évidente » une thèse qu'il trouve seulement confortable. Quel danger Pelletier décrit-il ?", [
+      o("Un dogmatisme de départ, que quelques désillusions changent en scepticisme désabusé.", "Prendre l'aise pour l'évidence donne trop de certitude ; la déception fait ensuite douter de tout.", true),
+      o("Aucun : une thèse confortable est toujours vraie.", "Le confort signale une opinion admise, non une vérité établie."),
+      o("Qu'il devienne trop exigeant envers les démonstrations.", "C'est l'inverse : il croit tenir une évidence qu'il n'a pas."),
+    ]),
+    qcm("g40", 3, ["dispute"], "Selon Pelletier, qu'est-ce qui oblige le dialecticien à dialoguer ?", [
+      o("Le besoin de demander, pour chaque proposition, si elle est vraiment admise.", "La matière endoxale n'est pas évidente : il faut faire juger son endoxalité, ce qui demande un autre que soi.", true),
+      o("Le désir de faire participer l'autre, qui pousse à mettre les prémisses en questions.", "C'est l'ordre des causes que Pelletier reproche à Viano : il le renverse."),
+      o("Le goût de la victoire.", "La dispute ne cause pas le dialogue, elle en découle ; et la victoire n'est pas le but de l'investigation."),
+    ]),
+    qcm("g41", 3, ["dispute"], "Dans le Gorgias, quand Calliclès propose à Socrate de mener seul la discussion, que demande Socrate aux présents ?", [
+      o("De jouer en eux-mêmes le rôle du répondeur et de le contredire s'il s'accorde une proposition contraire au réel.", "Parler seul fait perdre le contrôle qu'exerce le répondeur ; Socrate le confie à tous, en silence.", true),
+      o("De se taire jusqu'à la fin de son exposé.", "Il invite au contraire à l'objection : il sera le premier à céder à un objecteur qui a raison."),
+      o("De voter pour la thèse la mieux défendue.", "Il ne s'agit pas de voter, mais d'examiner ensemble ce qui est vrai."),
+    ]),
+    qcm("g42", 4, ["dispute"], "Pourquoi, selon Pelletier, une méthode meilleure ne supprimerait-elle pas la discussion, comme l'espère la lecture irénique de Viano ?", [
+      o("Parce que la matière endoxale est incohérente par nature : bien des opinions admises sont contraires entre elles, d'où des arguments pour et contre sur toute question.", "Une opinion admise peut être fausse, et du faux on tire du vrai comme du faux : le conflit vient de la matière, non d'une maladresse.", true),
+      o("Parce que les lieux du genre et de l'espèce sont faux.", "Pelletier ne les rejette pas ; il refuse qu'un seul instrument dispense de tous les autres."),
+      o("Parce que les interlocuteurs sont toujours de mauvaise foi.", "La mauvaise foi aggrave le conflit sans en être la source : même entre partenaires sincères, les opinions admises se contredisent."),
+    ]),
+    vf("g43", 3, ["dispute"], "Pour Schaerer, le dialogue n'est chez Platon qu'un artifice destiné à rendre vivantes des idées arrêtées d'avance.", false, "C'est ce qu'il dit de Pascal et de Hume. Chez Platon, le dialogue est l'élément premier, et une idée n'y prend son sens que par sa place dans l'échange."),
+    vf("w17", 2, ["wolff-pratique"], "Pour Pelletier, la dialectique est un jeu artificiel, comme les échecs, dont les règles créent l'activité.", false, "C'est une activité naturelle, comme la marche, que chacun pratique avant toute théorie ; ses règles l'aident à s'accomplir sans l'inventer. C'est Brunschwig qui y voyait l'art d'un jeu qu'on ne pratique plus."),
+    nb("w16", 4, ["arbre-dialogue"],"Dans l'arbre de dialogue de a pour le cadre « b et c attaquent a ; d attaque b ; e attaque c ; f attaque d », combien de nœuds sont marqués U ?", 3, "Les feuilles e et f sont U ; d (fils U : f) est D ; c (fils U : e) est D ; b, dont le seul fils d est D, est U ; a, qui a un fils U (b), est D. Les nœuds U sont e, f et b : trois."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

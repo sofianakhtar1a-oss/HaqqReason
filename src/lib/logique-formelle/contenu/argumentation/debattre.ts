@@ -34,6 +34,8 @@ export const debattre: Chapitre = {
     { id: "rationnelle", nom: "La discussion rationnelle : engagement de toute thèse, conditions idéales, bénéfices, issues, cercle vicieux, limites" },
     { id: "vertus", nom: "Les vertus du débatteur honnête et les remèdes à la faillibilité" },
     { id: "livre8", nom: "Le vocabulaire grec de la stratégie dialectique (Topiques VIII)" },
+    { id: "contester", nom: "Contester un acte de parole : vérité, sincérité, convenance, intelligibilité" },
+    { id: "socio", nom: "Apprendre en confrontant : Vygotski et le conflit socio-cognitif" },
   ],
   sections: [
     {
@@ -55,12 +57,12 @@ export const debattre: Chapitre = {
         },
         {
           b: "def",
-          titre: "munāẓara (مناظرة)",
+          titre: "munāẓara",
           t: "Dans la tradition arabe, les manuels définissent la **munāẓara** comme le regard attentif (naẓar) que **deux parties** portent, chacune de son côté, sur le **rapport entre deux choses**, afin de **faire apparaître la vérité**. La définition porte déjà son éthique : le but n'est pas de vaincre, mais que le vrai se montre. À côté d'elle, le **jadal** désigne l'art de l'argumentation à partir de ce qui est admis (voir le chapitre « Les cinq arts » de la logique « La logique arabe classique (manṭiq) »), qu'on loue ou qu'on blâme selon son but ; et le **mirāʾ**, la chicane, est ce que les moralistes condamnent.",
         },
         {
           b: "p",
-          t: "Pourquoi débattre, si l'on sait qu'on ne convainc presque jamais l'adversaire ? Parce que le débat sert d'**épreuve** : John Stuart Mill soutient, dans *De la liberté* (1859), qu'une opinion qu'on n'a jamais eu à défendre contre une objection véritable se fige en dogme, et que celui qui ne connaît que son côté de la question n'en connaît guère. On débat aussi pour le **tiers** qui écoute, et pour **clarifier** : on sort d'un bon débat en sachant mieux **pourquoi** on pense ce qu'on pense, et **où** passe le désaccord.",
+          t: "Pourquoi débattre, si l'on sait qu'on ne convainc presque jamais l'adversaire ? Parce que le débat sert d'**épreuve** : une opinion qu'on n'a jamais eu à défendre contre une objection véritable se fige en dogme (c'est l'argument de John Stuart Mill, détaillé dans la section « La discussion rationnelle : conditions, bénéfices, limites »). On débat aussi pour le **tiers** qui écoute, et pour **clarifier** : on sort d'un bon débat en sachant mieux **pourquoi** on pense ce qu'on pense, et **où** passe le désaccord.",
         },
         {
           b: "piege",
@@ -97,7 +99,7 @@ export const debattre: Chapitre = {
         },
         {
           b: "def",
-          titre: "taḥrīr maḥall al-nizāʿ (تحرير محل النزاع)",
+          titre: "taḥrīr maḥall al-nizāʿ",
           t: "En arabe, **taḥrīr maḥall al-nizāʿ** signifie « préciser le lieu du litige » : on reformule l'affirmation de l'un et la négation de l'autre jusqu'à ce que **les deux disent** : « c'est bien là que nous divergeons ». Les juristes et les théologiens en font la **première étape** de toute discussion. La méthode tient en trois gestes : (1) **préciser les termes** (demander ce que veut dire un mot ambigu, c'est l'istifsār) ; (2) **lister ce qui est déjà admis** par les deux et l'écarter ; (3) **formuler** en une phrase la question qui reste.",
         },
         {
@@ -120,6 +122,14 @@ export const debattre: Chapitre = {
           t: "Platon formule l'exigence dans le *Sophiste* (218b-c). Avant d'enquêter sur le sophiste, l'Étranger propose d'en chercher une **définition** : on n'a en commun que le nom, et il faut s'entendre sur la chose par une définition plutôt que sur le nom seul. C'est l'ordre du désaccord verbal : on vérifie d'abord qu'on parle de la même chose.",
         },
         {
+          b: "rem",
+          titre: "sur quoi porte le « non » ?",
+          t: [
+            "Un même « non » peut viser quatre choses. Habermas, que Panis reprend, prend l'exemple de l'énoncé « Le Président est malade » : on peut en contester le **contenu** (« non, il n'est pas malade » : la vérité), la **sincérité** (« vous savez bien que c'est faux »), la **convenance** (« cela ne se dit pas en public » : la justesse de l'acte) ou l'**intelligibilité** (« je ne comprends pas ce que vous dites »).",
+            "Pour le débatteur, c'est un outil de taḥrīr : avant de répondre, demande-toi lequel des quatre on te conteste, car chacun appelle une autre réponse (un fait, un gage de bonne foi, la justification de l'acte, une reformulation). Répondre par des faits à qui met en doute ta sincérité, c'est répondre à côté. La méthode est exposée dans « Construire un argument » (exemple « repérer une prétention : de combien de façons peut-on dire non ? ») et sa théorie dans le chapitre « Actes de langage, implicature et communication » (espace « Philosophie »).",
+          ],
+        },
+        {
           b: "piege",
           titre: "changer d'état de cause en cours de route",
           t: "Qui passe de « je ne l'ai pas fait » à « c'était justifié » a changé de terrain : la défense a glissé du fait à la qualité, ce qui peut valoir aveu du fait. À l'inverse, répondre par une question de **valeur** (« mais c'était pour la bonne cause ») à une question de **fait** (« l'as-tu fait ? ») est une manière d'esquiver. Repère le glissement en demandant : « parlons-nous de ce qui **est**, de la façon dont on doit **l'appeler**, ou de ce qui est **juste** ? »",
@@ -133,6 +143,20 @@ export const debattre: Chapitre = {
         {
           b: "p",
           t: "Les « règles de la recherche et de la controverse » (**ādāb al-baḥth wa-l-munāẓara**) forment une discipline propre de la tradition islamique. Issue des pratiques du jadal juridique et théologique, elle est enseignée dans les madrasas et fait l'objet de **petits manuels** abondamment commentés. Le chapitre « Dialogue et dialectique » en donne l'aperçu ; on détaille ici les coups, un par un, parce qu'ils forment un véritable **mode d'emploi du débat**.",
+        },
+        {
+          b: "p",
+          t: "L'idée de départ tient en une phrase : **celui qui affirme doit prouver ; celui qui doute peut se contenter de demander**. Tu la pratiques déjà sans le savoir.",
+        },
+        {
+          b: "ex",
+          titre: "la charge de la preuve à la maison",
+          t: [
+            "Ta sœur : « C'est toi qui as fini le chocolat. » Elle **affirme** : c'est à elle de prouver. Tu peux te contenter de demander : « Qu'est-ce qui te le fait dire ? »",
+            "Elle répond : « L'emballage est dans ta corbeille. » Elle a donné une raison. Tu peux la **refuser** sans rien prouver : « Je n'accorde pas que cela prouve que je l'ai mangé : je l'ai ramassé dans la cuisine pour le jeter. » Tu n'as pas démontré ton innocence ; tu as rendu sa raison douteuse, et c'est à elle de la renforcer.",
+            "Si tu lances : « C'est notre cousin qui l'a fini dimanche ! », tout change : tu **affirmes** à ton tour, et c'est à toi de prouver.",
+            "Les manuels de munāẓara nomment ces gestes : réclamer la preuve d'une thèse avancée sans preuve, refuser une prémisse en donnant un appui (manʿ avec sanad), établir la thèse contraire (muʿāraḍa) ; tu aurais aussi pu demander une précision de sens (istifsār : « fini, tout le paquet ? »). La règle qui les relie : **la charge de la preuve suit le rôle**. On les reprend ci-dessous, un par un ; la charge de la preuve en général (présomption, renversement abusif) est traitée dans « Réfuter et répondre aux objections ».",
+          ],
         },
         {
           b: "histoire",
@@ -154,9 +178,9 @@ export const debattre: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Istifsār : demander des précisions", t: "Faire préciser le sens d'un mot ambigu ou la portée d'un énoncé, avant de juger. Aucune charge. C'est le premier geste du taḥrīr." },
-            { titre: "Manʿ (منع) : refuser et demander la preuve", t: "Dire de l'une des prémisses : « je ne l'accorde pas » (lā nusallim). Le questionneur **n'a pas à prouver le contraire** ; c'est au répondant de justifier. Il peut ajouter un **sanad** (appui) : une raison, un exemple qui rend la prémisse douteuse, sans prétendre établir sa négation." },
-            { titre: "Naqḍ (نقض) : montrer que la preuve ne prouve pas", t: "Montrer que la preuve est **présente** là où la conclusion est **fausse** : la preuve produit alors un résultat qu'on sait faux, donc elle est défectueuse. La **réfutation globale** (naqḍ ijmālī) établit seulement que la preuve ne peut pas être bonne, sans dire où elle pèche ; certains auteurs parlent de **réfutation détaillée** (naqḍ tafṣīlī) quand on désigne la prémisse fautive, ce que d'autres rangent sous le manʿ (voir la remarque suivante)." },
-            { titre: "Muʿāraḍa (معارضة) : la contre-preuve", t: "Établir par **sa propre preuve** la thèse contraire, ou une thèse incompatible avec celle du répondant. La charge de la preuve passe alors au questionneur, devenu à son tour prétendant. On connaît aussi le **retournement** (qalb) : montrer que la preuve même du répondant prouve le contraire de ce qu'il veut." },
+            { titre: "Manʿ (« refus ») : refuser et demander la preuve", t: "Dire de l'une des prémisses : « je ne l'accorde pas » (lā nusallim). Le questionneur **n'a pas à prouver le contraire** ; c'est au répondant de justifier. Il peut ajouter un **sanad** (appui) : une raison, un exemple qui rend la prémisse douteuse, sans prétendre établir sa négation." },
+            { titre: "Naqḍ (« démolition ») : montrer que la preuve ne prouve pas", t:"Montrer que la preuve est **présente** là où la conclusion est **fausse** : la preuve produit alors un résultat qu'on sait faux, donc elle est défectueuse. La **réfutation globale** (naqḍ ijmālī) établit seulement que la preuve ne peut pas être bonne, sans dire où elle pèche ; certains auteurs parlent de **réfutation détaillée** (naqḍ tafṣīlī) quand on désigne la prémisse fautive, ce que d'autres rangent sous le manʿ (voir la remarque suivante)." },
+            { titre: "Muʿāraḍa (« opposition ») : la contre-preuve", t:"Établir par **sa propre preuve** la thèse contraire, ou une thèse incompatible avec celle du répondant. La charge de la preuve passe alors au questionneur, devenu à son tour prétendant. On connaît aussi le **retournement** (qalb) : montrer que la preuve même du répondant prouve le contraire de ce qu'il veut." },
           ],
         },
         {
@@ -176,10 +200,15 @@ export const debattre: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "pourquoi éprouver est plus facile que bâtir",
+          t: "Les deux rôles ne sont pas également difficiles. Pour savoir si un prototype de voiture est sûr, on le lance contre un mur ; pour savoir si une assiette est solide, on essaie de la casser ; c'est dans l'épreuve qu'on voit si un ami est fidèle. Une chose n'est bonne que si **tout** en elle l'est, et un seul défaut suffit à la rendre mauvaise : l'adage scolastique dit *bonum ex integra causa, malum ex quocumque defectu*, que Pelletier abrège en *bonum ex omnibus, malum ex uno*. Il en va de même d'une thèse universelle (« tout X est Y ») : l'établir demande une preuve qui couvre tous les cas, un seul cas contraire la renverse (c'est le naqḍ). Le questionneur, qui n'a qu'à trouver une faille, porte donc une charge plus légère que le répondant, qui doit tout couvrir. La preuve logique de cette asymétrie est donnée dans « La dialectique d'Aristote : endoxe, problème, instruments » de la syllogistique (théorème « asymétrie de la preuve »).",
+        },
+        {
           b: "cartes",
           items: [
-            { titre: "Mukābara (مكابرة) : l'obstination sans raison", t: "Refuser ce qui est **évident**, ou répéter « je n'accorde pas » à chaque phrase sans appui, pour retarder. Le manʿ d'une évidence première est une faute : il bloque la discussion au lieu de l'éclairer." },
-            { titre: "Ghaṣb (غصب) : l'usurpation du rôle", t: "Sortir de son rôle pour prendre celui de l'autre, par exemple le questionneur qui se met à bâtir une thèse sans passer par la forme réglée de la contre-preuve, ou le répondant qui renverse la discussion et pose les questions. Le détail des cas varie selon les auteurs ; le principe est que **la charge de la preuve suit le rôle**." },
+            { titre: "Mukābara : l'obstination sans raison", t:"Refuser ce qui est **évident**, ou répéter « je n'accorde pas » à chaque phrase sans appui, pour retarder. Le manʿ d'une évidence première est une faute : il bloque la discussion au lieu de l'éclairer." },
+            { titre: "Ghaṣb : l'usurpation du rôle", t:"Sortir de son rôle pour prendre celui de l'autre, par exemple le questionneur qui se met à bâtir une thèse sans passer par la forme réglée de la contre-preuve, ou le répondant qui renverse la discussion et pose les questions. Le détail des cas varie selon les auteurs ; le principe est que **la charge de la preuve suit le rôle**." },
           ],
         },
         {
@@ -389,6 +418,7 @@ export const debattre: Chapitre = {
             "« Qu'une trottinette abandonnée sur un trottoir gêne le passage ? » Oui.",
             "« Qu'à ce jour, aucune mesure ne garantit qu'elles soient rangées ? » Non, pas à ma connaissance.",
             "Le discours reprend alors : « mon adversaire a **admis** que la sécurité des piétons compte, que ces engins gênent le passage et qu'aucune mesure ne garantit leur rangement. »",
+            "Socrate procède déjà ainsi : après la question qui fait vraiment problème, des questions secondaires dont la réponse naturelle est « oui » (voir « Dialogue et dialectique », remarque « deux niveaux de demande »).",
           ],
         },
         {
@@ -398,16 +428,12 @@ export const debattre: Chapitre = {
         {
           b: "def",
           titre: "dilemme",
-          t: "Un **dilemme** met l'adversaire devant une alternative dont chaque branche lui coûte : « Ou bien A, et alors C₁ ; ou bien non-A, et alors C₂. » Il n'est probant que si **l'alternative est complète** (aucune troisième voie) et si **chaque branche mène bien** à sa conséquence. Une alternative incomplète est un **faux dilemme** (voir « Les sophismes : les reconnaître, y répondre »). C'est le cas simple du sabr wa taqsīm, où l'on énumère toutes les branches.",
-        },
-        {
-          b: "p",
-          t: "Les parades (passer entre les cornes, saisir le dilemme par les cornes, bâtir un contre-dilemme, ou assumer une branche) sont développées dans le chapitre « Réfuter et répondre aux objections » ; on y trouve aussi l'histoire du procès de Protagoras.",
+          t: "Un **dilemme** met l'adversaire devant une alternative dont chaque branche lui coûte : « Ou bien A, et alors C₁ ; ou bien non-A, et alors C₂. » Ses deux conditions (une alternative **complète**, des branches qui **mènent bien** à leur conséquence), ses parades et l'histoire du procès de Protagoras sont dans « Réfuter et répondre aux objections », section « Le dilemme et ses parades » ; le faux dilemme, dans « Les sophismes : les reconnaître, y répondre ». On retient ici que le dilemme est le cas simple du sabr wa taqsīm, où l'on énumère toutes les branches.",
         },
         {
           b: "piege",
           titre: "la question complexe",
-          t: "« As-tu cessé de tricher ? » contient une **présupposition** (tu as triché) : répondre « oui » ou « non » l'accepte. Quand on te pose une question fermée dont le présupposé est contestable, **refuse la forme** : « Je ne peux pas répondre par oui ou par non, car la question suppose que… ; ce n'est pas le cas. » Dans la munāẓara, c'est un manʿ porté sur la question.",
+          t: "« As-tu cessé de tricher ? » présuppose ce qui est en litige (tu as triché), et toute réponse par oui ou par non l'accepte : c'est la question piège décrite dans « Les sophismes : les reconnaître, y répondre ». En contre-interrogatoire, la parade est de **refuser la forme** : « Je ne peux pas répondre par oui ou par non, car la question suppose que… ; ce n'est pas le cas. » Dans la munāẓara, c'est un manʿ porté sur la question.",
         },
         {
           b: "h",
@@ -543,6 +569,11 @@ export const debattre: Chapitre = {
         },
         {
           b: "rem",
+          titre: "un appui en psychologie : on apprend en confrontant",
+          t: "Ces gains ont un écho en psychologie du développement. Pour Lev Vygotski (*Pensée et langage*, 1934), ce que l'enfant fait d'abord **avec** les autres, il apprend ensuite à le faire **seul** : la pensée se forme dans l'échange avant de devenir réflexion intérieure, et l'enfant progresse surtout avec l'aide d'un partenaire plus avancé, adulte ou camarade (c'est sa « zone proximale de développement »). Les travaux sur le **conflit socio-cognitif** (Willem Doise, Gabriel Mugny, Anne-Nelly Perret-Clermont, à partir des années 1970) montrent qu'on progresse aussi **entre égaux**, quand deux réponses différentes doivent être confrontées puis accordées. Panis s'appuie sur la synthèse de Michel Gilly (1995), qui étend ainsi l'idée de Vygotski au-delà de la relation dissymétrique entre l'adulte et l'enfant. La confrontation des points de vue n'est donc pas seulement une procédure de preuve : c'est aussi la manière dont la raison se forme.",
+        },
+        {
+          b: "rem",
           titre: "trois issues, dont une négative",
           t: "Un débat peut aboutir à un **accord**, à un **désaccord reconnu**, ou à une **indécision reconnue** (« nous n'avons pas assez d'arguments pour trancher »). Ce résultat négatif n'est pas un échec s'il fait consensus. Même sans victoire, on apprend : selon Boyer, cité par Panis, un nouveau problème, un point de vue, une conséquence inaperçue, et la logique interne du débat éclaire mes propres convictions.",
         },
@@ -555,7 +586,7 @@ export const debattre: Chapitre = {
           num: true,
           items: [
             "Une opinion vraie, mais jamais contestée, est tenue comme un **préjugé** : on n'en comprend pas les fondements.",
-            "Qui a cherché toutes les objections et tenu sa position contre tous les contradicteurs peut se fier à son jugement.",
+            "Qui a cherché toutes les objections et tenu sa position contre tous les contradicteurs peut se fier à son jugement ; celui qui ne connaît que son côté de la question n'en connaît guère.",
             "**Donc** la confiance justifiée vient de la discussion, même pour une opinion vraie.",
           ],
         },
@@ -735,6 +766,11 @@ export const debattre: Chapitre = {
       o("Il demande des précisions sur un mot ambigu.", "Cela relève de la bonne foi, pas d'une faute."),
     ]),
     vf("d42", 1, ["rationnelle"], "Un débat qui s'achève sur « nous n'avons pas assez d'arguments pour trancher » est un échec, même si les deux parties le reconnaissent.", false, "Une indécision reconnue est une issue légitime, au même titre que l'accord ou le désaccord reconnu : ce n'est pas un échec si elle fait consensus, et l'on peut y apprendre un nouveau problème ou une conséquence inaperçue."),
+    qcm("d60", 1, ["roles", "man"], "Ta sœur affirme que tu as fini le chocolat ; tu lui demandes seulement : « Qu'est-ce qui te le fait dire ? » Qui doit prouver ?", [
+      o("Ta sœur, puisqu'elle a affirmé.", "Celui qui affirme porte la charge de la preuve ; demander une raison n'engage à rien.", true),
+      o("Toi, puisque tu dois montrer ton innocence.", "Tu n'as rien affirmé : demander « qu'est-ce qui te le fait dire ? », c'est seulement réclamer la preuve."),
+      o("Personne : dans une dispute de famille, il n'y a pas de charge de la preuve.", "La règle vaut partout où l'on avance une thèse : qui affirme doit pouvoir la soutenir."),
+    ]),
     // Niveau 2
     qcm("d8", 2, ["etats"], "Dans un débat, X dit : « Ce n'est pas un vol, c'est un emprunt. » Quel état de cause est en jeu ?", [
       o("Le fait.", "X ne nie pas que l'objet ait été pris."),
@@ -779,6 +815,18 @@ export const debattre: Chapitre = {
       o("Le courage, ou esprit de compétition.", "Il pousse à affronter les meilleurs adversaires plutôt qu'à choisir des cibles faciles.", true),
       o("L'humilité.", "Elle consiste à décrire exactement ses propres problèmes et à admettre qu'ils sont résolus ailleurs."),
     ]),
+    qcm("d61", 2, ["roles", "muaraada"], "Dans la même dispute, tu lances : « C'est notre cousin qui l'a fini dimanche ! » Que s'est-il passé ?", [
+      o("Tu as affirmé une thèse à ton tour : comme dans une muʿāraḍa, c'est maintenant à toi de la prouver.", "En avançant ta propre thèse, tu changes de rôle : la charge de la preuve suit le rôle.", true),
+      o("Tu as fait un manʿ : tu n'as toujours rien à prouver.", "Le manʿ se contente de refuser une prémisse ; ici, tu affirmes un fait nouveau, qu'il faut établir."),
+      o("Tu as demandé une précision (istifsār).", "Tu ne demandes rien : tu affirmes."),
+    ]),
+    qcm("d63", 2, ["contester"], "En plein débat, ton adversaire lance : « Vous ne croyez pas vous-même ce que vous dites. » Que conteste-t-il ?", [
+      o("Ta sincérité.", "Il ne dit pas que ta thèse est fausse : il dit que tu ne la penses pas. C'est la prétention à la sincérité qui est visée.", true),
+      o("La vérité de ta thèse.", "Il n'a rien dit du contenu : une thèse peut être vraie même dite par quelqu'un qui n'y croit pas."),
+      o("L'intelligibilité de ce que tu dis.", "Il a compris ce que tu dis ; c'est ton engagement qu'il met en doute."),
+      o("La convenance de ton propos.", "Il ne dit pas que cela ne se dit pas ; il dit que tu ne le penses pas."),
+    ]),
+    vf("d65", 2, ["socio"], "Selon Vygotski, une capacité de pensée apparaît d'abord chez l'enfant seul, et ce n'est qu'ensuite qu'il l'exerce avec les autres.", false, "C'est l'inverse : ce que l'enfant fait d'abord avec les autres, dans l'échange, il apprend ensuite à le faire seul. La pensée se forme dans le dialogue avant de devenir réflexion intérieure."),
     // Niveau 3
     qcm("d16", 3, ["naqd"], "Pour réfuter la preuve « ce qui plaît aux foules est vrai, donc cela est vrai », tu réponds : « avec cette forme, on prouverait que telle erreur répandue est vraie. » Sans désigner de prémisse. Quel coup ?", [
       o("Un naqḍ global (ijmālī).", "Tu montres que la forme de la preuve engendrerait un résultat faux, sans dire où elle pèche.", true),
@@ -859,6 +907,17 @@ export const debattre: Chapitre = {
       o("Parce qu'il faut prévoir la suite sans temps de réflexion.", "Pris à froid, le défaut se voit sans peine ; sous la question, on n'a pas le temps de le chercher.", true),
       o("Parce qu'un raisonnement pris à froid est toujours valide.", "Il peut être fautif : c'est justement à loisir qu'on repère la faille."),
       o("Parce que l'interrogateur a toujours raison.", "Aucune règle ne donne raison à l'interrogateur."),
+    ]),
+    vf("d62", 3, ["roles", "naqd"], "Pour renverser la thèse « tous les élèves de la classe ont rendu leur devoir », il faut autant de preuves que pour l'établir.", false, "Un seul élève qui n'a pas rendu son devoir suffit à la renverser, alors que l'établir demande de vérifier chaque élève. Détruire une thèse universelle est plus facile que l'établir : c'est pourquoi le questionneur, qui cherche une faille, porte une charge plus légère que le répondant."),
+    qcm("d64", 3, ["contester", "nizaa"], "À l'annonce « Le Président est malade », quelqu'un répond : « Cela ne se dit pas en public. » Quelle réponse vise juste ?", [
+      o("Montrer pourquoi il est légitime, ici, de le dire (par exemple : les citoyens doivent savoir qui exerce le pouvoir).", "La contestation porte sur la convenance de l'acte, non sur sa vérité : c'est la justification de l'acte qu'il faut donner.", true),
+      o("Produire le bulletin de santé qui prouve la maladie.", "C'est répondre à une contestation du contenu, que personne n'a faite : on répond à côté."),
+      o("Répéter la phrase plus lentement.", "Ce serait répondre à une contestation de l'intelligibilité, qui n'est pas en cause."),
+    ]),
+    qcm("d66", 3, ["socio", "rationnelle"], "Qu'ont montré les travaux sur le conflit socio-cognitif (Doise, Mugny, Perret-Clermont) ?", [
+      o("Qu'on progresse aussi entre égaux, quand deux réponses différentes doivent être confrontées puis accordées.", "Le désaccord entre pairs, s'il faut le résoudre ensemble, fait avancer chacun : c'est un appui psychologique aux gains de la controverse.", true),
+      o("Que seul un adulte peut faire progresser un enfant.", "C'est la limite qu'ils dépassent : la confrontation entre égaux fait aussi progresser."),
+      o("Que tout désaccord entre élèves nuit à l'apprentissage.", "Ils montrent au contraire qu'un désaccord à résoudre ensemble est un moteur de progrès."),
     ]),
     // Niveau 4
     qcm("d28", 4, ["dilemme", "interrogatoire"], "L'adversaire te propose : « Ou bien tu admets que la loi est injuste, ou bien tu admets qu'elle doit être appliquée sans exception. » Tu réponds qu'on peut la juger juste et prévoir des exceptions. Quelle parade utilises-tu ?", [

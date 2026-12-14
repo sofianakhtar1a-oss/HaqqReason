@@ -23,6 +23,8 @@ const mix = cad("abcd", "ab ba bc cd dc");
 const pp = cad("abcd", "ab ac bb ca");
 const ideal = cad("abcd", "aa ab ba");
 const ex6 = cad("abcde", "ab ba bc cd de ec");
+const pique = cad("abcde", "ba bc cb da ed");
+const ex8 = cad("abcd", "ac ba cb cd dd");
 
 export const extensions: Chapitre = {
   id: "extensions",
@@ -43,6 +45,8 @@ export const extensions: Chapitre = {
     { id: "niveaux", nom: "Les niveaux de Pollock" },
     { id: "etiquetage", nom: "Étiquetages in, out, undec" },
     { id: "complexite", nom: "Complexité du calcul" },
+    { id: "pas-a-pas", nom: "Calculer toutes les extensions d'un même cadre, pas à pas (le pique-nique)" },
+    { id: "naive-cf2", nom: "Sémantiques naïve et CF2 : partir des ensembles sans conflit" },
   ],
   sections: [
     {
@@ -72,7 +76,7 @@ export const extensions: Chapitre = {
         {
           b: "def",
           titre: "extension complète",
-          t: "S est une **extension complète** si S est sans conflit et S = F(S) : il défend chacun de ses membres (admissible), **et** il contient tout ce qu'il défend. Dung (1995).",
+          t: "S est une **extension complète** si S est sans conflit et S = F(S) : il défend chacun de ses membres (admissible), **et** il contient tout ce qu'il défend. Dung (1995). On lit S = F(S) « S est égal à F de S » : appliquer F à S ne le change pas, S est un **point fixe** de F.",
         },
         {
           b: "def",
@@ -102,7 +106,7 @@ export const extensions: Chapitre = {
         {
           b: "def",
           titre: "extension stable",
-          t: "Une **extension stable** est un ensemble sans conflit qui **attaque tout argument qui n'en fait pas partie** : S ∪ S⁺ est l'ensemble de tous les arguments. Il n'y a pas d'argument indécis.",
+          t: "Une **extension stable** est un ensemble sans conflit qui **attaque tout argument qui n'en fait pas partie** : S ∪ S⁺ (« S union S plus », ce que S accepte ou attaque) est l'ensemble de tous les arguments. Il n'y a pas d'argument indécis.",
         },
         {
           b: "def",
@@ -129,6 +133,47 @@ export const extensions: Chapitre = {
           b: "piege",
           titre: "complète ne veut pas dire préférée",
           t: "Dans l'attaque mutuelle a ↔ b, ∅ est une extension complète (ni a ni b n'est défendu par ∅), {a} et {b} le sont aussi, mais seuls {a} et {b} sont préférés. Et {a} est stable, mais l'extension fondée est ∅.",
+        },
+      ],
+    },
+    {
+      id: "pas-a-pas",
+      titre: "Toutes les sémantiques sur un même graphe : le pique-nique",
+      blocs: [
+        {
+          b: "p",
+          t: "Le chapitre précédent a raconté le pique-nique du dimanche (a : pique-niquons au lac ; b : la météo nationale annonce la pluie ; c : le site local annonce du soleil ; d : nous n'avons pas de voiture ; e : le bus 12 dessert le lac) et y a trouvé sept ensembles admissibles : ∅, {b}, {c}, {e}, {b, e}, {c, e} et {a, c, e}. On applique ici chaque sémantique à ce même graphe, une étape après l'autre.",
+        },
+        {
+          b: "dung",
+          cadre: pique,
+          semantiques: ["base", "complete", "preferee", "stable", "semi-stable"],
+          titre: "le pique-nique",
+          legende: "b → a, b ↔ c, d → a, e → d. Choisis une sémantique : ses extensions se colorent, avec l'étiquetage in, out, undec.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Complètes.** On garde les admissibles qui contiennent tout ce qu'ils défendent. ∅, {b} et {c} défendent e (qui n'a pas d'attaquant) sans le contenir : écartés. {c, e} défend aussi a (c contre b, e contre d) sans le contenir : écarté. Restent **{e}**, **{b, e}** et **{a, c, e}**.",
+            "**Fondée.** On part de ∅ et l'on applique F : F(∅) = {e}, le seul argument non attaqué ; F({e}) = {e}, car e fait tomber d, mais rien ne défend a contre b. Point fixe : l'extension fondée est **{e}**. La prudence n'accepte que le bus.",
+            "**Préférées.** Les admissibles maximaux pour l'inclusion : **{b, e}** (la position « pluie ») et **{a, c, e}** (la position « soleil »). Aucun admissible ne les contient strictement.",
+            "**Stables.** {b, e} attaque a, c et d : tout ce qui est hors de lui. {a, c, e} attaque b et d : tout le reste aussi. Les deux préférées sont **stables** : aucun argument ne reste indécis.",
+            "**Semi-stables.** Puisqu'il existe des extensions stables, ce sont elles : {b, e} et {a, c, e}.",
+            "**Accepter.** e est accepté sceptiquement dans toutes les sémantiques ; d est rejeté partout ; a, b et c sont acceptés crédulement en préférée, mais pas sceptiquement. Bilan du débat : on est sûr de pouvoir aller au lac en bus, mais la décision dépend du bulletin auquel on se fie.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pourquoi préférées et stables coïncident ici",
+          t: "Le seul cycle du graphe est l'attaque mutuelle b ↔ c, de longueur 2. Sans cycle de longueur impaire, les extensions préférées sont exactement les stables (théorème de la section suivante). Ajoute un argument qui s'attaque lui-même, ou trois bulletins qui se contredisent en rond, et une préférée peut cesser d'être stable.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Pour calculer à la main : lister les admissibles ; garder les complets (ils contiennent tout ce qu'ils défendent) ; la fondée est le plus petit complet ; les préférées sont les admissibles les plus grands ; une préférée est stable si elle attaque tout le reste.",
+            "Sur le pique-nique : fondée {e} ; préférées, stables et semi-stables {b, e} et {a, c, e} ; a est accepté crédulement, non sceptiquement.",
+          ],
         },
       ],
     },
@@ -176,7 +221,42 @@ export const extensions: Chapitre = {
         {
           b: "def",
           titre: "extension idéale et autres sémantiques",
-          t: "L'**extension idéale** (Dung, Mancarella et Toni, 2007) est le plus grand ensemble admissible contenu dans l'intersection de toutes les extensions préférées : elle existe, elle est unique, elle contient l'extension fondée et elle est contenue dans toute extension préférée. On rencontre encore l'extension **naïve** (sans conflit maximale), la **sémantique CF2** (Baroni, Giacomin) qui traite mieux les cycles, et la sémantique **eager** (Caminada, 2007), plus audacieuse que l'idéale : le plus grand ensemble admissible contenu dans l'intersection des extensions semi-stables, ce qui donne fondée ⊆ idéale ⊆ eager.",
+          t: "L'**extension idéale** (Dung, Mancarella et Toni, 2007) est le plus grand ensemble admissible contenu dans l'intersection de toutes les extensions préférées : elle existe, elle est unique, elle contient l'extension fondée et elle est contenue dans toute extension préférée. On rencontre encore la sémantique **eager** (Caminada, 2007), plus audacieuse que l'idéale : le plus grand ensemble admissible contenu dans l'intersection des extensions semi-stables, ce qui donne fondée ⊆ idéale ⊆ eager. Les sémantiques **naïve** et **CF2**, qui partent des ensembles sans conflit plutôt que de la défense, sont présentées juste après.",
+        },
+        {
+          b: "def",
+          titre: "extension naïve",
+          t: "Une **extension naïve** est un ensemble **sans conflit maximal** pour l'inclusion : on garde le plus d'arguments possible, à la seule condition que deux d'entre eux ne se combattent pas ; la défense ne compte plus. Dung ne la définit pas dans son article de 1995 ; elle sert de brique à d'autres sémantiques, dont CF2.",
+        },
+        {
+          b: "ex",
+          titre: "pourquoi « naïve » ?",
+          t: [
+            "Chaîne a → b → c : les ensembles sans conflit maximaux sont {a, c} et **{b}**. Or b est attaqué par a, que personne n'attaque : accepter b, c'est ignorer une objection restée sans réponse.",
+            "Pique-nique : les extensions naïves sont {b, e} et {a, c, e}, mais aussi **{b, d}** et **{c, d}**, qui gardent « nous n'avons pas de voiture » alors que le bus, que personne ne conteste, l'a réfuté. La sémantique naïve est trop généreuse.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "sémantique CF2",
+          t: [
+            "La **sémantique CF2** (Pietro Baroni, Massimiliano Giacomin et Giovanni Guida, 2005) corrige ce défaut en lisant le graphe **morceau par morceau**. On le découpe en **composantes fortement connexes** : deux arguments sont dans la même composante quand chacun peut atteindre l'autre en suivant les flèches. Un cycle forme une composante avec tout ce qui tourne avec lui ; un argument pris dans aucun cycle forme une composante à lui seul.",
+            "On traite les composantes dans l'ordre des flèches, en commençant par celles qu'aucune autre n'attaque. Dans chacune, on retire d'abord les arguments attaqués par ceux qu'on a déjà acceptés ailleurs ; on refait le découpage sur ce qui reste ; quand il ne reste qu'un bloc d'un seul tenant, on y choisit un ensemble sans conflit maximal. Une **extension CF2** est un choix fait ainsi dans chaque composante.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "CF2 pas à pas",
+          t: [
+            "**Chaîne a → b → c.** Trois composantes d'un seul argument. a n'est pas attaqué : on le prend. b est attaqué par a, déjà accepté : on le retire. c n'est plus attaqué par un argument accepté : on le prend. Résultat : {a, c} seulement ; l'erreur naïve {b} a disparu.",
+            "**Pique-nique.** Composantes : {e}, {d}, {b, c} (l'attaque mutuelle) et {a}. On prend e ; d, attaqué par e, est retiré ; dans {b, c}, aucun argument accepté n'attaque : on choisit b ou c ; enfin a est retiré si b a été pris, gardé si c l'a été (d est déjà écarté). Résultat : {b, e} et {a, c, e}, comme les préférées.",
+            "**Un cycle impair avec une queue** : a → b → c → a, et c → d. Le cycle forme une composante : on y choisit {a}, {b} ou {c}. Si c est pris, d est attaqué et retiré ; sinon, aucun argument accepté n'attaque d, et on le prend. Résultat : {a, d}, {b, d} et {c}. Les sémantiques de Dung, elles, n'acceptent rien ici : la seule extension préférée est ∅.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "ce que CF2 change, et ce qu'elle coûte",
+          t: "CF2 traite un cycle **impair** comme un cycle pair : dans a ↔ b, on choisit un camp ; dans a → b → c → a, CF2 en choisit encore un, là où la défense ne peut rien retenir. Le prix : une extension CF2 n'est pas toujours **admissible** ({a, d} ci-dessus contient a sans le défendre contre c). L'exemple 8 de la thèse de Raddaoui (chapitre précédent : a → c, c → b, b → a, c → d, d → d) le montre aussi : seul ∅ y est admissible, alors que ses extensions CF2, comme ses extensions naïves, sont {a}, {b} et {c}. CF2 est un cas particulier des sémantiques récursives (remarque suivante) ; Sarah Gaggl et Stefan Woltran l'ont réétudiée en détail (« cf2 Semantics Revisited », 2010), et c'est sous leur nom que la thèse de Raddaoui la cite.",
         },
         {
           b: "rem",
@@ -436,5 +516,27 @@ export const extensions: Chapitre = {
       o("Parce que les stables sont toujours uniques.", "Il peut y en avoir plusieurs."),
       o("Parce que l'extension fondée est polynomiale.", "Cela ne dit rien de la stabilité."),
     ]),
+    dg("e60", 2, ["pas-a-pas", "fondee"], pique, "base"),
+    acc("e61", 2, ["pas-a-pas", "acceptation"], pique, "a", "preferee", "credule"),
+    nb("e62", 2, ["pas-a-pas", "complete"], "Combien d'extensions complètes le pique-nique (b → a, b ↔ c, d → a, e → d) possède-t-il ?", 3, "{e}, {b, e} et {a, c, e}. Les autres admissibles (∅, {b}, {c}, {c, e}) défendent un argument qu'ils ne contiennent pas : e pour les trois premiers, a pour {c, e}."),
+    dg("e63", 3, ["pas-a-pas", "stable"], pique, "stable"),
+    ens("e64", 3, ["pas-a-pas", "complete"], pique, ["c", "e"]),
+    acc("e65", 3, ["pas-a-pas", "acceptation"], pique, "a", "preferee", "sceptique"),
+    eti("e66", 3, ["pas-a-pas", "etiquetage"], pique, true),
+    nb("e67", 2, ["naive-cf2"], "Combien d'extensions naïves (ensembles sans conflit maximaux) la chaîne a → b → c possède-t-elle ?", 2, "{a, c} et {b}. La seconde montre le défaut de la sémantique naïve : b est attaqué par a, que personne n'attaque."),
+    qcm("e68", 3, ["naive-cf2"], "Pourquoi l'extension naïve {b} de la chaîne a → b → c est-elle jugée déraisonnable ?", [
+      o("Parce que b est attaqué par a, que personne n'attaque : l'objection reste sans réponse.", "La sémantique naïve ne demande que l'absence de conflit, pas la défense : elle accepte b sans rien opposer à a.", true),
+      o("Parce que b s'attaque lui-même.", "b ne s'attaque pas lui-même ; il est attaqué par a."),
+      o("Parce qu'une extension naïve devrait contenir tous les arguments.", "Elle ne peut pas contenir deux arguments en conflit : {a, b, c} n'est pas sans conflit."),
+    ]),
+    nb("e69", 4, ["naive-cf2"], "Combien d'extensions CF2 le cadre a → b, b → c, c → a, c → d possède-t-il ?", 3, "Le cycle forme une composante, où l'on choisit {a}, {b} ou {c} ; d est pris sauf si c l'est. D'où {a, d}, {b, d} et {c}."),
+    vf("e70", 4, ["naive-cf2"], "Toute extension CF2 est un ensemble admissible.", false, "Dans le cadre a → b, b → c, c → a, c → d, l'extension CF2 {a, d} contient a sans le défendre contre c : elle n'est pas admissible. CF2 remplace la défense par la cohérence à l'intérieur des cycles."),
+    qcm("e71", 5, ["naive-cf2", "preferee"], "Dans le cadre a → c, c → b, b → a, c → d, d → d (l'exemple 8 de Raddaoui), que donnent la sémantique préférée et la sémantique CF2 ?", [
+      o("Préférée : ∅ seulement ; CF2 : {a}, {b} et {c}.", "Aucun argument ne peut se défendre (∅ est le seul admissible), mais CF2 choisit un argument du cycle, comme la sémantique naïve.", true),
+      o("Préférée : {a}, {b} et {c} ; CF2 : ∅ seulement.", "C'est l'inverse : {a} n'est pas admissible, car pour le défendre contre b il faudrait c, le seul attaquant de b, que a attaque."),
+      o("Les deux donnent {a, b, c}.", "{a, b, c} n'est pas sans conflit : chacun attaque un autre membre."),
+      o("CF2 donne {a, d}, {b, d} et {c}.", "d s'attaque lui-même : il n'entre dans aucun ensemble sans conflit, donc dans aucune extension CF2."),
+    ]),
+    dg("e72", 3, ["preferee"], ex8, "preferee"),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

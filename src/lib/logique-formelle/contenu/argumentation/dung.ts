@@ -16,6 +16,8 @@ const auto = cad("ab", "aa ab");
 const mix = cad("abcd", "ab ba bc cd dc");
 const croix = cad("abc", "ab ba ac bc");
 const chaine5 = cad("abcde", "ab bc cd de");
+const pique = cad("abcde", "ba bc cb da ed");
+const ex8 = cad("abcd", "ac ba cb cd dd");
 
 export const dung: Chapitre = {
   id: "dung",
@@ -40,6 +42,25 @@ export const dung: Chapitre = {
       titre: "L'idée de Dung",
       blocs: [
         {
+          b: "p",
+          t: "Imagine que tu notes une discussion sur une feuille : chaque argument devient un **point**, et chaque objection une **flèche** qui part de l'objection et va vers ce qu'elle attaque. L'idée de Dung est qu'on peut décider quels arguments tiennent **rien qu'en regardant les flèches**, sans lire ce que disent les arguments. Voici une petite histoire, qui servira de fil rouge à ce chapitre et au suivant.",
+        },
+        {
+          b: "ex",
+          titre: "le pique-nique du dimanche",
+          t: [
+            "Une famille discute de la sortie du dimanche. **a** : « Pique-niquons au lac dimanche. » **b** : « La météo nationale annonce de la pluie. » **c** : « Le site météo local annonce du soleil. » **d** : « Nous n'avons pas de voiture pour aller au lac. » **e** : « Le bus 12 dessert le lac le dimanche. »",
+            "Les flèches : b attaque a (s'il pleut, pas de pique-nique) ; b et c se contredisent, donc chacun attaque l'autre ; d attaque a ; e attaque d (le bus remplace la voiture).",
+            "Lecture intuitive : personne ne conteste e, qui tient ; d tombe donc, et a n'est plus menacé que par la pluie. Mais entre les deux bulletins, rien ne permet de trancher : on peut tenir la position « pluie » (b et e) ou la position « soleil » (a, c et e). Ce chapitre et le suivant donnent les outils pour le dire exactement.",
+          ],
+        },
+        {
+          b: "dung",
+          cadre: pique,
+          titre: "le pique-nique du dimanche",
+          legende: "a : pique-nique ; b : pluie annoncée ; c : soleil annoncé ; d : pas de voiture ; e : le bus 12. Chaque flèche va de l'objection vers ce qu'elle attaque.",
+        },
+        {
           b: "histoire",
           titre: "Dung, 1995",
           t: "Phan Minh Dung publie en 1995 « On the acceptability of arguments and its fundamental role in nonmonotonic reasoning, logic programming and n-person games » (*Artificial Intelligence*, 77). Son idée est d'une grande économie : pour savoir quels arguments tiennent, on n'a pas besoin de savoir ce qu'ils disent. Il suffit de savoir **lesquels en attaquent lesquels**. Dung montre que la plupart des formalismes non monotones (logique des défauts, programmation logique, jeux à n joueurs) se traduisent dans cette théorie.",
@@ -47,7 +68,10 @@ export const dung: Chapitre = {
         {
           b: "def",
           titre: "cadre d'argumentation",
-          t: "Un **cadre d'argumentation** (de Dung) est un couple (A, R) où A est un ensemble d'**arguments** (ici fini) et R ⊆ A × A est une relation d'**attaque**. Écrire a → b (ou (a, b) ∈ R), c'est dire que **a attaque b**. Les arguments sont des points sans contenu : « abstraits ».",
+          t: [
+            "Un **cadre d'argumentation** (de Dung) est un couple (A, R) où A est un ensemble d'**arguments** (ici fini) et R ⊆ A × A est une relation d'**attaque**. Écrire a → b (ou (a, b) ∈ R), c'est dire que **a attaque b**. Les arguments sont des points sans contenu : « abstraits ».",
+            "Lecture à voix haute : (A, R) se lit « le cadre A, R » ; R ⊆ A × A se lit « R est inclus dans A croix A » : R est un ensemble de **couples** d'arguments, et (a, b) ∈ R se lit « le couple a, b appartient à R ». Pour le pique-nique : A = {a, b, c, d, e} et R = {(b, a), (b, c), (c, b), (d, a), (e, d)}.",
+          ],
         },
         {
           b: "p",
@@ -84,6 +108,17 @@ export const dung: Chapitre = {
           cadre: tri,
           titre: "un cycle de longueur 3",
           legende: "Aucun des trois n'a de défenseur : si a était accepté, il faudrait que quelqu'un attaque c (son attaquant), or seul b l'attaque, et b est attaqué par a lui-même, donc exclu.",
+        },
+        {
+          b: "dung",
+          cadre: ex8,
+          titre: "un cadre de la thèse de Raddaoui (2013)",
+          legende: "a attaque c, c attaque b, b attaque a : un cycle de longueur 3. c attaque aussi d, qui s'attaque lui-même.",
+        },
+        {
+          b: "rem",
+          titre: "ce que la relation d'attaque n'est pas obligée d'être",
+          t: "Ce petit cadre (l'exemple 8 de la thèse de Badran Raddaoui) montre qu'on n'impose rien à R. Elle n'est pas **irréflexive** : d s'attaque lui-même. Elle n'est pas **symétrique** : a attaque c sans que c attaque a. Elle se trouve ici **antisymétrique**, puisque deux arguments distincts ne s'y attaquent jamais l'un l'autre, mais ce n'est pas une règle : l'attaque mutuelle est permise ailleurs. (Ces propriétés sont définies dans « Les propriétés des relations » de la logique des prédicats.) Que peut-on accepter ? d est exclu d'office, à cause de son auto-attaque. Dans le cycle, défendre un argument exigerait d'accepter aussi l'argument qu'il attaque : défendre a contre b demande c, que a attaque. Le seul ensemble admissible est donc ∅.",
         },
         {
           b: "def",
@@ -131,12 +166,12 @@ export const dung: Chapitre = {
         {
           b: "def",
           titre: "attaque d'un ensemble",
-          t: "S **attaque** un argument b s'il existe a dans S tel que a → b. On note S⁺ l'ensemble des arguments attaqués par S. S attaque un ensemble T s'il attaque l'un de ses membres.",
+          t: "S **attaque** un argument b s'il existe a dans S tel que a → b. On note S⁺ (on lit « S plus ») l'ensemble des arguments attaqués par S. S attaque un ensemble T s'il attaque l'un de ses membres.",
         },
         {
           b: "def",
           titre: "sans conflit",
-          t: "S est **sans conflit** si aucun membre de S n'en attaque un autre (ni lui-même) : S ∩ S⁺ = ∅. C'est la cohérence minimale : on n'accepte pas deux arguments dont l'un s'oppose à l'autre.",
+          t: "S est **sans conflit** si aucun membre de S n'en attaque un autre (ni lui-même) : S ∩ S⁺ = ∅, ce qui se lit « S inter S plus est vide » (aucun argument de S n'est attaqué par S). C'est la cohérence minimale : on n'accepte pas deux arguments dont l'un s'oppose à l'autre.",
         },
         {
           b: "def",
@@ -156,12 +191,12 @@ export const dung: Chapitre = {
         {
           b: "def",
           titre: "fonction caractéristique",
-          t: "La **fonction caractéristique** associe à S l'ensemble F(S) des arguments que S défend : F(S) = { a | S défend a }. Elle est **croissante** : si S ⊆ T, alors F(S) ⊆ F(T), car plus on a de répliques, plus on défend. F(∅) est l'ensemble des arguments non attaqués.",
+          t: "La **fonction caractéristique** associe à S l'ensemble F(S) des arguments que S défend : F(S) = { a | S défend a }, qui se lit « F de S est l'ensemble des a tels que S défend a ». Elle est **croissante** : si S ⊆ T, alors F(S) ⊆ F(T), car plus on a de répliques, plus on défend. F(∅) est l'ensemble des arguments non attaqués.",
         },
         {
           b: "def",
           titre: "ensemble admissible",
-          t: "S est **admissible** s'il est sans conflit et s'il se **défend lui-même** : chacun de ses membres est défendu par S, c'est-à-dire S ⊆ F(S). Un ensemble admissible est une position qu'on peut tenir sans se contredire et en répondant à toute objection.",
+          t: "S est **admissible** s'il est sans conflit et s'il se **défend lui-même** : chacun de ses membres est défendu par S, c'est-à-dire S ⊆ F(S) (« S est inclus dans F de S »). Un ensemble admissible est une position qu'on peut tenir sans se contredire et en répondant à toute objection.",
         },
         {
           b: "ex",
@@ -169,6 +204,18 @@ export const dung: Chapitre = {
           t: [
             "Chaîne a → b → c : les ensembles admissibles sont ∅, {a} et {a, c}. {c} seul n'est pas admissible : b l'attaque et personne ne répond. {b} non plus : b est attaqué par a, qui n'est pas attaqué par {b}.",
             "Attaque mutuelle a ↔ b : ∅, {a} et {b}. {a} se défend : son attaquant b est attaqué par a lui-même. {a, b} n'est pas sans conflit.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le pique-nique, pas à pas",
+          t: [
+            "Reprenons le pique-nique (a : pique-nique ; b : pluie ; c : soleil ; d : pas de voiture ; e : le bus) et testons quelques positions.",
+            "**{a, c, e} est-il sans conflit ?** Aucune flèche ne relie deux de ses membres : oui.",
+            "**Se défend-il ?** a a deux attaquants : b, que c attaque, et d, que e attaque. c a un attaquant, b, qu'il attaque lui-même. e n'en a aucun. Chaque membre est défendu : {a, c, e} est **admissible**.",
+            "**Et {a, c} ?** Sans conflit, mais d attaque a, et ni a ni c n'attaque d : a n'est pas défendu. Sans le bus, le pique-nique ne tient pas : {a, c} n'est **pas** admissible.",
+            "**Et {b, e} ?** b est attaqué par c, et b attaque c : il se défend seul ; e n'a pas d'attaquant. {b, e} est admissible : c'est la position « pluie ».",
+            "En tout, ce cadre a **sept** ensembles admissibles : ∅, {b}, {c}, {e}, {b, e}, {c, e} et {a, c, e}. Le chapitre « Les extensions » choisit parmi eux les positions raisonnables, sur ce même graphe.",
           ],
         },
         {
@@ -324,6 +371,21 @@ export const dung: Chapitre = {
       o("S ⊆ F(S).", "Chaque membre de S est défendu par S.", true),
       o("F(S) ⊆ S.", "Ce serait la condition d'un ensemble qui contient tout ce qu'il défend, pas d'admissibilité."),
       o("S = F(S) toujours.", "Un ensemble admissible peut être défendu sans contenir tout ce qu'il défend (par exemple {a} dans la chaîne, qui défend c)."),
+    ]),
+    qcm("d40", 1, ["modeliser", "cadre"], "Dans le pique-nique du dimanche, quel argument attaque d (« nous n'avons pas de voiture ») ?", [
+      o("e : « le bus 12 dessert le lac ».", "Le bus rend la voiture inutile : e s'oppose à d.", true),
+      o("a : « pique-niquons au lac ».", "C'est l'inverse : d attaque a."),
+      o("c : « le site local annonce du soleil ».", "Le soleil ne dit rien du transport : c attaque seulement b."),
+    ]),
+    ens("d41", 2, ["admissible", "defense"], pique, ["a", "c", "e"]),
+    ens("d42", 2, ["admissible", "defense"], pique, ["a", "c"]),
+    nb("d43", 3, ["admissible", "modeliser"], "Combien d'ensembles admissibles (le vide compris) le cadre du pique-nique (b → a, b ↔ c, d → a, e → d) possède-t-il ?", 7, "∅, {b}, {c}, {e}, {b, e}, {c, e} et {a, c, e}. Un ensemble admissible qui contient a doit contenir c (contre b) et e (contre d) ; d n'entre dans aucun, car personne ne le défend contre e."),
+    nb("d44", 2, ["graphe", "admissible"], "Combien d'ensembles admissibles (le vide compris) le cadre a → c, c → b, b → a, c → d, d → d possède-t-il ?", 1, "Seul ∅ : d s'attaque lui-même, et dans le cycle, défendre un argument exigerait d'accepter aussi celui qu'il attaque (défendre a contre b demande c, que a attaque)."),
+    ens("d45", 3, ["admissible", "graphe"], ex8, ["a"]),
+    qcm("d46", 3, ["graphe"], "Dans le cadre a → c, c → b, b → a, c → d, d → d, quelle propriété la relation d'attaque possède-t-elle ?", [
+      o("Elle est antisymétrique : deux arguments distincts ne s'y attaquent jamais l'un l'autre.", "Aucun couple d'arguments distincts ne s'attaque dans les deux sens ; l'auto-attaque de d relie un argument à lui-même, ce que l'antisymétrie permet.", true),
+      o("Elle est irréflexive.", "d s'attaque lui-même : la relation n'est pas irréflexive."),
+      o("Elle est symétrique.", "a attaque c sans que c attaque a."),
     ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };
