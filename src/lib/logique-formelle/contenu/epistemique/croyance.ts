@@ -92,18 +92,23 @@ export const croyance: Chapitre = {
           t: "On garde de la logique du savoir le noyau commun (K et nécessitation : la croyance est fermée sous conséquence, avec le même problème d'omniscience), on retire T, et on garde D, 4 et 5.",
         },
         {
+          b: "ex",
+          titre: "Karim et l'horaire du train",
+          t: "Karim a lu sur un vieil horaire que son train part à 8 h 10. Depuis la rentrée, il part à 8 h 05. Karim **croit** donc, à tort, que son train part à 8 h 10 ; il n'a par ailleurs aucune idée des travaux prévus sur la ligne. Cet exemple accompagne chaque axiome ci-dessous.",
+        },
+        {
           b: "cartes",
           items: [
-            { titre: "D : $B_a φ → ¬B_a ¬φ$", t: "Cohérence. Qui croit $φ$ ne croit pas $¬φ$. Relation sérielle : on a toujours des alternatives. Équivalent à $¬B_a ⊥$." },
-            { titre: "4 : $B_a φ → B_a B_a φ$", t: "Introspection positive. Qui croit $φ$ croit qu'il le croit. Relation transitive." },
-            { titre: "5 : $¬B_a φ → B_a ¬B_a φ$", t: "Introspection négative. Qui ne croit pas $φ$ croit qu'il ne le croit pas. Relation euclidienne." },
-            { titre: "Pas de T", t: "$B_a φ → φ$ n'est pas valide : la croyance peut être fausse." },
+            { titre: "D : $B_a φ → ¬B_a ¬φ$", t: "Cohérence. Qui croit $φ$ ne croit pas $¬φ$. Relation sérielle : on a toujours des alternatives. Équivalent à $¬B_a ⊥$. Karim ne croit pas à la fois que son train part à 8 h 10 et qu'il ne part pas à 8 h 10." },
+            { titre: "4 : $B_a φ → B_a B_a φ$", t: "Introspection positive. Qui croit $φ$ croit qu'il le croit. Relation transitive. Karim croit qu'il croit que son train part à 8 h 10." },
+            { titre: "5 : $¬B_a φ → B_a ¬B_a φ$", t: "Introspection négative. Qui ne croit pas $φ$ croit qu'il ne le croit pas. Relation euclidienne. Karim, qui n'a aucune opinion sur les travaux, croit qu'il n'en a pas." },
+            { titre: "Pas de T", t: "$B_a φ → φ$ n'est pas valide : la croyance peut être fausse. Karim croit que son train part à 8 h 10 ; il part à 8 h 05." },
           ],
         },
         {
           b: "def",
           titre: "le système KD45",
-          t: "**KD45** est la logique modale normale qui ajoute à K les axiomes D, 4 et 5. Elle est correcte et complète pour la classe des cadres **sériels, transitifs et euclidiens** (voir les chapitres « Correspondance » et « T, B, S4, S5 et les autres » de la logique modale). C'est la logique standard de la croyance (Lenzen 1978, Fagin, Halpern, Moses et Vardi 1995).",
+          t: "**KD45** (le nom énumère les axiomes : K, D, 4 et 5) est la logique modale normale qui ajoute à K les axiomes D, 4 et 5. Elle est correcte et complète pour la classe des cadres **sériels, transitifs et euclidiens** (voir les chapitres « Axiomes et propriétés des cadres » et « T, B, S4, S5 et les autres » de la logique modale). C'est la logique standard de la croyance (Lenzen 1978, Fagin, Halpern, Moses et Vardi 1995).",
         },
         {
           b: "h",
@@ -123,11 +128,20 @@ export const croyance: Chapitre = {
           t: "Chaque monde voit donc un **amas** : un groupe de mondes où chacun voit tous les autres et lui-même. Les mondes qui ne sont pas dans leur propre amas (comme $w1$ ci-dessous) sont des **racines** : le monde réel peut être en dehors des mondes que l'agent considère. Dans ce cas, $a$ peut se tromper — et c'est ce qui rend possible une croyance fausse.",
         },
         {
+          b: "ex",
+          titre: "le modèle de Karim, pas à pas",
+          t: [
+            "Trois mondes : $w1$, le monde réel (le train part à 8 h 05) ; $w2$ et $w3$, deux mondes où il part à 8 h 10, avec des travaux sur la ligne ($w2$) ou sans ($w3$). $p$ : « le train part à 8 h 10 » ; $q$ : « il y a des travaux ». Quel que soit le monde où il se trouve, Karim ($a$) ne tient pour plausibles que $w2$ et $w3$.",
+            "(1) En $w1$, les mondes que Karim juge plausibles sont $w2$ et $w3$. (2) $p$ y est vraie : $B_a p$ est vraie en $w1$, Karim croit que le train part à 8 h 10. (3) $p$ est fausse en $w1$ : sa croyance est fausse, et $B_a p → p$ est fausse en $w1$. (4) C'est possible parce que $w1$ ne fait pas partie des mondes que Karim juge plausibles : $w1$ est une racine, hors de l'amas {w2, w3}, et la relation n'est pas réflexive.",
+            "(5) $q$ est vraie en $w2$ et fausse en $w3$ : Karim ne croit ni qu'il y a des travaux, ni qu'il n'y en a pas. (6) En $w2$ comme en $w3$, cette absence d'opinion est la même, puisque ces mondes voient le même amas : Karim croit qu'il ne croit pas $q$. C'est l'axiome 5.",
+          ],
+        },
+        {
           b: "kripke",
           modele: amas,
           formules: ["B_a p", "p", "B_a p → p", "B_a B_a p", "¬B_a q ∧ ¬B_a ¬q", "B_a ¬B_a q"],
           titre: "Un modèle de la croyance",
-          legende: "Tous les mondes voient l'amas {w2, w3}. $B_a p$ est vraie partout, mais $p$ est fausse en $w1$ : en $w1$, $a$ croit à tort que $p$. $q$ n'est vraie qu'en $w2$ : $a$ ne croit ni $q$ ni $¬q$, et il croit qu'il ne croit pas $q$.",
+          legende: "Le modèle de Karim : tous les mondes voient l'amas {w2, w3}. Touche chaque formule pour retrouver les étapes de l'exemple, en particulier la croyance fausse en $w1$.",
         },
         {
           b: "kripke",
@@ -445,6 +459,19 @@ export const croyance: Chapitre = {
       consigne: "En $w1$, $a$ croit-il $p$ à tort ?",
     },
     {
+      id: "q-racine",
+      niveau: 2,
+      notions: ["structure", "t-d"],
+      type: "qcm",
+      question: "Dans le modèle de Karim (tous les mondes voient l'amas {w2, w3}), pourquoi Karim peut-il croire du faux en $w1$ ?",
+      options: [
+        { t: "Parce que $w1$ ne fait pas partie des mondes qu'il juge plausibles : la relation n'est pas réflexive.", juste: true, pourquoi: "$B_a p$ ne regarde que $w2$ et $w3$, où $p$ est vraie ; rien n'oblige $p$ à être vraie en $w1$, qui est une racine hors de l'amas." },
+        { t: "Parce que la relation n'est pas sérielle.", pourquoi: "Elle l'est : chaque monde voit $w2$ et $w3$. La sérialité donne D, la cohérence, pas la vérité." },
+        { t: "Parce que Karim croit une contradiction.", pourquoi: "Non : l'amas n'est pas vide, et Karim ne croit pas $⊥$. Il croit une chose cohérente, mais fausse." },
+        { t: "Parce que l'axiome 4 est faux dans ce modèle.", pourquoi: "4 y est vrai : les mondes de l'amas voient exactement l'amas. Ce qui manque, c'est T." },
+      ],
+    },
+    {
       id: "mo-amas-suspension",
       niveau: 2,
       notions: ["structure", "langage"],
@@ -610,6 +637,16 @@ export const croyance: Chapitre = {
       modele: mixte,
       formule: "B_a p ∧ p ∧ ¬K_a p",
       consigne: "Touche les mondes où $a$ a une croyance vraie qui n'est pas un savoir.",
+    },
+    {
+      id: "f-karim",
+      niveau: 3,
+      notions: ["introspection", "langage"],
+      type: "formaliser",
+      phrase: "Karim ne croit pas qu'il y a des travaux, et il croit qu'il ne le croit pas.",
+      dictionnaire: { a: "Karim", q: "il y a des travaux sur la ligne" },
+      attendue: "¬B_a q ∧ B_a ¬B_a q",
+      explication: "La seconde moitié est l'introspection négative appliquée à $q$ : ce que Karim ne croit pas, il croit qu'il ne le croit pas.",
     },
     {
       id: "f-croit-autre",

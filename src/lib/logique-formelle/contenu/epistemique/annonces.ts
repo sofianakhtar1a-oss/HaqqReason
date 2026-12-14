@@ -28,6 +28,28 @@ function enfants(gardes: string[]): ModeleSaisi {
   const pris = (i: number) => g.filter((b) => b[i] === "1").map(nom);
   return { mondes: g.map(nom), relations: { "K:a": rel(0), "K:b": rel(1), "K:c": rel(2) }, valuation: { p: pris(0), q: pris(1), r: pris(2) } };
 }
+/**
+ * Une annonce privée (modèle d'action de Baltag, Moss et Solecki), le modèle produit : w1 = (monde p, Aïcha lit la
+ * lettre) ; w2 = (monde p, rien ne se passe) ; w3 = (monde non-p, rien ne se passe). La relation de Basile est une croyance.
+ */
+const lettre: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3"],
+  relations: {
+    "K:a": classes([["w1"], ["w2", "w3"]]),
+    "B:b": [["w1", "w2"], ["w1", "w3"], ["w2", "w2"], ["w2", "w3"], ["w3", "w2"], ["w3", "w3"]],
+  },
+  valuation: { p: ["w1", "w2"] },
+};
+
+/** Deux enfants, a et b, après la phrase du père : « w10 » = a sale, b propre ; w00 a disparu. p, q : a, b est sale. */
+const D1: ModeleSaisi = {
+  mondes: ["w01", "w10", "w11"],
+  relations: { "K:a": classes([["w01", "w11"], ["w10"]]), "K:b": classes([["w10", "w11"], ["w01"]]) },
+  valuation: { p: ["w10", "w11"], q: ["w01", "w11"] },
+};
+/** Le premier « non » général des deux enfants : aucun ne sait s'il est sale. */
+const NUL2 = "¬(K_a p ∨ K_a ¬p) ∧ ¬(K_b q ∨ K_b ¬q)";
+
 const E0 = enfants(cube);
 const E1 = enfants(cube.filter((b) => b !== "000"));
 const E2 = enfants(["011", "101", "110", "111"]);
@@ -96,9 +118,14 @@ export const annonces: Chapitre = {
           t: "Jusqu'ici, les modèles épistémiques sont figés : ils décrivent ce que les agents savent à un instant. Mais le savoir change quand on apprend. L'idée de Plaza est que, lorsqu'une information vraie est annoncée **à tous, publiquement**, chacun apprend $φ$, apprend que les autres l'apprennent, et ainsi de suite : tous les mondes où $φ$ est fausse sont écartés par tous, sans exception.",
         },
         {
+          b: "ex",
+          titre: "« Qui est-ce ? »",
+          t: "Dans le jeu « Qui est-ce ? », chacun cherche le personnage secret de l'autre parmi une grille de visages. Tu demandes : « Ton personnage porte-t-il des lunettes ? » On te répond « non », et tu rabats toutes les cartes des personnages à lunettes. Tu n'as rien ajouté sur ton plateau : tu as **retiré** des possibilités. Une annonce publique fait la même chose, pour tous les agents à la fois, et chacun voit les autres rabattre les mêmes cartes.",
+        },
+        {
           b: "def",
           titre: "mise à jour par annonce publique",
-          t: "Soit un modèle M et une formule $φ$. Le modèle *M|φ*, **après l'annonce de** $φ$, est la **restriction** de M aux mondes où $φ$ est vraie : on garde ces mondes, on restreint chaque relation *R_a* et la valuation à ces mondes, on jette le reste.",
+          t: "Soit un modèle M et une formule $φ$. Le modèle *M|φ* (lis : « M restreint à $φ$ », ou « M après l'annonce de $φ$ ») est la **restriction** de M aux mondes où $φ$ est vraie : on garde ces mondes, on restreint chaque relation *R_a* et la valuation à ces mondes, on jette le reste.",
         },
         {
           b: "p",
@@ -169,6 +196,21 @@ export const annonces: Chapitre = {
           ],
         },
         {
+          b: "cartes",
+          items: [
+            { titre: "(R1) Les faits ne bougent pas", t: "« Après l'annonce de $φ$, $p$ est vraie » revient à « si $φ$ est vraie, $p$ l'est » : une annonce n'a jamais changé un fait." },
+            { titre: "(R2) La négation", t: "« Après $φ$, $ψ$ est fausse » revient à « si $φ$ est vraie, il est faux qu'après $φ$, $ψ$ soit vraie » : on fait passer l'annonce sous la négation, en gardant la condition que $φ$ puisse être annoncée." },
+            { titre: "(R3) La conjonction", t: "« Après $φ$, $ψ$ et $χ$ » revient à « après $φ$, $ψ$ ; et après $φ$, $χ$ »." },
+            { titre: "(R4) Le savoir", t: "« Après $φ$, $a$ sait $ψ$ » revient à « si $φ$ est vraie, $a$ sait déjà que, après l'annonce de $φ$, $ψ$ sera vraie » : l'agent anticipe l'annonce dans chacun des mondes qu'il envisage." },
+            { titre: "(R5) Deux annonces de suite", t: "« Après $φ$ puis $ψ$, $χ$ » revient à « après une seule annonce, celle de $φ ∧ [!φ]ψ$, $χ$ » : $φ$ est vraie, et $ψ$ le sera une fois $φ$ annoncée." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "ne pas étendre (R1) à n'importe quelle formule",
+          t: "(R1) donne $[!φ]p ↔ (φ → p)$ pour une **variable** $p$, parce qu'une annonce ne change pas les faits. On ne peut pas l'écrire pour une formule quelconque, car une annonce change le savoir. Dans le modèle à deux mondes, en $w1$, $a$ ignore $p$ : $p → ¬K_a p$ y est vraie. Mais après l'annonce de $p$, $a$ sait $p$ : $[!p]¬K_a p$ y est fausse. C'est pourquoi il faut un axiome par connecteur et par opérateur, et pourquoi (R4) fait passer l'annonce **sous** $K_a$ au lieu de la faire disparaître.",
+        },
+        {
           b: "p",
           t: "Chaque axiome remplace un opérateur d'annonce par des opérateurs plus petits, jusqu'à ne plus laisser d'annonce. C'est ce qui donne la complétude : tout théorème de la logique des annonces se ramène à un théorème de la logique épistémique de base. Mais attention : la traduction peut faire grossir la formule de façon exponentielle (Lutz, 2006), et les annonces permettent de dire les choses beaucoup plus brièvement.",
         },
@@ -178,6 +220,18 @@ export const annonces: Chapitre = {
           t: [
             "Montrons que $[!p]K_a p$ est valide : on a réussi à faire savoir $p$ à $a$ en l'annonçant.",
             "(R4) : $[!p]K_a p ↔ (p → K_a [!p]p)$. (R1) : $[!p]p ↔ (p → p)$, qui est valide ; donc $K_a [!p]p$ est valide, par nécessitation. Il reste $p → ⊤$ : valide.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "réduire, puis vérifier sur un modèle",
+          t: [
+            "Que dit $[!(p ∨ q)]K_a p$ dans le modèle à quatre mondes ? Réduisons d'abord, pas à pas.",
+            "(1) (R4) fait passer l'annonce sous $K_a$ : $[!(p ∨ q)]K_a p ↔ ((p ∨ q) → K_a [!(p ∨ q)]p)$.",
+            "(2) (R1) l'élimine devant la variable : $[!(p ∨ q)]p ↔ ((p ∨ q) → p)$.",
+            "(3) On remplace : la formule équivaut à $(p ∨ q) → K_a((p ∨ q) → p)$, où il ne reste aucune annonce.",
+            "(4) On lit : comme $(p ∨ q) → p$ équivaut à $q → p$, la formule dit que, si l'annonce est possible, $a$ savait **déjà** que $q$ entraîne $p$.",
+            "(5) On vérifie : en $w3$, $a$ hésite entre $w3$ et $w4$ ; en $w3$, $q$ est vraie et $p$ fausse, donc $a$ ne savait pas que $q$ entraîne $p$, et la formule est fausse en $w3$. Le calcul direct donne le même verdict : l'annonce écarte $w4$, il ne reste à $a$ que $w3$, où $p$ est fausse.",
           ],
         },
         {
@@ -275,6 +329,27 @@ export const annonces: Chapitre = {
         },
         {
           b: "p",
+          t: "Le cœur du casse-tête tient en deux questions. Comment une phrase que chacun sait déjà vraie peut-elle apprendre quelque chose ? Et comment des « je ne sais pas » peuvent-ils faire savoir ? Commence par deux enfants.",
+        },
+        {
+          b: "ex",
+          titre: "deux enfants, pas à pas",
+          t: [
+            "Aïcha ($a$) et Basile ($b$) ont tous deux le front sale ; chacun voit le front de l'autre, pas le sien. Leur père dit : « Au moins l'un de vous est sale », puis demande : « Savez-vous si vous êtes sales ? » Chacun répond à voix haute, en même temps que l'autre.",
+            "Premier tour. Aïcha raisonne : « Basile est sale. Si moi j'étais propre, Basile verrait un front propre ; comme au moins l'un de nous est sale, il saurait que c'est lui. » Mais rien ne lui permet d'exclure qu'elle soit sale aussi : elle répond « non ». Basile, dans la même position, répond « non ».",
+            "Deuxième tour. Aïcha a entendu le « non » de Basile. Si elle était propre, Basile aurait su dès le premier tour qu'il était sale. Il ne l'a pas su : donc elle est sale. Elle répond « oui », et Basile aussi, par le même raisonnement.",
+            "Deux choses ont servi : la phrase du père et le « non » de Basile, publics l'un et l'autre. Sans la phrase du père, le raisonnement d'Aïcha s'arrête net : si elle était propre, Basile verrait un front propre… et n'en conclurait rien, faute de savoir que quelqu'un est sale.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: D1,
+          formules: ["K_a p ∨ K_a ¬p", "K_b q ∨ K_b ¬q", `⟨!(${NUL2})⟩(K_a p ∧ K_b q)`],
+          titre: "Deux enfants, après la phrase du père",
+          legende: "$p$ : « Aïcha est sale » ; $q$ : « Basile est sale ». Il reste w10 (Aïcha seule sale), w01 (Basile seul) et w11 (les deux) ; w00 a disparu. En w11, aucun des deux ne sait s'il est sale. Le premier « non » général écarte w10 et w01, où l'un aurait su : la dernière formule, vraie en w11 seulement, dit qu'après ce « non », chacun sait qu'il est sale.",
+        },
+        {
+          b: "p",
           t: "**L'énoncé.** Trois enfants jouent dehors ; certains se sont sali le front. Chaque enfant voit le front des deux autres, mais pas le sien. Leur père dit : « Au moins l'un de vous est sale. » Puis il répète, plusieurs fois, la même question à tous : « Quelqu'un sait-il s'il est sale ? ». Chaque enfant répond, publiquement, « oui » ou « non » ; tous sont intelligents et honnêtes. Que se passe-t-il ?",
         },
         {
@@ -328,12 +403,27 @@ export const annonces: Chapitre = {
           ],
         },
         {
+          b: "piege",
+          titre: "des réponses publiques et simultanées",
+          t: "Le raisonnement suppose que tous les enfants répondent en même temps, et à voix haute. Si un enfant répondait en privé, son « non » n'apprendrait rien aux autres ; si les enfants répondaient l'un après l'autre, chaque réponse serait une annonce séparée, qui informerait déjà les suivants, et le compte des tours changerait. Il suppose aussi que tous sont honnêtes et raisonnent sans faute, et que cela même est un savoir commun.",
+        },
+        {
           b: "p",
           t: "**Ce qu'apporte le père.** Si k ≥ 2, chaque enfant voit au moins un front sale : le fait « au moins un est sale » est connu de tous avant l'annonce. Alors pourquoi la faire ? Parce que, avec $k$ sales, ce fait est un savoir mutuel de niveau k - 1 (de proche en proche, on atteint le monde sans boue en $k$ pas), mais pas de niveau $k$. Les « non » ne pourraient rien faire avancer sans point de départ commun : l'annonce du père, publique, rend le fait **commun** ($[!(p ∨ q ∨ r)]C_{a,b,c}(p ∨ q ∨ r)$ est valide : voir la section « Annonce et savoir commun »).",
         },
         {
           b: "rem",
           t: "La récurrence de la preuve dit que, après j - 1 « non », « au moins $j$ enfants sont sales » est un savoir commun : chaque « non » général fait monter ce seuil d'une unité. Un enfant sale qui voit exactement j - 1 sales sait alors qu'il est le $j$-ième. C'est l'exemple type de ce que les annonces ajoutent au savoir commun du chapitre « Connaissance commune et distribuée ».",
+        },
+        {
+          b: "retenir",
+          titre: "À retenir sur les enfants boueux",
+          t: [
+            "Avec $k$ enfants sales, les sales savent au tour $k$, les propres au tour k + 1.",
+            "La phrase du père n'apprend rien à chacun dès que deux enfants au moins sont sales ; elle rend le fait **commun**, et c'est ce qui permet aux « non » d'informer.",
+            "Chaque « non » général est une annonce publique : il écarte les mondes où quelqu'un aurait su.",
+            "Tout repose sur la publicité des paroles et sur le savoir commun des règles du jeu.",
+          ],
         },
       ],
     },
@@ -442,6 +532,24 @@ export const annonces: Chapitre = {
           t: "L'annonce publique de $φ$ est un modèle d'action à **un seul événement**, de précondition $φ$, que chaque agent voit : le produit garde les mondes $w$ où $φ$ est vraie et rien d'autre. Une **annonce privée** à $a$ (que $b$ ignore) a deux événements : « $a$ apprend $φ$ », et « rien ne se passe », que $b$ prend pour le seul possible. Après elle, $a$ sait $φ$, et $b$ croit toujours qu'il ne s'est rien passé : cela introduit des *croyances fausses*, qui sortent du cadre S5 (voir le chapitre « La croyance »).",
         },
         {
+          b: "ex",
+          titre: "une lettre lue en cachette, pas à pas",
+          t: [
+            "Au départ, deux mondes : dans l'un, $p$ est vraie (« la réunion est annulée »), dans l'autre non ; ni Aïcha ($a$) ni Basile ($b$) ne sait $p$. Aïcha lit en cachette une lettre qui annonce $p$ ; Basile ne se doute de rien.",
+            "(1) Le modèle d'action a deux événements : $e$, « Aïcha lit la lettre », de précondition $p$, et $f$, « rien ne se passe », de précondition $⊤$. Aïcha distingue $e$ de $f$ ; Basile, qui ne se doute de rien, prend toujours $f$ pour le seul événement possible.",
+            "(2) Les mondes du produit sont les couples dont la précondition est remplie : (monde $p$, $e$), (monde $p$, $f$), (monde non-$p$, $f$). Le couple (monde non-$p$, $e$) n'existe pas : on ne lit pas une lettre qui dit le faux. Appelons-les $w1$, $w2$, $w3$.",
+            "(3) Une flèche d'Aïcha relie deux couples si elle confondait leurs mondes de départ **et** confond leurs événements : $w1$ ne voit que lui-même, $w2$ et $w3$ se voient. Une flèche de Basile va de chaque couple vers les couples dont l'événement est $f$ : de partout vers $w2$ et $w3$.",
+            "(4) En $w1$, Aïcha sait $p$. Basile ne considère que $w2$ et $w3$, où Aïcha ignore $p$ : il croit, à tort, qu'elle l'ignore. Sa relation ne voit plus le monde réel $w1$ : ce n'est plus un savoir, mais une croyance, de type KD45.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: lettre,
+          formules: ["K_a p", "B_b ¬K_a p", "K_a p ∧ B_b ¬K_a p", "B_b ¬p ∨ B_b p"],
+          titre: "Après la lettre lue en cachette",
+          legende: "$w1$ : Aïcha a lu la lettre ; $w2$ et $w3$ : rien ne s'est passé, avec ou sans $p$. La relation de Basile est celle d'une croyance. En $w1$, Aïcha sait $p$ et Basile croit qu'elle ne le sait pas ; Basile, lui, n'a toujours aucune opinion sur $p$.",
+        },
+        {
           b: "rem",
           t: "Cette théorie est complète et possède, elle aussi, des axiomes de réduction. Elle permet de traiter les jeux de cartes (les « cartes russes »), les protocoles de communication, la tromperie et la révision des croyances. Elle dépasse le cadre de ce cours, qui se limite à l'annonce publique ; pour la suite, voir van Ditmarsch, van der Hoek et Kooi (2007) et van Benthem, *Logical Dynamics of Information and Interaction* (2011).",
         },
@@ -523,6 +631,15 @@ export const annonces: Chapitre = {
       ]
     },
     {
+      id: "vf-un-sale",
+      niveau: 1,
+      notions: ["enfants"],
+      type: "vraifaux",
+      affirmation: "Dans le problème des enfants boueux, si un seul enfant est sale, il sait qu'il est sale dès que le père a parlé.",
+      juste: true,
+      pourquoi: "Il voit tous les autres fronts propres ; puisqu'au moins un enfant est sale, c'est lui. Il répond « oui » au premier tour, comme le dit le théorème avec k = 1.",
+    },
+    {
       id: "a06",
       niveau: 2,
       notions: ["moore", "succes"],
@@ -577,6 +694,29 @@ export const annonces: Chapitre = {
         { t: "$[!φ]K_a ψ ↔ [!φ]ψ$", pourquoi: "Il manque le $K_a$ : c'est un autre énoncé." },
         { t: "$[!φ]K_a ψ ↔ K_a [!φ]¬ψ$", pourquoi: "Mauvaise négation ; elle donne un sens contraire." },
       ],
+    },
+    {
+      id: "q-r1-piege",
+      niveau: 2,
+      notions: ["reduction"],
+      type: "qcm",
+      question: "Pourquoi ne peut-on pas remplacer $[!φ]ψ$ par $φ → ψ$ pour n'importe quelle formule $ψ$ ?",
+      options: [
+        { t: "Parce qu'une annonce peut changer le savoir : là où $a$ ignorait $p$, $[!p]¬K_a p$ est fausse alors que $p → ¬K_a p$ est vraie.", juste: true, pourquoi: "(R1) ne vaut que pour les variables, que l'annonce ne touche pas ; une formule qui parle du savoir peut changer de valeur quand on écarte des mondes." },
+        { t: "Parce qu'une annonce peut changer les faits.", pourquoi: "C'est l'inverse : les faits ne changent jamais, et c'est ce qui justifie (R1) pour les variables." },
+        { t: "Parce que $[!φ]ψ$ est fausse quand $φ$ est fausse.", pourquoi: "Elle est alors vraie à vide, tout comme $φ → ψ$ : ce n'est pas là que les deux formules diffèrent." },
+        { t: "On le peut : c'est exactement l'axiome (R1).", pourquoi: "(R1) porte sur une variable $p$ seulement ; pour une formule comme $¬K_a p$, l'équivalence est fausse." },
+      ],
+    },
+    {
+      id: "mo-deux-enfants",
+      niveau: 2,
+      notions: ["enfants", "restriction"],
+      type: "mondes",
+      modele: D1,
+      formule: "K_a p ∨ K_a ¬p",
+      consigne: "Deux enfants, après la phrase du père ($p$ : « Aïcha est sale », $q$ : « Basile est sale ») : touche les mondes où Aïcha sait si elle est sale.",
+      explication: "En w10, Aïcha voit Basile propre ; le monde où elle serait propre elle aussi (w00) a été écarté par la phrase du père : elle sait qu'elle est sale. En w01 et en w11, elle hésite entre deux mondes qui ne diffèrent que par son propre front.",
     },
     {
       id: "a11",
@@ -740,6 +880,27 @@ export const annonces: Chapitre = {
       consigne: "Cette équivalence est l'axiome de réduction (R4) pour une variable annoncée $p$. Est-elle valide ? Si non, construis un contre-modèle.",
     },
     {
+      id: "v-r1-faux",
+      niveau: 3,
+      notions: ["reduction", "succes"],
+      type: "valide-modal",
+      formule: "[!p]¬K_a p ↔ (p → ¬K_a p)",
+      systeme: "S5",
+      consigne: "Cette équivalence étendrait (R1) à une formule qui parle du savoir. Est-elle valide ? Si non, construis un contre-modèle.",
+      explication: "Dans un monde où $p$ est vraie et où $a$ l'ignore, le membre de droite est vrai ; mais l'annonce de $p$ apprend $p$ à $a$, et le membre de gauche est faux.",
+    },
+    {
+      id: "m-deux-enfants-non",
+      niveau: 3,
+      notions: ["enfants", "sequence"],
+      type: "monde",
+      modele: D1,
+      formule: `⟨!(${NUL2})⟩(K_a p ∧ K_b q)`,
+      monde: "w11",
+      consigne: "En w11 (les deux enfants sont sales), après le premier « non » général, chacun sait-il qu'il est sale ?",
+      explication: "Le « non » général n'est vrai qu'en w11 : en w10, Aïcha aurait su ; en w01, Basile. Il ne reste que w11, où chacun sait qu'il est sale.",
+    },
+    {
       id: "a40",
       niveau: 3,
       notions: ["clauses", "moore"],
@@ -842,6 +1003,19 @@ export const annonces: Chapitre = {
       consigne: "Touche les dates où l'on peut annoncer la phrase d'Albert, puis celle de Bernard, après quoi Albert sait la date.",
     },
     {
+      id: "q-conseillers",
+      niveau: 4,
+      notions: ["enfants", "sequence"],
+      type: "qcm",
+      question: "Trois conseillers portent chacun sur le front une marque blanche ou noire ; chacun voit celles des autres, pas la sienne. Le souverain annonce : « Il y a au moins une marque blanche. » Le premier conseiller dit : « Je ne sais pas la couleur de la mienne. » Puis le deuxième dit la même chose. Le troisième déclare alors que la sienne est blanche, quelles que soient les marques qu'il voit. Pourquoi a-t-il raison ?",
+      options: [
+        { t: "Si sa marque était noire, le deuxième aurait raisonné : « si la mienne était noire aussi, le premier aurait vu deux noires et su que la sienne est blanche ; il ne l'a pas su, donc la mienne est blanche. » Le deuxième aurait donc su ; il n'a pas su.", juste: true, pourquoi: "Chaque « je ne sais pas » est une annonce publique qui écarte des mondes ; les réponses étant successives, le deuxième profite déjà de celle du premier. Son ignorance n'est possible que si la marque du troisième est blanche." },
+        { t: "Parce qu'il voit deux marques blanches.", pourquoi: "Ce qu'il voit ne compte pas : le raisonnement vaut quelles que soient les deux autres marques. Tout vient des deux « je ne sais pas »." },
+        { t: "Parce que le souverain a dit que sa marque était blanche.", pourquoi: "Le souverain a seulement dit qu'il y avait au moins une marque blanche, sans dire où." },
+        { t: "Parce que les deux premiers conseillers ont menti.", pourquoi: "L'énigme suppose que tous sont honnêtes, et que cela est un savoir commun ; c'est justement ce qui rend leurs « je ne sais pas » instructifs." },
+      ],
+    },
+    {
       id: "a39",
       niveau: 4,
       notions: ["reduction", "sequence"],
@@ -858,6 +1032,27 @@ export const annonces: Chapitre = {
       phrase: "Il pleut et Aïcha l'ignore ; si l'on annonce publiquement cela même, Aïcha saura ensuite qu'il pleut.",
       dictionnaire: { a: "Aïcha", p: "il pleut" },
       attendue: "(p ∧ ¬K_a p) ∧ [!(p ∧ ¬K_a p)]K_a p",
+    },
+    {
+      id: "m-lettre",
+      niveau: 3,
+      notions: ["del"],
+      type: "monde",
+      modele: lettre,
+      formule: "K_a p ∧ B_b ¬K_a p",
+      monde: "w1",
+      consigne: "Après la lettre lue en cachette, en $w1$, Aïcha sait-elle $p$, et Basile croit-il qu'elle l'ignore ?",
+      explication: "Aïcha ne voit que $w1$, où $p$ est vraie. Basile ne considère que $w2$ et $w3$, où Aïcha confond un monde avec $p$ et un monde sans : il y croit qu'elle ignore $p$, à tort.",
+    },
+    {
+      id: "cad-lettre",
+      niveau: 4,
+      notions: ["del"],
+      type: "cadre",
+      modele: lettre,
+      cle: "B:b",
+      consigne: "Quelles propriétés a la relation de Basile dans le modèle produit ? Pourquoi n'est-ce plus un savoir ?",
+      explication: "Elle est sérielle, transitive et euclidienne, mais pas réflexive : $w1$, le monde réel, ne se voit pas. C'est une relation de croyance (KD45), qui peut se tromper sur le monde réel.",
     },
     {
       id: "a33",

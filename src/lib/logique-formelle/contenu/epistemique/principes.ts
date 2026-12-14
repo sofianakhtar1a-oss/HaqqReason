@@ -33,6 +33,16 @@ const fourche: ModeleSaisi = {
   valuation: { p: ["w2"] },
 };
 
+/**
+ * T en un monde (l'exemple 18 de Sandu, transposé) : une relation sérielle, ni réflexive ni transitive. w1 et w4 se voient
+ * eux-mêmes, w2 et w3 non. p vraie en w1 et w2. K_a p → p est vraie en w1, w2, w4 et fausse en w3.
+ */
+const boucles: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3", "w4"],
+  relations: { "K:a": [["w1", "w1"], ["w1", "w2"], ["w2", "w3"], ["w3", "w2"], ["w4", "w4"], ["w4", "w3"]] },
+  valuation: { p: ["w1", "w2"] },
+};
+
 /** Un modèle d'équivalence à deux classes. */
 const equiv: ModeleSaisi = {
   mondes: ["w1", "w2", "w3", "w4"],
@@ -62,6 +72,9 @@ export const principes: Chapitre = {
     { id: "cloture-sceptique", nom: "Clôture forte et clôture modeste ; l'argument sceptique (Unger, Stroud, DeRose)" },
     { id: "remedes", nom: "Les remèdes : mondes impossibles, conscience, justification" },
     { id: "trois-k", nom: "K opérateur, K axiome, K système ; B croyance, B axiome" },
+    { id: "t-local", nom: "T en un monde : c'est la boucle de ce monde qui compte, non la réflexivité du cadre" },
+    { id: "partition", nom: "Réflexive et euclidienne, c'est exactement une équivalence : pourquoi T et 5 donnent une partition" },
+    { id: "marge", nom: "La marge d'erreur (Williamson) : savoir sans savoir qu'on sait" },
   ],
   sections: [
     {
@@ -89,7 +102,7 @@ export const principes: Chapitre = {
           b: "thm",
           nom: "validité de K",
           t: "La formule $K_a(φ → ψ) → (K_a φ → K_a ψ)$ est vraie en tout monde de tout modèle.",
-          preuve: "Prenons un monde $w$ où $K_a(φ → ψ)$ et $K_a φ$ sont vraies, et un monde $v$ avec *w R_a v*. Par la clause de $K_a$, $φ → ψ$ et $φ$ sont vraies en $v$ ; donc $ψ$ l'est (modus ponens, vrai en tout monde). Comme $v$ est quelconque, $K_a ψ$ est vraie en $w$.",
+          preuve: "C'est le modus ponens appliqué dans chaque monde que $a$ ne peut pas exclure : si $φ → ψ$ et $φ$ y sont vraies, $ψ$ l'est aussi. La preuve détaillée est celle du théorème « K est valide », dans le chapitre « Le système K » de la logique modale, en lisant $K_a$ à la place de la boîte.",
         },
         {
           b: "def",
@@ -98,7 +111,7 @@ export const principes: Chapitre = {
         },
         {
           b: "p",
-          t: "On tire de K et de la nécessitation deux autres propriétés, qu'on utilisera plus bas. D'abord le savoir distribue sur la conjonction (voir « Savoir et croire »). Ensuite le savoir est **fermé sous la conséquence logique** : si $φ ⊨ ψ$ (au sens local : toute situation qui rend $φ$ vraie rend $ψ$ vraie), alors $K_a φ ⊨ K_a ψ$. En effet, en tout monde $w$ où $K_a φ$ est vraie, $φ$ est vraie dans tous les mondes accessibles, donc $ψ$ aussi, donc $K_a ψ$ est vraie en $w$.",
+          t: "On tire de K et de la nécessitation deux autres propriétés, qu'on utilisera plus bas. D'abord le savoir distribue sur la conjonction (voir « Savoir et croire »). Ensuite le savoir est **fermé sous la conséquence logique** : si $φ ⊨ ψ$ (lis : « $ψ$ découle logiquement de $φ$ », c'est-à-dire que toute situation qui rend $φ$ vraie rend $ψ$ vraie), alors $K_a φ ⊨ K_a ψ$. En effet, en tout monde $w$ où $K_a φ$ est vraie, $φ$ est vraie dans tous les mondes accessibles, donc $ψ$ aussi, donc $K_a ψ$ est vraie en $w$.",
         },
         {
           b: "retenir",
@@ -121,9 +134,14 @@ export const principes: Chapitre = {
       titre: "T et D : le savoir est vrai, donc cohérent",
       blocs: [
         {
+          b: "ex",
+          titre: "le magasin fermé",
+          t: "Tu dis : « Je sais que la boulangerie est ouverte. » Tu arrives : le rideau est baissé. Tu ne diras pas « je savais qu'elle était ouverte, mais elle était fermée » ; tu diras « je **croyais** qu'elle était ouverte ». Le verbe « savoir » ne supporte pas l'erreur : si l'on découvre que c'était faux, on retire le mot (c'est le deuxième constat de Chisholm, chapitre « Savoir et croire »).",
+        },
+        {
           b: "def",
           titre: "véridicité (axiome T)",
-          t: "$K_a φ → φ$ : ce qui est su est vrai. On dit que le savoir est **factif**.",
+          t: "$K_a φ → φ$ : ce qui est su est vrai (lis : « si $a$ sait que $φ$, alors $φ$ »). On dit que le savoir est **factif**.",
         },
         {
           b: "p",
@@ -131,7 +149,7 @@ export const principes: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour la correspondance entre axiomes et propriétés (T et réflexivité, 4 et transitivité, 5 et euclidianité) et sa preuve, voir le chapitre « Correspondance » de la logique modale. On l'utilise ici sans la redémontrer.",
+          t: "Pour la correspondance entre axiomes et propriétés (T et réflexivité, 4 et transitivité, 5 et euclidianité) et sa preuve, voir le chapitre « Axiomes et propriétés des cadres » de la logique modale. On l'utilise ici sans la redémontrer ; on en donne seulement, pour chaque axiome, la raison intuitive.",
         },
         {
           b: "def",
@@ -149,6 +167,47 @@ export const principes: Chapitre = {
           titre: "T ne passe pas à la croyance",
           t: "Les systèmes de la croyance gardent D (on ne croit pas à des contradictions) mais pas T (on peut croire du faux). La différence entre savoir et croyance est donc, du point de vue des axiomes, la différence entre T et D ; le chapitre « La croyance » la développe.",
         },
+        {
+          b: "h",
+          t: "T en un monde : ce qui compte, c'est la boucle",
+        },
+        {
+          b: "p",
+          t: "La correspondance parle d'un cadre entier : T est valide partout exactement quand chaque monde se voit. Mais on peut aussi se demander ce qui se passe **en un seul monde** d'un cadre qui n'est pas réflexif. Le modèle suivant répond pas à pas.",
+        },
+        {
+          b: "ex",
+          titre: "T vraie ici, fausse là",
+          t: [
+            "Quatre mondes. $w1$ voit $w1$ et $w2$ ; $w2$ voit $w3$ ; $w3$ voit $w2$ ; $w4$ voit $w4$ et $w3$. Seuls $w1$ et $w4$ se voient eux-mêmes. $p$ est vraie en $w1$ et $w2$. Évaluons $K_a p → p$ monde par monde.",
+            "En $w1$ : $a$ envisage $w1$ et $w2$, où $p$ est vraie ; $K_a p$ est vraie, et $p$ aussi : T est vraie.",
+            "En $w2$ : $a$ n'envisage que $w3$, où $p$ est fausse ; $K_a p$ est fausse, donc l'implication est vraie.",
+            "En $w3$ : $a$ n'envisage que $w2$, où $p$ est vraie ; $K_a p$ est vraie, mais $p$ est fausse en $w3$ : T est **fausse**. L'agent « sait » une chose fausse, parce que son information exclut le monde où il se trouve.",
+            "En $w4$ : $a$ envisage $w4$ et $w3$, où $p$ est fausse ; $K_a p$ est fausse, l'implication vraie.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: boucles,
+          formules: ["K_a p", "p", "K_a p → p", "K_a p ∧ ¬p"],
+          titre: "Un cadre sériel, ni réflexif ni transitif",
+          legende: "T est vraie en $w1$, $w2$ et $w4$, fausse en $w3$. En $w1$ et en $w4$, qui se voient eux-mêmes, elle le resterait quelle que soit la valuation ; en $w2$, elle n'est vraie que par chance : rends $p$ vraie en $w3$ seulement, et elle y devient fausse.",
+        },
+        {
+          b: "thm",
+          nom: "T en un monde",
+          t: "Soit $w$ un monde d'un cadre. La formule $K_a p → p$ est vraie en $w$ pour **toute** valuation si et seulement si $w$ se voit lui-même (*w R_a w*).",
+          preuve: "Si *w R_a w* et que $K_a p$ est vraie en $w$, $p$ est vraie dans tout monde que $w$ voit, donc en $w$. Si $w$ ne se voit pas, rends $p$ vraie partout sauf en $w$ : $K_a p$ est vraie en $w$ et $p$ fausse. C'est la preuve de la correspondance de T (chapitre « Axiomes et propriétés des cadres »), qui ne regarde en fait que le monde $w$.",
+        },
+        {
+          b: "p",
+          t: "Lu pour le savoir : ce qui rend vrai, en un monde, ce que l'agent y sait, c'est que ce monde fasse partie de ses propres alternatives. Un agent dont l'information exclut la situation réelle peut « savoir » du faux : c'est l'erreur de modélisation du dé décrite dans « Savoir et croire » (piège « le monde réel parmi les alternatives »).",
+        },
+        {
+          b: "piege",
+          titre: "la réciproque est fausse",
+          t: "« T est vraie en $w$, donc $w$ se voit lui-même » : non. En $w2$, qui ne se voit pas, T est vraie, parce que son antécédent $K_a p$ y est faux. Une formule vraie en un monde, pour **une** valuation, ne dit rien de la relation ; seule sa vérité pour **toutes** les valuations le fait.",
+        },
       ],
     },
     {
@@ -162,7 +221,16 @@ export const principes: Chapitre = {
         {
           b: "def",
           titre: "introspection positive (axiome 4, principe KK)",
-          t: "$K_a φ → K_a K_a φ$ : si $a$ sait que $φ$, alors il sait qu'il le sait. Cadre : relation **transitive**.",
+          t: "$K_a φ → K_a K_a φ$ : si $a$ sait que $φ$, alors il sait qu'il le sait. Cadre : relation **transitive** (si $w$ voit $v$ et $v$ voit $u$, alors $w$ voit $u$).",
+        },
+        {
+          b: "ex",
+          titre: "le gaz éteint",
+          t: "Tu as éteint le gaz avant de partir, et tu t'en souviens nettement. Si l'on te demande « tu en es sûr ? », tu réponds sans hésiter : « oui, je sais que je l'ai éteint ». Tu sais, et tu sais que tu sais. L'axiome 4 fait de cette transparence une loi : **tout** savoir s'accompagne du savoir qu'on l'a.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi la transitivité ? Savoir que l'on sait $φ$, c'est que $φ$ soit sue dans chaque monde qu'on ne peut pas exclure, donc que $φ$ soit vraie dans tout ce que **ces** mondes-là ne peuvent pas exclure. La transitivité dit que les alternatives de mes alternatives sont déjà mes alternatives : $φ$, vraie dans toutes les miennes, l'est donc dans les leurs.",
         },
         {
           b: "def",
@@ -170,12 +238,34 @@ export const principes: Chapitre = {
           t: "$¬K_a φ → K_a ¬K_a φ$ : si $a$ ne sait pas que $φ$, alors il sait qu'il ne le sait pas. Cadre : relation **euclidienne** (si $w$ voit $u$ et $v$, alors $u$ voit $v$).",
         },
         {
+          b: "ex",
+          titre: "le code de la porte, la capitale de l'Australie",
+          t: [
+            "Tu ne connais pas le code de la porte d'un ami, et tu le sais bien : tu ne prétends pas l'ouvrir. Sur ce point, 5 est satisfait : tu ignores, et tu sais que tu ignores.",
+            "Karim, lui, croit dur comme fer que la capitale de l'Australie est Sydney. Soit $p$ : « la capitale de l'Australie est Canberra », et soit $a$ l'agent Karim. Karim ne sait pas $p$ ; et, interrogé, il répondrait avec assurance : il ne sait pas qu'il l'ignore. En lui, $¬K_a p ∧ ¬K_a ¬K_a p$ est vraie, et 5 est en défaut.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Pourquoi l'euclidianité ? Si je ne sais pas $φ$, il y a un monde $v$, que je ne peux pas exclure, où $φ$ est fausse. Savoir cette ignorance, c'est que, depuis **chaque** monde $u$ que je ne peux pas exclure, $v$ reste lui aussi impossible à exclure. C'est ce que dit l'euclidianité : deux mondes que je ne peux pas exclure ne s'excluent pas l'un l'autre.",
+        },
+        {
           b: "histoire",
           titre: "Hintikka, Socrate et Williamson",
           t: [
             "Hintikka (1962) accepte KK, pour des raisons qui tiennent à son analyse du savoir, mais refuse l'introspection négative. Il retient donc pour le savoir un système voisin de **S4**.",
-            "L'idée de l'introspection négative a des échos anciens : dans l'*Apologie* (21d), Socrate dit que ce qu'il ne sait pas, il ne croit pas non plus le savoir. On écarte pourtant 5 sans peine : celui qui croit à tort savoir quelque chose ne sait pas qu'il ne le sait pas.",
-            "Timothy Williamson (*Knowledge and its Limits*, 2000, chap. 4–5) attaque même KK par l'argument de la **marge d'erreur** : on peut savoir sans savoir qu'on sait (voir le chapitre « Paradoxes du savoir », qui le développe).",
+            "L'idée de l'introspection négative a des échos anciens : dans l'*Apologie* (21d), Socrate dit que ce qu'il ne sait pas, il ne croit pas non plus le savoir. On écarte pourtant 5 sans peine, comme l'a montré l'exemple de Karim.",
+            "Timothy Williamson (*Knowledge and its Limits*, 2000, chap. 4–5) attaque même KK par l'argument de la **marge d'erreur** : on peut savoir sans savoir qu'on sait. L'exemple de l'arbre, ci-dessous, en montre le mécanisme.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "l'arbre vu de loin (la marge d'erreur)",
+          t: [
+            "Tu regardes un arbre de loin. Ton œil ne départage pas deux hauteurs voisines, à un mètre près, mais il départage deux hauteurs qui diffèrent de deux mètres. Quatre mondes : l'arbre mesure 10, 11, 12 ou 13 mètres ($w1$ à $w4$). Soit $p$ : « l'arbre mesure au plus 11 mètres ». En réalité, il mesure 10 mètres : tu es en $w1$.",
+            "Sais-tu $p$ ? En $w1$, tu ne peux exclure que 10 et 11 mètres ; $p$ est vraie dans les deux : oui, tu sais $p$.",
+            "Sais-tu que tu sais $p$ ? Il faudrait que tu saches $p$ dans chaque monde que tu ne peux pas exclure, donc aussi en $w2$ (11 mètres). Or en $w2$, tu ne pourrais pas exclure 12 mètres, où $p$ est fausse : en $w2$, tu ne saurais pas $p$. Donc, en $w1$, tu sais $p$ sans savoir que tu le sais.",
+            "C'est l'argument de Williamson : un savoir obtenu avec une marge d'erreur demande que la croyance reste vraie dans les cas **voisins**. Or « voisin d'un voisin » n'est pas « voisin » : l'indiscernabilité perceptive n'est pas transitive, et l'axiome 4 tombe. Le même principe de marge sert, pour les mots vagues, dans le chapitre « Le vague et les degrés » de la logique floue.",
           ],
         },
         {
@@ -183,7 +273,7 @@ export const principes: Chapitre = {
           modele: marge,
           formules: ["K_a p", "K_a K_a p", "K_a p ∧ ¬K_a K_a p"],
           titre: "T sans 4 : une relation réflexive non transitive",
-          legende: "Quatre états en ligne ; chacun ne se distingue que de ses voisins immédiats ; $p$ est vraie en $w1$ et $w2$. La relation est réflexive et symétrique, mais non transitive : $w1$ voit $w2$, qui voit $w3$, sans que $w1$ voie $w3$. T est valide, pas 4 : en $w1$, $a$ sait que $p$ ($w1$ et $w2$ la vérifient), mais il ne sait pas qu'il le sait, car $w2$ voit $w3$, où $p$ est fausse.",
+          legende: "L'arbre vu de loin : $w1$ à $w4$ pour 10 à 13 mètres ; chaque hauteur ne se confond qu'avec ses voisines ; $p$ est vraie en $w1$ et $w2$. La relation est réflexive et symétrique, mais non transitive : $w1$ voit $w2$, qui voit $w3$, sans que $w1$ voie $w3$. T est valide, pas 4 : en $w1$, $K_a p$ est vraie et $K_a K_a p$ fausse.",
         },
         {
           b: "piege",
@@ -216,6 +306,16 @@ export const principes: Chapitre = {
             { titre: "S4.3", t: "S4 + l'axiome .3. Préordre **sans bifurcation** : les alternatives d'un monde sont rangées en chaîne. Étudié comme logique du savoir par van der Hoek (1993)." },
             { titre: "S5", t: "T + 5. Relation d'équivalence, donc partition. Le système standard en informatique et en économie (Aumann 1976 ; Fagin, Halpern, Moses et Vardi 1995)." },
           ],
+        },
+        {
+          b: "thm",
+          nom: "pourquoi T et 5 donnent une partition",
+          t: "Une relation est une relation d'équivalence (réflexive, symétrique et transitive) **si et seulement si** elle est réflexive et euclidienne.",
+          preuve: "Dans un sens, une équivalence est réflexive, et une relation symétrique et transitive est euclidienne. Dans l'autre, une relation réflexive et euclidienne est symétrique, puis transitive. Les deux sens sont démontrés dans le chapitre « La sémantique de Kripke » de la logique modale (théorème « liens entre propriétés », points (2) et (3)).",
+        },
+        {
+          b: "p",
+          t: "Lu pour le savoir : T dit que chaque monde fait partie de ses propres alternatives ; 5 dit que deux alternatives d'un même monde sont alternatives l'une de l'autre. Ensemble, ils découpent les mondes en paquets où chacun voit tous les autres : les classes d'information du chapitre « Savoir et croire ». Attention : 5 seul ne suffit pas. Une relation euclidienne qui n'est pas réflexive (un monde qui voit un autre monde, lequel ne voit que lui-même) n'est pas une partition : c'est la forme des modèles de la croyance.",
         },
         {
           b: "p",
@@ -271,12 +371,25 @@ export const principes: Chapitre = {
           t: "Un agent est **logiquement omniscient** quand son savoir est fermé sous la conséquence logique, et contient toutes les vérités logiques. La logique épistémique normale en fait un portrait idéal.",
         },
         {
+          b: "ex",
+          titre: "les échecs et le sudoku",
+          t: "Les règles des échecs décident, en principe, si les blancs peuvent forcer le gain depuis la position de départ : c'est une conséquence logique des règles, que personne ne connaît aujourd'hui. Un agent logiquement omniscient qui connaît les règles le saurait. De même, une grille de sudoku bien posée détermine sa solution : en recevant la grille, tu « sais » déjà, au sens de la logique épistémique standard, la solution que tu vas mettre une heure à trouver.",
+        },
+        {
           b: "liste",
           items: [
             "**Savoir des thèses** : si $φ$ est valide, alors $K_a φ$ (nécessitation). Un agent saurait toutes les tautologies, même d'une taille astronomique.",
             "**Fermeture sous conséquence** : si $φ ⊨ ψ$, alors $K_a φ ⊨ K_a ψ$. Si $a$ connaît les axiomes dont part la démonstration, il connaîtrait le grand théorème de Fermat, démontré par Wiles (avec Taylor) en 1994–1995 après plus de trois siècles d'efforts.",
             "**Fermeture sous équivalence** : si $φ$ et $ψ$ sont logiquement équivalentes, $K_a φ ↔ K_a ψ$. Un agent qui sait une formule sait sa forme normale, même longue de mille pages.",
             "**Distribution (K)** : $K_a(φ → ψ) → (K_a φ → K_a ψ)$. On suppose que l'agent tire toutes les conséquences d'une étape.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "d'où vient le problème, pas à pas",
+          t: [
+            "Prends $p ∧ q$ et sa reformulation compliquée $¬(¬p ∨ ¬q)$. (1) Ces deux formules sont vraies exactement dans les mêmes mondes : elles sont équivalentes. (2) La clause de $K_a$ ne regarde que les mondes où une formule est vraie, jamais la façon dont elle est écrite. (3) Donc $K_a(p ∧ q)$ et $K_a ¬(¬p ∨ ¬q)$ ont toujours la même valeur.",
+            "Le modèle ne voit aucune différence entre une phrase et toutes ses reformulations, même celles qu'un humain mettrait des heures à reconnaître. Ce n'est pas un axiome qu'on aurait mal choisi : c'est la sémantique des mondes possibles elle-même qui produit l'omniscience logique.",
           ],
         },
         {
@@ -306,6 +419,10 @@ export const principes: Chapitre = {
           b: "p",
           t: "Pour y échapper, on refuse la prémisse sceptique ou le principe de clôture. Panis fait valoir contre la forme forte qu'on peut savoir « l'espace est courbe » sans connaître toutes les implications de la relativité générale ; la forme modeste, qui ne demande que les implications connues, est plus raisonnable, et c'est celle que valide la logique normale.",
         },
+        {
+          b: "rem",
+          t: "Les réponses à l'argument d'Unger et de Stroud ne relèvent plus de la logique : Moore nie la prémisse sceptique, Dretske et Nozick nient la clôture, le contextualisme fait varier les exigences du savoir, et Panis tient que connaître, c'est résister aux objections actuellement connues, sans avoir à exclure toutes les objections possibles (le Malin Génie compris). Elles sont développées dans le chapitre « Scepticisme, doute et relativisme » du domaine « Théorie de la connaissance » (espace « Philosophie »).",
+        },
       ],
     },
     {
@@ -320,6 +437,7 @@ export const principes: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Mondes impossibles", t: "On admet, parmi les alternatives de l'agent, des mondes où la logique ne tient pas (une contradiction y est vraie, ou une tautologie fausse). Hintikka (1975), Rantala (1982). $K_a φ$ vaut toujours « $φ$ est vraie dans toutes les alternatives », mais la fermeture sous conséquence échoue puisque les alternatives n'obéissent plus à la logique. Défaut : la règle du jeu devient arbitraire." },
+            { titre: "Voisinages", t: "Scott et Montague (1970), puis Chellas (1980) : on donne à chaque monde $w$ une famille d'ensembles de mondes, les propositions que $a$ sait en $w$. $K_a φ$ est vraie en $w$ si l'ensemble des mondes où $φ$ est vraie appartient à cette famille. Sans condition sur la famille, ni l'axiome K ni la clôture par conjonction ne valent (utile pour la loterie, chapitre « Paradoxes du savoir »). Mais deux formules équivalentes ont le même ensemble de mondes : la fermeture sous équivalence demeure." },
             { titre: "Conscience (awareness)", t: "Fagin et Halpern (1987) : on distingue le savoir **implicite** $K_a φ$ (le savoir de Hintikka, fermé) et le savoir **explicite** *X_a φ* : $a$ sait implicitement que $φ$ et il a $φ$ **à l'esprit** ($φ$ appartient à l'ensemble des formules dont il a conscience en $w$). La conscience n'est pas fermée, donc le savoir explicite non plus." },
             { titre: "Logiques de la justification", t: "Artemov (2001) ; Artemov et Nogina (2005) : on remplace $K_a φ$ par *t : φ*, « $t$ est une justification de $φ$ », où $t$ est un terme de preuve. Un axiome d'application, *s : (φ → ψ) → (t : φ → (s · t) : ψ)*, dit comment les justifications se combinent. Fermer le savoir demande alors de construire le terme, ce qui a un coût." },
             { titre: "Approches syntaxiques et dynamiques", t: "Le savoir est un ensemble de phrases, clos sous certaines règles seulement ; ou on ajoute des opérateurs d'**actions d'inférence** : l'agent doit faire un pas pour déduire. On y reviendra avec les annonces." },
@@ -333,6 +451,16 @@ export const principes: Chapitre = {
         {
           b: "rem",
           t: "Aucun de ces remèdes ne gratifie l'agent d'un savoir **gratuit** : chacun a un prix. C'est cette difficulté qui rend la logique épistémique standard utile mais approximative. Pour la suite du cours (agents multiples, connaissance commune, annonces), on garde l'omniscience logique : elle simplifie, et elle n'empêche pas de décrire correctement des situations où ce sont les *faits* ignorés, non les raisonnements, qui comptent.",
+        },
+        {
+          b: "retenir",
+          titre: "À retenir sur l'omniscience logique",
+          t: [
+            "L'agent de Hintikka sait toutes les vérités logiques et toutes les conséquences de ce qu'il sait ; il ne sait pas pour autant tous les faits.",
+            "Cela vient de la sémantique elle-même : $K_a$ ne regarde que l'ensemble des mondes où une formule est vraie, non sa forme.",
+            "C'est une bonne image du savoir implicite (ce que l'information détermine), une mauvaise du savoir explicite (ce qu'on peut dire ou utiliser).",
+            "Remèdes : mondes impossibles, voisinages, conscience, justification, approches syntaxiques ; chacun a un prix.",
+          ],
         },
       ],
     },
@@ -371,7 +499,7 @@ export const principes: Chapitre = {
       type: "vraifaux",
       affirmation: "L'axiome T $K_a φ → φ$ est valide sur un cadre si et seulement si la relation est réflexive.",
       juste: true,
-      pourquoi: "C'est la correspondance de T (voir le chapitre « Correspondance » de la logique modale) : la réflexivité garantit que le monde réel fait partie de ses alternatives ; sans elle, on construit un contre-modèle.",
+      pourquoi: "C'est la correspondance de T (voir le chapitre « Axiomes et propriétés des cadres » de la logique modale) : la réflexivité garantit que le monde réel fait partie de ses alternatives ; sans elle, on construit un contre-modèle.",
     },
     {
       id: "vf-nec",
@@ -381,6 +509,24 @@ export const principes: Chapitre = {
       affirmation: "La règle de nécessitation dit : si $φ$ est vraie, alors $a$ sait que $φ$.",
       juste: false,
       pourquoi: "La nécessitation porte sur les thèses (formules valides), non sur les vérités quelconques : si $φ$ est valide, alors $K_a φ$ l'est. Elle ne fait pas de $a$ un omniscient des faits.",
+    },
+    {
+      id: "vf-gaz",
+      niveau: 1,
+      notions: ["intro-pos"],
+      type: "vraifaux",
+      affirmation: "Selon l'axiome 4, si tu sais que tu as éteint le gaz, tu sais que tu sais l'avoir éteint.",
+      juste: true,
+      pourquoi: "C'est l'introspection positive, $K_a φ → K_a K_a φ$, avec $φ$ : « j'ai éteint le gaz ». Elle vaut dans S4 et S5 ; dans T seul, elle peut échouer (l'arbre vu de loin).",
+    },
+    {
+      id: "vf-capitale",
+      niveau: 1,
+      notions: ["intro-neg"],
+      type: "vraifaux",
+      affirmation: "Karim croit à tort que la capitale de l'Australie est Sydney. Il ne sait pas que c'est Canberra, et il sait qu'il l'ignore.",
+      juste: false,
+      pourquoi: "Il ne sait pas que c'est Canberra, mais il croit savoir la réponse : il ne sait donc pas qu'il l'ignore. L'introspection négative (5) est en défaut chez lui.",
     },
     {
       id: "c2-k01",
@@ -438,12 +584,12 @@ export const principes: Chapitre = {
     {
       id: "m-marge-w1",
       niveau: 2,
-      notions: ["intro-pos", "correspondance"],
+      notions: ["intro-pos", "correspondance", "marge"],
       type: "monde",
       modele: marge,
       formule: "K_a p ∧ ¬K_a K_a p",
       monde: "w1",
-      consigne: "Dans le modèle réflexif non transitif, $a$ sait-il $p$ sans savoir qu'il le sait, en $w1$ ?",
+      consigne: "Dans le modèle de l'arbre vu de loin (réflexif, non transitif), $a$ sait-il $p$ sans savoir qu'il le sait, en $w1$ ?",
     },
     {
       id: "mo-marge-kp",
@@ -512,6 +658,46 @@ export const principes: Chapitre = {
         { t: "Aucune des deux.", pourquoi: "L'axiome K *est* la clôture modeste." },
         { t: "La clôture sous conjonction seulement.", pourquoi: "Elle est une autre propriété, valide en logique normale." },
       ],
+    },
+    {
+      id: "f-capitale",
+      niveau: 2,
+      notions: ["intro-neg"],
+      type: "formaliser",
+      phrase: "Karim ne sait pas que la capitale de l'Australie est Canberra, et il ne sait pas qu'il l'ignore.",
+      dictionnaire: { a: "Karim", p: "la capitale de l'Australie est Canberra" },
+      attendue: "¬K_a p ∧ ¬K_a ¬K_a p",
+      explication: "« Il l'ignore » reprend « il ne sait pas que $p$ », soit $¬K_a p$ ; ne pas le savoir, c'est $¬K_a ¬K_a p$. La conjonction contredit l'introspection négative.",
+    },
+    {
+      id: "mo-boucles-t",
+      niveau: 2,
+      notions: ["t-local", "veridicite"],
+      type: "mondes",
+      modele: boucles,
+      formule: "K_a p → p",
+      consigne: "Dans le modèle à quatre mondes où seuls $w1$ et $w4$ se voient eux-mêmes, touche les mondes où la véridicité $K_a p → p$ est vraie.",
+      explication: "En $w1$, $a$ sait $p$ et $p$ est vraie ; en $w2$ et $w4$, $K_a p$ est fausse, donc l'implication est vraie ; en $w3$, $a$ ne voit que $w2$, où $p$ est vraie : il « sait » $p$, qui est fausse en $w3$.",
+    },
+    {
+      id: "cad-boucles",
+      niveau: 2,
+      notions: ["t-local", "correspondance"],
+      type: "cadre",
+      modele: boucles,
+      cle: "K:a",
+      consigne: "Quelles propriétés a la relation de ce modèle ? (Regarde en particulier les boucles, et les chemins à deux pas.)",
+      explication: "Chaque monde voit au moins un monde : la relation est sérielle. Elle n'est pas réflexive ($w2$ et $w3$ ne se voient pas), ni transitive ($w1$ voit $w2$, qui voit $w3$, sans que $w1$ voie $w3$), ni symétrique ($w1$ voit $w2$ sans retour).",
+    },
+    {
+      id: "v-omni-equiv",
+      niveau: 2,
+      notions: ["omniscience"],
+      type: "valide-modal",
+      formule: "K_a(p ∧ q) ↔ K_a ¬(¬p ∨ ¬q)",
+      systeme: "K",
+      consigne: "Un agent qui sait $p ∧ q$ sait-il forcément sa reformulation $¬(¬p ∨ ¬q)$, même dans le système minimal ? (la formule est-elle valide ?)",
+      explication: "Les deux formules sous $K_a$ sont vraies dans les mêmes mondes ; la clause de $K_a$ ne regarde que ces mondes. C'est la racine de l'omniscience logique.",
     },
     {
       id: "cad-marge",
@@ -594,7 +780,7 @@ export const principes: Chapitre = {
       type: "vraifaux",
       affirmation: "Dans S5, la relation d'accessibilité est une relation d'équivalence : l'information de l'agent est une partition des mondes.",
       juste: true,
-      pourquoi: "S5 = K + T + 5 correspond à la réflexivité plus l'euclidianité, c'est-à-dire à une relation d'équivalence (voir le chapitre « Correspondance » de la logique modale).",
+      pourquoi: "S5 = K + T + 5 correspond à la réflexivité plus l'euclidianité, c'est-à-dire à une relation d'équivalence (voir le théorème « pourquoi T et 5 donnent une partition », et le chapitre « Axiomes et propriétés des cadres » de la logique modale).",
     },
     {
       id: "q-omni",
@@ -677,6 +863,41 @@ export const principes: Chapitre = {
       affirmation: "La forme forte du principe de clôture, appliquée à des implications que l'agent ignore, exige qu'on connaisse tout ce qu'implique ce qu'on sait.",
       juste: true,
       pourquoi: "C'est l'omniscience logique : Panis la juge irréaliste (on peut savoir « l'espace est courbe » sans connaître toutes les conséquences de la relativité générale).",
+    },
+    {
+      id: "vf-t-boucle",
+      niveau: 3,
+      notions: ["t-local"],
+      type: "vraifaux",
+      affirmation: "Si $K_a p → p$ est vraie en un monde $w$, alors $w$ se voit lui-même.",
+      juste: false,
+      pourquoi: "Dans le modèle à quatre mondes, $w2$ ne se voit pas, et T y est vraie, parce que son antécédent $K_a p$ y est faux. Seule la vérité de T en $w$ pour **toutes** les valuations force la boucle de $w$.",
+    },
+    {
+      id: "q-partition",
+      niveau: 3,
+      notions: ["partition", "systemes"],
+      type: "qcm",
+      question: "Quelles propriétés suffisent pour qu'une relation soit une relation d'équivalence ?",
+      options: [
+        { t: "Réflexive et euclidienne.", juste: true, pourquoi: "La réflexivité et l'euclidianité donnent la symétrie, puis la transitivité : c'est pourquoi S5, qui ajoute T et 5 à K, a pour cadres les partitions." },
+        { t: "Euclidienne seule.", pourquoi: "Le cadre où w1 voit w2, et où w2 ne voit que lui-même, est euclidien, mais w1 ne se voit pas : ce n'est pas une équivalence." },
+        { t: "Symétrique et transitive.", pourquoi: "Un monde qui ne voit aucun monde laisse la relation symétrique et transitive sans qu'elle soit réflexive : il manque la réflexivité." },
+        { t: "Réflexive et transitive.", pourquoi: "C'est un préordre : avec les boucles et une seule flèche de w1 vers w2, sans retour, la relation est réflexive et transitive, mais pas symétrique." },
+      ],
+    },
+    {
+      id: "q-marge",
+      niveau: 3,
+      notions: ["marge", "intro-pos"],
+      type: "qcm",
+      question: "L'arbre vu de loin mesure 10 mètres ; $p$ : « il mesure au plus 11 mètres ». Ton œil confond deux hauteurs voisines (à un mètre près). Pourquoi sais-tu $p$ sans savoir que tu le sais ?",
+      options: [
+        { t: "Tu ne peux pas exclure 11 mètres, et, à 11 mètres, tu ne pourrais pas exclure 12 mètres, où $p$ est fausse.", juste: true, pourquoi: "Savoir qu'on sait $p$ demande de savoir $p$ dans chaque monde qu'on ne peut exclure ; à 11 mètres, le monde 12 mètres reste ouvert, et l'on n'y sait plus $p$." },
+        { t: "Parce que $p$ est fausse.", pourquoi: "L'arbre mesure 10 mètres : $p$ est vraie, et tu la sais. C'est seulement le second étage, savoir que tu sais, qui manque." },
+        { t: "Parce que ton œil confond 10 et 12 mètres.", pourquoi: "Par hypothèse, il départage deux hauteurs qui diffèrent de deux mètres. C'est la confusion de proche en proche, 10 avec 11 puis 11 avec 12, qui fait échouer 4." },
+        { t: "Parce que la relation n'est pas réflexive.", pourquoi: "Elle l'est : chaque hauteur se confond avec elle-même, et T reste valide. C'est la transitivité qui manque." },
+      ],
     },
     {
       id: "m-fourche",
@@ -777,6 +998,56 @@ export const principes: Chapitre = {
       phrase: "Aïcha ne sait pas qu'il pleut, et elle sait qu'elle ne le sait pas.",
       dictionnaire: { a: "Aïcha", p: "il pleut" },
       attendue: "¬K_a p ∧ K_a ¬K_a p",
+    },
+    {
+      id: "vf-t-boucle-toute",
+      niveau: 4,
+      notions: ["t-local", "veridicite"],
+      type: "vraifaux",
+      affirmation: "En un monde qui se voit lui-même, $K_a φ → φ$ est vraie, quelles que soient la valuation et la formule $φ$, même si le reste du cadre n'est pas réflexif.",
+      juste: true,
+      pourquoi: "Si $K_a φ$ est vraie en $w$, $φ$ est vraie dans tout monde que $w$ voit ; comme $w$ se voit, $φ$ est vraie en $w$. Le reste du cadre n'intervient pas : c'est la boucle de $w$ qui compte.",
+    },
+    {
+      id: "c-sait-faux",
+      niveau: 4,
+      notions: ["t-local", "veridicite"],
+      type: "construire-kripke",
+      vraies: ["K_a p", "¬p"],
+      fausses: [],
+      consigne: "Construis un modèle (sa relation peut être quelconque) et un monde où $a$ « sait » $p$ alors que $p$ est fausse. Que doit-il manquer à ce monde ?",
+      explication: "Le monde choisi ne doit pas se voir lui-même : s'il se voyait, $K_a p$ y entraînerait $p$. Par exemple, $w1$ voit seulement $w2$, avec $p$ vraie en $w2$ et fausse en $w1$.",
+    },
+    {
+      id: "vf-seriel-eucl",
+      niveau: 4,
+      notions: ["partition"],
+      type: "vraifaux",
+      affirmation: "Une relation sérielle et euclidienne est toujours une relation d'équivalence.",
+      juste: false,
+      pourquoi: "Le cadre où w1 voit w2, et où w2 ne voit que lui-même, est sériel et euclidien, mais w1 ne se voit pas : ce n'est pas une équivalence. C'est la forme des modèles de la croyance (KD45), où l'on peut se tromper ; il faut la réflexivité (T) pour obtenir une partition.",
+    },
+    {
+      id: "vf-marge",
+      niveau: 4,
+      notions: ["marge", "correspondance"],
+      type: "vraifaux",
+      affirmation: "Si l'indiscernabilité d'un agent vient d'une ressemblance perceptive (le voisin d'un voisin n'est pas forcément un voisin), l'axiome 4 peut échouer alors que T reste valide.",
+      juste: true,
+      pourquoi: "La ressemblance est réflexive, donc T vaut ; elle n'est pas transitive, or 4 correspond à la transitivité. C'est l'argument de la marge d'erreur de Williamson contre le principe KK.",
+    },
+    {
+      id: "q-voisinages",
+      niveau: 4,
+      notions: ["remedes", "omniscience"],
+      type: "qcm",
+      question: "Dans la sémantique des voisinages, quelle forme d'omniscience logique demeure ?",
+      options: [
+        { t: "La fermeture sous équivalence : deux formules équivalentes sont sues ensemble.", juste: true, pourquoi: "Deux formules équivalentes sont vraies dans le même ensemble de mondes, et la clause de $K_a$ ne regarde que cet ensemble." },
+        { t: "La distribution K.", pourquoi: "Sans condition sur les familles d'ensembles, K n'est pas valide : c'est l'intérêt de la méthode." },
+        { t: "La clôture par conjonction.", pourquoi: "Elle échoue aussi sans condition : on peut savoir $φ$ et savoir $ψ$ sans que l'ensemble des mondes de $φ ∧ ψ$ appartienne à la famille." },
+        { t: "Aucune.", pourquoi: "La fermeture sous équivalence reste. Sur ce point, les mondes impossibles vont plus loin, puisqu'une alternative impossible peut séparer deux formules équivalentes." },
+      ],
     },
     {
       id: "v-b-axiome",

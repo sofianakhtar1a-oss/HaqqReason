@@ -34,10 +34,11 @@ export const savoir: Chapitre = {
     { id: "gettier", nom: "Le problème de Gettier (1963)" },
     { id: "trois-tests", nom: "Les trois tests de Chisholm (1957) : croyance, vérité, justification" },
     { id: "austin", nom: "« Je sais » pour « je crois » (Austin)" },
-    { id: "gettier-cas", nom: "Les deux cas de Gettier : Smith et Jones, Russell et Hobbes" },
+    { id: "gettier-cas", nom: "Deux cas de type Gettier : Smith et Jones (le premier cas de l'article), Russell et Hobbes" },
     { id: "gettier-diagnostic", nom: "Le diagnostic commun, la gettierologie et l'objection à l'externalisme" },
     { id: "especes", nom: "Savoir-que, savoir-faire, connaissance par accointance" },
     { id: "hintikka", nom: "Hintikka et Knowledge and Belief (1962)" },
+    { id: "connecteurs", nom: "Le minimum de logique : variables et connecteurs, lus à voix haute" },
     { id: "langage", nom: "Le langage : $K_a φ$ et son dual" },
     { id: "mondes", nom: "Les mondes épistémiquement possibles" },
     { id: "indiscernabilite", nom: "L'indiscernabilité et les classes d'information" },
@@ -58,7 +59,7 @@ export const savoir: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Avant de mettre le savoir en formules, il faut une idée de ce qu'on formalise. Les philosophes se disputent depuis l'Antiquité sur la définition du savoir ; la logique épistémique prend une autre voie. Elle ne cherche pas à *définir* le savoir : elle étudie ce que valent les raisonnements qui le font intervenir. Mais ce détour par la définition éclaire ce que l'opérateur $K$ capture, et ce qu'il laisse de côté.",
+          t: "Avant de mettre le savoir en formules, il faut une idée de ce qu'on formalise. Les philosophes se disputent depuis l'Antiquité sur la définition du savoir ; la logique épistémique prend une autre voie. Elle ne cherche pas à *définir* le savoir : elle étudie ce que valent les raisonnements qui le font intervenir. Mais ce détour par la définition éclaire ce que l'opérateur $K$ capture (de l'anglais *know* : on écrira $K_a p$ pour « $a$ sait que $p$ »), et ce qu'il laisse de côté.",
         },
         {
           b: "h",
@@ -68,7 +69,7 @@ export const savoir: Chapitre = {
           b: "histoire",
           titre: "Le Ménon et le Théétète",
           t: [
-            "Dans le *Ménon* (97a–98a), Platon distingue le savoir de l'opinion vraie : une opinion vraie guide aussi bien l'action qu'un savoir, mais elle « s'enfuit » tant qu'on ne l'a pas attachée par un raisonnement sur la cause (*aitias logismos*).",
+            "Dans le *Ménon* (97a–98a), Platon distingue le savoir de l'opinion vraie : une opinion vraie guide aussi bien l'action qu'un savoir, mais elle « s'enfuit » tant qu'on ne l'a pas attachée par un raisonnement sur la cause (*aitias logismos*). Le même dialogue pose plus haut (80d–e) le paradoxe de la recherche : comment chercher ce qu'on ignore, puisqu'on ne le reconnaîtrait pas en le trouvant ? Il est étudié dans le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
             "Dans le *Théétète* (201c–210a), Socrate examine la proposition que le savoir est une **opinion vraie accompagnée d'un logos** (*alêthês doxa meta logou*). Les trois sens de *logos* qu'il passe en revue (expression de la pensée, énumération des éléments, marque distinctive) sont tour à tour écartés : le dialogue se clôt sur une **aporie**. Platon ne propose donc pas une définition qu'il tiendrait pour acquise.",
           ],
         },
@@ -133,6 +134,7 @@ export const savoir: Chapitre = {
           t: [
             "Dans tous les contre-exemples de Gettier, un raisonnement correct mène à une conclusion vraie à partir de prémisses crues mais fausses (ou insuffisantes). D'où la première réparation : exiger que la justification repose sur des prémisses **vraies** auxquelles le sujet adhère (une quatrième condition). La littérature née de ces cas, qu'on surnomme parfois « gettierologie », est considérable ; Shope en dresse le bilan dix ans après (*The Analysis of Knowing*, 1983).",
             "Les solutions externalistes (lien causal, fiabilité, sensibilité) ont leur propre difficulté : pour savoir si $S$ sait, il faut sortir de la sphère interne de ses justifications et vérifier, par exemple, la continuité du lien causal, ce qui suppose un observateur idéal ; en contexte de finitude, c'est peu réaliste (objection de Panis, après Dutant et Engel).",
+            "Une autre issue dissout les cas au lieu de réparer la définition : si savoir, c'est avoir une croyance justifiée qui résiste aux objections actuellement connues (une définition plus modeste), le sujet de Gettier n'a aucune objection pertinente, et seul le lecteur, placé en observateur omniscient, voit le défaut. Cette réponse de Panis, ainsi que le second cas de l'article de Gettier, sont développés dans le chapitre « Savoir, croyance, vérité : définir la connaissance » du domaine « Théorie de la connaissance » (espace « Philosophie »).",
           ],
         },
         {
@@ -166,7 +168,7 @@ export const savoir: Chapitre = {
           b: "histoire",
           titre: "Aux origines de la logique épistémique",
           t: [
-            "Les logiciens médiévaux (Buridan notamment) analysaient déjà des inférences où figurent « savoir » et « croire ». Mais la logique épistémique moderne naît au milieu du XXᵉ siècle. Georg Henrik von Wright, dans *An Essay in Modal Logic* (1951), range les « modes épistémiques » (vérifié, indécis, falsifié) avec les modes aléthiques, déontiques et existentiels.",
+            "Les logiciens médiévaux (Buridan notamment) analysaient déjà des inférences où figurent « savoir » et « croire ». Mais la logique épistémique moderne naît au milieu du XXᵉ siècle. Georg Henrik von Wright, dans *An Essay in Modal Logic* (1951), range les « modes épistémiques » (vérifié, indécis, falsifié) avec les modes aléthiques (nécessaire, possible), déontiques (obligatoire, permis) et existentiels (universel, existant).",
             "**Jaakko Hintikka** donne le tournant : *Knowledge and Belief. An Introduction to the Logic of the Two Notions* (Cornell University Press, 1962). Il y présente, avec une clarté de manuel, une logique du savoir et de la croyance construite sur des **alternatives** : les situations que l'agent n'a pas écartées. La sémantique de Kripke (1959–1963), contemporaine, donne aux « alternatives » de Hintikka le cadre aujourd'hui standard.",
           ],
         },
@@ -175,17 +177,49 @@ export const savoir: Chapitre = {
           t: "L'idée de Hintikka tient en une phrase : **savoir, c'est avoir éliminé des possibilités**. Quand je sais que $p$, toutes les situations que mon information laisse ouvertes sont des situations où $p$ est vraie. À l'inverse, si $p$ est fausse dans l'une des situations que je n'ai pas écartées, je ne sais pas que $p$.",
         },
         {
+          b: "ex",
+          titre: "les clés perdues",
+          t: [
+            "Tu as égaré tes clés. Trois possibilités te viennent : elles sont dans ta poche, sur la table de l'entrée, ou dans la voiture. Tu fouilles ta poche : rien. Il reste deux possibilités, la table et la voiture.",
+            "Sais-tu où sont tes clés ? Non : deux possibilités restent ouvertes, et elles ne disent pas la même chose. Sais-tu qu'elles ne sont pas dans ta poche ? Oui : c'est vrai dans **toutes** les possibilités qui restent. Sais-tu qu'elles sont sur la table ou dans la voiture ? Oui encore, pour la même raison, alors que tu ne sais pas laquelle des deux.",
+            "En logique, chacune de ces possibilités complètes s'appelle un **monde** (ou monde possible) : une façon dont toute la situation peut être, où chaque phrase est vraie ou fausse. Le mot n'a rien de cosmique : « le monde où les clés sont dans la voiture » est simplement l'un des scénarios que tu n'as pas encore écartés.",
+          ],
+        },
+        {
           b: "def",
           titre: "mondes épistémiquement possibles",
           t: "Pour un agent $a$ et une situation $w$, un monde $v$ est **épistémiquement possible pour $a$ en $w$** s'il est compatible avec tout ce que $a$ sait en $w$. On note *w R_a v* (ou *w ∼_a v*) : « en $w$, $a$ ne peut pas exclure $v$ ». L'ensemble de ces mondes est l'**ensemble d'information** (ou *état épistémique*) de $a$ en $w$.",
         },
         {
           b: "p",
-          t: "Ces mondes sont ceux qu'on a déjà rencontrés comme « mondes accessibles » dans la logique modale générale (voir le chapitre « Modèles de Kripke » de la logique modale). Seule change la lecture de la relation : non plus « possible relativement à $w$ », mais « compatible avec l'information de $a$ en $w$ ». On parle d'**alternatives épistémiques**. Un seul langage formel, donc, mais une famille d'interprétations : un agent par relation, une relation par type d'information.",
+          t: "Si tu as déjà fait de la logique modale, ces mondes sont les « mondes accessibles » du chapitre « La sémantique de Kripke » de la logique modale. Seule change la lecture de la relation : non plus « possible relativement à $w$ », mais « compatible avec l'information de $a$ en $w$ ». On parle d'**alternatives épistémiques**. Un seul langage formel, donc, mais une famille d'interprétations : un agent par relation, une relation par type d'information.",
+        },
+        {
+          b: "rem",
+          titre: "à quoi sert la logique épistémique",
+          t: "Elle sert en philosophie (qu'est-ce que savoir ? peut-on réfuter le sceptique ?), mais aussi en informatique (que sait chaque machine d'un réseau ? un protocole garde-t-il un secret ?), en économie et en théorie des jeux (ce que chaque joueur sait du jeu des autres) et en intelligence artificielle (des robots qui doivent se coordonner). Les chapitres suivants en donnent des exemples : les généraux qui ne parviennent pas à se coordonner, les enfants boueux, l'anniversaire de Cheryl.",
         },
         {
           b: "h",
           t: "Le langage",
+        },
+        {
+          b: "p",
+          t: "Si tu n'as jamais fait de logique, voici le minimum. Une **variable propositionnelle** ($p$, $q$, $r$…) tient la place d'une phrase qui est vraie ou fausse : $p$ peut vouloir dire « il pleut ». On assemble les phrases avec des **connecteurs**, qu'on lit ainsi :",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$¬p$", t: "« non $p$ », « il ne pleut pas ». Vraie quand $p$ est fausse." },
+            { titre: "$p ∧ q$", t: "« $p$ et $q$ ». Vraie quand les deux sont vraies." },
+            { titre: "$p ∨ q$", t: "« $p$ ou $q$ ». Vraie quand l'une au moins est vraie (le « ou » n'exclut pas les deux)." },
+            { titre: "$p → q$", t: "« si $p$, alors $q$ ». Fausse dans un seul cas : $p$ vraie et $q$ fausse." },
+            { titre: "$p ↔ q$", t: "« $p$ si et seulement si $q$ ». Vraie quand $p$ et $q$ ont la même valeur." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Les lettres grecques $φ$ (« phi »), $ψ$ (« psi ») et $χ$ (« khi ») désignent des formules quelconques, si longues soient-elles. Tout cela est expliqué en détail dans les chapitres « Le langage des propositions » et « Les connecteurs, un par un » de la logique propositionnelle ; pour ce chapitre, ces cinq lectures suffisent.",
         },
         {
           b: "def",
@@ -194,7 +228,7 @@ export const savoir: Chapitre = {
         },
         {
           b: "p",
-          t: "L'opérateur s'applique à toute formule, même déjà épistémique : $K_a K_a p$ (« $a$ sait qu'il sait que $p$ ») et $K_a ¬K_a q$ (« $a$ sait qu'il ne sait pas que $q$ ») sont des formules. Les connecteurs unaires ($¬$, $K_a$) lient plus fort que les binaires : $K_a p → q$ se lit $(K_a p) → q$, et il faut écrire $K_a(p → q)$ pour que $K_a$ porte sur l'implication.",
+          t: "L'opérateur s'applique à toute formule, même déjà épistémique : $K_a K_a p$ (« $a$ sait qu'il sait que $p$ ») et $K_a ¬K_a q$ (« $a$ sait qu'il ne sait pas que $q$ ») sont des formules. Les opérateurs qui portent sur une seule formule ($¬$, $K_a$) lient plus fort que ceux qui en relient deux : $K_a p → q$ se lit $(K_a p) → q$, et il faut écrire $K_a(p → q)$ pour que $K_a$ porte sur l'implication.",
         },
         {
           b: "def",
@@ -203,7 +237,7 @@ export const savoir: Chapitre = {
         },
         {
           b: "p",
-          t: "Le dual est au savoir ce que ◇ est à □ dans la logique modale. Comme ◇φ ≡ ¬□¬φ, on a $¬K_a ¬φ$ vraie exactement quand $φ$ est vraie dans au moins un monde que $a$ ne peut pas exclure. Retiens la forme utile : $¬K_a ¬φ$ dit que $φ$ reste une possibilité ouverte. La lettre *P* de *P_a* (« possible pour $a$ ») n'est ni le $P$ du passé en logique du temps, ni le $P$ de « permis » en logique déontique : ce cours n'emploie pas *P_a* et écrit toujours $¬K_a ¬φ$.",
+          t: "Si tu connais la logique modale : le dual est au savoir ce que ◇ est à □, puisque ◇φ ≡ ¬□¬φ. Dans tous les cas, $¬K_a ¬φ$ est vraie exactement quand $φ$ est vraie dans au moins un monde que $a$ ne peut pas exclure. Retiens la forme utile : $¬K_a ¬φ$ dit que $φ$ reste une possibilité ouverte. La lettre *P* de *P_a* (« possible pour $a$ ») n'est ni le $P$ du passé en logique du temps, ni le $P$ de « permis » en logique déontique : ce cours n'emploie pas *P_a* et écrit toujours $¬K_a ¬φ$.",
         },
         {
           b: "piege",
@@ -228,13 +262,13 @@ export const savoir: Chapitre = {
         {
           b: "def",
           titre: "modèle épistémique à un agent",
-          t: "Un **modèle épistémique** est un triplet *M = (W, R_a, V)* : un ensemble *W* de mondes, une relation *R_a ⊆ W × W* pour l'agent $a$, et une valuation *V* qui associe à chaque variable l'ensemble des mondes où elle est vraie. Dans le modèle dessiné, une flèche relie $w$ à $v$ si *w R_a v*. Les modèles de ce cours sont écrits avec la relation « K:a ».",
+          t: "Un **modèle épistémique** est un triplet *M = (W, R_a, V)* : un ensemble *W* de mondes, une relation *R_a ⊆ W × W* pour l'agent $a$ (lis : « *R_a* est un ensemble de couples de mondes », autrement dit un ensemble de flèches), et une valuation *V* qui associe à chaque variable l'ensemble des mondes où elle est vraie. Dans le modèle dessiné, une flèche relie $w$ à $v$ si *w R_a v*. Les modèles de ce cours sont écrits avec la relation « K:a ».",
         },
         {
           b: "def",
           titre: "vérité d'une formule épistémique",
           t: [
-            "La vérité de $φ$ au monde $w$ du modèle *M*, notée $w ⊨ φ$, se définit par récurrence. Pour les variables et les connecteurs classiques, comme pour la logique propositionnelle. Pour l'opérateur :",
+            "La vérité de $φ$ au monde $w$ du modèle *M*, notée $w ⊨ φ$ (lis : « $φ$ est vraie en $w$ »), se définit en partant des formules les plus simples. Une variable est vraie en $w$ si la valuation le dit ; les connecteurs se calculent en $w$ comme d'habitude ($p ∧ q$ est vraie en $w$ si $p$ et $q$ le sont). Pour l'opérateur :",
             "$w ⊨ K_a φ$ si et seulement si, pour tout monde $v$ tel que *w R_a v*, on a $v ⊨ φ$.",
           ],
         },
@@ -264,13 +298,32 @@ export const savoir: Chapitre = {
           t: "L'indiscernabilité",
         },
         {
+          b: "p",
+          t: "D'où viennent les flèches d'un modèle ? Le plus souvent, de ce que l'agent **observe**. Deux situations où il observe exactement la même chose, il ne peut pas les départager : elles se confondent pour lui, même si elles diffèrent sur d'autres points.",
+        },
+        {
+          b: "ex",
+          titre: "deux tasses de thé",
+          t: "Deux tasses de thé identiques sont posées devant toi ; on a sucré l'une des deux. Tant que tu n'as pas goûté, la situation « la tasse de gauche est sucrée » et la situation « la tasse de droite est sucrée » se ressemblent parfaitement pour toi : tout ce que tu vois est pareil dans les deux. Elles sont **indiscernables** pour toi. Pour la personne qui a mis le sucre, elles ne le sont pas : l'indiscernabilité dépend de l'agent.",
+        },
+        {
           b: "def",
           titre: "indiscernabilité",
-          t: "Deux mondes sont **indiscernables** pour $a$ si $a$ ne peut pas les distinguer d'après son information : ce qu'il perçoit, apprend ou calcule est le même dans les deux. L'indiscernabilité est une relation d'équivalence : elle partitionne les mondes en **classes d'information**. *w R_a v* si et seulement si $w$ et $v$ sont dans la même classe.",
+          t: "Deux mondes sont **indiscernables** pour $a$ si $a$ ne peut pas les distinguer d'après son information : ce qu'il perçoit, apprend ou calcule est le même dans les deux. On écrit *w ∼_a v*, qui se lit « $w$ et $v$ se confondent pour $a$ ». Quand elle vient ainsi d'une observation, l'indiscernabilité est une relation d'équivalence : elle partitionne les mondes en **classes d'information**. *w R_a v* si et seulement si $w$ et $v$ sont dans la même classe.",
         },
         {
           b: "p",
           t: "Si l'on a appris la parité du résultat du dé, on distingue les mondes pairs des mondes impairs, mais on ne distingue pas les mondes pairs entre eux. Il y a donc deux classes : {w1, w3, w5} et {w2, w4, w6}.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "Écris, pour chaque monde, ce que $a$ y observe (ici : « pair » ou « impair »).",
+            "Range ensemble les mondes où son observation est la même : chaque paquet est une classe d'information.",
+            "Relie chaque monde à tous ceux de son paquet, lui compris : c'est la relation de $a$.",
+            "Pour savoir si $K_a φ$ est vraie en $w$, regarde si $φ$ est vraie dans tout le paquet de $w$. Ici, en $w4$, le paquet est {w2, w4, w6} : $p$ (« pair ») y est partout vraie, $q$ (« au moins 5 ») non. Donc $K_a p$ est vraie en $w4$, et $K_a q$ fausse.",
+          ],
         },
         {
           b: "kripke",
@@ -278,6 +331,14 @@ export const savoir: Chapitre = {
           formules: ["K_a p", "K_a ¬p", "K_a q", "¬K_a q ∧ ¬K_a ¬q", "K_a(r → p)"],
           titre: "Le dé dont on connaît la parité",
           legende: "Dans les mondes pairs, $K_a p$ est vraie ; dans les mondes impairs, $K_a ¬p$. En $w6$, $a$ ne sait pas si le résultat est au moins 5 : $q$ est vraie en $w6$ mais fausse en $w2$ et $w4$, qui sont dans sa classe.",
+        },
+        {
+          b: "piege",
+          titre: "indiscernable ne veut pas dire pareil",
+          t: [
+            "Deux mondes indiscernables pour $a$ peuvent différer beaucoup : en $w2$ et en $w6$, le dé ne montre pas le même nombre. C'est justement ce que $a$ ignore. Ce qui est commun aux deux mondes, c'est ce que $a$ observe, non ce qui est vrai.",
+            "Ne confonds pas non plus indiscernabilité et ressemblance. Deux nuances de gris voisines se ressemblent, la deuxième et la troisième aussi, sans que la première et la troisième se ressemblent : la ressemblance perçue n'est pas forcément transitive. L'indiscernabilité définie par « même observation » l'est toujours. Le chapitre « Les principes du savoir » montre ce qu'on perd quand on part de la ressemblance (l'exemple de l'arbre vu de loin).",
+          ],
         },
         {
           b: "retenir",
@@ -290,7 +351,7 @@ export const savoir: Chapitre = {
         },
         {
           b: "rem",
-          t: "La relation d'indiscernabilité est d'équivalence **par construction** quand elle est obtenue en identifiant ce que l'agent perçoit. C'est ce qui justifiera le système S5 pour le savoir idéal (chapitre « Les principes du savoir »). Mais la clause de vérité de $K_a$ a un sens pour n'importe quelle relation, et c'est tant mieux : la croyance, notamment, utilisera des relations qui ne sont pas des équivalences.",
+          t: "La relation d'indiscernabilité est d'équivalence **par construction** quand elle est obtenue en identifiant ce que l'agent perçoit. C'est ce qui justifiera le système S5 pour le savoir idéal (chapitre « Les principes du savoir »). Cette façon de modéliser vient autant de l'économie (les partitions d'information d'Aumann, 1976) et de l'informatique (Halpern et Moses, années 1980 : une machine « sait » ce que son état local détermine) que de la philosophie. Mais la clause de vérité de $K_a$ a un sens pour n'importe quelle relation, et c'est tant mieux : la croyance, notamment, utilisera des relations qui ne sont pas des équivalences.",
         },
       ],
     },
@@ -350,7 +411,7 @@ export const savoir: Chapitre = {
         {
           b: "def",
           titre: "savoir si",
-          t: "Dire que $a$ **sait si** $φ$, c'est dire qu'il sait que $φ$ ou qu'il sait que $¬φ$ : $K_a φ ∨ K_a ¬φ$. L'**ignorance** de $φ$ est la négation : $¬K_a φ ∧ ¬K_a ¬φ$, c'est-à-dire que $φ$ et $¬φ$ restent tous deux possibles. Ce n'est pas la même chose qu'ignorer que $φ$ ($¬K_a φ$ seul), qui peut résulter du savoir que $¬φ$.",
+          t: "Dire que $a$ **sait si** $φ$, c'est dire qu'il sait que $φ$ ou qu'il sait que $¬φ$ : $K_a φ ∨ K_a ¬φ$. Sa négation est l'ignorance, $¬K_a φ ∧ ¬K_a ¬φ$, à ne pas confondre avec $¬K_a φ$ seul (voir plus haut, après la définition du langage, les deux pièges sur la négation et sur « ignorer si »).",
         },
         {
           b: "retenir",
@@ -549,6 +610,47 @@ export const savoir: Chapitre = {
       pourquoi: "C vient de *croire*, B de l'anglais *belief*.",
     },
     {
+      id: "q-connecteurs",
+      niveau: 1,
+      notions: ["connecteurs"],
+      type: "qcm",
+      question: "Que dit la formule $p → q$ ?",
+      options: [
+        { t: "« Si $p$, alors $q$ » : elle n'est fausse que si $p$ est vraie et $q$ fausse.", juste: true, pourquoi: "C'est la lecture de l'implication : elle ne promet rien quand $p$ est fausse, et elle est trahie seulement quand $p$ a lieu sans $q$." },
+        { t: "« $p$ et $q$ » : les deux sont vraies.", pourquoi: "C'est la conjonction $p ∧ q$. L'implication, elle, est vraie quand $p$ est fausse, même si $q$ l'est aussi." },
+        { t: "« $p$ ou $q$ » : l'une au moins est vraie.", pourquoi: "C'est la disjonction $p ∨ q$. Avec $p$ vraie et $q$ fausse, la disjonction est vraie, l'implication fausse : les deux formules diffèrent." },
+        { t: "« $q$ parce que $p$ » : $p$ est la cause de $q$.", pourquoi: "L'implication ne parle pas de cause : elle est vraie dès que $q$ est vraie, quelle que soit $p$." },
+      ],
+    },
+    {
+      id: "f-pleut-sait",
+      niveau: 1,
+      notions: ["connecteurs", "langage"],
+      type: "formaliser",
+      phrase: "Il pleut, et Aïcha le sait.",
+      dictionnaire: { a: "Aïcha", p: "il pleut" },
+      attendue: "p ∧ K_a p",
+      explication: "Deux affirmations reliées par « et » : le fait ($p$) et le savoir d'Aïcha ($K_a p$). Le « le » de « le sait » reprend « il pleut ».",
+    },
+    {
+      id: "vf-indisc-relatif",
+      niveau: 1,
+      notions: ["indiscernabilite"],
+      type: "vraifaux",
+      affirmation: "Deux situations indiscernables pour toi le sont forcément pour tout le monde.",
+      juste: false,
+      pourquoi: "L'indiscernabilité dépend de l'agent : les deux tasses de thé se confondent pour toi, pas pour la personne qui a mis le sucre. Dans un modèle, chaque agent a sa propre relation.",
+    },
+    {
+      id: "vf-cles",
+      niveau: 1,
+      notions: ["mondes", "ignorance"],
+      type: "vraifaux",
+      affirmation: "Tes clés ne sont pas dans ta poche ; il reste deux possibilités, la table et la voiture. Tu sais alors que tes clés sont sur la table ou dans la voiture, sans savoir laquelle des deux.",
+      juste: true,
+      pourquoi: "« Sur la table ou dans la voiture » est vraie dans les deux possibilités restantes : tu le sais. Ni « sur la table » ni « dans la voiture » n'est vraie dans les deux : tu ne sais pas laquelle. On sait une disjonction sans savoir lequel de ses membres est vrai.",
+    },
+    {
       id: "m-dpair-w6",
       niveau: 2,
       notions: ["clause", "evaluer"],
@@ -622,6 +724,38 @@ export const savoir: Chapitre = {
       pourquoi: "En $w2$, la classe de $a$ est {w2, w4, w6} : le résultat est pair, mais $a$ ne peut pas distinguer les trois valeurs paires. Cela fait 3 mondes (dont $w2$ lui-même).",
     },
     {
+      id: "f-si-pleut",
+      niveau: 2,
+      notions: ["connecteurs", "langage"],
+      type: "formaliser",
+      phrase: "S'il pleut, Aïcha le sait.",
+      dictionnaire: { a: "Aïcha", p: "il pleut" },
+      attendue: "p → K_a p",
+      explication: "« Si…, alors… » est une implication : le fait $p$ est la condition, le savoir $K_a p$ la conséquence. Écrire $K_a(p → q)$ dirait autre chose : qu'Aïcha sait une implication.",
+    },
+    {
+      id: "q-indiscernables",
+      niveau: 2,
+      notions: ["indiscernabilite"],
+      type: "qcm",
+      question: "Dans un modèle où l'information de $a$ est une partition, deux mondes $w$ et $v$ sont indiscernables pour $a$. Que peut-on en conclure ?",
+      options: [
+        { t: "En $w$ et en $v$, $a$ sait exactement les mêmes choses.", juste: true, pourquoi: "$w$ et $v$ sont dans la même classe : $K_a φ$ se juge sur cette même classe aux deux mondes, donc a la même valeur en $w$ et en $v$." },
+        { t: "Les mêmes variables sont vraies en $w$ et en $v$.", pourquoi: "Deux mondes indiscernables peuvent différer sur les faits (le dé montre 2 ou 6) : c'est précisément ce que $a$ ignore." },
+        { t: "Tout autre agent les confond aussi.", pourquoi: "L'indiscernabilité dépend de l'agent : celui qui a sucré une des deux tasses distingue les deux situations." },
+        { t: "L'un des deux est le monde réel.", pourquoi: "Rien ne le dit : deux mondes que $a$ confond peuvent être tous deux différents du monde réel." },
+      ],
+    },
+    {
+      id: "n-classes-reste",
+      niveau: 2,
+      notions: ["indiscernabilite", "mondes"],
+      type: "nombre",
+      question: "On lance un dé ; l'agent $a$ apprend seulement le reste de la division du résultat par 3 (0, 1 ou 2). En combien de classes d'information les six mondes se répartissent-ils ?",
+      reponse: 3,
+      pourquoi: "Même reste, même observation : {1, 4} (reste 1), {2, 5} (reste 2), {3, 6} (reste 0). Trois classes de deux mondes. En $w4$, par exemple, $a$ hésite entre 1 et 4.",
+    },
+    {
       id: "sv1",
       niveau: 2,
       notions: ["trois-tests"],
@@ -692,6 +826,15 @@ export const savoir: Chapitre = {
       formule: "¬K_a q ∧ ¬K_a ¬q",
       monde: "w6",
       consigne: "En $w6$, $a$ ne sait-il ni $q$ (résultat au moins 5) ni son contraire ?",
+    },
+    {
+      id: "n-somme-classes",
+      niveau: 3,
+      notions: ["indiscernabilite", "mondes"],
+      type: "nombre",
+      question: "On lance deux dés, un rouge et un bleu : 36 mondes. L'agent $a$ n'apprend que la somme des deux dés. En combien de classes d'information les 36 mondes se répartissent-ils ?",
+      reponse: 11,
+      pourquoi: "Même somme, même observation : les sommes possibles vont de 2 à 12, soit 11 classes. Elles sont de tailles très inégales : un seul monde pour la somme 2, six pour la somme 7.",
     },
     {
       id: "mo-trois-kq",
@@ -852,6 +995,15 @@ export const savoir: Chapitre = {
       phrase: "Aïcha ignore s'il pleut, et elle sait qu'elle l'ignore.",
       dictionnaire: { a: "Aïcha", p: "il pleut" },
       attendue: "(¬K_a p ∧ ¬K_a ¬p) ∧ K_a(¬K_a p ∧ ¬K_a ¬p)",
+    },
+    {
+      id: "n-somme-sait",
+      niveau: 4,
+      notions: ["indiscernabilite", "clause"],
+      type: "nombre",
+      question: "Même situation (deux dés, $a$ n'apprend que la somme). Dans combien des 36 mondes $a$ sait-il exactement ce que montre chacun des deux dés ?",
+      reponse: 2,
+      pourquoi: "Il faut que la classe de $a$ soit réduite à un seul monde. Seules la somme 2 (1 et 1) et la somme 12 (6 et 6) ne s'obtiennent que d'une façon : dans ces deux mondes, $a$ sait tout ; partout ailleurs, il hésite entre plusieurs mondes.",
     },
     {
       id: "c-ignore-vrai",

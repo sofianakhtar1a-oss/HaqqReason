@@ -16,6 +16,19 @@ const jetons: ModeleSaisi = {
   valuation: { p: ["w1", "w2"], q: ["w3", "w5"], r: ["w1", "w6"], s: ["w3", "w4"] },
 };
 
+/**
+ * La pluie (exercice 14 de Sandu, transposé) : w1 pluie fine, w2 averse, w3 soleil ; p : « il pleut ».
+ * Aïcha (a), volets clos, n'entend la pluie que s'il s'agit d'une averse ; Basile (b) voit si la rue est mouillée.
+ */
+const pluie: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3"],
+  relations: { "K:a": classes([["w1", "w3"], ["w2"]]), "K:b": classes([["w1", "w2"], ["w3"]]) },
+  valuation: { p: ["w1", "w2"] },
+};
+
+/** La formule à cinq morceaux évaluée pas à pas dans le modèle de la pluie. */
+const CINQ = "p ∧ ¬K_a p ∧ K_b p ∧ K_a(K_b p ∨ K_b ¬p) ∧ ¬K_b ¬K_a p";
+
 /** Une pièce : a voit le côté (w1 pile, w2 face), b ne voit rien. p : « pile ». */
 const piece: ModeleSaisi = {
   mondes: ["w1", "w2"],
@@ -36,6 +49,8 @@ export const agents: Chapitre = {
     { id: "systeme", nom: "La logique S5_n et ce qu'elle n'impose pas entre agents" },
     { id: "savoir-si", nom: "Savoir-que et savoir-si" },
     { id: "dicto-re", nom: "Savoir de dicto et savoir de re" },
+    { id: "pas-a-pas", nom: "Évaluer une longue formule à plusieurs agents, morceau par morceau" },
+    { id: "lois-agents", nom: "Les principes de chaque agent (T, 4, 5) vus sur un modèle concret" },
   ],
   sections: [
     {
@@ -138,6 +153,34 @@ export const agents: Chapitre = {
           b: "p",
           t: "Le contraste est un exemple typique : **« savoir que quelqu'un sait si $φ$ » et « savoir si $φ$ »** ne se confondent pas. Dans la formule $K_b(K_a p ∨ K_a ¬p)$, le $K_b$ est au-dessus de la disjonction ; dans $K_b K_a p ∨ K_b K_a ¬p$, il serait dans chaque membre. Même asymétrie que celle de « savoir qu'il y a un gagnant » et « savoir qui gagne ».",
         },
+        {
+          b: "h",
+          t: "Évaluer une longue formule, morceau par morceau",
+        },
+        {
+          b: "p",
+          t: "Une formule à plusieurs agents peut sembler impénétrable. La méthode est toujours la même : on la coupe en morceaux, on évalue chaque morceau au monde où l'on se trouve, et, pour chaque $K_i$, on se déplace dans la classe de l'agent $i$, et seulement dans la sienne.",
+        },
+        {
+          b: "ex",
+          titre: "la pluie fine",
+          t: [
+            "Trois situations sont possibles : pluie fine ($w1$), averse ($w2$), soleil ($w3$) ; $p$ dit « il pleut ». Aïcha ($a$), volets clos, n'entend la pluie sur le toit que s'il s'agit d'une averse : elle distingue $w2$ des deux autres, mais confond la pluie fine et le soleil. Basile ($b$) voit par la fenêtre si la rue est mouillée : il distingue $w3$ des deux autres. Il pleut finement : on est en $w1$. Vérifions $p ∧ ¬K_a p ∧ K_b p ∧ K_a(K_b p ∨ K_b ¬p) ∧ ¬K_b ¬K_a p$ en $w1$, morceau par morceau.",
+            "(1) $p$ : il pleut en $w1$. Vrai.",
+            "(2) $¬K_a p$ : Aïcha confond $w1$ et $w3$, où il ne pleut pas ; elle ne sait pas qu'il pleut. Vrai.",
+            "(3) $K_b p$ : Basile confond $w1$ et $w2$, et il pleut dans les deux ; il sait qu'il pleut. Vrai.",
+            "(4) $K_a(K_b p ∨ K_b ¬p)$ : il faut que Basile sache s'il pleut dans chaque monde qu'Aïcha ne peut pas exclure, $w1$ et $w3$. En $w1$, il sait $p$ (point 3) ; en $w3$, il ne voit que $w3$, où il ne pleut pas : il sait $¬p$. Aïcha sait donc que Basile sait s'il pleut, sans le savoir elle-même. Vrai.",
+            "(5) $¬K_b ¬K_a p$ : $K_b ¬K_a p$ demanderait qu'Aïcha ignore $p$ dans chaque monde que Basile ne peut pas exclure, $w1$ et $w2$. Or en $w2$ (averse), Aïcha entend la pluie et ne voit que $w2$ : elle sait $p$. Basile ne sait donc pas qu'Aïcha ignore la pluie : $K_b ¬K_a p$ est fausse, et sa négation vraie.",
+            "Les cinq morceaux sont vrais, donc la conjonction l'est. Remarque le dernier morceau : Basile, qui sait tout de la pluie, ne sait pas tout d'Aïcha.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: pluie,
+          formules: [CINQ, "¬K_a p", "K_b p", "K_a(K_b p ∨ K_b ¬p)", "¬K_b ¬K_a p"],
+          titre: "La pluie fine",
+          legende: "Aïcha confond $w1$ (pluie fine) et $w3$ (soleil) ; Basile confond $w1$ et $w2$ (averse). Touche chaque morceau pour revoir l'étape correspondante, puis la formule entière, vraie en $w1$.",
+        },
       ],
     },
     {
@@ -148,6 +191,15 @@ export const agents: Chapitre = {
           b: "def",
           titre: "le système S5_n",
           t: "Pour $n$ agents, la logique *S5_n* est la logique qui valide, **pour chaque agent**, les principes de S5 (K, T, 4, 5, voir le chapitre « Les principes du savoir »), et rien de plus entre agents. Ses modèles sont ceux où chaque relation *R_i* est une équivalence. Aucun axiome ne lie $K_a$ à $K_b$ ; les formules qui mêlent les deux agents ne sont valides que si leurs effets découlent des lois de chacun.",
+        },
+        {
+          b: "ex",
+          titre: "les lois de chacun, sur les trois jetons",
+          t: [
+            "En $w1$, $b$ a le jeton vert ; il hésite entre $w1$ ($a$ rouge) et $w6$ ($a$ bleu). Il sait donc que $a$ n'a pas le vert : $K_b ¬s$.",
+            "Sait-il qu'il le sait ? Il faut que $K_b ¬s$ soit vraie dans chaque monde de sa classe, $w1$ et $w6$. Or en $w6$, $b$ a encore le vert, sa classe est encore {w1, w6}, et $¬s$ y est vraie : $K_b K_b ¬s$ est vraie en $w1$. C'est l'axiome 4 à l'œuvre : dans une partition, chaque monde de ma classe a la même classe que moi, donc ce que je sais, je le sais encore de là-bas.",
+            "De même pour 5 : en $w1$, $a$ ignore si $b$ a le vert ($¬K_a r$, puisque $b$ a le vert en $w1$ et le bleu en $w2$), et il sait qu'il l'ignore ($K_a ¬K_a r$), puisque sa classe {w1, w2} est la même vue de $w2$. Ces lois valent pour chaque agent pris seul ; aucune ne dit ce que $a$ sait du savoir de $b$.",
+          ],
         },
         {
           b: "histoire",
@@ -323,6 +375,27 @@ export const agents: Chapitre = {
       consigne: "Touche les mondes où $b$ sait que $a$ n'a pas le vert.",
     },
     {
+      id: "m-jetons-kk",
+      niveau: 2,
+      notions: ["lois-agents", "imbrication"],
+      type: "monde",
+      modele: jetons,
+      formule: "K_b K_b ¬s",
+      monde: "w1",
+      consigne: "En $w1$ ($b$ a le vert), $b$ sait-il qu'il sait que $a$ n'a pas le vert ?",
+      explication: "La classe de $b$ en $w1$ est {w1, w6}. En $w1$ comme en $w6$, $b$ a le vert, sa classe est la même, et $a$ n'a pas le vert : $K_b ¬s$ est vraie dans les deux, donc $K_b K_b ¬s$ en $w1$. C'est l'introspection positive sur un cas concret.",
+    },
+    {
+      id: "mo-pluie-savoir-si",
+      niveau: 2,
+      notions: ["pas-a-pas", "savoir-si"],
+      type: "mondes",
+      modele: pluie,
+      formule: "K_a(K_b p ∨ K_b ¬p)",
+      consigne: "Dans le modèle de la pluie fine (Aïcha confond pluie fine et soleil, Basile voit la rue), touche les mondes où Aïcha sait que Basile sait s'il pleut.",
+      explication: "Basile sait s'il pleut dans les trois mondes : il distingue la rue mouillée ($w1$, $w2$) de la rue sèche ($w3$). Donc, quel que soit le monde, Aïcha le sait.",
+    },
+    {
       id: "n-piece-b",
       niveau: 2,
       notions: ["modele", "asymetrie"],
@@ -427,6 +500,36 @@ export const agents: Chapitre = {
       pourquoi: "Savoir si $¬φ$ s'écrit $K_a ¬φ ∨ K_a ¬¬φ$, c'est-à-dire, à équivalence près, $K_a ¬φ ∨ K_a φ$ : la même disjonction.",
     },
     {
+      id: "f-pluie-5",
+      niveau: 3,
+      notions: ["pas-a-pas", "imbrication", "asymetrie"],
+      type: "formaliser",
+      phrase: "Basile ne sait pas qu'Aïcha ne sait pas qu'il pleut.",
+      dictionnaire: { a: "Aïcha", b: "Basile", p: "il pleut" },
+      attendue: "¬K_b ¬K_a p",
+      explication: "De l'extérieur vers l'intérieur : ce que Basile ne sait pas, c'est $¬K_a p$ (« Aïcha ne sait pas qu'il pleut ») ; la phrase nie donc $K_b ¬K_a p$, ce qui donne $¬K_b ¬K_a p$.",
+    },
+    {
+      id: "mo-pluie-5",
+      niveau: 3,
+      notions: ["pas-a-pas", "asymetrie"],
+      type: "mondes",
+      modele: pluie,
+      formule: "¬K_b ¬K_a p",
+      consigne: "Touche les mondes où Basile ne peut pas exclure qu'Aïcha sache qu'il pleut.",
+      explication: "En $w1$ et $w2$, Basile confond pluie fine et averse ; or en $w2$, Aïcha entend l'averse et sait $p$ : Basile ne sait donc pas qu'elle l'ignore. En $w3$, Basile voit la rue sèche ; Aïcha, qui confond $w3$ et $w1$, ne sait pas $p$, et Basile le sait : la formule y est fausse.",
+    },
+    {
+      id: "mo-jetons-5",
+      niveau: 3,
+      notions: ["lois-agents"],
+      type: "mondes",
+      modele: jetons,
+      formule: "K_a ¬K_a r",
+      consigne: "Dans le modèle des trois jetons, touche les mondes où $a$ sait qu'il ne sait pas que $b$ a le vert.",
+      explication: "Dans chacune des classes de $a$, $b$ a le vert dans un monde au plus : $K_a r$ n'est vraie nulle part. Et comme la classe de $a$ est la même vue de chacun de ses mondes, $a$ sait partout qu'il l'ignore : c'est l'introspection négative.",
+    },
+    {
       id: "v-savoir-que-sait",
       niveau: 3,
       notions: ["systeme", "imbrication"],
@@ -512,6 +615,27 @@ export const agents: Chapitre = {
       explication: "Deux niveaux d'imbrication : la seconde partie nie que Basile sache $K_a K_b p$.",
     },
     {
+      id: "m-pluie-cinq",
+      niveau: 4,
+      notions: ["pas-a-pas", "imbrication", "savoir-si"],
+      type: "monde",
+      modele: pluie,
+      formule: CINQ,
+      monde: "w1",
+      consigne: "En $w1$ (pluie fine), la formule est-elle vraie ? Évalue-la morceau par morceau, en changeant de classe à chaque $K$.",
+    },
+    {
+      id: "m-pluie-cinq-w2",
+      niveau: 4,
+      notions: ["pas-a-pas"],
+      type: "monde",
+      modele: pluie,
+      formule: CINQ,
+      monde: "w2",
+      consigne: "Et en $w2$ (averse) ? Un seul morceau faux suffit à rendre la conjonction fausse : lequel ?",
+      explication: "En $w2$, Aïcha entend l'averse et ne voit que $w2$ : elle sait $p$, donc le morceau $¬K_a p$ est faux, et la conjonction aussi.",
+    },
+    {
       id: "q-complexite",
       niveau: 5,
       notions: ["systeme"],
@@ -536,6 +660,18 @@ export const agents: Chapitre = {
         { t: "Parce que le quantificateur existentiel est interdit dans $K$.", pourquoi: "Il peut apparaître à l'intérieur ou à l'extérieur : c'est justement la différence." },
         { t: "Parce que le savoir de re est toujours faux.", pourquoi: "Il peut très bien être vrai : savoir qui a gagné est courant." },
       ],
+    },
+    {
+      id: "c-pluie",
+      niveau: 5,
+      notions: ["pas-a-pas", "modele"],
+      type: "construire-kripke",
+      vraies: ["p", "¬K_a p", "K_b p", "K_a(K_b p ∨ K_b ¬p)", "¬K_b ¬K_a p"],
+      fausses: [],
+      systeme: "S5",
+      tailleMax: 3,
+      consigne: "Sans regarder le modèle de la pluie, construis un modèle à deux équivalences (au plus trois mondes) et un monde où les cinq morceaux sont vrais : $p$, $a$ l'ignore, $b$ le sait, $a$ sait que $b$ sait si $p$, et $b$ ne sait pas que $a$ l'ignore.",
+      explication: "Il faut trois mondes : un monde réel où $p$ est vraie ; un monde sans $p$ que $a$ confond avec lui (pour $¬K_a p$) et que $b$ distingue ; un monde avec $p$ que $b$ confond avec le monde réel, où $a$ sait $p$ (pour $¬K_b ¬K_a p$).",
     },
   ],
 };

@@ -88,6 +88,18 @@ export const commune: Chapitre = {
           t: "Un opérateur $K_a φ$ parle d'un seul agent à la fois : la logique des chapitres précédents sait dire ce que $a$ sait, ce que $b$ sait, et même ce que $a$ sait de ce que $b$ sait (voir le chapitre « Plusieurs agents »). Mais beaucoup de situations réelles ne concernent pas un agent, elles concernent un **groupe**. Un feu passe au rouge à un carrefour : chaque conducteur sait ce que le rouge signifie, et cela ne suffit pas pour que tout le monde s'arrête sans crainte. Il faut encore que chacun sache que les autres le savent, qu'ils savent que chacun le sait, et ainsi de suite. Ce chapitre donne un langage précis pour ces savoirs de groupe.",
         },
         {
+          b: "cartes",
+          items: [
+            { titre: "Tout le monde sait : $E_G φ$", t: "Chacun sait $φ$, chacun de son côté, sans forcément savoir que les autres le savent. Chaque conducteur sait ce que veut dire le feu rouge." },
+            { titre: "Savoir commun : $C_G φ$", t: "Chacun sait $φ$, sait que les autres le savent, sait qu'ils savent qu'il le sait, et ainsi de suite sans fin. C'est ce que crée une annonce faite à voix haute devant tous." },
+            { titre: "Savoir distribué : $D_G φ$", t: "Personne, peut-être, ne sait $φ$ ; mais le groupe le saurait en mettant tout en commun. Deux enquêteurs détiennent chacun une moitié de l'indice." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces trois images servent de fil : les sections suivantes donnent à chaque opérateur sa lecture, sa définition exacte et ses propriétés, et développent ces exemples.",
+        },
+        {
           b: "def",
           titre: "groupe d'agents",
           t: "Un **groupe** est un ensemble fini et non vide $G$ d'agents. On le note en indice, en énumérant ses membres : $E_{a,b} φ$ parle du groupe formé de $a$ et de $b$. Dans les énoncés généraux, on écrit simplement $G$ pour un groupe quelconque. Le groupe réduit à un seul agent $a$ s'écrit simplement $a$ en indice.",
@@ -231,6 +243,14 @@ export const commune: Chapitre = {
         {
           b: "p",
           t: "Quand le savoir de chaque agent est de type S5, chaque *R_a* est une relation d'équivalence : elle partitionne les mondes en classes d'indiscernabilité. La relation de $C_G$ est alors elle aussi une relation d'équivalence, la plus petite qui contient toutes les *R_a*. Ses classes sont les **composantes connexes** du graphe où deux mondes sont reliés quand un agent du groupe ne peut pas les distinguer. Le savoir commun en w, c'est ce qui est vrai dans toute la composante de w.",
+        },
+        {
+          b: "ex",
+          titre: "calculer un savoir commun en coloriant",
+          t: [
+            "Reprends le modèle à deux composantes et demande-toi si $C_{a,b} p$ est vraie en $w3$. (1) Colorie $w3$. (2) Colorie tout monde qu'un agent du groupe confond avec un monde déjà colorié : $b$ confond $w3$ et $w4$, colorie $w4$ ; $a$ confond $w4$ et $w5$, colorie $w5$. (3) Recommence jusqu'à ce que plus rien ne change : aucun agent ne relie $w5$ à un monde nouveau. (4) Regarde $p$ dans tous les mondes coloriés : elle est fausse en $w5$, donc $C_{a,b} p$ est fausse en $w3$.",
+            "Depuis $w1$, on ne colorie que $w1$ et $w2$, où $p$ est vraie : $C_{a,b} p$ y est vraie. La méthode vaut pour tout modèle où chaque agent est de type S5 ; dans un modèle quelconque, on suit les flèches au lieu des classes, et le monde de départ ne compte que si un chemin y ramène.",
+          ],
         },
         {
           b: "rem",
@@ -619,6 +639,28 @@ export const commune: Chapitre = {
       ],
     },
     {
+      id: "q-trois-savoirs",
+      niveau: 1,
+      notions: ["distribue", "partage"],
+      type: "qcm",
+      question: "Deux enquêteurs : l'un sait que le coupable portait un manteau rouge, l'autre que la personne au manteau rouge est gauchère. Aucun des deux ne sait que le coupable est gaucher. De quelle sorte de savoir de groupe « le coupable est gaucher » relève-t-il ?",
+      options: [
+        { t: "D'un savoir distribué : le groupe le saurait en mettant ses informations en commun.", juste: true, pourquoi: "Chacun détient une moitié de l'indice ; réunies, elles donnent la conclusion. C'est $D_G$, que la mise en commun rendrait explicite." },
+        { t: "D'un « tout le monde sait ».", pourquoi: "Personne ne le sait : ni l'un ni l'autre n'a fait le lien, donc ni l'un ni l'autre ne sait que le coupable est gaucher." },
+        { t: "D'un savoir commun.", pourquoi: "Le savoir commun demande que chacun sache, et sache que les autres savent, sans fin : ici, personne ne sait même le premier niveau." },
+        { t: "D'aucun : personne ne le sait, donc le groupe ne le sait d'aucune façon.", pourquoi: "Le groupe le sait en puissance : en mettant tout en commun, il le saurait. C'est justement ce que mesure le savoir distribué." },
+      ],
+    },
+    {
+      id: "vf-prive",
+      niveau: 1,
+      notions: ["partage", "commun"],
+      type: "vraifaux",
+      affirmation: "Trois amis lisent chacun, en privé, le même message. Son contenu est alors un savoir commun des trois.",
+      juste: false,
+      pourquoi: "Chacun le sait : c'est « tout le monde sait ». Mais aucun ne sait que les autres l'ont lu : le niveau 2 manque, et le savoir commun bien plus encore. Il aurait fallu un événement public, comme une lecture à voix haute devant les trois.",
+    },
+    {
       id: "c2-e01",
       niveau: 1,
       notions: [
@@ -695,6 +737,15 @@ export const commune: Chapitre = {
       formule: "E_{a,b} p",
       consigne: "Dans le même modèle, en quels mondes tout le monde sait-il $p$ ? Compare avec la réponse sur $C_{a,b} p$.",
       explication: "En w3, $a$ sait $p$ (sa classe est {w3}) et $b$ aussi (classe {w3, w4}) : $E_{a,b} p$ est vraie, alors que $C_{a,b} p$ est fausse. Les niveaux n'ont pas encore atteint w5.",
+    },
+    {
+      id: "n-colorier",
+      niveau: 2,
+      notions: ["composantes", "chemins"],
+      type: "nombre",
+      question: "Dans le modèle à deux composantes ($a$ confond w1 et w2, puis w4 et w5 ; $b$ confond w3 et w4), tu pars de w4 et tu colories selon la méthode du savoir commun. Combien de mondes colories-tu en tout, w4 compris ?",
+      reponse: 3,
+      pourquoi: "De w4, $a$ mène à w5 et $b$ à w3 ; de w3 et de w5, aucun agent ne mène à un monde nouveau. On colorie {w3, w4, w5} : trois mondes, la composante de w4. Le savoir commun en w4 est ce qui est vrai dans ces trois mondes.",
     },
     {
       id: "c14",

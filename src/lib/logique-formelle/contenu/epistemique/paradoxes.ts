@@ -103,7 +103,16 @@ export const paradoxes: Chapitre = {
         },
         {
           b: "p",
-                    t: "Le **principe de connaissabilité** (*knowability principle*) dit : pour toute proposition $φ$, si $φ$ est vraie, alors il est possible de la savoir. On l'écrit *φ → ◇Kφ*, où ◇ est la possibilité **aléthique** (« il se pourrait que »), un opérateur qui n'appartient pas au langage épistémique de ce cours : il faut le lire comme une modalité de type S4 ou plus faible, distincte de $K$. Dans l'énoncé d'origine, $K$ veut dire « quelqu'un sait, à un moment » ; on obtient la version à un agent en le remplaçant par $K_a$. Le théorème de Fitch dit que ce principe, aussi raisonnable qu'il paraisse, entraîne que toute vérité est **déjà sue**.",
+                    t: "Le **principe de connaissabilité** (*knowability principle*) dit : pour toute proposition $φ$, si $φ$ est vraie, alors il est possible de la savoir. On l'écrit *φ → ◇Kφ* (lis : « si $φ$ est vraie, il se pourrait que quelqu'un sache que $φ$ »), où ◇ est la possibilité **aléthique** (« il se pourrait que »), un opérateur qui n'appartient pas au langage épistémique de ce cours : il faut le lire comme une modalité de type S4 ou plus faible, distincte de $K$. Dans l'énoncé d'origine, $K$ veut dire « quelqu'un sait, à un moment » ; on obtient la version à un agent en le remplaçant par $K_a$. Le théorème de Fitch dit que ce principe, aussi raisonnable qu'il paraisse, entraîne que toute vérité est **déjà sue**.",
+        },
+        {
+          b: "ex",
+          titre: "les feuilles du chêne",
+          t: [
+            "Le chêne de la cour a, en ce moment, un nombre exact de feuilles : disons 41 237. Personne ne les a comptées. La phrase « le chêne a 41 237 feuilles » est vraie, et connaissable : il suffirait de compter.",
+            "Prends maintenant la phrase « le chêne a 41 237 feuilles, et personne ne le sait ». Elle aussi est vraie. Mais peut-on la savoir ? Celui qui la saurait saurait que le chêne a 41 237 feuilles, et la seconde moitié, « personne ne le sait », deviendrait fausse ; or on ne sait que ce qui est vrai. Cette phrase vraie est donc **inconnaissable**.",
+            "Tout le paradoxe est là : dès qu'il existe une vérité que personne ne sait, il existe une vérité que personne ne **peut** savoir. Le théorème qui suit le démontre en toute rigueur.",
+          ],
         },
         {
           b: "thm",
@@ -118,6 +127,11 @@ export const paradoxes: Chapitre = {
         {
           b: "p",
           t: "La conclusion est absurde : elle dit que le monde ne contient aucune vérité ignorée de nous tous, ou encore (en contraposée) que s'il existe une seule vérité que personne ne sait, alors il y a une vérité **inconnaissable**. Remarque que la preuve n'emploie ni l'introspection positive (4) ni la négative (5) : elle repose sur la même mécanique que la phrase de Moore (la formule $φ ∧ ¬Kφ$ n'est pas connaissable). Remarque aussi qu'elle n'utilise aucune auto-référence.",
+        },
+        {
+          b: "piege",
+          titre: "le piège de la portée",
+          t: "On objecte souvent : « mais je peux très bien compter les feuilles demain ! » C'est vrai, et cela ne touche pas l'argument. On peut savoir un jour que le chêne a 41 237 feuilles, et il est vrai aujourd'hui que personne ne le sait ; ce qui est impossible, c'est de savoir **les deux à la fois**, en une seule connaissance : $K(φ ∧ ¬Kφ)$. Le principe de connaissabilité, appliqué à la conjonction, exige précisément ce savoir-là.",
         },
         {
           b: "retenir",
@@ -414,6 +428,19 @@ export const paradoxes: Chapitre = {
       ],
     },
     {
+      id: "q-chene",
+      niveau: 2,
+      notions: ["fitch"],
+      type: "qcm",
+      question: "Pourquoi la phrase « le chêne a 41 237 feuilles, et personne ne le sait » est-elle inconnaissable, alors qu'elle peut être vraie ?",
+      options: [
+        { t: "La savoir, ce serait savoir le nombre de feuilles, ce qui rendrait fausse sa seconde moitié ; or on ne sait que du vrai.", juste: true, pourquoi: "C'est le cœur de l'argument : $K(φ ∧ ¬Kφ)$ donnerait $Kφ$, et, par factivité, $¬Kφ$ : contradiction." },
+        { t: "Parce qu'on ne peut pas compter les feuilles d'un arbre.", pourquoi: "On le peut, en principe : « le chêne a 41 237 feuilles » est connaissable. C'est la conjonction avec « personne ne le sait » qui ne l'est pas." },
+        { t: "Parce qu'elle est contradictoire.", pourquoi: "Elle ne l'est pas : elle est vraie si personne n'a compté. Elle est consistante, mais impossible à savoir." },
+        { t: "Parce qu'elle parle d'elle-même.", pourquoi: "Elle parle du chêne et de ce que les gens en savent : aucune auto-référence, à la différence du paradoxe du connaisseur." },
+      ],
+    },
+    {
       id: "p36",
       niveau: 2,
       notions: ["moore-sens"],
@@ -456,6 +483,15 @@ export const paradoxes: Chapitre = {
         { t: "La distribution de $K$ sur la conjonction.", pourquoi: "Elle donne $Kφ$ et $K¬Kφ$ à partir de $K(φ ∧ ¬Kφ)$." },
         { t: "La nécessitation : ce qui est prouvé est nécessaire.", pourquoi: "Elle passe de $¬K(φ ∧ ¬Kφ)$ à *¬◇K(φ ∧ ¬Kφ)*." },
       ],
+    },
+    {
+      id: "vf-chene",
+      niveau: 3,
+      notions: ["fitch"],
+      type: "vraifaux",
+      affirmation: "On pourra savoir demain que le chêne a 41 237 feuilles ; on pourra donc savoir un jour la phrase « le chêne a 41 237 feuilles, et personne ne le sait ».",
+      juste: false,
+      pourquoi: "Le jour où l'on saura le nombre de feuilles, la seconde moitié sera fausse : on ne saura jamais la conjonction. C'est le piège de la portée : savoir chaque moitié à son heure n'est pas savoir la conjonction.",
     },
     {
       id: "p11",
