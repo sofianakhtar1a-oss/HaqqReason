@@ -47,6 +47,19 @@ export const semantique: Chapitre = {
           t: "La différence avec le premier ordre est dans l'ensemble que l'on parcourt : au lieu de $D$, on parcourt l'ensemble des parties *𝒫(D)* (puis *𝒫(D × D)*…). C'est exactement ce que fait le moteur de ce site sur de petits domaines : il essaie toutes les parties, une à une.",
         },
         {
+          b: "ex",
+          titre: "toutes les parties, avec trois amis",
+          t: [
+            "Prends trois amis, Ali, Léa et Omar. Une « propriété », en sémantique pleine, c'est un groupe qu'on peut former avec eux : personne ; Ali seul ; Léa seule ; Omar seul ; Ali et Léa ; Ali et Omar ; Léa et Omar ; les trois. Cela fait 8 groupes, et $∀X$ les parcourt tous.",
+            "Peu importe qu'un groupe ait un nom (« ceux qui portent des lunettes ») ou non : il compte. Dire « Ali a toutes les propriétés de Léa », c'est dire que chacun de ces 8 groupes qui contient Léa contient aussi Ali. Le groupe « Léa seule » ne contient pas Ali : la phrase est fausse dès que ce sont deux personnes.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« toutes les parties » ne veut pas dire « toutes celles qu'on sait décrire »",
+          t: "En sémantique pleine, $X$ parcourt aussi les parties qu'aucune formule ne définit. Sur un domaine fini, la différence ne se voit pas : chaque partie se décrit en énumérant ses éléments. Sur un domaine infini, elle est énorme : il y a un nombre dénombrable de formules, mais un nombre non dénombrable de parties des entiers. Se limiter aux parties définissables, c'est déjà changer de sémantique (chapitre « Ni complétude, ni compacité »).",
+        },
+        {
           b: "rem",
           titre: "le cas de l'arité 0",
           t: "Une variable d'arité 0 est une variable propositionnelle. L'ensemble *M⁰* des 0-uplets d'éléments de $M$ n'a qu'un seul élément, le 0-uplet vide ∅ ; ses parties sont donc au nombre de deux : ∅ (qu'on lit « faux ») et {∅} (« vrai »). On retrouve exactement les deux valeurs de vérité, et $∀P φ$ pour une variable propositionnelle $P$ veut dire « pour les deux valeurs de vérité » : $∀P φ$ équivaut à la conjonction de *φ[⊤/P]* et de *φ[⊥/P]*.",

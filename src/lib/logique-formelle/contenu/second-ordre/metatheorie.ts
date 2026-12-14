@@ -140,6 +140,15 @@ export const metatheorie: Chapitre = {
           b: "rem",
           t: "Au premier ordre, c'est le théorème descendant qui produit le paradoxe de Skolem (chapitre « Löwenheim-Skolem »). Au second ordre, la sémantique pleine empêche le paradoxe : une phrase peut forcer un domaine à être non dénombrable, et le domaine l'est vraiment.",
         },
+        {
+          b: "retenir",
+          t: [
+            "Compacité perdue : PA2 et les phrases *c ≠ sⁿ(0)* sont satisfiables par morceaux finis, jamais ensemble.",
+            "Complétude perdue : un système effectif, correct et complet rendrait l'arithmétique vraie énumérable, donc décidable.",
+            "Löwenheim-Skolem perdu, dans les deux sens : « non dénombrable » et « au plus dénombrable » s'écrivent en une phrase.",
+            "Une même cause : la catégoricité, qui ne laisse aucun modèle de rechange.",
+          ],
+        },
       ],
     },
     {
@@ -148,7 +157,7 @@ export const metatheorie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Si l'on tient à retrouver une logique « bien élevée » (complète, compacte), il faut **changer de sémantique**. Leon Henkin (1950, *Completeness in the theory of types*, écrit pour la théorie des types de Church) propose de laisser aux variables de prédicats un domaine plus petit, spécifié par la structure.",
+          t: "Si l'on tient à retrouver une logique « bien élevée » (complète, compacte), il faut **changer de sémantique**. Leon Henkin (1950, *Completeness in the theory of types*, écrit pour la théorie des types de Church) propose de laisser aux variables de prédicats un domaine plus petit, spécifié par la structure. Image : une boutique annonce ce qu'elle a en rayon, sans avoir tout le catalogue ; de même, la structure dit quelles parties elle fournit, et $∀X$ ne parcourt que celles-là.",
         },
         {
           b: "rem",

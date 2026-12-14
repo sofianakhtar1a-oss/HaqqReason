@@ -21,6 +21,19 @@ export const motivation: Chapitre = {
       blocs: [
         {
           b: "p",
+          t: "Quand on parle, on parle de choses (Socrate, le nombre 7, cette table) et l'on dit des choses d'elles : « est sage », « est pair ». Mais on parle aussi de ce qu'on dit : « la sagesse est rare », « Ali a une qualité qu'Omar n'a pas ». La logique du **second ordre** est celle qui permet ce second geste : parler des propriétés elles-mêmes, et dire « pour toute propriété » ou « il existe une propriété ».",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Lire les quantificateurs", t: "$∀x$ se lit « pour tout x » et $∃x$ « il existe un x tel que ». Les lettres minuscules x, y, z désignent des individus quelconques ; a, b, c des individus précis." },
+            { titre: "Lire les prédicats", t: "$F(x)$ se lit « x a la propriété F », ou « x est F » ; $R(x, y)$ se lit « x est dans la relation R avec y »." },
+            { titre: "Lire les connecteurs", t: "$¬$ « non », $∧$ « et », $∨$ « ou », $→$ « si… alors », $↔$ « si et seulement si »." },
+            { titre: "Lire le second ordre", t: "$∀X$ se lit « pour toute propriété X », $∃X$ « il existe une propriété X telle que », et $X(a)$ « a a la propriété X ». Les majuscules quantifiées sont des propriétés quelconques." },
+          ],
+        },
+        {
+          b: "p",
           t: "Au premier ordre, on parle d'**individus** (des personnes, des nombres, des points) et on leur attribue des **propriétés** ou des **relations**, écrites avec des lettres comme $F(x)$ ou $R(x, y)$. Les quantificateurs $∀x$ et $∃x$ ne parcourent que les individus. Les propriétés, elles, sont figées : $F$ est une lettre de la langue, pas une variable qu'on pourrait quantifier.",
         },
         {
@@ -29,7 +42,7 @@ export const motivation: Chapitre = {
           t: [
             "Une logique est du **premier ordre** quand ses quantificateurs ne portent que sur des individus.",
             "Elle est du **second ordre** quand elle quantifie aussi sur des propriétés d'individus et des relations entre individus. On introduit pour cela des **variables de prédicats** (en majuscules : $X$, $Y$, $Z$) que l'on quantifie : $∀X$, $∃X$.",
-            "Elle est du **troisième ordre** quand elle quantifie aussi sur des propriétés de propriétés, et ainsi de suite : c'est l'**ordre supérieur** (chapitre « Types et ordre supérieur »).",
+            "Elle est du **troisième ordre** quand elle quantifie aussi sur des propriétés de propriétés, et ainsi de suite ; l'**ordre ω** prend tous ces étages à la fois. C'est l'**ordre supérieur** (chapitres « Du troisième ordre à l'ordre ω » et « Types et ordre supérieur »).",
           ],
         },
         {
@@ -38,7 +51,7 @@ export const motivation: Chapitre = {
           t: [
             "« Socrate est sage » parle d'un individu : $Sage(socrate)$.",
             "« Socrate a une qualité que Platon n'a pas » parle d'une propriété d'individus : $∃X(X(socrate) ∧ ¬X(platon))$. C'est du second ordre.",
-            "« Être sage est une qualité rare » attribue une propriété à une propriété : c'est du troisième ordre.",
+            "« Être sage est une qualité rare » attribue une propriété (« rare ») à une propriété (« être sage ») : il faut monter d'une marche, au troisième ordre.",
           ],
         },
         {
@@ -69,7 +82,7 @@ export const motivation: Chapitre = {
           b: "cartes",
           items: [
             { titre: "« Léa et Omar ont quelque chose en commun »", t: "$∃X(X(lea) ∧ X(omar))$ : il existe une propriété que les deux possèdent." },
-            { titre: "« Léa a tous les défauts de sa sœur »", t: "La phrase suppose une propriété de propriétés (« être un défaut »), donc le troisième ordre. Si l'on fixe une liste précise de défauts, on retombe au premier ordre." },
+            { titre: "« Léa a tous les défauts de sa sœur »", t: "La phrase suppose une propriété de propriétés (« être un défaut »), donc le troisième ordre (chapitre « Du troisième ordre à l'ordre ω »). Si l'on fixe une liste précise de défauts, on retombe au premier ordre." },
             { titre: "« Tout ce que dit l'un, l'autre le dit aussi »", t: "$∀X(X(a) → X(b))$ : toute propriété de $a$ est une propriété de $b$." },
             { titre: "« Il y a une relation entre ces deux villes »", t: "$∃R R(ville1, ville2)$ : on quantifie sur une relation à deux places." },
           ],
@@ -122,7 +135,7 @@ export const motivation: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Voici le raisonnement par récurrence tel que l'énonce Peano (1889) : si une propriété est vraie de $0$ et passe de chaque entier à son successeur, alors elle est vraie de tous les entiers. Dans cette phrase, « une propriété » est quantifiée : « *toute* propriété qui… ».",
+          t: "Voici le raisonnement par récurrence tel que l'énonce Peano (1889) : si une propriété est vraie de $0$ et passe de chaque entier à son successeur, alors elle est vraie de tous les entiers. C'est l'image d'une file de dominos : si le premier tombe, et si chaque domino qui tombe fait tomber le suivant, tous tombent. Dans cette phrase, « une propriété » est quantifiée : « *toute* propriété qui… ». Dans la formule ci-dessous, $s(x)$ se lit « le successeur de x », c'est-à-dire x + 1.",
         },
         {
           b: "formule",
@@ -154,7 +167,7 @@ export const motivation: Chapitre = {
         },
         {
           b: "p",
-          t: "Dedekind (1888) a trouvé une définition qui n'utilise aucun nombre : un ensemble est **infini** quand il est en bijection avec une de ses parties strictes, c'est-à-dire quand on peut y loger une copie de lui-même sans le remplir. Ce critère quantifie sur les fonctions ou les relations du domaine, donc il sort du premier ordre. On le formalisera au chapitre « Ce qu'on peut exprimer ».",
+          t: "Dedekind (1888) a trouvé une définition qui n'utilise aucun nombre : un ensemble est **infini** quand il est en bijection avec une de ses parties strictes, c'est-à-dire quand on peut y loger une copie de lui-même sans le remplir. C'est l'image de « l'hôtel de Hilbert » : un hôtel qui a une chambre pour chaque entier, plein, loge encore un voyageur si chacun passe de la chambre n à la chambre n + 1 ; la chambre 0 se libère. Un hôtel fini plein ne le peut pas. Ce critère quantifie sur les fonctions ou les relations du domaine, donc il sort du premier ordre. On le formalisera au chapitre « Ce qu'on peut exprimer ».",
         },
         {
           b: "h",
@@ -179,6 +192,11 @@ export const motivation: Chapitre = {
           b: "rem",
           t: "Le premier ordre dit « il y a autant de $F$ que de $G$ » pour *un* nombre précis, en comptant (par exemple « exactement deux $F$ et exactement deux $G$ »). Mais « autant » **sans nombre**, valable aussi pour des infinis, n'a pas d'expression au premier ordre : il faut quantifier sur la relation $R$.",
         },
+        {
+          b: "piege",
+          titre: "à l'infini, une partie peut valoir le tout",
+          t: "Il y a **autant** d'entiers pairs que d'entiers, au sens de l'appariement : on apparie chaque entier n avec le pair 2n. Pourtant les pairs ne sont qu'une partie des entiers. L'intuition « la partie est plus petite que le tout » ne vaut que pour le fini ; c'est justement ce qui permet à Dedekind de définir l'infini.",
+        },
       ],
     },
     {
@@ -190,7 +208,7 @@ export const motivation: Chapitre = {
           titre: "Frege, 1879-1903",
           t: [
             "Gottlob Frege est le premier à écrire une logique avec quantificateurs (*Begriffsschrift*, 1879). Dès l'origine, il quantifie non seulement sur les objets mais aussi sur les **fonctions** et les **concepts** (un concept est pour lui une fonction qui donne une valeur de vérité).",
-            "Dans les *Fondements de l'arithmétique* (1884), il définit les nombres par l'équinumérosité des concepts, puis (*Lois fondamentales de l'arithmétique*, 1893 et 1903) il tente de dériver l'arithmétique de la seule logique. Le sort de ce projet est raconté au chapitre « Types et ordre supérieur ».",
+            "Dans les *Fondements de l'arithmétique* (1884), il définit les nombres par l'équinumérosité des concepts, puis (*Lois fondamentales de l'arithmétique*, 1893 et 1903) il tente de dériver l'arithmétique de la seule logique. Le sort de ce projet est raconté aux chapitres « Types et ordre supérieur » (le paradoxe de Russell) et « Est-ce encore de la logique ? » (la loi V, le principe de Hume et le néologicisme).",
           ],
         },
         {
@@ -424,6 +442,15 @@ export const motivation: Chapitre = {
       affirmation: "Pour Frege, dire que deux concepts ont le même nombre d'instances revient à dire qu'on peut apparier leurs instances une à une.",
       juste: true,
       pourquoi: "C'est le principe qu'il reprend de Hume : le nombre de $F$ est le nombre de $G$ si et seulement s'il existe une correspondance biunivoque entre les $F$ et les $G$. C'est une définition par l'équinumérosité, qui évite de compter.",
+    },
+    {
+      id: "m23",
+      niveau: 3,
+      notions: ["autant", "finitude"],
+      type: "vraifaux",
+      affirmation: "Il y a autant d'entiers pairs que d'entiers, au sens où l'on peut apparier les uns et les autres un à un.",
+      juste: true,
+      pourquoi: "On apparie n avec 2n : chaque entier a son pair, et chaque pair son entier. Les pairs sont pourtant une partie stricte des entiers : à l'infini, une partie peut valoir le tout, ce qui est la définition de l'infini selon Dedekind.",
     },
     {
       id: "m21",

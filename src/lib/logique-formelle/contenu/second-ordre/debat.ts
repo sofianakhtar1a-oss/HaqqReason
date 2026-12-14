@@ -3,7 +3,7 @@ import type { Chapitre } from "../types";
 export const debat: Chapitre = {
   id: "debat",
   titre: "Est-ce encore de la logique ?",
-  resume: "Quine (« la théorie des ensembles déguisée en brebis »), Boolos et la quantification plurielle, Shapiro et la défense du second ordre : les arguments des deux camps.",
+  resume: "Quine (« la théorie des ensembles déguisée en brebis »), Boolos et la quantification plurielle, Shapiro et Väänänen : les arguments des deux camps ; et l'enjeu du logicisme, de la loi V de Frege au principe de Hume et au néologicisme.",
   notions: [
     { id: "criteres", nom: "Qu'est-ce qui fait qu'un système est « de la logique » ?" },
     { id: "quine", nom: "Quine : le second ordre comme théorie des ensembles" },
@@ -15,6 +15,9 @@ export const debat: Chapitre = {
     { id: "logicisme", nom: "Logicisme et néologicisme" },
     { id: "frege-programme", nom: "Frege : le programme logiciste et son exigence d'absence de lacunes" },
     { id: "sortes", nom: "Le second ordre, petite théorie des ensembles à deux niveaux" },
+    { id: "loi-v", nom: "La loi fondamentale V de Frege et sa contradiction" },
+    { id: "hume", nom: "Le principe de Hume et le théorème de Frege" },
+    { id: "vaananen", nom: "Väänänen : le second ordre face à la théorie des ensembles, la catégoricité interne" },
   ],
   sections: [
     {
@@ -177,12 +180,20 @@ export const debat: Chapitre = {
         },
         {
           b: "p",
-          t: "À ces objections, Shapiro répond en partie. L'indétermination des parties est un problème **général** : le concept de « fini » ou celui d'« entier » du métalangage du premier ordre est aussi sujet au relativisme skolémien. Par ailleurs, le théorème de quasi-catégoricité de Zermelo (1930) montre que les modèles du second ordre de la théorie des ensembles sont, à de rares différences près, les univers *V_κ* pour un cardinal fortement inaccessible *κ* : une grande part de la détermination est préservée.",
+          t: "À ces objections, Shapiro répond en partie. L'indétermination des parties est un problème **général** : le concept de « fini » ou celui d'« entier » du métalangage du premier ordre est aussi sujet au relativisme skolémien. Par ailleurs, le théorème de quasi-catégoricité de Zermelo (1930) montre que les modèles pleins de la théorie des ensembles du second ordre sont, à isomorphisme près, les univers *V_κ* où *κ* est un cardinal fortement inaccessible : deux tels modèles ne diffèrent que par leur hauteur, l'un prolongeant l'autre. Une grande part de la détermination est préservée.",
         },
         {
           b: "rem",
           titre: "une position médiane : Henkin",
-          t: "Qui n'aime ni le coût du second ordre plein ni le dépouillement du premier ordre peut adopter la **sémantique de Henkin** : la logique est alors complète et compacte, et le second ordre sert de commodité d'écriture. Les défenseurs de la sémantique pleine rétorquent que, dans ce cas, on n'a plus rien de plus que le premier ordre (théorème de Lindström, chapitre « Löwenheim-Skolem »). Väänänen (2001) en tire une lecture symétrique : le choix de la sémantique décide de tout, et le second ordre n'a pas de contenu propre indépendant de ce choix.",
+          t: "Qui n'aime ni le coût du second ordre plein ni le dépouillement du premier ordre peut adopter la **sémantique de Henkin** : la logique est alors complète et compacte, et le second ordre sert de commodité d'écriture. Les défenseurs de la sémantique pleine rétorquent que, dans ce cas, on n'a plus rien de plus que le premier ordre (théorème de Lindström, chapitre « Löwenheim-Skolem »).",
+        },
+        {
+          b: "rem",
+          titre: "Väänänen : le second ordre face à la théorie des ensembles",
+          t: [
+            "Jouko Väänänen (*Second-order logic and foundations of mathematics*, 2001 ; *Second order logic or set theory?*, 2012) compare deux fondements des mathématiques : le second ordre plein et la théorie des ensembles du premier ordre. Il soutient qu'ils sont bien plus proches qu'il n'y paraît. La sémantique pleine présuppose une théorie des ensembles dans le métalangage ; les questions que celle-ci laisse ouvertes, comme l'hypothèse du continu, ne disparaissent donc pas quand on passe au second ordre (le théorème de Kreisel en donne un exemple, chapitre « La sémantique pleine »).",
+            "Avec Tong Wang (2015), il montre aussi qu'une part de ce qu'on attend de la catégoricité se démontre **à l'intérieur** d'un système de preuve du second ordre : si deux structures satisfont, dans un même modèle, les axiomes de Peano du second ordre, elles y sont isomorphes. Cette **catégoricité interne** vaut donc même en sémantique de Henkin, sans supposer qu'on ait toutes les parties.",
+          ],
         },
       ],
     },
@@ -193,7 +204,7 @@ export const debat: Chapitre = {
         {
           b: "histoire",
           titre: "Frege : de l'*Idéographie* aux *Lois fondamentales* (1879-1903)",
-          t: "Gottlob Frege (1848-1925) veut voir jusqu'où l'arithmétique va par la seule déduction. Il publie l'*Idéographie* (*Begriffsschrift*, 1879), qui invente un langage formel et la quantification, puis les *Fondements de l'arithmétique* (*Grundlagen*, 1884) et les *Lois fondamentales de l'arithmétique* (*Grundgesetze*, 1893 et 1903). Il réduit d'abord le concept de succession dans une suite à la conséquence logique (voir « l'ancêtre de Frege » au chapitre « Ce qu'on peut exprimer »), pour progresser ensuite vers le nombre. Il exige que la chaîne des déductions n'ait aucune lacune, afin que rien d'intuitif ne s'introduise inaperçu : c'est cette exigence qui explique l'invention d'un langage formel. Le programme échoue en partie quand Russell lui écrit, en 1902, que la loi fondamentale V est contradictoire.",
+          t: "Gottlob Frege (1848-1925) veut voir jusqu'où l'arithmétique va par la seule déduction ; ses trois livres (1879, 1884, 1893-1903) sont situés au chapitre « Quantifier sur les propriétés », section « Frege et les concepts ». Il réduit d'abord le concept de succession dans une suite à la conséquence logique (voir « l'ancêtre de Frege » au chapitre « Ce qu'on peut exprimer »), pour progresser ensuite vers le nombre. Il exige que la chaîne des déductions n'ait aucune lacune, afin que rien d'intuitif ne s'introduise inaperçu : c'est cette exigence qui explique l'invention d'un langage formel (voir aussi le chapitre « Au-delà des propositions » de la logique des prédicats). Le programme échoue en partie quand Russell lui écrit, en 1902, que la loi fondamentale V est contradictoire.",
         },
         {
           b: "liste",
@@ -214,7 +225,94 @@ export const debat: Chapitre = {
         },
         {
           b: "p",
-          t: "Le projet de Frege échoue à cause de la loi fondamentale V (chapitre « Types et ordre supérieur »). Mais on a découvert (Crispin Wright, 1983, puis Boolos et Heck) que le **principe de Hume** (« le nombre de $F$ est le nombre de $G$ si et seulement si $F$ et $G$ sont équinumériques »), ajouté à la logique du second ordre, est cohérent (équi-cohérent avec l'arithmétique du second ordre) et suffit à **démontrer les axiomes de Peano du second ordre**. C'est le **théorème de Frege**, et le **néologicisme** de Hale et Wright en tire une thèse : l'arithmétique serait presque de la logique, à l'exception d'un principe d'abstraction que l'on dit analytique. Les objections sont connues : le problème de Jules César (le principe ne dit pas si Jules César est un nombre) et celui de la « mauvaise compagnie » (d'autres principes d'abstraction, de forme voisine, sont contradictoires : qu'est-ce qui distingue le bon ?).",
+          t: "Le projet de Frege a échoué sur la loi fondamentale V ; une partie en a pourtant été sauvée. Les deux sous-sections qui suivent expliquent l'échec, puis ce qui reste.",
+        },
+        {
+          b: "h",
+          t: "La loi V, et pourquoi elle est contradictoire",
+        },
+        {
+          b: "p",
+          t: "Frege veut que chaque propriété ait un objet qui la représente, son **extension** : la classe de ceux qui l'ont. Deux propriétés de sens différent peuvent avoir la même extension. « Être un ami de Léa » et « être un collègue d'Omar » ont la même extension si ce sont exactement les mêmes personnes, même si les deux expressions ne veulent pas dire la même chose.",
+        },
+        {
+          b: "def",
+          titre: "loi fondamentale V",
+          t: [
+            "Pour toutes propriétés $F$ et $G$ : *ext(F) = ext(G)* si et seulement si $∀x(F(x) ↔ G(x))$.",
+            "*ext(F)* se lit « l'extension de F » : c'est un **objet**, un individu du domaine, qui peut lui-même avoir des propriétés. La loi se lit : « l'extension de F est celle de G si et seulement si F et G s'appliquent aux mêmes objets ».",
+            "C'est la cinquième des lois fondamentales posées dans les *Lois fondamentales de l'arithmétique* (1893).",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "la loi V est contradictoire (Russell, 1902)",
+          t: "Jointe à la compréhension du second ordre, la loi V permet de déduire une contradiction.",
+          preuve: [
+            "On forme, par compréhension, la propriété $R$ : « $x$ est l'extension d'une propriété que $x$ n'a pas », c'est-à-dire *∃F(x = ext(F) ∧ ¬F(x))*. Soit *r = ext(R)* son extension. Demandons-nous si $R(r)$.",
+            "Si $R(r)$ : il existe une propriété $F$ dont $r$ est l'extension et que $r$ n'a pas. Comme *ext(F) = r = ext(R)*, la loi V donne $∀x(F(x) ↔ R(x))$ ; donc $r$ n'a pas non plus $R$ : $¬R(r)$, contradiction.",
+            "Si $¬R(r)$ : alors $R$ elle-même est une propriété dont $r$ est l'extension et que $r$ n'a pas ; par définition de $R$, on a $R(r)$, contradiction.",
+            "C'est l'argument que Russell écrit à Frege en 1902, transposé des classes aux extensions.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "la faute est dans la loi V, non dans le second ordre",
+          t: "Le second ordre plein n'est pas contradictoire : il a des modèles (chapitre « La sémantique pleine »). Ce qui ne va pas, c'est la loi V. Elle demande d'associer à chaque propriété un objet, avec des objets différents pour des propriétés différentes. Or un domaine a strictement plus de propriétés (ses parties) que d'objets : c'est le théorème de Cantor (chapitre « Rappels de théorie des ensembles » de la logique « Métathéorie »). Aucune structure pleine ne satisfait donc la loi V ; et comme la preuve ci-dessus n'emploie que les règles du calcul, aucun modèle de Henkin non plus.",
+        },
+        {
+          b: "h",
+          t: "Le principe de Hume et le théorème de Frege",
+        },
+        {
+          b: "p",
+          t: "Un berger qui ne sait pas compter sait pourtant s'il a autant de moutons que de cailloux dans son sac : il apparie un caillou à chaque mouton. Frege part de cette idée pour dire ce qu'est un nombre, sans passer par les extensions.",
+        },
+        {
+          b: "def",
+          titre: "principe de Hume",
+          t: [
+            "« Le nombre des $F$ est égal au nombre des $G$ si et seulement si les $F$ et les $G$ sont **équinumériques** », c'est-à-dire s'il existe une relation qui apparie chaque $F$ avec un seul $G$ et chaque $G$ avec un seul $F$. La formule du second ordre qui le dit est écrite au chapitre « Quantifier sur les propriétés », section « Troisième exemple : fini, infini, « autant de » ».",
+            "En symboles : *#F = #G ↔ F ≈ G*. *#F* se lit « le nombre des F » : c'est un objet, comme l'extension ; *F ≈ G* se lit « F et G sont équinumériques ».",
+            "Frege l'attribue à Hume (*Traité de la nature humaine*) dans les *Fondements de l'arithmétique* (1884) ; d'où son nom.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Zéro", t: "*0 = #[x : x ≠ x]* : le nombre des choses différentes d'elles-mêmes. Aucune chose ne l'est : 0 est le nombre d'une propriété vide." },
+            { titre: "Le successeur", t: "n succède à m quand il existe une propriété F et un objet y qui a F, tels que n est le nombre des F et m le nombre des F autres que y : retirer un élément fait baisser le nombre de un." },
+            { titre: "Les entiers naturels", t: "Ceux qui descendent de 0 par la relation de successeur, au sens de l'ancêtre de Frege (chapitre « Ce qu'on peut exprimer », section « Graphes : connexité, bicoloration, accessibilité »). La récurrence en découle." },
+            { titre: "Un successeur pour chaque nombre", t: "Le successeur de n est le nombre des entiers qui précèdent n ou lui sont égaux. Pour 0, c'est le nombre de {0}, donc 1 ; pour 1, celui de {0, 1}, donc 2. Ce sont les nombres eux-mêmes qu'on compte." },
+          ],
+        },
+        {
+          b: "thm",
+          nom: "théorème de Frege",
+          t: "Dans la logique du second ordre, le principe de Hume, avec ces définitions, suffit à démontrer les axiomes de Peano du second ordre : $0$ n'est le successeur de rien, le successeur est injectif, tout entier a un successeur, et la récurrence vaut.",
+          preuve: [
+            "$0$ n'est pas un successeur. Un successeur est le nombre d'une propriété qui a au moins un élément (l'objet y), alors que 0 est le nombre d'une propriété vide ; on ne peut pas apparier une propriété vide et une propriété qui ne l'est pas, donc, par le principe de Hume, elles n'ont pas le même nombre.",
+            "Le successeur est injectif. Si n succède à m et à m', on dispose, par le principe de Hume, d'un appariement entre les deux propriétés de nombre n ; on le retouche pour apparier ce qui reste quand on ôte un élément de chaque côté, d'où m = m'.",
+            "La récurrence vient de la définition des entiers par l'ancêtre : un entier a toute propriété héréditaire qu'a 0.",
+            "Tout entier a un successeur : c'est l'étape la plus fine. On montre par récurrence que le nombre des entiers qui précèdent n ou lui sont égaux succède à n.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient le théorème",
+          t: [
+            "Frege énonce le principe dans les *Fondements* (1884), puis l'écarte : le principe ne dit que quand deux nombres sont égaux, pas si Jules César, par exemple, est un nombre. Frege passe donc aux extensions et à la loi V.",
+            "Charles Parsons (1965) remarque que l'arithmétique se tire du seul principe de Hume. Crispin Wright (1983) fait de ce fait la base d'une philosophie. George Boolos (1987), entre autres, montre que le principe, ajouté au second ordre, est cohérent si l'arithmétique du second ordre l'est. Heck (1993) établit que, dans les *Lois fondamentales*, Frege ne se sert pour l'essentiel de la loi V que pour obtenir le principe de Hume : il avait donc démontré lui-même le théorème qui porte son nom.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Le **néologicisme** de Bob Hale et Crispin Wright en tire une thèse : l'arithmétique serait presque de la logique. Il suffirait d'ajouter à la logique du second ordre un principe d'**abstraction**, le principe de Hume, qu'ils tiennent pour **analytique** : vrai par le sens même du mot « nombre », comme une définition. Deux objections sont classiques. Le **problème de Jules César** : le principe ne dit pas si Jules César est un nombre. La **mauvaise compagnie** : la loi V a exactement la même forme (« l'objet associé à F est celui associé à G si et seulement si F et G sont dans telle relation »), et elle est contradictoire ; qu'est-ce qui distingue les bons principes d'abstraction des mauvais ?",
+        },
+        {
+          b: "piege",
+          titre: "un théorème n'est pas une victoire philosophique",
+          t: "Le théorème de Frege est un fait mathématique, que tous acceptent. La question est de savoir s'il **fonde** l'arithmétique sur la logique : il faut pour cela que le principe de Hume soit analytique, et que le second ordre soit de la logique. Ces deux points restent disputés.",
         },
         {
           b: "p",
@@ -227,7 +325,9 @@ export const debat: Chapitre = {
             "Quine : le second ordre quantifie sur des entités (des ensembles) et emprunte son pouvoir à la théorie des ensembles ; la logique, c'est le premier ordre.",
             "Boolos : les variables du second ordre monadique sont des variables plurielles, qui n'engagent à aucun ensemble ; la phrase de Geach et Kaplan montre que le langage ordinaire l'exige.",
             "Shapiro : la sémantique pleine est la bonne logique des mathématiques ; l'incomplétude n'est pas un défaut, et le premier ordre n'est pas plus pur.",
-            "Skolem, Putnam : la notion de « toutes les parties » est peut-être indéterminée.",
+            "Skolem, Putnam : la notion de « toutes les parties » est peut-être indéterminée. Väänänen : le second ordre plein n'échappe pas aux questions ouvertes de la théorie des ensembles.",
+            "La loi V de Frege (même extension si et seulement si mêmes éléments) est contradictoire : elle demanderait plus d'objets qu'il n'y en a (Cantor).",
+            "Le principe de Hume (même nombre si et seulement si on peut apparier) suffit, dans le second ordre, à démontrer les axiomes de Peano : c'est le théorème de Frege, base du néologicisme.",
             "Aucun de ces arguments ne tranche : la réponse dépend des critères qu'on donne à la logique.",
           ],
         },
@@ -507,6 +607,102 @@ export const debat: Chapitre = {
         { t: "Parce que le théorème de Frege dérive l'arithmétique au moyen du second ordre : si le second ordre n'est pas de la logique, ce n'est pas une dérivation logique.", juste: true, pourquoi: "C'est exactement le point de désaccord entre Quine et ses adversaires." },
         { t: "Parce que le second ordre est contradictoire.", pourquoi: "Il ne l'est pas." },
         { t: "Parce que l'arithmétique est écrite en latin.", pourquoi: "Rien à voir." },
+      ],
+    },
+    {
+      id: "d23",
+      niveau: 1,
+      notions: ["hume"],
+      type: "qcm",
+      question: "Que dit le principe de Hume ?",
+      options: [
+        { t: "Le nombre des F est égal au nombre des G si et seulement si on peut apparier les F et les G un à un.", juste: true, pourquoi: "C'est la définition du nombre par l'appariement, sans compter : l'idée du berger et de ses cailloux." },
+        { t: "L'extension de F est celle de G si et seulement si F et G s'appliquent aux mêmes objets.", pourquoi: "C'est la loi V de Frege, qui porte sur les extensions et non sur les nombres ; elle est contradictoire." },
+        { t: "Toute propriété a une extension.", pourquoi: "C'est ce que présuppose la loi V ; le principe de Hume ne parle que de nombres." },
+      ],
+    },
+    {
+      id: "d24",
+      niveau: 2,
+      notions: ["loi-v"],
+      type: "qcm",
+      question: "Que dit la loi fondamentale V de Frege ?",
+      options: [
+        { t: "L'extension de F est celle de G si et seulement si F et G s'appliquent aux mêmes objets ; et chaque extension est un objet.", juste: true, pourquoi: "C'est la loi des *Lois fondamentales* (1893) ; le fait que l'extension soit un objet, qui peut tomber sous des propriétés, ouvre la porte au paradoxe." },
+        { t: "Le nombre des F est celui des G si et seulement si F et G sont équinumériques.", pourquoi: "C'est le principe de Hume, qui est cohérent." },
+        { t: "Aucune propriété ne s'applique à elle-même.", pourquoi: "C'est plutôt l'idée de la théorie des types de Russell, qui répond au paradoxe." },
+      ],
+    },
+    {
+      id: "d25",
+      niveau: 2,
+      notions: ["hume"],
+      type: "nombre",
+      question: "Combien d'objets tombent sous la propriété « être différent de soi-même », dont Frege fait le nombre 0 ?",
+      reponse: 0,
+      pourquoi: "Toute chose est identique à elle-même : la propriété est vide. Frege définit 0 comme le nombre d'une propriété vide, et il en choisit une qui l'est par la logique seule.",
+    },
+    {
+      id: "d26",
+      niveau: 3,
+      notions: ["loi-v", "logicisme"],
+      type: "vraifaux",
+      affirmation: "La contradiction de la loi V montre que la logique du second ordre est elle-même contradictoire.",
+      juste: false,
+      pourquoi: "Le second ordre plein a des modèles : il n'est pas contradictoire. C'est la loi V qui demande d'associer à chaque propriété un objet différent, ce que le théorème de Cantor interdit (il y a plus de propriétés que d'objets).",
+    },
+    {
+      id: "d27",
+      niveau: 3,
+      notions: ["hume", "logicisme"],
+      type: "vraifaux",
+      affirmation: "Le principe de Hume, ajouté à la logique du second ordre, est contradictoire, comme la loi V.",
+      juste: false,
+      pourquoi: "Boolos, entre autres, a montré qu'il est cohérent si l'arithmétique du second ordre l'est. Sa ressemblance de forme avec la loi V nourrit seulement l'objection de la mauvaise compagnie.",
+    },
+    {
+      id: "d28",
+      niveau: 4,
+      notions: ["loi-v"],
+      type: "qcm",
+      question: "Dans la preuve que la loi V est contradictoire, quelle propriété considère-t-on ?",
+      options: [
+        { t: "« Être l'extension d'une propriété qu'on n'a pas ».", juste: true, pourquoi: "Son extension r ne peut ni l'avoir ni ne pas l'avoir : c'est le paradoxe de Russell, transposé aux extensions." },
+        { t: "« Être une propriété vide ».", pourquoi: "Elle sert à définir 0 dans la construction de Frege, non à produire la contradiction." },
+        { t: "« Être le nombre d'une propriété ».", pourquoi: "Elle relève du principe de Hume, qui est cohérent." },
+      ],
+    },
+    {
+      id: "d29",
+      niveau: 4,
+      notions: ["hume"],
+      type: "qcm",
+      question: "Comment Frege obtient-il un successeur pour chaque entier n ?",
+      options: [
+        { t: "En prenant le nombre des entiers qui précèdent n ou lui sont égaux : ce sont les nombres eux-mêmes qu'on compte.", juste: true, pourquoi: "Pour 0, on compte {0} et l'on obtient 1 ; pour 1, on compte {0, 1} et l'on obtient 2. Aucune hypothèse sur la quantité d'individus n'est nécessaire." },
+        { t: "En posant un axiome de l'infini sur les individus.", pourquoi: "C'est la voie des *Principia* de Russell et Whitehead ; chez Frege, les nombres fournissent eux-mêmes les objets à compter." },
+        { t: "En ajoutant 1 à n par une opération primitive.", pourquoi: "Le successeur n'est pas primitif : il est défini par le principe de Hume (retirer un élément fait baisser le nombre de un)." },
+      ],
+    },
+    {
+      id: "d30",
+      niveau: 4,
+      notions: ["vaananen"],
+      type: "vraifaux",
+      affirmation: "Pour Väänänen, adopter la sémantique pleine du second ordre permet d'échapper aux questions que la théorie des ensembles laisse ouvertes, comme l'hypothèse du continu.",
+      juste: false,
+      pourquoi: "Il soutient le contraire : la sémantique pleine présuppose une théorie des ensembles dans le métalangage, et le théorème de Kreisel montre que la validité du second ordre dépend de l'hypothèse du continu.",
+    },
+    {
+      id: "d31",
+      niveau: 5,
+      notions: ["vaananen", "shapiro"],
+      type: "qcm",
+      question: "Que montrent Väänänen et Wang (2015) sous le nom de catégoricité interne ?",
+      options: [
+        { t: "Que, dans un même modèle, deux structures qui satisfont les axiomes de Peano du second ordre sont isomorphes, et que cela se démontre dans un système de preuve du second ordre.", juste: true, pourquoi: "Le résultat se démontre par les règles : il vaut donc aussi en sémantique de Henkin, sans supposer qu'on dispose de toutes les parties." },
+        { t: "Que l'arithmétique de Peano du premier ordre est catégorique.", pourquoi: "Elle ne l'est pas : la compacité lui donne des modèles non standard." },
+        { t: "Que deux modèles de Henkin de l'arithmétique du second ordre sont toujours isomorphes.", pourquoi: "C'est faux : il existe des modèles de Henkin non standard. La catégoricité interne compare deux structures **dans** un même modèle." },
       ],
     },
     {

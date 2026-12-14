@@ -115,8 +115,9 @@ export const CARTE: LogiquePrevue[] = [
       c("semantique", "La sémantique pleine", "Les variables parcourent toutes les parties du domaine."),
       c("expressivite", "Ce qu'on peut exprimer", "Identité de Leibniz, finitude, bon ordre, catégoricité de l'arithmétique, définitions de Church et Prawitz."),
       c("metatheorie", "Ni complétude, ni compacité", "Ce qu'on perd, et la sémantique de Henkin qui le rend."),
+      c("ordres", "Du troisième ordre à l'ordre ω", "Propriétés de propriétés, l'ordre n et l'ordre ω ; ce que chaque ordre ajoute ; les réductions de Hintikka et de Montague."),
       c("types", "Types et ordre supérieur", "La théorie des types de Russell, les types simples de Church, le λ-calcul."),
-      c("debat", "Est-ce encore de la logique ?", "Quine, Boolos et la quantification plurielle."),
+      c("debat", "Est-ce encore de la logique ?", "Quine, Boolos et la quantification plurielle, Shapiro ; la loi V, le principe de Hume et le néologicisme."),
     ],
   },
   {

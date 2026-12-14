@@ -101,7 +101,7 @@ export const langage: Chapitre = {
         },
         {
           b: "p",
-          t: "Les arguments d'une variable de prédicat sont toujours des **termes** : des individus, jamais d'autres propriétés. On n'écrit pas *X(Y)* ; une telle formule serait du troisième ordre.",
+          t: "Les arguments d'une variable de prédicat sont toujours des **termes** : des individus, jamais d'autres propriétés. On n'écrit pas *X(Y)* ; une telle formule serait du troisième ordre (chapitre « Du troisième ordre à l'ordre ω »).",
         },
         {
           b: "ex",
@@ -317,7 +317,10 @@ export const langage: Chapitre = {
         {
           b: "def",
           titre: "séquent",
-          t: "On écrit $Γ ⊢ C$ (« $C$ se déduit de $Γ$ ») pour un **séquent** : $Γ$ est un ensemble fini d'hypothèses, $C$ la conclusion. Pour que deux hypothèses identiques puissent être déchargées séparément, on les numérote : le contexte est alors un multi-ensemble, et deux copies d'une même formule ne sont la même hypothèse que si elles portent le même numéro. $Γ, Δ$ désigne la réunion des deux contextes. Les règles structurelles (contraction, affaiblissement) ne sont pas écrites : l'affaiblissement n'intervient qu'aux axiomes, et la contraction est automatique entre hypothèses de même numéro.",
+          t: [
+            "On écrit $Γ ⊢ C$ (« $C$ se déduit de $Γ$ ») pour un **séquent** : $Γ$ est un ensemble fini d'hypothèses, $C$ la conclusion. Pour que deux hypothèses identiques puissent être déchargées séparément, on les numérote : le contexte est alors un multi-ensemble, et deux copies d'une même formule ne sont la même hypothèse que si elles portent le même numéro. $Γ, Δ$ désigne la réunion des deux contextes. Les règles structurelles (contraction, affaiblissement) ne sont pas écrites : l'affaiblissement n'intervient qu'aux axiomes, et la contraction est automatique entre hypothèses de même numéro.",
+            "Si $T$ est une **théorie** (un ensemble d'axiomes), on écrit *Γ ⊢_T C*, qui se lit « $C$ se déduit de $Γ$ dans $T$ », quand $C$ se déduit de $Γ$ en s'autorisant aussi des axiomes de $T$. La relation se définit par induction, comme $Γ ⊢ C$ : on ajoute seulement aux séquents de départ ceux dont la conclusion est un axiome de $T$. Avec $T$ vide, on retrouve $Γ ⊢ C$.",
+          ],
         },
         {
           b: "def",
@@ -367,6 +370,15 @@ export const langage: Chapitre = {
           nom: "la compréhension est un théorème du calcul",
           t: "Dans le calcul de déduction naturelle du second ordre, toute instance du schéma de compréhension (voir plus haut) est démontrable : *⊢ ∃X∀x̄(X(x̄) ↔ F)*, pour $F$ où $X$ n'est pas libre.",
           preuve: "La formule *∀x̄(F ↔ F)* est démontrable (c'est une tautologie). Il reste à introduire le quantificateur existentiel sur $X$ en remplaçant $X$ par la formule $F$ elle-même : c'est exactement l'introduction de $∃$, qui repose sur ∀e². On obtient *∃X∀x̄(X(x̄) ↔ F)*, puis on généralise sur les paramètres par ∀i. L'élimination de $∀X$ par une formule quelconque contient donc tout le schéma de compréhension. C'est la version syntaxique du théorème « compréhension et instanciation » démontré plus haut dans la sémantique.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Les règles du second ordre sont celles du premier ordre, plus deux règles pour $∀X$ : l'introduction sur une variable fraîche (∀i²) et l'élimination par une formule quelconque (∀e²).",
+            "Les règles de $∃X$ s'en dérivent ; le remplacement d'équivalents permet d'échanger deux définitions équivalentes.",
+            "L'élimination forte contient la compréhension : chaque instance du schéma est un théorème.",
+            "*Γ ⊢_T C* : $C$ se déduit de $Γ$ avec, en plus, les axiomes de la théorie $T$.",
+          ],
         },
       ],
     },
@@ -653,6 +665,18 @@ export const langage: Chapitre = {
         { t: "La variable $Y$ qu'on généralise n'est libre ni dans le contexte $Γ$ ni dans $∀X A$.", juste: true, pourquoi: "C'est la condition de la variable fraîche, comme pour $∀x$ au premier ordre." },
         { t: "La formule $F$ substituée ne contient aucun quantificateur.", pourquoi: "Cette restriction n'existe pas : $F$ peut quantifier sur des relations (imprédicativité)." },
         { t: "La conclusion doit être une phrase close.", pourquoi: "Aucune clôture n'est exigée." },
+      ],
+    },
+    {
+      id: "l37",
+      niveau: 2,
+      notions: ["regles"],
+      type: "qcm",
+      question: "Que veut dire *Γ ⊢_T C*, quand $T$ est une théorie ?",
+      options: [
+        { t: "$C$ se déduit de $Γ$ par les règles, en s'autorisant aussi les axiomes de $T$.", juste: true, pourquoi: "C'est la déduction relative à une théorie ; avec $T$ vide, on retrouve $Γ ⊢ C$." },
+        { t: "$C$ est vraie dans tous les modèles de $T$ où les formules de $Γ$ sont vraies.", pourquoi: "C'est la conséquence sémantique, notée avec $⊨$ ; le signe $⊢$ parle de déductions." },
+        { t: "$T$ se déduit de $Γ$ et de $C$.", pourquoi: "L'indice $T$ désigne la théorie dont on peut employer les axiomes, non une conclusion." },
       ],
     },
     {

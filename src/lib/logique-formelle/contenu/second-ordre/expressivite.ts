@@ -127,6 +127,11 @@ export const expressivite: Chapitre = {
           legende: "Dans un domaine fini, la phrase « fini » est vraie. Elle ne peut jamais être vraie dans un domaine infini : il y a toujours une injection non surjective (par exemple le décalage sur les entiers).",
         },
         {
+          b: "ex",
+          titre: "la dimension finie d'un espace vectoriel",
+          t: "Une fois la finitude exprimable, d'autres notions le deviennent. Un espace vectoriel est **de dimension finie** quand il a une partie génératrice finie : il existe une partie *X* de vecteurs, finie au sens de Dedekind, telle que tout sous-espace qui contient *X* est l'espace entier (le sous-espace engendré par *X* est l'intersection de ces sous-espaces, comme le singleton de $a$ est l'intersection des ensembles qui contiennent $a$). Au premier ordre, ce n'est pas exprimable, par le même argument de compacité que pour la finitude : ajouter « il y a n vecteurs indépendants » pour chaque n donnerait un modèle de dimension infinie.",
+        },
+        {
           b: "h",
           t: "Le dénombrable",
         },
@@ -158,6 +163,10 @@ export const expressivite: Chapitre = {
       titre: "Bon ordre et bonne fondation",
       blocs: [
         {
+          b: "p",
+          t: "Dans une file d'attente, tout groupe de personnes a un premier : celui qui est le plus près du guichet. Les entiers naturels se comportent de même : tout ensemble non vide d'entiers a un plus petit élément. C'est ce qu'on appelle un **bon ordre**.",
+        },
+        {
           b: "def",
           titre: "bon ordre",
           t: "Une relation $R$ est un **bon ordre** strict quand c'est un ordre strict total (irréflexif, transitif, total) et que toute partie non vide a un $R$-plus petit élément.",
@@ -172,6 +181,11 @@ export const expressivite: Chapitre = {
           structure: { domaine: ["1", "2", "3"], predicats: { R: [["1", "2"], ["1", "3"], ["2", "3"]] } },
           formules: ["∀X(∃x X(x) → ∃x(X(x) ∧ ∀y(X(y) ∧ y ≠ x → R(x, y))))"],
           legende: "L'ordre strict habituel sur {1, 2, 3} est un bon ordre : la phrase est vraie. Si l'on remplace $R$ par le cycle 1 → 2 → 3 → 1, elle devient fausse.",
+        },
+        {
+          b: "piege",
+          titre: "un ordre total n'est pas toujours un bon ordre",
+          t: "Sur les entiers relatifs, l'ordre habituel est total, mais la partie {…, −3, −2, −1} n'a pas de plus petit élément : ce n'est pas un bon ordre. De même pour les rationnels positifs : la partie de ceux qui sont strictement plus grands que 0 n'a pas de plus petit élément. Sur un ensemble **fini**, en revanche, tout ordre total est un bon ordre.",
         },
         {
           b: "p",
@@ -216,6 +230,10 @@ export const expressivite: Chapitre = {
           b: "p",
           t: "On peut tourner la difficulté en ajoutant au langage une constante $R$ du troisième ordre, destinée à relier des parties de ℕ (une relation de sorte « ensemble d'entiers × ensemble d'entiers », au sens des logiques à plusieurs sortes du chapitre « Ni complétude, ni compacité »). Pour dire que $R$ est **bien fondée**, on imite la récurrence sur ℕ par un schéma : pour toute formule $F$ (pouvant avoir des paramètres), « si, chaque fois que $F$ est vraie de tous les $Y$ tels que *R(Y, X)*, elle est vraie de $X$, alors $F$ est vraie de tout $X$ », soit *∀X(∀Y(R(Y, X) → F[Y]) → F[X]) → ∀X F[X]*. On ajoute la transitivité pour obtenir un ordre strict (l'irréflexivité résulte de la bonne fondation). Pour exprimer en plus que l'ordre est total, donc un bon ordre strict, il faut pouvoir comparer deux objets du second ordre : d'où une égalité *=²* entre ensembles, liée à l'extensionnalité.",
         },
+        {
+          b: "p",
+          t: "La logique du troisième ordre va plus loin : on y **quantifie** sur de telles relations entre ensembles d'entiers, et « il existe un bon ordre sur les parties de ℕ » y devient une phrase. Voir le chapitre « Du troisième ordre à l'ordre ω ».",
+        },
       ],
     },
     {
@@ -241,6 +259,11 @@ export const expressivite: Chapitre = {
           structure: { domaine: ["1", "2", "3"], predicats: { E: [["1", "2"], ["2", "1"], ["2", "3"], ["3", "2"]] } },
           formules: ["∀X((∃x X(x) ∧ ∃x ¬X(x)) → ∃x∃y(X(x) ∧ ¬X(y) ∧ E(x, y)))", "∃X∀x∀y(E(x, y) → ¬(X(x) ↔ X(y)))"],
           legende: "Un chemin 1 – 2 – 3 : connexe et biparti (on colorie 2 d'une couleur, 1 et 3 de l'autre). Dans un triangle, la connexité reste vraie mais la bicoloration devient fausse.",
+        },
+        {
+          b: "piege",
+          titre: "« chaque sommet a un voisin » ne fait pas un graphe connexe",
+          t: "Deux arêtes séparées, 1 – 2 et 3 – 4 : chaque sommet a un voisin, et pourtant on ne va pas de 1 à 3. La propriété « chaque sommet a un voisin » est du premier ordre ($∀x∃y E(x, y)$) ; la connexité parle de toutes les coupures possibles, donc de toutes les parties.",
         },
         {
           b: "rem",
@@ -379,7 +402,7 @@ export const expressivite: Chapitre = {
         {
           b: "def",
           titre: "axiome du choix dépendant (schéma)",
-          t: "Pour chaque formule *F* : *∀X ∃Y F(X, Y) → ∃Z ∀x F(Z_x, Z_{s(x)})*. Si, pour tout ensemble d'entiers *X*, il existe un ensemble *Y* tel que *F(X, Y)*, alors il existe une suite d'ensembles *(Z_n)*, codée par une relation *Z*, avec *F(Z_n, Z_{n+1})* pour tout *n*. Les ensembles d'entiers représentant des réels : si chaque réel est en relation avec au moins un autre réel, on peut construire une suite de réels qui se suivent de relation en relation. C'est le choix dépendant utilisé en analyse.",
+          t: "Pour chaque formule *F* : *∀X ∃Y F(X, Y) → ∃Z ∀x F(Z_x, Z_{s(x)})*. Si, pour tout ensemble d'entiers *X*, il existe un ensemble *Y* tel que *F(X, Y)*, alors il existe une suite d'ensembles *(Z_n)*, codée par une relation *Z*, avec *F(Z_n, Z_{n+1})* pour tout *n*. Les ensembles d'entiers représentant des réels : si chaque réel est en relation avec au moins un autre réel, on peut construire une suite de réels qui se suivent de relation en relation. C'est le choix dépendant utilisé en analyse. Souvent, on impose aussi le point de départ : pour tout ensemble *X₀*, il existe une telle suite avec *Z₀ = X₀* ; la forme écrite ici, sans point de départ, en est une conséquence.",
         },
         {
           b: "p",
@@ -393,7 +416,7 @@ export const expressivite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On peut définir tous les connecteurs et le quantificateur existentiel à partir de $→$, du quantificateur universel et d'une **variable propositionnelle** (une variable de prédicat d'arité 0, que l'on quantifie). L'idée vient de Church ; Prawitz (1965) en fait l'outil de la déduction naturelle du second ordre. La clé est la règle d'élimination de $∀X$ : on peut remplacer $X$ par **n'importe quelle formule**.",
+          t: "On peut définir tous les connecteurs et le quantificateur existentiel à partir de $→$, du quantificateur universel et d'une **variable propositionnelle** (une variable de prédicat d'arité 0, que l'on quantifie). L'idée vient de Church ; Prawitz (1965) en fait l'outil de la déduction naturelle du second ordre. L'intuition : on définit un énoncé par **ce qu'on peut en tirer**. Avoir « $φ$ et $ψ$ », c'est pouvoir obtenir toute conclusion qu'on obtiendrait en ayant $φ$ et $ψ$ en main. La clé technique est la règle d'élimination de $∀X$ : on peut remplacer $X$ par **n'importe quelle formule**.",
         },
         {
           b: "cartes",
@@ -417,7 +440,7 @@ export const expressivite: Chapitre = {
         {
           b: "rem",
           titre: "variantes",
-          t: "Les définitions de $∨$ et de $∃$ se démontrent de la même manière : une disjonction vaut « tout ce qui découle de $φ$ ou de $ψ$ découle d'elle », une existence vaut « tout ce qui découle d'un témoin quelconque découle d'elle ». Elles sont **intuitionnistes** : elles fonctionnent sans utiliser le tiers exclu, ce qui en fait un outil de la logique constructive et du système F de Girard (1972) en informatique.",
+          t: "Les définitions de $∨$ et de $∃$ se démontrent de la même manière : une disjonction vaut « tout ce qui découle de $φ$ ou de $ψ$ découle d'elle », une existence vaut « tout ce qui découle d'un témoin quelconque découle d'elle ». Elles sont **intuitionnistes** : elles fonctionnent sans utiliser le tiers exclu, ce qui en fait un outil de la logique constructive et du système F de Girard (1971-1972) en informatique.",
         },
         {
           b: "piege",
@@ -755,6 +778,25 @@ export const expressivite: Chapitre = {
       formule: "∀X(∃x X(x) → ∃x(X(x) ∧ ∀y(X(y) ∧ y ≠ x → R(x, y))))",
       consigne: "R est maintenant le cycle 1 → 2 → 3 → 1. La formule est-elle vraie ?",
       explication: "La partie {1, 2, 3} n'a pas de plus petit élément : aucun élément n'est $R$-relié aux deux autres à la fois.",
+    },
+    {
+      id: "ex24",
+      niveau: 3,
+      notions: ["graphes"],
+      type: "modele",
+      structure: { domaine: ["1", "2", "3", "4"], predicats: { E: [["1", "2"], ["2", "1"], ["3", "4"], ["4", "3"]] } },
+      formule: "∀X((∃x X(x) ∧ ∃x ¬X(x)) → ∃x∃y(X(x) ∧ ¬X(y) ∧ E(x, y)))",
+      consigne: "Deux arêtes séparées, 1 – 2 et 3 – 4 : chaque sommet a un voisin. La formule de connexité est-elle vraie ?",
+      explication: "Non : la partie {1, 2} est une coupure qu'aucune arête ne traverse. Avoir un voisin pour chacun ne suffit pas à relier tout le monde.",
+    },
+    {
+      id: "ex23",
+      niveau: 2,
+      notions: ["bon-ordre"],
+      type: "vraifaux",
+      affirmation: "L'ordre habituel sur les entiers relatifs (…, −2, −1, 0, 1, 2…) est un bon ordre.",
+      juste: false,
+      pourquoi: "Il est total, mais la partie des entiers négatifs n'a pas de plus petit élément. Un bon ordre exige que **toute** partie non vide en ait un, comme pour les entiers naturels.",
     },
     {
       id: "e17",
