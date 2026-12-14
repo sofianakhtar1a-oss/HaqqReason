@@ -15,6 +15,7 @@ import { CHAPITRES as MORALE } from "./morale";
 import { CHAPITRES as METAPHYSIQUE } from "./metaphysique";
 import { CHAPITRES as IDENTITE } from "./identite";
 import { CHAPITRES as NATURE } from "./nature";
+import { CHAPITRES as ANALYTIQUE } from "./analytique";
 
 const CONTENUS_PHILO: Record<string, Chapitre[]> = {
   langage: LANGAGE,
@@ -25,6 +26,7 @@ const CONTENUS_PHILO: Record<string, Chapitre[]> = {
   metaphysique: METAPHYSIQUE,
   identite: IDENTITE,
   nature: NATURE,
+  analytique: ANALYTIQUE,
 };
 
 export const resumesPhilo = (): ResumeLogique[] => CARTE_PHILO.map((d) => resumeAvec(d, CONTENUS_PHILO));

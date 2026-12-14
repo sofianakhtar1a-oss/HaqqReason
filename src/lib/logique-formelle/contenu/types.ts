@@ -156,7 +156,7 @@ export type Chapitre = {
 export type FamilleLogique = "classiques" | "tradition" | "modales" | "non-classiques" | "fondements" | FamillePhilosophie;
 
 /** Les familles de l'espace « Philosophie » (voir philosophie/carte.ts) : ses domaines se rangent comme des logiques. */
-export type FamillePhilosophie = "langage-esprit" | "connaissance" | "morale" | "etre";
+export type FamillePhilosophie = "langage-esprit" | "connaissance" | "morale" | "etre" | "courants";
 
 export type Logique = {
   id: string;

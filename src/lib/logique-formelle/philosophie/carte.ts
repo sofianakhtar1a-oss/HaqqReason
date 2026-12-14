@@ -13,6 +13,7 @@ export const FAMILLES_PHILO: { id: FamillePhilosophie; titre: string; texte: str
   { id: "connaissance", titre: "La connaissance et les sciences", texte: "Ce que veut dire savoir, et comment les sciences établissent ce qu'elles avancent." },
   { id: "morale", titre: "Le bien et le devoir", texte: "Les grandes théories morales, et la question de savoir ce qui fonde le bien et le mal." },
   { id: "etre", titre: "L'être et la nature", texte: "Les notions premières de la métaphysique, l'identité, le lieu, le temps, la création et la liberté." },
+  { id: "courants", titre: "Les courants et les méthodes", texte: "Les grandes traditions philosophiques, leur histoire, leurs méthodes et leurs débats." },
 ];
 
 const c = (id: string, titre: string, resume: string): ChapitrePrevu => ({ id, titre, resume });
@@ -210,6 +211,28 @@ export const CARTE_PHILO: LogiquePrevue[] = [
       c("causalite-naturelle-occasionnalisme", "Causalité naturelle et divine, occasionnalisme", "Causes d'Aristote, régression, déterminisme, hasard, Hume, ordre habituel, occasionnalisme, miracles."),
       c("finalite-ordre-theodicee", "Finalité, ordre du monde et théodicée", "Taʿlīl, causes finales, téléologie, théodicée, perfection, évolution."),
       c("lexique-continu-infini", "Lexique de la nature, du continu et de l'infini", "Vocabulaires de métaphysique et de métascience : continu et infini, cocréation, extemporanéité, termes teilhardiens et autres notions de la philosophie de la nature."),
+    ],
+  },
+  {
+    id: "analytique",
+    titre: "Philosophie analytique",
+    accroche: "Clarifier par l'analyse : de Frege et Russell à la métaphysique d'aujourd'hui, une tradition, ses méthodes et ses débats.",
+    glyphe: "⊢",
+    famille: "courants",
+    langage: "po",
+    chapitres: [
+      c("definitions-histoire", "Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire", "Le nom et son histoire ; les définitions par la méthode (l'analyse), par le style (clarté, argumentation), par la doctrine (le tournant linguistique) et par la généalogie ; les grandes périodes, de la fondation au naturalisme ; ce qu'on lui reproche."),
+      c("fondateurs", "Les fondateurs : Frege, Moore et Russell", "Frege (la nouvelle logique, l'antipsychologisme, le principe du contexte) ; Moore (la réfutation de l'idéalisme, le sens commun, l'analyse) ; Russell (le logicisme, le paradoxe, la théorie des descriptions comme paradigme de l'analyse) ; le tournant linguistique."),
+      c("tractatus-atomisme", "Le Tractatus de Wittgenstein et l'atomisme logique", "Faits, objets et états de choses ; la théorie de l'image ; propositions élémentaires et fonctions de vérité ; tautologies et contradictions ; dire et montrer, l'indicible ; l'atomisme logique de Russell (1918) ; l'influence du Tractatus sur le Cercle de Vienne."),
+      c("cercle-vienne", "Le Cercle de Vienne et l'empirisme logique", "Schlick, Carnap, Neurath, Hahn et le manifeste de 1929 ; le critère de vérification et ses difficultés ; les énoncés protocolaires ; l'Aufbau de Carnap ; l'élimination de la métaphysique (Carnap contre Heidegger) ; l'unité de la science ; Reichenbach et Berlin ; Ayer ; la réponse de Popper."),
+      c("quine", "Quine : les deux dogmes, le holisme et le naturalisme", "La distinction analytique et synthétique, de Kant à Carnap ; « Les deux dogmes de l'empirisme » ; le holisme de la confirmation ; l'engagement ontologique ; l'indétermination de la traduction et l'inscrutabilité de la référence ; l'épistémologie naturalisée ; le débat avec Carnap."),
+      c("langage-ordinaire", "La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice", "Les Recherches philosophiques : usage, jeux de langage, règles, langage privé ; Ryle et l'erreur de catégorie ; Austin et les actes de langage ; Strawson, la référence et la métaphysique descriptive ; Grice et les implicatures ; Oxford et Cambridge."),
+      c("davidson-kripke-putnam", "Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique", "Davidson : sens et conditions de vérité, interprétation radicale, principe de charité, monisme anomal ; Kripke : noms propres, désignateurs rigides, nécessaire a posteriori, suivre une règle ; Putnam : Terre jumelle, externalisme, réalisme interne."),
+      c("metaphysique-analytique", "La métaphysique analytique : renaissance, méthodes et critiques", "La renaissance de la métaphysique ; Lewis, Armstrong, Fine ; la métaontologie (Carnap, Quine et leurs héritiers) ; la fondation et l'essence ; la métaphysique naturalisée et ses critiques (Ladyman et Ross) ; le réalisme structural ; l'ontologie appliquée ; l'émergence."),
+      c("branches", "Les grandes branches : esprit, connaissance, éthique, religion", "La philosophie analytique de l'esprit (béhaviorisme logique, identité, fonctionnalisme, conscience) ; l'épistémologie après Gettier ; l'éthique et la métaéthique de Moore à Rawls ; la philosophie analytique de la religion et la théologie analytique (Plantinga, Swinburne)."),
+      c("methodes", "Les méthodes : analyse, explication, intuitions, expériences de pensée", "L'analyse conceptuelle et le paradoxe de l'analyse ; conditions nécessaires et suffisantes et contre-exemples ; l'explication au sens de Carnap ; l'équilibre réfléchi ; les expériences de pensée ; les intuitions et la philosophie expérimentale ; les méthodes formelles."),
+      c("analytique-continentale", "Analytique et continentale : un clivage et ses passages", "Davos (1929) et Carnap contre Heidegger ; Royaumont (1958) ; Derrida et Searle ; Rorty ; Dummett et les origines de la philosophie analytique (Frege et Husserl) ; l'herméneutique et la métaphysique ; la philosophie analytique en France."),
+      c("pensee-islamique", "Méthodes analytiques et pensée islamique : kalām et falsafa relus", "Ce que l'analyse apporte à l'étude du kalām et de la falsafa : reconstruire et formaliser les arguments, distinguer les thèses, éviter l'anachronisme ; l'argument cosmologique du kalām dans la philosophie analytique de la religion ; l'histoire analytique de la philosophie en terre d'islam ; exemples tirés de Rāzī, d'al-Ījī et des théologiens."),
     ],
   },
 ];
