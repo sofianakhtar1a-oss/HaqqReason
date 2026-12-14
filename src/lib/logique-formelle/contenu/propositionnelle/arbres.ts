@@ -60,6 +60,15 @@ export const arbres: Chapitre = {
           legende: "Le modus ponens. La formule $p → q$ se divise : ou bien $¬p$ (qui contredit $p$), ou bien $q$ (qui contredit $¬q$). Les deux branches se ferment : l'argument est valide.",
         },
         {
+          b: "ex",
+          titre: "pourquoi un arbre fermé est une preuve",
+          t: [
+            "Pense à un enquêteur qui veut montrer qu'un suspect n'a pas pu commettre un vol. Il dresse la liste de **tous** les scénarios où le suspect serait coupable, puis montre que chacun se contredit : dans l'un, il aurait été à deux endroits à la même heure ; dans l'autre, il aurait ouvert une porte dont il n'avait pas la clé. Aucun scénario ne tient : le suspect est hors de cause.",
+            "L'arbre fait la même chose avec des formules. (1) Chaque branche est un scénario : une façon de rendre vraies, ensemble, toutes les formules qu'elle porte. (2) Les règles n'oublient aucun scénario : quand une formule peut être vraie de deux façons, l'arbre ouvre deux branches. (3) Une branche qui porte une formule et sa négation décrit un scénario impossible : on la ferme. (4) Si toutes les branches se ferment, il n'y a aucun scénario du tout.",
+            "Pour un argument, la racine porte les prémisses **et la négation de la conclusion** : les scénarios cherchés sont ceux où les prémisses sont vraies et la conclusion fausse, c'est-à-dire les contre-exemples. Un arbre fermé dit qu'il n'en existe aucun, et c'est exactement ce que veut dire « valide ». La section « Terminaison, correction, complétude » le démontre en règle.",
+          ],
+        },
+        {
           b: "histoire",
           titre: "d'où vient la méthode",
           t: [
@@ -89,8 +98,8 @@ export const arbres: Chapitre = {
           b: "def",
           titre: "formule de type α, formule de type β",
           t: [
-            "Une formule est de type **α** quand elle est vraie exactement lorsque *toutes* ses formules filles le sont : elle se comporte comme une conjonction. On écrit ses filles sur la même branche, l'une sous l'autre.",
-            "Elle est de type **β** quand elle est vraie exactement lorsque *l'une au moins* de ses formules filles l'est : elle se comporte comme une disjonction. On ouvre une branche pour chaque fille.",
+            "Une formule est de type **α** (lettre grecque qui se lit « alpha ») quand elle est vraie exactement lorsque *toutes* ses formules filles le sont : elle se comporte comme une conjonction. On écrit ses filles sur la même branche, l'une sous l'autre.",
+            "Elle est de type **β** (« bêta ») quand elle est vraie exactement lorsque *l'une au moins* de ses formules filles l'est : elle se comporte comme une disjonction. On ouvre une branche pour chaque fille.",
           ],
         },
         {
@@ -412,19 +421,19 @@ export const arbres: Chapitre = {
           b: "def",
           titre: "nœud d'échec, arbre fermé",
           t: [
-            "Une valuation partielle **falsifie** une formule $φ$ quand toutes les valuations totales qui la prolongent rendent $φ$ fausse. Pour une clause, c'est le cas dès que tous ses littéraux ont reçu une valeur et sont faux.",
+            "Une valuation partielle **falsifie** une formule $φ$ quand toutes les valuations totales qui la prolongent rendent $φ$ fausse : $φ$ y est *forcée fausse*, au sens du chapitre « Tables de vérité et valuations » (section « Valuations en ensembles, valuations partielles, satisfaction »). Pour une clause, c'est le cas dès que tous ses littéraux ont reçu une valeur et sont faux.",
             "Un **nœud d'échec** pour $φ ∈ S$ est un nœud dont la valuation partielle falsifie $φ$ et qui est le plus proche de la racine sur sa branche (aucun de ses ancêtres ne falsifie $φ$). On étiquette ce nœud par la formule $φ$ falsifiée, son **témoin**. L'**arbre fermé** est l'arbre qu'on coupe au premier nœud d'échec de chaque branche : ses feuilles sont des nœuds d'échec.",
           ],
         },
         {
           b: "p",
-          t: "Cette définition demande une précaution de lecture : « $I$ falsifie $φ$ » ne veut pas dire « $I$ ne satisfait pas $φ$ » au sens large, mais « **aucune** extension de $I$ ne satisfait $φ$ ». Une valuation partielle qui n'a pas encore décidé de $φ$ ne la falsifie pas.",
+          t: "Une valuation partielle qui n'a pas encore décidé de $φ$ ne la falsifie donc pas : elle la laisse **possible**, au sens du même chapitre.",
         },
         {
           b: "ex",
           titre: "un arbre fermé, pas à pas",
           t: [
-            "Ensemble $S$ : $p ∨ q ∨ ¬r$, $q ∨ r$, $¬p ∨ ¬q ∨ r$, $¬p ∨ ¬r$, $p ∨ ¬q$. Ordre des lettres : $p$, $q$, $r$.",
+            "Ensemble $S$ : $p ∨ q ∨ ¬r$, $q ∨ r$, $¬p ∨ ¬q ∨ r$, $¬p ∨ ¬r$, $p ∨ ¬q$. C'est l'ensemble que le chapitre « Conséquence et équivalence » a montré sans modèle par un raisonnement par cas (section « Ensembles cohérents et conséquences d'un ensemble »). Ordre des lettres : $p$, $q$, $r$.",
             "Branche $p$ faux. Si $q$ est vrai, $p ∨ ¬q$ est falsifiée : échec dès le deuxième étage. Si $q$ est faux, on teste $r$ : $r$ vrai falsifie $p ∨ q ∨ ¬r$ ; $r$ faux falsifie $q ∨ r$.",
             "Branche $p$ vrai. Si $q$ est vrai : $r$ vrai falsifie $¬p ∨ ¬r$ ; $r$ faux falsifie $¬p ∨ ¬q ∨ r$. Si $q$ est faux : $r$ vrai falsifie encore $¬p ∨ ¬r$ ; $r$ faux falsifie $q ∨ r$.",
             "Sept feuilles, toutes des échecs : l'ensemble est insatisfiable. Si on change l'ordre des lettres, la forme de l'arbre change, pas le verdict.",
@@ -441,8 +450,19 @@ export const arbres: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "les mêmes cinq clauses, dans un arbre de réfutation",
+          t: [
+            "On peut aussi décomposer les cinq clauses par les règles des premières sections. Toutes sont de type β ; une clause de trois littéraux se divise deux fois et ouvre trois branches. Commence par $q ∨ r$, qui n'a que deux membres.",
+            "**Branche $q$.** $p ∨ ¬q$ donne $p$ (l'autre fille, $¬q$, ferme aussitôt). Puis $¬p ∨ ¬r$ donne $¬r$ ($¬p$ ferme). Enfin $¬p ∨ ¬q ∨ r$ ferme ses trois branches : $¬p$ contre $p$, $¬q$ contre $q$, $r$ contre $¬r$.",
+            "**Branche $r$.** $¬p ∨ ¬r$ donne $¬p$ ($¬r$ ferme). Puis $p ∨ ¬q$ donne $¬q$ ($p$ ferme). Enfin $p ∨ q ∨ ¬r$ ferme ses trois branches : $p$ contre $¬p$, $q$ contre $¬q$, $¬r$ contre $r$.",
+            "Dix feuilles, toutes fermées. L'arbre des valuations n'en avait que sept : il teste une lettre par étage et arrête une branche dès qu'une clause est falsifiée, alors que l'arbre de réfutation ouvre une branche par littéral. Un exercice te fait construire ce second arbre.",
+          ],
+        },
+        {
           b: "rem",
-          t: "Cet arbre n'est pas seulement un outil de preuve : lu avec les clauses de l'ensemble, il est isomorphe à une réfutation par résolution et à l'exécution d'une version simplifiée de DPLL (voir le chapitre « Résolution et SAT »).",
+          titre: "le fil rouge des cinq clauses",
+          t: "L'arbre des valuations n'est pas seulement un outil de preuve, et ces cinq clauses servent de fil rouge d'un chapitre à l'autre. Le chapitre « Conséquence et équivalence » les réfute par un raisonnement par cas ; ce chapitre, par l'arbre des valuations et par l'arbre de réfutation ; le chapitre « Résolution et SAT » montre que l'arbre fermé à sept feuilles, lu avec les clauses, est isomorphe à une réfutation par résolution (sept clauses de départ, six résolutions) et à l'exécution d'une version simplifiée de DPLL. On peut enfin couper les branches plus tôt, en remplaçant une lettre par ⊤ ou par ⊥ et en simplifiant : c'est la réduction aux constantes du chapitre « Tables de vérité et valuations ».",
         },
         {
           b: "retenir",
@@ -689,6 +709,27 @@ export const arbres: Chapitre = {
       ],
     },
     {
+      id: "a45",
+      niveau: 2,
+      notions: ["principe", "metatheoremes"],
+      type: "qcm",
+      question: "On part des prémisses d'un argument et de la négation de sa conclusion, et l'arbre se ferme. Pourquoi l'argument est-il valide ?",
+      options: [
+        { t: "Chaque branche décrit une façon de rendre vraies les prémisses avec la conclusion fausse ; toutes sont impossibles, donc aucun contre-exemple n'existe", juste: true, pourquoi: "Les règles n'oublient aucune façon de rendre vraies les formules de la racine, et une branche fermée est une façon impossible. Plus aucun contre-exemple : c'est la définition de la validité." },
+        { t: "Parce qu'un arbre fermé contient toujours la conclusion sur chacune de ses branches", pourquoi: "La conclusion elle-même n'apparaît pas forcément : c'est sa négation qui est à la racine. L'arbre prouve en réfutant le contraire." },
+        { t: "Parce qu'on a essayé beaucoup de valuations et qu'aucune ne marchait", pourquoi: "L'arbre ne teste pas des valuations au hasard : il couvre tous les cas possibles, ce qui donne une certitude, pas une simple présomption." },
+      ],
+    },
+    {
+      id: "a46",
+      niveau: 2,
+      notions: ["fermeture", "principe"],
+      type: "vraifaux",
+      affirmation: "Une branche fermée donne une valuation qui rend fausses les formules de la racine.",
+      juste: false,
+      pourquoi: "Une branche fermée ne donne **aucune** valuation : elle porte une formule et sa négation, et décrit donc un scénario impossible. Ce sont les branches ouvertes et achevées qui donnent des valuations, et elles rendent vraies, non fausses, les formules de la racine.",
+    },
+    {
       id: "a38",
       niveau: 2,
       notions: ["arbre-valuations"],
@@ -831,6 +872,16 @@ export const arbres: Chapitre = {
       question: "Pour ${p, ¬p ∨ q, ¬q}$, avec l'ordre $p$, $q$, combien de feuilles a l'arbre fermé (coupé au premier nœud d'échec de chaque branche) ?",
       reponse: 3,
       pourquoi: "Branche $p$ faux : la clause $p$ est falsifiée tout de suite (une feuille). Branche $p$ vrai : si $q$ est faux, $¬p ∨ q$ est falsifiée ; si $q$ est vrai, $¬q$ l'est. Au total 1 + 2 = 3 feuilles, toutes des échecs : l'ensemble est insatisfiable.",
+    },
+    {
+      id: "a44",
+      niveau: 3,
+      notions: ["fermeture", "beta", "strategie"],
+      type: "refutation",
+      formules: ["p ∨ q ∨ ¬r", "q ∨ r", "¬p ∨ ¬q ∨ r", "¬p ∨ ¬r", "p ∨ ¬q"],
+      consigne: "Les cinq clauses du fil rouge : ferme l'arbre de réfutation.",
+      indice: "Commence par $q ∨ r$, puis, sur chaque branche, développe d'abord les clauses de deux littéraux, dont une fille se ferme aussitôt.",
+      explication: "Branche $q$ : $p ∨ ¬q$ laisse $p$, $¬p ∨ ¬r$ laisse $¬r$, puis $¬p ∨ ¬q ∨ r$ ferme ses trois branches. Branche $r$ : $¬p ∨ ¬r$ laisse $¬p$, $p ∨ ¬q$ laisse $¬q$, puis $p ∨ q ∨ ¬r$ ferme ses trois branches. Dix feuilles fermées : l'ensemble est insatisfiable, comme l'a montré l'arbre des valuations.",
     },
     {
       id: "a41",
