@@ -26,8 +26,10 @@ export const construire: Chapitre = {
     { id: "erreurs", nom: "Les erreurs fréquentes de construction" },
     { id: "pretentions", nom: "À quoi la thèse prétend-elle ? Types de prétention et erreur de catégorie" },
     { id: "enquete", nom: "Enquêter d'abord : double sélection, classement, fiche d'enquête" },
+    { id: "instruments", nom: "Les quatre instruments : pourquoi ces quatre, et dans quel ordre" },
     { id: "expose", nom: "Exposer par comparaison : quatre étapes et ordre d'apprentissage" },
     { id: "rivales", nom: "Recenser et choisir les positions rivales" },
+    { id: "reconstruction", nom: "Des positions plutôt que des auteurs ; choisir entre deux reconstructions" },
   ],
   sections: [
     {
@@ -116,6 +118,15 @@ export const construire: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "repérer une prétention : de combien de façons peut-on dire non ?",
+          t: [
+            "Habermas propose une question simple pour faire apparaître ce qu'un énoncé prétend : de quelles manières pourrait-on le refuser ? Soit l'annonce « Le pont de la rocade sera fermé demain ».",
+            "« Non, il restera ouvert » conteste le **fait** (la vérité). « Tu dis cela pour me retarder » conteste la **sincérité** de celui qui parle. « Ce n'est pas à toi de l'annoncer » conteste la **norme** qui l'autorise à le dire. « Quel pont ? Je ne comprends pas » conteste l'**intelligibilité**. Chaque refus possible révèle une prétention.",
+            "Ces quatre refus ne recoupent qu'en partie les quatre types de thèse ci-dessus : la sincérité et l'intelligibilité portent sur celui qui parle et sur sa manière de dire, plus que sur ce qu'il affirme. La méthode et ses limites sont exposées au chapitre « Actes de langage, implicature et communication » (section « Pragmatique formelle ») du domaine « Philosophie du langage » (espace « Philosophie »).",
+          ],
+        },
+        {
           b: "liste",
           num: true,
           items: [
@@ -174,7 +185,7 @@ export const construire: Chapitre = {
         {
           b: "histoire",
           titre: "les lieux, de l'Antiquité à Boèce",
-          t: "Aristote consacre à ces « lieux » (*topoi*), des points de départ où l'on va chercher des arguments, ses *Topiques* (IVᵉ siècle av. J.-C.). Cicéron en donne un inventaire plus maniable dans ses *Topica* (44 av. J.-C.), et Boèce, au VIᵉ siècle, les transmet au Moyen Âge dans *De topicis differentiis*. Leur théorie est exposée au chapitre « L'Organon, la dialectique et les sophismes » de la syllogistique ; on en reprend ici l'usage pratique.",
+          t: "Aristote consacre à ces « lieux » (*topoi*), des points de départ où l'on va chercher des arguments, ses *Topiques* (IVᵉ siècle av. J.-C.). Cicéron en donne un inventaire plus maniable dans ses *Topica* (44 av. J.-C.), et Boèce, au VIᵉ siècle, les transmet au Moyen Âge dans *De topicis differentiis*. Leur théorie est exposée aux chapitres « L'Organon, la dialectique et les sophismes » et « Les lieux des Topiques » de la syllogistique ; on en reprend ici l'usage pratique.",
         },
         {
           b: "h",
@@ -265,6 +276,7 @@ export const construire: Chapitre = {
           t: [
             "Aristote parle des instruments par des **verbes** : *obtenir*, *choisir* des propositions (*Topiques*, I, 13-14). L'instrument est d'abord une action de choisir, qui demande du discernement : reconnaître, parmi les énoncés qui circulent, lesquels sont **endoxaux** (admis par tous, par la plupart, ou par les sages, tous ou les plus notables, ainsi que ce qui leur ressemble) et **à quel degré**. Un critère pratique : l'énoncé est présent de façon constante dans l'opinion, on l'admet sans éprouver le besoin de le discuter. La capacité à repérer l'endoxe est une sorte de *tact* : sans elle, on ne peut ni attaquer ni défendre aucune position.",
             "Le mot s'étend, par glissements, à quatre choses : l'**opération** de reconnaître l'endoxe (le sens premier), la **faculté** de le faire, l'**art** et ses conseils (ce que Gardeil appelle des règles de découverte), enfin le **répertoire** écrit. On l'emploie ici au premier sens. En tout cas, « instrument » ne désigne pas ici ce que la philosophie scolastique appelle ainsi (la définition, le syllogisme, l'induction, c'est-à-dire des œuvres de la raison) : c'est l'acquisition des matériaux, comme on dit des matériaux d'un constructeur qu'ils sont instrumentaux à la construction. Le grec *organon* peut d'ailleurs nommer un instrument de chasse (Platon, *Sophiste*, 235b ; Aristote, *Histoire des animaux*), et les deux auteurs parlent de la recherche comme d'une chasse.",
+            "Appeler « instrument » une opération n'a rien de forcé. En français même, le mot désigne aussi un moyen, une personne ou une chose qui sert à obtenir un résultat (« le dialogue, instrument de la paix ») ; et Platon appelle déjà le nom un instrument, qui sert à enseigner et à distinguer les choses (*Cratyle*, 388b-c). Le mot suggère un moyen indispensable, non une fin.",
           ],
         },
         {
@@ -325,14 +337,18 @@ export const construire: Chapitre = {
           b: "cartes",
           items: [
             { titre: "1. Obtenir des propositions", t: "C'est ce qui précède. Tous les autres instruments y reviennent : ils servent à produire des propositions de plus." },
-            { titre: "2. Distinguer les sens", t: "Règle : relève tout ce qui se dit de manière différente et tente d'en donner les raisons. On repère l'homonymie en comparant les définitions que les usagers donnent du même mot, ce qui suppose déjà l'enquête. Question d'Aristote : « est-ce dit de plusieurs façons ou d'une seule, quant à l'espèce ? » (*Topiques*, I, 15). Exemples : « intelligent » se dit de l'homme et du singe ; « bon », de l'honnête, de l'utile et de l'agréable." },
+            { titre: "2. Distinguer les sens", t: "Règle : relève tout ce qui se dit de manière différente et tente d'en donner les raisons. On repère l'homonymie en comparant les définitions que les usagers donnent du même mot, ce qui suppose déjà l'enquête. Question d'Aristote : « est-ce dit de plusieurs façons ou d'une seule, quant à l'espèce ? » (*Topiques*, I, 15). Exemples : « intelligent » se dit de l'homme et du singe ; « bon », de l'honnête, de l'utile et de l'agréable. On « aime » aussi un ami, son conjoint, un vin ou l'argent : un seul mot pour des attachements de natures différentes. Aristote donne un test : « aimer », au sens de l'affection, a pour contraire « haïr » ; au sens du geste (embrasser), il n'en a pas, signe que le mot se dit en plusieurs sens (*Topiques*, I, 15)." },
             { titre: "3. Trouver les différences", t: "Elles empêchent de confondre le sujet avec des natures voisines. Exercice conseillé (*Topiques*, I, 16) : cherche-les d'abord entre natures du même genre (la justice et le courage), puis entre genres proches (sensation et science) ; entre genres éloignés, elles sautent aux yeux. Exemples que rapporte Pelletier : la vue et la science sont deux connaissances, mais seule la science perdue est recouvrable ; le courage fortifie, la tempérance retient." },
             { titre: "4. Examiner le semblable", t: "Deux choses sont semblables en ce que **le même attribut** leur appartient : l'homme, le cheval et le chien sont semblables en tant qu'animaux. Les ressemblances situent le genre du sujet et permettent de former des propositions composées (« le courage et la justice sont des vertus »). Entre genres différents, on les dit par **proportion** (*Topiques*, I, 17)." },
           ],
         },
         {
           b: "p",
-          t: "Aristote range ces instruments dans l'ordre de leur **utilité** : d'abord les propositions, puis la distinction des sens, puis les différences et les ressemblances, la discussion tendant à la définition, dont la différence dernière est le point le plus difficile. L'ordre naturel de formation, selon Pelletier, serait autre : propositions simples (sujet-attribut), perception des ressemblances, puis des différences, enfin distinction des sens. Tous aident à **abonder** en raisonnements, ce que dit le grec *euporia* (par opposition à l'*aporia*, l'impasse, et à l'*aporos*, qui ne sait que dire) : la dialectique est la puissance de n'être jamais dans l'impasse.",
+          t: "Pourquoi ces quatre-là, et pourquoi les trois derniers reviennent-ils au premier ? Aristote le dit en passant : ils sont encore, d'une certaine façon, des propositions, puisque chacun permet d'en former (*Topiques*, I, 13, 105a25-26). Pelletier en donne la raison : argumenter, c'est **comparer**. Un problème demande si un attribut convient à un sujet ; pour le trancher, on cherche un terme qui les relie ou les sépare, et ce terme moyen est toujours une ressemblance ou une différence. D'où l'attention aux sens, aux différences et aux ressemblances dès la collecte.",
+        },
+        {
+          b: "p",
+          t: "Aristote range ces instruments dans l'ordre de leur **utilité**, qui est l'ordre d'une méthode, non d'un exposé théorique. D'abord les propositions : sans elles, il n'y a rien à dire ; c'est la racine. Puis la distinction des sens, qui sert **avant** la discussion : sans elle, deux interlocuteurs parlent de choses différentes sous le même mot, et l'échange tourne en deux monologues. Puis les différences et les ressemblances, qui fournissent les propositions les mieux ajustées, la discussion tendant à la définition, dont la différence dernière est le point le plus difficile. Pelletier ajoute que celui qui attaque se sert davantage des **différences** : une seule suffit à montrer qu'une définition est fausse, alors qu'établir qu'elle est juste demande un accord en tous points (c'est l'asymétrie de la preuve, voir « La dialectique d'Aristote : endoxe, problème, instruments »). L'ordre naturel de formation, selon Pelletier, serait autre : propositions simples (sujet-attribut), perception des ressemblances, puis des différences, enfin distinction des sens. Tous aident à **abonder** en raisonnements, ce que dit le grec *euporia* (par opposition à l'*aporia*, l'impasse, et à l'*aporos*, qui ne sait que dire) : la dialectique est la puissance de n'être jamais dans l'impasse.",
         },
         {
           b: "histoire",
@@ -346,6 +362,7 @@ export const construire: Chapitre = {
             "Aucune méthode des lieux ne dispense de connaître le sujet : le lieu est le moule, l'enquête fournit la matière.",
             "On classe ce qu'on recueille d'après l'usage qu'on en fera (autorité, genre, modalité, genre de matière), non par ordre alphabétique ; on note **qui** admet **quoi**.",
             "La fiche d'enquête : la chose, ses conséquents, ses antécédents, ce qui ne peut lui appartenir, et la modalité de chaque conséquent.",
+            "Les quatre instruments (propositions, sens, différences, ressemblances) produisent tous des propositions, parce qu'argumenter, c'est comparer ; on distingue les sens avant de discuter, et l'on attaque surtout par les différences.",
           ],
         },
       ],
@@ -600,7 +617,7 @@ export const construire: Chapitre = {
         },
         {
           b: "p",
-          t: "Argumenter, c'est gérer un contre-discours, réel ou imaginé (voir « La structure d'un argument », le tournant dialectique). Celui qui construit un argument doit donc, avant d'écrire, **jouer son propre adversaire** : se demander où un esprit vif et de bonne foi attaquerait.",
+          t: "Argumenter, c'est gérer un contre-discours, réel ou imaginé (voir « La structure d'un argument », le tournant dialectique). Celui qui construit un argument doit donc, avant d'écrire, **jouer son propre adversaire** : se demander où un esprit vif et de bonne foi attaquerait. La dialectique d'Aristote en avait fait un exercice réglé, à deux rôles (voir « Le jeu dialectique : questionneur et répondant » de la syllogistique).",
         },
         {
           b: "cartes",
@@ -681,7 +698,7 @@ export const construire: Chapitre = {
           b: "argument",
           premisses: ["p ∨ q", "p → r", "q → r"],
           conclusion: "r",
-          legende: "Pourquoi l'étape 2 ? Un exposé qui ignore les rivales prétend soit ($p$) que sa thèse est la meilleure ou la vraie, soit ($q$) à rien, c'est-à-dire qu'il renonce à toute validité. Le premier cas contredit la finitude de nos connaissances (on ne connaît pas toutes les positions possibles) ; le second est un refus de défendre rationnellement ce qu'on avance, donc une contradiction entre ce qu'on fait et ce qu'on dit (contradiction performative). Dans les deux cas l'exposé est inconsistant ($r$). La forme est un dilemme valide ; la comparaison montre que la position n'est acceptable que parmi les positions connues, et non équivalente aux autres.",
+          legende: "Pourquoi l'étape 2 ? Un exposé qui ignore les rivales prétend soit ($p$) que sa thèse est la meilleure ou la vraie, soit ($q$) à rien, c'est-à-dire qu'il renonce à toute validité. Le premier cas contredit la finitude de nos connaissances (on ne connaît pas toutes les positions possibles) ; le second est un refus de défendre rationnellement ce qu'on avance, donc une contradiction entre ce qu'on fait et ce qu'on dit (contradiction performative). Dans les deux cas l'exposé est inconsistant ($r$). La forme ($p ∨ q$ se lit « $p$ ou $q$ », et $p → r$ « si $p$, alors $r$ ») est un dilemme valide ; la comparaison montre que la position n'est acceptable que parmi les positions connues, et non équivalente aux autres.",
         },
         {
           b: "ex",
@@ -733,7 +750,7 @@ export const construire: Chapitre = {
         {
           b: "piege",
           titre: "l'impasse du nombre infini de rivales",
-          t: "Si la validité d'une thèse est d'être meilleure que toutes ses rivales, elle semble aussi inaccessible que la vérité universelle, puisque les rivales possibles sont infinies. Dewey (*Comment nous pensons*) en donne la version psychologique : trop peu d'alternatives donnent une conclusion pauvre, trop d'alternatives rendent le choix impossible. Réponse de Panis : le critère porte sur les positions **connues**, donc en nombre limité, et le texte doit l'annoncer. En pratique, on ne peut pourtant pas toutes les traiter (nul n'ajoute les présocratiques à un exposé de Feynman sur la lumière) : il faut **choisir**.",
+          t: "Si la validité d'une thèse est d'être meilleure que toutes ses rivales, elle semble aussi inaccessible que la vérité universelle, puisque les rivales possibles sont infinies. Une simple maxime le montre : « il ne faut pas tuer » peut se fonder sur un commandement divin, sur la crainte d'un châtiment, sur le respect de soi, sur l'impératif catégorique de Kant, sur ce que suppose toute vie en commun, et la liste n'a pas de fin. Dewey (*Comment nous pensons*) en donne la version psychologique : trop peu d'alternatives donnent une conclusion pauvre, trop d'alternatives rendent le choix impossible. Réponse de Panis : le critère porte sur les positions **connues**, donc en nombre limité, et le texte doit l'annoncer. En pratique, on ne peut pourtant pas toutes les traiter (nul n'ajoute les présocratiques à un exposé de Feynman sur la lumière) : il faut **choisir**.",
         },
         {
           b: "cartes",
@@ -753,12 +770,33 @@ export const construire: Chapitre = {
           t: "Les interprétations divergentes (le *Théétète* de Platon, *Le Capital* de Marx) montrent qu'un texte se comprend difficilement. Deux conseils en découlent. D'abord, **définir ses termes par convention explicite** : on épargne ainsi au lecteur l'incertitude de l'interprétation. Ensuite, quand on compare des positions connues, se référer aux **interprétations existantes** (« Aristote interprété par X », « Aristote tel que je le comprends ») sans prétendre rendre compte de la position originale ou de l'intention de l'auteur. La rivale est alors une interprétation identifiée et assumée, non « ce que l'auteur a vraiment dit » : par exemple, plusieurs lectures (X, Y, la sienne) de la physique d'Aristote pour définir le mouvement. C'est une attitude « opportuniste » (se contenter des positions qu'on a sous la main), non de soumission aux textes ; la philologie reste utile pour dégager des positions nouvelles.",
         },
         {
+          b: "p",
+          t: "On compare donc des **positions**, non des auteurs : une position est un ensemble d'arguments qu'on peut reconstruire et discuter, quel que soit celui qui l'a soutenue. Panis l'applique à lui-même : pour exposer le critère de l'absence d'objection, dont Popper est le principal représentant, il ne part pas des textes de Popper, car leur théorie n'épuise peut-être pas ce critère ; en partir l'aurait obligé soit à mal défendre le critère (donc à mal le critiquer), soit à déformer Popper.",
+        },
+        {
+          b: "def",
+          titre: "choisir entre deux reconstructions",
+          t: [
+            "Pour choisir entre deux reconstructions d'une **même** position, on applique le critère de préférence à ses versions : la version *A*'' est meilleure que la version *A*' si elle résout tout ou partie des problèmes de *A*' sans que *A*' résolve un seul des siens. La tâche est sans fin en principe ; en pratique, on retient la meilleure version connue.",
+            "Ne confonds pas cette reconstruction avec la démonstration dialectique. La reconstruction travaille sur **une** position et ses formulations, à prémisses identiques ; la démonstration dialectique hiérarchise **plusieurs** positions aux prémisses différentes, et ne garde de chacune que sa formulation idéale. Le détail, avec la règle voisine de Jürgen Mittelstraß, est au chapitre « Progrès, vérisimilitude et démonstration dialectique » du domaine « Philosophie des sciences » (espace « Philosophie »).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "deux versions du « livre de 1950 »",
+          t: [
+            "Reprends l'argument « ce livre date de 1950, il est donc dépassé » (section « Ce qu'on ne dit pas : prémisses implicites et enthymème »). Version *A*' : « tout livre ancien est dépassé ». Version *A*'' : « dans une discipline qui progresse vite, un ouvrage de plus de soixante-dix ans est en général dépassé ».",
+            "*A*' a un problème : les *Éléments* d'Euclide la démentent. *A*'' le résout, puisqu'elle limite la règle aux disciplines qui progressent vite. *A*' ne résout aucun problème de *A*'' : elle n'explique rien que *A*'' laisse sans réponse. Donc *A*'' est la meilleure reconstruction connue de cette position, jusqu'à ce qu'une version plus fine apparaisse.",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Un exposé qui ne traite que sa propre thèse est inconsistant : il prétend à la vérité absolue ou à rien.",
             "Quatre étapes : prétentions, rivales et leurs problèmes, ce que la thèse résout, ses propres problèmes.",
             "On ordonne les positions du plus naïf au plus élaboré (processus d'apprentissage), non au hasard ni par simple chronologie.",
             "On choisit les rivales les plus solides et les plus menaçantes, non les plus célèbres ni les plus faibles ; on annonce qu'on ne traite que les positions connues.",
+            "On compare des positions, non des auteurs ; entre deux reconstructions d'une même position, on garde celle qui résout des problèmes de l'autre sans que l'autre résolve aucun des siens.",
           ],
         },
       ],
@@ -1080,5 +1118,54 @@ export const construire: Chapitre = {
       o("S'en tenir à la position affichée, qui est la seule officielle.", "Une discussion qui restitue seulement la pensée explicite ne suffit pas."),
       o("Écarter l'auteur, qui se contredit.", "Une tension n'est pas une raison d'écarter : elle révèle une position à examiner."),
     ]),
+    qcm("c53", 3, ["pretentions"], "À l'annonce « Le pont de la rocade sera fermé demain », quelqu'un répond : « Tu dis cela pour me retarder. » Quelle prétention conteste-t-il ?", [
+      o("La sincérité de celui qui parle.", "Il ne nie pas le fait ; il soupçonne que l'autre ne pense pas ce qu'il dit, ou le dit pour une autre raison.", true),
+      o("La vérité de l'annonce.", "Contester la vérité, ce serait répondre « non, il restera ouvert »."),
+      o("L'intelligibilité de l'annonce.", "Il a compris ce qu'on lui dit : il en conteste la sincérité, non le sens."),
+    ]),
+    qcm("c54", 4, ["pretentions"], "À la même annonce, un troisième répond : « Ce n'est pas à toi de l'annoncer. » Quelle prétention vise-t-il ?", [
+      o("La justesse normative : il conteste que l'acte de l'annoncer soit approprié de la part de celui qui parle.", "Il ne dit rien du pont ni de la sincérité : il vise la norme qui autoriserait à faire cette annonce.", true),
+      o("La vérité : il nie que le pont sera fermé.", "Il ne se prononce pas sur la fermeture."),
+      o("La sincérité : il accuse l'autre de mentir.", "Il ne l'accuse pas de mentir, il lui conteste le droit de parler ainsi."),
+    ]),
+    qcm("c55", 2, ["instruments"], "Pourquoi faut-il distinguer les sens d'un mot **avant** de discuter ?", [
+      o("Sans cela, les deux interlocuteurs parlent de choses différentes sous le même mot, et l'échange tourne en deux monologues.", "C'est la raison qui place cet instrument au deuxième rang : il sert avant la discussion.", true),
+      o("Pour allonger la discussion et impressionner l'auditoire.", "La distinction des sens vise la clarté, non la longueur."),
+      o("Parce que chaque mot a exactement deux sens.", "Un mot peut avoir un seul sens ou plusieurs : l'instrument sert justement à le vérifier."),
+    ]),
+    qcm("c58", 2, ["instruments"], "« Aimer », au sens de l'affection, a pour contraire « haïr » ; au sens du geste (embrasser), il n'a pas de contraire. Qu'en conclut Aristote ?", [
+      o("Que le mot « aimer » se dit en plusieurs sens.", "Un terme qui a un contraire dans un emploi et aucun dans l'autre n'a pas le même sens dans les deux : c'est l'un des tests de l'homonymie (Topiques, I, 15).", true),
+      o("Que l'affection n'a pas de contraire.", "C'est le geste qui n'en a pas ; l'affection a pour contraire la haine."),
+      o("Que l'affection et le geste sont une seule et même chose.", "Le test montre au contraire que le mot couvre deux choses distinctes."),
+    ]),
+    qcm("c56", 3, ["instruments"], "Pour attaquer une définition, quel instrument est le plus utile selon Pelletier, et pourquoi ?", [
+      o("Les différences : une seule différence suffit à montrer qu'une définition est fausse.", "Établir une définition demande un accord en tous points ; la détruire n'en demande qu'un défaut : c'est l'asymétrie de la preuve.", true),
+      o("Les ressemblances : il faut montrer un accord en tous points.", "C'est ce qu'exige l'établissement d'une définition, non son attaque."),
+      o("Aucun : une définition ne s'attaque pas.", "Elle s'attaque, et c'est même le prédicable le plus facile à détruire."),
+    ]),
+    vf("c57", 4, ["instruments"], "Selon Aristote, les trois derniers instruments (distinguer les sens, trouver les différences, examiner le semblable) n'ont rien à voir avec les propositions.", false, "Ils sont encore, d'une certaine façon, des propositions : chacun permet d'en former (Topiques, I, 13). Pelletier en donne la raison : argumenter, c'est comparer un sujet et un attribut, et les termes moyens qu'on cherche sont des ressemblances ou des différences."),
+    vf("c61", 2, ["reconstruction"], "Pour discuter une thèse, il faut d'abord établir ce que son auteur a vraiment voulu dire.", false, "On compare des positions, non des auteurs : on se réfère à des interprétations identifiées (« Aristote lu par X ») et l'on discute la position reconstruite. L'intention de l'auteur reste souvent incertaine, et la discussion n'a pas à l'attendre."),
+    qcm("c59", 3, ["reconstruction"], "Deux reconstructions *A*' et *A*'' d'une même position s'affrontent. Quand *A*'' est-elle meilleure ?", [
+      o("Quand elle résout tout ou partie des problèmes de *A*' sans que *A*' résolve un seul des siens.", "C'est le critère de préférence appliqué aux versions d'une même position.", true),
+      o("Quand elle est plus longue et plus détaillée.", "La longueur ne résout aucun problème : le critère porte sur les problèmes résolus."),
+      o("Quand elle reprend le plus de mots de l'auteur, même si elle laisse plus de problèmes.", "La fidélité littérale ne suffit pas : une reconstruction rationnelle cherche la meilleure formulation."),
+    ]),
+    qcm("c62", 3, ["rivales"], "La maxime « il ne faut pas tuer » peut se fonder sur un commandement divin, la crainte d'un châtiment, le respect de soi, l'impératif catégorique… Qu'illustre cet exemple ?", [
+      o("Qu'une même thèse a une infinité de justifications rivales possibles : on ne peut pas toutes les comparer, il faut choisir parmi les positions connues.", "C'est l'impasse du nombre infini de rivales ; la réponse est de s'en tenir aux positions connues, et de choisir les plus solides et les plus menaçantes.", true),
+      o("Que la maxime est fausse, puisqu'on la justifie de plusieurs façons.", "La pluralité des justifications ne rend pas une thèse fausse."),
+      o("Qu'une thèse n'a jamais qu'une seule justification correcte.", "L'exemple montre précisément le contraire."),
+    ]),
+    qcm("c63", 1, ["instruments"], "Lequel de ces gestes n'est **pas** l'un des quatre instruments d'Aristote ?", [
+      o("Choisir le lieu qui attaque le mieux la thèse.", "C'est l'étape suivante, celle du lieu : on choisit parmi les propositions recueillies grâce aux instruments.", true),
+      o("Distinguer les sens d'un mot.", "C'est le deuxième instrument."),
+      o("Trouver les différences entre des choses voisines.", "C'est le troisième instrument."),
+      o("Examiner ce qui est semblable.", "C'est le quatrième instrument."),
+    ]),
+    qcm("c64", 5, ["reconstruction", "rivales"], "Tu exposes une théorie T. Une interprétation I1, très répandue, la rend vulnérable à un contre-exemple ; une interprétation I2, moins connue, évite ce contre-exemple et explique tout ce qu'I1 expliquait. Laquelle discuter, et comment ?", [
+      o("I2, en la présentant comme une interprétation identifiée : c'est la meilleure reconstruction connue, et combattre I1 reviendrait à attaquer une version plus faible.", "I2 résout un problème d'I1 sans qu'I1 résolve aucun des siens ; on nomme l'interprétation retenue, sans prétendre restituer l'intention de l'auteur.", true),
+      o("I1, parce qu'elle est la plus répandue.", "La notoriété d'une lecture ne la rend pas meilleure : on vise la meilleure version connue de la position."),
+      o("Aucune : il faut d'abord établir ce que l'auteur a vraiment voulu dire.", "On compare des positions reconstruites et des interprétations nommées ; l'intention de l'auteur reste souvent incertaine."),
+    ]),
+    vf("c60", 4, ["reconstruction", "expose"], "Reconstruire une position et faire une démonstration dialectique, c'est la même opération.", false, "La reconstruction travaille sur une seule position et ses formulations, à prémisses identiques ; la démonstration dialectique hiérarchise plusieurs positions aux prémisses différentes et ne garde de chacune que sa formulation idéale."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

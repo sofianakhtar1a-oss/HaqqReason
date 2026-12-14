@@ -2,14 +2,17 @@ import type { Chapitre, Exercice } from "../types";
 
 type Niv = 1 | 2 | 3 | 4 | 5;
 const o = (t: string, pourquoi: string, juste = false) => (juste ? { t, pourquoi, juste: true } : { t, pourquoi });
-const qcm = (id: string, niveau: Niv, notions: string[], question: string, options: ReturnType<typeof o>[]): Exercice => ({ id, niveau, notions, type: "qcm", question, options });
+const qcm = (id: string, niveau: Niv, notions: string[], question: string, options: ReturnType<typeof o>[], plusieurs = false): Exercice => ({ id, niveau, notions, type: "qcm", question, options, ...(plusieurs ? { plusieurs: true } : {}) });
 const vf = (id: string, niveau: Niv, notions: string[], affirmation: string, juste: boolean, pourquoi: string): Exercice => ({ id, niveau, notions, type: "vraifaux", affirmation, juste, pourquoi });
+const nb = (id: string, niveau: Niv, notions: string[], question: string, reponse: number, pourquoi: string): Exercice => ({ id, niveau, notions, type: "nombre", question, reponse, pourquoi });
 
 export const structure: Chapitre = {
   id: "structure",
   titre: "La structure d'un argument",
-  resume: "Prémisses, conclusion et garant ; le modèle de Toulmin (données, garant, fondement, qualificateur, réfutation) ; réfutation, sape et coupure ; les schémas d'arguments de Walton et leurs questions critiques ; les définitions de l'argumentation.",
+  resume: "Premiers pas : prémisses, conclusion, mots indicateurs et forme standard ; le garant et le modèle de Toulmin (données, garant, fondement, qualificateur, réfutation) ; raisons liées et convergentes ; réfutation, sape et coupure ; les schémas d'arguments de Walton et leurs questions critiques ; les définitions de l'argumentation.",
   notions: [
+    { id: "premisses", nom: "Prémisses, conclusion et forme standard" },
+    { id: "indicateurs", nom: "Les mots indicateurs et leurs pièges" },
     { id: "argument", nom: "L'argument en contexte : produit et processus" },
     { id: "explication", nom: "Argument, explication, démonstration" },
     { id: "qualite", nom: "Un bon argument : acceptabilité, pertinence, suffisance" },
@@ -36,11 +39,80 @@ export const structure: Chapitre = {
   sections: [
     {
       id: "argument",
-      titre: "L'argument, vu de l'argumentation",
+      titre: "Qu'est-ce qu'un argument ? Premiers pas",
       blocs: [
         {
           b: "p",
-          t: "Le chapitre « Raisonner, argumenter, valider » de la logique propositionnelle a défini l'argument (des prémisses, une conclusion), la validité et la différence entre déduire, induire et abduire. On ne revient pas dessus. Ici, on change de point de vue : on ne demande plus seulement « la conclusion découle-t-elle des prémisses ? », mais « que fait cet argument, devant qui, et que peut-on lui répondre ? ». Un argument devient un **objet de discussion**, qui peut être attaqué, défendu, renforcé ou abandonné.",
+          t: "Tu argumentes tous les jours sans y penser. « Prends ton parapluie : la météo annonce de l'orage. » Tu veux faire admettre quelque chose (prendre le parapluie) et tu donnes une raison qui doit y conduire (l'orage annoncé). Ce chapitre ouvre la logique de l'argumentation et ne suppose **aucune** connaissance préalable : cette première section pose le vocabulaire de base, la suite montre comment on analyse, attaque et juge un argument.",
+        },
+        {
+          b: "def",
+          titre: "argument, prémisses, conclusion",
+          t: [
+            "Un **argument** est un ensemble d'énoncés dont l'un, la **conclusion**, est présenté comme soutenu par les autres, les **prémisses**. On dit aussi la **thèse** pour la conclusion, et les **raisons** pour les prémisses.",
+            "Deux questions suffisent à les trouver. La conclusion répond à : « que veut-on me faire admettre ? ». Les prémisses répondent à : « pourquoi devrais-je l'admettre ? ».",
+            "Mettre un argument en **forme standard**, c'est l'écrire dans un ordre fixe : les prémisses numérotées, l'une sous l'autre, puis un trait, puis la conclusion. En logique, on fait précéder la conclusion du signe $∴$, qui se lit « donc ».",
+          ],
+        },
+        {
+          b: "h",
+          t: "Repérer la conclusion et les prémisses",
+        },
+        {
+          b: "p",
+          t: "Dans un texte, de petits mots signalent le rôle d'une phrase : on les appelle des **indicateurs**. Ce sont des indices précieux, jamais des preuves : c'est le sens qui décide.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Ils annoncent une conclusion", t: "« donc », « par conséquent », « c'est pourquoi », « ainsi », « d'où », « voilà pourquoi », « il s'ensuit que », « j'en conclus que », « il faut donc »." },
+            { titre: "Ils annoncent une prémisse", t: "« car », « parce que », « puisque », « en effet », « étant donné que », « vu que », « comme » (en tête de phrase), « la preuve, c'est que »." },
+            { titre: "Ils ajoutent une prémisse", t: "« or », « de plus », « en outre », « d'ailleurs », « et puis ». « Or » introduit souvent la prémisse qui applique une règle à un cas : « Tout abonné peut emprunter ce livre ; or Lina est abonnée. »" },
+            { titre: "Ils annoncent une objection", t: "« certes », « il est vrai que », « on objectera que », « on dira que ». Ce qui suit n'est pas une raison pour la conclusion, mais une raison contre, que l'auteur concède ou va discuter ; le « mais » qui vient ensuite annonce d'ordinaire sa réponse (voir « Construire un argument », section « Prévoir les objections, bâtir le texte »)." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "mettre un texte en forme standard, pas à pas",
+          t: [
+            "Le texte : « Tu ne devrais pas acheter cette voiture d'occasion. Le vendeur refuse de te montrer le carnet d'entretien, et un garagiste de confiance t'a dit que ce modèle casse souvent sa boîte de vitesses. »",
+            "**Étape 1 : la conclusion.** Que veut-on me faire admettre ? « Tu ne devrais pas acheter cette voiture. » Aucun « donc » ne l'annonce, et elle vient en premier : c'est fréquent.",
+            "**Étape 2 : les prémisses.** Pourquoi devrais-je l'admettre ? Parce que le vendeur cache le carnet, et parce qu'un garagiste signale une faiblesse du modèle : deux raisons.",
+            "**Étape 3 : la forme standard.** (1) Le vendeur refuse de montrer le carnet d'entretien. (2) Un garagiste de confiance dit que ce modèle casse souvent sa boîte de vitesses. Un trait. Donc : tu ne devrais pas acheter cette voiture.",
+            "**Étape 4 : le contrôle.** On relit avec les indicateurs : « Tu ne devrais pas l'acheter, **car** le vendeur refuse de montrer le carnet **et** un garagiste dit que… ». Le sens est conservé : les rôles sont bien attribués. Essaie l'autre sens : « Le vendeur refuse de montrer le carnet, **donc** un garagiste dit que… » ; c'est absurde, la seconde phrase n'est pas une conclusion.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "les indicateurs trompent parfois",
+          t: [
+            "**« Donc » sans inférence.** Dans « Viens donc ! » ou « Qu'as-tu donc fait ? », « donc » insiste ; il n'annonce aucune conclusion.",
+            "**« Parce que » sans argument.** « La route est glissante parce qu'il a gelé » peut **expliquer** un fait que tout le monde constate, au lieu de le prouver (voir plus bas « Argument, explication, démonstration »).",
+            "**Un « si… alors » n'est pas un argument.** « S'il gèle cette nuit, la route sera glissante » n'affirme ni qu'il gèlera, ni que la route sera glissante : c'est **un seul** énoncé, conditionnel, qui peut servir de prémisse. L'argument complet ajoute « or il va geler » et conclut « donc la route sera glissante ».",
+            "**Pas d'indicateur du tout.** Beaucoup d'arguments n'en ont aucun ; la conclusion peut venir en tête, au milieu, ou rester sous-entendue. Une **question rhétorique** cache souvent une prémisse ou une conclusion : « Qui voudrait d'un maire qui ment ? » veut dire « personne ne voudrait d'un maire qui ment ».",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "une phrase, plusieurs prémisses",
+          t: "Une seule phrase peut affirmer deux choses. « Seuls les abonnés empruntent ce livre » dit que les abonnés peuvent l'emprunter **et** qu'aucun non-abonné ne le peut ; « Tout le monde est venu, sauf Ali » dit que les autres sont venus **et** qu'Ali n'est pas venu. Pour reconstruire un argument, on sépare ces affirmations : souvent, une seule des deux sert. La tradition appelait ces phrases des **exponibles**, parce qu'il faut les « exposer » en plusieurs propositions (voir « Les propositions catégoriques » de la syllogistique, remarque « Exclusives et exceptives, les « exponibles » »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un argument, ce sont des **prémisses** (les raisons) et une **conclusion** (ce qu'on veut faire admettre). Deux questions les trouvent : « que veut-on me faire admettre ? » et « pourquoi ? ».",
+            "Les **indicateurs** (« donc », « car », « puisque », « or »…) aident à repérer les rôles, sans remplacer la lecture du sens.",
+            "La **forme standard** : les prémisses numérotées, un trait, la conclusion (précédée de $∴$, « donc »). On la contrôle en relisant avec « car » et « donc ».",
+            "Un conditionnel seul, une explication, une simple affirmation ne sont pas des arguments.",
+          ],
+        },
+        {
+          b: "h",
+          t: "L'argument, vu de l'argumentation",
+        },
+        {
+          b: "p",
+          t: "La logique formelle demande surtout si un argument est **valide** : si les prémisses étaient vraies, la conclusion le serait-elle forcément ? C'est l'objet du chapitre « Raisonner, argumenter, valider » de la logique propositionnelle, qui présente aussi la déduction, l'induction et l'abduction. L'argumentation change de point de vue : on ne demande plus seulement « la conclusion découle-t-elle des prémisses ? », mais « que fait cet argument, devant qui, et que peut-on lui répondre ? ». Un argument devient un **objet de discussion**, qui peut être attaqué, défendu, renforcé ou abandonné.",
         },
         {
           b: "def",
@@ -83,6 +155,16 @@ export const structure: Chapitre = {
           t: [
             "Ralph Johnson et Anthony Blair (*Logical Self-Defense*, 1977) jugent un argument selon trois critères (**RSA** ou **ARS**, selon l'ordre où on les cite) : l'**acceptabilité** des prémisses (un critique raisonnable peut-il les admettre ?), leur **pertinence** (soutiennent-elles bien cette conclusion ?) et leur **suffisance** (y en a-t-il assez, et les objections prévisibles ont-elles été prises en compte ?).",
             "Ces critères ne se réduisent pas à la validité déductive : un argument valide peut être mauvais, et un argument non valide peut être bon.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "les trois questions, pas à pas",
+          t: [
+            "« Prends ton parapluie : le bulletin météo annonce neuf chances sur dix d'averse cet après-midi, et tu seras dehors de 14 h à 18 h. »",
+            "**Acceptabilité** : les prémisses sont-elles recevables ? Le bulletin est une source fiable, et ton emploi du temps, tu le connais : oui.",
+            "**Pertinence** : soutiennent-elles la conclusion ? Oui : une averse probable, pendant que tu seras dehors, est exactement ce contre quoi protège un parapluie.",
+            "**Suffisance** : suffisent-elles ? Pour une décision qui coûte si peu (porter un parapluie), oui ; pour annuler un mariage en plein air, on en demanderait davantage. Verdict : un bon argument, bien qu'il ne soit pas valide (il peut ne pas pleuvoir). Le chapitre « Évaluer un argument » montre aussi des arguments qui échouent à l'un des trois tests.",
           ],
         },
         {
@@ -134,7 +216,7 @@ export const structure: Chapitre = {
         {
           b: "def",
           titre: "interaction argumentative et question argumentative",
-          t: "L'**interaction** est un affrontement de discours qui répondent de façon antagoniste à une même question : c'est la mise en contradiction des discours qui fait naître la **question argumentative**, autour de laquelle s'organisent arguments et contre-arguments. Une argumentation sans question commune n'est qu'une juxtaposition de discours.",
+          t: "Rappel : pour Christian Plantin, l'**interaction argumentative** naît quand des discours répondent de façon opposée à une même **question argumentative** ; sans question commune, il n'y a qu'une juxtaposition de discours. La notion est exposée dans « Dialogue et dialectique », définition « situation argumentative (Plantin) ».",
         },
       ],
     },
@@ -145,7 +227,7 @@ export const structure: Chapitre = {
         {
           b: "histoire",
           titre: "1958 : la renaissance",
-          t: "Deux livres paraissent la même année et relancent l'étude de l'argumentation, délaissée depuis l'Antiquité : *The Uses of Argument* de Stephen Toulmin et le *Traité de l'argumentation. La nouvelle rhétorique* de Chaïm Perelman et Lucie Olbrechts-Tyteca. Tous deux reprochent à la logique formelle de ne rien dire des raisonnements du droit, de la morale ou de la vie courante. Depuis, le champ est une « nébuleuse » (rhétorique, logique informelle, linguistique, philosophie, informatique). Cette section suit l'article de Raphaël Micheli (2013), qui propose de s'y repérer avec deux critères.",
+          t: "Deux livres paraissent la même année et relancent l'étude de l'argumentation, délaissée depuis l'Antiquité : *The Uses of Argument* de Stephen Toulmin et le *Traité de l'argumentation. La nouvelle rhétorique* de Chaïm Perelman et Lucie Olbrechts-Tyteca. Tous deux reprochent à la logique formelle de ne rien dire des raisonnements du droit, de la morale ou de la vie courante. Depuis, le champ est une « nébuleuse » (rhétorique, logique informelle, linguistique, philosophie, informatique). Cette section suit l'article de Raphaël Micheli (2013), qui propose de s'y repérer avec deux critères, et le parcours en trois temps qu'il conseille à qui enseigne la matière : partir de l'idée spontanée qu'on se fait de l'argumentation, découvrir qu'il en existe plusieurs définitions savantes, puis comprendre pourquoi leurs désaccords comptent.",
         },
         {
           b: "def",
@@ -171,7 +253,7 @@ export const structure: Chapitre = {
           titre: "la définition de van Eemeren, en entier",
           t: [
             "Argumenter est une activité **verbale, sociale et rationnelle** qui vise à augmenter (ou à diminuer) l'acceptabilité d'un point de vue controversé aux yeux d'un auditeur ou d'un lecteur, en avançant un ensemble structuré de propositions censées le justifier (ou le réfuter) devant un **juge rationnel**.",
-            "Quatre traits à retenir : **verbale** (on argumente avec des énoncés), **sociale** (on s'adresse à quelqu'un), **rationnelle** (on donne des raisons) et orientée vers un **point de vue controversé** (sans controverse, pas d'argumentation). Le « juge rationnel » est l'idéal de la discussion critique : celui qui n'est sensible qu'à la qualité des raisons.",
+            "Quatre traits à retenir : **verbale** (on argumente avec des énoncés), **sociale** (on s'adresse à quelqu'un), **rationnelle** (on donne des raisons) et orientée vers un **point de vue controversé** (sans controverse, pas d'argumentation). Le « juge rationnel » est l'idéal de la discussion critique : celui qui n'est sensible qu'à la qualité des raisons. Les quatre stades de cette discussion et ses dix règles sont présentés dans « Dialogue et dialectique », section « Les règles de la discussion critique et les sophismes ».",
           ],
         },
         {
@@ -192,7 +274,7 @@ export const structure: Chapitre = {
         {
           b: "rem",
           titre: "une définition par le but : « téléologique »",
-          t: "Selon Marc Angenot (2008), les théories rhétoriques définissent la pratique oratoire par une efficacité, c'est-à-dire un résultat recherché : elles sont **téléologiques** (définies par une visée, produire un effet sur autrui). Elles sont très peu restrictives sur les moyens : aucune contrainte de mise en texte (pas besoin du triplet donnée-garant-conclusion), seulement une restriction de système sémiotique (moyens verbaux, ce qui semble exclure l'image). « Minorer » le critère structural ne veut pas dire ignorer les techniques : Perelman dresse un immense inventaire raisonné des types d'arguments, Amossy étudie les schèmes argumentatifs, l'ethos et le pathos ; ces moyens n'entrent simplement pas dans la définition.",
+          t: "Selon Marc Angenot (2008), les théories rhétoriques définissent la pratique oratoire par une efficacité, c'est-à-dire un résultat recherché : elles sont **téléologiques** (définies par une visée, produire un effet sur autrui). La plus ancienne de ces définitions est celle d'Aristote : la rhétorique est la faculté de considérer, pour chaque question, ce qui est propre à persuader (*Rhétorique*, I, 2, 1355b ; voir « Persuader : rhétorique et nouvelle rhétorique »). Elles sont très peu restrictives sur les moyens : aucune contrainte de mise en texte (pas besoin du triplet donnée-garant-conclusion), seulement une restriction de système sémiotique (moyens verbaux, ce qui semble exclure l'image). « Minorer » le critère structural ne veut pas dire ignorer les techniques : Perelman dresse un immense inventaire raisonné des types d'arguments, Amossy étudie les schèmes argumentatifs, l'ethos et le pathos ; ces moyens n'entrent simplement pas dans la définition.",
         },
         {
           b: "rem",
@@ -259,7 +341,7 @@ export const structure: Chapitre = {
           titre: "garant",
           t: [
             "Le **garant** (en anglais *warrant*, en français aussi « garantie », « loi de passage », et *topos* chez Ducrot) est la règle générale qui **autorise le passage** des raisons à la conclusion : « d'un fait de telle sorte, on peut tirer une conclusion de telle sorte ».",
-            "Quand le garant n'est pas dit, l'argument est **elliptique**. Pour le syllogisme, la tradition appelle cela un enthymème (voir le chapitre « Raisonnements composés » de la syllogistique).",
+            "Quand le garant n'est pas dit, l'argument est **elliptique**. Pour le syllogisme, la tradition appelle cela un enthymème (voir le chapitre « Raisonnements composés » de la syllogistique) ; la manière de rétablir une prémisse tue sans trahir l'auteur est expliquée dans « Construire un argument », section « Ce qu'on ne dit pas : prémisses implicites et enthymème ».",
           ],
         },
         {
@@ -415,7 +497,7 @@ export const structure: Chapitre = {
         {
           b: "rem",
           titre: "une critique reconnue mais secondaire",
-          t: "Panis reconnaît la critique de Toulmin (seuls les syllogismes analytiques ont une validité assimilable à la validité formelle, donc la validité reste hors d'atteinte pour les arguments substantiels), mais la tient pour **secondaire** : sa propre question est de savoir si la déduction, **même dans son champ propre**, fonde de façon absolue. Son **argument d'inclusion** : respecter les principes de non-contradiction, d'identité et du tiers exclu n'oblige pas à tout déduire (les axiomes d'un système les respectent, mais ne se déduisent pas les uns des autres). La déduction suppose donc davantage que ces trois principes : critiquer la déduction ne remet pas ces principes en cause.",
+          t: "Panis reconnaît la critique de Toulmin (seuls les syllogismes analytiques ont une validité assimilable à la validité formelle, donc la validité reste hors d'atteinte pour les arguments substantiels), mais la tient pour **secondaire** : sa propre question est de savoir si la déduction, **même dans son champ propre**, fonde de façon absolue. Son **argument d'inclusion** : respecter les principes de non-contradiction, d'identité et du tiers exclu n'oblige pas à tout déduire (les axiomes d'un système les respectent, mais ne se déduisent pas les uns des autres : ils sont **indépendants**, ni l'un n'entraîne l'autre, ni il ne l'exclut ; voir « Saccheri et l'indépendance de deux propositions » dans « Port-Royal, Leibniz et Boole » de la syllogistique). La déduction suppose donc davantage que ces trois principes : critiquer la déduction ne remet pas ces principes en cause.",
         },
         {
           b: "def",
@@ -470,14 +552,41 @@ export const structure: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "une image pour s'en souvenir",
+          t: "Des raisons **convergentes** sont comme plusieurs amarres qui retiennent chacune le même bateau : si l'une casse, les autres tiennent encore. Des raisons **liées** sont comme les deux montants d'une échelle : l'un sans l'autre ne porte personne.",
+        },
+        {
           b: "def",
           titre: "le test d'indépendance",
           t: "Pour savoir si des raisons sont **liées** ou **convergentes**, on en retire une par la pensée : la conclusion reste-t-elle soutenue par les autres ? Si oui, les raisons convergent ; si non, elles sont liées. Le test est imparfait, car l'indépendance dépend de l'interprétation, et les analystes ne s'accordent pas toujours.",
         },
         {
+          b: "ex",
+          titre: "le test du retrait, pas à pas",
+          t: [
+            "« Tu devrais prendre le vélo : il fait beau, et la rue est fermée aux voitures. » Retire « il fait beau » : la rue fermée reste une raison de prendre le vélo. Retire l'autre : le beau temps en reste une aussi. Chaque raison soutient seule, en partie, la conclusion : elles sont **convergentes**.",
+            "« Tout abonné peut emprunter ce livre ; or Lina est abonnée ; donc Lina peut l'emprunter. » Retire la première prémisse : savoir que Lina est abonnée ne dit rien de ce livre. Retire la seconde : la règle ne dit rien de Lina. Aucune ne soutient la conclusion sans l'autre : elles sont **liées**.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "le mot « et » ne décide pas",
+          t: "Deux raisons reliées par « et » peuvent être convergentes (le beau temps **et** la rue fermée) ou liées (la règle **et** le cas de Lina) ; deux phrases séparées par un point peuvent être liées. Le test porte sur le **soutien**, pas sur la grammaire. Autre piège : empiler des raisons liées ne rend pas un argument plus solide, mais plus fragile, puisqu'il suffit d'en faire tomber une.",
+        },
+        {
           b: "rem",
           titre: "pourquoi cela compte pour la suite",
-          t: "La différence a des conséquences sur les attaques. Si l'on attaque une des raisons d'un argument **lié**, toute la conclusion s'effondre ; si l'on attaque une raison d'un argument **convergent**, les autres continuent de la soutenir. Les cadres abstraits du chapitre suivant ne gardent rien de la structure interne des arguments : ils ne distinguent pas ces deux cas. Les cadres à base logique (chapitre « L'argumentation déductive ») les retrouvent.",
+          t: "La différence a des conséquences sur les attaques. Si l'on attaque une des raisons d'un argument **lié**, toute la conclusion s'effondre ; si l'on attaque une raison d'un argument **convergent**, les autres continuent de la soutenir. Les cadres abstraits de Dung (chapitre « Les cadres abstraits de Dung ») ne gardent rien de la structure interne des arguments : ils ne distinguent pas ces deux cas. Les cadres à base logique (chapitre « L'argumentation déductive ») les retrouvent. Pour **dessiner** ces structures sur un texte réel (numéroter les énoncés, noter « + » les raisons liées), voir « Construire un argument », section « Organiser : l'ordre des raisons et le schéma ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "En **série**, une conclusion devient la raison de l'étape suivante ; une chaîne n'est pas plus solide que son maillon le plus faible.",
+            "Des raisons **convergentes** soutiennent chacune la conclusion ; des raisons **liées** ne la soutiennent qu'ensemble.",
+            "Le **test du retrait** les distingue : on retire une raison par la pensée et l'on regarde si les autres soutiennent encore la conclusion.",
+            "Attaquer une raison liée fait tomber tout le groupe ; attaquer une raison convergente laisse les autres debout.",
+          ],
         },
       ],
     },
@@ -536,12 +645,12 @@ export const structure: Chapitre = {
             ],
           },
           titre: "le soir qui s'annonce pluvieux",
-          legende: "a : « il pleuvra ce soir (nuages à l'ouest) » ; b : « il ne pleuvra pas (bulletin météo) » ; c : « le vent chasse les nuages » ; d : « ce n'est pas un nuage, c'est de la fumée ». Les flèches sont les attaques : b et a se réfutent mutuellement, c coupe a, d sape a. Le graphe garde qui attaque qui, et oublie la nature de l'attaque : c'est le prix de l'abstraction (chapitre suivant).",
+          legende: "a : « il pleuvra ce soir (nuages à l'ouest) » ; b : « il ne pleuvra pas (bulletin météo) » ; c : « le vent chasse les nuages » ; d : « ce n'est pas un nuage, c'est de la fumée ». Les flèches sont les attaques : b et a se réfutent mutuellement, c coupe a, d sape a. Le graphe garde qui attaque qui, et oublie la nature de l'attaque : c'est le prix de l'abstraction (chapitre « Les cadres abstraits de Dung »).",
         },
         {
           b: "piege",
           titre: "attaquer n'est pas vaincre",
-          t: "Une attaque rend un argument **contestable**, pas **faux** : le contre-argument peut lui-même être attaqué, et l'on ne sait pas encore qui l'emporte. Dire quels arguments restent debout après tous les échanges est tout l'objet des chapitres suivants.",
+          t: "Une attaque rend un argument **contestable**, pas **faux** : le contre-argument peut lui-même être attaqué, et l'on ne sait pas encore qui l'emporte. Dire quels arguments restent debout après tous les échanges est tout l'objet des chapitres « Les cadres abstraits de Dung » et « Les extensions ».",
         },
         {
           b: "rem",
@@ -556,17 +665,21 @@ export const structure: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les arguments se répètent : on invoque un expert, on compare deux cas, on remonte d'une corrélation à une cause, on pèse des conséquences. Peut-on dresser le catalogue de ces formes stéréotypées et dire, pour chacune, quand elle est bonne ? C'est le programme des **schémas d'arguments**, qui prolonge les *lieux* (*topoi*) d'Aristote (voir le chapitre « L'Organon, la dialectique et les sophismes » de la syllogistique) et les « schèmes » de Perelman et Olbrechts-Tyteca.",
+          t: "Les arguments se répètent : on invoque un expert, on compare deux cas, on remonte d'une corrélation à une cause, on pèse des conséquences. Une image aide à saisir l'idée : un schéma est un **moule** d'argument qu'on retrouve partout, et ses questions critiques sont la **liste de contrôle** qu'on parcourt avant de s'y fier, comme un pilote avant le décollage ; tant qu'aucun point ne révèle de problème, on peut partir, et si l'un échoue, on reste au sol. Peut-on dresser le catalogue de ces formes stéréotypées et dire, pour chacune, quand elle est bonne ? C'est le programme des **schémas d'arguments**, qui prolonge les *lieux* (*topoi*) d'Aristote (voir les chapitres « L'Organon, la dialectique et les sophismes » et « Les lieux des Topiques » de la syllogistique) et les « schèmes » de Perelman et Olbrechts-Tyteca.",
         },
         {
           b: "def",
           titre: "schéma d'argument",
-          t: "Un **schéma d'argument** (*argumentation scheme*) est une forme stéréotypée d'inférence **présomptive**, composée de **prémisses**, d'une **conclusion** et d'une liste de **questions critiques**. Douglas Walton en a fait la théorie (*Argumentation Schemes for Presumptive Reasoning*, 1996 ; avec Chris Reed et Fabrizio Macagno, *Argumentation Schemes*, 2008, qui recense une soixantaine de schémas). Le chapitre « Les schémas d'argumentation, un par un » les passe en revue un à un, avec leurs questions critiques.",
+          t: "Un **schéma d'argument** (*argumentation scheme*) est une forme stéréotypée d'inférence **présomptive**, composée de **prémisses**, d'une **conclusion** et d'une liste de **questions critiques**. Douglas Walton en a fait la théorie (*Argumentation Schemes for Presumptive Reasoning*, 1996 ; avec Chris Reed et Fabrizio Macagno, *Argumentation Schemes*, 2008, qui recense une soixantaine de schémas).",
         },
         {
           b: "def",
           titre: "question critique",
           t: "Une **question critique** est une question que l'interlocuteur peut légitimement poser pour mettre à l'épreuve l'application du schéma à un cas donné. Tant qu'elle n'a pas de réponse satisfaisante, la conclusion n'est que présumée ; une réponse insatisfaisante, ou son absence, affaiblit l'argument.",
+        },
+        {
+          b: "p",
+          t: "Voici trois schémas en raccourci. Les autres (les conséquences, le signe, l'exemple, le précédent, le raisonnement pratique, la pente glissante…) ont chacun leur fiche, avec leurs questions critiques, dans « Les schémas d'argumentation, un par un ».",
         },
         {
           b: "cartes",
@@ -582,18 +695,6 @@ export const structure: Chapitre = {
             {
               titre: "De la corrélation à la cause",
               t: "**Prémisses** : il y a une corrélation positive entre A et B. **Conclusion** : A cause B. **Questions critiques** : la corrélation est-elle réelle ? Est-elle due au hasard ? Est-ce B qui cause A ? Une troisième cause C produit-elle A et B ?",
-            },
-            {
-              titre: "Conséquences pratiques",
-              t: "**Prémisses** : si l'on accomplit A, de bonnes (ou mauvaises) conséquences s'ensuivront vraisemblablement. **Conclusion** : il faut (ou il ne faut pas) accomplir A. **Questions critiques** : les conséquences sont-elles probables ? Sur quelles preuves ? D'autres conséquences, de poids contraire, les compensent-elles ?",
-            },
-            {
-              titre: "Signe",
-              t: "**Prémisses** : dans ce cas, A est vrai ; B accompagne en général A (A est un signe de B). **Conclusion** : B est vrai dans ce cas. **Questions critiques** : le signe est-il bien corrélé à ce qu'il signale ? D'autres événements expliquent-ils mieux le signe ?",
-            },
-            {
-              titre: "Exemple",
-              t: "**Prémisses** : dans ce cas, l'individu a a la propriété F et aussi G. **Conclusion** : en général, ce qui a F a aussi G. **Questions critiques** : le cas est-il bien tel qu'on le décrit ? Est-il typique ? Soutient-il vraiment la généralisation ? Ses circonstances particulières nuisent-elles à sa portée ?",
             },
           ],
         },
@@ -635,9 +736,10 @@ export const structure: Chapitre = {
         {
           b: "retenir",
           t: [
+            "Un argument relie des **prémisses** à une **conclusion** ; les indicateurs (« donc », « car »…) aident à les repérer, la forme standard à les mettre au clair.",
             "L'argumentation étudie des arguments **en contexte** : produit (le texte) et processus (l'échange). Un bon argument est acceptable, pertinent et suffisant ; il n'est pas seulement valide.",
             "Le **garant** est la règle de passage des données à la conclusion ; Toulmin (1958) y ajoute le fondement, le qualificateur et la réfutation (conditions d'exception).",
-            "Les structures complexes se composent en série, par convergence ou par liaison.",
+            "Les structures complexes se composent en série, par convergence ou par liaison ; le test du retrait distingue les raisons liées des raisons convergentes.",
             "Trois attaques : la **réfutation** (conclusion), la **sape** (prémisse), la **coupure** (garant). La première est symétrique, les deux autres ne le sont pas.",
             "Un **schéma de Walton** associe des prémisses, une conclusion et des **questions critiques** ; son raisonnement est présomptif, défaisable.",
             "La définition de l'argumentation oscille entre le critère structural (le produit) et le critère pragmatique (l'activité) ; le tournant dialectique les rapproche.",
@@ -967,6 +1069,63 @@ export const structure: Chapitre = {
       o("L'attaque d'une prémisse ou d'un élément du support : ce que ce chapitre appelle une sape.", "Les auteurs ne s'accordent pas sur les mots : il faut lire la définition formelle avant de se fier au terme.", true),
       o("L'attaque entre conclusions contradictoires : une réfutation.", "Cette attaque symétrique est nommée *rebuttal*."),
       o("L'attaque du garant seul.", "Chez Besnard et Hunter, *undercut* vise un élément du support, ce qui diffère de la coupure de ce chapitre."),
+    ]),
+    qcm("s70", 1, ["premisses"], "« Il vaut mieux prendre le train : l'autoroute est bloquée par un accident. » Quelle est la conclusion ?", [
+      o("Il vaut mieux prendre le train.", "C'est ce qu'on veut faire admettre ; la phrase qui suit les deux-points répond à « pourquoi ? ».", true),
+      o("L'autoroute est bloquée par un accident.", "C'est la raison avancée : elle répond à « pourquoi ? », c'est donc une prémisse."),
+      o("Il y a eu un accident, donc l'autoroute est bloquée.", "Le texte ne cherche pas à prouver l'accident : il le donne comme raison de prendre le train."),
+    ]),
+    qcm("s71", 1, ["indicateurs"], "Lequel de ces mots annonce le plus souvent une **prémisse** ?", [
+      o("« puisque »", "« Puisque » introduit la raison qu'on avance, en la présentant comme déjà admise.", true),
+      o("« par conséquent »", "Il annonce une conclusion : ce qui suit découle de ce qui précède."),
+      o("« c'est pourquoi »", "Il annonce aussi une conclusion : « c'est pourquoi » renvoie aux raisons déjà dites."),
+    ]),
+    qcm("s81", 1, ["structures"], "« Tu devrais prendre le vélo : il fait beau, et la rue est fermée aux voitures. » Si l'on retire « il fait beau », la conclusion reste-t-elle soutenue ?", [
+      o("Oui : la rue fermée reste une raison de prendre le vélo ; les deux raisons sont convergentes.", "Chacune soutient en partie la conclusion sans l'autre : c'est le test du retrait.", true),
+      o("Non : sans le beau temps, la fermeture de la rue ne dit plus rien.", "La rue fermée est une raison de prendre le vélo, quel que soit le temps."),
+      o("On ne peut pas le savoir sans connaître la météo.", "Le test du retrait ne demande pas si les raisons sont vraies, mais si elles soutiennent la conclusion l'une sans l'autre."),
+    ]),
+    vf("s72", 2, ["indicateurs"], "Dans un texte, le mot « donc » annonce toujours une conclusion.", false, "Dans « Viens donc ! » ou « Qu'as-tu donc fait ? », « donc » marque l'insistance, pas une inférence. Les indicateurs sont des indices : c'est le sens qui décide."),
+    vf("s73", 2, ["premisses"], "« S'il gèle cette nuit, la route sera glissante » est un argument dont la prémisse est « il gèle cette nuit » et la conclusion « la route sera glissante ».", false, "La phrase n'affirme ni qu'il gèlera, ni que la route sera glissante : c'est un seul énoncé, conditionnel. Il devient la prémisse d'un argument si l'on ajoute « or il va geler » et qu'on conclut « donc la route sera glissante »."),
+    nb("s74", 2, ["premisses"], "« La bibliothèque est fermée le lundi. Nous sommes lundi. Inutile donc d'y aller ce matin ; d'ailleurs, il pleut à verse. » Combien de prémisses soutiennent la conclusion ?", 3, "La conclusion est « inutile d'y aller ce matin » (annoncée par « donc »). Trois prémisses la soutiennent : la bibliothèque est fermée le lundi ; nous sommes lundi ; il pleut à verse (« d'ailleurs » ajoute une raison). Les deux premières sont liées, la troisième converge avec elles."),
+    vf("s80", 2, ["structures"], "Deux raisons reliées par « et » sont toujours liées.", false, "« Il fait beau et la rue est fermée aux voitures » donne deux raisons convergentes de prendre le vélo : chacune soutient seule la conclusion. Le test porte sur le soutien (on retire une raison par la pensée), non sur la grammaire."),
+    qcm("s75", 3, ["premisses", "indicateurs"], "« Qui confierait ses économies à quelqu'un qui a déjà fait faillite trois fois ? Ne lui prête pas d'argent. » Quel rôle joue la question ?", [
+      o("Elle cache une prémisse : « personne de sensé ne confierait ses économies à quelqu'un qui a fait faillite trois fois ».", "C'est une question rhétorique : elle affirme, sous forme de question, la raison qui soutient le conseil final.", true),
+      o("Elle est la conclusion de l'argument.", "La conclusion est le conseil « ne lui prête pas d'argent » ; la question en donne la raison."),
+      o("Elle ne joue aucun rôle : une question n'est ni vraie ni fausse.", "Une vraie question ne peut pas être une prémisse ; mais une question rhétorique est une affirmation déguisée."),
+    ]),
+    {
+      id: "s76",
+      niveau: 3,
+      notions: ["premisses"],
+      type: "formaliser",
+      phrase: "Paul ne peut emprunter ce livre que s'il est abonné.",
+      dictionnaire: { p: "Paul peut emprunter ce livre", q: "Paul est abonné" },
+      attendue: "p → q",
+      explication: "« Ne… que si » exprime une condition nécessaire : être abonné est requis pour emprunter. Appliquée à Paul, la phrase « Seuls les abonnés empruntent ce livre » contient cette affirmation, et c'est souvent la seule des deux qui sert dans l'argument.",
+    },
+    vf("s84", 2, ["qualite"], "Les mêmes raisons peuvent suffire pour une décision et ne pas suffire pour une autre.", true, "La suffisance se juge par rapport à l'enjeu : un bulletin annonçant une averse probable suffit pour prendre un parapluie, pas pour annuler un mariage en plein air. Plus une erreur coûterait cher, plus on exige de raisons."),
+    qcm("s83", 3, ["qualite"], "« Il faut fermer la piscine municipale : son entretien a coûté 300 000 euros l'an dernier. » Le chiffre est exact. Quel critère fait d'abord défaut ?", [
+      o("La suffisance : il faudrait aussi savoir ce que la piscine rend, et comparer ce coût aux autres dépenses et aux autres solutions.", "La raison est vraie et pertinente, mais elle est seule face à une décision qui engage bien d'autres considérations.", true),
+      o("L'acceptabilité : un tel chiffre est invraisemblable.", "On a supposé le chiffre vérifié : la prémisse est acceptable."),
+      o("La pertinence : le coût n'a aucun rapport avec la décision.", "Le coût compte quand on décide de fermer un équipement : la raison est pertinente, mais elle ne suffit pas."),
+    ]),
+    qcm("s77", 4, ["premisses", "indicateurs"], "« Les fraises de ce marchand sont souvent abîmées. Il vaut mieux acheter les nôtres chez la productrice d'à côté, puisque ses fraises sont cueillies le matin même. Certes, elle est un peu plus chère. » Quelle est la conclusion ?", [
+      o("Il vaut mieux acheter les fraises chez la productrice d'à côté.", "Tout le reste la soutient : la qualité médiocre chez le marchand, la cueillette du matin (annoncée par « puisque »). « Certes » introduit une objection, le prix.", true),
+      o("Elle est un peu plus chère.", "« Certes » annonce une objection que l'auteur concède : ce n'est pas la conclusion."),
+      o("Les fraises de ce marchand sont souvent abîmées.", "C'est une raison de ne pas acheter chez lui : une prémisse."),
+    ]),
+    nb("s82", 4, ["structures"], "Une conclusion est soutenue par trois raisons convergentes. Combien faut-il en réfuter, au minimum, pour qu'elle ne soit plus soutenue du tout ?", 3, "Chaque raison convergente soutient seule la conclusion : tant qu'il en reste une, la conclusion garde un appui. Il faut donc les réfuter toutes les trois. Si les trois raisons étaient liées, en réfuter une seule suffirait."),
+    qcm("s78", 4, ["premisses"], "Lesquels de ces textes sont des arguments ?", [
+      o("« Prends un pull, car il fera froid ce soir. »", "Une conclusion (prends un pull) et une raison (il fera froid), annoncée par « car ».", true),
+      o("« S'il fait froid ce soir, je prendrai un pull. »", "Un seul énoncé conditionnel : rien n'est conclu."),
+      o("« Le lac a gelé parce que la température est restée sous zéro toute la semaine », dit à quelqu'un qui regarde le lac gelé.", "Le fait est déjà admis : on en donne la cause. C'est une explication."),
+      o("« Personne ne répond au téléphone ; ils sont donc sortis. »", "Une raison (personne ne répond) et une conclusion (ils sont sortis), annoncée par « donc ».", true),
+    ], true),
+    qcm("s79", 5, ["premisses", "structures"], "« Le pont est fermé pour travaux jusqu'en juin ; le seul autre passage est à vingt kilomètres. Le trajet prendra donc une heure de plus. Partons à sept heures plutôt qu'à huit. » Quelle est la structure ?", [
+      o("Les deux premières phrases soutiennent ensemble une conclusion intermédiaire (une heure de plus), qui soutient à son tour la conclusion finale (partir à sept heures).", "C'est une structure en série dont le premier pas est lié : la fermeture seule ne dit rien du détour, la distance du détour seule non plus.", true),
+      o("Trois raisons convergentes soutiennent « partons à sept heures ».", "« Une heure de plus » est elle-même conclue des deux premières phrases (« donc ») : ce n'est pas une raison indépendante."),
+      o("La conclusion finale est « le trajet prendra une heure de plus ».", "C'est une conclusion intermédiaire : elle sert ensuite de raison au conseil de partir plus tôt."),
     ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

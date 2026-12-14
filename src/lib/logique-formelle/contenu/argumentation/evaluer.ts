@@ -72,7 +72,7 @@ export const evaluer: Chapitre = {
           b: "argument",
           premisses: ["p → q", "p"],
           conclusion: "q",
-          legende: "Un modus ponens est **valide** : cela ne dépend pas de ce que désignent $p$ et $q$. Que ses prémisses soient vraies, c'est une autre question, qu'on ne tranche pas en regardant la forme.",
+          legende: "Lis : « si $p$, alors $q$ ; or $p$ ; donc $q$ ». Cette forme, qu'on appelle le *modus ponens*, est **valide** : cela ne dépend pas de ce que désignent $p$ et $q$. Que ses prémisses soient vraies, c'est une autre question, qu'on ne tranche pas en regardant la forme.",
         },
         {
           b: "ex",
@@ -104,7 +104,7 @@ export const evaluer: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Un échelonnement utile", t: "Très faible (le lien est quasi nul), faible (il joue un peu), modérée (plausible, mais des rivaux sérieux subsistent), forte (les rivaux sont peu plausibles), très forte (on voit mal ce qui pourrait la défaire). Ces mots n'ont de valeur que **justifiés** : on dit pourquoi on place l'argument là." },
-            { titre: "La monotonie, ou son absence", t: "Un argument valide reste valide si l'on ajoute des prémisses (monotonie). Un argument non déductif peut **perdre** sa force : « l'oiseau vole », puis « c'est un manchot ». Ce comportement se traite dans la section sur la défaisabilité." },
+            { titre: "La monotonie, ou son absence", t: "Un argument valide reste valide si l'on ajoute des prémisses (monotonie) ; un argument non déductif peut **perdre** sa force quand une information s'ajoute. Ce comportement est étudié plus bas, section « Défaisabilité, présomption, preuve et pesée »." },
           ],
         },
         {
@@ -260,9 +260,9 @@ export const evaluer: Chapitre = {
           ],
         },
         {
-          b: "ex",
-          titre: "le précédent et la différence décisive",
-          t: "En droit, raisonner par précédent, c'est argumenter par analogie : « ce cas ressemble à celui qu'une cour a tranché hier ; il faut donc le trancher de même. » Le juriste dispose aussi de l'outil inverse, **distinguer** le cas : montrer que, sur un point qui compte pour la règle posée, les deux affaires diffèrent. Savoir **distinguer** est aussi important que savoir **assimiler**.",
+          b: "rem",
+          titre: "le précédent",
+          t: "Rappel : raisonner par précédent, c'est argumenter par analogie, et l'on y répond en **distinguant** les cas sur le point qui compte pour la règle (voir la fiche « Le précédent » dans « Les schémas d'argumentation, un par un »).",
         },
         {
           b: "ex",
@@ -356,7 +356,7 @@ export const evaluer: Chapitre = {
         {
           b: "def",
           titre: "projection faible",
-          t: "La **projection faible** conclut à une ou plusieurs propositions **particulières** à partir de propositions particulières de **même sujet et de même prédicat**, en ne changeant que le repère spatio-temporel (le mot « projection » vient de Goodman). Elle inclut la **prédiction**, mais aussi la **rétrodiction** et l'**extension à un autre lieu**. Elle est risquée : la prédication est identique, mais pas son indexation dans l'espace et le temps (Hempel en a donné, en 1943, une définition syntaxique de la confirmation).",
+          t: "La **projection faible** conclut à une ou plusieurs propositions **particulières** à partir de propositions particulières de **même sujet et de même prédicat**, en ne changeant que le repère spatio-temporel (le mot « projection » vient de Goodman). Elle inclut la **prédiction**, mais aussi la **rétrodiction** et l'**extension à un autre lieu**. Elle est risquée : la prédication est identique, mais pas son indexation dans l'espace et le temps. (Carl Hempel a proposé en 1943 une définition **syntaxique** de la confirmation, c'est-à-dire fondée sur la seule forme des énoncés ; voir « Induction, abduction, confirmation et probabilité » dans l'espace « Philosophie ».)",
         },
         {
           b: "liste",
@@ -720,7 +720,7 @@ export const evaluer: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Un indice qui ne discrimine pas ne prouve rien", t: "Si l'indice est aussi probable que l'hypothèse soit vraie ou fausse (rapport de vraisemblance égal à 1), il ne la soutient pas. « Tout le monde fait des rêves prémonitoires » : si c'est vrai, un rêve suivi d'un événement ne prouve rien." },
-            { titre: "L'absence de preuve est un indice, parfois fort", t: "Si l'on **aurait dû** trouver une trace de la chose, si elle existait, et qu'on n'en trouve pas, cela parle contre elle. Si aucune enquête sérieuse n'a eu lieu, l'absence ne dit presque rien." },
+            { titre: "L'absence de preuve est un indice, parfois fort", t: "Si l'on **aurait dû** trouver une trace de la chose, si elle existait, et qu'on n'en trouve pas, cela parle contre elle. Si aucune enquête sérieuse n'a eu lieu, l'absence ne dit presque rien (voir la fiche « L'ignorance (quand l'absence de preuve compte) » dans « Les schémas d'argumentation, un par un »)." },
             { titre: "Les affirmations extraordinaires", t: "Quand la probabilité initiale est très faible, il faut un rapport de vraisemblance très élevé pour la renverser. C'est la formule de Laplace, traduite en calcul. Elle sert au débat sur les miracles : Hume (*Enquête sur l'entendement humain*, 1748) soutenait qu'un témoignage ne suffit à établir un miracle que si sa fausseté serait plus miraculeuse encore que le fait ; ses critiques (dont John Earman, *Hume's Abject Failure*, 2000) répondent que l'analyse probabiliste ne donne pas ce verdict général, et que tout dépend des probabilités initiales et de la fiabilité du témoignage. L'outil **clarifie ce qui est en jeu** (probabilité initiale, fiabilité, probabilité d'une erreur de témoin) sans trancher à la place des participants." },
           ],
         },

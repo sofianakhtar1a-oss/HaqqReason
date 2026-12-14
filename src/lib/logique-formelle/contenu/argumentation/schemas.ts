@@ -18,7 +18,7 @@ export const schemas: Chapitre = {
   id: "schemas",
   titre: "Les schémas d'argumentation, un par un",
   resume:
-    "Le catalogue des formes d'arguments qui reviennent partout : source (expert, témoin, opinion commune, engagement), ressemblance (analogie, exemple, précédent, classification, définition), signes et causes, action (conséquences, raisonnement pratique, valeurs, gaspillage, pente glissante), règles et exceptions, ad hominem légitime, ignorance, arguments quasi logiques de Perelman. Pour chacun : la forme, un exemple travaillé, les questions critiques, le bon usage et la façon d'échouer.",
+    "Le catalogue des formes d'arguments qui reviennent partout : source (expert, témoin, opinion commune, engagement), ressemblance (analogie, exemple, précédent, classification, définition), signes et causes, action (conséquences, raisonnement pratique, valeurs, gaspillage, pente glissante), règles et exceptions, ad hominem légitime, ignorance, arguments quasi logiques de Perelman, a fortiori et a contrario. Pour chacun : la forme, un exemple travaillé, les questions critiques, le bon usage et la façon d'échouer.",
   notions: [
     { id: "cadre-schema", nom: "Schéma, question critique et présomption : le principe" },
     { id: "classer", nom: "Classer les schémas : Perelman, van Eemeren, Walton" },
@@ -37,6 +37,7 @@ export const schemas: Chapitre = {
     { id: "methode", nom: "Analyser et construire avec les schémas : méthode, chaînes, combinaisons" },
     { id: "echec", nom: "Quand un schéma échoue : le lien avec les sophismes" },
     { id: "afortiori", nom: "L'argument a fortiori" },
+    { id: "acontrario", nom: "L'argument a contrario : règle limitative ou indicative" },
   ],
   sections: [
     {
@@ -50,7 +51,7 @@ export const schemas: Chapitre = {
         {
           b: "histoire",
           titre: "des lieux d'Aristote aux schémas de Walton",
-          t: "Le projet de cataloguer les formes d'arguments est très ancien. Aristote dresse dans la *Rhétorique* (II, 23) une liste de vingt-huit **lieux** (*topoi*) d'où l'on tire des enthymèmes (le plus et le moins, le contraire, la cause, le temps, l'analogie, la définition…) ; Cicéron (*Topica*) puis Boèce (*De topicis differentiis*) les transmettent au Moyen Âge sous le nom de *loci*. Au XXᵉ siècle, Arthur Hastings (thèse de 1963) est le premier à associer à chaque mode de raisonnement des questions qui servent à l'évaluer. En 1958, Perelman et Olbrechts-Tyteca dressent leur grand inventaire des « techniques argumentatives » ; Manfred Kienpointner (1992) en propose un catalogue systématique ; van Eemeren et Grootendorst (1992) le réduisent à trois familles ; Douglas Walton (1996) fait de la **question critique** l'outil central, et Walton, Reed et Macagno (*Argumentation Schemes*, 2008) rassemblent une soixantaine de schémas avec leurs questions. Ce chapitre suit leur travail et celui de Perelman, en français et avec des exemples nouveaux.",
+          t: "Le projet de cataloguer les formes d'arguments est très ancien. Aristote dresse dans la *Rhétorique* (II, 23) une liste de vingt-huit **lieux** (*topoi*) d'où l'on tire des enthymèmes (le plus et le moins, le contraire, la cause, le temps, l'analogie, la définition…) ; Cicéron et Boèce les transmettent au Moyen Âge sous le nom de *loci* (voir « Construire un argument », histoire « les lieux, de l'Antiquité à Boèce »). Au XXᵉ siècle, Arthur Hastings (thèse de 1963) est le premier à associer à chaque mode de raisonnement des questions qui servent à l'évaluer. En 1958, Perelman et Olbrechts-Tyteca dressent leur grand inventaire des « techniques argumentatives » ; Manfred Kienpointner (1992) en propose un catalogue systématique ; van Eemeren et Grootendorst (1992) le réduisent à trois familles ; Douglas Walton (1996) fait de la **question critique** l'outil central, et Walton, Reed et Macagno (*Argumentation Schemes*, 2008) rassemblent une soixantaine de schémas avec leurs questions. Ce chapitre suit leur travail et celui de Perelman, en français et avec des exemples nouveaux.",
         },
         {
           b: "def",
@@ -63,7 +64,7 @@ export const schemas: Chapitre = {
         {
           b: "rem",
           titre: "schéma, garant et questions critiques",
-          t: "Dans le modèle de Toulmin, le garant est la règle de passage et la réfutation liste les circonstances d'exception. Un schéma est un garant **de type** (« les experts ont en général raison dans leur domaine ») accompagné d'une liste **standard** de réfutations possibles : ses questions critiques. Chaque QC est une exception à prévoir. Poser une QC, c'est donc ouvrir une coupure en puissance (voir le chapitre « La structure d'un argument ») ; y répondre, c'est refermer l'exception.",
+          t: "Dans le modèle de Toulmin, le garant est la règle de passage et la réfutation liste les circonstances d'exception. Un schéma est un garant **de type** (« les experts ont en général raison dans leur domaine ») accompagné d'une liste **standard** de réfutations possibles : ses questions critiques. Chaque QC est une exception à prévoir. Poser une QC, c'est donc ouvrir une attaque en puissance, le plus souvent une coupure (le chapitre « La structure d'un argument » montre qu'une QC peut aussi préparer une sape ou une réfutation) ; y répondre, c'est refermer l'exception.",
         },
         {
           b: "h",
@@ -92,7 +93,7 @@ export const schemas: Chapitre = {
           items: [
             { titre: "Perelman et Olbrechts-Tyteca (1958)", t: "Les arguments **quasi logiques** (ils imitent la logique ou les mathématiques : contradiction, transitivité, règle de justice), ceux **fondés sur la structure du réel** (liaisons de succession, comme la cause et l'effet, et de coexistence, comme la personne et ses actes), ceux qui **fondent la structure du réel** (exemple, illustration, modèle, analogie). S'y ajoutent les **dissociations** de notions." },
             { titre: "van Eemeren et Grootendorst (1992)", t: "Trois familles seulement, selon la relation que l'argument invoque : le **symptôme** (argumentation symptomatique : un trait signale une propriété, par exemple le signe, l'autorité, la classification), la **cause** (argumentation causale, y compris pratique), la **comparaison** (analogie, précédent). Beaucoup de schémas de Walton se rangent sous l'une de ces trois." },
-            { titre: "Walton, Reed et Macagno (2008)", t: "Une soixantaine de schémas groupés par nature : fondés sur la **source** (expert, témoin, ad hominem), sur la **ressemblance** (analogie, exemple, précédent), sur les **causes** (cause, signe, conséquences, pente glissante), sur la **pratique** (but et moyen, valeurs, gaspillage), sur les **règles** (règle établie, exception). Ce chapitre suit un ordre voisin." },
+            { titre: "Walton, Reed et Macagno (2008)", t: "Une soixantaine de schémas, chacun avec ses questions critiques, et une classification en **trois groupes** (le raisonnement, les sources, les règles appliquées aux cas), détaillée plus bas. Ce chapitre, lui, regroupe les schémas par ce qui fait leur force : la **source**, la **ressemblance**, les **signes et les causes**, l'**action**, les **règles et les personnes**." },
           ],
         },
         {
@@ -102,7 +103,7 @@ export const schemas: Chapitre = {
         },
         {
           b: "p",
-          t: "Le catalogue de Walton, Reed et Macagno (2008) range les schémas en **trois groupes**, qui font treize catégories au total. Ce chapitre suit un ordre voisin sans le nommer ; la classification d'origine reste utile pour retrouver un schéma.",
+          t: "La classification de Walton, Reed et Macagno (2008) compte **trois groupes** et treize catégories en tout. Ce chapitre ne suit pas cet ordre, mais la classification reste utile pour retrouver un schéma dans leur catalogue.",
         },
         {
           b: "cartes",
@@ -126,14 +127,14 @@ export const schemas: Chapitre = {
           "L'opinion d'expert",
           "E est un expert dans le domaine D ; A relève de D ; E affirme A ; donc A est (présomptivement) vrai. Le chapitre « La structure d'un argument » en donne les six questions critiques (expertise, domaine, opinion, fiabilité personnelle, cohérence avec les autres experts, preuves).",
           "« Une hydrologue de l'université affirme que cette digue supportera une crue centennale. » Expertise : elle a publié des études sur les ouvrages du même type. Domaine : la tenue d'une digue de terre relève de l'hydraulique et de la géotechnique ; si l'on avait demandé le coût des réparations, la question aurait changé. Opinion : a-t-elle dit « supportera » ou « devrait supporter si l'entretien est fait » ? Fiabilité : travaille-t-elle pour l'entreprise qui a construit la digue ? Cohérence : d'autres hydrologues, indépendants, contestent-ils ? Preuves : s'appuie-t-elle sur un calcul ou sur un coup d'œil ? Chaque réponse renforce ou affaiblit la conclusion.",
-          "Pour juger un expert sans l'être soi-même, Alvin Goldman (1999) propose cinq sources d'indices : (1) la qualité des arguments que l'expert avance, dans la mesure où tu peux les suivre ; (2) l'accord d'autres experts indépendants ; (3) l'avis de personnes qui jugent la compétence de l'expert (diplômes, comités de pairs) ; (4) ses intérêts et ses biais ; (5) son bilan passé (a-t-il eu raison dans des cas comparables ?). Les juridictions fixent des critères voisins : aux États-Unis, l'arrêt *Daubert* (1993) demande si la méthode est testable, soumise à la critique des pairs, de taux d'erreur connu et généralement admise.",
+          "Pour juger un expert sans l'être soi-même, Alvin Goldman (« Experts: Which Ones Should You Trust? », 2001) propose cinq sources d'indices : (1) la qualité des arguments que l'expert avance, dans la mesure où tu peux les suivre ; (2) l'accord d'autres experts indépendants ; (3) l'avis de personnes qui jugent la compétence de l'expert (diplômes, comités de pairs) ; (4) ses intérêts et ses biais ; (5) son bilan passé (a-t-il eu raison dans des cas comparables ?). Les juridictions fixent des critères voisins : aux États-Unis, l'arrêt *Daubert* (1993) demande si la méthode est testable, soumise à la critique des pairs, de taux d'erreur connu et généralement admise.",
           "Pour t'en servir : cite l'expert **avec son domaine**, dis ce qui garantit son expertise, indique que d'autres le confirment, et cite ses raisons plutôt que son titre. L'argument d'expert est plus fort quand il y a un **consensus** : un expert isolé est un indice, un consensus indépendant en est un bien meilleur. Il échoue quand on invoque un titre hors de son domaine, un expert payé par une partie, ou un expert contre le consensus de sa discipline (voir « appel à l'autorité » dans le " + SOPH + ").",
         ),
         schema(
           "La position pour savoir (et le témoignage)",
           "La source S est en position de savoir si A est vrai (elle a vu, entendu, eu accès aux documents) ; S affirme A ; donc A est vrai. Contrairement à l'expert, S ne sait pas par formation mais par sa **situation**.",
           "« Le gardien de nuit affirme que la porte de l'entrepôt était fermée à 22 h. » QC1 : était-il en position de le savoir ? Il était à son poste, à vingt mètres, mais la cour n'était pas éclairée. QC2 : est-il honnête et fiable ? Il n'a aucun intérêt dans l'affaire. QC3 : a-t-il bien affirmé cela, et en ces termes ? Il a dit « fermée », pas « verrouillée » : la nuance compte si la serrure est en cause. Pour un **témoin**, Walton ajoute : son récit est-il cohérent en lui-même ? Est-il cohérent avec les faits établis ? Avec les autres témoignages ? Y a-t-il un signe de partialité ?",
-          "Dans la **critique des transmetteurs** de la tradition islamique (ʿilm al-rijāl), on trouve des exigences de même nature : le rapporteur a-t-il eu accès à ce qu'il rapporte (continuité de la chaîne, ittiṣāl), est-il intègre (ʿadāla) et exact dans sa mémoire ou son écrit (ḍabṭ) ? La comparaison est indicative : les deux traditions ont trouvé les mêmes points de fragilité d'un témoignage. À mesure que la chaîne s'allonge, les questions se multiplient : le témoignage de seconde main exige qu'on interroge chaque maillon.",
+          "La **critique des transmetteurs** de la tradition islamique (ʿilm al-rijāl) pose à chaque rapporteur des questions de même nature (accès, intégrité, exactitude) : voir l'exemple « la critique des chaînes de transmission en islam » au chapitre « Évaluer un argument ». À mesure que la chaîne s'allonge, les questions se multiplient : le témoignage de seconde main exige qu'on interroge chaque maillon.",
           "Pour t'en servir : précise d'où la source tient son information, ce qu'elle a vu elle-même et ce qu'elle a appris d'un autre, et ce qui recoupe. Plusieurs témoins indépendants valent mieux qu'un seul répété. Il échoue quand la source n'était pas là, quand son récit est un on-dit, ou quand on présente une rumeur comme un témoignage direct (voir « appel à l'autorité » et « cueillette de cerises » dans le " + SOPH + ").",
         ),
         schema(
@@ -213,7 +214,7 @@ export const schemas: Chapitre = {
           "La définition",
           "Le terme G se définit par les conditions D1…Dn ; a satisfait D1…Dn ; donc a est G. C'est la classification appuyée sur une définition explicite. Perelman range la définition parmi les arguments quasi logiques : elle prétend établir une identité, comme en mathématiques.",
           "« Un mensonge est une affirmation que l'on sait fausse, faite pour tromper. Or Karim savait que le chiffre était faux et l'a donné pour tromper l'auditoire. C'est donc un mensonge. » QC1 : la définition est-elle reconnue (usage, dictionnaire, texte de loi) ou imposée pour l'occasion ? QC2 : tous les critères sont-ils bien remplis ? QC3 : la définition est-elle trop large ou trop étroite (une erreur de bonne foi serait-elle aussi un « mensonge » ? un silence trompeur échapperait-il ?) ? QC4 : une autre définition, aussi légitime, donnerait-elle un autre verdict ?",
-          "Distingue la définition **lexicale** (ce que le mot signifie dans l'usage), **stipulative** (qu'on fixe pour la discussion : légitime à condition de l'annoncer) et **persuasive** (celle qui, en décrivant, valorise ou déprécie : Stevenson, 1944). Dans une discussion, mets-toi d'accord sur les définitions **avant** de les appliquer à un cas contesté.",
+          "Distingue la définition **lexicale** (ce que le mot signifie dans l'usage), **stipulative** (qu'on fixe pour la discussion : légitime à condition de l'annoncer) et **persuasive** (celle qui, en décrivant, valorise ou déprécie : Stevenson, 1938, puis *Ethics and Language*, 1944). Dans une discussion, mets-toi d'accord sur les définitions **avant** de les appliquer à un cas contesté.",
           "Pour t'en servir : propose une définition que l'adversaire accepterait dans un cas sans enjeu. Elle échoue par la **définition persuasive** et le « vrai Écossais » : on change la définition pour sauver ou pour perdre le cas (voir le " + SOPH + ").",
         ),
       ],
@@ -251,7 +252,7 @@ export const schemas: Chapitre = {
           b: "ex",
           titre: "le diagnostic médical : raisonner de l'effet à la cause",
           t: [
-            "Poser un diagnostic à partir de symptômes, c'est raisonner de l'**effet à la cause** : « si la maladie M, alors le symptôme S ; or S ; donc M ». Pris tel quel, c'est une affirmation du conséquent, qui n'est pas valide : S peut avoir d'autres causes. Une irruption cutanée peut être une allergie, le contrecoup d'un traumatisme nerveux, ou une cause inconnue.",
+            "Poser un diagnostic à partir de symptômes, c'est raisonner de l'**effet à la cause** : « si la maladie M, alors le symptôme S ; or S ; donc M ». Pris tel quel, c'est une affirmation du conséquent, qui n'est pas valide : S peut avoir d'autres causes. Une éruption cutanée peut être une allergie, le contrecoup d'un traumatisme nerveux, ou une cause inconnue.",
             "Le raisonnement se corrige en **comparant les diagnostics concurrents** (c'est le diagnostic différentiel) : on cherche ce qui départage les causes possibles. La question critique est : y a-t-il une autre cause qui explique aussi le symptôme ? (Voir « Évaluer un argument », la meilleure explication.)",
           ],
         },
@@ -296,7 +297,7 @@ export const schemas: Chapitre = {
         schema(
           "La pente glissante",
           "Faire A0 est envisagé ; A0 conduira à A1, qui conduira à A2, et ainsi de suite jusqu'à An ; An est une catastrophe ; donc il ne faut pas faire A0. Walton distingue la pente **causale** (chaque pas cause le suivant), la pente par **précédent** (admettre A0 oblige à admettre A1 au nom de la cohérence), la pente par **vague** (aucune limite précise ne sépare A0 de An : c'est le paradoxe du tas, ou sorite) et la pente complète, qui mêle ces mécanismes.",
-          "« Si l'on autorise le téléphone en classe pour l'exercice du jour, bientôt les élèves l'utiliseront pour tout ; alors plus personne n'écoutera ; l'enseignement sera impossible. » Évaluation : chaque pas est-il établi ? Y a-t-il un arrêt possible (une règle claire : seulement quand le professeur le demande) ? Le point d'arrivée est-il bien ce que l'on craint ? Si on estime à 0,8 la probabilité de chacun des trois pas, la probabilité du résultat final est 0,8 × 0,8 × 0,8, soit environ 0,51 : des maillons assez probables s'accumulent en une conclusion bien moins probable.",
+          "« Si l'on autorise le téléphone en classe pour l'exercice du jour, bientôt les élèves l'utiliseront pour tout ; alors plus personne n'écoutera ; l'enseignement sera impossible. » Évaluation : chaque pas est-il établi ? Y a-t-il un arrêt possible (une règle claire : seulement quand le professeur le demande) ? Le point d'arrivée est-il bien ce que l'on craint ? Si on estime à 0,8 la probabilité de chacun des trois pas, la probabilité du résultat final est 0,8 × 0,8 × 0,8, soit environ 0,51 : des maillons assez probables s'accumulent en une conclusion bien moins probable (la règle est expliquée dans « Évaluer un argument », intertitre « Les chaînes : le produit des probabilités »).",
           "Eugene Volokh (2003) a recensé les mécanismes qui rendent la pente réelle : le **coût** de l'étape suivante baisse (on a déjà l'infrastructure), l'**attitude** change (ce qui choquait devient banal), les **coalitions** se forment (les intérêts qui profitent du premier pas militent pour le deuxième). Une pente glissante bien argumentée nomme le mécanisme. Les questions critiques : quels sont les maillons, et chacun est-il solide ? Peut-on s'arrêter en route (une règle, une institution, un seuil) ? L'issue est-elle vraiment mauvaise ?",
           "Pour t'en servir : décris le mécanisme du glissement, donne la probabilité de chaque pas, et dis où l'on ne pourrait plus s'arrêter. Il échoue en **pente glissante abusive** : on annonce la catastrophe sans soutenir aucun maillon (voir le " + SOPH + ").",
         ),
@@ -331,7 +332,7 @@ export const schemas: Chapitre = {
           "L'ignorance (quand l'absence de preuve compte)",
           "Si A était vrai, on le saurait (on aurait trouvé des traces) ; or on ne le sait pas (on a cherché sans rien trouver) ; donc A est (probablement) faux. Ses QC : la recherche a-t-elle été assez poussée pour que l'absence de résultat compte ? Si A était vrai, aurait-on **vraiment** pu le constater ? À qui revient la charge de la preuve dans ce dialogue ?",
           "« La fiche du patient ne mentionne aucune allergie ; or l'hôpital relève systématiquement les allergies à l'admission ; donc le patient n'a probablement pas d'allergie connue. » La prémisse « si le patient avait une allergie connue, elle serait notée » est plausible parce que le système de relevé est fiable. En revanche, « personne n'a prouvé que le fantôme n'existe pas, donc il existe » est un sophisme : aucune recherche n'aurait de toute façon pu le détecter. Le contraste entre les deux tient à la **sensibilité du test**.",
-          "La phrase « l'absence de preuve n'est pas la preuve de l'absence » est vraie sans nuance seulement quand la recherche n'aurait rien pu trouver. En termes bayésiens, si l'événement E (la preuve) est plus probable quand A est vrai que quand A est faux, l'absence de E **abaisse** la probabilité de A. Exemple : un test détecte la maladie dans 90 % des cas où elle est présente, et donne un faux positif dans 10 % des cas où elle est absente ; si la moitié des patients sont malades, un résultat négatif ramène la probabilité de maladie de 50 % à 10 %. L'absence de preuve est ici une évidence d'absence. L'argument d'ignorance est aussi la base de règles de procédure : « innocent jusqu'à preuve du contraire » **fixe** la charge de la preuve, sans prétendre que tout accusé est innocent.",
+          "La phrase « l'absence de preuve n'est pas la preuve de l'absence » est vraie sans nuance seulement quand la recherche n'aurait rien pu trouver. En termes bayésiens, si l'événement E (la preuve) est plus probable quand A est vrai que quand A est faux, l'absence de E **abaisse** la probabilité de A. Exemple : un test détecte la maladie dans 90 % des cas où elle est présente, et donne un faux positif dans 10 % des cas où elle est absente ; si la moitié des patients sont malades, un résultat négatif ramène la probabilité de maladie de 50 % à 10 %. L'absence de preuve est ici un indice d'absence. L'argument d'ignorance est aussi la base de règles de procédure : « innocent jusqu'à preuve du contraire » **fixe** la charge de la preuve, sans prétendre que tout accusé est innocent. La tradition théologique musulmane a formulé la même condition : pour Ibn Taymiyya et Ibn al-Qayyim, l'absence de preuve n'établit pas l'absence de la chose, sauf quand la preuve est **nécessairement liée** à la chose (*lāzim*), comme un événement que tous auraient eu des raisons de rapporter et que personne ne rapporte. Ce principe et son usage dans la controverse sont étudiés au chapitre « Méthodes analytiques et pensée islamique : kalām et falsafa relus » du domaine « Philosophie analytique » (espace « Philosophie »).",
           "Pour t'en servir : décris la recherche (ce qu'on a cherché, comment, avec quelle chance de trouver). Il échoue en **appel à l'ignorance** et en **renversement de la charge de la preuve** (voir le " + SOPH + ").",
         ),
       ],
@@ -361,6 +362,20 @@ export const schemas: Chapitre = {
           b: "rem",
           titre: "l'argument a fortiori",
           t: "L'argument *a fortiori* (« à plus forte raison ») étend une conclusion à un cas où la raison est plus forte. Deux sens : *a minori ad maius* (du moins au plus : si même le cas léger est interdit, le cas grave l'est à plus forte raison) et *a maiore ad minus* (du plus au moins : qui peut le plus peut le moins). Forme : si la condition C suffit pour le cas faible, elle suffit à plus forte raison pour le cas fort. La question critique : l'échelle invoquée est-elle bien celle qui compte pour le statut en cause ? (L'interdiction de fumer dans un hôpital ne s'étend aux cigares que si la raison de l'interdiction, la santé des patients, y est au moins aussi forte.) En manṭiq, c'est le *qiyās al-awlā* : voir le chapitre « Induction, analogie, absurde » de la logique « La logique arabe classique (manṭiq) ».",
+        },
+        {
+          b: "rem",
+          titre: "l'argument a contrario",
+          t: [
+            "L'argument **a contrario** (« par le contraire ») part d'une règle qui attache une conséquence à une condition, et conclut que, la condition manquant, la conséquence manque aussi, ou que la conséquence contraire s'applique. « Le permis est exigé pour conduire un véhicule à moteur ; un vélo n'a pas de moteur ; donc on peut le conduire sans permis. » Le droit en fait grand usage : Perelman le compte parmi les arguments propres au raisonnement juridique, dans la liste qu'il reprend de Giovanni Tarello (*Logique juridique*, 1976).",
+            "Sa validité tient à une seule question : la règle donne-t-elle une condition **suffisante**, ou une condition **nécessaire** ? Si elle dit seulement « si $p$, alors $q$ », passer de « non $p$ » à « non $q$ » est la négation de l'antécédent, une forme non valide. Si elle dit « $q$ **seulement si** $p$ » (« seuls les véhicules à moteur exigent un permis »), le passage est valide : c'est un modus tollens sur $q → p$. Toute la discussion porte donc sur la lecture de la règle : est-elle **limitative** (elle énumère les seuls cas visés) ou **indicative** (elle en cite quelques-uns) ?",
+            "Questions critiques : la règle est-elle limitative ? Sa raison d'être vaut-elle aussi pour le cas qu'elle ne mentionne pas (alors l'analogie plaide en sens inverse) ? Une autre règle couvre-t-elle ce cas ? L'a contrario et l'analogie tirent ainsi de la même règle des conclusions opposées : c'est le but de la règle qui les départage. En *uṣūl al-fiqh*, l'a contrario s'appelle *mafhūm al-mukhālafa* (le sens tiré de l'opposé) : la plupart des écoles l'admettent sous conditions, les ḥanafites le refusent en général pour les textes révélés ; son pendant, *mafhūm al-muwāfaqa*, recouvre l'a fortiori.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "a contrario n'est pas « par l'absurde »",
+          t: "Les deux noms se ressemblent, les raisonnements non. Le raisonnement **par l'absurde** suppose une thèse, en tire une contradiction et rejette la thèse (voir « Réfuter et répondre aux objections »). L'argument **a contrario** ne tire aucune contradiction : il passe d'une condition opposée à une conséquence opposée, et il n'est valide que si la règle est limitative.",
         },
         {
           b: "h",
@@ -432,6 +447,10 @@ export const schemas: Chapitre = {
         {
           b: "h",
           t: "Construire : choisir le schéma selon la question",
+        },
+        {
+          b: "p",
+          t: "Le chapitre « Construire un argument » a dit, pour chaque espèce de question, quels types d'appui conviennent (section « Les types d'appui »). On ne le répète pas : voici seulement les schémas qui y correspondent, avec le conseil propre à chacun.",
         },
         {
           b: "cartes",
@@ -631,7 +650,7 @@ export const schemas: Chapitre = {
       type: "nombre",
       question: "La moitié des patients sont atteints d'une maladie. Un test la détecte dans 90 % des cas où elle est présente et donne un faux positif dans 10 % des cas où elle est absente. Un patient a un résultat négatif. Quelle est, en pourcentage, la probabilité qu'il soit atteint ?",
       reponse: 10,
-      pourquoi: "P(négatif et malade) = 0,5 × 0,1 = 0,05 ; P(négatif et sain) = 0,5 × 0,9 = 0,45 ; donc P(malade | négatif) = 0,05 / 0,50 = 0,10, soit 10 %. L'absence de preuve (test négatif) abaisse la probabilité de 50 % à 10 % : c'est une évidence d'absence.",
+      pourquoi: "P(négatif et malade) = 0,5 × 0,1 = 0,05 ; P(négatif et sain) = 0,5 × 0,9 = 0,45 ; donc P(malade | négatif) = 0,05 / 0,50 = 0,10, soit 10 %. L'absence de preuve (test négatif) abaisse la probabilité de 50 % à 10 % : c'est un indice d'absence.",
     },
     qcm("e28", 4, ["methode"], "Quel est l'ordre de la méthode d'analyse d'un argument par les schémas ?", [
       o("Nommer le schéma, expliciter les prémisses, interroger par les QC, peser la force.", "C'est l'ordre logique : on ne peut interroger qu'un schéma identifié et explicité, ni peser avant d'avoir interrogé.", true),
@@ -709,10 +728,10 @@ export const schemas: Chapitre = {
       conclusion: "p",
       explication: "C'est l'affirmation du conséquent : le symptôme peut avoir d'autres causes. Le raisonnement de l'effet à la cause se corrige en comparant les diagnostics concurrents.",
     },
-    qcm("g4", 4, ["signe-cause"], "Un médecin conclut à une allergie d'après une seule irruption cutanée. Quelle question critique est la plus utile ?", [
-      o("Une autre cause (traumatisme nerveux, cause inconnue) explique-t-elle aussi cette irruption ?", "On raisonne de l'effet à la cause : la force du diagnostic dépend de l'élimination des causes concurrentes.", true),
+    qcm("g4", 4, ["signe-cause"], "Un médecin conclut à une allergie d'après une seule éruption cutanée. Quelle question critique est la plus utile ?", [
+      o("Une autre cause (traumatisme nerveux, cause inconnue) explique-t-elle aussi cette éruption ?", "On raisonne de l'effet à la cause : la force du diagnostic dépend de l'élimination des causes concurrentes.", true),
       o("Le médecin est-il célèbre ?", "La notoriété n'est pas une raison de croire ce diagnostic."),
-      o("L'irruption est-elle visible ?", "Qu'elle soit visible n'établit rien sur sa cause."),
+      o("L'éruption est-elle visible ?", "Qu'elle soit visible n'établit rien sur sa cause."),
     ]),
     qcm("g5", 2, ["ressemblance"], "Qu'est-ce que le *paradeigma* chez Aristote ?", [
       o("L'exemple, une induction rhétorique d'un cas à un cas semblable.", "On argue d'un cas particulier à un autre, sans passer par une règle universelle posée d'abord.", true),
@@ -730,5 +749,36 @@ export const schemas: Chapitre = {
       o("Qu'on ne peut rien conclure sur les autres lieux.", "Au contraire : l'argument a fortiori étend précisément l'interdiction aux lieux où la raison d'interdire est plus forte."),
     ]),
     vf("g8", 4, ["afortiori"], "« Qui peut le plus peut le moins » est un argument *a maiore ad minus*.", true, "On va du plus au moins : si l'on est autorisé à faire le plus, on l'est à plus forte raison pour le moins (attention : pas toujours, car le « moins » peut relever d'une autre règle)."),
+    vf("g9", 2, ["acontrario"], "L'argument a contrario est une forme de raisonnement par l'absurde.", false, "Le raisonnement par l'absurde tire une contradiction d'une thèse pour la rejeter. L'a contrario ne tire aucune contradiction : d'une condition opposée, il conclut à une conséquence opposée, et il n'est valide que si la règle est limitative."),
+    {
+      id: "g10",
+      niveau: 2,
+      notions: ["acontrario"],
+      type: "validite",
+      consigne: "Règle : « si un véhicule a un moteur ($p$), le permis est exigé ($q$) ». Ce vélo n'a pas de moteur. En s'en tenant à cette forme, peut-on conclure que le permis n'est pas exigé ?",
+      premisses: ["p → q", "¬p"],
+      conclusion: "¬q",
+      explication: "Non : c'est la négation de l'antécédent. Lue comme une condition suffisante, la règle ne dit rien des véhicules sans moteur ; une autre règle pourrait exiger un permis pour eux. L'a contrario suppose que la règle soit limitative.",
+    },
+    {
+      id: "g11",
+      niveau: 3,
+      notions: ["acontrario"],
+      type: "validite",
+      consigne: "Règle limitative : « le permis n'est exigé ($q$) que pour les véhicules à moteur ($p$) ». Ce vélo n'a pas de moteur. Peut-on conclure que le permis n'est pas exigé ?",
+      premisses: ["q → p", "¬p"],
+      conclusion: "¬q",
+      explication: "Oui : « $q$ seulement si $p$ » s'écrit $q → p$, et de $¬p$ on tire $¬q$ par modus tollens. Lue comme limitative, la règle rend l'a contrario valide.",
+    },
+    qcm("g12", 4, ["acontrario", "ressemblance"], "Un règlement dit : « Les chiens doivent être tenus en laisse dans le parc. » Un promeneur en conclut que son chat peut y courir librement. Quelle question faut-il poser d'abord ?", [
+      o("La règle est-elle limitative, ou sa raison d'être (la sécurité des enfants, la protection des oiseaux) vaut-elle aussi pour les chats ?", "Si la raison de la règle s'étend au chat, l'analogie plaide en sens inverse de l'a contrario : c'est le but de la règle qui départage.", true),
+      o("Le promeneur est-il un expert en règlements ?", "La question critique de l'expert n'a rien à faire ici : on discute la lecture d'une règle."),
+      o("Combien de chats fréquentent le parc ?", "Le nombre ne dit pas si la règle vise seulement les chiens ou tous les animaux."),
+    ]),
+    qcm("g13", 5, ["acontrario", "afortiori"], "Un panneau dit : « Il est interdit de marcher sur les pelouses », pour protéger les plantations. Lequel de ces raisonnements est le mieux fondé ?", [
+      o("« Donc, à plus forte raison, il est interdit de piétiner les massifs de fleurs. »", "C'est un a fortiori : la raison de l'interdiction (protéger les plantations) vaut plus encore pour des massifs fragiles.", true),
+      o("« Donc on peut marcher dans les massifs de fleurs, puisque ce ne sont pas des pelouses. »", "C'est un a contrario, qui supposerait la règle limitative ; or sa raison d'être s'étend aux massifs, ce qui le ruine."),
+      o("« On ne peut rien conclure sur les massifs. »", "On peut conclure : la raison de la règle s'y applique à plus forte raison, ce que l'a fortiori exploite."),
+    ]),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };
