@@ -28,6 +28,7 @@ export const resolution: Chapitre = {
     { id: "max-sat", nom: "MAX-SAT et réduction de 3-SAT à Max-2-SAT" },
     { id: "refutation-vide", nom: "Recherche d'une réfutation en partant de la clause vide" },
     { id: "refutation-conp", nom: "RÉFUTATION, coNP-complétude, borne 3ⁿ" },
+    { id: "non-redondante", nom: "Réfutation non redondante et arbre de valuations fermé : le même arbre" },
   ],
   sections: [
     {
@@ -39,20 +40,8 @@ export const resolution: Chapitre = {
           t: "Les méthodes précédentes (tables, arbres, déduction, séquents) travaillent sur des formules de forme quelconque. La **résolution** fait l'inverse : elle impose à toutes les formules une forme très simple et n'emploie en échange qu'**une seule règle**. Cette sobriété la rend facile à programmer, et c'est pourquoi elle est à l'origine de la démonstration automatique et des solveurs modernes.",
         },
         {
-          b: "def",
-          titre: "littéral et clause",
-          t: [
-            "Littéraux et clauses ont été définis au chapitre « Formes normales » ; la nouveauté ici est qu'une clause est vue comme un **ensemble** de littéraux : on l'écrit ${p, ¬q, r}$, pour $p ∨ ¬q ∨ r$. L'ordre et les répétitions ne comptent pas : ${p, q, p}$ est la même clause que ${p, q}$.",
-            "La **clause vide**, notée □ (le $⊥$ de ce chapitre-là), ne contient aucun littéral : □ n'est satisfaite par aucune valuation. Ce carré ne se confond pas avec le □ de la logique modale (la nécessité), qui est un opérateur placé devant une formule.",
-          ],
-        },
-        {
-          b: "def",
-          titre: "ensemble de clauses",
-          t: [
-            "Un **ensemble de clauses** S se lit comme la **conjonction** de ses clauses. Il est **satisfait** par une valuation quand chacune de ses clauses l'est, c'est-à-dire quand chaque clause contient au moins un littéral vrai. Il est **insatisfiable** s'aucune valuation ne le satisfait.",
-            "Deux cas limites à retenir : l'ensemble vide (aucune clause) est satisfait par toute valuation ; un ensemble qui contient □ n'est jamais satisfait.",
-          ],
+          b: "p",
+          t: "Rappel (chapitre « Formes normales », définition « la forme clausale, vue comme un ensemble d'ensembles ») : une clause est un ensemble de littéraux, ${p, ¬q, r}$ pour $p ∨ ¬q ∨ r$, et un **ensemble de clauses** S se lit comme leur conjonction ; il est satisfait quand chaque clause a un littéral vrai. Ici, la **clause vide** se note □ (et non $⊥$) : toujours fausse, elle ne se confond ni avec l'ensemble vide de clauses, toujours vrai, ni avec le □ de la logique modale.",
         },
         {
           b: "ex",
@@ -66,8 +55,7 @@ export const resolution: Chapitre = {
           items: [
             { titre: "Clause unitaire", t: "Un seul littéral : ${p}$. Elle **impose** la valeur de sa variable." },
             { titre: "Clause binaire", t: "Deux littéraux : ${¬p, q}$, qui est l'implication $p → q$. Les clauses binaires sont le domaine de 2-SAT." },
-            { titre: "Clause tautologique", t: "Elle contient un littéral et son opposé : ${p, ¬p, q}$. Toujours vraie, donc **inutile** : on peut la supprimer." },
-            { titre: "Clause subsumée", t: "Si C ⊆ D, la clause D est **subsumée** par C : toute valuation qui satisfait C satisfait D. On peut supprimer D sans changer la satisfiabilité de l'ensemble." },
+            { titre: "Clauses inutiles", t: "Une clause **tautologique**, comme ${p, ¬p, q}$, est toujours vraie. Une clause D qui contient une autre clause C (C ⊆ D) est **subsumée** par C : toute valuation qui satisfait C satisfait D. On peut supprimer les unes et les autres sans changer la satisfiabilité (chapitre « Formes normales », section « Obtenir une forme normale par transformations », « Nettoyer au fur et à mesure »)." },
           ],
         },
         {
@@ -96,6 +84,18 @@ export const resolution: Chapitre = {
       id: "regle",
       titre: "La règle de résolution",
       blocs: [
+        {
+          b: "p",
+          t: "L'idée tient en une phrase : si l'on sait « A ou B » et « non-A ou C », alors, que A soit vrai ou faux, B ou C l'est. La résolution **élimine** la lettre sur laquelle deux clauses s'opposent, et garde tout le reste.",
+        },
+        {
+          b: "ex",
+          titre: "une résolution dans la vie courante",
+          t: [
+            "Ce soir, Léa ira au cinéma ou au théâtre. Et si elle va au cinéma, elle dînera en ville. Notons $c$ : « Léa va au cinéma », $t$ : « elle va au théâtre », $d$ : « elle dîne en ville ». Les deux informations sont les clauses ${c, t}$ et ${¬c, d}$, car « si $c$, alors $d$ » s'écrit « non $c$, ou $d$ ».",
+            "Raisonne par cas sur $c$. Si Léa va au cinéma, elle dîne en ville : $d$. Si elle n'y va pas, elle va au théâtre : $t$. Dans les deux cas, $t$ ou $d$ est vrai. C'est la résolvante sur $c$ : ${t, d}$, « elle va au théâtre ou elle dîne en ville ». La lettre $c$, sur laquelle les deux clauses s'opposaient, a disparu.",
+          ],
+        },
         {
           b: "def",
           titre: "résolvante",
@@ -172,6 +172,17 @@ export const resolution: Chapitre = {
             "Pour établir $Γ ⊨ φ$ : ajoute $¬φ$ aux hypothèses.",
             "Mets toutes les formules en clauses.",
             "Cherche □ par résolution. Si tu l'obtiens, $Γ ⊨ φ$. Si la saturation s'arrête sans □, la conséquence est fausse et on lit un contre-exemple.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une réfutation pas à pas : qui viendra à la fête ?",
+          t: [
+            "On sait trois choses : si Alice vient à la fête, Bruno vient aussi ; Alice ou Chloé viendra ; Chloé ne viendra pas. Bruno viendra-t-il ? Notons $a$, $b$, $c$ : « Alice vient », « Bruno vient », « Chloé vient ».",
+            "**Étape 1 : nier la conclusion.** Pour montrer que Bruno vient, on suppose le contraire : ${¬b}$.",
+            "**Étape 2 : tout mettre en clauses.** ${¬a, b}$ (si Alice vient, Bruno vient), ${a, c}$, ${¬c}$ et ${¬b}$.",
+            "**Étape 3 : résoudre.** ${a, c}$ et ${¬c}$ donnent ${a}$ : Alice vient. Puis ${a}$ et ${¬a, b}$ donnent ${b}$ : Bruno vient. Enfin ${b}$ et ${¬b}$ donnent □.",
+            "**Étape 4 : conclure.** Supposer que Bruno ne vient pas mène à la clause vide, une contradiction : Bruno vient.",
           ],
         },
         {
@@ -286,9 +297,36 @@ export const resolution: Chapitre = {
           b: "ex",
           titre: "lire la réfutation dans l'arbre",
           t: [
-            "Reprenons l'ensemble ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$ et son arbre fermé à sept feuilles (ordre $p$, $q$, $r$). Les deux feuilles sous « $p$ faux, $q$ faux » ont pour témoins $p ∨ q ∨ ¬r$ et $q ∨ r$ : leur résolvante sur $r$ est $p ∨ q$. Sous « $p$ faux, $q$ vrai », la feuille a pour témoin $p ∨ ¬q$. On résout $p ∨ q$ et $p ∨ ¬q$ : on obtient ${p}$.",
+            "Reprenons l'ensemble ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$ et son arbre fermé à sept feuilles (ordre $p$, $q$, $r$), construit pas à pas au chapitre « La méthode des arbres », section « L'arbre des valuations ». Les deux feuilles sous « $p$ faux, $q$ faux » ont pour témoins $p ∨ q ∨ ¬r$ et $q ∨ r$ : leur résolvante sur $r$ est $p ∨ q$. Sous « $p$ faux, $q$ vrai », la feuille a pour témoin $p ∨ ¬q$. On résout $p ∨ q$ et $p ∨ ¬q$ : on obtient ${p}$.",
             "Sous « $p$ vrai », on obtient de même ${¬p ∨ q}$ (témoins $¬p ∨ ¬r$ et $q ∨ r$) et ${¬p ∨ ¬q}$ (témoins $¬p ∨ ¬r$ et $¬p ∨ ¬q ∨ r$), d'où ${¬p}$. Enfin ${p}$ et ${¬p}$ donnent □. Les sept feuilles, avec leurs six nœuds internes, se retrouvent telles quelles dans la réfutation : sept clauses de départ, six résolutions.",
           ],
+        },
+        {
+          b: "h",
+          t: "Dans l'autre sens : d'une réfutation à un arbre fermé",
+        },
+        {
+          b: "p",
+          t: "La preuve précédente transforme un arbre fermé en réfutation. La réciproque est vraie aussi, à une condition. Écrivons une réfutation comme un arbre : □ à la racine, une résolvante à chaque nœud interne, une clause de départ à chaque feuille. Le **pivot** d'un nœud interne est la lettre sur laquelle on y résout.",
+        },
+        {
+          b: "def",
+          titre: "réfutation non redondante",
+          t: "Une réfutation est **non redondante** si, le long de chaque branche (de la racine à une feuille), aucune lettre ne sert deux fois de pivot. Deux branches différentes peuvent, elles, résoudre sur la même lettre. Les réfutations que fabrique la preuve par les arbres sont non redondantes, puisqu'une branche d'arbre de valuations ne teste chaque lettre qu'une fois.",
+        },
+        {
+          b: "thm",
+          nom: "d'une réfutation non redondante à un arbre fermé",
+          t: "Dans une réfutation non redondante de $S$, étiquetons chaque nœud interne par son pivot $p$, et ses deux arêtes par « $p$ faux » (vers le fils qui contient $p$) et « $p$ vrai » (vers le fils qui contient $¬p$). On obtient un arbre de valuations (l'ordre des lettres peut changer d'une branche à l'autre) dont chaque feuille falsifie sa clause de $S$ : un arbre fermé, nœud pour nœud le même arbre que la réfutation.",
+          preuve: [
+            "On montre, de la racine vers les feuilles, que **tous les littéraux** de la clause d'un nœud sont faux sous la valuation partielle de ce nœud. À la racine, la clause □ n'a aucun littéral : il n'y a rien à montrer.",
+            "Soit un nœud interne, de pivot $p$ et de clause $C ∪ D$, dont les deux fils sont $C ∪ {p}$ et $D ∪ {¬p}$. Comme $p$ ne sert pas de pivot plus près de la racine (non-redondance), la valuation du nœud ne donne aucune valeur à $p$ ; et, par hypothèse de récurrence, toutes les lettres de $C ∪ D$ ont une valeur : $C ∪ D$ ne contient donc ni $p$ ni $¬p$. Le fils $C ∪ {p}$ reçoit « $p$ faux » : $p$ y est faux, et les littéraux de $C$, déjà faux, le restent. De même pour $D ∪ {¬p}$ avec « $p$ vrai ».",
+            "En arrivant aux feuilles, chaque clause de $S$ est falsifiée par la valuation de sa branche : c'est un nœud d'échec. ∎",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Sans la non-redondance, une même lettre pourrait recevoir deux valeurs sur une branche, et l'étiquetage ne serait plus une valuation. Avec elle, une réfutation non redondante et un arbre de valuations fermé sont le même objet, lu avec deux étiquetages : des clauses dans un cas, des valeurs dans l'autre. Une feuille peut toutefois être plus loin de la racine que nécessaire : si sa branche falsifie déjà une clause de $S$ plus haut, l'arbre coupé au premier échec est plus petit, et la preuve par les arbres en tire une réfutation plus courte. Enfin, comme une branche ne résout qu'une fois sur chaque lettre, une réfutation non redondante sur $n$ lettres a des branches d'au plus $n$ résolutions.",
         },
         {
           b: "h",
@@ -334,6 +372,7 @@ export const resolution: Chapitre = {
           t: [
             "R′₀ = (res) + (te) + (aff) : correct et complet pour la conséquence ; (res) seule suffit pour réfuter.",
             "Preuve par l'arbre : un nœud d'inférence se remplace par la résolvante de ses deux témoins ; l'arbre rétrécit.",
+            "Réciproque : une réfutation non redondante (aucun pivot répété sur une branche) se lit comme un arbre fermé ; c'est le même arbre, étiqueté autrement.",
             "Preuve par un modèle : on complète l'ensemble sans dériver □, et le modèle se lit sur les clauses unitaires.",
           ],
         },
@@ -350,7 +389,7 @@ export const resolution: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Suppression de tautologies et de clauses subsumées", t: "On élimine les clauses contenant $l$ et $¬l$, et celles qui contiennent une autre clause. Cela ne change pas la satisfiabilité, et réduit beaucoup l'espace de recherche. Complète." },
+            { titre: "Suppression de tautologies et de clauses subsumées", t: "On élimine, à chaque étape, les clauses inutiles de la section « Des formules aux clauses ». La satisfiabilité ne change pas, et l'espace de recherche se réduit beaucoup. Complète." },
             { titre: "Résolution unitaire", t: "Un des deux parents est toujours une clause unitaire. Chaque résolvante est plus courte que le parent non unitaire. Elle est **incomplète** en général, mais **complète pour les clauses de Horn**." },
             { titre: "Résolution d'entrée (input)", t: "Un des parents est toujours une clause de départ. Incomplète en général, mais complète pour les clauses de Horn : c'est le moteur de Prolog (résolution SLD)." },
             { titre: "Ensemble de support (Wos, Robinson et Carson, 1965)", t: "On sépare les clauses en un ensemble de départ, supposé satisfiable (les axiomes), et un ensemble de support (la négation de la conclusion et ce qui en découle). Un pas doit toujours utiliser une clause du support. Complète si l'ensemble de départ est satisfiable." },
@@ -388,13 +427,8 @@ export const resolution: Chapitre = {
           ],
         },
         {
-          b: "thm",
-          nom: "correction de l'algorithme",
-          t: "L'algorithme répond correctement. Si S est satisfiable, la valuation des marques en est le **plus petit** modèle ; elle est contenue dans tout autre modèle.",
-          preuve: [
-            "Toute variable marquée l'est parce qu'elle est un fait ou la conclusion d'une règle dont les prémisses sont marquées : par récurrence, elle est vraie dans **tout** modèle de S. Donc si un but a toutes ses variables marquées, aucun modèle ne le satisfait : S est insatisfiable.",
-            "Sinon, la valuation $m$ des marques satisfait S : chaque fait est marqué ; chaque règle dont les prémisses sont vraies voit sa conclusion marquée (sinon l'algorithme n'aurait pas terminé) ; chaque but contient une variable non marquée, donc un littéral négatif vrai. C'est un modèle, minimal par la remarque précédente.",
-          ],
+          b: "rem",
+          t: "Rappel : l'algorithme répond correctement, et la valuation des marques est le **plus petit** modèle de S quand il en a un (théorème « satisfiabilité d'un ensemble de Horn », chapitre « Formes normales », section « Horn : le modèle minimal comme plus petit point fixe »).",
         },
       ],
     },
@@ -411,6 +445,7 @@ export const resolution: Chapitre = {
           titre: "séparation par une lettre",
           t: [
             "Pour un ensemble de clauses $K$ et une lettre $x$, on note $K_{x←⊤}$ l'ensemble obtenu en supposant $x$ vrai : on supprime les clauses qui contiennent $x$ et on retire $¬x$ des autres. De même, $K_{x←⊥}$ suppose $x$ faux. Ce sont exactement les ensembles que la section suivante note S|$x$ et S|$¬x$.",
+            "Pourquoi ces deux gestes ? Supposer $x$ vrai, c'est remplacer $x$ par $⊤$ et $¬x$ par $⊥$. Une clause qui contient $⊤$ est vraie : on la supprime. Dans une autre, $⊥$ ne compte pas, puisque $φ ∨ ⊥ ≡ φ$ (le faux n'ajoute rien à une disjonction) : on l'efface. Si une clause perd ainsi tous ses littéraux, il reste la clause vide □.",
             "Dans les deux, la lettre $x$ a disparu. Et $K$ est satisfiable si et seulement si $K_{x←⊤}$ ou $K_{x←⊥}$ l'est : un modèle de $K$ donne $x$ vrai ou faux, et se restreint à l'un des deux.",
           ],
         },
@@ -427,10 +462,19 @@ export const resolution: Chapitre = {
           b: "ex",
           titre: "le cambriolage",
           t: [
-            "Trois lettres : $a$, $b$, $c$. Soit $K$ l'ensemble des six clauses ${a ∨ b ∨ c, ¬a ∨ ¬b ∨ ¬c, ¬a ∨ b ∨ c, b ∨ ¬c, a ∨ ¬b ∨ ¬c, c ∨ ¬b}$. Séparons d'abord sur $b$.",
+            "Trois lettres : $a$, $b$, $c$ (« $a$ est coupable », etc.). Soit $K$ l'ensemble des six clauses ${a ∨ b ∨ c, ¬a ∨ ¬b ∨ ¬c, ¬a ∨ b ∨ c, b ∨ ¬c, a ∨ ¬b ∨ ¬c, c ∨ ¬b}$ : ce sont, mises en clauses, les six règles du cambriolage du chapitre « Traduire le français en formules », section « Modéliser un petit monde : cohérence, énigmes, logigrammes ». Séparons d'abord sur $b$.",
             "$b$ vrai : on supprime les trois clauses qui contiennent $b$, et on retire $¬b$ des trois autres. Il reste ${¬a ∨ ¬c, a ∨ ¬c, c}$. $b$ faux : on supprime les trois clauses qui contiennent $¬b$ et on retire $b$ des autres : il reste ${a ∨ c, ¬a ∨ c, ¬c}$.",
             "Séparons ensuite sur $c$. Dans la branche « $b$ vrai », $c$ vrai laisse ${¬a, a}$ et $c$ faux laisse la clause vide (celle de $c$). Dans la branche « $b$ faux », $c$ vrai laisse la clause vide (celle de ${¬c}$) et $c$ faux laisse ${a, ¬a}$. Il reste à séparer sur $a$ dans les deux branches où ${a, ¬a}$ apparaît : on obtient la clause vide dans chacune.",
             "Les six feuilles contiennent toutes la clause vide : $K$ est insatisfiable. Avec l'ordre $a$, $b$, $c$, aucune branche ne s'arrêterait avant la profondeur 3 : huit feuilles, au lieu de six.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une séparation qui réussit",
+          t: [
+            "Soit $K$ = ${a ∨ b, ¬a ∨ c}$. Séparons sur $a$. Avec $a$ vrai, la première clause disparaît et la seconde devient ${c}$ ; avec $c$ vrai, il ne reste **aucune** clause : l'ensemble vide, satisfait par toute valuation. On a trouvé des modèles : $a$ et $c$ vrais, et $b$ quelconque, puisque la branche ne l'a jamais testé.",
+            "Avec $a$ faux, il reste ${b}$, et $b$ vrai donne de nouveau l'ensemble vide : $a$ faux, $b$ vrai, $c$ quelconque. Les branches « $c$ faux » (sous $a$ vrai) et « $b$ faux » (sous $a$ faux) finissent sur la clause vide : ce sont des échecs. Les deux réussites donnent chacune deux modèles, soit quatre en tout.",
+            "Retiens la différence : une feuille qui **contient** la clause vide est un échec ; une feuille **sans aucune clause** est une réussite, et les lettres qu'elle n'a pas testées restent libres.",
           ],
         },
         {
@@ -565,8 +609,8 @@ export const resolution: Chapitre = {
           b: "ex",
           titre: "trois façons de voir la même chose",
           t: [
-            "Sur l'ensemble de cinq clauses ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$, l'arbre de valuations fermé (ordre $p$, $q$, $r$), la réfutation par résolution de la section « Dériver toute conséquence » et l'exécution de la séparation nue sont un seul et même arbre à sept feuilles. Seules les étiquettes changent : une clause falsifiée dans l'arbre, la clause de départ aux feuilles de la réfutation (et une résolvante à chaque nœud interne), un ensemble contenant □ dans l'exécution de la séparation.",
-            "En général, une exécution de la séparation qui échoue (toutes ses feuilles contiennent □) et une réfutation sans résolution inutile le long d'une branche se lisent comme un arbre de valuations fermé.",
+            "Sur l'ensemble de cinq clauses ${p ∨ q ∨ ¬r, q ∨ r, ¬p ∨ ¬q ∨ r, ¬p ∨ ¬r, p ∨ ¬q}$, l'arbre de valuations fermé (ordre $p$, $q$, $r$), la réfutation par résolution de la section « Dériver toute conséquence » et l'exécution de la séparation nue sont un seul et même arbre à sept feuilles. Seules les étiquettes changent : une clause falsifiée dans l'arbre, la clause de départ aux feuilles de la réfutation (et une résolvante à chaque nœud interne), un ensemble contenant □ dans l'exécution de la séparation. Le raisonnement par cas qui a montré cet ensemble insatisfiable, au chapitre « Conséquence et équivalence », suivait déjà ces branches.",
+            "En général, une exécution de la séparation qui échoue (toutes ses feuilles contiennent □) se lit comme un arbre de valuations fermé, et une réfutation non redondante aussi (théorème « d'une réfutation non redondante à un arbre fermé », dans la section « Dériver toute conséquence »).",
           ],
         },
       ],
@@ -603,7 +647,7 @@ export const resolution: Chapitre = {
         },
         {
           b: "rem",
-          t: "Cette recherche n'a donc jamais besoin de revenir en arrière sur le choix de la lettre : une branche accumule un littéral par étape et s'arrête au plus à la profondeur du nombre de lettres. Elle rend la réfutation facile à **vérifier** branche par branche, ce qui est cohérent avec le fait que décider si un ensemble de clauses est réfutable est un problème coNP-complet (voir la section « Complexité de SAT en détail »).",
+          t: "Cette recherche n'a donc jamais besoin de revenir en arrière sur le choix de la lettre : une branche accumule un littéral par étape et s'arrête au plus à la profondeur du nombre de lettres. Elle rend la réfutation facile à **vérifier** branche par branche, ce qui est cohérent avec le fait que décider si un ensemble de clauses est réfutable est un problème coNP-complet (voir la section « Complexité de SAT en détail »). Vue comme le travail d'une machine de Turing alternante, cette recherche choisit la lettre (un choix existentiel, rendu inutile par l'inversibilité) puis explore les deux prémisses (un choix universel) : c'est la situation de la recherche de preuve en séquents, analysée au chapitre « Le calcul des séquents » (section « Le calcul monolatère (Schütte, Tait) »), avec la même conclusion.",
         },
       ],
     },
@@ -912,6 +956,18 @@ export const resolution: Chapitre = {
       pourquoi: "La réponse est la même quelle que soit la lettre : $K$ est satisfiable si et seulement si l'une des deux moitiés l'est. Seule la **taille** de l'arbre dépend du choix.",
     },
     {
+      id: "r74",
+      niveau: 1,
+      notions: ["resolvante"],
+      type: "qcm",
+      question: "Le train part à l'heure ou il est en retard ; s'il est en retard, Marc rate sa correspondance. En clauses : ${h, e}$ et ${¬e, m}$. Que donne la résolution sur $e$ ?",
+      options: [
+        { t: "${h, m}$ : le train part à l'heure ou Marc rate sa correspondance", juste: true, pourquoi: "On retire $e$ et $¬e$ et on garde tout le reste. Par cas : si le train est en retard, Marc rate sa correspondance ; sinon, il part à l'heure." },
+        { t: "${m}$ : Marc rate sa correspondance", pourquoi: "Si le train part à l'heure, rien n'oblige Marc à rater sa correspondance : le littéral $h$ doit rester." },
+        { t: "${h}$ : le train part à l'heure", pourquoi: "Le train peut être en retard ; le littéral $m$ de la seconde clause doit rester dans la résolvante." },
+      ],
+    },
+    {
       id: "r42",
       niveau: 2,
       notions: ["mise-en-clauses"],
@@ -1093,6 +1149,35 @@ export const resolution: Chapitre = {
       affirmation: "La règle (te) a besoin d'une prémisse.",
       juste: false,
       pourquoi: "(te) donne ${p, ¬p}$ **sans prémisse**, pour n'importe quelle lettre $p$ : c'est un axiome, toujours vrai.",
+    },
+    {
+      id: "r75",
+      niveau: 2,
+      notions: ["refutation", "mise-en-clauses"],
+      type: "resolution",
+      formules: ["o → a", "o ∨ m", "¬m", "¬a"],
+      consigne: "Si le magasin est ouvert ($o$), Marc achète du pain ($a$) ; le magasin est ouvert ou Marc est malade ($m$) ; Marc n'est pas malade. Pour montrer que Marc achète du pain, on a ajouté la négation de la conclusion, $¬a$. Obtiens la clause vide.",
+    },
+    {
+      id: "r76",
+      niveau: 2,
+      notions: ["separation"],
+      type: "nombre",
+      question: "Combien de valuations de $a$, $b$, $c$ satisfont l'ensemble ${a ∨ b, ¬a ∨ c}$ ? Compte-les sur les branches réussies de la séparation sur $a$.",
+      reponse: 4,
+      pourquoi: "Sous « $a$ vrai », il faut $c$ vrai, et $b$ reste libre : deux valuations. Sous « $a$ faux », il faut $b$ vrai, et $c$ reste libre : deux valuations. Quatre en tout.",
+    },
+    {
+      id: "r77",
+      niveau: 2,
+      notions: ["separation", "clause"],
+      type: "qcm",
+      question: "Une branche de la séparation se termine sur l'ensemble **vide** de clauses. Que conclure ?",
+      options: [
+        { t: "L'ensemble de départ est satisfiable, et la branche en donne des modèles", juste: true, pourquoi: "Il ne reste aucune contrainte : les valeurs fixées sur la branche, complétées n'importe comment pour les autres lettres, satisfont l'ensemble." },
+        { t: "La branche est un échec", pourquoi: "L'échec, c'est une feuille qui contient la clause vide □. L'ensemble vide de clauses, lui, est satisfait par toute valuation." },
+        { t: "Il faut encore séparer sur les lettres qui restent", pourquoi: "Il n'y a plus de clause à satisfaire : les lettres non testées sont libres, et les séparer ne changerait rien au verdict." },
+      ],
     },
     {
       id: "r43",
@@ -1339,6 +1424,33 @@ export const resolution: Chapitre = {
       pourquoi: "Par correction et complétude de la résolution, dériver □ équivaut à être insatisfiable, et l'insatisfiabilité est le complémentaire de SAT.",
     },
     {
+      id: "r78",
+      niveau: 3,
+      notions: ["refutation", "mise-en-clauses"],
+      type: "resolution",
+      formules: ["¬(((p → q) → p) → p)"],
+      consigne: "La loi de Peirce par réfutation : sa négation donne trois clauses, et un seul pas de résolution suffit.",
+      explication: "Nier $((p → q) → p) → p$, c'est affirmer $(p → q) → p$ et $¬p$. La première donne les clauses ${p}$ et ${p, ¬q}$ ; avec ${¬p}$, un seul pas, sur $p$, mène à □. La même loi demande un raisonnement par l'absurde en déduction naturelle, et un succédent à deux formules en séquents.",
+    },
+    {
+      id: "r79",
+      niveau: 3,
+      notions: ["non-redondante"],
+      type: "vraifaux",
+      affirmation: "Dans une réfutation non redondante, deux branches différentes peuvent résoudre sur la même lettre.",
+      juste: true,
+      pourquoi: "La condition porte sur chaque branche prise à part : aucune lettre n'y sert deux fois de pivot. Dans l'arbre de valuations correspondant, deux branches différentes testent souvent la même lettre, et c'est normal.",
+    },
+    {
+      id: "r80",
+      niveau: 3,
+      notions: ["applications"],
+      type: "nombre",
+      question: "Pour coder l'énigme SEND + MORE = MONEY comme le cryptarithme du cours, avec une variable [L = i] pour chaque lettre L et chaque chiffre i de 0 à 9, combien faut-il de variables de cette sorte ?",
+      reponse: 80,
+      pourquoi: "Les lettres distinctes sont S, E, N, D, M, O, R, Y : huit. Huit lettres × dix chiffres = 80 variables, auxquelles s'ajoutent les retenues, colonne par colonne.",
+    },
+    {
       id: "r10",
       niveau: 4,
       notions: ["2sat", "resolvante"],
@@ -1530,6 +1642,27 @@ export const resolution: Chapitre = {
       question: "Combien de clauses non tautologiques (la clause vide comprise) peut-on écrire sur trois lettres, une lettre pouvant être absente, positive ou négative ?",
       reponse: 27,
       pourquoi: "3 choix par lettre, 3 × 3 × 3 = 27. C'est la borne 3ⁿ qui majore la saturation.",
+    },
+    {
+      id: "r81",
+      niveau: 4,
+      notions: ["non-redondante"],
+      type: "nombre",
+      question: "Une réfutation non redondante porte sur un ensemble de clauses écrit avec 4 lettres. Au plus combien de résolutions une branche, de la racine □ à une feuille, peut-elle compter ?",
+      reponse: 4,
+      pourquoi: "Chaque résolution d'une branche a un pivot différent, et il n'y a que 4 lettres : au plus 4 résolutions par branche, comme les 4 étages d'un arbre de valuations.",
+    },
+    {
+      id: "r82",
+      niveau: 4,
+      notions: ["non-redondante", "noeud-inference"],
+      type: "qcm",
+      question: "Pourquoi faut-il qu'une réfutation soit non redondante pour qu'on la lise comme un arbre de valuations fermé ?",
+      options: [
+        { t: "Sinon une même lettre pourrait recevoir deux valeurs sur une branche, et l'étiquetage ne serait plus une valuation", juste: true, pourquoi: "Chaque pivot fixe la valeur de sa lettre le long de la branche ; un second pivot sur la même lettre pourrait lui donner la valeur opposée." },
+        { t: "Sinon la réfutation ne serait pas correcte", pourquoi: "Une réfutation redondante est tout aussi correcte : chaque pas conserve la vérité. Elle est seulement plus longue que nécessaire." },
+        { t: "Sinon la réfutation ne finirait pas par □", pourquoi: "Toute réfutation finit par □, redondante ou non : la condition porte sur la forme des branches, pas sur la conclusion." },
+      ],
     },
     {
       id: "r41",

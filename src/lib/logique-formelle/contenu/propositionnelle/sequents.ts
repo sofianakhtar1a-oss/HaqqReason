@@ -22,6 +22,8 @@ export const sequents: Chapitre = {
     { id: "coupure-versions", nom: "Coupure à contexte partagé et à contextes séparés ; pourquoi elle est juste" },
     { id: "monolatere", nom: "Calcul monolatère (Schütte, Tait) : séquent à un côté, règles, multi-ensembles" },
     { id: "monolatere-meta", nom: "Calcul monolatère : terminaison, inversibilité, correction, complexité coNP" },
+    { id: "completude-recurrence", nom: "Complétude par récurrence sur les connecteurs (le cas →G en détail)" },
+    { id: "interpolant", nom: "Lire un interpolant dans une preuve sans coupure (méthode de Maehara)" },
   ],
   sections: [
     {
@@ -38,6 +40,15 @@ export const sequents: Chapitre = {
           t: [
             "Un **séquent** est une expression $Γ ⊢ Δ$, où $Γ$ (l'**antécédent**) et $Δ$ (le **succédent**) sont deux listes finies de formules, éventuellement vides. Les formules de $Γ$ sont les **hypothèses**, celles de $Δ$ les **conclusions possibles**.",
             "**Lecture :** si toutes les formules de $Γ$ sont vraies, alors **l'une au moins** des formules de $Δ$ est vraie. Autrement dit, $Γ ⊢ Δ$ équivaut à la formule « conjonction de $Γ$ implique disjonction de $Δ$ ».",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "lire un séquent à voix haute",
+          t: [
+            "Le signe $⊢$ d'un séquent se lit « sous les hypothèses …, l'une au moins des formules … ». Ainsi $p, q ⊢ r, s$ se lit : « si $p$ et $q$ sont vraies, alors $r$ ou $s$ l'est ».",
+            "Un exemple de la vie courante. Notons $p$ : « je vais à la plage » et $m$ : « je vais à la montagne ». Le séquent $p ∨ m ⊢ p, m$ se lit : « si je vais à la plage ou à la montagne, alors je vais à la plage, ou bien je vais à la montagne ». Il est valide : la virgule de droite dit exactement « ou ».",
+            "En revanche, $p ∨ m ⊢ p$ (« si je vais à la plage ou à la montagne, je vais à la plage ») n'est pas valide : je peux aller à la montagne. Le succédent à plusieurs formules permet d'affirmer « l'une ou l'autre » sans dire laquelle.",
           ],
         },
         {
@@ -203,6 +214,15 @@ export const sequents: Chapitre = {
         {
           b: "p",
           t: "Cette dernière preuve montre ce qui fait la force du succédent à plusieurs formules : le tiers exclu est démontrable en trois pas, sans artifice. Dans un calcul où le succédent n'a qu'une formule (celui de la logique intuitionniste, noté LJ), on ne peut pas poser $p$ et $¬p$ côte à côte à droite, et c'est ce qui sépare les deux logiques.",
+        },
+        {
+          b: "sequent",
+          s: "⊢ p → (q → p ∧ q)",
+          legende: "Deux fois →D, puis ∧D : les feuilles $p, q ⊢ p$ et $p, q ⊢ q$ sont des axiomes.",
+        },
+        {
+          b: "p",
+          t: "Lis-la de bas en haut. Pour prouver $p → (q → p ∧ q)$, →D fait passer $p$ à gauche : il reste $p ⊢ q → p ∧ q$. Une seconde fois, →D fait passer $q$ : $p, q ⊢ p ∧ q$. Enfin ∧D sépare les deux conjoints, et chacun figure déjà parmi les hypothèses : $p, q ⊢ p$ et $p, q ⊢ q$ sont des axiomes. Lue de haut en bas, la même preuve part de ces deux axiomes, les réunit par ∧D, puis fait passer $q$ et $p$ dans la conclusion par deux →D.",
         },
       ],
     },
@@ -384,6 +404,19 @@ export const sequents: Chapitre = {
           t: "Cette propriété donne au passage la **complétude** du calcul propositionnel, au sens du chapitre « Les systèmes axiomatiques » : si un séquent est valide, aucune feuille ouverte ne peut apparaître (elle fournirait un contre-exemple), donc toutes les feuilles sont des axiomes et on a trouvé une preuve. La correction est immédiate ici : les axiomes sont valides et chaque règle conserve la validité.",
         },
         {
+          b: "thm",
+          nom: "complétude, par récurrence sur les connecteurs",
+          t: "Tout séquent valide est démontrable dans G3. (Seconde preuve : elle montre comment la démonstration se construit, règle par règle.)",
+          preuve: [
+            "Récurrence **forte** sur le nombre d'occurrences de connecteurs du séquent : on suppose le résultat pour tous les séquents valides qui en ont moins. Une récurrence simple ne suffirait pas, car une prémisse peut perdre plusieurs connecteurs d'un coup.",
+            "*Base : aucun connecteur.* Le séquent ne contient que des variables, et peut-être $⊤$ ou $⊥$. S'il n'avait ni variable commune aux deux côtés, ni $⊥$ à gauche, ni $⊤$ à droite, la valuation qui rend vraies les variables de gauche et fausses celles de droite le falsifierait. Comme il est valide, c'est un axiome.",
+            "*Pas.* Le séquent contient une formule composée ; on la prend où elle est, sans avoir à la déplacer. Détaillons le cas où c'est une implication à gauche : le séquent s'écrit $Γ, φ → ψ ⊢ Δ$, et →G a pour prémisses $Γ ⊢ φ, Δ$ et $Γ, ψ ⊢ Δ$.",
+            "*La première prémisse est valide.* Soit une valuation qui rend vraies toutes les formules de $Γ$. Si elle rend $φ$ vraie, la prémisse est vraie sous elle. Sinon, $φ$ est fausse, donc $φ → ψ$ est vraie : toutes les hypothèses du séquent de départ sont vraies, et, par sa validité, une formule de $Δ$ l'est aussi.",
+            "*La seconde prémisse est valide.* Soit une valuation qui rend vraies $Γ$ et $ψ$. Comme $ψ$ est vraie, $φ → ψ$ l'est aussi : par validité du séquent de départ, une formule de $Δ$ est vraie.",
+            "Les deux prémisses ont moins de connecteurs (la flèche a disparu, et chacune ne garde que $φ$ ou que $ψ$) : par hypothèse de récurrence, elles sont démontrables, et →G donne une preuve du séquent. Les autres règles se traitent de la même façon : c'est la réversibilité de la section « Deux présentations : G3 et LK », jointe à la récurrence. ∎",
+          ],
+        },
+        {
           b: "rem",
           t: "Il y a en général plusieurs contre-exemples : chaque feuille ouverte en donne au moins un (les variables absentes de la feuille restent libres). Le calcul des séquents et la méthode des arbres sont ici très proches : voir la dernière section.",
         },
@@ -420,6 +453,10 @@ export const sequents: Chapitre = {
           t: "En propositionnel, on obtient ce résultat plus simplement : G3 est complet **sans coupure** (on le voit avec la recherche de preuve), donc la coupure y est admissible. Le théorème de Gentzen garde toute son importance pour deux raisons : il s'étend à la logique du premier ordre, où la recherche ne s'arrête pas, et il a des conséquences conceptuelles.",
         },
         {
+          b: "rem",
+          t: "Éliminer la coupure ne veut pas dire que la coupure est inutile. Avec elle, certaines preuves sont **beaucoup plus courtes** : on sait par exemple que le principe des tiroirs (en propositionnel) a des preuves de taille polynomiale avec coupure, et seulement des preuves de taille exponentielle sans. Les lemmes sont des raccourcis efficaces ; les éliminer rend la preuve plus explicite, mais plus longue. Les résultats précis (Haken, Buss) sont au chapitre « Comparer les systèmes de preuve » (Métathéorie), section « La longueur des preuves ».",
+        },
+        {
           b: "h",
           t: "La propriété de la sous-formule",
         },
@@ -431,20 +468,39 @@ export const sequents: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Cohérence", t: "Le séquent vide $⊢$ n'a pas de preuve sans coupure : il n'est pas un axiome, et aucune règle logique ne le donne pour conclusion (elle introduit toujours un connecteur). Donc il n'est pas démontrable du tout, par le Hauptsatz : le calcul est cohérent. Gentzen a prolongé cette idée en 1936 pour prouver la cohérence de l'arithmétique de Peano, au prix d'une induction transfinie jusqu'à ε₀." },
+            { titre: "Cohérence", t: "Le séquent vide $⊢$ n'a pas de preuve sans coupure : il n'est pas un axiome, et aucune règle logique ne le donne pour conclusion (elle introduit toujours un connecteur). Donc il n'est pas démontrable du tout, par le Hauptsatz : le calcul est cohérent. Gentzen a prolongé cette idée en 1936 pour prouver la cohérence de l'arithmétique de Peano, au prix d'une induction transfinie jusqu'à ε₀. L'argument pour le premier ordre est au chapitre « Comparer les systèmes de preuve » (Métathéorie), section « La propriété de la sous-formule »." },
             { titre: "Recherche de preuve", t: "On n'a qu'un nombre fini d'options à chaque pas : celles que fournissent les formules du séquent. La coupure, qui demande d'inventer une formule, rendrait la recherche impossible. La sous-formule est ce qui rend l'automatisation possible." },
-            { titre: "Interpolation de Craig", t: "Une preuve sans coupure permet d'extraire, entre $Γ$ et $Δ$, une formule d'interpolation qui ne contient que des variables communes (méthode de Maehara) : si $φ → ψ$ est une tautologie, il existe $θ$ dont les variables sont communes à $φ$ et $ψ$ (avec $⊤$ ou $⊥$ s'il n'y en a aucune) telle que $φ → θ$ et $θ → ψ$ le soient." },
+            { titre: "Interpolation de Craig", t: "Si $φ ⊨ ψ$, une formule écrite avec leurs seules lettres communes fait le lien entre elles : c'est le théorème d'interpolation (chapitre « Conséquence et équivalence », section « Les propriétés de ⊨ »). Une preuve sans coupure de $φ ⊢ ψ$ en fournit une, qu'on lit dans la preuve elle-même (voir ci-dessous)." },
             { titre: "Analyticité", t: "Une preuve sans coupure est « analytique » : elle ne fait appel à rien d'extérieur à ce qu'elle démontre. C'est l'idée de preuve directe, sans détour." },
           ],
         },
         {
-          b: "rem",
-          t: "Éliminer la coupure ne veut pas dire que la coupure est inutile. Avec elle, certaines preuves sont **beaucoup plus courtes** : on sait par exemple que le principe des tiroirs (en propositionnel) a des preuves de taille polynomiale avec coupure, et seulement des preuves de taille exponentielle sans. Les lemmes sont des raccourcis efficaces ; les éliminer rend la preuve plus explicite, mais plus longue.",
+          b: "h",
+          t: "Lire un interpolant dans une preuve sans coupure",
+        },
+        {
+          b: "def",
+          titre: "la méthode de Maehara",
+          t: [
+            "Soit une preuve sans coupure de $φ ⊢ ψ$. Chaque formule de la preuve **vient** soit de $φ$, soit de $ψ$ : on suit sa trace de bas en haut, une sous-formule héritant de la provenance de la formule décomposée, même quand une négation la fait changer de côté. On calcule un **interpolant** pour chaque séquent, des feuilles vers la racine.",
+            "**Aux feuilles.** Un axiome a une même formule $χ$ des deux côtés. L'interpolant est $χ$ si l'occurrence de gauche vient de $φ$ et celle de droite de $ψ$ ; $¬χ$ dans le cas inverse ; $⊥$ si les deux viennent de $φ$ ; $⊤$ si les deux viennent de $ψ$. Pour un axiome dû à $⊥$ à gauche ou à $⊤$ à droite, on prend $⊥$ si cette constante vient de $φ$, $⊤$ si elle vient de $ψ$.",
+            "**Aux règles.** Une règle à une prémisse garde l'interpolant de sa prémisse. Une règle à deux prémisses prend la **disjonction** des deux interpolants si la formule décomposée vient de $φ$, et leur **conjonction** si elle vient de $ψ$.",
+            "À la racine, on obtient une formule $θ$ dont toutes les lettres sont communes à $φ$ et à $ψ$, avec $φ ⊨ θ$ et $θ ⊨ ψ$.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un interpolant, pas à pas",
+          t: [
+            "Prenons $p ∧ q ⊢ (q ∨ r) ∧ (p ∨ s)$. De bas en haut : ∧G donne $p, q ⊢ (q ∨ r) ∧ (p ∨ s)$, puis ∧D, sur une formule qui vient de la conclusion, ouvre deux branches.",
+            "Dans la première, ∨D donne $p, q ⊢ q, r$, un axiome sur $q$ : l'occurrence de gauche vient de l'hypothèse, celle de droite de la conclusion, donc l'interpolant est $q$. Dans la seconde, $p, q ⊢ p, s$ donne de même l'interpolant $p$.",
+            "En redescendant, ∨D ne change rien ; ∧D, qui portait sur une formule de la conclusion, réunit les deux par une conjonction : $q ∧ p$ ; ∧G ne change rien. L'interpolant est $q ∧ p$. On a bien $p ∧ q ⊨ q ∧ p$ et $q ∧ p ⊨ (q ∨ r) ∧ (p ∨ s)$, et ni $r$ ni $s$ n'y figurent.",
+          ],
         },
         {
           b: "histoire",
           titre: "Gentzen, 1934-1935",
-          t: "Gerhard Gentzen, alors étudiant de Bernays à Göttingen, publie en 1934-1935 les *Recherches sur la déduction logique*, où il introduit à la fois la déduction naturelle (systèmes NJ et NK) et le calcul des séquents (LJ et LK) ; il ne conserve ces derniers que pour pouvoir énoncer et prouver le Hauptsatz (« théorème principal »). Le nom « séquent » (*Sequenz*) est de lui. Gentzen est mort en 1945, en détention à Prague.",
+          t: "Gerhard Gentzen, alors étudiant de Bernays à Göttingen, publie en 1934-1935 les *Recherches sur la déduction logique*, où naît aussi la déduction naturelle (voir le chapitre « La déduction naturelle », histoire « Jaśkowski, Gentzen, Fitch »). C'est pour énoncer et prouver le Hauptsatz (« théorème principal ») qu'il y introduit le calcul des séquents, LK pour la logique classique et LJ pour la logique intuitionniste. Le nom « séquent » (*Sequenz*) est de lui. Gentzen est mort en 1945, en détention à Prague.",
         },
       ],
     },
@@ -563,6 +619,11 @@ export const sequents: Chapitre = {
         },
         {
           b: "rem",
+          titre: "le point de vue de la machine alternante",
+          t: "On peut décrire cette recherche avec une **machine de Turing alternante**, qui mêle deux sortes de choix : des choix **existentiels** (il suffit qu'une possibilité réussisse) et des choix **universels** (toutes doivent réussir). Choisir la formule à décomposer, c'est-à-dire la règle, est un choix existentiel ; choisir la prémisse à explorer est un choix universel, puisque toutes les prémisses doivent être prouvées. Chaque branche ayant une longueur linéaire, la recherche se fait en temps polynomial sur une telle machine, et l'on sait que ce temps-là équivaut à l'espace polynomial (AP = PSPACE, Chandra, Kozen et Stockmeyer, 1981) : c'est une première estimation, PSPACE. L'inversibilité fait mieux : le choix de la règle n'engage à rien, on le fait de façon déterministe, et il ne reste que des choix universels, ce qui donne coNP.",
+        },
+        {
+          b: "rem",
           t: "Ce n'est pas que SAT soit dans NP qui est remarquable (il y a bien plus simple : deviner une valuation). Le point est que la recherche de preuve en séquents a une complexité **optimale**, à la granularité de coNP près. Cela ne dit rien de la **taille** des preuves : le temps peut néanmoins être exponentiel, puisque l'arbre de preuve peut l'être.",
         },
         {
@@ -586,6 +647,16 @@ export const sequents: Chapitre = {
             { titre: "Déduction naturelle", t: "Les règles d'introduction correspondent, à peu près, aux règles à droite (→D est →I) et les règles d'élimination aux règles à gauche. NK a un seul côté droit (une formule) et traite les hypothèses à part ; dans LK, tout est dans le séquent. Le calcul des séquents est plus commode pour les recherches automatiques, la déduction naturelle pour écrire des preuves lisibles." },
             { titre: "Le calcul monolatère", t: "C'est la version de Schütte et de Tait, la plus économique : tout est à droite et trois règles suffisent (section « Le calcul monolatère »)." },
             { titre: "Résolution", t: "La résolution est un calcul des séquents où toutes les formules sont des clauses et où la seule règle est une coupure sur un littéral : elle recourt à la coupure, mais seulement sur des variables (voir le chapitre suivant)." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une même formule, plusieurs systèmes",
+          t: [
+            "Le système de preuve décide de la manière de faire les preuves. Compare deux formules.",
+            "**Le tiers exclu $p ∨ ¬p$.** En séquents : ∨D, puis ¬D, et l'on tombe sur l'axiome $p ⊢ p$ ; trois séquents, trouvés sans réfléchir. Dans le système de Łukasiewicz, $p ∨ ¬p$ abrège $¬p → ¬p$, une instance de $φ → φ$ : il faut les cinq lignes de la loi d'identité, et savoir quelle instance d'A2 choisir (chapitre « Les systèmes axiomatiques »).",
+            "**La formule $p → (q → p ∧ q)$.** En séquents : deux →D, un ∧D, deux axiomes ; cinq séquents en tout. Dans le système à onze schémas, c'est une instance de l'axiome A6 : une seule ligne. Dans celui de Łukasiewicz, où $p ∧ q$ abrège $¬(p → ¬q)$, il faut le théorème de la déduction et deux lemmes, la double négation et l'implication réfutée.",
+            "Ce qui est un axiome dans un système est un théorème laborieux dans un autre. Et les séquents, comme les arbres, donnent une méthode **mécanique** pour trouver la preuve, là où le système axiomatique demande de deviner. Le chapitre « Comparer les systèmes de preuve » (Métathéorie) fait la comparaison complète des systèmes, avec leurs traductions.",
           ],
         },
         {
@@ -682,6 +753,42 @@ export const sequents: Chapitre = {
         { t: "Le conditionnel", pourquoi: "C'est le rôle du ⊃ dans ces cours, non de la flèche." },
         { t: "La barre horizontale d'une règle", pourquoi: "La barre sépare prémisses et conclusion d'une règle ; ce n'est pas un connecteur, et elle ne s'écrit pas avec la flèche." },
       ],
+    },
+    {
+      id: "s61",
+      niveau: 1,
+      notions: ["sequent", "axiomes"],
+      type: "sequent",
+      s: "p ∨ m ⊢ p, m",
+      consigne: "« Si je vais à la plage ou à la montagne, alors je vais à la plage, ou bien à la montagne. » Prouve ce séquent.",
+      explication: "∨G donne deux séquents, $p ⊢ p, m$ et $m ⊢ p, m$ : ce sont deux axiomes. La virgule de droite dit « ou » : c'est pourquoi une seule règle suffit.",
+    },
+    {
+      id: "s62",
+      niveau: 2,
+      notions: ["sequent", "contre-exemple"],
+      type: "sequent",
+      s: "p ∨ m ⊢ p",
+      consigne: "« Si je vais à la plage ou à la montagne, je vais à la plage. » Ce séquent est-il valide ? Sinon, lis le contre-exemple sur la feuille ouverte.",
+      explication: "∨G donne $p ⊢ p$, un axiome, et $m ⊢ p$, une feuille ouverte : $m$ vrai et $p$ faux (je vais à la montagne) rendent l'hypothèse vraie et la conclusion fausse.",
+    },
+    {
+      id: "s63",
+      niveau: 2,
+      notions: ["liens", "recherche"],
+      type: "nombre",
+      question: "Combien de séquents, racine et feuille comprises, compte la preuve de $⊢ p → (q → p)$ trouvée de bas en haut ?",
+      reponse: 3,
+      pourquoi: "→D donne $p ⊢ q → p$, puis →D donne $p, q ⊢ p$, un axiome : trois séquents. Dans le système de Łukasiewicz, la même formule tient en une ligne, puisque c'est une instance de l'axiome A1.",
+    },
+    {
+      id: "s57",
+      niveau: 2,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "p ∧ q → r ⊢ p → (q → r)",
+      consigne: "L'exportation, sous la forme d'un séquent à une hypothèse.",
+      explication: "Deux →D font passer $p$ puis $q$ à gauche. →G sur $p ∧ q → r$ ouvre deux branches : l'une demande $p ∧ q$, que ∧D obtient de $p$ et de $q$ ; l'autre utilise $r$, et c'est un axiome. Ce séquent donne un sens de l'équivalence $(p ∧ q → r) ↔ (p → (q → r))$ ; l'autre sens se prouve de même.",
     },
     {
       id: "s36",
@@ -845,6 +952,15 @@ export const sequents: Chapitre = {
       affirmation: "L'énoncé $Γ ⊨ Δ$ affirme qu'il existe une preuve du séquent $Γ ⊢ Δ$.",
       juste: false,
       pourquoi: "$Γ ⊨ Δ$ est **sémantique** : toute valuation qui rend vraies les formules de $Γ$ en rend vraie une de $Δ$. L'existence d'une preuve est $Γ ⊢ Δ$ ; la correction et la complétude disent que les deux coïncident.",
+    },
+    {
+      id: "s64",
+      niveau: 2,
+      notions: ["interpolant"],
+      type: "validite",
+      premisses: ["q ∧ p"],
+      conclusion: "(q ∨ r) ∧ (p ∨ s)",
+      consigne: "La méthode de Maehara donne l'interpolant $q ∧ p$ pour $p ∧ q ⊢ (q ∨ r) ∧ (p ∨ s)$. Vérifie la seconde moitié de sa promesse : l'interpolant entraîne-t-il la conclusion ?",
     },
     {
       id: "s10",
@@ -1028,6 +1144,57 @@ export const sequents: Chapitre = {
       ],
     },
     {
+      id: "s58",
+      niveau: 3,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "q → r ⊢ (q → ¬r) → ¬q",
+      consigne: "Une réduction à l'absurde : si $q$ entraîne à la fois $r$ et $¬r$, alors $q$ est faux.",
+      explication: "→D, puis ¬D fait passer $q$ à gauche. Deux →G ferment alors toutes les branches : soit $q$ est des deux côtés, soit ¬G fait passer $r$ à droite, face au $r$ de gauche.",
+    },
+    {
+      id: "s59",
+      niveau: 3,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "⊢ (p → q) → ((p → (q → r)) → (p → r))",
+      consigne: "C'est l'axiome A2 du chapitre « Les systèmes axiomatiques », ses deux antécédents échangés. Prouve-le sans rien deviner.",
+      explication: "Trois →D font passer $p → q$, $p → (q → r)$ et $p$ à gauche ; trois →G ferment ensuite toutes les branches. Un système axiomatique pose ce schéma (ou A2) comme axiome ; ici, c'est un théorème qu'on obtient mécaniquement.",
+    },
+    {
+      id: "s60",
+      niveau: 3,
+      notions: ["regles", "recherche"],
+      type: "sequent",
+      s: "q → r ⊢ (p → q) → (p → r)",
+      consigne: "Si $q$ entraîne $r$, tout ce qui entraîne $q$ entraîne $r$.",
+      explication: "Deux →D, puis →G sur $q → r$ : une branche utilise $r$ (axiome) ; l'autre demande $q$, et →G sur $p → q$ la ferme. C'est le syllogisme hypothétique $p → q, q → r ⊢ p → r$ de la section « Chercher une preuve de bas en haut », dont une hypothèse a été passée à droite.",
+    },
+    {
+      id: "s65",
+      niveau: 3,
+      notions: ["liens"],
+      type: "qcm",
+      question: "Dans quel système la formule $p → (q → p ∧ q)$ se démontre-t-elle en une seule ligne ?",
+      options: [
+        { t: "Le système axiomatique à onze schémas, avec $∧$ et $∨$ primitifs", juste: true, pourquoi: "C'est une instance de son axiome A6, $φ → (ψ → (φ ∧ ψ))$ : la preuve est une ligne." },
+        { t: "Le système de Łukasiewicz", pourquoi: "La conjonction y est définie : la formule abrège $p → (q → ¬(p → ¬q))$, et il faut le théorème de la déduction et deux lemmes." },
+        { t: "Le calcul des séquents", pourquoi: "Il faut deux →D, un ∧D et deux axiomes : cinq séquents. Mais ils se trouvent sans rien deviner." },
+      ],
+    },
+    {
+      id: "s66",
+      niveau: 3,
+      notions: ["completude-recurrence", "g3"],
+      type: "qcm",
+      question: "Dans la preuve de complétude par récurrence, pourquoi la première prémisse de →G, $Γ ⊢ φ, Δ$, est-elle valide quand le séquent $Γ, φ → ψ ⊢ Δ$ l'est ?",
+      options: [
+        { t: "Si une valuation rend $Γ$ vraie et $φ$ fausse, elle rend $φ → ψ$ vraie, et le séquent de départ donne un $Δ$ vrai ; si $φ$ est vraie, la prémisse l'est déjà", juste: true, pourquoi: "C'est le raisonnement par cas sur la valeur de $φ$ : dans les deux cas, $φ$ ou une formule de $Δ$ est vraie." },
+        { t: "Parce que $φ$ est une sous-formule de $φ → ψ$", pourquoi: "Être une sous-formule ne dit rien de la validité : il faut raisonner sur les valuations." },
+        { t: "Parce que la règle →G est correcte", pourquoi: "La correction va des prémisses vers la conclusion. Ici il faut le sens inverse, de la conclusion vers les prémisses : c'est la réversibilité." },
+      ],
+    },
+    {
       id: "s16",
       niveau: 4,
       notions: ["regles", "recherche"],
@@ -1111,6 +1278,48 @@ export const sequents: Chapitre = {
       affirmation: "À chaque règle (∨) du calcul monolatère, la somme des profondeurs des formules du séquent baisse strictement.",
       juste: false,
       pourquoi: "Contre-exemple : $(a ∧ b) ∨ (c ∧ d)$ a pour profondeur 2 ; la prémisse a deux formules de profondeur 1, dont la somme reste 2. C'est le nombre d'occurrences de $∧$ et de $∨$ qui baisse strictement.",
+    },
+    {
+      id: "s67",
+      niveau: 4,
+      notions: ["completude-recurrence"],
+      type: "vraifaux",
+      affirmation: "Dans la preuve de complétude par récurrence sur le nombre de connecteurs, une récurrence simple, qui passe de n à n + 1, suffit.",
+      juste: false,
+      pourquoi: "Une prémisse peut perdre plusieurs connecteurs d'un coup : pour $Γ, φ → ψ ⊢ Δ$, la prémisse $Γ ⊢ φ, Δ$ perd la flèche et tous ceux de $ψ$. Il faut supposer le résultat pour **tous** les séquents qui ont moins de connecteurs : c'est une récurrence forte.",
+    },
+    {
+      id: "s68",
+      niveau: 4,
+      notions: ["interpolant", "sous-formule"],
+      type: "qcm",
+      question: "Pour $(p ∧ r) ∨ (q ∧ s) ⊢ p ∨ q$, la preuve sans coupure se divise par ∨G sur l'hypothèse ; ses deux branches finissent sur des axiomes, l'un en $p$, l'autre en $q$. Quel interpolant la méthode de Maehara donne-t-elle ?",
+      options: [
+        { t: "$p ∨ q$", juste: true, pourquoi: "∨G décompose une formule venue de l'hypothèse : on prend la disjonction des interpolants $p$ et $q$ de ses deux branches." },
+        { t: "$p ∧ q$", pourquoi: "La conjonction sert pour une formule venue de la conclusion. D'ailleurs $(p ∧ r) ∨ (q ∧ s)$ n'entraîne pas $p ∧ q$." },
+        { t: "$r ∨ s$", pourquoi: "$r$ et $s$ n'apparaissent pas dans la conclusion : un interpolant n'emploie que des lettres communes." },
+      ],
+    },
+    {
+      id: "s69",
+      niveau: 4,
+      notions: ["interpolant"],
+      type: "vraifaux",
+      affirmation: "Dans la méthode de Maehara, une règle à deux prémisses qui décompose une formule venue de l'hypothèse $φ$ réunit les deux interpolants par une conjonction.",
+      juste: false,
+      pourquoi: "C'est une disjonction : chaque branche traite un cas, et l'hypothèse garantit seulement que l'un des cas se produit. La conjonction sert pour une formule venue de la conclusion $ψ$, que les deux branches doivent établir ensemble.",
+    },
+    {
+      id: "s70",
+      niveau: 4,
+      notions: ["monolatere-meta"],
+      type: "qcm",
+      question: "Si l'on voit la recherche de preuve comme le travail d'une machine de Turing alternante, quel choix est **universel** (toutes les possibilités doivent réussir) ?",
+      options: [
+        { t: "Le choix de la prémisse à explorer, pour une règle à deux prémisses", juste: true, pourquoi: "Toutes les prémisses doivent être prouvées : c'est un « et ». C'est ce choix seul qui reste, et il place la prouvabilité dans coNP." },
+        { t: "Le choix de la formule à décomposer", pourquoi: "C'est un choix existentiel (une bonne possibilité suffirait), et l'inversibilité le rend même inutile : n'importe quel ordre convient." },
+        { t: "Le choix d'une valuation", pourquoi: "La recherche de preuve ne choisit aucune valuation : elle décompose des formules. La valuation n'apparaît qu'à la fin, lue sur une feuille ouverte." },
+      ],
     },
     {
       id: "s19",

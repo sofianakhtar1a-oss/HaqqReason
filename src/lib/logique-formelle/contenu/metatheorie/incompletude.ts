@@ -9,6 +9,7 @@ export const incompletude: Chapitre = {
   resume:
     "Premier et second théorèmes de Gödel, version de Rosser, théorème de Löb, conséquences pour le programme de Hilbert, et surtout ce que ces théorèmes ne disent pas.",
   notions: [
+    { id: "recit", nom: "Les deux théorèmes en image : la machine honnête et les étapes de la preuve" },
     { id: "completude-coherence", nom: "Cohérence, complétude, axiomatisation récursive : le vocabulaire des théorèmes" },
     { id: "premier-theoreme", nom: "Premier théorème d'incomplétude (Gödel 1931) et sa preuve" },
     { id: "g-vraie", nom: "La phrase de Gödel est vraie dans ℕ (si T est cohérente)" },
@@ -29,6 +30,57 @@ export const incompletude: Chapitre = {
   ],
   sections: [
     {
+      id: "recit",
+      titre: "Les deux théorèmes, racontés pas à pas",
+      blocs: [
+        {
+          b: "p",
+          t: "En deux phrases. **Premier théorème** : une théorie qui fait un peu d'arithmétique, et dont on peut vérifier mécaniquement les démonstrations, ne tranche pas toutes les questions qu'elle sait poser, si elle est cohérente. **Second théorème** : une telle théorie ne peut pas démontrer, par ses propres moyens, qu'elle est cohérente. Voici l'idée, d'abord en image, puis étape par étape ; les énoncés précis et les preuves viennent dans les sections suivantes.",
+        },
+        {
+          b: "ex",
+          titre: "une image : la machine honnête",
+          t: [
+            "Imagine une machine qui imprime, une à une, toutes les phrases qu'une théorie T démontre : elle essaie toutes les démonstrations possibles, des plus courtes aux plus longues, et imprime la dernière ligne de chacune. Suppose-la **honnête** : elle n'imprime que des phrases vraies.",
+            "Tends-lui la phrase P : « la machine n'imprimera jamais la phrase P ». Si la machine imprimait P, elle imprimerait une phrase fausse, puisque P affirme justement qu'elle ne sera pas imprimée : c'est exclu, la machine est honnête. Donc la machine n'imprimera jamais P. Mais c'est exactement ce que dit P : P est **vraie**, et la machine ne l'imprimera jamais.",
+            "Elle n'imprimera pas non plus la négation de P, qui est fausse. P est **indécidable** pour elle : une machine honnête qui sait parler d'elle-même laisse forcément de côté au moins une vérité.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Gödel transforme cette image en mathématiques. Il lui faut six pas :",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "**Coder.** Les formules et les démonstrations sont des suites finies de symboles ; on les numérote par des entiers (chapitre « Codage de Gödel et diagonalisation »). Parler d'une formule revient alors à parler d'un nombre.",
+            "**Dire « démontrable » en arithmétique.** « x est le numéro d'une démonstration de la formule de numéro y » est un calcul fini sur des nombres, que la théorie exprime par une formule Prf(x, y) ; « y est démontrable » devient Prov(y), c'est-à-dire ∃x Prf(x, y). La machine qui imprime les théorèmes est devenue une formule.",
+            "**Se désigner soi-même.** Le lemme diagonal fabrique une phrase G dont la théorie démontre qu'elle équivaut à ¬Prov(⌜G⌝) : « je ne suis pas démontrable ». Il n'y a pas de magie : G contient le chiffre d'un autre nombre, et un calcul, que la théorie sait faire, retombe sur le numéro de G.",
+            "**Conclure.** Si T démontrait G, elle démontrerait aussi Prov(⌜G⌝), car elle sait constater une démonstration qui existe, et ¬Prov(⌜G⌝), puisque G l'affirme : elle serait incohérente. Donc, si T est cohérente, T ne démontre pas G ; et G, qui dit précisément cela, est vraie.",
+            "**Et la négation de G ?** Pour que T ne démontre pas non plus ¬G, Gödel suppose un peu plus que la cohérence (l'ω-cohérence) ; Rosser a montré en 1936 qu'on peut s'en passer en changeant de phrase.",
+            "**Le second théorème.** Le raisonnement du quatrième pas, « si T est cohérente, alors T ne démontre pas G », se refait à l'intérieur de T. Si T démontrait sa propre cohérence, elle en tirerait G, ce qui est impossible. Donc T ne démontre pas sa propre cohérence.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "l'image n'est pas la preuve",
+          t: [
+            "Deux choses sont simplifiées dans l'image. D'abord, une phrase française qui parle d'elle-même ne dit rien de précis tant qu'on n'a pas fixé ce que sont « la machine » et « imprimer » ; Gödel construit l'auto-référence par le codage, sans aucune ambiguïté. Ensuite, l'image suppose la machine honnête, c'est-à-dire tous ses théorèmes vrais ; le théorème demande seulement que la théorie ne se contredise pas (la cohérence), une hypothèse bien plus faible et purement syntaxique.",
+            "Par ailleurs, G n'est pas le Menteur : « je suis fausse » mène à une contradiction, « je ne suis pas démontrable » n'en produit aucune (chapitre « Codage de Gödel et diagonalisation », section « Indéfinissabilité de la vérité : Tarski et le Menteur »). Ce que les théorèmes ne disent pas compte autant que ce qu'ils disent : la dernière section du chapitre passe en revue les contresens classiques.",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Premier théorème : une théorie cohérente, effective et assez riche laisse au moins une phrase indécidable ; la phrase de Gödel dit « je ne suis pas démontrable ».",
+            "Le codage fait des formules des nombres ; le lemme diagonal fabrique la phrase qui parle d'elle-même.",
+            "Second théorème : une telle théorie ne démontre pas sa propre cohérence, car elle en tirerait la phrase de Gödel.",
+          ],
+        },
+      ],
+    },
+    {
       id: "vocabulaire",
       titre: "Le vocabulaire : ce qu'on suppose, ce qu'on affirme",
       blocs: [
@@ -40,7 +92,7 @@ export const incompletude: Chapitre = {
           b: "def",
           titre: "théorie indépendante, récursivement axiomatisable",
           t: [
-            "Une phrase φ avec $T ⊬ φ$ et $T ⊬ ¬φ$ est dite **indépendante** de T (ou **indécidable** dans T). L'hypothèse du continu est ainsi indépendante de ZFC.",
+            "Une phrase φ avec $T ⊬ φ$ et $T ⊬ ¬φ$ est dite **indépendante** de T (ou **indécidable** dans T). L'hypothèse du continu est ainsi indépendante de ZFC. Une théorie est **incomplète** quand au moins une phrase de son langage en est indépendante.",
             "Une théorie T est **récursivement axiomatisable** si l'ensemble de ses axiomes est décidable : un algorithme reconnaît si une formule est un axiome (de manière équivalente, l'ensemble de ses théorèmes est récursivement énumérable).",
           ],
         },
@@ -53,11 +105,27 @@ export const incompletude: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "deux lettres, quatre théories",
+          t: [
+            "Prends un langage qui n'a que deux phrases de base, A et B (deux lettres propositionnelles), avec la logique propositionnelle.",
+            "La théorie {A} est **incomplète** : elle ne démontre ni B ni ¬B. Deux distributions de valeurs la satisfont, l'une avec B vraie, l'autre avec B fausse ; or ce qu'elle démontre est vrai dans les deux (correction).",
+            "La théorie {A, B} est **complète** : une seule distribution la satisfait (A et B vraies), donc toute phrase φ écrite avec A et B est vraie ou fausse sous cette distribution ; dans le premier cas {A, B} ⊨ φ, dans le second {A, B} ⊨ ¬φ, et la complétude de la logique propositionnelle donne une démonstration. La théorie {A, ¬B} est complète elle aussi : on peut compléter {A} de plusieurs façons (le procédé général, le lemme de Lindenbaum, est au chapitre « La complétude »).",
+            "La théorie {A, ¬A} démontre tout : elle « tranche » toutes les phrases, mais seulement parce qu'elle est incohérente. C'est pourquoi on ne parle de complétude que pour des théories cohérentes.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "incomplète n'est pas le contraire de cohérente",
+          t: "T est **incomplète** s'il existe une phrase φ telle que $T ⊬ φ$ **et** $T ⊬ ¬φ$ ; T est **incohérente** s'il existe une phrase φ telle que $T ⊢ φ$ **et** $T ⊢ ¬φ$. La négation de « incomplète » n'est pas « incohérente » : nier « il existe φ avec ni φ ni ¬φ démontrable » donne « pour toute φ, φ ou ¬φ est démontrable », c'est-à-dire « complète » (la négation d'un « et » est un « ou »). Les deux propriétés sont indépendantes : {A} est cohérente et incomplète, {A, B} cohérente et complète. Le premier théorème ne dit donc pas que les théories sont incohérentes : il suppose la cohérence et conclut à l'incomplétude.",
+        },
+        {
           b: "def",
           titre: "ω-cohérence et correction",
           t: [
             "Une théorie arithmétique T est **ω-incohérente** s'il existe une formule A(x) telle que T ⊢ ∃x A(x) et, pour **chaque** entier n, T ⊢ ¬A(n̄). Elle est **ω-cohérente** dans le cas contraire.",
             "Elle est **correcte** (ou *sound*) si tous ses théorèmes sont vrais dans ℕ.",
+            "Elle est **ω-complète** si, chaque fois qu'elle démontre A(n̄) pour **chaque** entier n, elle démontre aussi ∀x A(x). PA ne l'est pas : si elle est cohérente, elle démontre, pour chaque entier n, que n n'est pas le numéro d'une démonstration de sa phrase de Gödel, mais pas la phrase de Gödel, qui dit « aucun entier ne l'est » (section suivante). Ces notions, l'ω-modèle et la règle ω ne partagent que la lettre ω : voir le piège « quatre ω à ne pas confondre » du chapitre « Du troisième ordre à l'ordre ω » (logique « Second ordre et ordre supérieur »).",
           ],
         },
         {
@@ -82,9 +150,9 @@ export const incompletude: Chapitre = {
           b: "histoire",
           titre: "Kurt Gödel (1906-1978)",
           t: [
-            "Kurt Gödel naît en 1906 à Brno, alors en Autriche-Hongrie (aujourd'hui en Tchéquie). Il entre à l'université de Vienne en 1923, attiré à la fois par la physique, les mathématiques et la philosophie. Sa thèse, soutenue en 1929 sous la direction de Hans Hahn, répond à une question posée par Hilbert et Ackermann : c'est le théorème de complétude du calcul des prédicats. L'année suivante, il obtient les théorèmes d'incomplétude, publiés en 1931 dans « Sur les propositions formellement indécidables des *Principia Mathematica* et des systèmes apparentés ».",
-            "Après l'Anschluss de mars 1938, Gödel, qui n'est pas juif mais a fréquenté de nombreux collègues juifs et ne dissimule pas son indépendance d'esprit, est écarté de l'université de Vienne. Il quitte l'Autriche avec sa femme Adèle au début de 1940 et gagne les États-Unis par l'est : le Transsibérien, le Japon, puis le Pacifique jusqu'à San Francisco. Il arrive à Princeton, à l'Institute for Advanced Study, en mars 1940. Lors de son examen de naturalisation américaine, en 1948, Einstein est l'un de ses témoins : Gödel avait cru trouver dans la Constitution des États-Unis une faille logique qui permettrait de glisser vers la dictature, et voulut la signaler au juge ; ses témoins l'en dissuadèrent.",
-            "À Princeton, Gödel devient l'ami d'Einstein : les deux hommes font ensemble, presque chaque jour, le trajet vers l'Institut, jusqu'à la mort d'Einstein en 1955. Gödel se tourne alors davantage vers la philosophie et vers la relativité générale. Hypocondriaque, persuadé qu'on cherchait à l'empoisonner, il ne mangeait que ce que préparait son épouse. Quand Adèle fut hospitalisée, il cessa de s'alimenter et mourut en 1978, à 71 ans.",
+            "Kurt Gödel naît en 1906 à Brno, alors en Autriche-Hongrie (aujourd'hui en Tchéquie). Il entre à l'université de Vienne au milieu des années 1920, attiré à la fois par la physique, les mathématiques et la philosophie. Sa thèse, soutenue en 1929 sous la direction de Hans Hahn, répond à une question posée par Hilbert et Ackermann : c'est le théorème de complétude du calcul des prédicats. L'année suivante, il obtient les théorèmes d'incomplétude, publiés en 1931 dans « Sur les propositions formellement indécidables des *Principia Mathematica* et des systèmes apparentés ».",
+            "Après l'Anschluss de mars 1938, Gödel, qui n'est pas juif mais a fréquenté de nombreux collègues juifs et ne dissimule pas son indépendance d'esprit, est écarté de l'université de Vienne. Il quitte l'Autriche avec sa femme Adèle au début de 1940 et gagne les États-Unis par l'est : le Transsibérien, le Japon, puis le Pacifique jusqu'à San Francisco. Il arrive à Princeton, à l'Institute for Advanced Study, en mars 1940. En décembre 1947, à l'audience qui précède sa naturalisation américaine (il devient citoyen en 1948), il a pour témoins Einstein et l'économiste Oskar Morgenstern. Gödel croyait avoir trouvé dans la Constitution des États-Unis une faille logique qui permettrait d'y installer légalement une dictature, et il voulait en parler au juge ; ses témoins tentèrent de l'en dissuader, et le juge écourta la discussion.",
+            "À Princeton, Gödel devient l'ami d'Einstein : les deux hommes font ensemble, presque chaque jour, le trajet vers l'Institut, jusqu'à la mort d'Einstein en 1955. Gödel se tourne de plus en plus vers la philosophie ; en 1949, il publie aussi une solution des équations de la relativité générale, un univers en rotation où, en principe, on pourrait voyager dans son propre passé. Hypocondriaque, persuadé qu'on cherchait à l'empoisonner, il ne mangeait que ce que préparait son épouse. Quand Adèle fut hospitalisée, en 1977, il cessa de s'alimenter ; il mourut à Princeton en janvier 1978, à 71 ans.",
           ],
         },
         {
@@ -156,12 +224,22 @@ export const incompletude: Chapitre = {
           t: "Une théorie cohérente, complète et récursivement axiomatisable est décidable (chapitre « Décidabilité et calculabilité »). Le premier théorème en donne donc une conséquence : toute extension cohérente et récursivement axiomatisable de Q est **indécidable** (Tarski, Mostowski, Robinson, 1953). Comme Q est finiment axiomatisée, on en déduit aussi l'indécidabilité de la logique du premier ordre (Church, 1936).",
         },
         {
+          b: "rem",
+          titre: "une autre preuve, par le problème de l'arrêt",
+          t: "On peut aussi tirer l'incomplétude du théorème de Turing sur l'arrêt (chapitre « Décidabilité et calculabilité »). Soit T récursivement axiomatisable, contenant Q, et qui ne démontre aucune phrase Σ₁ fausse (c'est le cas si T est correcte). La phrase « la machine e s'arrête sur l'entrée n » est Σ₁ : si elle est vraie, Q la démontre. Si T était complète, on déciderait l'arrêt : on énumère les théorèmes de T jusqu'à rencontrer cette phrase ou sa négation. L'une des deux finit par venir (complétude), et elle dit vrai : la première parce que T ne démontre pas de phrase Σ₁ fausse, la seconde parce que, si la machine s'arrêtait, T démontrerait aussi la première et serait incohérente. Or l'arrêt n'est pas décidable. Cette preuve est courte, mais elle demande plus que la cohérence et ne désigne pas de phrase indécidable précise ; celle de Gödel et de Rosser n'exige que la cohérence et en construit une.",
+        },
+        {
           b: "h",
           t: "L'amélioration de Rosser",
         },
         {
           b: "p",
           t: "La preuve de Gödel pour $T ⊬ ¬G$ demande l'ω-cohérence. En 1936, J. B. Rosser a remplacé G par une phrase qui ne demande que la cohérence. Au lieu de « je ne suis pas démontrable », elle dit : « **pour toute démonstration de moi, il existe une démonstration plus courte de ma négation** ».",
+        },
+        {
+          b: "ex",
+          titre: "une course entre démonstrations",
+          t: "Range toutes les démonstrations de T par ordre de numéro, comme des coureurs qui franchissent la ligne l'un après l'autre. La phrase de Rosser R parie : « si une démonstration de R arrive un jour, une réfutation de R sera arrivée avant elle ». Si une démonstration de R arrivait au rang n, T vérifierait, sur la liste finie des rangs jusqu'à n, qu'aucune réfutation ne l'a devancée : elle démontrerait ¬R, en plus de R. Si une réfutation de R arrivait au rang n, T vérifierait sur les rangs jusqu'à n qu'aucune démonstration de R ne l'a devancée, et saurait que toute démonstration plus tardive serait devancée : elle démontrerait R, en plus de ¬R. Dans les deux cas T serait incohérente. Tout se joue sur des segments finis de la course, que T sait vérifier : la simple cohérence suffit, sans ω-cohérence.",
         },
         {
           b: "formule",
@@ -246,7 +324,7 @@ export const incompletude: Chapitre = {
         {
           b: "ex",
           titre: "une théorie qui croit à sa propre incohérence",
-          t: "Si T est cohérente, alors T + ¬Cons(T) est cohérente aussi. Sinon T + ¬Cons(T) démontrerait une contradiction, donc T ⊢ Cons(T) par réduction à l'absurde, ce qui contredit le second théorème. Cette théorie est donc cohérente tout en affirmant sa propre incohérence : elle est ω-incohérente (exemple de la section 1) et fausse dans ℕ. Elle illustre qu'une théorie cohérente peut démontrer des énoncés Σ₁ faux : la cohérence ne suffit pas à rendre Prov fidèle.",
+          t: "Si T est cohérente, alors T + ¬Cons(T) est cohérente aussi. Sinon T + ¬Cons(T) démontrerait une contradiction, donc T ⊢ Cons(T) par réduction à l'absurde, ce qui contredit le second théorème. Cette théorie est donc cohérente tout en affirmant sa propre incohérence : elle est ω-incohérente (exemple de la section « Le vocabulaire ») et fausse dans ℕ. Elle illustre qu'une théorie cohérente peut démontrer des énoncés Σ₁ faux : la cohérence ne suffit pas à rendre Prov fidèle.",
         },
         {
           b: "rem",
@@ -263,6 +341,29 @@ export const incompletude: Chapitre = {
         {
           b: "p",
           t: "Löb (1955) a généralisé le second théorème en répondant à une question de Henkin (1952) : que dire de la phrase H qui affirme sa propre démontrabilité, T ⊢ H ↔ Prov(⌜H⌝) ? Contrairement à la phrase de Gödel, elle ne contient pas de négation. On peut la croire indécidable ; elle est en réalité démontrable, c'est un corollaire du théorème suivant.",
+        },
+        {
+          b: "p",
+          t: "L'idée, en une phrase : une théorie ne peut se dire « si je démontre φ, alors φ est vraie » que pour les phrases φ qu'elle démontre déjà. Elle ne peut pas se faire confiance d'avance.",
+        },
+        {
+          b: "ex",
+          titre: "une image : la phrase qui promet la Lune",
+          t: [
+            "Prends une phrase φ quelconque, même absurde : « la Lune est en fromage ». Le lemme diagonal fabrique la phrase ψ : « si ψ est démontrable, alors la Lune est en fromage ». Suppose que T se fasse confiance pour φ, c'est-à-dire démontre « si la Lune est en fromage est démontrable, alors la Lune est en fromage ».",
+            "Raisonnons dans T. Supposons ψ démontrable. Alors « si ψ est démontrable, alors φ » l'est aussi, car c'est ψ elle-même ; et « ψ est démontrable » est démontrable, car T sait constater ce qu'elle démontre. En mettant les deux bout à bout, φ est démontrable ; par la confiance de T, φ est vraie. Nous avons ainsi établi, dans T, « si ψ est démontrable, alors φ » : c'est exactement ψ. Donc T démontre ψ, donc ψ est démontrable, et le même raisonnement donne φ.",
+            "Conclusion : si T se faisait confiance pour « la Lune est en fromage », elle démontrerait que la Lune est en fromage. Pour une phrase que T réfute, comme celle-ci, se faire confiance revient à dire « je ne la démontre pas », c'est-à-dire à affirmer sa propre cohérence : on retrouve le second théorème.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "Löb et le paradoxe de Curry",
+          t: "Ce raisonnement est celui du paradoxe de Curry, « si cette phrase est vraie, alors la Lune est en fromage », où « vrai » est remplacé par « démontrable » (chapitre « Le Menteur et ses variantes » de la logique « Paradoxes et vérité », section « Curry : un paradoxe sans négation »). Avec « vrai », on obtient une contradiction, puisque n'importe quelle phrase s'en déduit ; avec « démontrable », on obtient un théorème, parce que le passage « démontrable, donc vrai » n'est permis que là où T le démontre.",
+        },
+        {
+          b: "piege",
+          titre: "Löb ne dit pas que T doute de ses théorèmes",
+          t: "Si T est correcte, « si φ est démontrable, alors φ » est vraie dans ℕ pour toute phrase φ. Le théorème de Löb dit seulement que T ne peut pas **démontrer** cette confiance pour les phrases qu'elle ne démontre pas déjà. Pour la phrase $0 = 1$, c'est le second théorème : T ne démontre pas qu'elle ne démontre pas $0 = 1$.",
         },
         {
           b: "thm",
@@ -316,7 +417,8 @@ export const incompletude: Chapitre = {
           titre: "ω-modèle formel et satisfaction formalisée",
           t: [
             "Un **ω-modèle** est un modèle dont les entiers sont les entiers standard (chapitre « L'arithmétique formelle »). Pour parler d'un ω-modèle *à l'intérieur* d'un modèle U de l'arithmétique du second ordre, on se donne un prédicat binaire M(n, k) de U : l'ensemble M_k = {n : M(n, k)} est le k-ième ensemble « disponible ». Les variables d'individu parcourent les entiers de U et les variables d'ensemble parcourent les M_k : c'est un **ω-modèle formel**.",
-            "La **satisfaction formalisée** *Val_M(f, n, m)* dit : « la formule de code f est vraie quand ses variables libres d'individu et d'ensemble reçoivent les valeurs codées par les listes n et m ». On la définit par récurrence sur f : une égalité de termes est vraie quand les deux termes ont la même valeur ; X t est vraie quand M(valeur de t, valeur de X) ; une implication se traduit par une implication ; ∀x F est vraie quand F est vraie pour toute valeur k insérée à la place de x dans la liste n (une fonction d'insertion le fait proprement), et de même pour ∀X. Aucune clause ne quantifie sur des ensembles : *Val_M* est définissable au premier ordre, avec M pour paramètre, et elle est fausse pour tout entier qui ne code pas une formule.",
+            "La **satisfaction formalisée** *Val_M(f, n, m)* dit : « la formule de code f est vraie quand ses variables libres d'individu et d'ensemble reçoivent les valeurs codées par les listes n et m ». Deux fonctions récursives donnent la liste croissante des indices des variables libres de la formule de code f : vl₁(f) pour les variables d'individu, vl₂(f) pour les variables d'ensemble ; les listes n et m rangent les valeurs dans le même ordre. On définit *Val_M* par récurrence sur f : une égalité de termes est vraie quand les deux termes ont la même valeur ; X t est vraie quand M(valeur de t, valeur de X) ; une implication se traduit par une implication ; ∀xⱼ F est vraie quand F est vraie pour toute valeur k donnée à xⱼ, et de même pour ∀Xⱼ.",
+            "Pour donner une valeur à xⱼ, la fonction récursive ins(i, j, n, k) insère k dans la liste n à la place qui revient à xⱼ : juste avant le premier indice de la liste i = vl₁(⌜∀xⱼ F⌝) qui dépasse j, ou à la fin s'il n'y en a pas. Exemple : si x₅ est libre dans F et si les variables libres de ∀x₅ F sont x₂ et x₇, la liste de valeurs [a, b] devient [a, k, b], valeurs de x₂, x₅ et x₇ dans F. Aucune clause ne quantifie sur des ensembles : *Val_M* est définissable au premier ordre, avec M pour paramètre, et elle est fausse pour tout entier qui ne code pas une formule.",
           ],
         },
         {
@@ -446,12 +548,20 @@ export const incompletude: Chapitre = {
         },
         {
           b: "p",
-          t: "En 1936, Gerhard Gentzen démontre que PA est cohérente. Ce n'est pas en contradiction avec le second théorème : la preuve n'est pas formalisable dans PA. Elle utilise l'**induction transfinie** jusqu'à un certain ordinal.",
+          t: "En 1936, Gerhard Gentzen démontre que PA est cohérente. Ce n'est pas en contradiction avec le second théorème : la preuve n'est pas formalisable dans PA. Elle utilise l'**induction transfinie** jusqu'à un certain ordinal. (Les ordinaux, qui prolongent les entiers au-delà de l'infini, sont présentés au chapitre « Rappels de théorie des ensembles », section « Compter au-delà du fini : les ordinaux ».)",
+        },
+        {
+          b: "ex",
+          titre: "une descente qui finit toujours",
+          t: [
+            "Sur les entiers, une suite qui descend s'arrête toujours : 10, 7, 3, 0 ; on ne descend pas sans fin au-dessous de zéro. Les ordinaux ont la même propriété : toute suite strictement décroissante d'ordinaux est finie, même si un pas peut faire « remonter » d'aussi loin qu'on veut ce qui reste à parcourir. Partant de ω, on peut descendre d'un coup à 1 000 000, puis à 999 999… mais il faudra s'arrêter. Partant de ω + ω, on peut descendre à ω + 1 000, puis à ω, puis à un entier aussi grand qu'on veut : la descente est longue, mais toujours finie.",
+            "Gentzen attache à chaque démonstration un ordinal plus petit que ε₀, comme une mesure de sa complexité, et montre qu'une démonstration de $0 = 1$ pourrait toujours être remplacée par une autre, d'ordinal plus petit. La descente devant s'arrêter, on aboutirait à une démonstration de $0 = 1$ si simple qu'on voit qu'elle n'existe pas. Tout repose sur un principe : il n'y a pas de descente infinie au-dessous de ε₀. C'est ce principe, pour ε₀ tout entier, que PA ne démontre pas.",
+          ],
         },
         {
           b: "def",
           titre: "l'ordinal ε₀",
-          t: "L'ordinal ε₀ est la limite de la suite ω, ω^ω, ω^(ω^ω), ω^(ω^(ω^ω)), … C'est le plus petit ordinal ε tel que ω^ε = ε. Il est dénombrable ; on représente ses éléments (les ordinaux plus petits que ε₀) par des termes finis, sous forme normale de Cantor, de sorte que la relation d'ordre est décidable et même primitive récursive.",
+          t: "L'ordinal ε₀ (lire « epsilon zéro ») est la limite de la suite ω, ω^ω, ω^(ω^ω), ω^(ω^(ω^ω)), … C'est le plus petit ordinal ε tel que ω^ε = ε. Il est dénombrable ; on représente ses éléments (les ordinaux plus petits que ε₀) par des termes finis, sous forme normale de Cantor, de sorte que la relation d'ordre est décidable et même primitive récursive.",
         },
         {
           b: "thm",
@@ -465,6 +575,11 @@ export const incompletude: Chapitre = {
         {
           b: "p",
           t: "Gentzen montre, très concrètement, que la cohérence d'un système peut être **établie** par des moyens qui ne sont pas contenus dans lui. Le second théorème interdit l'auto-justification, pas la justification relative. La théorie « PRA + induction jusqu'à ε₀ » et la théorie PA ne sont d'ailleurs pas comparables : aucune ne contient l'autre.",
+        },
+        {
+          b: "piege",
+          titre: "une preuve de cohérence vaut ce que vaut son principe",
+          t: "La preuve de Gentzen convainc qui admet qu'il n'y a pas de descente infinie au-dessous de ε₀. Elle ne convaincra pas un sceptique qui doute de PA et doute aussi de ce principe. Elle ne rend pas la cohérence de PA « absolument certaine » : elle la ramène à un principe différent, que beaucoup jugent plus clair, mais qui n'est pas démontrable dans PA.",
         },
         {
           b: "cartes",
@@ -514,6 +629,14 @@ export const incompletude: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "six invités, deux couleurs",
+          t: [
+            "Le théorème de Ramsey, dans son plus petit cas : parmi six personnes, il y en a toujours trois qui se connaissent deux à deux, ou trois qui ne se connaissent pas deux à deux. Colorie en rouge les paires de personnes qui se connaissent, en bleu les autres : il existe toujours trois personnes dont les trois paires ont la même couleur, une partie **homogène**. Avec cinq personnes, ce n'est plus garanti.",
+            "Le théorème de Ramsey fini généralise : pour colorier les parties à n éléments d'un ensemble avec m couleurs et y trouver une partie homogène de taille k, il suffit que l'ensemble soit assez grand. Paris et Harrington demandent en plus que la partie homogène soit **relativement grande** : qu'elle ait au moins autant d'éléments que son plus petit élément. {3, 7, 9} l'est (trois éléments, et le plus petit vaut 3) ; {5, 6, 7} ne l'est pas (trois éléments, mais le plus petit vaut 5). Ce petit ajout suffit à faire sortir l'énoncé de PA.",
+          ],
+        },
+        {
           b: "p",
           t: "Le théorème de **Paris-Harrington** (1977) est du même genre. C'est un renforcement du théorème de Ramsey fini : pour tous n, k, m, il existe N tel que toute coloration des parties à n éléments de {0, …, N − 1} en m couleurs admet une partie homogène H de cardinal ≥ max(k, min H). Cet énoncé est vrai (il se déduit du théorème de Ramsey infini par compacité), et n'est pas démontrable dans PA. Il fut le premier exemple d'énoncé de combinatoire finie, sans référence à la logique, dont on ait établi qu'il est vrai mais indémontrable dans PA. D'autres suivront : le théorème de Kruskal fini (Friedman), ou le jeu de l'hydre de Kirby et Paris, équivalent au théorème de Goodstein. Ces énoncés sont de forme Π₂.",
         },
@@ -523,17 +646,7 @@ export const incompletude: Chapitre = {
         },
         {
           b: "p",
-          t: "Les énoncés de Goodstein et de Paris-Harrington sont indépendants de PA. Il en existe aussi d'indépendants de ZFC, qui portent sur la taille des infinis. Un ensemble infini est **dénombrable** s'il a autant d'éléments que ℕ ; ℕ, ℤ et ℚ ont le même cardinal, noté ℵ₀ (aleph zéro, d'après la première lettre de l'alphabet hébreu). Pour deux ensembles E et F, on note F^E l'ensemble des fonctions de E dans F : s'ils sont finis, il y en a Card(F)^Card(E). Avec F = {0, 1}, il y a 2^n fonctions de E dans F quand E a n éléments, d'où la notation **2^ℵ₀** pour le nombre de suites de 0 et de 1 indexées par ℕ, c'est-à-dire de parties de ℕ (voir le chapitre « Codage de Gödel et diagonalisation »). Ce cardinal est celui de ℝ, de [0, 1], de ℝ² et de ℂ, et il dépasse ℵ₀ (Cantor).",
-        },
-        {
-          b: "def",
-          titre: "l'hypothèse du continu",
-          t: "L'**hypothèse du continu** (HC) affirme qu'aucun cardinal infini ne s'intercale entre ℵ₀ et 2^ℵ₀. En notant ℵ₁ le plus petit cardinal strictement supérieur à ℵ₀, elle s'écrit ℵ₁ = 2^ℵ₀. Cantor la formule en 1878 ; Hilbert en fait, en 1900, le premier de ses vingt-trois problèmes.",
-        },
-        {
-          b: "thm",
-          nom: "Indépendance de l'hypothèse du continu (Gödel, 1938 ; Cohen, 1963)",
-          t: "Si ZF est cohérente, ZF ne démontre pas ¬HC (Gödel, 1938), et ne démontre pas HC (Cohen, 1963). Il en va de même pour ZFC. HC est donc indépendante de ZFC : on peut l'accepter ou la refuser sans contradiction.",
+          t: "Les énoncés de Goodstein et de Paris-Harrington sont indépendants de PA. Il en existe aussi d'indépendants de ZFC, qui portent sur la taille des infinis. Le plus célèbre est l'**hypothèse du continu** (HC) : aucun ensemble n'a une taille strictement comprise entre celle de ℕ, notée ℵ₀, et celle de ℝ, notée 2^ℵ₀ ; autrement dit, 2^ℵ₀ = ℵ₁. Cantor la formule en 1878, Hilbert en fait en 1900 le premier de ses vingt-trois problèmes, et elle est **indépendante** de ZFC : si ZFC est cohérente, elle ne démontre ni la négation de HC (Gödel, 1938) ni HC (Cohen, 1963). Les définitions, l'énoncé précis et les méthodes de Gödel et de Cohen sont au chapitre « Rappels de théorie des ensembles », section « Cardinaux, alephs et hypothèse du continu ».",
         },
         {
           b: "rem",
@@ -583,12 +696,12 @@ export const incompletude: Chapitre = {
         {
           b: "piege",
           titre: "« Gödel a montré que la logique est incomplète »",
-          t: "C'est l'inverse : la logique du premier ordre est complète (1929). L'incomplétude de 1931 concerne les *théories* arithmétiques : voir le piège de la section 1.",
+          t: "C'est l'inverse : la logique du premier ordre est complète (1929). L'incomplétude de 1931 concerne les *théories* arithmétiques : voir la section « Le vocabulaire » et le chapitre « La complétude ».",
         },
         {
           b: "piege",
           titre: "« Il suffit d'ajouter G aux axiomes »",
-          t: "Voir l'exemple de la section 2 : T + G a sa propre phrase de Gödel, et l'incomplétude est essentielle.",
+          t: "Voir l'exemple « ajouter G comme axiome ? » de la section « Le premier théorème d'incomplétude » : T + G a sa propre phrase de Gödel, et l'incomplétude est essentielle.",
         },
         {
           b: "piege",
@@ -604,7 +717,7 @@ export const incompletude: Chapitre = {
           b: "rem",
           titre: "vrai et démontrable : deux lectures philosophiques",
           t: [
-            "Les théorèmes eux-mêmes ne tranchent pas les philosophies des mathématiques ; ils les départagent seulement sur un point. On peut raisonner ainsi : (1) pour toute théorie T cohérente, effective et riche, G_T n'est pas démontrable dans T ; (2) G_T est pourtant vraie dans ℕ dès que T est cohérente ; donc (3) « vrai » dépasse « démontrable dans T », quelle que soit T. Les mathématiques ne sont pas un simple jeu d'écriture : la sémantique ne se réduit pas à la syntaxe, comme l'écrit Yourgrau.",
+            "Les théorèmes eux-mêmes ne tranchent pas les philosophies des mathématiques ; ils les départagent seulement sur un point. On peut raisonner ainsi : (1) pour toute théorie T cohérente, effective et riche, G_T n'est pas démontrable dans T ; (2) G_T est pourtant vraie dans ℕ dès que T est cohérente ; donc (3) « vrai » dépasse « démontrable dans T », quelle que soit T. Les mathématiques ne sont pas un simple jeu d'écriture : la vérité mathématique ne se réduit pas à la démonstration formelle. Le philosophe Palle Yourgrau le résume ainsi : « la syntaxe ne peut supplanter la sémantique » (*A World Without Time*, 2005, traduit en français sous le titre *Einstein/Gödel*). C'est une lecture, non un théorème.",
             "Lecture **platonicienne** : la vérité arithmétique existe indépendamment des systèmes qui tentent de la capturer. Objection **formaliste** : on peut refuser de parler de vérité dans ℕ et ne garder que la dérivabilité ; mais on ne peut plus alors dire pourquoi G_T paraît vraie, ni se limiter à un système T, puisque T + G_T en est un autre. Le théorème n'oblige pas à choisir.",
           ],
         },
@@ -999,15 +1112,6 @@ export const incompletude: Chapitre = {
       ],
     },
     {
-      id: "i35",
-      niveau: 2,
-      notions: ["continu"],
-      type: "nombre",
-      question: "Combien y a-t-il de fonctions d'un ensemble à 5 éléments dans {0, 1} ?",
-      reponse: 32,
-      pourquoi: "Chacun des 5 éléments reçoit indépendamment l'une des 2 valeurs : 2⁵ = 32. C'est le comptage qui justifie la notation 2^ℵ₀ pour les suites de 0 et de 1 indexées par ℕ.",
-    },
-    {
       id: "i36",
       niveau: 2,
       notions: ["continu"],
@@ -1156,6 +1260,144 @@ export const incompletude: Chapitre = {
       affirmation: "Le théorème de Rosser pour les ω-modèles (« si T a un ω-modèle, T + « T n'a pas d'ω-modèle » en a un ») est le théorème de Rosser de 1936 qui remplace l'ω-cohérence par la cohérence.",
       juste: false,
       pourquoi: "Faux. Le théorème de 1936 améliore le premier théorème de Gödel (la phrase R n'exige que la cohérence). Le résultat sur les ω-modèles, attribué à Rosser (1937, avec la ω-règle), est une variante sémantique du second théorème : l'énoncé est différent, et il est démontré ici à la manière de Krivine.",
+    },
+    {
+      id: "i50",
+      niveau: 1,
+      notions: ["recit"],
+      type: "qcm",
+      question: "Une machine honnête (elle n'imprime que des phrases vraies) imprime tous les théorèmes d'une théorie. On lui tend la phrase P : « la machine n'imprimera jamais P ». Que se passe-t-il ?",
+      options: [
+        { t: "La machine n'imprime jamais P, et P est vraie.", juste: true, pourquoi: "Si elle imprimait P, elle imprimerait une phrase fausse, ce que son honnêteté interdit. Elle ne l'imprime donc pas, et c'est exactement ce que P affirme : P est vraie." },
+        { t: "La machine imprime P, et P est fausse.", pourquoi: "Une machine honnête n'imprime jamais de phrase fausse : cette issue est exclue d'emblée." },
+        { t: "La machine imprime P, et P est vraie.", pourquoi: "Si P était imprimée, ce qu'elle affirme (ne jamais l'être) serait faux : P serait fausse, pas vraie." },
+        { t: "La machine s'arrête, car la phrase est contradictoire.", pourquoi: "P n'est pas contradictoire : elle est vraie et jamais imprimée. C'est toute la différence avec le Menteur." },
+      ],
+    },
+    {
+      id: "i51",
+      niveau: 2,
+      notions: ["recit", "premier-theoreme"],
+      type: "vraifaux",
+      affirmation: "Pour démontrer son premier théorème, Gödel doit supposer que la théorie ne démontre que des phrases vraies, comme la machine honnête de l'image.",
+      juste: false,
+      pourquoi: "Faux. L'image suppose l'honnêteté (la correction) pour rester simple. Pour que G ne soit pas démontrable, Gödel demande seulement la cohérence, une condition purement syntaxique bien plus faible ; pour que ¬G ne le soit pas non plus, il ajoute l'ω-cohérence, dont Rosser se passe.",
+    },
+    {
+      id: "i52",
+      niveau: 2,
+      notions: ["recit", "premier-theoreme"],
+      type: "qcm",
+      question: "Quel ingrédient permet à une phrase de l'arithmétique de parler de sa propre démontrabilité ?",
+      options: [
+        { t: "Le codage des formules par des nombres, avec le lemme diagonal.", juste: true, pourquoi: "Une fois les formules numérotées, « être démontrable » devient une propriété de nombres, et le lemme diagonal fournit une phrase qui s'applique cette propriété à elle-même." },
+        { t: "Un symbole spécial « je » ajouté au langage.", pourquoi: "Le langage de l'arithmétique n'a que 0, s, + et × ; l'auto-référence se construit par le codage, sans symbole nouveau." },
+        { t: "Un prédicat de vérité.", pourquoi: "Il n'en existe pas en arithmétique (Tarski) ; Gödel emploie la démontrabilité, qui, elle, s'exprime." },
+        { t: "Le passage au second ordre.", pourquoi: "Le premier ordre suffit : Prov est une formule du premier ordre." },
+      ],
+    },
+    {
+      id: "i53",
+      niveau: 2,
+      notions: ["completude-coherence"],
+      type: "qcm",
+      question: "Dans un langage qui n'a que deux lettres propositionnelles, A et B, laquelle de ces théories est complète ?",
+      options: [
+        { t: "{A, ¬B}", juste: true, pourquoi: "Une seule distribution de valeurs la satisfait (A vraie, B fausse) : toute phrase écrite avec A et B y prend une valeur fixée, et la théorie démontre cette phrase ou sa négation." },
+        { t: "{A}", pourquoi: "Elle ne tranche pas B : A vraie avec B vraie, et A vraie avec B fausse, la satisfont toutes deux." },
+        { t: "{A ∨ B}", pourquoi: "Trois distributions la satisfont ; elle ne tranche ni A ni B." },
+        { t: "{A → B}", pourquoi: "Trois distributions la satisfont (seule « A vraie, B fausse » est exclue) ; elle ne tranche ni A ni B." },
+      ],
+    },
+    {
+      id: "i54",
+      niveau: 3,
+      notions: ["completude-coherence", "contresens"],
+      type: "vraifaux",
+      affirmation: "« T est incohérente » est la négation de « T est incomplète ».",
+      juste: false,
+      pourquoi: "Faux. Incomplète : il existe φ avec $T ⊬ φ$ et $T ⊬ ¬φ$. La négation en est : pour toute φ, $T ⊢ φ$ ou $T ⊢ ¬φ$, c'est-à-dire « complète ». Incohérente veut dire qu'une phrase et sa négation sont démontrables. Une théorie peut être cohérente et incomplète, comme {A}, ou cohérente et complète, comme {A, B}.",
+    },
+    {
+      id: "i55",
+      niveau: 4,
+      notions: ["omega", "g-vraie"],
+      type: "vraifaux",
+      affirmation: "Si PA est cohérente, elle démontre, pour chaque entier n, que n n'est pas le numéro d'une démonstration de sa phrase de Gödel G ; elle démontre donc G.",
+      juste: false,
+      pourquoi: "Faux. Chaque cas numérique est démontrable (Prf est représentable), mais G dit « aucun entier n'est une démonstration de G », une phrase universelle que PA ne démontre pas (premier théorème). PA n'est pas ω-complète : démontrer chaque cas ne suffit pas à démontrer la généralité.",
+    },
+    {
+      id: "i56",
+      niveau: 3,
+      notions: ["rosser"],
+      type: "qcm",
+      question: "Pourquoi la phrase de Rosser n'a-t-elle besoin que de la cohérence de T, et non de son ω-cohérence ?",
+      options: [
+        { t: "Parce que chaque cas se ramène à vérifier une liste finie de démonstrations, celles de numéro au plus n, ce que T sait faire.", juste: true, pourquoi: "Dans la course entre démonstrations, tout se joue sur un segment fini : T vérifie qu'aucune démonstration concurrente n'est arrivée avant le rang n, sans avoir à parcourir une infinité de cas." },
+        { t: "Parce que la phrase de Rosser est démontrable dans T.", pourquoi: "Elle ne l'est pas : ni R ni ¬R n'est démontrable dans T." },
+        { t: "Parce que Rosser utilise un prédicat de vérité.", pourquoi: "Il n'en utilise aucun : seulement Prf et une comparaison de numéros." },
+        { t: "Parce que T est supposée correcte.", pourquoi: "C'est l'inverse : Rosser n'exige que la cohérence, hypothèse plus faible que la correction." },
+      ],
+    },
+    {
+      id: "i57",
+      niveau: 4,
+      notions: ["premier-theoreme"],
+      type: "qcm",
+      question: "La preuve de l'incomplétude par le problème de l'arrêt suppose T récursivement axiomatisable, contenant Q et complète. Quelle autre hypothèse lui faut-il, que la preuve de Gödel et Rosser n'exige pas ?",
+      options: [
+        { t: "Que T ne démontre aucune phrase Σ₁ fausse (c'est le cas si T est correcte).", juste: true, pourquoi: "Sinon la phrase trouvée en énumérant les théorèmes pourrait mentir : T pourrait affirmer qu'une machine s'arrête alors qu'elle tourne sans fin." },
+        { t: "Seulement que T soit cohérente.", pourquoi: "Une théorie cohérente peut démontrer des phrases Σ₁ fausses (PA + ¬Cons(PA) en est un exemple) : la réponse trouvée par l'énumération ne serait plus fiable." },
+        { t: "Que T soit décidable.", pourquoi: "On ne la suppose pas décidable : c'est la complétude, jointe à l'énumération des théorèmes, qui donnerait une décision de l'arrêt." },
+        { t: "Que T soit du second ordre.", pourquoi: "Le premier ordre suffit : « la machine e s'arrête sur l'entrée n » est une phrase Σ₁ de l'arithmétique." },
+      ],
+    },
+    {
+      id: "i58",
+      niveau: 3,
+      notions: ["lob"],
+      type: "qcm",
+      question: "T est cohérente, vérifie D1-D3 et ne démontre pas la phrase φ. Que peut-on dire de la phrase Prov(⌜φ⌝) → φ, « si φ est démontrable, alors φ » ?",
+      options: [
+        { t: "T ne la démontre pas.", juste: true, pourquoi: "Par le théorème de Löb, si T la démontrait, elle démontrerait φ, contre l'hypothèse." },
+        { t: "T la démontre, puisque T ne démontre pas φ.", pourquoi: "Ne pas démontrer φ ne donne pas à T le moyen de le savoir : de $T ⊬ φ$ on ne tire pas T ⊢ ¬Prov(⌜φ⌝)." },
+        { t: "Elle est fausse dans ℕ.", pourquoi: "Si T est correcte, elle est vraie dans ℕ, puisque son antécédent est faux ; c'est sa démontrabilité dans T qui échoue." },
+        { t: "Elle équivaut à φ dans T.", pourquoi: "Rien ne l'assure ; le théorème de Löb parle de démontrabilité, non d'équivalence." },
+      ],
+    },
+    {
+      id: "i59",
+      niveau: 4,
+      notions: ["lob"],
+      type: "vraifaux",
+      affirmation: "La preuve du théorème de Löb suit le paradoxe de Curry, avec « démontrable » à la place de « vrai » ; c'est parce que « démontrable, donc vrai » n'est pas un théorème de T pour toutes les phrases qu'on obtient un théorème et non une contradiction.",
+      juste: true,
+      pourquoi: "Vrai. Curry part de « si je suis vraie, alors φ » et du schéma de vérité pour tirer n'importe quelle φ : contradiction. Löb part de « si je suis démontrable, alors φ » ; le pas « démontrable, donc vrai » n'est permis que si T le démontre pour φ, d'où la forme conditionnelle du théorème.",
+    },
+    {
+      id: "i60",
+      niveau: 3,
+      notions: ["hilbert-gentzen"],
+      type: "vraifaux",
+      affirmation: "Une suite strictement décroissante d'ordinaux plus petits que ε₀ peut être infinie, si elle commence assez haut.",
+      juste: false,
+      pourquoi: "Faux. Toute suite strictement décroissante d'ordinaux est finie, quel que soit son point de départ : c'est la bonne fondation des ordinaux. Les preuves de Gentzen et de Goodstein reposent sur ce fait pour les ordinaux plus petits que ε₀ ; ce que PA ne démontre pas, c'est ce principe pour ε₀ tout entier.",
+    },
+    {
+      id: "i61",
+      niveau: 2,
+      notions: ["goodstein-ph"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Une partie finie H d'entiers est « relativement grande » quand elle a au moins autant d'éléments que son plus petit élément. Lesquelles de ces parties le sont ?",
+      options: [
+        { t: "{2, 9}", juste: true, pourquoi: "Deux éléments, et le plus petit vaut 2 : 2 ≥ 2." },
+        { t: "{3, 10, 11}", juste: true, pourquoi: "Trois éléments, et le plus petit vaut 3." },
+        { t: "{4, 5, 6}", pourquoi: "Trois éléments seulement, alors que le plus petit vaut 4." },
+        { t: "{1}", juste: true, pourquoi: "Un élément, et le plus petit vaut 1." },
+        { t: "{6, 7, 8, 9, 10}", pourquoi: "Cinq éléments, mais le plus petit vaut 6." },
+      ],
     },
   ]),
 };

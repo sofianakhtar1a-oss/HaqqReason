@@ -15,14 +15,14 @@ export const codage: Chapitre = {
     { id: "representabilite", nom: "Représentabilité des fonctions et relations récursives dans Q" },
     { id: "sigma1", nom: "Σ₁-complétude de Q" },
     { id: "prf-prov", nom: "Prédicat de preuve $Prf(x, y)$ et de prouvabilité $Prov(y)$" },
-    { id: "cantor", nom: "L'argument diagonal de Cantor" },
+    { id: "cantor", nom: "L'argument diagonal de Cantor (rappel) et le tableau de Gödel" },
     { id: "lemme-diagonal", nom: "Le lemme diagonal (point fixe)" },
     { id: "tarski", nom: "Indéfinissabilité de la vérité (Tarski)" },
     { id: "menteur", nom: "Le Menteur, formel et informel, et la phrase de Gödel" },
     { id: "boucles-bornees", nom: "Calculer sur les codes avec des boucles bornées (décodage, concaténation, axiomes)" },
     { id: "restes-chinois", nom: "Le théorème des restes chinois" },
     { id: "beta", nom: "La fonction β de Gödel et la représentation de la récursion" },
-    { id: "reels", nom: "Les réels et la diagonale de Cantor : ℝ n'est pas dénombrable" },
+    { id: "ensembliste", nom: "Coder les formules par des ensembles héréditairement finis (V_ω)" },
   ],
   sections: [
     {
@@ -39,12 +39,12 @@ export const codage: Chapitre = {
           t: [
             "En 1931, Kurt Gödel publie « Sur les propositions formellement indécidables des *Principia Mathematica* et des systèmes apparentés ». L'article inaugure une technique, l'**arithmétisation de la syntaxe**, qui sert encore partout : en théorie de la calculabilité, en théorie de la démonstration, en informatique théorique.",
             "Gödel travaille dans un système de type théorie des types. Aujourd'hui, on isole ce dont la preuve a vraiment besoin : une théorie arithmétique très faible, la théorie de Robinson **Q**, et des fonctions récursives. C'est ce cadre que suit le chapitre.",
-            "Coder les formules, les démonstrations et les programmes par des nombres, c'est ce que fait aujourd'hui tout ordinateur ; en 1931, l'idée est neuve. Gödel manie déjà des fonctions calculables (les fonctions récursives primitives) cinq ans avant la machine de Turing et le théorème d'indécidabilité de la logique du premier ordre (1936) : l'arithmétisation de la syntaxe est un précurseur de l'informatique.",
+            "Coder les formules, les démonstrations et les programmes par des nombres, c'est ce que fait aujourd'hui tout ordinateur ; en 1931, l'idée est neuve. Gödel manie déjà des fonctions calculables (les fonctions récursives primitives) cinq ans avant la machine de Turing et le théorème d'indécidabilité de la logique du premier ordre (1936, chapitre « Décidabilité et calculabilité ») : l'arithmétisation de la syntaxe est un précurseur de l'informatique.",
           ],
         },
         {
           b: "p",
-          t: "Le chapitre se déroule en quatre temps. On code les formules par des nombres (section 2). On montre que le calcul sur ces codes est expressible dans **Q** (section 3), ce qui permet de définir « x est la preuve de y » (section 4). On extrait de là le **lemme diagonal** (sections 5 et 6), moteur commun des résultats de Tarski, de Gödel, de Löb. Le chapitre suivant en tirera les théorèmes d'incomplétude ; celui d'après, la logique modale de la prouvabilité.",
+          t: "Le chapitre se déroule en quatre temps. On code les formules par des nombres. On montre que le calcul sur ces codes se fait par des boucles bornées et s'exprime dans **Q** (représentabilité, fonction β), ce qui permet de définir « x est la preuve de y ». On extrait de là, après un rappel de l'argument de Cantor, le **lemme diagonal**, moteur commun des résultats de Tarski, de Gödel, de Löb, et l'on démontre aussitôt celui de Tarski. Le chapitre suivant en tirera les théorèmes d'incomplétude ; celui d'après, la logique modale de la prouvabilité.",
         },
         {
           b: "rem",
@@ -63,7 +63,7 @@ export const codage: Chapitre = {
         },
         {
           b: "p",
-          t: "Le codage de Gödel n'est pas unique : n'importe quelle numérotation raisonnable convient. Pour pouvoir calculer à la main, on fixe une convention précise, et c'est elle qu'on emploiera dans les exemples et les exercices. Pour que le codage reste lisible, on écrit le successeur en préfixe sans parenthèses (s0, ss0), et on réserve les parenthèses aux opérations binaires : *(t + u)*, *(t × u)*.",
+          t: "Le codage de Gödel n'est pas unique : n'importe quelle numérotation raisonnable convient. Pour pouvoir calculer à la main, on fixe une convention précise, et c'est elle qu'on emploiera dans les exemples et les exercices. Pour que le codage reste lisible, on écrit le successeur en préfixe sans parenthèses (s0, ss0), et on réserve les parenthèses aux opérations binaires : *(t + u)*, *(t × u)*. D'autres manuels font d'autres choix : Peter Smith (*An Introduction to Gödel's Theorems*), par exemple, donne aux symboles des codes impairs (1 pour ¬, 3 pour ∧, et ainsi de suite jusqu'à 27 pour ×) et à la i-ième variable le code pair 2i, si bien que la parité d'un code dit d'un coup d'œil s'il désigne une variable. Tous ces codages se valent : seul compte qu'on sache coder et décoder par un calcul.",
         },
         {
           b: "cartes",
@@ -86,7 +86,7 @@ export const codage: Chapitre = {
           b: "def",
           titre: "numéro de Gödel d'une chaîne",
           t: [
-            "Soit p₁ = 2, p₂ = 3, p₃ = 5, p₄ = 7, p₅ = 11… la suite des nombres premiers. Le **numéro de Gödel** d'une chaîne de symboles de codes c₁, c₂, …, c_k est le nombre p₁^c₁ × p₂^c₂ × … × p_k^c_k. On le note ⌜e⌝ pour une chaîne e.",
+            "Soit p₁ = 2, p₂ = 3, p₃ = 5, p₄ = 7, p₅ = 11… la suite des nombres premiers. Le **numéro de Gödel** d'une chaîne de symboles de codes c₁, c₂, …, c_k est le nombre p₁^c₁ × p₂^c₂ × … × p_k^c_k. On le note ⌜e⌝ pour une chaîne e (lire « le numéro de Gödel de e » ; les signes ⌜ ⌝ s'appellent les coins de Quine).",
             "La chaîne vide reçoit le numéro 1 (produit vide).",
           ],
         },
@@ -122,7 +122,12 @@ export const codage: Chapitre = {
         },
         {
           b: "p",
-          t: "Une démonstration est une suite finie de formules. On la numérote par le même procédé, en prenant pour exposants les numéros des formules (tous ≥ 1) : le numéro de la suite (a₁, a₂, …, a_k) est 2^a₁ × 3^a₂ × … × p_k^a_k. Ainsi la suite (2, 1, 3) a pour numéro 2² × 3¹ × 5³ = 4 × 3 × 125 = **1 500**. Un même nombre peut donc être lu, selon le contexte, comme une chaîne de symboles ou comme une suite de nombres : ce qui compte, c'est que **tout objet syntaxique fini a un numéro, et que le numéro retrouve l'objet**.",
+          t: "Une démonstration est une suite finie de formules. On la numérote par le même procédé, en prenant pour exposants les numéros des formules (tous ≥ 1) : le numéro de la suite (a₁, a₂, …, a_k) est 2^a₁ × 3^a₂ × … × p_k^a_k. Ainsi la suite (2, 1, 3) a pour numéro 2² × 3¹ × 5³ = 4 × 3 × 125 = **1 500**. Le numéro d'une démonstration s'appelle parfois son **super-nombre de Gödel** : il est fait de numéros de formules, eux-mêmes faits de codes de symboles. Un même nombre peut donc être lu, selon le contexte, comme une chaîne de symboles ou comme une suite de nombres : ce qui compte, c'est que **tout objet syntaxique fini a un numéro, et que le numéro retrouve l'objet**.",
+        },
+        {
+          b: "piege",
+          titre: "deux étages à ne pas mélanger",
+          t: "Les exposants du numéro d'une formule sont des **codes de symboles** (de 1 à 10, ou au moins 11 pour une variable) ; les exposants du super-nombre d'une démonstration sont des **numéros de formules**, déjà énormes. Une démonstration d'une seule ligne φ a pour super-nombre 2 élevé à la puissance ⌜φ⌝, et non ⌜φ⌝. Décoder un super-nombre se fait donc en trois temps : extraire ses exposants, décoder chacun en formule, lire chaque formule symbole par symbole. C'est le prédicat qu'on applique (Form ou Dem_T, plus bas) qui dit à quel étage on lit un nombre.",
         },
         {
           b: "h",
@@ -130,7 +135,7 @@ export const codage: Chapitre = {
         },
         {
           b: "p",
-          t: "Le chiffre n̄ de l'entier $n$ (le terme obtenu en écrivant $n$ fois $s$ devant $0$, défini avec son piège au chapitre « L'arithmétique formelle ») est la façon qu'a la théorie de désigner un nombre particulier ; ici, on l'écrit en préfixe : 3̄ est sss0. Quand on dit que la formule A **parle** du nombre ⌜φ⌝, on veut dire que A contient le chiffre ⌜φ⌝̄, c'est-à-dire le terme clos formé de ⌜φ⌝ fois le symbole s suivi de 0 : un terme énorme, qu'on n'écrit jamais, qu'on désigne. Le numéro d'un chiffre est donc facile à calculer : le chiffre 3̄ est la chaîne s, s, s, 0 de codes 2, 2, 2, 1, et son numéro est 2² × 3² × 5² × 7¹ = 4 × 9 × 25 × 7 = **6 300**.",
+          t: "Le chiffre n̄ de l'entier $n$ (le terme obtenu en écrivant $n$ fois $s$ devant $0$, défini avec son piège au chapitre « L'arithmétique formelle ») est la façon qu'a la théorie de désigner un nombre particulier ; ici, on l'écrit en préfixe : 3̄ est sss0. Quand on dit que la formule A **parle** du nombre ⌜φ⌝, on veut dire que A contient le chiffre ⌜φ⌝̄ (lire « le chiffre du numéro de φ »), c'est-à-dire le terme clos formé de ⌜φ⌝ fois le symbole s suivi de 0 : un terme énorme, qu'on n'écrit jamais, qu'on désigne. Le numéro d'un chiffre est donc facile à calculer : le chiffre 3̄ est la chaîne s, s, s, 0 de codes 2, 2, 2, 1, et son numéro est 2² × 3² × 5² × 7¹ = 4 × 9 × 25 × 7 = **6 300**.",
         },
         {
           b: "rem",
@@ -148,6 +153,35 @@ export const codage: Chapitre = {
         {
           b: "p",
           t: "C'est la fonction de substitution $sub(m, n)$, qui, au numéro m d'une formule à variable libre x₀ et à n, associe le numéro de la phrase obtenue. Il suffit d'un calcul fini sur les exposants (parcourir les facteurs de m, remplacer chaque exposant 11 par la suite des exposants de n̄, recalculer le produit). Sa **diagonale** $d(m) = sub(m, m)$ sera le cœur du lemme diagonal.",
+        },
+        {
+          b: "h",
+          t: "Une autre voie : coder les formules par des ensembles",
+        },
+        {
+          b: "p",
+          t: "Les nombres ne sont pas le seul moyen de faire des formules des objets mathématiques. En théorie des ensembles, où tout est ensemble, on code une formule par un ensemble fini, construit à partir de l'ensemble vide en un nombre fini d'étapes. Voici l'idée sur la logique propositionnelle, comme le font certains cours de théorie des ensembles.",
+        },
+        {
+          b: "def",
+          titre: "ensembles héréditairement finis ; contrepartie ensembliste d'une formule",
+          t: [
+            "On pose V₀ = ∅ et Vₙ₊₁ = 𝒫(Vₙ) ; la réunion V_ω (lire « V oméga ») de tous les Vₙ est l'ensemble des **ensembles héréditairement finis** : finis, à éléments finis, dont les éléments sont eux-mêmes à éléments finis, et ainsi de suite jusqu'à ∅ (voir l'exemple « seconde structure : la hiérarchie des parties » du chapitre « Structures et vérité » de la logique des prédicats). Les entiers de von Neumann, les couples (a, b) = {{a}, {a, b}} de Kuratowski et les suites finies d'éléments de V_ω sont encore dans V_ω.",
+            "On code les connecteurs par des entiers, ¬ par 1, → par 2, ∨ par 3, ∧ par 4, et la i-ième variable propositionnelle pᵢ par le couple (0, i). La **contrepartie ensembliste** c(φ) d'une formule se définit par récurrence : c(¬φ) est le couple (1, c(φ)) ; c(φ → ψ) est le triplet (2, c(φ), c(ψ)), et de même pour ∨ et ∧. Autrement dit, les contreparties des formules forment le plus petit ensemble de suites finies qui contient les (0, i) et qui est clos par ces constructions.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "calculer et lire une contrepartie",
+          t: [
+            "Pour p₂ → ¬p₁ : c(p₂) = (0, 2), c(p₁) = (0, 1), c(¬p₁) = (1, (0, 1)), donc c(p₂ → ¬p₁) = (2, (0, 2), (1, (0, 1))).",
+            "En sens inverse, lisons (4, (0, 3), (3, (0, 1), (0, 2))). Le premier terme, 4, dit que la formule est une conjonction ; son premier membre (0, 3) est p₃ ; son second membre commence par 3, c'est une disjonction de p₁ et de p₂. C'est la contrepartie de p₃ ∧ (p₁ ∨ p₂). Comme pour les numéros de Gödel, la lecture est unique : le premier terme de chaque suite dit quel symbole commande.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "pourquoi ce détour, et le lien avec les numéros",
+          t: "Quand on fonde les mathématiques sur les ensembles, on identifie ensuite la formule à sa contrepartie, comme on identifie l'entier 2 à l'ensemble {0, 1} : toute la syntaxe devient un morceau de V_ω, sur lequel la théorie des ensembles raisonne comme sur n'importe quel objet. Ce codage et celui de Gödel sont interchangeables. Ackermann (1937) a donné une bijection calculable a de V_ω sur ℕ : a(x) est la somme des 2 puissance a(y), pour y élément de x. Ainsi a(∅) = 0, a({∅}) = 1, a({{∅}}) = 2 et a({∅, {∅}}) = 3 ; on décode un entier en lisant son écriture en base 2. L'arithmétique et la théorie des ensembles finis parlent donc des mêmes objets, sous deux habits.",
         },
       ],
     },
@@ -453,16 +487,12 @@ export const codage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "L'argument de Gödel est un descendant d'un argument bien plus ancien : celui de Cantor (1891), qui montre qu'il y a plus de parties de ℕ que d'entiers. Reprenons-le, car sa structure se retrouvera telle quelle dans les résultats de Tarski, Gödel, Turing.",
+          t: "L'argument de Gödel est un descendant d'un argument bien plus ancien : celui de Cantor (1891), qui montre qu'il y a plus de parties de ℕ que d'entiers. Il est démontré, avec sa version pour les nombres réels, au chapitre « Rappels de théorie des ensembles », section « Le théorème de Cantor ». On n'en garde ici que le schéma, parce qu'il se retrouvera tel quel dans les résultats de Tarski, Gödel, Turing.",
         },
         {
-          b: "thm",
-          nom: "Théorème de Cantor",
-          t: "Aucune fonction f de ℕ dans l'ensemble 𝒫(ℕ) des parties de ℕ n'est surjective. Donc 𝒫(ℕ) n'est pas dénombrable.",
-          preuve: [
-            "Soit f : ℕ → 𝒫(ℕ). On définit la **partie diagonale** D := { n ∈ ℕ : n ∉ f(n) }.",
-            "Supposons D = f(k) pour un certain k. Alors k ∈ D si et seulement si k ∉ f(k) (définition de D), c'est-à-dire si et seulement si k ∉ D (car f(k) = D). C'est une contradiction. Donc D n'est l'image d'aucun entier : f n'est pas surjective.",
-          ],
+          b: "rem",
+          titre: "rappel : le théorème de Cantor",
+          t: "Pour toute application f de ℕ dans l'ensemble 𝒫(ℕ) des parties de ℕ, la **partie diagonale** D = { n ∈ ℕ : n ∉ f(n) } n'est l'image d'aucun entier : si D = f(k), alors k ∈ D si et seulement si k ∉ f(k) = D, ce qui est absurde. Aucune f n'est surjective, et 𝒫(ℕ) n'est pas dénombrable.",
         },
         {
           b: "ex",
@@ -470,6 +500,15 @@ export const codage: Chapitre = {
           t: [
             "Voici quatre suites de 0 et de 1 (une partie de ℕ se code par sa suite caractéristique) : s₀ = 0110…, s₁ = 1011…, s₂ = 0010…, s₃ = 1101…",
             "On lit la diagonale : le 0ᵉ chiffre de s₀ (0), le 1ᵉʳ de s₁ (0), le 2ᵉ de s₂ (1), le 3ᵉ de s₃ (1), soit 0011. On **inverse** chaque chiffre : 1100. La suite obtenue (1100…) diffère de s_i par son i-ᵉ chiffre, pour tout i : elle ne figure pas dans la liste.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le tableau de Gödel",
+          t: [
+            "Range en lignes les formules qui ont une seule variable libre x, chacune à la ligne de son numéro m, et en colonnes les entiers n. Dans la case (m, n), écris « oui » si T démontre la phrase obtenue en remplaçant x par le chiffre de n dans la formule m, « non » sinon. La case diagonale (m, m) dit donc si T démontre la formule m appliquée à son propre numéro : la phrase de numéro d(m).",
+            "Renverse la diagonale : on obtient la propriété « la phrase de numéro d(x) n'est pas démontrable », qui s'écrit ∃y (Diag(x, y) ∧ ¬Prov(y)). Chez Cantor, la ligne renversée **manquait** au tableau. Ici, elle y **figure** : c'est une formule à une variable libre, rangée à la ligne de son numéro k.",
+            "Regarde sa case diagonale (k, k). Elle contient la phrase « la phrase de la case (k, k) n'est pas démontrable » : la phrase de Gödel, qui dit d'elle-même qu'elle n'est pas démontrable. La contradiction de Cantor devient un **trou** : si T est cohérente, la case (k, k) porte « non », alors que la phrase qu'elle contient est vraie (chapitre suivant). Le lemme diagonal, plus bas, est la version précise de ce tableau.",
           ],
         },
         {
@@ -483,23 +522,12 @@ export const codage: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans chaque cas, on dresse un tableau (qui aime qui, qui appartient à qui, qui s'arrête sur quoi, qui prouve quoi), on lit la diagonale, on la renverse, et on obtient un objet qui ne figure nulle part dans le tableau. La nouveauté de Gödel, c'est d'avoir pu **fabriquer le tableau et la diagonale à l'intérieur de l'arithmétique**, avec un énoncé qui est lui-même la ligne manquante.",
-        },
-        {
-          b: "thm",
-          nom: "ℝ n'est pas dénombrable (Cantor, 1874 puis 1891)",
-          t: "L'intervalle [0, 1[ n'est pas dénombrable ; donc ℝ non plus.",
-          preuve: "Supposons [0, 1[ dénombrable : on numérote ses éléments x₁, x₂, x₃, … Écrivons chacun en décimales (0,189335…, 0,772004…), en prenant l'écriture **sans queue de 9** (0,123999… se note 0,124000…), de sorte que l'écriture de chaque réel soit unique. On définit x′ par ses décimales : la k-ième décimale de x′ vaut 2 si celle de x_k vaut 1, et 1 sinon. Le réel x′ appartient à [0, 1[ (ses décimales sont 1 ou 2 : pas de queue de 9) ; mais il diffère de chaque x_k par sa k-ième décimale, et les écritures étant uniques, il est différent de chaque x_k. Contradiction.",
+          t: "Dans chaque cas, on dresse un tableau (qui aime qui, qui appartient à qui, qui s'arrête sur quoi, qui prouve quoi), on lit la diagonale, on la renverse, et on obtient un objet qui ne figure nulle part dans le tableau. La nouveauté de Gödel, c'est d'avoir pu **fabriquer le tableau et la diagonale à l'intérieur de l'arithmétique**, avec un énoncé qui est lui-même la ligne manquante. (La logique « Paradoxes et vérité » fait le même rapprochement pour les paradoxes : chapitre « Les paradoxes des ensembles », section « Une même structure : la diagonale ».)",
         },
         {
           b: "rem",
-          titre: "pourquoi 1 et 2 plutôt que « chiffre + 1 » ?",
-          t: "L'unicité de l'écriture décimale est le point délicat : 0,4999… et 0,5 sont le même réel, et deux listes de décimales différentes pourraient désigner le même nombre. En ne choisissant que des décimales 1 ou 2 pour x′, on évite à la fois les queues de 9 et ce piège. Le procédé « lire la diagonale et la changer » est celui qui donne leur nom à la diagonalisation de Gödel.",
-        },
-        {
-          b: "rem",
-          titre: "les réels et les parties de ℕ",
-          t: "Un réel de [0, 1[ s'écrit en binaire x = 0,a₁a₂a₃… = Σ a_n 2^(−n), avec des chiffres 0 ou 1 : c'est une suite de {0, 1}^ℕ. Une partie A de ℕ correspond de même à sa suite indicatrice (1 en position n si n ∈ A). La correspondance est presque bijective : seuls les nombres de la forme k/2^j ont deux écritures (0,0111… = 0,1000…). Avec le théorème de Cantor-Bernstein (chapitre « Rappels de théorie des ensembles »), [0, 1[, {0, 1}^ℕ et 𝒫(ℕ) ont donc le même cardinal, noté 2^ℵ₀, strictement plus grand que celui de ℕ.",
+          titre: "rappel : la diagonale sur les réels",
+          t: "La même diagonale, lue sur les décimales, montre que [0, 1] n'est pas dénombrable. La précaution qu'elle demande (0,4999… et 0,5 sont un même réel) et l'égalité de taille entre ℝ et 𝒫(ℕ), notée 2^ℵ₀, sont traitées au chapitre « Rappels de théorie des ensembles », sections « Le théorème de Cantor » et « Le continu : ℝ et les parties de ℕ ».",
         },
       ],
     },
@@ -530,6 +558,11 @@ export const codage: Chapitre = {
         {
           b: "p",
           t: "Relis la construction : θ dit « la diagonalisation de x a la propriété ψ ». Nous appliquons θ à son propre numéro m. La phrase φ = θ(m̄) dit donc « la diagonalisation de θ a la propriété ψ ». Mais la diagonalisation de θ, c'est justement φ. Ainsi φ dit « φ a la propriété ψ ». Il n'y a là aucun cercle : φ ne contient pas son propre chiffre (elle est plus longue que lui), elle contient m̄, le chiffre du numéro de θ ; c'est le calcul de $d(m)$ qui retombe sur φ.",
+        },
+        {
+          b: "ex",
+          titre: "la même construction, en mots",
+          t: "Quine a donné de la diagonalisation une version en français courant (exemple « le Menteur de Quine » du chapitre « Le Menteur et ses variantes », logique « Paradoxes et vérité »). Remplace « fausseté » par « phrase démontrable ». L'expression « ne donne pas une phrase démontrable quand on la fait précéder de sa propre citation » joue le rôle de θ, et « faire précéder une expression de sa propre citation » celui de d, qui applique une formule à son propre numéro. Fais précéder l'expression de sa citation : la phrase obtenue dit que l'expression, précédée de sa citation, ne donne pas une phrase démontrable ; or cette phrase, c'est elle-même. Elle dit donc « je ne suis pas démontrable », sans aucun « je » : c'est la phrase de Gödel.",
         },
         {
           b: "rem",
@@ -564,7 +597,15 @@ export const codage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On a vu que « être démontrable » est exprimable en arithmétique (par Prov). Qu'en est-il de « être vrai dans ℕ » ? Tarski a répondu en 1933 : **non**.",
+          t: "On a vu que « être démontrable » est exprimable en arithmétique (par Prov). Qu'en est-il de « être vrai dans ℕ » ? Tarski a répondu en 1933 : **non**. En une phrase : un langage assez riche pour parler de ses propres phrases ne peut pas contenir de quoi dire, pour chacune d'elles, si elle est vraie.",
+        },
+        {
+          b: "ex",
+          titre: "un juge qui ne peut pas s'écrire",
+          t: [
+            "Imagine un juge qui, pour chaque phrase de l'arithmétique qu'on lui tend, déclare « vraie » ou « fausse » sans jamais se tromper. Suppose que sa règle de jugement s'écrive elle-même comme une formule de l'arithmétique, Vrai(y). Le lemme diagonal lui tend alors la phrase L : « le juge ne déclare pas L vraie ». S'il déclare L vraie, ce que dit L est faux : il s'est trompé. S'il ne la déclare pas vraie, ce que dit L est vrai, et il a manqué une vérité. Un tel juge peut exister, mais pas sous la forme d'une formule du langage qu'il juge.",
+            "Dans l'énoncé qui suit, « ℕ ⊨ φ » se lit « φ est vraie dans ℕ », et Vrai(⌜φ⌝̄) « le numéro de φ a la propriété Vrai ».",
+          ],
         },
         {
           b: "thm",
@@ -619,10 +660,7 @@ export const codage: Chapitre = {
         {
           b: "histoire",
           titre: "Le Menteur chez les logiciens de langue arabe",
-          t: [
-            "Le Menteur n'est pas qu'un sophisme grec : les logiciens de langue arabe et persane l'ont discuté en détail. On le trouve traité, au XIIIᵉ siècle, par Athīr al-Dīn al-Abharī († 1265) et Naṣīr al-Dīn al-Ṭūsī († 1274), puis chez Dawānī († 1502), qui en font un sophisme d'auto-référence à résoudre.",
-            "Ces auteurs n'ont ni langage formel ni sémantique tarskienne : ne projette pas Tarski sur eux. La ressemblance de structure avec le lemme diagonal est pourtant frappante : l'auto-référence passe par un détour (ici le codage), et elle n'est dangereuse que lorsqu'on y ajoute un prédicat de vérité sans restriction. Le détail de leurs solutions est étudié dans la logique « Paradoxes et vérité ».",
-          ],
+          t: "Le Menteur n'est pas qu'un sophisme grec : Athīr al-Dīn al-Abharī († 1265), Naṣīr al-Dīn al-Ṭūsī († 1274) et, plus tard, Dawānī († 1502) l'ont discuté en détail, sans langage formel ni sémantique tarskienne. Leurs solutions, et les précautions à prendre pour les comparer à Tarski, sont étudiées au chapitre « Les solutions arabes et médiévales » de la logique « Paradoxes et vérité ».",
         },
         {
           b: "retenir",
@@ -1127,28 +1165,6 @@ export const codage: Chapitre = {
       ],
     },
     {
-      id: "c48",
-      niveau: 3,
-      notions: ["reels"],
-      type: "vraifaux",
-      affirmation: "En écriture décimale, 0,4999… et 0,5 désignent le même réel ; c'est pourquoi la diagonale de Cantor sur les réels exige d'écarter les écritures à queue de 9.",
-      juste: true,
-      pourquoi: "Vrai. Sans cette précaution, la suite diagonale pourrait désigner un réel déjà présent dans la liste sous une autre écriture, et l'argument ne montrerait plus que ce réel est nouveau.",
-    },
-    {
-      id: "c49",
-      niveau: 4,
-      notions: ["reels","cantor"],
-      type: "qcm",
-      question: "Dans la diagonale de Cantor sur les décimales, pourquoi remplacer chaque décimale diagonale par 1 ou 2 ?",
-      options: [
-        { t: "Pour que le réel obtenu n'ait pas de queue de 9 et diffère de chaque x_k par une décimale, avec des écritures uniques.", juste: true, pourquoi: "Les décimales 1 et 2 écartent à la fois les queues de 9 et les queues de 0 problématiques ; l'écriture étant unique, une décimale différente suffit à distinguer deux réels." },
-        { t: "Parce qu'un réel ne peut avoir que des décimales 1 ou 2.", pourquoi: "Un réel a toutes sortes de décimales ; c'est un choix pour x′." },
-        { t: "Parce que la diagonale de Cantor ne fonctionne qu'en base 3.", pourquoi: "Elle fonctionne en toute base ; on peut aussi la faire sur des suites de 0 et de 1." },
-        { t: "Pour que x′ soit entier.", pourquoi: "x′ est dans [0, 1[." },
-      ],
-    },
-    {
       id: "c50",
       niveau: 3,
       notions: ["representabilite"],
@@ -1178,6 +1194,85 @@ export const codage: Chapitre = {
       affirmation: "Une relation R sur les entiers est représentable dans Q si et seulement si sa fonction caractéristique est représentable dans Q.",
       juste: true,
       pourquoi: "Vrai. De ρ qui représente R, on obtient (ρ(x) ∧ y = 1̄) ∨ (¬ρ(x) ∧ y = 0̄) qui représente χ_R ; de Φ qui représente χ_R, on obtient Φ(x, 1̄), qui représente R, en utilisant que Q démontre ¬(1̄ = 0̄).",
+    },
+    {
+      id: "c53",
+      niveau: 2,
+      notions: ["numerotation"],
+      type: "qcm",
+      question: "Une démonstration a trois lignes, de numéros de Gödel a₁, a₂, a₃. Quel est son super-nombre de Gödel ?",
+      options: [
+        { t: "2^a₁ × 3^a₂ × 5^a₃", juste: true, pourquoi: "On code la suite des lignes comme une chaîne, avec les numéros des formules pour exposants des nombres premiers successifs." },
+        { t: "a₁ × a₂ × a₃", pourquoi: "Un simple produit perd l'ordre des lignes, et l'on ne pourrait pas retrouver les trois numéros." },
+        { t: "2^a₁ + 3^a₂ + 5^a₃", pourquoi: "Une somme ne se décode pas : l'unicité de la décomposition en facteurs premiers ne vaut que pour les produits." },
+        { t: "a₃, le numéro de la dernière ligne", pourquoi: "Ce serait le numéro de la formule démontrée, non celui de la démonstration : on perdrait toutes les étapes." },
+      ],
+    },
+    {
+      id: "c54",
+      niveau: 3,
+      notions: ["numerotation"],
+      type: "vraifaux",
+      affirmation: "Une démonstration réduite à une seule ligne, la formule $0 = 0$ (de numéro 2 430), a pour super-nombre de Gödel 2 430.",
+      juste: false,
+      pourquoi: "Faux. Son super-nombre est 2 élevé à la puissance 2 430 : on code la suite (2 430), dont l'unique terme devient l'exposant de 2. C'est l'erreur à éviter : confondre le numéro d'une formule et le super-nombre d'une démonstration.",
+    },
+    {
+      id: "c55",
+      niveau: 2,
+      notions: ["ensembliste"],
+      type: "qcm",
+      question: "Avec ¬ codé par 1, → par 2, ∨ par 3, ∧ par 4 et la variable pᵢ par le couple (0, i), quelle est la contrepartie ensembliste de ¬(p₁ ∨ p₂) ?",
+      options: [
+        { t: "(1, (3, (0, 1), (0, 2)))", juste: true, pourquoi: "La négation commande : (1, …), appliquée à la disjonction (3, (0, 1), (0, 2))." },
+        { t: "(3, (1, (0, 1)), (0, 2))", pourquoi: "C'est la contrepartie de ¬p₁ ∨ p₂ : la négation n'y porte que sur p₁." },
+        { t: "(1, 3, 0, 1, 0, 2)", pourquoi: "Une suite plate perd la structure : on ne saurait plus où finit chaque sous-formule." },
+        { t: "(3, (0, 1), (0, 2), 1)", pourquoi: "Le symbole qui commande vient en premier ; ici, c'est ¬, de code 1." },
+      ],
+    },
+    {
+      id: "c56",
+      niveau: 3,
+      notions: ["ensembliste"],
+      type: "nombre",
+      question: "Ackermann associe à un ensemble héréditairement fini x l'entier a(x), somme des 2 puissance a(y) pour y élément de x (avec a(∅) = 0). Que vaut a({∅, {∅}}), le codage de l'entier 2 de von Neumann ?",
+      reponse: 3,
+      pourquoi: "a(∅) = 0 et a({∅}) = 2⁰ = 1, donc a({∅, {∅}}) = 2⁰ + 2¹ = 1 + 2 = 3. En sens inverse, 3 s'écrit 11 en base 2 : ses chiffres 1 sont aux places 0 et 1, d'où les deux éléments, codés par 0 et par 1.",
+    },
+    {
+      id: "c57",
+      niveau: 3,
+      notions: ["cantor", "lemme-diagonal"],
+      type: "qcm",
+      question: "Dans le tableau de Gödel (lignes : formules à une variable libre ; colonnes : entiers ; case (m, n) : « T démontre la formule m appliquée au chiffre de n »), que devient la ligne qu'on obtient en renversant la diagonale ?",
+      options: [
+        { t: "Elle figure dans le tableau : c'est une formule à une variable libre, et sa case diagonale est la phrase de Gödel.", juste: true, pourquoi: "La propriété renversée, « la phrase de numéro d(x) n'est pas démontrable », s'écrit dans le langage : elle est donc une ligne, et sa case diagonale dit d'elle-même qu'elle n'est pas démontrable." },
+        { t: "Elle manque au tableau, comme chez Cantor, ce qui donne une contradiction.", pourquoi: "C'est la différence avec Cantor : grâce à la représentabilité de d et de Prov, la ligne renversée est une formule du langage, donc une ligne du tableau." },
+        { t: "Elle coïncide avec la diagonale elle-même.", pourquoi: "Elle en diffère partout, par construction : elle nie chaque case diagonale." },
+        { t: "Elle n'a pas de sens, car on ne peut pas nier Prov.", pourquoi: "¬Prov(y) est une formule comme une autre, de forme Π₁." },
+      ],
+    },
+    {
+      id: "c58",
+      niveau: 4,
+      notions: ["cantor", "lemme-diagonal"],
+      type: "vraifaux",
+      affirmation: "Dans l'argument de Gödel, comme chez Cantor, la diagonale renversée mène à une contradiction : c'est pourquoi l'arithmétique est incohérente.",
+      juste: false,
+      pourquoi: "Faux. Chez Cantor, l'objet diagonal ne peut pas figurer dans la liste : on conclut à une impossibilité. Chez Gödel, la formule diagonale figure parmi les lignes, et sa case diagonale produit un trou, non une contradiction : si T est cohérente, elle ne démontre pas la phrase de Gödel, qui est pourtant vraie. On conclut à l'incomplétude, non à l'incohérence.",
+    },
+    {
+      id: "c59",
+      niveau: 3,
+      notions: ["lemme-diagonal", "menteur"],
+      type: "qcm",
+      question: "Dans la version en mots de la phrase de Gödel (« ne donne pas une phrase démontrable quand on la fait précéder de sa propre citation », précédé de sa propre citation), quelle opération joue le rôle de la diagonalisation d ?",
+      options: [
+        { t: "Faire précéder une expression de sa propre citation.", juste: true, pourquoi: "C'est l'analogue de d(m) : appliquer une formule à son propre numéro. Appliquée à l'expression elle-même, elle produit la phrase qui parle d'elle-même." },
+        { t: "Remplacer « démontrable » par « vrai ».", pourquoi: "On obtiendrait le Menteur de Quine, qui mène à une contradiction ; ce changement ne joue pas le rôle de d." },
+        { t: "Ajouter le mot « je » à la phrase.", pourquoi: "Justement, la construction n'emploie aucun « je » : l'auto-référence vient de la citation, comme elle vient du codage chez Gödel." },
+        { t: "Nier la phrase.", pourquoi: "La négation est déjà dans l'expression (« ne donne pas ») ; elle correspond à ¬Prov, non à d." },
+      ],
     },
   ]),
 };

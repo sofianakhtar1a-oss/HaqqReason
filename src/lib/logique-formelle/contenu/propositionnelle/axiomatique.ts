@@ -35,6 +35,15 @@ export const axiomatique: Chapitre = {
           t: "Dans les chapitres précédents, tu as reconnu les lois de la logique par le calcul (tables de vérité, arbres) ou par des règles naturelles (déduction naturelle). Il existe une troisième façon, la plus ancienne dans son esprit : celle de la géométrie d'Euclide. On pose quelques énoncés de départ, les **axiomes**, on se donne une ou deux **règles** pour en tirer d'autres, et on appelle **théorèmes** tout ce qu'on peut obtenir ainsi. Rien d'autre n'a le droit d'entrer dans une preuve.",
         },
         {
+          b: "ex",
+          titre: "une image : un jeu aux règles minimales",
+          t: [
+            "Imagine un jeu de cartes dont toute la règle tient en deux lignes. **Au départ**, tu peux tirer autant de cartes que tu veux de trois distributeurs ; chacun imprime, à la demande, une carte d'un modèle fixé, dont tu choisis seulement ce qui remplit les cases vides. **Un seul coup** est permis : si tu as devant toi une carte « A » et une carte « si A, alors B », tu prends la carte « B ».",
+            "Gagner, c'est obtenir la carte qu'on t'a demandée. L'arbitre ne se demande jamais si une carte dit vrai : il vérifie seulement que chacune sort d'un distributeur ou d'un coup permis. Un système axiomatique, c'est ce jeu : les cartes sont des formules, les distributeurs sont les schémas d'axiomes, le coup unique est le modus ponens, et une partie gagnée est une démonstration.",
+            "Pour jouer à un jeu de ce genre avec des mots au lieu de formules, vois le système MIU du chapitre « Langage et métalangage » (Métathéorie), section « Qu'est-ce qu'un système formel ? ».",
+          ],
+        },
+        {
           b: "histoire",
           titre: "d'Euclide à Hilbert",
           t: [
@@ -47,7 +56,8 @@ export const axiomatique: Chapitre = {
           titre: "système formel",
           t: [
             "Un **système formel** (ou **système axiomatique**, ou **calcul**) se donne : un **alphabet** (ici : les variables $p$, $q$, $r$…, les connecteurs et les parenthèses), une famille de **formules bien formées**, un ensemble d'**axiomes** (des formules, ou des schémas de formules) et un ensemble de **règles d'inférence** (qui permettent de passer de formules déjà obtenues à une nouvelle).",
-            "Une **démonstration** (ou **dérivation**) est une suite finie de formules dont chacune est soit un axiome, soit obtenue des précédentes par une règle. Un **théorème** est la dernière formule d'une démonstration ; on écrit $⊢ φ$.",
+            "Une **démonstration** (ou **dérivation**) est une suite finie de formules dont chacune est soit un axiome, soit obtenue des précédentes par une règle. Un **théorème** est la dernière formule d'une démonstration ; on écrit $⊢ φ$, qui se lit « $φ$ est un théorème » ou « $φ$ est démontrable ».",
+            "On peut voir un axiome comme une règle **sans prémisse** : elle permet d'écrire sa formule à tout moment. Ce qu'on exige de toute règle, c'est d'être **effective** : on doit pouvoir vérifier mécaniquement si elle s'applique à des formules données.",
           ],
         },
         {
@@ -124,6 +134,15 @@ export const axiomatique: Chapitre = {
           b: "def",
           titre: "prémisse majeure, prémisse mineure",
           t: "Dans le modus ponens, la prémisse qui est une implication, $φ → ψ$, s'appelle la **prémisse majeure** ; celle qui en est l'antécédent, $φ$, la **prémisse mineure**. Le vocabulaire est emprunté, par analogie, au syllogisme (voir le chapitre « Le syllogisme catégorique » de la logique « Syllogistique »). Exemple : de « *x > y* » (mineure) et de « si *x > y*, alors *y < x* » (majeure), on tire « *y < x* ».",
+        },
+        {
+          b: "p",
+          t: "Une seule règle, cela semble bien peu. C'est que les axiomes font l'essentiel du travail : ils fournissent des implications toutes faites, et le modus ponens ne fait qu'une chose, **détacher** le conséquent d'une implication dont on a déjà l'antécédent (on l'appelle aussi la règle de **détachement**). Son sens, avec un exemple de la vie courante, est expliqué au chapitre « La déduction naturelle », où la règle s'appelle →E ; ici, il suffit de l'appliquer à la lettre.",
+        },
+        {
+          b: "piege",
+          titre: "le modus ponens ne lit que le connecteur principal",
+          t: "Il faut deux lignes : une implication, dont le connecteur **principal** est $→$, et une ligne qui est **exactement** son antécédent. De $p$ et de $(p → q) ∧ r$, on ne tire rien : cette formule est une conjonction, pas une implication, même si elle contient $p → q$. De $p$ et de $(p → q) → r$, on ne tire pas $r$ : l'antécédent est $p → q$, et non $p$. Enfin, de $q$ et de $p → q$, on ne tire pas $p$ : ce serait affirmer le conséquent.",
         },
         {
           b: "piege",
@@ -209,6 +228,18 @@ export const axiomatique: Chapitre = {
             "$(φ → (φ → φ)) → (φ → φ)$ — MP 2, 1.",
             "$φ → (φ → φ)$ — A1, avec $ψ$ remplacée par $φ$.",
             "$φ → φ$ — MP 4, 3.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "lire la preuve, ligne par ligne",
+          t: [
+            "**Ligne 1.** Prends le schéma A2, $(φ → (ψ → χ)) → ((φ → ψ) → (φ → χ))$, et remplace partout $ψ$ par $φ → φ$ et $χ$ par $φ$ ($φ$ ne change pas). Recopie : tu obtiens exactement la ligne 1. C'est une instance d'axiome, donc une ligne permise.",
+            "**Ligne 2.** Le schéma A1, $φ → (ψ → φ)$, où $ψ$ devient $φ → φ$ : $φ → ((φ → φ) → φ)$.",
+            "**Ligne 3.** La justification « MP 2, 1 » demande deux contrôles : la ligne 1 est une implication, et son antécédent est mot pour mot la ligne 2. On peut alors écrire son conséquent, $(φ → (φ → φ)) → (φ → φ)$.",
+            "**Ligne 4.** Encore A1, où $ψ$ devient $φ$ : $φ → (φ → φ)$.",
+            "**Ligne 5.** « MP 4, 3 » : la ligne 3 est une implication dont l'antécédent est la ligne 4 ; on détache $φ → φ$, le but.",
+            "Chaque contrôle compare des suites de signes, sans jamais calculer de valeur de vérité. Un modus ponens cite toujours **deux** lignes : l'implication et son antécédent. Une justification qui n'en cite qu'une, même quand l'autre prémisse est un axiome bien connu, laisse un trou dans la preuve : l'axiome doit lui-même figurer sur une ligne.",
           ],
         },
         {
@@ -327,7 +358,7 @@ export const axiomatique: Chapitre = {
         {
           b: "histoire",
           titre: "Port-Royal : conclure sous condition",
-          t: "La *Logique ou l'Art de penser* (Arnauld et Nicole, 1662) remarque qu'un raisonnement à trois propositions peut se réduire à deux quand on accepte une conclusion **conditionnelle**. Au lieu de « tout corps qui réfléchit la lumière de toutes parts est raboteux ; or la lune réfléchit la lumière de toutes parts ; donc la lune est raboteuse », on peut dire « tout corps qui réfléchit la lumière de toutes parts est raboteux ; donc, si la lune réfléchit la lumière de toutes parts, elle est raboteuse » : la prémisse mineure est passée dans l'antécédent de la conclusion. C'est, plus de deux siècles avant sa formulation précise (Herbrand, 1930), l'idée du théorème de la déduction : $Γ, φ ⊢ ψ$ si et seulement si $Γ ⊢ φ → ψ$.",
+          t: "La *Logique ou l'Art de penser* (Arnauld et Nicole, 1662) remarque qu'un raisonnement à trois propositions peut se réduire à deux quand on accepte une conclusion **conditionnelle**. Au lieu de « tout corps qui réfléchit la lumière de toutes parts est raboteux ; or la lune réfléchit la lumière de toutes parts ; donc la lune est raboteuse », on peut dire « tout corps qui réfléchit la lumière de toutes parts est raboteux ; donc, si la lune réfléchit la lumière de toutes parts, elle est raboteuse » : la prémisse mineure est passée dans l'antécédent de la conclusion. C'est, plus de deux siècles avant sa formulation précise (Herbrand, 1930), l'idée du théorème de la déduction : $Γ, φ ⊢ ψ$ si et seulement si $Γ ⊢ φ → ψ$. La différence entre affirmer une conclusion et la poser sous condition est développée dans la logique « Syllogistique », chapitre « Raisonnements composés », section « Les syllogismes hypothétiques de la tradition ».",
         },
         {
           b: "h",
@@ -345,6 +376,8 @@ export const axiomatique: Chapitre = {
             "**Contradiction entraîne tout** (ex falso) : $⊢ ¬φ → (φ → ψ)$. Elle se démontre avec A1, A2 et A3 ; c'est l'un des exercices.",
             "**Double négation** : $⊢ ¬¬φ → φ$ et $⊢ φ → ¬¬φ$ ; **contraposition** : $⊢ (φ → ψ) → (¬ψ → ¬φ)$.",
             "**Démonstration par cas** : $⊢ (φ → ψ) → ((¬φ → ψ) → ψ)$.",
+            "**Modus ponens intériorisé** : $⊢ φ → ((φ → ψ) → ψ)$. Avec les hypothèses $φ$ et $φ → ψ$, un modus ponens donne $ψ$ ; deux applications du théorème de la déduction concluent.",
+            "**Implication réfutée** : $⊢ φ → (¬ψ → ¬(φ → ψ))$ : un antécédent vrai et un conséquent faux rendent l'implication fausse. Sous l'hypothèse $φ$, le lemme précédent donne $(φ → ψ) → ψ$, d'où, par contraposition, $¬ψ → ¬(φ → ψ)$ ; le théorème de la déduction décharge $φ$. La preuve de complétude de Kalmár s'en sert (chapitre « La complétude », section « La complétude propositionnelle : la méthode de Kalmár »).",
           ],
         },
         {
@@ -391,7 +424,7 @@ export const axiomatique: Chapitre = {
             },
             {
               titre: "Fragments et variantes",
-              t: "Les seuls A1 et A2 avec modus ponens engendrent le fragment implicatif **intuitionniste** : sans A3, on ne démontre pas la loi de Peirce $((p → q) → p) → p$. Avec A3 on revient à la logique classique. On peut aussi remplacer A3 par des axiomes plus faibles pour $¬$ (ceux de Heyting), qui donnent la logique intuitionniste ; y ajouter $¬¬φ → φ$ redonne la logique classique.",
+              t: "Les seuls A1 et A2 avec modus ponens engendrent le fragment implicatif **intuitionniste** : sans A3, on ne démontre pas la loi de Peirce $((p → q) → p) → p$. Avec A3 on revient à la logique classique. Pour les formules écrites avec la seule flèche, la loi de Peirce peut elle-même servir de troisième axiome : A1, A2 et Peirce démontrent exactement les tautologies implicatives. On peut aussi remplacer A3 par des axiomes plus faibles pour $¬$ (ceux de Heyting), qui donnent la logique intuitionniste ; y ajouter $¬¬φ → φ$ redonne la logique classique. Les trois étages, minimal, intuitionniste et classique, sont présentés au chapitre « Comparer les systèmes de preuve » (Métathéorie), section « Traductions et équivalence ».",
             },
           ],
         },
@@ -557,7 +590,7 @@ export const axiomatique: Chapitre = {
           items: [
             { titre: "Système de Hilbert", t: "Quelques schémas d'axiomes, une seule règle. Les preuves sont des suites de formules, longues et peu naturelles (cinq lignes pour $φ → φ$). Mais la métathéorie est facile : toute propriété qui est vraie des axiomes et conservée par le modus ponens s'étend à tous les théorèmes par induction, avec trois cas." },
             { titre: "Déduction naturelle", t: "Peu ou pas d'axiomes, beaucoup de règles (deux par connecteur). Les preuves ressemblent aux raisonnements courants, avec hypothèses et sous-preuves. Mais la métathéorie a plus de cas à traiter, parce que chaque règle en est un." },
-            { titre: "Le pont", t: "La règle d'introduction de l'implication (supposer $φ$, démontrer $ψ$, conclure $φ → ψ$) **est** le théorème de la déduction. Les deux systèmes sont ainsi équivalents : chaque règle de la déduction naturelle se simule dans le système de Hilbert (grâce au théorème), et chaque axiome se démontre en déduction naturelle." },
+            { titre: "Le pont", t: "La règle d'introduction de l'implication (supposer $φ$, démontrer $ψ$, conclure $φ → ψ$) **est** le théorème de la déduction. Les deux systèmes sont ainsi équivalents : chaque règle de la déduction naturelle se simule dans le système de Hilbert (grâce au théorème), et chaque axiome se démontre en déduction naturelle. La preuve détaillée, et la comparaison avec les séquents, les arbres et la résolution, sont au chapitre « Comparer les systèmes de preuve » (Métathéorie)." },
           ],
         },
         {
@@ -597,7 +630,7 @@ export const axiomatique: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Reste la question du début : les théorèmes d'un système axiomatique sont-ils bien les vérités logiques ? Elle se coupe en deux, et chaque morceau fait l'objet d'un théorème. Leur étude détaillée viendra dans la logique « Métathéorie » ; on en donne ici l'énoncé et l'idée.",
+          t: "Reste la question du début : les théorèmes d'un système axiomatique sont-ils bien les vérités logiques ? Elle se coupe en deux, et chaque morceau fait l'objet d'un théorème. Leur étude détaillée est dans la logique « Métathéorie », chapitres « La correction » et « La complétude » ; on en donne ici l'énoncé et l'idée.",
         },
         {
           b: "thm",
@@ -698,6 +731,27 @@ export const axiomatique: Chapitre = {
       affirmation: "Une conclusion tirée à la fois des axiomes de la géométrie et de longueurs mesurées sur le terrain est un théorème de géométrie.",
       juste: false,
       pourquoi: "Un théorème se dérive des seuls axiomes. Ici, la conclusion dépend aussi de données de fait : c'est une application, un énoncé sur le monde, vrai si les mesures le sont.",
+    },
+    {
+      id: "a54",
+      niveau: 1,
+      notions: ["systeme-formel"],
+      type: "vraifaux",
+      affirmation: "Pour vérifier qu'une suite de formules est une démonstration, il faut savoir si chacune de ses formules est vraie.",
+      juste: false,
+      pourquoi: "La vérification est purement syntaxique : on contrôle que chaque ligne est une instance d'axiome ou vient du modus ponens appliqué à deux lignes précédentes, en comparant des suites de signes. Que les théorèmes soient vrais (des tautologies), c'est un résultat à part, la correction.",
+    },
+    {
+      id: "a55",
+      niveau: 1,
+      notions: ["mp"],
+      type: "qcm",
+      question: "Avec les deux lignes $p$ et $(p → q) ∧ r$, que permet d'écrire le modus ponens ?",
+      options: [
+        { t: "Rien : la seconde ligne n'est pas une implication", juste: true, pourquoi: "Son connecteur principal est $∧$. Le modus ponens ne s'applique qu'à une ligne dont le connecteur principal est $→$, accompagnée de son antécédent exact." },
+        { t: "$q ∧ r$", pourquoi: "Le modus ponens ne travaille pas à l'intérieur d'une formule : il faudrait d'abord avoir $p → q$ seule sur une ligne." },
+        { t: "$q$", pourquoi: "$p → q$ n'est qu'une partie de la ligne ; la règle ne détache rien d'une sous-formule." },
+      ],
     },
     {
       id: "a3",
@@ -903,6 +957,35 @@ export const axiomatique: Chapitre = {
       consigne: "Sémantique : montre que $¬p ∨ q$, $¬p → r$, $q → r$ ont pour conséquence $r$ (écris « valide »).",
     },
     {
+      id: "a56",
+      niveau: 2,
+      notions: ["demonstration", "mp"],
+      type: "qcm",
+      question: "Dans la preuve de $φ → φ$, la ligne 3 est justifiée par « MP 2, 1 ». Que faut-il vérifier ?",
+      options: [
+        { t: "Que la ligne 1 est une implication dont l'antécédent est exactement la ligne 2, et que la ligne 3 est son conséquent", juste: true, pourquoi: "C'est tout le modus ponens : une implication, son antécédent recopié à l'identique, et le conséquent détaché." },
+        { t: "Que les lignes 1 et 2 sont des tautologies", pourquoi: "Elles en sont, mais la vérification d'une preuve ne calcule aucune valeur de vérité : elle compare des suites de signes." },
+        { t: "Que la ligne 3 est une instance d'A2", pourquoi: "Elle n'a la forme d'aucun des trois axiomes : seule la justification par le modus ponens la rend permise." },
+      ],
+    },
+    {
+      id: "a57",
+      niveau: 2,
+      notions: ["demonstration", "mp"],
+      type: "vraifaux",
+      affirmation: "Dans une preuve à la Hilbert, une ligne justifiée par le modus ponens peut ne citer qu'une seule ligne, si l'autre prémisse est un axiome connu de tous.",
+      juste: false,
+      pourquoi: "Le modus ponens a deux prémisses, et chacune doit figurer sur une ligne antérieure de la preuve, axiomes compris. Dans la preuve de $φ → φ$ chez Łukasiewicz (1929), la dernière ligne cite ainsi la ligne 3 **et** la ligne 4, où est écrit le principe de Clavius.",
+    },
+    {
+      id: "a58",
+      niveau: 2,
+      notions: ["derives"],
+      type: "statut",
+      formule: "p → (¬q → ¬(p → q))",
+      consigne: "L'implication réfutée, dont se sert la preuve de complétude de Kalmár : est-ce bien une tautologie ?",
+    },
+    {
       id: "a6",
       niveau: 3,
       notions: ["identite", "demonstration", "mp"],
@@ -1016,6 +1099,23 @@ export const axiomatique: Chapitre = {
         ["p → r", 2, "impI", { de: 3, a: 5 }],
         ["q → (p → r)", 1, "impI", { de: 2, a: 6 }],
         ["(p → (q → r)) → (q → (p → r))", 0, "impI", { de: 1, a: 7 }],
+      ],
+    },
+    {
+      id: "a59",
+      niveau: 3,
+      notions: ["derives", "comparaison"],
+      type: "deduction",
+      premisses: [],
+      conclusion: "p → ((p → q) → q)",
+      consigne: "Le modus ponens intériorisé, en déduction naturelle : deux hypothèses, un →E, deux →I.",
+      explication: "Chaque →I décharge une hypothèse, comme une application du théorème de la déduction dans le système axiomatique : la preuve suit pas à pas celle de la liste des théorèmes dérivés.",
+      solution: [
+        ["p", 1, "hyp"],
+        ["p → q", 2, "hyp"],
+        ["q", 2, "impE", 2, 1],
+        ["(p → q) → q", 1, "impI", { de: 2, a: 3 }],
+        ["p → ((p → q) → q)", 0, "impI", { de: 1, a: 4 }],
       ],
     },
     {

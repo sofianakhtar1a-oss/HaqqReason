@@ -53,6 +53,11 @@ export const prouvabilite: Chapitre = {
           t: "Au chapitre précédent, on a fait de la prouvabilité un objet mathématique : le prédicat Prov(y), qui dit « y est le numéro d'une phrase démontrable dans PA ». On a constaté qu'il obéit à quelques lois remarquables (D1 à D3, Löb), au prix de preuves assez longues. Ce chapitre prend un recul : **et si on étudiait directement les lois de la prouvabilité, avec une logique faite pour cela ?** On a déjà une telle logique, qui sait parler de ce qui est « nécessaire » : la logique modale. On y lit le symbole □ de la manière suivante.",
         },
         {
+          b: "ex",
+          titre: "une image : le registre des théorèmes",
+          t: "Imagine le registre où PA inscrit, au fil du temps, tout ce qu'elle démontre. Lire □A comme « A finira inscrite au registre », c'est faire de la prouvabilité une modalité. Les lois de ce chapitre sont les lois du registre vues de l'intérieur : PA sait que le registre est clos par modus ponens (axiome K) ; elle sait ce qu'elle y inscrit (axiome 4) ; mais elle ne peut pas certifier que tout ce qui y est inscrit est vrai (pas d'axiome T), sauf pour ce qu'elle y inscrit déjà (axiome de Löb).",
+        },
+        {
           b: "def",
           titre: "□ comme prouvabilité",
           t: [
@@ -116,7 +121,7 @@ export const prouvabilite: Chapitre = {
           b: "formule",
           f: "□(□p → p) → □p",
           l: "modale",
-          legende: "L'axiome de Löb (L), traduction du théorème de Löb. Il dit : si PA démontre que la démontrabilité de p entraîne p, alors PA démontre p.",
+          legende: "L'axiome de Löb (L), traduction du théorème de Löb. Il dit : si PA démontre que la démontrabilité de p entraîne p, alors PA démontre p. L'idée de la preuve, racontée pas à pas, est au chapitre « Les théorèmes d'incomplétude », section « Le second théorème d'incomplétude ».",
         },
         {
           b: "p",
@@ -194,6 +199,11 @@ export const prouvabilite: Chapitre = {
         {
           b: "p",
           t: "Quels sont les modèles de Kripke qui valident l'axiome de Löb ? La réponse est précise, et elle explique d'un coup pourquoi GL ne contient pas T.",
+        },
+        {
+          b: "ex",
+          titre: "une hiérarchie d'entreprise",
+          t: "Dans une entreprise, lis « w voit v » comme « v est un supérieur de w, direct ou non ». La relation est transitive (le supérieur de mon supérieur est mon supérieur) et irréflexive (personne n'est son propre supérieur) ; et l'on ne peut pas monter sans fin : de supérieur en supérieur, on arrive à la direction, qui n'a personne au-dessus d'elle. Ce sont exactement les cadres de GL. Les entiers, où n voit tous les nombres plus grands que lui, se remontent au contraire sans fin : ce n'est pas un cadre de GL.",
         },
         {
           b: "def",
@@ -767,6 +777,30 @@ export const prouvabilite: Chapitre = {
         { t: "La complétude de GL pour les cadres réflexifs.", pourquoi: "Les cadres de GL sont irréflexifs ; et on n'utilise pas de sémantique pour dériver un théorème." },
         { t: "L'axiome 4 seul.", pourquoi: "L'axiome 4 ne suffit pas : K4 ne démontre pas le second théorème (il est faux sur un monde réflexif, voir l'exercice sur K4)." },
       ],
+      l: "modale",
+    },
+    {
+      id: "p34",
+      niveau: 2,
+      notions: ["cadres"],
+      type: "qcm",
+      question: "On lit « w voit v ». Laquelle de ces relations a la forme d'un cadre de GL : transitive, irréflexive, sans chaîne infinie montante ?",
+      options: [
+        { t: "« v est un supérieur, direct ou non, de w » dans une entreprise", juste: true, pourquoi: "Elle est transitive, personne n'est son propre supérieur, et la montée s'arrête à la direction." },
+        { t: "« v est plus grand que w » sur les entiers naturels", pourquoi: "On peut monter sans fin : 0, 1, 2, … forme une chaîne infinie montante." },
+        { t: "« v est un collègue de w », une relation symétrique", pourquoi: "Une relation symétrique non vide a des chaînes infinies : w voit v, qui voit w, qui voit v…" },
+        { t: "« v est w lui-même »", pourquoi: "Chaque monde se voit lui-même : la relation est réflexive, ce que l'axiome de Löb interdit." },
+      ],
+      l: "modale",
+    },
+    {
+      id: "p35",
+      niveau: 1,
+      notions: ["lecture-arithmetique"],
+      type: "vraifaux",
+      affirmation: "Dans l'image du registre des théorèmes, □⊥ dit qu'une absurdité finira inscrite au registre, c'est-à-dire que PA est incohérente.",
+      juste: true,
+      pourquoi: "Vrai : □⊥ se lit « ⊥ est démontrable dans PA ». Une théorie qui démontre ⊥ démontre tout : elle est incohérente. Sa négation, ¬□⊥, est la cohérence de PA.",
       l: "modale",
     },
   ],
