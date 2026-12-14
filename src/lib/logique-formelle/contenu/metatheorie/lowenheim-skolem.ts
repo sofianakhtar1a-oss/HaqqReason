@@ -234,7 +234,8 @@ export const lowenheimSkolem: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Les théories finies", t: "Seules les théories dont tous les modèles sont finis peuvent être catégoriques. Dans le langage de l'identité seule, « il y a exactement $n$ éléments » est catégorique : à isomorphisme près, un seul ensemble à $n$ éléments." },
-            { titre: "L'arithmétique", t: "Même la théorie de ℕ tout entière a des modèles non isomorphes de toute taille infinie (exemple ci-dessous). Seul le second ordre isole ℕ à isomorphisme près (théorème de Dedekind)." },
+            { titre: "L'arithmétique", t: "Même la théorie de ℕ tout entière a des modèles non isomorphes de toute taille infinie (exemple ci-dessous). Seul le second ordre isole ℕ à isomorphisme près (théorème de Dedekind) : ce que le premier ordre perd en expressivité, il le gagne en complétude et en compacité, et le second ordre fait l'inverse (section « Le théorème de Lindström »)." },
+            { titre: "Les réels", t: "La théorie de (ℝ, <, +, ×) a, elle aussi, des modèles dénombrables : les nombres réels algébriques forment un tel modèle, élémentairement équivalent à ℝ (Tarski) sans lui être isomorphe. Le premier ordre ne caractérise pas plus ℝ que ℕ." },
             { titre: "La théorie des ensembles", t: "Elle a des modèles de toutes les tailles, et, si elle est cohérente, un modèle dénombrable. Même la question « combien y a-t-il de réels ? » n'est pas tranchée par elle." },
           ],
         },

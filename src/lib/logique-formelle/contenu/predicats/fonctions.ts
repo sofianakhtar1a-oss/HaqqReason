@@ -456,7 +456,7 @@ export const fonctions: Chapitre = {
             ["f(a) = f(a)", 0, "egalI"],
             ["f(a) = f(b)", 0, "egalE", 1, 2],
           ],
-          legende: "Une fonction envoie des arguments égaux sur des valeurs égales. On part de $f(a) = f(a)$ et l'on remplace seulement la seconde occurrence de $a$.",
+          legende: "Une fonction envoie des arguments égaux sur des valeurs égales. On part de $f(a) = f(a)$ et l'on remplace seulement la seconde occurrence de $a$ : la substitution de =E porte aussi sur un terme à l'intérieur d'un autre terme.",
         },
         {
           b: "rem",

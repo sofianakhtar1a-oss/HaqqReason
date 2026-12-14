@@ -363,8 +363,8 @@ export const veritesDifficiles: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Réalisme modal (Lewis, 1986)", t: "Les mondes possibles sont des mondes aussi concrets que le nôtre. « Possiblement $φ$ » est rendue vraie par un autre monde où $φ$. Réponse claire, au prix d'une ontologie énorme." },
-            { titre: "Ersatzisme (Plantinga, Adams, années 1970)", t: "Les mondes sont des ensembles maximaux de propositions ou d'états de choses abstraits. Le vérifacteur est cette entité abstraite. On doit expliquer comment ces abstraits représentent." },
+            { titre: "Réalisme modal (Lewis, 1986)", t: "Si les mondes possibles sont des univers aussi concrets que le nôtre, « possiblement $φ$ » est rendue vraie par un autre monde où $φ$ : réponse claire, au prix d'une ontologie énorme. Ce que sont ces mondes est exposé dans la logique « Logique modale », chapitre « La logique modale du premier ordre », section « Les contreparties de Lewis, et ce que sont les mondes »." },
+            { titre: "Ersatzisme (Plantinga, Adams, années 1970)", t: "Si les mondes sont des entités abstraites qui représentent des manières d'être, le vérifacteur de « possiblement $φ$ » est l'une d'elles, et il reste à dire comment elle représente. Ces mondes abstraits sont exposés dans la même section du chapitre « La logique modale du premier ordre »." },
             { titre: "Combinatoire (Armstrong, 1989)", t: "Les possibilités sont des recombinaisons des éléments actuels. Le vérifacteur est l'ensemble de ces éléments, plus le principe de recombinaison. Rien de plus que l'actuel." },
             { titre: "Essentialisme (Fine, 1994 ; Lowe)", t: "Les nécessités viennent des essences : « tout triangle a trois côtés » est rendue vraie par ce qu'est un triangle. La modalité est dérivée de l'essence." },
             { titre: "Puissances et dispositions (Borghini et Williams, 2008 ; Vetter, 2015)", t: "Le possible est le potentiel des choses actuelles : « ce verre peut se briser » est rendue vraie par sa fragilité. La modalité est enracinée dans ce que les choses peuvent faire." },

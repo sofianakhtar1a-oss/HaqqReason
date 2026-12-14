@@ -102,7 +102,7 @@ export const sophismes: Chapitre = {
           b: "piege",
           titre: "invalide n'est pas fallacieux, fallacieux n'est pas invalide",
           t: [
-            "Un argument peut être **valide et fallacieux** : « p, donc p » est valide, mais circulaire (pétition de principe). Un argument peut être **invalide et raisonnable** : l'induction ou l'argument d'expert sont défaisables, non valides, et bons quand leurs questions critiques ont une réponse.",
+            "Un argument peut être **valide et fallacieux** : « p, donc p » est valide, mais circulaire (pétition de principe) ; sa faute n'est pas de forme, mais de dialogue, car elle ne fait pas progresser la discussion. Un argument peut être **invalide et raisonnable** : l'induction ou l'argument d'expert sont défaisables, non valides, et bons quand leurs questions critiques ont une réponse.",
             "Les sophismes **formels** (affirmation du conséquent, négation de l'antécédent…) sont des formes invalides ; on les trouve dans le chapitre « Arguments valides et sophismes formels » de la logique propositionnelle. Ce chapitre-ci traite surtout les sophismes **informels**, qui tiennent au contenu, au contexte ou à l'usage.",
           ],
         },

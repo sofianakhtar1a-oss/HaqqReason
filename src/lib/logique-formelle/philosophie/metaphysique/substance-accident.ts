@@ -409,7 +409,7 @@ export const substanceAccident: Chapitre = {
         { b: "h", t: "La régression de la relation" },
         {
           b: "p",
-          t: "Un argument, qu'on appelle depuis Bradley (*Apparence et réalité*, 1893) la régression de la relation, joue des deux côtés. Si une relation est une réalité distincte, elle doit elle-même se rapporter à ses termes, par une seconde relation, puis une troisième, et ainsi de suite. Les péripatéticiens répondent que la relation est relative par elle-même et n'a pas besoin d'une autre relation pour l'être. Rāzī emploie une régression de ce genre à propos du « lieu de la chaleur », que l'on étudie maintenant.",
+          t: "Rappel : si une relation est une réalité distincte de ses termes, il faut une seconde relation pour l'y rapporter, puis une troisième, sans fin ; c'est la régression qu'on nomme depuis Bradley (*Apparence et réalité*, 1893), et les péripatéticiens y répondent que la relation est relative par elle-même. L'argument pas à pas, ce qui rend cette régression vicieuse et les réponses qu'on lui fait sont exposés dans la logique « Vérifacteurs : ce qui rend vrai », chapitre « Qui sont les vérifacteurs ? », section « États de choses et faits ». Rāzī emploie une régression de ce genre, qui sert tour à tour aux deux camps, à propos du « lieu de la chaleur », que l'on étudie maintenant.",
         },
         {
           b: "argument",

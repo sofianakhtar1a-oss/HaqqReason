@@ -230,7 +230,7 @@ export const candidats: Chapitre = {
         },
         {
           b: "p",
-          t: "**Conclusion** (de Bradley, *Apparence et réalité*, 1893, chapitre 3) : si la liaison est un constituant de plus, l'unité du fait n'est jamais obtenue. Pour un théoricien des états de choses, c'est une objection sérieuse : la nécessitation de « Socrate est sage » par son état de choses repose sur son unité. La même régression, dirigée contre la réalité des relations en général, et les réponses des péripatéticiens et de Rāzī sont exposées dans le chapitre « Substance, accident, matière et forme » du domaine « Métaphysique » de l'espace Philosophie (section « Relation »).",
+          t: "**Conclusion** (de Bradley, *Apparence et réalité*, 1893, chapitre 3) : si la liaison est un constituant de plus, l'unité du fait n'est jamais obtenue. Pour un théoricien des états de choses, c'est une objection sérieuse : la nécessitation de « Socrate est sage » par son état de choses repose sur son unité. La même régression sert aussi contre la réalité des relations en général : le chapitre « Substance, accident, matière et forme » du domaine « Métaphysique » de l'espace Philosophie (section « Relation ») montre comment Rāzī l'emploie à propos du « lieu de la chaleur ».",
         },
         {
           b: "piege",
@@ -241,6 +241,7 @@ export const candidats: Chapitre = {
           b: "cartes",
           items: [
             { titre: "La réponse d'Armstrong", t: "L'instanciation n'est pas un constituant de plus, ni une relation comme les autres : c'est la « liaison non relationnelle » qui fait l'état de choses lui-même. L'unité n'est pas obtenue en ajoutant une pièce ; elle est la nature de l'état de choses." },
+            { titre: "La réponse des péripatéticiens", t: "Bien avant Armstrong, les péripatéticiens répondent à une régression de ce genre que la relation est relative **par elle-même** : elle n'a pas besoin d'une autre relation pour se rapporter à ses termes. La régression s'arrête au premier pas." },
             { titre: "Le tropiste", t: "Le trope est dépendant de son porteur : aucun constituant à lier. La régression ne se pose pas, ou plus bas (la dépendance essentielle)." },
             { titre: "L'objection restante", t: "La composition non méréologique est qualifiée de mystérieuse : on dit que l'unité est primitive, ce qu'on avait d'abord présenté comme un problème." },
           ],

@@ -467,7 +467,7 @@ export const raisonnements: Chapitre = {
             { titre: "Sur (1) et (3) : « vrai pour certains n, faux pour d'autres »", t: "Juste : la phrase n'a pas de valeur tant que n n'est pas fixé. Pour (1), elle est vraie de 1, 9, 25… et fausse de 3 ou de 4. On peut même dire exactement pour quels n elle est vraie." },
             { titre: "Sur (1) et (3) : « faux », avec un contre-exemple", t: "On a lu un « pour tout » que rien n'annonce : une conjonction ou une disjonction à variable libre ne porte pas de ∀ implicite." },
             { titre: "Sur (1) et (3) : « on ne peut rien dire »", t: "Juste à la lettre, mais on peut dire mieux : pour quelles valeurs la phrase est vraie." },
-            { titre: "« C'est « n est le carré d'un nombre impair » » ; « c'est « si 4 divise n, alors 5 divise n » »", t: "Des reformulations équivalentes : utiles, mais ce ne sont pas des valeurs de vérité. Réécrite avec « si… alors », la phrase (3) se lit aussitôt avec un ∀, et devient fausse (n = 4) : voir la carte « Une disjonction déguisée » du chapitre « Les connecteurs, un par un »." },
+            { titre: "« C'est « n est le carré d'un nombre impair » » ; « c'est « si 4 divise n, alors 5 divise n » »", t: "Des reformulations équivalentes : utiles, mais ce ne sont pas des valeurs de vérité. La phrase (3) est une **disjonction déguisée** : « non A ou B » a la même table que « si A alors B » ($¬φ ∨ ψ ≡ φ → ψ$). Pour une valeur de n, elle est fausse pour n = 4 (les deux membres sont faux), vraie pour n = 20 et pour n = 3. Réécrite avec « si… alors », elle se lit aussitôt avec un ∀, et devient fausse en bloc, à cause de n = 4." },
           ],
         },
         {
@@ -497,29 +497,7 @@ export const raisonnements: Chapitre = {
         { b: "h", t: "Exemple, contre-exemple, hors-sujet" },
         {
           b: "p",
-          t: "Pour tester un énoncé $∀x(P(x) → Q(x))$, trois sortes de valeurs de x se présentent. On ne les range pas dans la même case, et l'erreur la plus fréquente est de les confondre. (Le chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet », fait le même classement pour une implication entre propositions.)",
-        },
-        {
-          b: "cartes",
-          items: [
-            {
-              titre: "Exemple",
-              t: "x vérifie P et Q. Il illustre l'énoncé, mais ne prouve rien : un exemple ne démontre jamais un énoncé universel.",
-            },
-            {
-              titre: "Contre-exemple",
-              t: "x vérifie P mais pas Q. Un seul suffit à réfuter l'énoncé.",
-            },
-            {
-              titre: "Hors-sujet",
-              t: "x ne vérifie pas P. L'instance est vraie, mais elle ne dit rien sur l'énoncé général : ni qu'il est vrai, ni qu'il est faux.",
-            },
-          ],
-        },
-        {
-          b: "ex",
-          titre: "si n est pair, alors 4 divise n",
-          t: "L'énoncé est faux. 4 est un **exemple** (pair, divisible par 4) : il ne le démontre pas. 2 est un **contre-exemple** (pair, non divisible par 4) : il le réfute. 3 est **hors-sujet** (impair) : il ne dit rien. Deux erreurs d'élèves : proposer un hors-sujet pour infirmer (3 ne réfute rien), proposer un exemple pour réfuter (4 est un exemple, pas un contre-exemple) ou pour démontrer.",
+          t: "Rappel : pour tester un énoncé $∀x(P(x) → Q(x))$, une valeur de x qui vérifie P et Q est un **exemple** (elle illustre sans rien prouver), une valeur qui vérifie P sans Q un **contre-exemple** (un seul réfute), une valeur qui ne vérifie pas P un **hors-sujet** (son instance est vraie, mais ne dit rien de l'énoncé général) ; pour « si n est pair, alors 4 divise n », 4 est un exemple, 2 un contre-exemple, 3 un hors-sujet. Ce classement, ses cas limites et les erreurs d'élèves qu'il évite sont exposés dans la logique propositionnelle, chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet ».",
         },
         {
           b: "ex",

@@ -145,15 +145,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "p",
-          t: "**Ibn Sīnā** (Avicenne, 980-1037) donne à la modalité une portée métaphysique. Avant lui, al-Fārābī (mort en 950) avait commenté le *De l'interprétation*, y compris son chapitre 9 sur les futurs contingents. Dans le *Shifāʾ* et les *Ishārāt*, il distingue trois modes d'être : le **nécessaire** (*wājib*), le **possible** (*mumkin*) et l'**impossible** (*mumtaniʿ*). Il en déduit que tout ce qui existe est ou bien nécessaire par soi, ou bien possible par soi. Un être possible par soi, quand il existe, n'existe que parce qu'une cause le rend nécessaire : il est alors **nécessaire par un autre**. Il en tire une preuve de l'existence d'un être **nécessaire par soi** (*wājib al-wujūd*, « le nécessaire d'existence »), qui met fin à la chaîne des causes. Cette preuve, dite de la contingence, est reprise et discutée au chapitre « Les arguments modaux ».",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Nécessaire par soi", t: "*Wājib bi-dhātihi* : son essence suffit à le faire exister. Seul l'être premier est ainsi." },
-            { titre: "Possible par soi", t: "*Mumkin bi-dhātihi* : son essence n'exige ni l'existence ni la non-existence. C'est le cas de tout être du monde." },
-            { titre: "Nécessaire par un autre", t: "*Wājib bi-ghayrihi* : un être possible par soi qui existe parce que sa cause le rend nécessaire." },
-          ],
+          t: "**Ibn Sīnā** (Avicenne, 980-1037) donne à la modalité une portée métaphysique. Avant lui, al-Fārābī (mort en 950) avait commenté le *De l'interprétation*, y compris son chapitre 9 sur les futurs contingents. Rappel : dans le *Shifāʾ* et les *Ishārāt*, Ibn Sīnā fait du **nécessaire** (*wājib*), du **possible** (*mumkin*) et de l'**impossible** (*mumtaniʿ*) des statuts de l'être ; il sépare le **nécessaire par soi** (*wājib bi-dhātihi*), dont l'essence suffit à le faire exister, du **possible par soi** (*mumkin bi-dhātihi*), dont l'essence n'exige ni l'existence ni la non-existence et qui n'existe que si une cause le rend **nécessaire par un autre** (*wājib bi-ghayrihi*), et il en tire la preuve dite de la contingence. Ces statuts sont exposés dans le domaine « Métaphysique » de l'espace Philosophie, chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « Nécessaire, possible, impossible : les statuts de l'être » ; la preuve, avec sa forme modale et ses critiques, dans le chapitre « Les arguments modaux », section « L'argument de la contingence ».",
         },
         {
           b: "p",

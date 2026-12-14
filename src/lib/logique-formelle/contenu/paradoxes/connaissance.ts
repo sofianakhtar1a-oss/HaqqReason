@@ -513,18 +513,9 @@ export const connaissance: Chapitre = {
           t: "Réponse 6 : le nafs al-amr et la supposition",
         },
         {
-          b: "def",
-          titre: "nafs al-amr",
-          t: [
-            "Le **nafs al-amr** est la chose telle qu'elle est **en elle-même** (*nafs al-shayʾ fī ḥadd dhātihi*) : son existence ne dépend ni de la considération ni de la supposition de quiconque. Selon le *Kashshāf* de Tahānawī, ce dont l'existence ne repose pas sur une supposition fictionnelle (*farḍ ikhtirāʿī*) peut être dit dans le *nafs al-amr* ; ce qui n'existe dans l'esprit que par fiction n'y est pas.",
-            "Il comprend **tout** l'extérieur et une partie seulement du mental (ce que l'esprit n'invente pas par fiction). Il est donc plus général que l'existence extérieure, absolument, et que l'existence mentale seulement de façon relative (*min wajh*) : chacune a des cas que l'autre n'a pas. Pour Ṭāshköprüzāde, il recouvre la science divine, la science humaine et les objets externes qui leur sont soumis ; « correspondre au *nafs al-amr* » ne se dit que de la connaissance humaine, car il n'est pas en notre pouvoir de vérifier la correspondance au savoir divin.",
-            "Chez Jurjānī et ses héritiers, le *nafs al-amr* devient l'un des termes les plus importants des XVᵉ et XVIᵉ siècles, utilisé en mathématiques comme en logique (voir les études d'İ. Fazlıoğlu, en fin de chapitre).",
-          ],
-        },
-        {
-          b: "piege",
-          titre: "le nafs al-amr n'est pas « plus large que le mental »",
-          t: "Une supposition purement fictive est dans l'esprit sans être dans le *nafs al-amr* ; une chose extérieure que personne ne pense est dans le *nafs al-amr* sans être dans l'esprit. Les deux notions ne se recouvrent que partiellement. Pour la théorie de la vérité qui s'appuie sur le *nafs al-amr*, voir le chapitre « Le vrai et le réel dans la tradition islamique » de la logique « Vérifacteurs : ce qui rend vrai ».",
+          b: "rem",
+          titre: "rappel : le nafs al-amr",
+          t: "Le **nafs al-amr** est la chose telle qu'elle est en elle-même, indépendamment de la considération ou de la supposition de quiconque. Il contient tout l'extérieur et, du mental, seulement ce que l'esprit trouve sans le fabriquer par fiction (*farḍ ikhtirāʿī*), qu'on appelle le **mental essentiel** : il est donc plus général que l'extérieur absolument, et que le mental seulement de façon relative (*min wajh*). Sa définition, son étendue, son histoire de Jurjānī à Ṭāshköprüzāde et la frontière entre mental essentiel et supposition fictive sont exposées dans la logique « Vérifacteurs : ce qui rend vrai », chapitre « Le vrai et le réel dans la tradition islamique », section « Le réel : wāqiʿ et nafs al-amr ».",
         },
         {
           b: "p",

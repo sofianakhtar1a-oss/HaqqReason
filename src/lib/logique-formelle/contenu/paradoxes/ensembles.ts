@@ -87,19 +87,8 @@ export const ensembles: Chapitre = {
         },
         {
           b: "thm",
-          nom: "Théorème de Cantor (1891)",
-          t: "Pour tout ensemble $A$, il n'y a aucune application surjective de $A$ sur l'ensemble de ses parties. Donc l'ensemble des parties de $A$ a strictement plus d'éléments que $A$.",
-          preuve: "Soit $f$ une application de $A$ dans l'ensemble des parties de $A$. Posons *D = {x ∈ A : x ∉ f(x)}* (la diagonale). $D$ est une partie de $A$. Si *D = f(d)* pour un $d$ de $A$, alors $d ∈ D$ si et seulement si *d ∉ f(d) = D* : contradiction. Donc $D$ n'est pas dans l'image de $f$. (Le résultat est démontré sans compréhension naïve : on sépare $D$ à l'intérieur de $A$.)",
-        },
-        {
-          b: "ex",
-          titre: "un ensemble fini, pour sentir",
-          t: "Pour $A$ à trois éléments, il y a *2³ = 8* parties, et aucune application de $A$ dans ses parties n'est surjective : 3 éléments ne peuvent pas recouvrir 8 parties. Cantor montre que cela vaut aussi pour les ensembles infinis, ce qui produit une infinité de tailles d'infini : les ensembles de parties successifs.",
-        },
-        {
-          b: "rem",
-          titre: "« strictement plus » : l'inégalité large et la stricte",
-          t: "On a bien « au moins autant » : l'application *x ↦ {x}*, qui à un élément associe le singleton qu'il forme, est une injection de $A$ dans l'ensemble des parties de $A$. Avec le théorème (pas de surjection, donc pas de bijection), l'ensemble $A$ a strictement moins d'éléments que l'ensemble de ses parties : il s'y injecte, mais ne s'envoie pas sur lui. Le même argument diagonal, appliqué aux développements décimaux, montre que l'intervalle [0, 1] n'est pas dénombrable ; le choix des chiffres (qui écarte 0 et 9) y évite les écritures doubles : voir le chapitre « Codage de Gödel et diagonalisation » de la logique « Métathéorie ».",
+          nom: "Théorème de Cantor (1891), rappel",
+          t: "Pour tout ensemble $A$ et toute application $f$ de $A$ dans l'ensemble de ses parties, la **partie diagonale** *D = {x ∈ A : x ∉ f(x)}* n'est l'image d'aucun élément (si *D = f(d)*, alors $d ∈ D$ si et seulement si $d ∉ D$) ; comme *x ↦ {x}* injecte $A$ dans ses parties, celles-ci sont **strictement** plus nombreuses que les éléments de $A$ (*2ⁿ* pour $n$ éléments), et cela sans compréhension naïve, puisque $D$ est séparée à l'intérieur de $A$. La preuve, un exemple pas à pas et l'argument diagonal sur les réels sont dans la logique « Métathéorie », chapitre « Rappels de théorie des ensembles », section « Le théorème de Cantor ».",
         },
         {
           b: "h",
@@ -116,7 +105,7 @@ export const ensembles: Chapitre = {
         {
           b: "rem",
           titre: "une subtilité de langage",
-          t: "Quand on dit que l'équipotence est une « relation d'équivalence entre ensembles », on parle d'une relation sur **tous** les ensembles à la fois, alors qu'il n'y a pas d'ensemble de tous les ensembles : si un ensemble $U$ les contenait tous, l'argument de Russell s'appliquerait à sa partie *{x ∈ U : x ∉ x}* (voir le théorème de ZF plus bas). Les mathématiciens parlent alors d'une relation sur une **classe propre**. Le même raisonnement est donc de la famille de celui de Cantor : il interdit l'ensemble universel.",
+          t: "Rappel : faute d'ensemble de tous les ensembles, l'équipotence n'est une « relation d'équivalence entre ensembles » que par abus de langage ; c'est une relation sur une **classe propre** (voir plus bas « Les classes propres »). Voir la logique « Métathéorie », chapitre « Rappels de théorie des ensembles », section « Équipotence et cardinal ».",
         },
         {
           b: "h",
@@ -160,7 +149,7 @@ export const ensembles: Chapitre = {
         },
         {
           b: "p",
-          t: "Le contenu technique est l'observation que Lawvere (1969) a mise en forme catégorique : si une application de $A$ vers les applications de $A$ dans $B$ est « surjective », toute opération de $B$ dans $B$ a un point fixe ; or la négation n'en a pas. Le théorème de Cantor, celui de Tarski sur la vérité, celui de Turing sur l'arrêt ont tous cette forme.",
+          t: "Le contenu technique est l'observation que Lawvere (1969) a mise en forme catégorique : si une application de $A$ vers les applications de $A$ dans $B$ est « surjective », toute opération de $B$ dans $B$ a un point fixe ; or la négation n'en a pas. Le théorème de Cantor, celui de Tarski sur la vérité, celui de Turing sur l'arrêt ont tous cette forme ; leur diagonale commune, avec celle de Gödel, est dressée dans la logique « Métathéorie », chapitre « Codage de Gödel et diagonalisation », section « Rappel : l'argument diagonal de Cantor ».",
         },
       ],
     },
@@ -290,7 +279,7 @@ export const ensembles: Chapitre = {
           titre: "le paradoxe de Richard",
           t: [
             "Considère tous les nombres réels que l'on peut définir avec une phrase française finie. Les phrases finies sont dénombrables : on peut les ranger en liste (par longueur, puis par ordre alphabétique), donc ranger les réels définissables en une liste $r₁, r₂, r₃, …$",
-            "Construis un réel $d$ dont la $n$-ième décimale est différente de celle de $r_n$ (par exemple 5 si celle de $r_n$ n'est pas 5, et 4 sinon, ce qui évite les écritures décimales doubles ; le détail de ce choix est au chapitre « Codage de Gödel et diagonalisation » de la logique « Métathéorie »). Alors $d$ diffère de chaque $r_n$. Pourtant $d$ vient d'être défini en une phrase française finie : il devrait donc figurer dans la liste.",
+            "Construis un réel $d$ dont la $n$-ième décimale est différente de celle de $r_n$ (par exemple 5 si celle de $r_n$ n'est pas 5, et 4 sinon, ce qui évite les écritures décimales doubles ; le détail de ce choix est au chapitre « Rappels de théorie des ensembles » de la logique « Métathéorie », section « Le théorème de Cantor »). Alors $d$ diffère de chaque $r_n$. Pourtant $d$ vient d'être défini en une phrase française finie : il devrait donc figurer dans la liste.",
           ],
         },
         {

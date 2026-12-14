@@ -468,7 +468,7 @@ export const deduction: Chapitre = {
         },
         {
           b: "p",
-          t: "Deux précisions. D'abord, la restriction porte sur l'**apparition** du nom, non sur son introduction : $a$ a bien été introduit par ∀E, geste innocent, mais il figure maintenant dans la ligne $Rab$, qui dépend du témoin $b$ ; le généraliser reviendrait à oublier que $b$ a été choisi **pour ce** $a$ (c'est ainsi que Heil formule sa quatrième clause pour UG : le nom ne doit figurer dans aucune ligne obtenue par instanciation existentielle). Ensuite, les mathématiciens parlent ici de **règle de dépendance** : dans *∀ε ∃η P(ε, η)*, le *η* dépend de *ε* et ne peut pas être traité comme une constante indépendante ; montrer *∃η ∀ε P(ε, η)* en croyant avoir montré *∀ε ∃η P(ε, η)* est une confusion classique en analyse, celle de la continuité et de la continuité uniforme.",
+          t: "Deux précisions. D'abord, la restriction porte sur l'**apparition** du nom, non sur son introduction : $a$ a bien été introduit par ∀E, geste innocent, mais il figure maintenant dans la ligne $Rab$, qui dépend du témoin $b$ ; le généraliser reviendrait à oublier que $b$ a été choisi **pour ce** $a$ (c'est ainsi que Heil formule sa quatrième clause pour UG : le nom ne doit figurer dans aucune ligne obtenue par instanciation existentielle). Ensuite, les mathématiciens parlent ici de **règle de dépendance** : dans *∀ε ∃η P(ε, η)*, le *η* dépend de *ε* et ne peut pas être traité comme une constante indépendante (on l'écrit volontiers *η*(ε) pour ne pas l'oublier : celui qui convient pour ε = 1 n'est pas forcément celui qui convient pour ε = 1/2) ; montrer *∃η ∀ε P(ε, η)* en croyant avoir montré *∀ε ∃η P(ε, η)* est une confusion classique en analyse, celle de la continuité et de la continuité uniforme.",
         },
         {
           b: "ex",
@@ -668,16 +668,9 @@ export const deduction: Chapitre = {
           legende: "« $b$ est $A$ ; donc quelque chose est $A$ et est $b$. » =I fournit l'égalité dont le témoin a besoin, sans rien citer ; puis ∃I remplace par $x$ deux des trois occurrences de $b$ (celle de $Ab$ et celle de gauche dans $b = b$) et garde la troisième. C'est la manière courante de produire un témoin quand la conclusion contient une identité.",
         },
         {
-          b: "preuve",
-          l: "po",
-          premisses: ["a = b"],
-          conclusion: "f(a) = f(b)",
-          lignes: [
-            ["a = b", 0, "hyp"],
-            ["f(a) = f(a)", 0, "egalI"],
-            ["f(a) = f(b)", 0, "egalE", 1, 2],
-          ],
-          legende: "Des termes identiques ont des images identiques : la substitution porte aussi sur un terme à l'intérieur d'un autre terme.",
+          b: "rem",
+          titre: "rappel : la congruence",
+          t: "=E remplace aussi un terme à l'intérieur d'un autre terme : de $a = b$ et de $f(a) = f(a)$, écrit par =I, il tire $f(a) = f(b)$. Des termes identiques ont donc des images identiques, c'est la **congruence** de l'identité ; sa preuve est au chapitre « Fonctions et termes », section « Raisonner avec des termes ».",
         },
         {
           b: "preuve",

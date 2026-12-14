@@ -743,7 +743,7 @@ export const relations: Chapitre = {
         },
         {
           b: "p",
-          t: "« Anne est plus âgée que Boris ; Boris est plus âgé que Clara ; donc Anne est plus âgée que Clara » est un bon raisonnement. Une fois symbolisé, il cesse de l'être : $R(a, b)$, $R(b, c)$ ∴ $R(a, c)$ n'est pas valide, et le contre-modèle *R* = {(a, b), (b, c)} sur trois éléments le montre. La validité du français vient d'une **propriété** de « plus âgé que », la transitivité, que la formalisation avait laissée de côté.",
+          t: "« Anne est plus âgée que Boris ; Boris est plus âgé que Clara ; donc Anne est plus âgée que Clara » est un bon raisonnement. Une fois symbolisé, il cesse de l'être : $R(a, b)$, $R(b, c)$ ∴ $R(a, c)$ n'est pas valide, et le contre-modèle *R* = {(a, b), (b, c)} sur trois éléments le montre. La validité du français vient d'une **propriété** de « plus âgé que », la transitivité, que la formalisation avait laissée de côté. Avec une relation qui n'est pas transitive, la même forme mène d'ailleurs du vrai au faux : Alcibiade admire Socrate, Socrate admire Platon, et rien n'en suit sur ce qu'Alcibiade pense de Platon.",
         },
         {
           b: "argument",

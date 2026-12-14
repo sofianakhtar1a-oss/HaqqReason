@@ -272,7 +272,7 @@ export const scepticisme: Chapitre = {
           b: "argument",
           premisses: ["p → q", "¬q"],
           conclusion: "¬p",
-          legende: "Modus tollens. L'argument est valide ; sa force vient de ce que ses deux prémisses paraissent plausibles.",
+          legende: "Modus tollens. L'argument est valide ; sa force vient de ce que ses deux prémisses paraissent plausibles. Les simples lettres cachent pourtant la clôture, d'où vient la première prémisse : la version formelle, écrite avec l'opérateur « a sait que » (je sais que mes mains excluent la cuve ; je ne sais pas que je ne suis pas dans une cuve ; donc je ne sais pas que j'ai des mains), est dans la logique « Logique épistémique », chapitre « Les principes du savoir », section « L'omniscience logique » (passage « La clôture en épistémologie, et le scepticisme »).",
         },
         {
           b: "p",

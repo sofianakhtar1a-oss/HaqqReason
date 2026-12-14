@@ -204,31 +204,7 @@ export const theories: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le langage de la théorie des ensembles est le plus pauvre qui soit : l'égalité et **un seul** symbole de prédicat binaire, $∈$ (« est élément de »). Le sens de $∈$ n'est fixé que par les axiomes qu'on lui impose. Le premier d'entre eux est l'**extensionnalité**, et nous donnons ici les trois premiers.",
-        },
-        {
-          b: "liste",
-          items: [
-            "**Extensionnalité** : $∀x∀y(∀z(z ∈ x ↔ z ∈ y) → x = y)$. Deux ensembles qui ont les mêmes éléments sont identiques ; l'implication inverse est une conséquence des lois de l'identité.",
-            "**Ensemble vide** : $∃x∀y ¬(y ∈ x)$. Il y a un ensemble sans élément ; avec l'extensionnalité, il est unique.",
-            "**Union** : $∀x∃u∀z(z ∈ u ↔ ∃y(y ∈ x ∧ z ∈ y))$. Si $x$ = {{1, 2}, {3}, {4, 5}}, l'ensemble $u$ est {1, 2, 3, 4, 5}.",
-          ],
-        },
-        {
-          b: "p",
-          t: "L'**inclusion** n'est pas un nouveau symbole : $x ⊆ y$ abrège $∀z(z ∈ x → z ∈ y)$ (certains auteurs notent ⊂). Définie ainsi, elle s'élimine toujours : chaque formule qui l'emploie se récrit avec $∈$ seul.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Z : Zermelo", t: "La liste de Zermelo (1908) comporte l'extensionnalité, les ensembles élémentaires (vide, singleton, paire), la séparation, les parties, la réunion, l'infini, et le **choix**. La convention moderne appelle Z cette liste **sans** le choix (le nom ZC désigne la liste de 1908)." },
-            { titre: "ZF : Zermelo-Fraenkel", t: "Fraenkel et Skolem (1922) y ajoutent le schéma de remplacement : l'image d'un ensemble par une fonction définissable est un ensemble. C'est un schéma d'axiomes, donc une infinité d'axiomes." },
-            { titre: "ZFC : avec le choix", t: "En ajoutant l'axiome du choix, on obtient ZFC, la théorie usuelle des mathématiciens. Le choix est indépendant de ZF, et l'hypothèse du continu est indépendante de ZFC : ce sont des énoncés qu'elles ne tranchent pas." },
-          ],
-        },
-        {
-          b: "p",
-          t: "Il n'y a donc pas une axiomatique unique des ensembles : une même théorie peut avoir plusieurs axiomatisations, et deux axiomatisations ne démontrent pas les mêmes énoncés. Dans ZF, nombres, fonctions et couples sont tous codés par des ensembles : on gagne l'unité (une seule sorte de variable, une seule relation, $∈$) mais on perd l'intuition (on ne pense pas « l'entier 2 est l'ensemble {∅, {∅}} » en calculant). La liste complète des axiomes de ZF est au chapitre « Rappels de théorie des ensembles » de la métathéorie (section « Les axiomes de ZF »).",
+          t: "Rappel : la théorie des ensembles est le cas extrême d'une théorie, car son langage n'a, outre l'égalité, qu'**un seul** symbole de prédicat binaire, $∈$ (« est élément de »), dont le sens n'est fixé que par les axiomes : l'**extensionnalité** $∀x∀y(∀z(z ∈ x ↔ z ∈ y) → x = y)$, l'ensemble vide $∃x∀y ¬(y ∈ x)$, l'union, et ainsi de suite, l'**inclusion** $x ⊆ y$ n'étant qu'une abréviation de $∀z(z ∈ x → z ∈ y)$. Z (la liste de Zermelo, 1908, que la convention moderne prend sans l'axiome du choix qu'elle contenait), ZF (avec le schéma de remplacement de Fraenkel et Skolem, 1922) et ZFC (avec le choix) sont trois théories différentes, qui ne démontrent pas les mêmes énoncés. Leurs axiomes, leur histoire et le codage des nombres par des ensembles sont exposés au chapitre « Rappels de théorie des ensembles » de la logique « Métathéorie », section « Les axiomes de ZF ».",
         },
       ],
     },
@@ -587,13 +563,8 @@ export const theories: Chapitre = {
         },
         {
           b: "thm",
-          nom: "pas de catégoricité absolue pour l'infini au premier ordre",
-          t: "Si une théorie du premier ordre, dans un langage dénombrable, a un modèle infini, alors elle a des modèles de **toute cardinalité infinie** : elle ne peut donc pas être catégorique.",
-          preuve: "C'est le théorème de **Löwenheim-Skolem** (voir le chapitre qui lui est consacré dans la métathéorie). La version descendante donne un modèle dénombrable, la version ascendante des modèles de toute cardinalité plus grande. Deux modèles de cardinalités différentes ne sont jamais isomorphes.",
-        },
-        {
-          b: "p",
-          t: "Cela explique l'échec de la catégoricité de PA : le premier ordre ne peut pas caractériser ℕ à isomorphisme près (modèles non standard), ni (ℝ, <, +, ×) (il y a des modèles dénombrables élémentairement équivalents). Ce que le premier ordre perd en expressivité, il le gagne en complétude et en compacité ; le second ordre fait l'inverse.",
+          nom: "pas de catégoricité absolue pour l'infini au premier ordre (rappel)",
+          t: "Si une théorie du premier ordre, dans un langage dénombrable, a un modèle infini, le théorème de **Löwenheim-Skolem** lui donne des modèles de **toute cardinalité infinie**, qui ne peuvent pas être isomorphes : elle n'est pas catégorique, et c'est pourquoi le premier ordre ne caractérise à isomorphisme près ni ℕ (PA a des modèles non standard) ni (ℝ, <, +, ×). Ce théorème, sa preuve et ce qu'il dit du second ordre sont au chapitre « Löwenheim-Skolem » de la logique « Métathéorie », section « Non-catégoricité des théories infinies ».",
         },
         {
           b: "thm",

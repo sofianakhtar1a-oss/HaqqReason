@@ -34,7 +34,7 @@ export const necessaireDieu: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Toute chose se range sous l'un de trois statuts : le **wājib** (nécessaire : ce qui ne peut pas ne pas être), le **mumkin** (possible au sens strict, ou contingent : ce qui peut être et peut ne pas être) et le **mumtaniʿ** (impossible : ce qui ne peut pas être). Le manṭiq du site les traite comme les *matières* des propositions (voir les chapitres « Concept et jugement », « Les cinq universaux » et « Les propositions modales »), et la logique modale comme des modalités (voir « Nécessaire, possible, contingent », puis « Des mégariques à Kripke » pour les quatre statuts d'Ibn Sīnā). On ne les redéfinit pas ici : on les met au travail, pour répondre à une question de métaphysique. Qu'apprend-on sur une chose quand on sait qu'elle est nécessaire, possible ou impossible, et que faut-il, pour qu'un possible existe ?",
+          t: "Toute chose se range sous l'un de trois statuts : le **wājib** (nécessaire : ce qui ne peut pas ne pas être), le **mumkin** (possible au sens strict, ou contingent : ce qui peut être et peut ne pas être) et le **mumtaniʿ** (impossible : ce qui ne peut pas être). Le manṭiq du site les traite comme les *matières* des propositions (voir les chapitres « Concept et jugement », « Les cinq universaux » et « Les propositions modales »), et la logique modale comme des modalités (voir « Nécessaire, possible, contingent ») : on ne refait pas ici leur logique. Cette section expose les statuts tels qu'Ibn Sīnā les a fixés, par soi et par un autre, et les met au travail pour répondre à une question de métaphysique. Qu'apprend-on sur une chose quand on sait qu'elle est nécessaire, possible ou impossible, et que faut-il, pour qu'un possible existe ?",
         },
         { b: "h", t: "Impossible et possible, par soi et par un autre" },
         {
@@ -43,11 +43,19 @@ export const necessaireDieu: Chapitre = {
         },
         {
           b: "def",
+          titre: "nécessaire par soi, nécessaire par un autre",
+          t: [
+            "**Wājib bi-dhātihi** (nécessaire par soi) : ce dont l'essence suffit à le faire exister. Pour Ibn Sīnā, seul l'être premier est ainsi (voir plus bas, « L'unicité du Nécessaire par soi »).",
+            "**Wājib bi-ghayrihi** (nécessaire par un autre) : un être possible par soi qui existe parce que sa cause le rend nécessaire.",
+          ],
+        },
+        {
+          b: "def",
           titre: "impossible par soi, impossible par un autre",
           t: [
             "**Mumtaniʿ li-dhātihi** (impossible par soi, imtināʿ dhātī) : ce dont la réalisation est contradictoire en elle-même. Exemple classique : un cercle carré, ou la réunion de deux contradictoires.",
             "**Mumtaniʿ li-ghayrihi** (impossible par un autre) : une chose possible en elle-même, mais dont la réalisation est exclue par quelque chose d'extérieur à elle. Exemple de la théologie : ce que la science éternelle de Dieu a posé comme ne devant jamais se produire.",
-            "**Mumkin li-dhātihi** (possible par soi) : ce qui n'est en soi ni nécessaire ni impossible, même si, de fait, il ne se produira pas. Ces définitions servent pour un acte qui ne sera pas accompli : l'impossibilité qui pèse sur lui est-elle dans sa nature (alors il est un contradictoire), ou vient-elle d'ailleurs (alors il reste possible en soi) ?",
+            "**Mumkin li-dhātihi** (possible par soi) : ce qui n'est en soi ni nécessaire ni impossible, même si, de fait, il ne se produira pas ; son essence n'exige ni l'existence ni la non-existence, et c'est le cas de tout être du monde. Ces définitions servent pour un acte qui ne sera pas accompli : l'impossibilité qui pèse sur lui est-elle dans sa nature (alors il est un contradictoire), ou vient-elle d'ailleurs (alors il reste possible en soi) ?",
           ],
         },
         {
@@ -57,7 +65,7 @@ export const necessaireDieu: Chapitre = {
         {
           b: "ex",
           titre: "un olivier",
-          t: "L'essence d'olivier n'exige ni qu'il y ait cet olivier-ci, ni qu'il n'y en ait pas : il est **possible par soi**. S'il existe, c'est que ses causes (graine, sol, eau, soleil, jardinier) sont réunies : il est alors **nécessaire par un autre** (*wājib bi-ghayrihi*). Avant que ces causes soient réunies, son inexistence était **impossible de réaliser par un autre** : rien ne le faisait exister. À aucun moment son existence n'a été nécessaire *par soi*.",
+          t: "L'essence d'olivier n'exige ni qu'il y ait cet olivier-ci, ni qu'il n'y en ait pas : il est **possible par soi**. S'il existe, c'est que ses causes (graine, sol, eau, soleil, jardinier) sont réunies : il est alors **nécessaire par un autre** (*wājib bi-ghayrihi*). Avant que ces causes soient réunies, son existence était **impossible par un autre** (*mumtaniʿ bi-ghayrihi*) : l'absence de ses causes l'excluait, sans qu'il soit impossible en lui-même. À aucun moment son existence n'a été nécessaire *par soi*.",
         },
         {
           b: "piege",

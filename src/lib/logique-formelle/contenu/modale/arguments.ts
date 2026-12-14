@@ -231,11 +231,11 @@ export const arguments_: Chapitre = {
         },
         {
           b: "p",
-          t: "Les quatre statuts de la modalité d'existence (**wājib bi-dhātihi**, nécessaire par soi ; **mumkin bi-dhātihi**, possible par soi ; **wājib bi-ghayrihi**, nécessaire par un autre ; **mumtaniʿ**, impossible) sont définis dans le chapitre « Des mégariques à Kripke ». On en rappelle seulement l'usage dans la preuve.",
+          t: "Les quatre statuts de la modalité d'existence (**wājib bi-dhātihi**, nécessaire par soi ; **mumkin bi-dhātihi**, possible par soi ; **wājib bi-ghayrihi**, nécessaire par un autre ; **mumtaniʿ**, impossible) sont exposés dans le domaine « Métaphysique » de l'espace Philosophie, chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire », section « Nécessaire, possible, impossible : les statuts de l'être ». On en rappelle seulement l'usage dans la preuve.",
         },
         {
           b: "p",
-          t: "La preuve a une forme remarquable. **Tout ce qui existe est ou bien nécessaire par soi, ou bien possible par soi.** Un possible par soi n'existe que s'il a une cause qui le rend nécessaire (par un autre). Cette cause est elle-même nécessaire par soi, ou possible par soi. Dans ce second cas, elle a elle-même une cause, et ainsi de suite. Trois cas : la chaîne est **infinie**, **circulaire**, ou aboutit à un **nécessaire par soi**. Ibn Sīnā écarte les deux premiers (la régression infinie de causes essentiellement ordonnées, simultanées, et le cercle, qui ferait de la chose sa propre cause) et conclut qu'il existe un être nécessaire par soi. Dans une version célèbre, il traite l'ensemble des possibles (*jumla*) comme un tout, qui est lui aussi possible par soi, donc dépend d'une cause extérieure à lui.",
+          t: "La preuve a une forme remarquable. **Tout ce qui existe est ou bien nécessaire par soi, ou bien possible par soi.** Un possible par soi n'existe que s'il a une cause qui le rend nécessaire (par un autre). Cette cause est elle-même nécessaire par soi, ou possible par soi. Dans ce second cas, elle a elle-même une cause, et ainsi de suite. Trois cas : la chaîne est **infinie**, **circulaire**, ou aboutit à un **nécessaire par soi**. Ibn Sīnā écarte les deux premiers (la régression infinie de causes essentiellement ordonnées, simultanées, et le cercle, qui ferait de la chose sa propre cause) et conclut qu'il existe un être nécessaire par soi (*wājib al-wujūd*, « le nécessaire d'existence »), qui met fin à la chaîne des causes. Dans une version célèbre, il traite l'ensemble des possibles (*jumla*) comme un tout, qui est lui aussi possible par soi, donc dépend d'une cause extérieure à lui.",
         },
         {
           b: "h",

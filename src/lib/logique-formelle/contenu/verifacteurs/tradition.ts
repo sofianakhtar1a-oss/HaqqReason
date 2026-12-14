@@ -86,14 +86,14 @@ export const tradition: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "À quoi un khabar doit-il correspondre ? Au **réel** (wāqiʿ), qu'on appelle aussi **nafs al-amr**, littéralement « la chose même ». Les logiciens emploient les deux termes presque comme synonymes (Tahānawī, *Kashshāf iṣṭilāḥāt al-funūn*, vers 1745, rapporte cet usage).",
+          t: "À quoi un khabar doit-il correspondre ? Au **réel** (wāqiʿ), qu'on appelle aussi **nafs al-amr**, littéralement « la chose même ». Les logiciens emploient les deux termes presque comme synonymes : les dictionnaires de termes techniques postérieurs rapportent cet usage pour fixer le sens (le *Kashshāf iṣṭilāḥāt al-funūn* de Tahānawī, vers 1745, puis le *Sirāj al-mīzān* de Rāmbūrī, au XIXᵉ siècle).",
         },
         {
           b: "def",
           titre: "nafs al-amr",
           t: [
-            "Le **nafs al-amr** est la chose telle qu'elle est **en elle-même**, indépendamment de ce que quelqu'un considère, suppose ou pense à son sujet. Exister en nafs al-amr, c'est exister en soi, sans dépendre de la considération ou de l'hypothèse (farḍ) de qui que ce soit.",
-            "Il est **plus large** que l'existence extérieure (khārij) : tout ce qui est au-dehors y est, et plus encore (les vérités mathématiques, les vérités sur l'impossible). Avec l'existence mentale (dhihn), il n'a qu'une partie en commun (ʿumūm wa-khuṣūṣ min wajh) : une pensée vraie lui correspond, mais une pensée fausse ou une supposition purement fictive, qui existent bien dans l'esprit, n'y entrent pas (voir plus bas) ; et il contient des vérités que nul esprit ne pense. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas. Pour le *nafs al-amr* chez Jurjānī, voir le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
+            "Le **nafs al-amr** est la chose telle qu'elle est **en elle-même** (nafs al-shayʾ fī ḥadd dhātihi), indépendamment de ce que quelqu'un considère, suppose ou pense à son sujet. Exister en nafs al-amr, c'est exister en soi, sans dépendre de la considération ou de l'hypothèse (farḍ) de qui que ce soit.",
+            "Il est **plus large** que l'existence extérieure (khārij) : tout ce qui est au-dehors y est, et plus encore (les vérités mathématiques, les vérités sur l'impossible). Avec l'existence mentale (dhihn), il n'a qu'une partie en commun (ʿumūm wa-khuṣūṣ min wajh) : une pensée vraie lui correspond, mais une pensée fausse ou une supposition purement fictive, qui existent bien dans l'esprit, n'y entrent pas (voir plus bas) ; et il contient des vérités que nul esprit ne pense. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas.",
           ],
         },
         {
@@ -103,6 +103,11 @@ export const tradition: Chapitre = {
             { titre: "L'existence mentale (dhihn)", t: "Ce qui existe comme concept dans l'esprit : le concept de « nombre pair »." },
             { titre: "Le nafs al-amr", t: "Ce qui est ainsi en soi. Il contient tout l'extérieur et ce que l'esprit ne produit pas (les vérités mathématiques, les vérités sur l'impossible) ; du mental, il ne contient que ce qui est vrai : il exclut le faux et ce qui n'est que supposé par fiction." },
           ],
+        },
+        {
+          b: "histoire",
+          titre: "le nafs al-amr, de Jurjānī à Ṭāshköprüzāde",
+          t: "Chez Jurjānī (mort en 1413) et ses héritiers, le nafs al-amr devient l'un des termes les plus importants des XVᵉ et XVIᵉ siècles, employé en mathématiques comme en logique (İhsan Fazlıoğlu lui a consacré deux études, en 2014 et 2015). Pour Ṭāshköprüzāde (mort en 1561), il recouvre la science divine, la science humaine et les objets extérieurs qui leur sont soumis ; mais « correspondre au nafs al-amr » ne se dit que de la connaissance humaine, car il n'est pas en notre pouvoir de vérifier la correspondance au savoir divin. Le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité » montre le terme à l'œuvre dans la querelle de l'« inconnu absolu » (section « Les solutions de la tradition »).",
         },
         {
           b: "h",
@@ -125,7 +130,7 @@ export const tradition: Chapitre = {
           titre: "mental essentiel et supposition fictive",
           t: [
             "D'après l'étude de Harun Kuşlu sur le paradoxe de l'« inconnu absolu » (2020), Ṭāshköprüzāde (mort en 1561) partage l'existence mentale en deux. Est **mental essentiel** ce que l'esprit pense et qui est ainsi en soi : « quatre est pair ». Est **supposition mentale** ce que l'esprit pose par sa seule supposition : « cinq est pair ». Le premier est dans le nafs al-amr ; la seconde n'y est pas. Les deux sont mentaux : ce qui les sépare n'est pas le lieu où ils existent, mais ce qui les fait exister.",
-            "Le critère vient du *Kashshāf* de Tahānawī : est dans le nafs al-amr tout ce dont l'existence **ne repose pas sur une supposition fictive** (farḍ ikhtirāʿī), c'est-à-dire sur une supposition qui prête à la chose ce qu'elle n'a jamais eu. La supposition par abstraction (farḍ intizāʿī), qui ne fait que dégager ce que la chose contient déjà, ne fait pas sortir du nafs al-amr. Ces deux sortes de suppositions sont définies dans le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité » (section « Les solutions de la tradition ») ; on y trouve aussi ce que le nafs al-amr couvre selon Ṭāshköprüzāde : la science divine, la science humaine et leurs objets.",
+            "Le critère vient du *Kashshāf* de Tahānawī : est dans le nafs al-amr tout ce dont l'existence **ne repose pas sur une supposition fictive** (farḍ ikhtirāʿī), c'est-à-dire sur une supposition qui prête à la chose ce qu'elle n'a jamais eu. La supposition par abstraction (farḍ intizāʿī), qui ne fait que dégager ce que la chose contient déjà, ne fait pas sortir du nafs al-amr. Ces deux sortes de suppositions sont définies dans le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité » (section « Les solutions de la tradition »).",
           ],
         },
         {

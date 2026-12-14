@@ -482,7 +482,7 @@ export const connecteurs: Chapitre = {
           b: "piege",
           titre: "trois erreurs d'élève",
           t: [
-            "**Un exemple ne prouve pas.** « Si *n* est pair, alors *n* est multiple de 4 » : avec *n* = 4, tout est vrai, mais l'énoncé général est faux (contre-exemple *n* = 6). Ne conclus pas du cas V, V que l'implication est vraie pour tout *n*.",
+            "**Un exemple ne prouve pas.** « Si *n* est pair, alors *n* est multiple de 4 » : avec *n* = 4, tout est vrai, mais l'énoncé général est faux (contre-exemple *n* = 6). Ne conclus pas du cas V, V que l'implication est vraie pour tout *n*. Il ne réfute pas non plus : proposer *n* = 4 pour montrer que l'énoncé est faux, c'est prendre un exemple pour un contre-exemple.",
             "**Un hors-sujet ne réfute pas.** « Si *n* est multiple de 4, alors *n* est multiple de 8 » : avec *n* = 3, la prémisse est fausse, l'implication est vraie pour ce cas (hors-sujet). Seul *n* = 4 (prémisse vraie, conclusion fausse) la réfute.",
             "**Ne regarder que la conclusion.** « Si *n* est multiple de 6, alors *n* est pair » : on ne peut pas répondre « faux pour *n* = 5, puisque 5 n'est pas pair ». Pour *n* = 5, la prémisse est fausse : c'est un hors-sujet. Un contre-exemple doit avoir la prémisse vraie.",
           ],
@@ -492,13 +492,8 @@ export const connecteurs: Chapitre = {
           t: "Une valeur fixée, ou tous les nombres ?",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "Un entier fixé", t: "Fixons un entier *n* et posons $p$ = « *n* est impair », $q$ = « *n* est premier ». Pour *n* = 3, $p$ et $q$ sont vraies : $p → q$ est vraie. Pour *n* = 15, $p$ est vraie et $q$ fausse (15 = 3 × 5) : $p → q$ est fausse. Pour *n* = 4, $p$ est fausse : $p → q$ est vraie, bien que 4 ne soit pas premier. Ici *n* est une valeur donnée, et la formule est une simple implication dont la valeur dépend de *n*. Ne la lis pas comme « tout entier impair est premier », énoncé universel faux que réfute le contre-exemple 15 (et qui ne réfute pas l'implication pour *n* = 3)." },
-            { titre: "La quantification sous-entendue", t: "Avec *n* libre, « *n* est pair ⇒ *n* est divisible par 4 » est vraie pour *n* = 4 (V → V), vraie pour *n* = 3 (F → F), fausse pour *n* = 2 (V → F). Le mathématicien la lit pourtant « pour tout entier *n*, si *n* est pair alors *n* est divisible par 4 » et la juge fausse : le « pour tout » est sous-entendu. Deux « si… alors » se cachent donc derrière la même flèche : l'implication entre propositions closes (le connecteur $→$ de ce chapitre) et l'implication universellement quantifiée, que seule la logique des prédicats sait écrire (chapitre « Au-delà des propositions » de la logique des prédicats). En mathématiques, « si *n* est pair alors *n*² est pair » signifie presque toujours la seconde." },
-            { titre: "Une paire minimale", t: "« *n* est premier et *n* est impair » est vraie pour *n* = 3, fausse pour *n* = 2 : elle parle d'un nombre *n*. « *n* est premier ⇒ *n* est impair » se lit « tout nombre premier est impair » et se déclare fausse (contre-exemple 2) : elle parle de tous les entiers. Un seul connecteur a changé ($∧$, puis $→$), et pourtant *n* est lu comme une valeur à tester dans le premier énoncé, comme une variable parcourant tous les nombres dans le second." },
-            { titre: "Une disjonction déguisée", t: "« *n* est divisible par 5, ou *n* n'est pas divisible par 4 » équivaut à « si *n* est divisible par 4, alors *n* est divisible par 5 » ($¬p ∨ q$ et $p → q$ ont la même table). Pour *n* = 4, les deux membres de la disjonction sont faux : l'énoncé est faux. Pour *n* = 20 ($p$ et $q$ vrais) et pour *n* = 3 ($p$ faux), il est vrai." },
-          ],
+          b: "p",
+          t: "Rappel : « *n* est impair ⇒ *n* est premier » se lit de deux façons. Pour une **valeur fixée** de *n*, c'est une simple implication, vraie pour *n* = 3 (V → V) et pour *n* = 4 (prémisse fausse), fausse pour *n* = 15 (V → F) ; avec le « pour tout » que l'usage mathématique sous-entend devant un « si… alors » (et non devant un « et » ou un « ou »), c'est un **énoncé universel**, faux en bloc puisque 15 en est un contre-exemple. Ces deux lectures, les réponses qu'on entend d'ordinaire et la disjonction qui se lit comme une implication déguisée sont développées dans la logique des prédicats, chapitre « Raisonnements mathématiques », section « Le « pour tout » caché de l'implication ».",
         },
         {
           b: "ex",

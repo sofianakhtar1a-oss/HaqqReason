@@ -346,7 +346,7 @@ export const organon: Chapitre = {
         {
           b: "rem",
           titre: "invalide ou fallacieux ?",
-          t: "Un raisonnement peut être **fallacieux** sans être **invalide**. La pétition de principe, par exemple, est formellement valide (« p, donc p ») : sa faute n'est pas de forme, mais de **dialogue** (elle ne fait pas progresser la discussion). À l'inverse, certains raisonnements invalides sont de bons raisonnements probables. L'étude des sophismes ne se réduit donc pas à celle des formes valides.",
+          t: "Rappel : un raisonnement peut être **fallacieux** sans être **invalide** (la pétition de principe, « p, donc p », est valide) et invalide sans être mauvais (un bon raisonnement probable) ; l'étude des sophismes ne se réduit donc pas à celle des formes valides. Voir la logique « Argumentation formelle », chapitre « Les sophismes : les reconnaître, y répondre », section « Qu'est-ce qu'un sophisme, et que faire d'un sophisme ? ».",
         },
         {
           b: "p",

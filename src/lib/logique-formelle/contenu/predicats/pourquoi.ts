@@ -208,14 +208,8 @@ export const pourquoi: Chapitre = {
           titre: "pourquoi un prédicat unaire ne suffit pas",
           t: [
             "« Jean est plus grand que Paul ; Paul est plus grand que Pierre ; donc Jean est plus grand que Pierre. » Si tu analyses « est plus grand que Paul » comme une propriété unaire de Jean, « est plus grand que Pierre » comme une autre propriété de Paul, et ainsi de suite, tu obtiens trois propriétés distinctes et rien ne les relie : la relation « plus grand que », élément commun des trois phrases, a disparu. Avec un prédicat binaire, la forme commune apparaît : $PlusGrand(jean, paul)$, $PlusGrand(paul, pierre)$, $PlusGrand(jean, pierre)$.",
-            "Attention : cette inférence n'est valide qu'avec la prémisse supplémentaire que la relation est **transitive**. Sans elle, la relation « admire » fournit un contre-exemple : Alcibiade admire Socrate, Socrate admire Platon, et Alcibiade n'admire pas Platon.",
+            "Rappel : même ainsi, l'inférence n'est valide qu'avec une prémisse de plus, la **transitivité** de « plus grand que », qu'on écrit en formule. Cette méthode (mettre en prémisse ce que le sens de la relation garantit) est exposée au chapitre « Les propriétés des relations », section « Dire les propriétés en français ».",
           ],
-        },
-        {
-          b: "argument",
-          premisses: ["PlusGrand(jean, paul)", "PlusGrand(paul, pierre)", "∀x∀y∀z((PlusGrand(x, y) ∧ PlusGrand(y, z)) → PlusGrand(x, z))"],
-          conclusion: "PlusGrand(jean, pierre)",
-          legende: "L'argument valide, avec sa prémisse de transitivité : sans la troisième ligne, il cesse de l'être.",
         },
         {
           b: "rem",

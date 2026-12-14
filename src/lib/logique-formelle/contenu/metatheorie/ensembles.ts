@@ -90,7 +90,7 @@ export const ensembles: Chapitre = {
         {
           b: "rem",
           titre: "une « relation d'équivalence » entre ensembles ?",
-          t: "On dit que ≃ est une relation d'équivalence entre ensembles, mais l'expression est abusive : une relation d'équivalence est définie entre les éléments *d'un* ensemble, et il n'existe pas d'ensemble de tous les ensembles (voir le paradoxe de Russell, plus loin). Cela ne gêne en rien le raisonnement : on n'utilise que les trois propriétés ci-dessus.",
+          t: "On dit que ≃ est une relation d'équivalence entre ensembles, mais l'expression est abusive : une relation d'équivalence est définie entre les éléments *d'un* ensemble, et il n'existe pas d'ensemble de tous les ensembles (voir le paradoxe de Russell, plus loin) : on parle alors d'une relation sur une **classe propre**, collection trop grande pour être un ensemble (voir la logique « Paradoxes et vérité », chapitre « Les paradoxes des ensembles », section « Les réponses »). Cela ne gêne en rien le raisonnement : on n'utilise que les trois propriétés ci-dessus.",
         },
         {
           b: "def",
@@ -261,6 +261,7 @@ export const ensembles: Chapitre = {
           t: "Pour tout ensemble *E*, *E* n'est pas équipotent à l'ensemble 𝒫(*E*) de ses parties (lire « P de *E* », l'ensemble des parties de *E*). Plus précisément, aucune application de *E* dans 𝒫(*E*) n'est surjective.",
           preuve: [
             "Soit φ : *E* → 𝒫(*E*) une application quelconque. Considérons la partie *A* = {*x* ∈ *E* : *x* ∉ φ(*x*)} de *E*, qui est un élément de 𝒫(*E*). Supposons *A* = φ(*y*) pour un certain *y* de *E*. Si *y* ∈ *A*, alors, par définition de *A*, *y* ∉ φ(*y*) = *A* : impossible. Si *y* ∉ *A*, alors *y* ∉ φ(*y*), donc, par définition de *A*, *y* ∈ *A* : impossible aussi. L'ensemble *A* n'a donc pas d'antécédent : φ n'est pas surjective. ∎",
+            "La partie *A* est découpée à l'intérieur de *E* (axiome de séparation, section « Les axiomes de ZF ») : la preuve n'utilise pas la compréhension naïve. C'est pourquoi le théorème de Cantor est un théorème, et non un paradoxe.",
           ],
         },
         {
@@ -439,15 +440,15 @@ export const ensembles: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Jusqu'ici, on a manipulé les ensembles de façon naïve : on formait librement {*x* : *x* ∉ *x*}, et le paradoxe de Russell a montré que ce n'est pas permis. La théorie des ensembles de **Zermelo-Fraenkel** (ZF) donne la liste des opérations autorisées. Zermelo propose une première axiomatisation en 1908 ; Fraenkel et Skolem y ajoutent, vers 1922, l'axiome de remplacement. C'est une théorie du premier ordre, dans un langage qui n'a qu'un symbole de relation, **l'appartenance** ∈ (avec l'identité). Elle est donc justiciable de toute la métathéorie : complétude, compacité, Löwenheim-Skolem, incomplétude.",
+          t: "Jusqu'ici, on a manipulé les ensembles de façon naïve : on formait librement {*x* : *x* ∉ *x*}, et le paradoxe de Russell a montré que ce n'est pas permis. La théorie des ensembles de **Zermelo-Fraenkel** (ZF) donne la liste des opérations autorisées. Zermelo propose une première axiomatisation en 1908, qui comprend déjà l'axiome du choix : la convention moderne appelle Z cette liste sans le choix, et ZC la liste complète. Fraenkel et Skolem y ajoutent, vers 1922, l'axiome de remplacement. Z, ZF et ZFC (section suivante) sont des théories différentes, qui ne démontrent pas les mêmes énoncés. C'est une théorie du premier ordre, dans un langage qui n'a qu'un symbole de relation, **l'appartenance** ∈ (avec l'identité). Elle est donc justiciable de toute la métathéorie : complétude, compacité, Löwenheim-Skolem, incomplétude.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Extensionnalité", t: "Deux ensembles qui ont les mêmes éléments sont égaux : $∀x ∀y(∀z(z ∈ x ↔ z ∈ y) → x = y)$. Un ensemble est déterminé par ses éléments, non par la façon dont on le décrit." },
+            { titre: "Extensionnalité", t: "Deux ensembles qui ont les mêmes éléments sont égaux : $∀x ∀y(∀z(z ∈ x ↔ z ∈ y) → x = y)$. Un ensemble est déterminé par ses éléments, non par la façon dont on le décrit. L'implication inverse (des ensembles égaux ont les mêmes éléments) suit des lois de l'identité." },
             { titre: "Paire", t: "Pour tous *x* et *y*, il existe un ensemble dont les éléments sont exactement *x* et *y* : $∀x ∀y ∃z ∀w(w ∈ z ↔ (w = x ∨ w = y))$. Avec *x* = *y*, on obtient le singleton." },
-            { titre: "Réunion", t: "Pour tout ensemble *x*, il existe l'ensemble des éléments des éléments de *x* : $∀x ∃y ∀z(z ∈ y ↔ ∃w(w ∈ x ∧ z ∈ w))$." },
-            { titre: "Ensemble des parties", t: "Pour tout *x*, il existe l'ensemble de ses sous-ensembles : $∀x ∃y ∀z(z ∈ y ↔ ∀w(w ∈ z → w ∈ x))$." },
+            { titre: "Réunion", t: "Pour tout ensemble *x*, il existe l'ensemble des éléments des éléments de *x* : $∀x ∃y ∀z(z ∈ y ↔ ∃w(w ∈ x ∧ z ∈ w))$. Si *x* = {{1, 2}, {3}, {4, 5}}, sa réunion est {1, 2, 3, 4, 5} : on descend d'un cran." },
+            { titre: "Ensemble des parties", t: "Pour tout *x*, il existe l'ensemble de ses sous-ensembles : $∀x ∃y ∀z(z ∈ y ↔ ∀w(w ∈ z → w ∈ x))$. La sous-formule $∀w(w ∈ z → w ∈ x)$ s'abrège $z ⊆ x$ : l'inclusion n'est pas un symbole primitif, mais une abréviation qui s'élimine toujours." },
             { titre: "Séparation (schéma)", t: "Pour toute formule *φ* où *y* n'est pas libre, et tout ensemble *x*, il existe l'ensemble des éléments de *x* qui satisfont *φ* : $∀x ∃y ∀z(z ∈ y ↔ (z ∈ x ∧ φ))$. C'est ce qui remplace la formation libre {*z* : *φ*} : on ne forme que des parties d'ensembles déjà donnés." },
             { titre: "Remplacement (schéma)", t: "L'image d'un ensemble par une fonction définie par une formule *φ* (à chaque *x* de *a* correspond un unique *y*) est encore un ensemble : $∀u(∀x(x ∈ u → ∃!y φ) → ∃v ∀x(x ∈ u → ∃y(y ∈ v ∧ φ)))$." },
             { titre: "Infini", t: "Il existe un ensemble qui contient l'ensemble vide et qui contient, avec chaque élément *y*, l'ensemble *y* ∪ {*y*} : $∃x(∃y(y ∈ x ∧ ∀z ¬(z ∈ y)) ∧ ∀y(y ∈ x → ∃z(z ∈ x ∧ ∀w(w ∈ z ↔ (w ∈ y ∨ w = y)))))$. C'est l'axiome qui donne ℕ." },
@@ -458,7 +459,7 @@ export const ensembles: Chapitre = {
           b: "rem",
           titre: "ce que les axiomes impliquent",
           t: [
-            "Les axiomes de séparation et de remplacement sont des **schémas** : il y en a un pour chaque formule *φ*. ZF a donc une infinité d'axiomes, et l'on sait qu'on ne peut pas la remplacer par un nombre fini d'axiomes (Montague, 1961). L'existence de l'ensemble vide se déduit de l'axiome de l'infini (ou, si l'on veut, de séparation à partir de n'importe quel ensemble).",
+            "Les axiomes de séparation et de remplacement sont des **schémas** : il y en a un pour chaque formule *φ*. ZF a donc une infinité d'axiomes, et l'on sait qu'on ne peut pas la remplacer par un nombre fini d'axiomes (Montague, 1961). L'existence de l'ensemble vide se déduit de l'axiome de l'infini (ou, si l'on veut, de séparation à partir de n'importe quel ensemble) ; certains auteurs la posent comme axiome, $∃x∀y ¬(y ∈ x)$, et l'extensionnalité rend cet ensemble unique.",
             "Dans ZF, tout objet mathématique est un ensemble. Les entiers sont codés par la construction de von Neumann : 0 = ∅, 1 = {∅}, 2 = {∅, {∅}}, et plus généralement *n* + 1 = *n* ∪ {*n*}. Le nombre 2 est ainsi un ensemble à deux éléments, ce qui heurte l'intuition, mais ce n'est qu'un moyen de ramener tous les objets à un seul type.",
             "On désigne par **ZFC** la théorie obtenue en ajoutant à ZF l'axiome du choix (section suivante). Les théorèmes de Cantor et de Cantor-Bernstein, et tout le contenu des sections précédentes sauf les points qui ont été signalés, se démontrent dans ZF.",
           ],

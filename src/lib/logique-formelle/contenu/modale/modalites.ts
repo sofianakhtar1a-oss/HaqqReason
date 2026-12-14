@@ -625,11 +625,7 @@ export const modalites: Chapitre = {
         {
           b: "piege",
           titre: "nécessaire, a priori, analytique : trois couples distincts",
-          t: [
-            "Kripke a séparé trois notions que la tradition confondait. **Nécessaire** et **contingent** parlent de la manière dont une chose est vraie. **A priori** et **a posteriori** parlent de la manière dont on le sait (sans expérience, ou par l'expérience). **Analytique** et **synthétique** parlent de ce qui la rend vraie (le sens des mots ou le monde).",
-            "« L'eau est H₂O » est nécessaire (si l'eau existe, c'est cette substance), mais on l'a appris par l'expérience : nécessaire a posteriori. « Le mètre étalon de Paris mesure un mètre » est connu sans mesurer, alors que l'objet aurait pu avoir une autre longueur : contingent a priori.",
-            "La sémantique dite **bidimensionnelle** (Stalnaker, 1978 ; Davies et Humberstone, 1980 ; puis Chalmers et Jackson) rend compte de ces cas en évaluant une phrase de deux façons : en faisant varier le monde qu'on prend pour le monde réel (si les lacs avaient contenu un autre liquide, « l'eau » l'aurait désigné, et « l'eau est H₂O » est alors contingente), ou en gardant le monde réel fixe et en faisant varier le monde où l'on évalue (elle est alors nécessaire). Ces trois distinctions et cette réponse sont développées, dans l'espace « Philosophie », au chapitre « Identité, nécessité et référence : de Frege à Kripke ».",
-          ],
+          t: "Rappel : **nécessaire** ou contingent dit comment une chose est vraie, **a priori** ou a posteriori comment on le sait, **analytique** ou synthétique ce qui la rend vraie ; Kripke a montré que ces trois couples se séparent, puisque « l'eau est H₂O » est nécessaire a posteriori et « le mètre étalon de Paris mesure un mètre » contingent a priori. Ces trois distinctions, et la sémantique à deux dimensions qui explique ces cas, sont exposées dans le domaine « Philosophie de l'identité » de l'espace Philosophie, chapitre « Identité, nécessité et référence : de Frege à Kripke », sections « A priori, nécessaire, analytique : trois distinctions à ne pas confondre » et « Identités nécessaires a posteriori et illusion de contingence ».",
         },
         {
           b: "rem",
