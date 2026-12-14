@@ -21,7 +21,7 @@ export const auDelaDeDung: Chapitre = {
     { id: "valeurs", nom: "Cadres à valeurs et auditoires (Bench-Capon)" },
     { id: "acceptation-valeurs", nom: "Acceptation objective et subjective" },
     { id: "preferences", nom: "Cadres à préférences (Amgoud et Cayrol)" },
-    { id: "meta-attaques", nom: "Attaques sur les attaques (Modgil)" },
+    { id: "meta-attaques", nom: "Argumentation hiérarchique et attaques sur les attaques (Modgil)" },
     { id: "ponderes", nom: "Cadres pondérés et probabilistes" },
     { id: "graduelles", nom: "Sémantiques graduelles : le h-catégoriseur" },
     { id: "rangs", nom: "Sémantiques à base de rangs (Amgoud et Ben-Naim)" },
@@ -265,6 +265,7 @@ export const auDelaDeDung: Chapitre = {
           t: [
             "Un **cadre d'argumentation à préférences** (PAF) est un triplet ⟨A, R, ⪰⟩ : un cadre de Dung et un **préordre** ⪰ sur les arguments (A ⪰ B se lit « A est au moins aussi fort que B » ; on note ≻ la préférence stricte).",
             "A **bat** (défait) B quand A **attaque** B et que B n'est **pas strictement préféré** à A. Une attaque d'un argument plus faible que sa cible **échoue**. On applique ensuite les sémantiques de Dung au graphe des défaites, non à celui des attaques.",
+            "Amgoud et Cayrol le disent en termes de défense. Un argument **se défend** (tout seul) quand il est strictement préféré à chacun de ses attaquants : aucune attaque ne réussit contre lui. Un ensemble S **défend** A quand, contre tout argument qui défait A, S contient un argument qui le défait à son tour. C'est la défense de Dung, lue dans le graphe des défaites ; un argument non attaqué se défend trivialement.",
           ],
         },
         {
@@ -295,6 +296,10 @@ export const auDelaDeDung: Chapitre = {
         {
           b: "h",
           t: "Attaquer une attaque : les cadres étendus de Modgil",
+        },
+        {
+          b: "p",
+          t: "Sanjay Modgil a d'abord proposé (2006) une **argumentation hiérarchique** : une pile de cadres de Dung, où les arguments d'un niveau portent sur les **préférences** entre les arguments du niveau inférieur et décident ainsi lesquelles de ses attaques réussissent. Le cadre étendu de 2009 fait tenir ces niveaux dans **un seul** cadre : un argument y attaque directement une attaque.",
         },
         {
           b: "def",
@@ -386,17 +391,25 @@ export const auDelaDeDung: Chapitre = {
           t: "Les sémantiques d'extensions rendent un verdict tout ou rien. Les **sémantiques graduelles** évaluent chaque argument par un **degré** (un nombre) calculé à partir de la structure du graphe : plus un argument est attaqué par des arguments forts, plus il est faible. On peut ensuite **classer** les arguments, et décider d'un seuil.",
         },
         {
+          b: "ex",
+          titre: "l'ami, le critique et le restaurant",
+          t: [
+            "Un ami te dit que le nouveau restaurant du quartier est excellent (argument c). Un critique écrit qu'il est médiocre (argument b, qui attaque c). Tu apprends ensuite que ce critique n'y a jamais mangé (argument a, qui attaque b, et que personne n'attaque).",
+            "Pour Dung, a rejette b, et c est **rétabli** : il est accepté exactement comme s'il n'avait jamais été attaqué. Le sens commun est plus nuancé : la critique, même discréditée, laisse une petite trace, et l'on croit l'ami un peu moins qu'avant. Une sémantique graduelle exprime cette nuance : a garde la note maximale, b est affaibli, c est rétabli **en partie** seulement (le calcul vient juste après, dans l'exemple de la chaîne).",
+          ],
+        },
+        {
           b: "def",
           titre: "le h-catégoriseur (Besnard et Hunter, 2001)",
           t: [
-            "Le **h-catégoriseur** donne à chaque argument A la valeur : h(A) = 1 / (1 + Σ h(B)), la somme portant sur les attaquants B de A. Un argument non attaqué reçoit 1/(1 + 0) = **1**.",
+            "Le **h-catégoriseur** donne à chaque argument A la valeur : h(A) = 1 / (1 + Σ h(B)), la somme portant sur les attaquants B de A. On lit : « le degré de A vaut un divisé par un plus la somme des degrés de ses attaquants ». Un argument non attaqué reçoit 1/(1 + 0) = **1** ; plus ses attaquants sont nombreux et forts, plus la somme grandit et plus le degré baisse, sans jamais atteindre 0.",
             "Besnard et Hunter l'ont défini sur des arbres d'arguments (chapitre « L'argumentation déductive ») ; Cayrol et Lagasquie-Schiex (2005, *Graduality in argumentation*) ont étudié une famille de **valuations locales** de la forme v(A) = g(h(v(B₁), …, v(Bₙ))), où h combine les valeurs des attaquants (somme, maximum…) et g est décroissante (par exemple 1/(1+x)). Quand le graphe a des cycles, la définition devient un **système d'équations**, qui a une solution unique (Pu, Luo, Zhang et Luo, 2014) que l'on calcule par itération depuis 1 : v₀ = 1, vₙ₊₁(A) = 1/(1 + Σ vₙ(B)).",
           ],
         },
         {
           b: "ex",
           titre: "une chaîne a → b → c",
-          t: "h(a) = 1 (non attaqué) ; h(b) = 1/(1 + h(a)) = 1/2 ; h(c) = 1/(1 + h(b)) = 1/(1 + 1/2) = 2/3. L'argument c, attaqué par un argument lui-même affaibli, est mieux classé que b : on retrouve la logique du rétablissement de Dung (a rejette b, qui ne peut plus attaquer c), mais avec des degrés : c n'est pas redevenu intact, il vaut 2/3 et non 1.",
+          t: "C'est l'histoire du restaurant : a attaque b, qui attaque c. h(a) = 1 (non attaqué) ; h(b) = 1/(1 + h(a)) = 1/2 ; h(c) = 1/(1 + h(b)) = 1/(1 + 1/2) = 2/3. L'argument c, attaqué par un argument lui-même affaibli, est mieux classé que b : on retrouve la logique du rétablissement de Dung (a rejette b, qui ne peut plus attaquer c), mais avec des degrés : c n'est pas redevenu intact, il vaut 2/3 et non 1.",
         },
         {
           b: "ex",
@@ -412,6 +425,14 @@ export const auDelaDeDung: Chapitre = {
           b: "ex",
           titre: "un cycle : l'attaque mutuelle",
           t: "a et b s'attaquent mutuellement. Par symétrie, h(a) = h(b) = x, avec x = 1/(1 + x), soit x² + x − 1 = 0, d'où x = (√5 − 1)/2 ≈ **0,618** (l'inverse du nombre d'or). Le même résultat vaut pour un argument qui s'attaque lui-même (x = 1/(1 + x)), et pour un cycle impair de longueur 3, où les trois valeurs sont égales : le cycle ne départage personne et donne à chacun un degré moyen. L'itération depuis 1 donne les valeurs successives 1, 1/2, 2/3, 3/5, 5/8… qui convergent vers 0,618.",
+        },
+        {
+          b: "piege",
+          titre: "un degré n'est pas un verdict",
+          t: [
+            "On est tenté de lire « degré élevé » comme « accepté ». C'est faux dans les deux sens. Dans l'attaque mutuelle, a et b valent chacun 0,618, plus de la moitié, et pourtant aucun n'est dans l'extension de base, qui est vide. Inversement, un argument attaqué par un seul argument non attaqué est rejeté par toutes les sémantiques de Dung, et il vaut encore 1/2.",
+            "Un degré n'est pas non plus une probabilité : les degrés de deux arguments qui s'attaquent ne s'additionnent pas pour faire 1 (ici, 0,618 + 0,618). Le degré sert à **comparer** des arguments du même graphe, non à dire s'il faut croire l'un d'eux.",
+          ],
         },
         {
           b: "dung",
@@ -468,6 +489,16 @@ export const auDelaDeDung: Chapitre = {
           b: "ex",
           titre: "un argument attaqué deux fois, soutenu une fois",
           t: "Poids de base 0,5 ; deux attaquants de forces 0,6 et 0,5 ; un soutien de force 0,4. Va = 1 − 0,4 × 0,5 = 0,8 ; Vs = 0,4. Comme Va ≥ Vs, la force finale vaut 0,5 − 0,5 × (0,8 − 0,4) = 0,5 − 0,2 = **0,3**.",
+        },
+        {
+          b: "retenir",
+          titre: "les sémantiques graduelles",
+          t: [
+            "Elles donnent à chaque argument un **degré** au lieu d'un verdict : un argument défendu reste marqué par l'attaque qu'il a subie.",
+            "h-catégoriseur : h(A) = 1 / (1 + somme des degrés des attaquants) ; non attaqué, 1 ; un cycle se calcule par itération depuis 1.",
+            "Un degré sert à **classer** (sémantiques de classement, principes d'Amgoud et Ben-Naim), non à décider seul de l'acceptation.",
+            "Avec des soutiens et des poids de base, DF-QuAD pousse vers 1 ce que les soutiens portent, vers 0 ce que les attaques frappent.",
+          ],
         },
       ],
     },
@@ -649,6 +680,12 @@ export const auDelaDeDung: Chapitre = {
       o("Un cadre bipolaire.", "Il traite du soutien, non de la fiabilité."),
       o("Un cadre probabiliste uniquement.", "Il serait mal adapté : la question est une comparaison, non une incertitude d'existence."),
     ]),
+    qcm("h41", 1, ["graduelles"], "Que fournit une sémantique graduelle pour chaque argument d'un graphe ?", [
+      o("Un degré, un nombre qui permet de le comparer aux autres arguments.", "C'est sa raison d'être : remplacer le verdict tout ou rien par une mesure.", true),
+      o("Une extension qui le contient ou non.", "C'est ce que donnent les sémantiques d'extensions, qui rendent un verdict tout ou rien."),
+      o("Une étiquette in, out ou undec.", "Les étiquetages de Dung n'ont que trois valeurs ; une sémantique graduelle en a une infinité."),
+      o("La valeur que l'argument promeut.", "C'est la donnée d'un cadre à valeurs (Bench-Capon), non le résultat d'une sémantique graduelle."),
+    ]),
     {
       id: "h7", niveau: 2, notions: ["derivees", "bipolaire"], type: "dung",
       cadre: cad(["x", "y", "z"], "zy", "zx"),
@@ -691,6 +728,7 @@ export const auDelaDeDung: Chapitre = {
       formule: "¬p ∨ ¬q", valuation: { p: true, q: true },
       consigne: "Un nœud r a pour condition d'acceptation $¬p ∨ ¬q$. Si ses deux parents p et q sont acceptés, quelle est la valeur de la condition ?",
     },
+    nb("h42", 2, ["graduelles"], "L'ami, le critique et le restaurant : a (le critique n'y a jamais mangé) attaque b (la critique), qui attaque c (l'avis de l'ami). Calcule 3 × h(c) au h-catégoriseur.", 2, "h(a) = 1, car a n'est pas attaqué ; h(b) = 1/(1 + 1) = 1/2 ; h(c) = 1/(1 + 1/2) = 2/3. Donc 3 × h(c) = 2. L'avis de l'ami est rétabli en partie : il vaut 2/3, pas 1."),
     qcm("h15", 3, ["ponderes"], "Dans un cadre pondéré, que mesure le budget d'incohérence ?", [
       o("Le poids total des attaques qu'on accepte d'ignorer.", "Plus le budget est grand, plus on tolère de désaccord.", true),
       o("Le nombre d'arguments acceptés.", "Ce n'est pas un compte d'arguments."),
@@ -736,6 +774,13 @@ export const auDelaDeDung: Chapitre = {
     nb("h22", 3, ["ponderes"], "Cadre pondéré : a→b (poids 2), b→c (poids 1), c→a (poids 3). Quel est le plus petit budget pour lequel a devient acceptable (admissible) ?", 2, "Ignorer a→b (poids 2) suffit : b n'est plus attaqué par a, il rejette c, et {a, b} est admissible. Ignorer c→a coûterait 3."),
     nb("h23", 3, ["ponderes"], "a existe avec la probabilité 0,8 ; b, qui attaque a, avec la probabilité 0,5 (indépendants). Quelle est, en pourcentage, la probabilité que a soit dans l'extension de base ?", 40, "a existe (0,8) et b n'existe pas (0,5) : 0,8 × 0,5 = 0,4."),
     nb("h24", 3, ["graduelles"], "Arguments a, b, c, d ; attaques b→a, c→a, d→b. Calcule 100 × h(a) au h-catégoriseur.", 40, "h(c) = h(d) = 1 ; h(b) = 1/2 ; h(a) = 1/(1 + 1/2 + 1) = 0,4."),
+    qcm("h43", 3, ["preferences"], "a et b s'attaquent mutuellement, et a est strictement préféré à b. Au sens d'Amgoud et Cayrol, quel argument se défend tout seul ?", [
+      o("a : il est strictement préféré à son seul attaquant, dont l'attaque échoue.", "Se défendre seul, c'est être strictement préféré à chacun de ses attaquants.", true),
+      o("b : il attaque a.", "Attaquer ne suffit pas : l'attaque de b sur a échoue, puisque a est préféré, et b ne l'emporte pas sur son attaquant."),
+      o("Les deux.", "b n'est pas strictement préféré à a, donc il ne se défend pas seul."),
+      o("Aucun.", "a se défend : aucune attaque ne réussit contre lui."),
+    ]),
+    vf("h44", 3, ["meta-attaques"], "Dans l'argumentation hiérarchique de Modgil (2006), les arguments d'un niveau portent sur les préférences entre les arguments du niveau inférieur.", true, "C'est le principe de la pile de cadres : un niveau décide, par ses préférences, quelles attaques du niveau inférieur réussissent. Le cadre étendu de 2009 réunit ces niveaux en un seul cadre où un argument attaque directement une attaque."),
     nb("h25", 4, ["graduelles"], "a et b s'attaquent mutuellement. On itère v₀ = 1, v₍ₙ₊₁₎ = 1/(1 + vₙ) (valeurs symétriques). Calcule 100 × v₃.", 60, "v₁ = 1/2, v₂ = 2/3, v₃ = 3/5 = 0,6. La suite converge vers 0,618."),
     {
       id: "h26", niveau: 4, notions: ["preferences"], type: "ensemble",
@@ -807,5 +852,6 @@ export const auDelaDeDung: Chapitre = {
       o("φ_a = b.", "C'est l'inverse."),
     ]),
     nb("h40", 5, ["ponderes"], "Arguments indépendants a (0,5), b (0,8), c (0,9) ; a attaque b, b attaque c. Quelle est, en pourcentage, la probabilité que c soit dans l'extension de base ?", 54, "c existe (0,9) et soit b est absent (0,2), soit b est présent mais battu par a présent (0,8 × 0,5 = 0,4) : 0,9 × 0,6 = 0,54."),
+    vf("h45", 5, ["graduelles"], "Au h-catégoriseur, un argument dont le degré dépasse 1/2 appartient toujours à l'extension de base.", false, "Dans une attaque mutuelle, a et b valent chacun environ 0,618, et l'extension de base est vide. Le degré compare les arguments d'un même graphe ; il ne remplace pas le verdict d'une sémantique d'extensions."),
   ],
 };

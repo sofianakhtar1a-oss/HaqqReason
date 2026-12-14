@@ -25,6 +25,8 @@ export const calculer: Chapitre = {
     { id: "statut", nom: "Statut d'un argument : critères, issue justifiée, rejetée ou indécise" },
     { id: "familles", nom: "Quatre familles de systèmes, par degré d'abstraction" },
     { id: "bdkt", nom: "Argumentation hypothétique (BDKT) : triplet, suppositions, contraire" },
+    { id: "defauts", nom: "La logique des défauts de Reiter : défauts, extensions, lien avec Dung" },
+    { id: "circonscription", nom: "La circonscription de McCarthy : modèles minimaux" },
     { id: "defaisable", nom: "Argumentation défaisable : DeLP, spécificité, priorités" },
     { id: "pollock", nom: "Pollock : justification défaisable, degrés, arguments suppositionnels" },
     { id: "amgoud-cayrol", nom: "Amgoud et Cayrol : réfutation, undercut et ses limites" },
@@ -241,7 +243,75 @@ export const calculer: Chapitre = {
         {
           b: "rem",
           titre: "un cadre unificateur",
-          t: "Le système BDKT étend celui de Dung par la structure interne des arguments. Il a servi de langage commun à plusieurs logiques non monotones : la logique des défauts de Reiter, la circonscription, la logique modale non monotone et la logique auto-épistémique s'y expriment comme des instances. Dans la famille d'ASPIC+ et de l'argumentation sur hypothèses (ABA), on le retrouve sous un autre nom ; voir « L'argumentation déductive ».",
+          t: "Le système BDKT étend celui de Dung par la structure interne des arguments. Il a servi de langage commun à plusieurs logiques non monotones : la logique des défauts de Reiter, certains cas de circonscription, la logique modale non monotone, la logique auto-épistémique et la programmation logique s'y expriment comme des instances (les deux premières sont présentées juste après). C'est sous le nom d'**argumentation fondée sur des hypothèses** (ABA, *assumption-based argumentation*) qu'on le connaît aujourd'hui ; son voisin ASPIC+ est présenté dans « L'argumentation déductive ».",
+        },
+        {
+          b: "h",
+          t: "Ce que l'argumentation retrouve : les défauts et la circonscription",
+        },
+        {
+          b: "p",
+          t: "Dans les années 1970 et 1980, l'intelligence artificielle cherche à formaliser le raisonnement **par défaut** : on conclut ce qui est normalement vrai, quitte à se reprendre. Deux propositions paraissent en 1980 dans le même numéro de la revue *Artificial Intelligence* : la **logique des défauts** de Raymond Reiter et la **circonscription** de John McCarthy. Les cadres de Dung et de BDKT ont été conçus en partie pour les rassembler.",
+        },
+        {
+          b: "ex",
+          titre: "conclure par défaut",
+          t: "Tu sais que Titi est un oiseau. Sans autre information, tu conclus qu'il vole : c'est le cas normal. Si l'on t'apprend que Titi est un pingouin, tu retires cette conclusion, sans rien corriger de ce que tu savais : elle n'était qu'une conclusion par défaut. Ajouter une information a fait **perdre** une conclusion : c'est ce que la logique classique, monotone, ne sait pas faire.",
+        },
+        {
+          b: "def",
+          titre: "logique des défauts (Reiter, 1980)",
+          t: [
+            "Une **théorie des défauts** est un couple (W, D) : W est un ensemble de formules (les faits tenus pour sûrs) et D un ensemble de **défauts**. Un défaut s'écrit *α : β / γ* et se lit « si α est établi, et si β peut être supposé sans contradiction, conclure γ ». On appelle α le **prérequis**, β la **justification**, γ le **conséquent**. Exemple : *oiseau : vole / vole*, « un oiseau vole, sauf indication contraire ». Un défaut dont la justification est le conséquent (*α : γ / γ*) est dit **normal**.",
+            "Une **extension** est un ensemble de croyances stable. Pour un ensemble E donné, on construit le plus petit ensemble Γ(E) qui contient W, qui est clos par conséquence logique, et qui contient γ dès qu'il contient α, pour chaque défaut *α : β / γ* dont la justification n'est pas contredite par E (*¬β ∉ E*). E est une **extension** quand Γ(E) = E : on devine l'ensemble de croyances, puis on vérifie qu'il se reconstruit à l'identique.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Titi, puis le diamant de Nixon",
+          t: [
+            "W = {oiseau}, D = {*oiseau : vole / vole*}. L'ensemble E des conséquences de {oiseau, vole} est une extension : le prérequis « oiseau » est là, « ne vole pas » n'est pas dans E, donc Γ(E) ajoute « vole » et redonne E. Ajoutons aux faits « pingouin » et « un pingouin ne vole pas » : « ne vole pas » est désormais dans toute extension, le défaut est **bloqué**, et l'on ne conclut plus que Titi vole.",
+            "W = {quaker, républicain}, D = {*quaker : pacifiste / pacifiste*, *républicain : ¬pacifiste / ¬pacifiste*}. Appliquer le premier défaut bloque le second, et inversement : il y a **deux** extensions, l'une avec « pacifiste », l'autre avec « non pacifiste ». Le raisonnement **crédule** accepte ce qui est dans une extension, le raisonnement **sceptique** seulement ce qui est dans toutes : il ne dit rien du pacifisme de Nixon.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "une théorie sans extension",
+          t: "Une théorie des défauts n'a pas toujours d'extension. Soit W vide et le seul défaut *⊤ : ¬p / p* (« si l'on peut supposer non-p, conclure p »). Si E contient $p$, la justification est contredite, le défaut ne s'applique pas, et Γ(E) ne contient plus $p$ ; si E ne contient pas $p$, le défaut s'applique et Γ(E) contient $p$. Dans les deux cas Γ(E) diffère de E : aucune extension. Reiter a montré qu'une théorie dont tous les défauts sont **normaux** a toujours au moins une extension.",
+        },
+        {
+          b: "thm",
+          nom: "Dung (1995) : les défauts comme argumentation",
+          t: "À toute théorie des défauts on associe un cadre d'argumentation : un argument applique des défauts à partir de W, et il en attaque un autre quand sa conclusion contredit la justification d'un défaut que l'autre utilise. Les extensions de la théorie sont alors les ensembles de conclusions des extensions **stables** de ce cadre. Le diamant de Nixon donne exactement le cadre à deux arguments qui s'attaquent, dessiné plus haut : deux extensions stables, deux extensions de Reiter.",
+        },
+        {
+          b: "def",
+          titre: "circonscription (McCarthy, 1980)",
+          t: [
+            "La **circonscription** suit une autre idée : supposer que les choses sont aussi normales que possible. On introduit un prédicat d'**anormalité** (McCarthy en systématise l'usage en 1986) : « tout oiseau qui n'est pas anormal vole », *∀x (Oiseau(x) ∧ ¬Ab(x) → Vole(x))*.",
+            "**Circonscrire** Ab, c'est ne garder que les **modèles minimaux** de la théorie : ceux où l'ensemble des objets anormaux est le plus petit possible (pour l'inclusion), certains autres prédicats pouvant varier. Une formule suit de la circonscription quand elle est vraie dans tous ces modèles minimaux.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "Titi, en modèles minimaux",
+          t: [
+            "En propositionnel : $p$ « Titi est un oiseau », $q$ « Titi est anormal », $r$ « Titi vole ». La théorie ${p ∧ ¬q → r, p}$ n'entraîne pas $r$ en logique classique : dans un modèle, $q$ peut être vrai et $r$ faux. Circonscrire $q$, c'est écarter ce modèle, puisqu'il en existe un où $q$ est faux. Dans les modèles restants, $q$ est faux, donc $r$ est vrai : Titi vole.",
+            "Ajoutons « Titi est un pingouin » ($s$) et « tout pingouin est anormal » ($s → q$). Maintenant $q$ est vrai dans tous les modèles, le minimum ne peut plus l'écarter, et $r$ ne suit plus : la circonscription est **non monotone**, comme la logique des défauts.",
+          ],
+        },
+        {
+          b: "p",
+          t: "À la même époque, on gère aussi la révision des conclusions par des mécanismes plutôt que par une logique. Le **système de maintien de la vérité** (*Truth Maintenance System*) de Jon Doyle (1979) enregistre, pour chaque croyance, les justifications qui la soutiennent, et la retire quand elles tombent. Le système NETL de Scott Fahlman (1979) représente les connaissances par un réseau sémantique où l'héritage des propriétés, qui admet des exceptions, se calcule en propageant des marqueurs dans le réseau.",
+        },
+        {
+          b: "retenir",
+          titre: "défauts et circonscription",
+          t: [
+            "Défaut *α : β / γ* : si α est établi et si β est compatible avec ce qu'on croit, conclure γ. Une extension est un point fixe ; une théorie peut en avoir plusieurs (Nixon) ou aucune.",
+            "Circonscription : ne garder que les modèles où les anormalités sont les moins nombreuses possible.",
+            "Les deux sont non monotones. Dung (1995) relie les extensions de Reiter aux extensions stables ; BDKT retrouve les défauts et certains cas de circonscription comme instances de son cadre.",
+          ],
         },
         {
           b: "h",
@@ -310,7 +380,7 @@ export const calculer: Chapitre = {
         {
           b: "rem",
           titre: "les niveaux de Pollock",
-          t: "Pour juger une thèse, Pollock classe les arguments par niveaux, et une thèse est justifiée quand un argument en sa faveur survit à ce classement : c'est l'idée récursive que reprendra l'extension fondée de Dung (le calcul des niveaux est dans « Les extensions de Dung », section « Accepter un argument »).",
+          t: "Pour juger une thèse, Pollock classe les arguments par niveaux, et une thèse est justifiée quand un argument en sa faveur survit à ce classement : c'est l'idée récursive que reprendra l'extension fondée de Dung (le calcul des niveaux est dans « Les extensions », section « Accepter un argument »).",
         },
         {
           b: "histoire",
@@ -318,19 +388,15 @@ export const calculer: Chapitre = {
           t: "Trois idées structurent les systèmes logiques venus après lui : l'argument comme **couple** (prémisses, conclusion), auquel on ajoute des conditions de cohérence et de minimalité ; les **deux attaques**, réfutation et undercut ; le **jugement récursif** du statut.",
         },
         {
-          b: "def",
-          titre: "le système d'Amgoud et Cayrol (2002)",
-          t: [
-            "Un **argument** est un couple (H, h) où H est cohérent, minimal et entraîne h (H ⊢ h).",
-            "(H₁, h₁) **réfute** (H₂, h₂) quand h₁ ≡ ¬h₂ (les conclusions se contredisent). (H₁, h₁) **coupe** (*undercut*) (H₂, h₂) quand il existe une raison h de H₂ avec h ≡ ¬h₁ : la conclusion de l'attaquant nie exactement l'une des prémisses de l'attaqué, prise isolément.",
-          ],
+          b: "p",
+          t: "**Amgoud et Cayrol (2002)** reprennent la même forme d'argument, un couple prémisses-conclusion aux prémisses cohérentes et minimales, avec deux attaques : la réfutation (conclusions contradictoires) et une coupure qui nie **une seule** prémisse. Leurs définitions, et leur comparaison avec la version attribuée à Pollock, sont dans « L'argumentation déductive », section « Les attaques entre arguments ».",
         },
         {
           b: "ex",
           titre: "quand les undercuts manquent des attaques",
           t: [
-            "Les deux définitions de l'undercut (Pollock, Amgoud et Cayrol) ne coïncident pas : l'exemple de A₁, A₂ et A₃ est traité dans « L'argumentation déductive », section « l'undercut chez Pollock et chez Amgoud et Cayrol ».",
-            "Voici une attaque qu'**aucune** des deux ne compte. Soit A = ⟨${p, q, r}$, $p ∧ q ∧ r$⟩ et B = ⟨${¬p ∨ ¬q}$, $¬p ∨ ¬q$⟩. B ruine la conjonction de deux prémisses, $p$ et $q$ : ce n'est pas la négation d'une seule prémisse (Amgoud et Cayrol), ni celle du support entier (Pollock). Besnard et Hunter la comptent, par un undercut portant sur une partie du support.",
+            "Les deux définitions de l'undercut (la version attribuée à Pollock, celle d'Amgoud et Cayrol) ne coïncident pas : l'exemple de A₁, A₂ et A₃ est traité dans « L'argumentation déductive », section « Les attaques entre arguments ».",
+            "Voici une attaque qu'**aucune** des deux ne compte. Soit A = ⟨${p, q, r}$, $p ∧ q ∧ r$⟩ et B = ⟨${¬p ∨ ¬q}$, $¬p ∨ ¬q$⟩. B ruine la conjonction de deux prémisses, $p$ et $q$ : ce n'est pas la négation d'une seule prémisse (Amgoud et Cayrol), ni celle du support entier (version attribuée à Pollock). Besnard et Hunter la comptent, par un undercut portant sur une partie du support.",
           ],
         },
         {
@@ -802,9 +868,9 @@ export const calculer: Chapitre = {
     ]),
     vf("k22", 3, ["amgoud-cayrol"], "Chez Amgoud et Cayrol, B = ⟨{¬p ∨ ¬q}, ¬p ∨ ¬q⟩ coupe A = ⟨{p, q, r}, p ∧ q ∧ r⟩.", false, "L'undercut d'Amgoud et Cayrol exige que la conclusion de l'attaquant nie **une** prémisse isolée ; $¬p ∨ ¬q$ nie la conjonction de deux prémisses."),
     qcm("k23", 4, ["amgoud-cayrol"], "Soit A = ⟨{p, q, r}, p ∧ q ∧ r⟩ et B = ⟨{¬p ∨ ¬q}, ¬p ∨ ¬q⟩. Quelle affirmation est vraie ?", [
-      o("B attaque A sans être un undercut ni chez Pollock (support entier), ni chez Amgoud et Cayrol (une seule prémisse).", "B nie la conjonction de deux prémisses, ni d'une seule, ni de toutes : seul un undercut portant sur une partie du support (Besnard et Hunter) la compte.", true),
+      o("B attaque A sans être un undercut ni dans la version attribuée à Pollock (support entier), ni chez Amgoud et Cayrol (une seule prémisse).", "B nie la conjonction de deux prémisses, ni d'une seule, ni de toutes : seul un undercut portant sur une partie du support (Besnard et Hunter) la compte.", true),
       o("B est un undercut chez Amgoud et Cayrol.", "Il faudrait que la négation de sa conclusion, $p ∧ q$, soit équivalente à une prémisse isolée."),
-      o("B est un undercut chez Pollock.", "Il faudrait que sa conclusion nie la conjonction de **tout** le support, $¬(p ∧ q ∧ r)$."),
+      o("B est un undercut dans la version attribuée à Pollock.", "Il faudrait que sa conclusion nie la conjonction de **tout** le support, $¬(p ∧ q ∧ r)$."),
     ]),
     nb("k24", 3, ["connexion"], "On considère {p ∨ q, ¬p ∨ ¬q, ¬p, q ∨ r}. Combien d'arcs compte le graphe de connexion ?", 3, "Les clauses 1 et 2 ont deux couples complémentaires (p, q) ; 1 et 3 ont $p$ et $¬p$ ; 2 et 4 ont $¬q$ et $q$. Les autres paires n'ont aucun littéral complémentaire."),
     nb("k25", 3, ["connexion"], "Dans la même base {p ∨ q, ¬p ∨ ¬q, ¬p, q ∨ r}, combien d'arcs compte le graphe d'attaque ?", 2, "Il ne garde que les arcs à un seul couple complémentaire : 1–3 et 2–4. L'arc 1–2 a deux couples, il disparaît."),
@@ -888,6 +954,34 @@ export const calculer: Chapitre = {
     ]),
     vf("k52", 2, ["base", "statut"], "Une raison prima facie est valable à première vue et peut être révoquée par une raison contraire.", true, "C'est sa définition : « chauve-souris » est une raison de « vole » tant qu'aucune raison contraire n'apparaît."),
     vf("k53", 3, ["base", "formes"], "À partir d'une même base, l'ensemble des arguments constructibles est toujours fini.", false, "Une conclusion s'écrit d'une infinité de façons équivalentes : on compte les arguments à équivalence près."),
+    qcm("k55", 1, ["defauts"], "Comment se lit le défaut *oiseau : vole / vole* ?", [
+      o("Si « oiseau » est établi, et si « vole » peut être supposé sans contradiction, conclure « vole ».", "Le prérequis est « oiseau », la justification et le conséquent sont « vole » : c'est un défaut normal.", true),
+      o("Tout oiseau vole, sans exception.", "Ce serait une règle stricte ; un défaut se bloque quand sa justification est contredite."),
+      o("Si un animal vole, c'est un oiseau.", "Le défaut va de « oiseau » à « vole », non l'inverse."),
+    ]),
+    nb("k56", 2, ["defauts"], "Théorie du diamant de Nixon : W = {quaker, républicain} ; défauts *quaker : pacifiste / pacifiste* et *républicain : ¬pacifiste / ¬pacifiste*. Combien d'extensions a-t-elle ?", 2, "Appliquer l'un des défauts bloque l'autre : une extension contient « pacifiste », l'autre « non pacifiste ». Le raisonnement sceptique ne conclut ni l'un ni l'autre."),
+    val("k58", 2, ["circonscription"], ["p ∧ ¬q → r", "p"], "r", "Invalide en logique classique : avec $q$ vrai et $r$ faux, les prémisses sont vraies et la conclusion fausse. C'est ce modèle, où Titi est anormal sans raison, que la circonscription écarte."),
+    vf("k57", 3, ["defauts"], "Toute théorie des défauts a au moins une extension.", false, "La théorie qui n'a que le défaut *⊤ : ¬p / p* n'en a aucune : toute candidate se contredit. Les théories dont tous les défauts sont normaux, elles, en ont toujours une (Reiter)."),
+    val("k59", 3, ["circonscription"], ["p ∧ ¬q → r", "p", "¬q"], "r", "Valide : avec $¬q$ (Titi n'est pas anormal), le modus ponens donne $r$. Circonscrire $q$ revient ici à ajouter $¬q$, puisqu'un modèle où $q$ est faux existe."),
+    {
+      id: "k62",
+      niveau: 4,
+      notions: ["defauts", "bdkt"],
+      type: "dung",
+      cadre: nixon,
+      semantique: "stable",
+      consigne: "Le cadre que Dung associe au diamant de Nixon : a applique le défaut des quakers, b celui des républicains, et chacun contredit la justification de l'autre. Touche les arguments d'une extension stable : ses conclusions forment une extension de Reiter.",
+    },
+    qcm("k60", 4, ["circonscription"], "Pourquoi la circonscription est-elle non monotone ?", [
+      o("Ajouter « Titi est un pingouin » et « tout pingouin est anormal » rend Titi anormal dans tous les modèles, et « Titi vole » ne suit plus.", "Les modèles minimaux changent quand la théorie grandit : une conclusion tirée du minimum peut disparaître.", true),
+      o("Parce qu'elle refuse le modus ponens.", "Elle le garde : elle restreint seulement les modèles considérés."),
+      o("Parce qu'elle ajoute des modèles quand on ajoute des prémisses.", "Ajouter une prémisse retire des modèles ; c'est le changement des modèles minimaux qui fait perdre des conclusions."),
+    ]),
+    qcm("k61", 5, ["defauts"], "Selon Dung (1995), à quoi correspondent les extensions d'une théorie des défauts dans le cadre d'argumentation qu'on lui associe ?", [
+      o("Aux extensions stables : leurs ensembles de conclusions sont les extensions de Reiter.", "Un argument applique des défauts ; il en attaque un autre quand sa conclusion contredit une justification que l'autre utilise.", true),
+      o("À l'extension de base.", "Celle-ci est unique, alors qu'une théorie des défauts peut avoir plusieurs extensions (Nixon) ou aucune."),
+      o("Aux ensembles sans conflit maximaux.", "Ce sont les extensions naïves : elles ne tiennent pas compte de la défense."),
+    ]),
     qcm("k54", 3, ["formes"], "Dans quelle forme l'argument est-il un arbre dont chaque sous-arbre est un sous-argument ?", [
       o("L'arbre d'inférences (Vreeswijk, ASPIC+).", "Chaque règle enchaînée est un nœud ; les sous-arbres sont les sous-arguments.", true),
       o("Le couple prémisses-conclusion.", "Il ne garde que les prémisses et la conclusion."),

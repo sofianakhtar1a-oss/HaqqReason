@@ -29,7 +29,7 @@ export const deductive: Chapitre = {
     { id: "mus-arg", nom: "Argument et sous-ensemble minimal incohérent" },
     { id: "conservatif", nom: "Arguments plus conservatifs, équivalents" },
     { id: "rebuttal", nom: "Rebuttal et defeater" },
-    { id: "pollock-ac", nom: "L'undercut chez Pollock et chez Amgoud et Cayrol" },
+    { id: "pollock-ac", nom: "L'undercut transposé de Pollock, et celui d'Amgoud et Cayrol" },
     { id: "independance", nom: "Rebuttal, defeater et undercut : indépendance et coïncidence" },
     { id: "undercut-bh", nom: "Undercut et undercut canonique" },
     { id: "economes", nom: "Defeaters et undercuts conservatifs maximaux" },
@@ -43,7 +43,7 @@ export const deductive: Chapitre = {
     { id: "inference-mcs", nom: "Inférences à partir des sous-ensembles maximaux cohérents" },
     { id: "dung-lien", nom: "Du logique à l'abstrait : le cadre de Dung d'une base" },
     { id: "aspic", nom: "ASPIC+ : règles strictes et défaisables, trois attaques" },
-    { id: "preferences", nom: "Préférences : de l'attaque à la défaite" },
+    { id: "preferences", nom: "Préférences : de l'attaque à la défaite, et leur place dans ASPIC+" },
     { id: "raddaoui", nom: "Les travaux de Raddaoui : calcul d'arguments, conflits sans contradiction, ressources" },
     { id: "mesures", nom: "Mesurer l'incohérence ; formules libres" },
     { id: "complexite-d", nom: "Complexité du calcul des arguments" },
@@ -63,11 +63,15 @@ export const deductive: Chapitre = {
           t: "Une **base** $Δ$ est un ensemble fini de formules. Elle est **incohérente** quand $Δ ⊢ ⊥$ (aucun modèle). La logique classique valide alors **n'importe quelle** conclusion (ex falso quodlibet, voir le chapitre « L'explosion et son refus » des logiques paraconsistantes) : la déduction classique est inutilisable sur une base incohérente, alors que l'incohérence est ordinaire (témoignages, bases de données fusionnées, croyances d'un débat).",
         },
         {
+          b: "p",
+          t: "Face à une base incohérente, il y a trois grandes familles de réponses ; la thèse de Raddaoui en fait le cadre de départ de l'argumentation.",
+        },
+        {
           b: "cartes",
           items: [
-            { titre: "Sous-ensembles cohérents", t: "Rescher et Manor (1970) : raisonner à partir des sous-ensembles maximaux cohérents de la base." },
-            { titre: "Révision", t: "Retirer ou modifier des croyances pour retrouver la cohérence." },
-            { titre: "Argumentation", t: "Garder toute la base, construire des arguments pour et contre, et regarder lesquels tiennent." },
+            { titre: "1. Raisonner par morceaux cohérents", t: "Rescher et Manor (1970) : on ne jette rien, on raisonne classiquement à l'intérieur des sous-ensembles maximaux cohérents de la base (voir plus bas la section « Gérer l'incohérence »)." },
+            { titre: "2. Réviser", t: "On retire ou l'on modifie des croyances pour retrouver la cohérence. Si l'information nouvelle ne contredit rien, réviser revient simplement à l'ajouter (une **expansion**). C'est la théorie AGM, au chapitre « La croyance » de la logique « Logique épistémique », section « La révision des croyances »." },
+            { titre: "3. Argumenter", t: "On garde toute la base, on construit des arguments pour et contre, et l'on regarde lesquels tiennent : c'est l'objet de ce chapitre." },
           ],
         },
         {
@@ -91,9 +95,24 @@ export const deductive: Chapitre = {
       titre: "L'argument de Besnard et Hunter",
       blocs: [
         {
+          b: "p",
+          t: "L'idée est simple. Un **argument**, c'est une poignée d'informations tirées de ce qu'on sait (son **support**) qui suffit à établir une affirmation (sa **conclusion**). On exige trois choses de cette poignée : qu'elle ne se contredise pas, qu'elle établisse vraiment la conclusion, et qu'elle ne contienne rien d'inutile.",
+        },
+        {
+          b: "ex",
+          titre: "le carnet de l'enquêteur",
+          t: [
+            "Un enquêteur a noté dans son carnet : « la voiture de Marc est garée devant chez lui » ($p$) ; « si sa voiture est devant chez lui, Marc est chez lui » ($p → q$, avec $q$ : « Marc est chez lui ») ; « Marc n'est pas chez lui », d'après la voisine ($¬q$) ; « il pleut » ($r$). Le carnet se contredit déjà, et c'est normal : il rassemble ce qu'on a entendu.",
+            "Les deux premières notes forment un argument pour « Marc est chez lui ». Y ajouter « il pleut » n'apporte rien : la note est inutile. Y ajouter la déclaration de la voisine rendrait le support contradictoire. Et la règle seule (« si sa voiture est là, il est là ») ne suffit pas : il faut aussi savoir que la voiture est là.",
+          ],
+        },
+        {
           b: "def",
           titre: "argument",
-          t: "Soit $Δ$ une base. Un **argument** est un couple ⟨$Γ$, $φ$⟩ où $Γ ⊆ Δ$ (le **support**) et $φ$ est la **conclusion**, tel que : (1) $Γ$ est **cohérent** ($Γ ⊬ ⊥$) ; (2) $Γ ⊢ φ$ ; (3) $Γ$ est **minimal** : aucun sous-ensemble strict de $Γ$ n'a $φ$ pour conséquence.",
+          t: [
+            "Soit $Δ$ une base. Un **argument** est un couple ⟨$Γ$, $φ$⟩ où $Γ ⊆ Δ$ (le **support**) et $φ$ est la **conclusion**, tel que : (1) $Γ$ est **cohérent** ($Γ ⊬ ⊥$) ; (2) $Γ ⊢ φ$ ; (3) $Γ$ est **minimal** : aucun sous-ensemble strict de $Γ$ n'a $φ$ pour conséquence.",
+            "On lit ⟨$Γ$, $φ$⟩ « l'argument de support $Γ$ pour la conclusion $φ$ » ; $Γ ⊆ Δ$ « $Γ$ est pris dans la base » ; $Γ ⊢ φ$ « $Γ$ entraîne $φ$ » ; $Γ ⊬ ⊥$ « $Γ$ n'entraîne pas le faux », autrement dit $Γ$ est cohérent.",
+          ],
         },
         {
           b: "p",
@@ -103,10 +122,15 @@ export const deductive: Chapitre = {
           b: "ex",
           titre: "arguments et non-arguments",
           t: [
-            "Soit $Δ = {p, p → q, ¬q, r}$. ⟨${p, p → q}$, $q$⟩ est un argument pour $q$.",
+            "Soit $Δ = {p, p → q, ¬q, r}$, le carnet de l'enquêteur. ⟨${p, p → q}$, $q$⟩ est un argument pour $q$.",
             "⟨${p, p → q, r}$, $q$⟩ n'en est pas un : $r$ est superflue (minimalité). ⟨${p, ¬q, p → q}$, $q$⟩ n'en est pas un : ce support est incohérent (cohérence). ⟨${p → q}$, $q$⟩ n'en est pas un : le support n'entraîne pas $q$ (déduction).",
             "⟨${¬q}$, $¬q$⟩ est un argument ; ⟨${p, ¬q}$, $¬(p → q)$⟩ aussi : $p ∧ ¬q$ équivaut à $¬(p → q)$.",
           ],
+        },
+        {
+          b: "piege",
+          titre: "minimal ne veut pas dire « le plus petit »",
+          t: "Soit $Δ = {p, p → q, q ∧ s}$. ⟨${q ∧ s}$, $q$⟩ et ⟨${p, p → q}$, $q$⟩ sont deux arguments pour $q$ : on ne peut rien retirer à l'un ni à l'autre sans perdre la conclusion. Le premier a une formule, le second deux, et pourtant les deux sont minimaux. La minimalité porte sur l'**inclusion** (aucune partie stricte du support ne suffit), non sur le **nombre** de formules : une même conclusion peut avoir plusieurs supports minimaux, de tailles différentes.",
         },
         {
           b: "ex",
@@ -168,7 +192,11 @@ export const deductive: Chapitre = {
         {
           b: "rem",
           titre: "un préordre",
-          t: "« Plus conservatif que » est réflexif et transitif, mais pas antisymétrique : deux arguments distincts peuvent être chacun plus conservatif que l'autre (ils sont alors équivalents). C'est un **préordre**, non un ordre. Il possède un plus grand élément, ⟨$∅$, $⊤$⟩, plus conservatif que tous les arguments.",
+          t: [
+            "« Plus conservatif que » est réflexif et transitif, mais pas antisymétrique : deux arguments distincts peuvent être chacun plus conservatif que l'autre (ils sont alors équivalents). C'est un **préordre**, non un ordre. Il possède un plus grand élément, ⟨$∅$, $⊤$⟩, plus conservatif que tous les arguments.",
+            "Il a aussi des éléments **minimaux**, les arguments les moins conservatifs. Si $Γ$ est maximal, pour l'inclusion, parmi les supports d'arguments de $Δ$, et si $χ$ est la conjonction de $Γ$, alors ⟨$Γ$, $χ$⟩ est un argument qu'aucun autre ne dépasse : un argument moins conservatif aurait un support contenant $Γ$, donc égal à $Γ$, et une conclusion que $Γ$ entraîne, donc que $χ$ entraîne, si bien qu'il serait équivalent à ⟨$Γ$, $χ$⟩. Les arguments minimaux existent donc toujours ; quand toutes les formules de $Δ$ sont incohérentes, il ne reste que les arguments de support vide, comme ⟨$∅$, $⊤$⟩, à la fois minimaux et maximaux.",
+            "La thèse de Raddaoui écrit que les arguments minimaux « n'existent que si » toutes les formules de $Δ$ sont incohérentes. C'est faux : dans la base ${p}$, l'argument ⟨${p}$, $p$⟩ est minimal.",
+          ],
         },
         {
           b: "ex",
@@ -190,6 +218,16 @@ export const deductive: Chapitre = {
           ],
           preuve: "(1) Les inclusions de supports en sens inverse donnent l'égalité, et les conséquences mutuelles l'équivalence des conclusions. (2) Supposons A = ⟨$Γ$, $φ$⟩ plus conservatif que B = ⟨$Γ'$, $φ'$⟩ et les deux équivalents. Alors $Γ ⊆ Γ'$ et $Γ$ entraîne $φ$, donc $φ'$ ; par minimalité de $Γ'$ pour $φ'$, on a $Γ' = Γ$ : B est alors aussi plus conservatif que A. (3) Si A et B étaient équivalents, (2) ferait de chacun un argument plus conservatif que l'autre, donc A ne serait pas strictement plus conservatif.",
         },
+        {
+          b: "retenir",
+          titre: "l'argument",
+          t: [
+            "Un argument ⟨$Γ$, $φ$⟩ : un support $Γ$ pris dans la base, cohérent, qui entraîne $φ$, sans rien de superflu.",
+            "Minimal veut dire qu'aucune partie stricte du support ne suffit ; une conclusion peut avoir plusieurs supports minimaux, de tailles différentes.",
+            "Les prémisses implicites doivent être écrites ; la conclusion n'a pas à être pertinente.",
+            "On compare les arguments par leur généralité (plus conservatif : support plus petit, conclusion plus faible) et on les compte à équivalence près.",
+          ],
+        },
       ],
     },
     {
@@ -201,11 +239,19 @@ export const deductive: Chapitre = {
           t: "Comme au chapitre « La structure d'un argument », un argument en attaque un autre quand il le met en cause. Besnard et Hunter formalisent trois relations, de la plus générale à la plus précise. Soit ⟨$Γ$, $φ$⟩ un argument.",
         },
         {
+          b: "ex",
+          titre: "trois façons de contester l'enquêteur",
+          t: [
+            "Reprenons le carnet : A₁ = ⟨${p, p → q}$, $q$⟩ conclut « Marc est chez lui ». On peut l'attaquer de trois façons.",
+            "**Contredire sa conclusion** : « Marc n'est pas chez lui » ($¬q$). C'est un **rebuttal** : conclusion contre conclusion. **Nier l'une de ses raisons** : « cette voiture n'est pas celle de Marc » ($¬p$). La conclusion n'est pas niée, mais l'argument perd un appui. **Dire que ses raisons ne tiennent pas ensemble** : « il est faux que la voiture soit là et que, si elle est là, Marc le soit aussi » ($¬(p ∧ (p → q))$), la négation de tout le support. Les deux dernières sont des **undercuts** au sens de Besnard et Hunter, et la troisième est celle qu'ils privilégient.",
+          ],
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Rebuttal", t: "⟨Σ, $ψ$⟩ est un rebuttal de ⟨$Γ$, $φ$⟩ quand $ψ$ et $¬φ$ sont équivalentes : les conclusions se contredisent. La relation est symétrique." },
             { titre: "Defeater", t: "⟨Σ, $ψ$⟩ est un defeater quand $ψ$ entraîne la négation de la conjonction de certaines formules du support $Γ$ : ψ ⊢ ¬(γ₁ ∧ … ∧ γₙ) pour γ₁, …, γₙ ∈ Γ. Tout rebuttal est un defeater." },
-            { titre: "Undercut", t: "⟨Σ, $ψ$⟩ est un undercut quand $ψ$ **est** la négation d'une conjonction de formules du support : $ψ$ = ¬(γ₁ ∧ … ∧ γₙ) pour certaines γ de $Γ$." },
+            { titre: "Undercut", t: "⟨Σ, $ψ$⟩ est un undercut quand $ψ$ **est** la négation d'une conjonction de formules du support : $ψ$ = ¬(γ₁ ∧ … ∧ γₙ) pour certaines γ de $Γ$. On lit ¬(γ₁ ∧ … ∧ γₙ) « il est faux que γ₁, …, γₙ soient toutes vraies »." },
             { titre: "Undercut canonique", t: "L'undercut dont la conjonction porte sur **tout** le support, dans un ordre fixé (énumération canonique de $Δ$) : ¬(γ₁ ∧ … ∧ γₙ) où $Γ$ = {γ₁, …, γₙ}. Il y en a un seul, à équivalence près, par support attaquant." },
           ],
         },
@@ -213,7 +259,7 @@ export const deductive: Chapitre = {
           b: "ex",
           titre: "une base à trois formules",
           t: [
-            "$Δ = {p, p → q, ¬q}$. A₁ = ⟨${p, p → q}$, $q$⟩, A₂ = ⟨${¬q}$, $¬q$⟩, A₃ = ⟨${p → q, ¬q}$, $¬p$⟩, A₄ = ⟨${p, ¬q}$, $¬(p → q)$⟩.",
+            "$Δ = {p, p → q, ¬q}$ (le carnet, sans la pluie). A₁ = ⟨${p, p → q}$, $q$⟩, A₂ = ⟨${¬q}$, $¬q$⟩, A₃ = ⟨${p → q, ¬q}$, $¬p$⟩, A₄ = ⟨${p, ¬q}$, $¬(p → q)$⟩.",
             "A₂ est un **rebuttal** de A₁ (conclusions $q$ et $¬q$), donc un defeater (il entraîne $¬(p ∧ (p → q))$). Il n'est pas lui-même un undercut, car sa conclusion n'a pas la forme d'une négation de conjonction de formules de ${p, p → q}$ ; mais l'**undercut canonique** de A₁, ⟨${¬q}$, $¬(p ∧ (p → q))$⟩, a le même support que lui. A₃, de conclusion $¬p$, est un **defeater** de A₁ (elle nie la prémisse $p$) sans être un rebuttal de A₁ (A₁ conclut $q$, non $p$). A₄ est un defeater de A₁ : il nie $p → q$.",
           ],
         },
@@ -230,9 +276,10 @@ export const deductive: Chapitre = {
         },
         {
           b: "def",
-          titre: "l'undercut chez Pollock et chez Amgoud et Cayrol",
+          titre: "l'undercut transposé de Pollock, et celui d'Amgoud et Cayrol",
           t: [
-            "Les systèmes logiques reprennent les attaques de Pollock sous une forme précise. Dans la reformulation de Pollock (1987, 1992), ⟨$Γ$, $φ$⟩ **réfute** ⟨$Γ'$, $φ'$⟩ quand $φ ≡ ¬φ'$ ; il le **coupe** (*undercut*) quand $φ$ est équivalente à la négation de la **conjonction de toutes** les raisons de $Γ'$. Un argument en attaque un autre s'il le réfute ou le coupe.",
+            "Les systèmes logiques ont transposé les attaques de Pollock aux arguments déductifs. Dans une reformulation propositionnelle répandue (la thèse de Raddaoui la présente comme celle de Pollock), ⟨$Γ$, $φ$⟩ **réfute** ⟨$Γ'$, $φ'$⟩ quand $φ ≡ ¬φ'$ ; il le **coupe** (*undercut*) quand $φ$ est équivalente à la négation de la **conjonction de toutes** les raisons de $Γ'$. Un argument en attaque un autre s'il le réfute ou le coupe.",
+            "Ce n'est qu'une transposition. Chez Pollock lui-même, un défaiseur coupant (*undercutting defeater*) ne nie pas les raisons : il nie que, dans ce cas, elles soutiennent la conclusion (l'objet paraît rouge, mais il est éclairé par une lumière rouge ; voir « La structure d'un argument », section « Réfuter, saper, couper : les trois attaques »). Comme une déduction classique ne peut pas perdre sa force, la transposition reporte l'attaque sur la conjonction du support.",
             "Cette définition est restrictive : elle ne retient que la négation du support entier. Amgoud et Cayrol (2002) prennent la négation d'**une seule** raison du support. Besnard et Hunter élargissent à la négation de la conjonction d'**une partie quelconque** du support, ce qui contient les deux autres définitions.",
           ],
         },
@@ -241,7 +288,7 @@ export const deductive: Chapitre = {
           titre: "deux définitions, deux attaques différentes",
           t: [
             "Soient A₁ = ⟨${p, p → q}$, $p ∧ q$⟩, A₂ = ⟨${¬p}$, $¬p ∨ ¬q$⟩ et A₃ = ⟨${¬p}$, $¬p$⟩ (trois arguments de la base ${p, p → q, ¬p}$).",
-            "Selon **Pollock** : la conjonction du support de A₁, $p ∧ (p → q)$, équivaut à $p ∧ q$, dont la négation est $¬p ∨ ¬q$. La conclusion de A₂ lui est équivalente : A₂ coupe A₁. La conclusion de A₃, $¬p$, ne l'est pas : A₃ ne coupe pas A₁.",
+            "Selon la **version attribuée à Pollock** : la conjonction du support de A₁, $p ∧ (p → q)$, équivaut à $p ∧ q$, dont la négation est $¬p ∨ ¬q$. La conclusion de A₂ lui est équivalente : A₂ coupe A₁. La conclusion de A₃, $¬p$, ne l'est pas : A₃ ne coupe pas A₁.",
             "Selon **Amgoud et Cayrol** : A₃ coupe A₁, car sa conclusion $¬p$ est la négation de la raison $p$, élément du support de A₁. A₂ ne coupe pas A₁, car $¬p ∨ ¬q$ n'est la négation d'aucune raison prise isolément (ni de $p$, ni de $p → q$).",
             "Chez **Besnard et Hunter**, A₂ et A₃ sont toutes deux des undercuts de A₁ (A₂ nie tout le support, A₃ en nie une partie). Chaque définition plus étroite laisse échapper un contre-argument pertinent.",
           ],
@@ -397,6 +444,14 @@ export const deductive: Chapitre = {
         },
         {
           b: "ex",
+          titre: "une dispute sur Marc, dessinée en arbre",
+          t: [
+            "Léa soutient que Marc n'est pas chez lui : la voisine l'a dit. C'est la **racine**. Paul objecte : « sa voiture est devant chez lui, donc il est là » ; son objection attaque la racine, elle en est un **fils**. Léa réplique : « regarde la plaque, ce n'est pas sa voiture » ; sa réplique attaque l'objection de Paul, c'est un **petit-fils**. Personne ne répond à cette dernière réplique.",
+            "On juge en remontant. Une réplique sans réponse tient : elle est **non battue**. Elle bat l'objection de Paul, qui est donc **battue**. La racine n'a plus aucun attaquant non battu : elle tient. Léa l'emporte, non parce qu'elle a parlé la dernière, mais parce que la seule objection faite à sa thèse a été défaite. C'est exactement le marquage défini plus bas.",
+          ],
+        },
+        {
+          b: "ex",
           titre: "l'ami de mon ennemi",
           t: [
             "Soit $Δ = {p, ¬p ∧ ¬r, q → ¬p, ¬(r → ¬q)}$. A₁ = ⟨${p, q → ¬p}$, $¬q ∧ p$⟩. A₂ = ⟨${¬(r → ¬q)}$, $¬(p ∧ (q → ¬p))$⟩ attaque A₁ : $¬(r → ¬q)$ équivaut à $r ∧ q$, et $q$ contredit $p ∧ (q → ¬p)$. A₃ = ⟨${¬p ∧ ¬r}$, $¬¬(r → ¬q)$⟩ attaque A₂ : $¬r$ entraîne $r → ¬q$. A₄ = ⟨${¬(r → ¬q)}$, $¬(¬p ∧ ¬r)$⟩ attaque A₃, et A₃ attaque A₄ à son tour (on retombe sur A₃, que nous appellerons A₅).",
@@ -450,8 +505,13 @@ export const deductive: Chapitre = {
           titre: "structure argumentative, jugement",
           t: [
             "La **structure argumentative** de $φ$ est le couple des arbres complets pour $φ$ et pour $¬φ$.",
-            "On **juge** un arbre par un marquage à la García et Simari : une feuille est **U** (non battue) ; un nœud est **D** (battu) quand il a au moins un fils U, et U sinon. La formule $φ$ est **justifiée** si la racine est U.",
+            "On **juge** un arbre par un marquage à la García et Simari : une feuille est **U** (non battue) ; un nœud est **D** (battu) quand il a au moins un fils U, et U sinon. La formule $φ$ est **justifiée** si la racine est U. Les lettres viennent de l'anglais : U pour *undefeated* (non battu), D pour *defeated* (battu).",
           ],
+        },
+        {
+          b: "piege",
+          titre: "on ne compte pas les attaquants",
+          t: "Le marquage ne fait pas de moyenne. Un seul fils U suffit à battre un nœud, même si ce nœud a par ailleurs dix fils D ; et un nœud dont tous les fils sont D est U, aussi nombreux soient-ils. Dix objections réfutées ne pèsent rien ; une seule objection restée sans réponse décide. Pour tenir compte du nombre et de la force des attaquants, il faut un catégoriseur (plus bas) ou une sémantique graduelle.",
         },
         {
           b: "rem",
@@ -470,7 +530,7 @@ export const deductive: Chapitre = {
           b: "ex",
           titre: "une structure argumentative complète, avec jugement",
           t: [
-            "Soit $Δ = {p, p → q, ¬q, r, r → ¬p}$. Pour $q$, un seul argument : ⟨${p, p → q}$, $q$⟩. Arbre complet pour $q$ : la racine a deux fils canoniques, de conclusion $¬(p ∧ (p → q))$ : ⟨${¬q}$, ·⟩ et ⟨${r, r → ¬p}$, ·⟩ ($r$ et $r → ¬p$ entraînent $¬p$). Ces deux fils sont des feuilles : le seul support qui contredise ${¬q}$ est ${p, p → q}$, déjà à la racine, et le seul qui contredise ${r, r → ¬p}$ est ${p}$, formule déjà présente à la racine. Marquage : feuilles U, racine D : $q$ est rejetée.",
+            "Soit $Δ = {p, p → q, ¬q, r, r → ¬p}$ : c'est la dispute sur Marc, avec $r$ pour « la plaque de la voiture n'est pas celle de Marc » et $r → ¬p$ pour « si la plaque n'est pas la sienne, ce n'est pas sa voiture ». Pour $q$, un seul argument : ⟨${p, p → q}$, $q$⟩. Arbre complet pour $q$ : la racine a deux fils canoniques, de conclusion $¬(p ∧ (p → q))$ : ⟨${¬q}$, ·⟩ et ⟨${r, r → ¬p}$, ·⟩ ($r$ et $r → ¬p$ entraînent $¬p$). Ces deux fils sont des feuilles : le seul support qui contredise ${¬q}$ est ${p, p → q}$, déjà à la racine, et le seul qui contredise ${r, r → ¬p}$ est ${p}$, formule déjà présente à la racine. Marquage : feuilles U, racine D : $q$ est rejetée.",
             "Arbre pour $¬q$ : racine ⟨${¬q}$, $¬q$⟩ ; fils ⟨${p, p → q}$, $¬¬q$⟩ (formules nouvelles) ; petit-fils ⟨${r, r → ¬p}$, $¬(p ∧ (p → q))$⟩. Le petit-fils est U, le fils D, la racine U : $¬q$ est justifiée. La structure est ⟨$P$, $C$⟩ = ⟨{arbre de $q$}, {arbre de $¬q$}⟩ ; le jugement est « rejetée » pour $q$ et « justifiée » pour $¬q$. L'argument ⟨${r, r → ¬p}$, ·⟩ défend $¬q$ en attaquant son seul attaquant, ce qui rompt la symétrie de ${p, p → q, ¬q}$.",
           ],
         },
@@ -479,7 +539,7 @@ export const deductive: Chapitre = {
           titre: "catégoriseur, catégorisation, h-catégoriseur",
           t: [
             "Pour mesurer plutôt que juger, Besnard et Hunter associent un nombre à chaque arbre. Un **catégoriseur** est une application qui associe un nombre à un arbre ; appliqué à tous les arbres de la structure ⟨$P$, $C$⟩, il donne une **catégorisation** : une paire de multi-ensembles de nombres, ⟨[valeurs des arbres pour $φ$], [valeurs des arbres pour $¬φ$]⟩.",
-            "Le **h-catégoriseur** est défini par *h(N) = 1 / (1 + h(N₁) + … + h(Nₗ))*, où N₁, …, Nₗ sont les fils du nœud N (une somme vide vaut 0). Une feuille vaut 1 ; un nœud attaqué vaut moins ; et l'attaque d'un attaquant relève la valeur : les undercuts d'undercuts atténuent la baisse.",
+            "Le **h-catégoriseur** applique à l'arbre la valuation graduelle présentée au chapitre « Au-delà de Dung : soutien, valeurs, poids », section « Sémantiques graduelles » : *h(N) = 1 / (1 + h(N₁) + … + h(Nₗ))*, où N₁, …, Nₗ sont les fils du nœud N (une somme vide vaut 0). La valeur d'un arbre est celle de sa racine.",
           ],
         },
         {
@@ -509,7 +569,7 @@ export const deductive: Chapitre = {
         },
         {
           b: "p",
-          t: "Wooldridge, Dunne et Parsons (2006, « On the complexity of linking deductive and abstract argument systems ») donnent le pont exact entre les deux niveaux : on prend un ensemble d'arguments de la base, on dit que A attaque B quand A est un undercut de B, et l'on obtient un cadre de Dung que toutes les sémantiques du chapitre « Les extensions » savent évaluer. Pour que le pont soit fidèle, l'ensemble d'arguments doit être sans redondance (qualifié de « maximal » et de « distinct » dans leur article) ; ils étudient la complexité de ces tests et celle de l'équivalence de deux ensembles d'arguments, des problèmes que la thèse de Raddaoui range dans NP et coNP.",
+          t: "Wooldridge, Dunne et Parsons (2006, « On the complexity of linking deductive and abstract argument systems ») donnent le pont exact entre les deux niveaux : on prend un ensemble d'arguments de la base, on dit que A attaque B quand A est un undercut de B, et l'on obtient un cadre de Dung que toutes les sémantiques du chapitre « Les extensions » savent évaluer. Pour que le pont soit fidèle, l'ensemble d'arguments doit être sans redondance, et ils en mesurent le coût. Décider si deux ensembles d'arguments sont **équivalents** est coNP-complet. Décider si un ensemble est **maximal** (on ne peut lui ajouter aucun argument qui ne soit équivalent à l'un des siens) l'est aussi. Décider s'il est **distinct** (il ne contient pas deux arguments équivalents) est NP-complet : on peut exhiber, pour chaque paire, un modèle qui sépare les deux arguments.",
         },
         {
           b: "rem",
@@ -619,8 +679,8 @@ export const deductive: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Argumentation fondée sur des hypothèses (ABA)", t: "Bondarenko, Dung, Kowalski et Toni (1997) : un argument est une dérivation à partir d'hypothèses, et une attaque vise une hypothèse par un argument qui en dérive le contraire. Les sémantiques de Dung s'y appliquent." },
-            { titre: "Programmation logique défaisable (DeLP)", t: "Simari et Loui (1992), García et Simari (2004) : des règles strictes et défaisables en programmation logique, des arguments comparés par spécificité, et un arbre de dialectique marqué U / D, comme les arbres de Besnard et Hunter." },
+            { titre: "Argumentation fondée sur des hypothèses (ABA)", t: "Bondarenko, Dung, Kowalski et Toni (1997) : un argument est une dérivation à partir d'hypothèses, et une attaque vise une hypothèse par un argument qui en dérive le contraire. Les sémantiques de Dung s'y appliquent. Le système est développé, sous le nom de BDKT, au chapitre « Calculer les arguments », section « Quatre familles de systèmes »." },
+            { titre: "Programmation logique défaisable (DeLP)", t: "Simari et Loui (1992), García et Simari (2004) : des règles strictes et défaisables en programmation logique, des arguments comparés par spécificité, et un arbre de dialectique marqué U / D, comme les arbres de Besnard et Hunter (détails au chapitre « Calculer les arguments »)." },
             { titre: "Pollock", t: "John Pollock (1987, 1995) : l'origine des défaiseurs réfutants (*rebutting*) et coupants (*undercutting*), dans un système de raisonnement défaisable implémenté (OSCAR)." },
           ],
         },
@@ -631,22 +691,13 @@ export const deductive: Chapitre = {
       titre: "Les préférences",
       blocs: [
         {
-          b: "def",
-          titre: "de l'attaque à la défaite",
-          t: "On munit les arguments d'un **préordre de préférence** ⪰. Une attaque de A sur B devient une **défaite** (*defeat*) quand B n'est **pas strictement préféré** à A. Ainsi un argument fort résiste à un attaquant faible. Amgoud et Cayrol (2002) l'introduisent sur les cadres abstraits ; Modgil et Prakken (2013) l'ajustent pour ASPIC+ : les coupures réussissent toujours, les réfutations et les sapes par contradictoire dépendent de la préférence.",
+          b: "p",
+          t: "Rappel : avec un **préordre de préférence** ⪰ sur les arguments, une attaque de A sur B ne devient une **défaite** que si B n'est pas strictement préféré à A, et un argument strictement préféré à tous ses attaquants **se défend** seul (Amgoud et Cayrol, 2002). La définition, ses exemples et son défaut (une défaite qui efface une attaque) sont au chapitre « Au-delà de Dung : soutien, valeurs, poids », section « Préférences, et attaques sur les attaques ». Ce qui est propre à l'argumentation structurée, c'est **d'où** viennent les préférences et **quelles** attaques elles filtrent.",
         },
         {
           b: "def",
-          titre: "défense et acceptabilité avec préférences (Amgoud et Cayrol)",
-          t: [
-            "Soit R la relation d'attaque et ⪰ un préordre (total ou partiel) sur les arguments, ≻ son ordre strict. A **défait** B quand A R B et que B n'est pas strictement préféré à A. Un argument **se défend** quand il est strictement préféré à chacun de ses attaquants ; un argument non attaqué se défend trivialement.",
-            "Un ensemble S **défend** A quand, face à tout attaquant B de A qui n'est pas strictement moins fort que A, S contient un argument C qui attaque B sans que B soit strictement préféré à C. Sont **acceptables** les arguments qui se défendent, puis ceux que défendent des arguments acceptables, et ainsi de suite.",
-          ],
-        },
-        {
-          b: "ex",
-          titre: "une attaque mutuelle départagée",
-          t: "Deux arguments a et b s'attaquent mutuellement, et a est strictement préféré à b. L'attaque de a sur b est une défaite ; celle de b sur a n'en est pas une (a est préféré). Le graphe des défaites est a → b. a n'a plus d'attaquant efficace : il se défend. b est défait par a, ne se défend pas (il n'est pas préféré à a) et personne ne le défend : seul a est acceptable.",
+          titre: "les préférences dans ASPIC+",
+          t: "Modgil et Prakken (2013) ajustent la défaite pour ASPIC+. Une **coupure** réussit toujours, quelles que soient les préférences : elle dit qu'une règle ne s'applique pas, ce qui ne se compare pas. Une **réfutation** ou une **sape** fondée sur une contradiction réussit seulement si l'attaquant n'est pas strictement moins fort que le sous-argument qu'il vise. Les préférences entre arguments se calculent à partir de préférences entre règles et entre prémisses, par l'un des deux principes ci-dessous.",
         },
         {
           b: "dung",
@@ -661,11 +712,6 @@ export const deductive: Chapitre = {
             { titre: "Maillon le plus faible", t: "On compare les règles ou prémisses les plus faibles : un argument vaut ce que vaut son plus faible maillon (version élitiste) ou l'ensemble de ses maillons (version démocratique)." },
           ],
         },
-        {
-          b: "piege",
-          titre: "les préférences ont leurs défauts",
-          t: "Le défaut d'une défaite qui efface une attaque (l'ensemble {a, b} apparaît sans conflit alors que a attaque b) est traité dans « Au-delà de Dung : soutien, valeurs, poids ».",
-        },
       ],
     },
     {
@@ -679,15 +725,15 @@ export const deductive: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Calculer les arguments par les MUS", t: "Le théorème de la section précédente suppose une négation de $φ$ qui reste une seule formule ; en passant à la forme clausale, $¬φ$ devient un ensemble de clauses et le test de minimalité demande un soin particulier (un MUS contenant une clause de $¬φ$ ne suffit pas, il faut encore une condition de minimalité sur l'ensemble des clauses). Deux algorithmes, l'un pour un argument, l'autre pour un arbre complet, s'appuient sur un solveur de MUS (HYCAM) ; ils sont exponentiels au pire mais praticables sur de nombreuses instances SAT." },
-            { titre: "Conflits sans contradiction", t: "Deux affirmations peuvent s'opposer sans que leur conjonction soit inconsistante : dans une logique conditionnelle, « normalement, si a alors c » et « normalement, si a et g alors non c » sont compatibles (elles se comportent comme une règle et son exception) ; dans une logique modale, « il est possible que le magasin soit ouvert » est compatible avec « il est fermé ». La thèse définit une relation de **contrariété** plus fine que la contradiction et reconstruit arguments, undercuts et arbres dessus (logique conditionnelle MP, logique modale K)." },
-            { titre: "Argumentation avec ressources", t: "Dans une logique de ressources légère (la logique « consommatrice » CL), une prémisse ne se réutilise pas : avec une seule pièce e et deux règles « e donne du pain », « e donne du riz », on obtient « pain ou riz » mais pas « pain et riz ». Sans contraction ni coupure, les arguments et les undercuts doivent tenir compte du nombre d'exemplaires." },
+            { titre: "Calculer les arguments par les MUS", t: "Le théorème de la section précédente suppose une négation de $φ$ qui reste une seule formule ; en passant à la forme clausale, $¬φ$ devient un ensemble de clauses et le test de minimalité demande un soin particulier (un MUS contenant une clause de $¬φ$ ne suffit pas, il faut encore une condition de minimalité sur l'ensemble des clauses). Deux algorithmes, l'un pour un argument, l'autre pour un arbre complet, s'appuient sur un solveur de MUS (HYCAM) ; ils sont exponentiels au pire mais praticables sur de nombreuses instances SAT. Tout cela est développé au chapitre « Calculer les arguments »." },
+            { titre: "Conflits sans contradiction", t: "Deux affirmations peuvent s'opposer sans que leur conjonction soit inconsistante : dans une logique conditionnelle, « normalement, si a alors c » et « normalement, si a et g alors non c » sont compatibles (elles se comportent comme une règle et son exception) ; dans une logique modale, « il est possible que le magasin soit ouvert » est compatible avec « il est fermé ». La thèse définit une relation de **contrariété** plus fine que la contradiction et reconstruit arguments, undercuts et arbres dessus (logique conditionnelle MP, logique modale K) : c'est le chapitre « Conflits sans contradiction »." },
+            { titre: "Argumentation avec ressources", t: "Dans une logique de ressources légère (la logique « consommatrice » CL), une prémisse ne se réutilise pas : avec une seule pièce e et deux règles « e donne du pain », « e donne du riz », on obtient « pain ou riz » mais pas « pain et riz ». Sans contraction ni coupure, les arguments et les undercuts doivent tenir compte du nombre d'exemplaires. La logique CL est présentée au chapitre « Logiques de ressources » de la logique « Logiques de la pertinence », son argumentation à la fin de « Conflits sans contradiction »." },
           ],
         },
         {
           b: "rem",
           titre: "complexité",
-          t: "Reconnaître qu'un ensemble de clauses est un MUS est DP-complet (Papadimitriou et Wolfe, 1988) : il faut vérifier à la fois qu'il est insatisfiable (un problème de coNP) et que chaque sous-ensemble obtenu en retirant une clause est satisfiable (un problème de NP). Reconnaître qu'un couple est un argument est lui aussi DP-complet (Parsons, Wooldridge et Amgoud, 2003) ; décider s'il existe un argument pour une conclusion est Σ₂ᴾ-complet ; décider si une formule est justifiée dans le jugement par arbres est PSPACE-complet (Hirsch et Gorogiannis, 2009). Le nombre de MUS peut être exponentiel : deux MUS distincts ne sont jamais emboîtés (sinon le plus grand ne serait pas minimal), donc la famille des MUS est une antichaîne de parties de la base ; d'après le théorème de Sperner, une antichaîne de parties d'un ensemble à n éléments en compte au plus « n parmi ⌊n/2⌋ », et la littérature sur les MUS exhibe des bases de n clauses qui atteignent cette borne. Énumérer tous les MUS n'est donc pas praticable dans le pire cas. Décider si une clause donnée appartient à au moins un MUS est Σ₂ᴾ-difficile (Eiter et Gottlob, 2002), donc plus dur que les tests ordinaires de NP ou de coNP. Enfin Creignou, Egly, Schmidt et leurs co-auteurs ont classé la complexité de quatre problèmes (existence d'un support, validité d'un couple comme argument, pertinence d'une formule pour un argument, substituabilité de deux arguments) quand les formules se restreignent à une classe de connecteurs booléens de la classification de Post : la complexité change avec la classe, et certains fragments sont faciles.",
+          t: "Reconnaître qu'un ensemble de clauses est un MUS est DP-complet (Papadimitriou et Wolfe, 1988) : il faut vérifier à la fois qu'il est insatisfiable (un problème de coNP) et que chaque sous-ensemble obtenu en retirant une clause est satisfiable (un problème de NP). Reconnaître qu'un couple ⟨$Γ$, $φ$⟩ est un argument est lui aussi DP-complet (Parsons, Wooldridge et Amgoud, 2003) : la cohérence de $Γ$ et sa minimalité (chaque retrait d'une formule fait perdre $φ$) se testent dans NP, la déduction $Γ ⊢ φ$ dans coNP. La thèse de Raddaoui classe ce problème dans P^NP (P avec un oracle NP) : c'est vrai, mais trop large, puisque DP est contenu dans P^NP. Décider s'il existe un argument pour une conclusion est Σ₂ᴾ-complet ; décider si une formule est justifiée dans le jugement par arbres est PSPACE-complet (Hirsch et Gorogiannis, 2010). Le nombre de MUS peut être exponentiel : deux MUS distincts ne sont jamais emboîtés (sinon le plus grand ne serait pas minimal), donc la famille des MUS est une antichaîne de parties de la base ; d'après le théorème de Sperner, une antichaîne de parties d'un ensemble à n éléments en compte au plus « n parmi ⌊n/2⌋ », et la littérature sur les MUS exhibe des bases de n clauses qui atteignent cette borne. Énumérer tous les MUS n'est donc pas praticable dans le pire cas. Décider si une clause donnée appartient à au moins un MUS est Σ₂ᴾ-difficile (Eiter et Gottlob, 2002), donc plus dur que les tests ordinaires de NP ou de coNP. Enfin Creignou, Egly, Schmidt et leurs co-auteurs ont classé la complexité de quatre problèmes (existence d'un support, validité d'un couple comme argument, pertinence d'une formule pour un argument, substituabilité de deux arguments) quand les formules se restreignent à une classe de connecteurs booléens de la classification de Post : la complexité change avec la classe, et certains fragments sont faciles.",
         },
         {
           b: "rem",
@@ -845,7 +891,7 @@ export const deductive: Chapitre = {
       o("« pain et riz », comme en logique classique.", "Ce serait réutiliser e."),
       o("Rien.", "Chacune des règles s'applique une fois."),
     ]),
-    vf("v39", 5, ["complexite-d"], "Décider si une formule est justifiée au sens du jugement par arbres argumentatifs est PSPACE-complet.", true, "Résultat de Hirsch et Gorogiannis (2009) pour l'argumentation propositionnelle."),
+    vf("v39", 5, ["complexite-d"], "Décider si une formule est justifiée au sens du jugement par arbres argumentatifs est PSPACE-complet.", true, "Résultat de Hirsch et Gorogiannis (2010) pour l'argumentation propositionnelle."),
     val("v41", 1, ["incoherence"], ["p", "¬p"], "q", "Valide : une base incohérente entraîne toute formule (explosion), ce qui la rend inutilisable par la déduction seule."),
     vf("v42", 2, ["incoherence"], "Dans la théorie de Besnard et Hunter, ajouter une formule à la base peut retirer un argument existant.", false, "La construction des arguments est monotone : de nouveaux arguments apparaissent, aucun ne disparaît. C'est l'évaluation (qui tient) qui est non monotone."),
     vf("v43", 3, ["conservatif"], "Deux arguments de même support et de conclusions équivalentes sont considérés comme équivalents.", true, "On compte les arguments à équivalence près, sinon il y en aurait une infinité."),
@@ -876,11 +922,11 @@ export const deductive: Chapitre = {
     vf("v56", 4, ["conservatif"], "La relation « plus conservatif que » est antisymétrique : deux arguments plus conservatifs l'un que l'autre sont identiques.", false, "⟨${p}$, $p ∨ q$⟩ et ⟨${p}$, $¬p → q$⟩ sont deux couples distincts (leurs conclusions s'écrivent différemment), et pourtant chacun est plus conservatif que l'autre : c'est un préordre, pas un ordre."),
     qcm("v57", 3, ["pollock-ac", "undercut-bh"], "Soient A₁ = ⟨${p, p → q}$, $p ∧ q$⟩, A₂ = ⟨${¬p}$, $¬p ∨ ¬q$⟩ et A₃ = ⟨${¬p}$, $¬p$⟩. Lequel est un undercut de A₁ au sens d'Amgoud et Cayrol (négation d'une seule raison du support) ?", [
       o("A₃ : sa conclusion $¬p$ est la négation de la raison $p$.", "Chez Amgoud et Cayrol, on nie une raison prise isolément.", true),
-      o("A₂ : sa conclusion nie $p ∧ q$.", "$¬p ∨ ¬q$ n'est la négation ni de $p$ ni de $p → q$ : ce n'est pas un undercut au sens d'Amgoud et Cayrol (c'en est un chez Pollock)."),
+      o("A₂ : sa conclusion nie $p ∧ q$.", "$¬p ∨ ¬q$ n'est la négation ni de $p$ ni de $p → q$ : ce n'est pas un undercut au sens d'Amgoud et Cayrol (c'en est un dans la version attribuée à Pollock)."),
       o("Les deux.", "Seul A₃ nie une raison isolée."),
       o("Aucun.", "A₃ nie la raison $p$."),
     ]),
-    vf("v58", 3, ["pollock-ac"], "Selon la reformulation de Pollock, ⟨${¬p}$, $¬p ∨ ¬q$⟩ coupe ⟨${p, p → q}$, $p ∧ q$⟩.", true, "$p ∧ (p → q)$ équivaut à $p ∧ q$, dont la négation est $¬p ∨ ¬q$ : la conclusion de l'attaquant est la négation de la conjonction de tout le support."),
+    vf("v58", 3, ["pollock-ac"], "Dans la reformulation propositionnelle attribuée à Pollock, ⟨${¬p}$, $¬p ∨ ¬q$⟩ coupe ⟨${p, p → q}$, $p ∧ q$⟩.", true, "$p ∧ (p → q)$ équivaut à $p ∧ q$, dont la négation est $¬p ∨ ¬q$ : la conclusion de l'attaquant est la négation de la conjonction de tout le support."),
     {
       id: "v59",
       niveau: 2,
@@ -1009,5 +1055,40 @@ export const deductive: Chapitre = {
     vf("v99", 4, ["dung-lien"], "Dans le pont de Wooldridge, Dunne et Parsons entre arguments déductifs et cadres de Dung, A attaque B quand A est un undercut de B.", true, "L'ensemble d'arguments, muni de cette attaque, devient un cadre de Dung qu'on peut évaluer avec toutes les sémantiques."),
     vf("v100", 4, ["raddaoui"], "La thèse de Raddaoui propose une nouvelle sémantique d'évaluation pour les arguments déductifs.", false, "Elle couvre la construction des arguments, les conflits et les arbres, mais reprend l'étiquetage U / D de Pollock et de García et Simari pour l'évaluation."),
     vf("v40", 4, ["undercut-bh", "aspic"], "Le « undercut » de Besnard et Hunter coïncide avec l'*undercutting* d'ASPIC+.", false, "Chez Besnard et Hunter, il attaque une prémisse (sape, *undermining* d'ASPIC+) ; l'undercutting d'ASPIC+ attaque une règle défaisable."),
+    qcm("v101", 1, ["argument-bh", "conditions"], "Le carnet de l'enquêteur contient $p$ (la voiture de Marc est devant chez lui), $p → q$ (si sa voiture est là, Marc est chez lui), $¬q$ (d'après la voisine, il n'est pas chez lui) et $r$ (il pleut). Lequel est un argument pour $q$, « Marc est chez lui » ?", [
+      o("⟨${p, p → q}$, $q$⟩", "Le support est cohérent, il entraîne $q$, et aucune de ses deux notes ne suffit seule.", true),
+      o("⟨${p, p → q, r}$, $q$⟩", "La note « il pleut » ne sert à rien : le support n'est pas minimal."),
+      o("⟨${p → q}$, $q$⟩", "La règle seule n'entraîne pas $q$ : il faut aussi savoir que la voiture est là."),
+      o("⟨${p, p → q, ¬q}$, $q$⟩", "Ce support se contredit : il entraînerait n'importe quoi, la condition de cohérence l'exclut."),
+    ]),
+    qcm("v103", 1, ["rebuttal", "undercut-bh"], "Contre « la voiture de Marc est devant chez lui, donc Marc est chez lui », on répond : « Marc n'est pas chez lui, la voisine l'a vu partir. » Quelle attaque est-ce ?", [
+      o("Un rebuttal : la réponse contredit la conclusion.", "La conclusion attaquée est $q$, la réponse conclut $¬q$ : conclusion contre conclusion.", true),
+      o("Un undercut au sens de Besnard et Hunter : la réponse nie une prémisse.", "Elle ne dit rien de la voiture ni de la règle : elle vise la conclusion."),
+      o("Aucune attaque : les deux affirmations sont compatibles.", "« Marc est chez lui » et « Marc n'est pas chez lui » se contredisent."),
+    ]),
+    qcm("v107", 1, ["incoherence"], "Face à une base de connaissances incohérente, quelle famille de méthodes garde toutes les informations et pèse les raisons pour et contre ?", [
+      o("L'argumentation.", "Elle ne jette rien : elle construit des arguments pour et contre et regarde lesquels tiennent.", true),
+      o("La révision des croyances.", "Elle retire ou modifie des croyances pour retrouver la cohérence : elle ne garde pas tout."),
+      o("La déduction classique sur toute la base.", "Sur une base incohérente, elle conclut n'importe quoi (explosion) : elle ne pèse rien."),
+    ]),
+    vf("v102", 2, ["conditions"], "Le support minimal d'un argument est toujours le plus court des supports possibles pour sa conclusion.", false, "Minimal veut dire qu'aucune partie stricte ne suffit. Dans $Δ = {p, p → q, q ∧ s}$, ⟨${q ∧ s}$, $q$⟩ et ⟨${p, p → q}$, $q$⟩ sont deux arguments, le premier d'une formule, le second de deux, et les deux supports sont minimaux."),
+    qcm("v104", 2, ["arbre"], "Léa soutient une thèse (la racine). Paul l'attaque (un fils), puis Léa attaque l'objection de Paul (un petit-fils), et personne ne répond à cette réplique. Que vaut la racine au marquage U / D ?", [
+      o("U : son seul fils est D, puisqu'il a lui-même un fils U.", "La feuille est U, l'objection de Paul est donc D, et la racine n'a plus de fils U.", true),
+      o("D : elle a été attaquée.", "Être attaqué ne suffit pas : il faut un fils U, et l'objection de Paul est battue."),
+      o("Indécise : l'arbre a deux niveaux.", "Le marquage U / D n'a que deux valeurs, sans statut indécis."),
+    ]),
+    qcm("v109", 3, ["pollock-ac"], "Chez Pollock lui-même, que vise un défaiseur coupant (*undercutting defeater*) ?", [
+      o("Le lien entre les raisons et la conclusion : dans ce cas, les raisons ne soutiennent plus la conclusion.", "« L'objet paraît rouge, mais il est éclairé en rouge » ne nie ni l'apparence ni la couleur : il retire sa force au passage.", true),
+      o("La conjonction de toutes les prémisses.", "C'est la transposition propositionnelle qu'on lui attribue, non sa notion d'origine."),
+      o("Une seule prémisse.", "C'est l'undercut d'Amgoud et Cayrol, une sape."),
+      o("La conclusion.", "C'est un défaiseur réfutant (*rebutting*), l'autre attaque de Pollock."),
+    ]),
+    qcm("v105", 4, ["complexite-d"], "Pourquoi reconnaître qu'un couple ⟨$Γ$, $φ$⟩ est un argument est-il un problème de la classe DP ?", [
+      o("La cohérence et la minimalité se testent dans NP, la déduction $Γ ⊢ φ$ dans coNP : c'est une conjonction d'un test NP et d'un test coNP.", "DP est exactement la classe de ces conjonctions ; le problème y est même complet (Parsons, Wooldridge et Amgoud, 2003).", true),
+      o("Parce qu'il faut examiner tous les sous-ensembles de la base.", "C'est le cas pour trouver un argument (Σ₂ᴾ), pas pour vérifier un couple donné."),
+      o("Parce que la logique propositionnelle est indécidable.", "Elle est décidable ; les tests de cohérence et de déduction sont seulement coûteux."),
+    ]),
+    vf("v108", 4, ["conservatif"], "Pour la relation « plus conservatif que », des arguments minimaux (les moins conservatifs) n'existent que si toutes les formules de la base sont incohérentes.", false, "C'est l'énoncé erroné de la thèse de Raddaoui. Dans la base ${p}$, ⟨${p}$, $p$⟩ est minimal : aucun argument n'a un support plus grand ni une conclusion plus forte. En général, ⟨$Γ$, $χ$⟩, où $Γ$ est un support maximal et $χ$ sa conjonction, est minimal."),
+    vf("v106", 5, ["dung-lien", "complexite-d"], "Selon Wooldridge, Dunne et Parsons (2006), décider si deux ensembles d'arguments déductifs sont équivalents est coNP-complet.", true, "Il faut vérifier, pour chaque argument d'un ensemble, qu'un argument équivalent figure dans l'autre, et l'équivalence de deux formules est un test coNP ; ils montrent que le problème est coNP-complet, comme celui de la maximalité d'un ensemble."),
   ] as Exercice[]).sort((a, b) => a.niveau - b.niveau),
 };

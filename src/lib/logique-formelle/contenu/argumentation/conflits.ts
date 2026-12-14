@@ -124,7 +124,7 @@ export const conflits: Chapitre = {
           titre: "le système MP",
           t: [
             "Un **modèle** de MP est un ensemble de mondes avec une valuation et une **fonction de sélection** *f* qui associe à un monde $w$ et à un ensemble de mondes $X$ un ensemble de mondes *f(w, X)*, avec le **centrage faible** : si $w$ est dans $X$, alors $w$ est dans *f(w, X)*. Le conditionnel $φ □→ ψ$ est vrai en $w$ quand *f(w, |φ|)* est contenu dans *|ψ|*, où *|φ|* est l'ensemble des mondes où $φ$ est vraie.",
-            "**MP** est la plus petite logique qui contient les tautologies, qui est close par modus ponens et par les règles et axiomes suivants.",
+            "**MP** est la plus petite logique qui contient les tautologies, qui est close par modus ponens et par les règles et axiomes suivants (on retrouve ce système dans « Les systèmes conditionnels » de la logique « Logique conditionnelle », section « Les systèmes de Lewis : de V à VC »).",
           ],
         },
         {
@@ -403,7 +403,10 @@ export const conflits: Chapitre = {
         {
           b: "ex",
           titre: "un équivalent propre à MP",
-          t: "$(p □→ q) ∧ (p □→ r)$ et $p □→ (q ∧ r)$ sont équivalents dans MP : CC donne un sens, CM l'autre. Les arguments ⟨${p □→ q, p □→ r}$, $(p □→ q) ∧ (p □→ r)$⟩ et ⟨${p □→ q, p □→ r}$, $p □→ (q ∧ r)$⟩ sont donc quasi-identiques. C'est pourquoi la thèse compte les defeaters « à quasi-identité près ».",
+          t: [
+            "$(p □→ q) ∧ (p □→ r)$ et $p □→ (q ∧ r)$ sont équivalents dans MP : CC donne un sens, CM l'autre. Les arguments ⟨${p □→ q, p □→ r}$, $(p □→ q) ∧ (p □→ r)$⟩ et ⟨${p □→ q, p □→ r}$, $p □→ (q ∧ r)$⟩ sont donc quasi-identiques. C'est pourquoi la thèse compte les defeaters « à quasi-identité près ».",
+            "La quasi-identité couvre aussi les équivalences de la logique propositionnelle : ⟨${p ∧ q}$, $p ∧ q$⟩ et ⟨${p ∧ q}$, $(¬p → p) ∧ q$⟩ sont quasi-identiques, puisque $¬p → p$ équivaut à $p$ (si la fausseté de $p$ entraînait $p$, $p$ serait vraie).",
+          ],
         },
       ],
     },
@@ -426,6 +429,7 @@ export const conflits: Chapitre = {
           t: [
             "Soit *A* = ⟨${p □→ q, s}$, $(p □→ q) ∧ s$⟩. L'argument *B* = ⟨${(p ∧ v) □→ q}$, $¬s ∨ ((p ∧ v) □→ q)$⟩ en est un rebuttal : *DF(B)* a deux disjoints, $¬s$ (incompatible avec $s$) et $(p ∧ v) □→ q$ (qui contrarie $p □→ q$, antécédent plus fort).",
             "En revanche, *A* **n'est pas** un rebuttal de *B*, et un rebuttal avec $(p ∨ v) □→ q$ ne marche pas : son antécédent est plus faible que $p$, non plus fort.",
+            "La conclusion d'un rebuttal peut aussi être **assemblée** par CC. Contre ⟨${p □→ (q ∧ r), s}$, $(p □→ (q ∧ r)) ∧ s$⟩, l'argument ⟨${(p ∧ v) □→ q, (p ∧ v) □→ r}$, $¬s ∨ ((p ∧ v) □→ (q ∧ r))$⟩ est un rebuttal : CC réunit ses deux prémisses en $(p ∧ v) □→ (q ∧ r)$, dont l'antécédent est plus fort que $p$, et aucune des deux ne suffit seule (vérifié).",
           ],
         },
         {
@@ -480,7 +484,7 @@ export const conflits: Chapitre = {
         {
           b: "ex",
           titre: "règle générale contre règle plus précise",
-          t: "*A* = ⟨${p □→ (r ∧ s)}$, $p □→ (r ∧ s)$⟩ : « si $p$, alors $r$ et $s$ ». *B* = ⟨${(p ∧ q) □→ r, (p ∧ q) □→ s}$, $(p ∧ q) □→ (r ∧ s)$⟩ : « si $p$ et $q$, alors $r$ et $s$ ». *B* défait *A* (vérifié), et *A* ne défait pas *B* (vérifié). Les deux supports sont compatibles : *B* ne contredit pas *A*, il l'objecte. La clause « aucune conséquence de *A* ne contrarie le support de *B* » est établie ici pour les conclusions du cas ; les autres conséquences, en nombre infini, ne sont pas toutes examinées.",
+          t: "*A* = ⟨${p □→ (r ∧ s)}$, $p □→ (r ∧ s)$⟩ : « si $p$, alors $r$ et $s$ ». *B* = ⟨${(p ∧ q) □→ r, (p ∧ q) □→ s}$, $(p ∧ q) □→ (r ∧ s)$⟩ : « si $p$ et $q$, alors $r$ et $s$ ». *B* défait *A* (vérifié), et *A* ne défait pas *B* (vérifié). Les deux supports sont compatibles : *B* ne contredit pas *A*, il l'objecte. La clause « aucune conséquence de *A* ne contrarie le support de *B* » est établie ici pour les conclusions du cas ; les autres conséquences, en nombre infini, ne sont pas toutes examinées. Il en va de même si la règle générale a un antécédent disjonctif : *B* est aussi un challenge de ⟨${(p ∨ w) □→ (r ∧ s)}$, $(p ∨ w) □→ (r ∧ s)$⟩, puisque $p ∧ q$ entraîne $p ∨ w$ sans réciproque (vérifié, dans les mêmes limites).",
         },
         {
           b: "thm",
@@ -526,6 +530,14 @@ export const conflits: Chapitre = {
           preuve: [
             "Si ⟨$Λ$, $ψ$⟩ et ⟨$Λ$, $χ$⟩ sont conservatifs maximaux, alors $ψ ∨ χ$ contrarie encore *A* (ses disjoints sont ceux de $ψ$ et ceux de $χ$), et un sous-ensemble minimal $Λ' ⊆ Λ$ prouvant $ψ ∨ χ$ donne un defeater ⟨$Λ'$, $ψ ∨ χ$⟩ au moins aussi conservatif que les deux. Par maximalité, $ψ ⊢ ψ ∨ χ$ et $χ ⊢ ψ ∨ χ$ donnent $ψ ≡ χ$ (et $Λ'$ = $Λ$). La réciproque vient de l'indépendance de la contrariété à la syntaxe.",
             "Le corollaire : $ψ$ a une infinité d'équivalents. La proposition 31 s'en déduit : deux pertinents de même support seraient quasi-identiques, donc le second serait écarté par la définition de la pertinence.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trier les defeaters du fil rouge",
+          t: [
+            "Reprenons l'argument *A* du fil rouge et ses defeaters, et trions-les en trois temps. (1) Les variantes quasi-identiques s'en vont : $(p □→ q) ∧ (p □→ r)$ et $¬¬(p □→ (q ∧ r))$ ne font que récrire *D₃*. (2) Un defeater dont le support en contient strictement un autre est dominé : c'est le cas de *D₃*, de support ${p □→ q, p □→ r}$, puisque ${p □→ q}$ suffit déjà à défaire *A* (il contrarie la conséquence $(p ∨ s) □→ q$ de *A*, obtenue par CM), et ${p □→ r}$ aussi. (3) Il reste un defeater pertinent par support minimal.",
+            "On obtient **cinq** defeaters pertinents, de supports ${¬q}$, ${p □→ q}$, ${p □→ r}$, ${(p ∧ t) □→ (q ∧ r)}$ et ${(p ∧ ¬t) □→ r}$ (calculés). On ne cherche pas à écrire leur conclusion, que l'on peut toujours affaiblir (voir le piège plus haut) : on la note d'un point d'interrogation, comme la thèse le fait pour CL. Ces cinq defeaters sont les fils de *A* dans son arbre complet (section suivante).",
           ],
         },
         {
@@ -587,6 +599,46 @@ export const conflits: Chapitre = {
             "La thèse donne au troisième fils les mêmes fils qu'au deuxième ; le calcul complet ne le confirme pas sous cette forme, d'où la reconstruction ci-dessus.",
           ],
         },
+        {
+          b: "ex",
+          titre: "l'arbre complet du fil rouge",
+          t: [
+            "Développons l'arbre de l'argument *A* du fil rouge (base $Δ$ à sept formules de la section précédente). Ses fils sont les cinq defeaters pertinents qu'on vient de trier. Deux d'entre eux sont attaqués à leur tour : ${p □→ q}$ par les deux conditionnels plus précis qui entraînent un conditionnel de même conséquent, et ${p □→ r}$ de même. On note *?* la conclusion de chaque defeater (calculé et vérifié).",
+          ],
+        },
+        {
+          b: "liste",
+          items: [
+            "a : *A*, la racine.",
+            "b : ⟨${¬q}$, ?⟩, fils de a, feuille.",
+            "c : ⟨${p □→ q}$, ?⟩, fils de a ; ses fils d : ⟨${(p ∧ t) □→ (q ∧ r)}$, ?⟩ et e : ⟨${(p ∧ ¬t) □→ r}$, ?⟩ sont des feuilles.",
+            "f : ⟨${p □→ r}$, ?⟩, fils de a ; ses fils g : ⟨${(p ∧ t) □→ (q ∧ r)}$, ?⟩ et h : ⟨${(p ∧ ¬t) □→ r}$, ?⟩ sont des feuilles.",
+            "i : ⟨${(p ∧ t) □→ (q ∧ r)}$, ?⟩ et j : ⟨${(p ∧ ¬t) □→ r}$, ?⟩, fils de a, feuilles.",
+          ],
+        },
+        {
+          b: "dung",
+          cadre: {
+            arguments: ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"],
+            attaques: [["b", "a"], ["c", "a"], ["f", "a"], ["i", "a"], ["j", "a"], ["d", "c"], ["e", "c"], ["g", "f"], ["h", "f"]],
+          },
+          semantiques: ["base"],
+          titre: "l'arbre du fil rouge, vu comme un graphe d'attaques",
+          legende: "Dix nœuds. Les feuilles b, d, e, g, h, i, j sont U ; c et f, qui ont des fils U, sont D ; la racine a a des fils U (b, i, j) : elle est D, et la conclusion de *A* n'est pas justifiée. Les deux conditionnels plus précis figurent deux fois, à des places différentes : condition (2) respectée, puisque chacun apporte une formule absente de ses ancêtres.",
+        },
+        {
+          b: "piege",
+          titre: "une contrariété par un conséquent affaibli",
+          t: "Le nœud e surprend : $(p ∧ ¬t) □→ r$ parle de $r$, et pourtant il contrarie $p □→ q$, qui parle de $q$. La définition le permet : de $(p ∧ ¬t) □→ r$ on tire $(p ∧ ¬t) □→ (q ∨ r)$, de $p □→ q$ on tire $p □→ (q ∨ r)$ (on affaiblit le conséquent). Ces deux conditionnels ont le même conséquent ; l'antécédent $p ∧ ¬t$ est strictement plus fort que $p$ ; et $q ∨ r$ ne suit pas de $p ∧ ¬t$ : toutes les conditions du cas II sont remplies. Le cas II compare les conditionnels **qu'on peut dériver**, non ceux qui sont écrits : la contrariété est plus large qu'il n'y paraît.",
+        },
+        {
+          b: "ex",
+          titre: "un conflit conditionnel, puis un conflit logique",
+          t: [
+            "Les deux sortes de conflit se mêlent dans un même arbre. A1 : « s'il y a un match ce soir, Paul ira au stade » ($p □→ r$). A2 : « non, il n'ira que s'il a de l'argent ; or sa banque l'a mis à découvert » ($((p ∧ q) □→ r) ∧ s$). A3 : « il n'est pas à découvert, il a touché sa paie hier » ($¬s$). La base est $Δ$ = ${p □→ r, ((p ∧ q) □→ r) ∧ s, ¬s}$.",
+            "L'arbre de ⟨${p □→ r}$, $p □→ r$⟩ a trois nœuds (calculé). Le fils, de support ${((p ∧ q) □→ r) ∧ s}$, attaque la racine par **contrariété** (cas II : antécédent $p ∧ q$ plus fort que $p$). Le petit-fils, de support ${¬s}$, attaque le fils par **incohérence** (cas I : il contredit le conjoint $s$ de son support). Marquage : le petit-fils est U, le fils D, la racine U : $p □→ r$ est justifiée. L'objection tombait avec le fait sur lequel elle s'appuyait.",
+          ],
+        },
       ],
     },
     {
@@ -601,11 +653,16 @@ export const conflits: Chapitre = {
         {
           b: "def",
           titre: "contrariété modale (définition 65)",
-          t: "Dans K (voir la logique « Logique modale »), $φ$ **contrarie** $ψ$ quand, pour chaque disjoint $φᵢ$ de *DF(φ)* et chaque disjoint $ψⱼ$ de *DF(ψ)* (forme disjonctive en littéraux étendus modaux), l'un des cas suivants vaut. **(I)** ${φᵢ, ψⱼ} ⊢ ⊥$ dans K. **(II)** Il existe une formule $χ$ telle que ${φᵢ, ψⱼ} ⊢ ◇χ$ et, ou bien $φᵢ ⊢ ¬χ$, ou bien $ψⱼ ⊢ ¬χ$.",
+          t: "Dans K (voir la logique « Logique modale »), $φ$ **contrarie** $ψ$ quand, pour chaque disjoint $φᵢ$ de *DF(φ)* et chaque disjoint $ψⱼ$ de *DF(ψ)* (forme disjonctive en littéraux étendus modaux), l'un des cas suivants vaut. **(I)** ${φᵢ, ψⱼ} ⊢ ⊥$ dans K. **(II)** Il existe une formule $χ$ telle que, ou bien **(II.1)** ${φᵢ, ψⱼ} ⊢ ◇χ$ et $φᵢ ⊢ ¬χ$, ou bien **(II.2)** $ψⱼ ⊢ ¬χ ∧ ◇χ$.",
         },
         {
           b: "p",
-          t: "Lecture du cas II : l'un des deux disjoints **exclut** $χ$ (il prouve $¬χ$), tandis que l'ensemble des deux **laisse $χ$ possible**. On notera que c'est bien $¬χ$, et non $□¬χ$. La contrariété d'un ensemble se définit comme dans le cas conditionnel : $φ$ contrarie $Γ$ quand il y a une conséquence de $Γ$ que $φ$ contrarie.",
+          t: "Lecture du cas II. En (II.1), c'est l'**attaquant** qui exclut $χ$ (il prouve $¬χ$), tandis que les deux formules ensemble **laissent $χ$ possible** : c'est la contestation de la modalité, celle de A2 contre A1. En (II.2), la **cible** fait les deux à la fois : elle exclut $χ$ et le dit possible ; elle est **auto-contrariée**, comme dans le cas conditionnel, et toute formule la contrarie. On notera que c'est bien $¬χ$, et non $□¬χ$. La contrariété d'un ensemble se définit comme dans le cas conditionnel : $φ$ contrarie $Γ$ quand il y a une conséquence de $Γ$ que $φ$ contrarie.",
+        },
+        {
+          b: "piege",
+          titre: "qui doit exclure $χ$ ?",
+          t: "Il serait tentant d'écrire le cas II ainsi : « les deux formules ensemble rendent $χ$ possible, et l'une ou l'autre exclut $χ$ ». Mais ${φᵢ, ψⱼ}$ ne dépend pas de l'ordre : la relation deviendrait **symétrique**, et $◇p$ contrarierait $¬p$ (avec $χ$ = $p$) aussi bien que $¬p$ contrarie $◇p$. La définition de la thèse demande que ce soit l'**attaquant** qui exclue $χ$ (II.1), ou bien que la cible soit auto-contrariée (II.2). Ainsi $¬p$ contrarie $◇p$, mais $◇p$ ne contrarie pas $¬p$ : pour cela, il faudrait que $◇p$ exclue une formule $χ$, donc que $χ$ entraîne $□¬p$, et que $◇p$ et $¬p$ ensemble prouvent $◇χ$, donc $◇□¬p$, ce qui est faux.",
         },
         {
           b: "ex",
@@ -613,6 +670,7 @@ export const conflits: Chapitre = {
           t: [
             "$p ∧ ¬q$ contrarie $◇(q ∧ r)$ : $¬q$ contrarie $◇q$ (cas II avec $χ$ = $q$). $p → (q ∧ r)$ est contrariée par $¬(¬p ∨ q ∨ r)$ : $¬¬p$ contrarie $¬p$ (cas I), et $¬(q ∨ r)$ contrarie $q ∧ r$ (cas I).",
             "L'exemple 60 de la thèse prétend que $b ∧ c$ contrarie $◇(¬c ∨ ¬d)$ : c'est faux (aucun cas ne s'applique). Version corrigée : $Δ$ = ${p ∨ q, ◇r}$ est contrariée par $s ∧ ¬r$ (vérifié).",
+            "Un cas d'auto-contrariété : $¬p ∧ ◇p$ (« Anna n'est pas à New York, mais il se peut qu'elle y soit ») est cohérente dans K, et pourtant elle exclut $p$ et le dit possible. Par (II.2), avec $χ$ = $p$, toute formule la contrarie, même $q$, qui n'en dit rien.",
           ],
         },
         {
@@ -622,7 +680,7 @@ export const conflits: Chapitre = {
         {
           b: "ex",
           titre: "un arbre modal",
-          t: "Les exemples 61 à 65 de la thèse perdent le □ en route. Voici une base reconstruite : $Δ$ = ${◇p, □(¬p ∨ ¬q), ¬p ∧ s, ◇(p ∧ q)}$ et l'argument *A* = ⟨${◇p, □(¬p ∨ ¬q)}$, $◇(p ∧ ¬q)$⟩. L'arbre complet (calculé) a quatre nœuds : la racine *A*, qui a deux fils, l'un de support ${¬p ∧ s}$ (feuille), l'autre de support ${◇(p ∧ q)}$ ; ce dernier a lui-même pour fils un nœud de support ${¬p ∧ s}$, licite car ce support n'apparaît pas chez ses ancêtres. Contrarier $◇p$ avec $¬p$ n'est pas symétrique : $◇p$ ne contrarie pas $¬p$.",
+          t: "Les exemples 61 à 65 de la thèse perdent le □ en route : deux arguments de même support, l'un concluant « non c », l'autre « c n'est pas possible », y sont dits quasi-identiques, alors que dans K $¬r$ n'entraîne pas $¬◇r$ (un monde où $r$ est faux peut en voir un où $r$ est vrai). Voici une base reconstruite : $Δ$ = ${◇p, □(¬p ∨ ¬q), ¬p ∧ s, ◇(p ∧ q)}$ et l'argument *A* = ⟨${◇p, □(¬p ∨ ¬q)}$, $◇(p ∧ ¬q)$⟩. L'arbre complet (calculé) a quatre nœuds : la racine *A*, qui a deux fils, l'un de support ${¬p ∧ s}$ (feuille), l'autre de support ${◇(p ∧ q)}$ ; ce dernier a lui-même pour fils un nœud de support ${¬p ∧ s}$, licite car ce support n'apparaît pas chez ses ancêtres. Contrarier $◇p$ avec $¬p$ n'est pas symétrique : $◇p$ ne contrarie pas $¬p$.",
         },
         {
           b: "rem",
@@ -641,7 +699,7 @@ export const conflits: Chapitre = {
         },
         {
           b: "p",
-          t: "Il y a là un troisième type de conflit, après la contradiction et la contrariété : deux conclusions s'opposent quand leurs **consommations se disputent un même exemplaire** d'une ressource. Avec un seul euro ($p$), $p → q$ et $p → r$, chaque argument ⟨${p, p → q}$, $q$⟩ et ⟨${p, p → r}$, $r$⟩ existe séparément, mais ⟨${p, p → q, p → r}$, $q ∧ r$⟩ n'est pas un argument de CL (vérifié) : il faudrait deux euros. Aucune négation n'est dérivable de cette base, donc aucun undercut ne la met en cause : les attaques de la thèse, définies plus bas, restent des attaques par négation d'une prémisse, et ce conflit de partage n'est que **suggéré** par l'idée de consommation.",
+          t: "Il y a là un troisième type de conflit, après la contradiction et la contrariété : deux conclusions s'opposent quand leurs **consommations se disputent un même exemplaire** d'une ressource. Avec un seul euro ($p$), $p → q$ et $p → r$ (l'exemple de l'euro du chapitre « Logiques de ressources »), chaque argument ⟨${p, p → q}$, $q$⟩ et ⟨${p, p → r}$, $r$⟩ existe séparément, mais ⟨${p, p → q, p → r}$, $q ∧ r$⟩ n'est pas un argument de CL (vérifié) : il faudrait deux euros. Aucune négation n'est dérivable de cette base, donc aucun undercut ne la met en cause : les attaques de la thèse, définies plus bas, restent des attaques par négation d'une prémisse, et ce conflit de partage n'est que **suggéré** par l'idée de consommation.",
         },
         {
           b: "def",
@@ -683,6 +741,7 @@ export const conflits: Chapitre = {
             "⟨${p, p, p → q}$, $p ∧ q$⟩ a **exactement deux** sous-arguments : ⟨${p}$, $p$⟩ et ⟨${p, p → q}$, $q$⟩. ⟨${p, p}$, $p ∧ p$⟩ n'en a qu'**un** : ⟨${p}$, $p$⟩ (les deux conjoints sont identiques). ⟨${p ∧ q}$, $p ∧ q$⟩ n'en a **aucun** : le seul sous-multi-ensemble strict est vide, et il ne prouve rien.",
             "⟨${p, ¬p ∨ q, p, r}$, $p ∧ q ∧ r$⟩ en a **six** (vérifiés) : ⟨${p}$, $p$⟩, ⟨${r}$, $r$⟩, ⟨${p, ¬p ∨ q}$, $q$⟩, ⟨${p, r}$, $p ∧ r$⟩, ⟨${p, ¬p ∨ q, p}$, $p ∧ q$⟩ et ⟨${p, ¬p ∨ q, r}$, $q ∧ r$⟩.",
             "⟨${p ∨ q, ¬s, r ∨ s, ¬q, ¬q}$, $p ∧ ¬q ∧ r$⟩ est un argument avec **trois** sous-arguments minimaux, ⟨${¬q}$, $¬q$⟩, ⟨${r ∨ s, ¬s}$, $r$⟩ et ⟨${p ∨ q, ¬q}$, $p$⟩, et **six** sous-arguments en tout.",
+            "Un même conjoint peut s'obtenir par deux supports. ⟨${p, p ∧ q}$, $p ∧ q ∧ p$⟩ a trois sous-arguments minimaux, ⟨${p}$, $p$⟩, ⟨${p ∧ q}$, $p$⟩ et ⟨${p ∧ q}$, $q$⟩ (le conjoint $p$ vient de l'une ou l'autre formule), et un quatrième sous-argument, non minimal, ⟨${p ∧ q}$, $p ∧ q$⟩. Un sous-argument ne prend que ce qu'il consomme : ⟨${s → ¬p, p}$, $¬s$⟩ est un sous-argument de ⟨${s → ¬p, p, p}$, $¬s ∧ p$⟩, où l'un des $p$ sert à tirer $¬s$ et l'autre reste (vérifiés).",
           ],
         },
         {
@@ -713,7 +772,7 @@ export const conflits: Chapitre = {
         {
           b: "ex",
           titre: "plus conservatif sans être un sous-argument",
-          t: "⟨${p, ¬p ∨ q, r}$, $q ∧ r$⟩ est un argument (vérifié). ⟨${p, ¬p ∨ q}$, $q ∨ ¬s$⟩ est plus conservatif que lui (support inclus, conclusion plus faible) mais n'en est **pas** un sous-argument : sa conclusion n'est pas une sous-conjonction de $q ∧ r$.",
+          t: "Les deux cas existent. ⟨${p, ¬p ∨ q}$, $q$⟩ est plus conservatif que ⟨${p, p, ¬p ∨ q}$, $p ∧ q$⟩, et c'en est aussi un sous-argument (proposition 43). Mais ⟨${p, ¬p ∨ q, r}$, $q ∧ r$⟩ est un argument (vérifié), et ⟨${p, ¬p ∨ q}$, $q ∨ ¬s$⟩ est plus conservatif que lui (support inclus, conclusion plus faible) mais n'en est **pas** un sous-argument : sa conclusion n'est pas une sous-conjonction de $q ∧ r$.",
         },
         {
           b: "h",
@@ -744,7 +803,7 @@ export const conflits: Chapitre = {
           t: "Un argument contrarié a au moins un undercut. Un undercut d'un sous-argument est un undercut de l'argument entier.",
           preuve: [
             "Soit $Λ$ cohérent avec $Λ ⊢ ¬ξ$, $ξ ∈ Γ$. On prend un sous-multi-ensemble minimal $Λ'$ de $Λ$ qui prouve $¬ξ$ : il est cohérent (CL est monotone) et ⟨$Λ'$, $¬ξ$⟩ est un argument, c'est-à-dire un undercut avec n = 1.",
-            "Si ⟨$Θ$, *¬(ξ₁ ∧ … ∧ ξₙ)*⟩ est un undercut de ⟨$Λ$, $ψ$⟩, alors les $ξᵢ$ forment un sous-multi-ensemble de $Λ$, donc de $Λ ⊆ Γ$ : c'est un undercut de ⟨$Γ$, $φ$⟩. Exemple : ⟨${¬p ∨ r, ¬r ∨ ¬q, q, q}$, $¬p ∧ q$⟩ a pour sous-arguments ⟨${q}$, $q$⟩ et ⟨${¬p ∨ r, ¬r ∨ ¬q, q}$, $¬p$⟩ (vérifiés) ; tout undercut du premier en est un du tout.",
+            "Si ⟨$Θ$, *¬(ξ₁ ∧ … ∧ ξₙ)*⟩ est un undercut de ⟨$Λ$, $ψ$⟩, alors les $ξᵢ$ forment un sous-multi-ensemble de $Λ$, donc de $Λ ⊆ Γ$ : c'est un undercut de ⟨$Γ$, $φ$⟩. Exemple : ⟨${¬p ∨ r, ¬r ∨ ¬q, q, q}$, $¬p ∧ q$⟩ a pour sous-arguments ⟨${q}$, $q$⟩ et ⟨${¬p ∨ r, ¬r ∨ ¬q, q}$, $¬p$⟩ (vérifiés) ; tout undercut du premier en est un du tout. Si la base contient $¬q$, par exemple, ⟨${¬q}$, $¬q$⟩ attaque le sous-argument ⟨${q}$, $q$⟩, donc aussi l'argument entier, dont le support contient $q$.",
           ],
         },
         {
@@ -755,7 +814,7 @@ export const conflits: Chapitre = {
         {
           b: "ex",
           titre: "undercuts conservatifs maximaux",
-          t: "Soit $Δ$ = ${p, ¬p ∨ q, ¬q ∨ r, ¬r ∨ ¬p, r}$ et *A* = ⟨${¬p ∨ q, p}$, $q$⟩. Les undercuts conservatifs maximaux de *A* ont pour supports ${r, ¬r ∨ ¬p}$ et ${p, ¬q ∨ r, ¬r ∨ ¬p}$ (vérifiés) ; les autres undercuts de *A* ont une conclusion non maximale (moins faible).",
+          t: "Soit $Δ$ = ${p, ¬p ∨ q, ¬q ∨ r, ¬r ∨ ¬p, r}$ et *A* = ⟨${¬p ∨ q, p}$, $q$⟩. Les undercuts conservatifs maximaux de *A* ont pour supports ${r, ¬r ∨ ¬p}$ et ${p, ¬q ∨ r, ¬r ∨ ¬p}$ (vérifiés) ; les autres undercuts de *A* ont une conclusion non maximale (moins faible). Chacun de ces deux supports donne un seul undercut **pertinent** : les conclusions $¬(p ∧ (¬p ∨ q))$ et $¬((¬p ∨ q) ∧ p)$ sont quasi-identiques, et l'énumération canonique n'en garde qu'une.",
         },
         {
           b: "thm",
@@ -778,7 +837,7 @@ export const conflits: Chapitre = {
           b: "ex",
           titre: "compter les undercuts pertinents",
           t: [
-            "$Δ$ = ${p, ¬p ∨ q, ¬p ∨ r, p, ¬q, ¬r ∨ ¬p}$ et l'argument ⟨${¬p ∨ q, ¬p ∨ r, p, p}$, $q ∧ r$⟩ : il est totalement contrarié et a **deux** undercuts pertinents, de supports ${¬q}$ et ${¬r ∨ ¬p}$ (vérifiés).",
+            "$Δ$ = ${p, ¬p ∨ q, ¬p ∨ r, p, ¬q, ¬r ∨ ¬p}$ et l'argument ⟨${¬p ∨ q, ¬p ∨ r, p, p}$, $q ∧ r$⟩ : il est totalement contrarié, car chacun de ses éléments est nié par une partie cohérente de $Δ$ : ${p, ¬q} ⊢ p ∧ ¬q$, qui nie $¬p ∨ q$ ; ${p, p, ¬r ∨ ¬p} ⊢ p ∧ ¬r$, qui nie $¬p ∨ r$ ; ${p, ¬p ∨ r, ¬r ∨ ¬p} ⊢ ¬p$, et ce dernier multi-ensemble est cohérent dans CL, puisqu'il n'a qu'un exemplaire de $p$. Il a **deux** undercuts pertinents, de supports ${¬q}$ et ${¬r ∨ ¬p}$ (vérifiés).",
             "La proposition 51 de la thèse (au moins $m$ undercuts pertinents, $m$ = taille du plus grand sous-ensemble de $Γ$ de formules distinctes) est fausse : avec $Δ$ = ${p, q, ¬(p ∧ q)}$, ⟨${p, q}$, $p ∧ q$⟩ est totalement contrarié mais n'a qu'**un** undercut pertinent (support ${¬(p ∧ q)}$), alors que m = 2.",
           ],
         },
@@ -815,6 +874,16 @@ export const conflits: Chapitre = {
             "Application répétée de la proposition 49 corrigée, d'un niveau à l'autre. Seul le premier niveau est ainsi établi ; pour les niveaux suivants, la condition de nouveauté des supports de la définition d'un arbre reste à vérifier au cas par cas, comme sur l'exemple, où $Θ'$ = ${p ∨ r, ¬r} ⊆ {p ∨ r, ¬p ∨ q, ¬r}$.",
           ],
         },
+        {
+          b: "ex",
+          titre: "attaquer l'attaque, et compter les exemplaires",
+          t: [
+            "Soit $Δ$ = ${p, p, ¬p ∨ q, ¬p, ¬q, s, ¬s ∨ ¬q, ¬s, ¬q ∨ ¬p}$ et la racine ⟨${p, p, ¬p ∨ q}$, $q ∧ p$⟩ : un exemplaire de $p$ sert, avec $¬p ∨ q$, à produire $q$ ; l'autre reste pour le conjoint $p$. L'arbre complet (calculé) a **quatre** fils : ⟨${¬p}$, ?⟩ et ⟨${¬q}$, ?⟩, des dettes directes ; ⟨${s, ¬s ∨ ¬q}$, ?⟩, qui produit $¬q$ ; et ⟨${¬q ∨ ¬p}$, ?⟩. Seul le troisième a un fils, ⟨${¬s}$, ?⟩, qui nie son élément $s$. Six nœuds en tout.",
+            "Lecture : le troisième fils attaque la racine, mais l'un de ses éléments est attaqué à son tour. On **attaque l'attaque** en visant son support, comme la thèse le propose en perspective. Marquage : les quatre feuilles sont U, le troisième fils est D, et la racine, qui garde des fils U, est D.",
+            "Le quatrième fils montre la consommation à l'œuvre. Contre la racine, $¬q ∨ ¬p$ suffit : sa branche $¬q$ se ferme avec le $q$ produit, sa branche $¬p$ avec le second $p$. Contre le sous-argument minimal ⟨${p, ¬p ∨ q}$, $q$⟩, qui n'a qu'un $p$, il ne suffit plus : il lui faut le second exemplaire de $p$ de la base. Le sous-arbre de ce sous-argument a donc quatre fils, ⟨${¬p}$, ?⟩, ⟨${¬q}$, ?⟩, ⟨${s, ¬s ∨ ¬q}$, ?⟩ (avec son fils ⟨${¬s}$, ?⟩) et ⟨${p, ¬q ∨ ¬p}$, ?⟩ : ce dernier support **contient** celui du nœud correspondant de l'arbre principal, comme le dit la version corrigée de la proposition 52.",
+            "Les arbres des figures 6.6 et 6.7 de la thèse donnent des fils dont le support n'est pas minimal : dans la figure 6.6, le support {a, b}, alors que {b} suffit déjà à nier le support de la racine. Ce ne sont donc pas des undercuts pertinents, et l'exemple ci-dessus est reconstruit et vérifié.",
+          ],
+        },
       ],
     },
     {
@@ -824,8 +893,8 @@ export const conflits: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "La contribution", t: "Toutes les approches logiques de l'argumentation fondent le conflit sur l'**incohérence**. Ici, on y ajoute un autre conflit (la contrariété), sans perdre le raisonnement complet. Le cadre conditionnel contient celui de Besnard et Hunter (les undercuts restent des defeaters) et ajoute une classe d'attaques, le **challenge**. L'extension à K est esquissée par des exemples." },
-            { titre: "Les perspectives de la thèse", t: "Des conflits propres au conditionnel : « si $φ$ alors $¬ψ$ » et « si $φ$ alors $ψ$ » sont conjointement satisfaisables dans MP, mais on peut vouloir les compter comme en conflit ; comparer et rationaliser les arbres ; prendre en compte les locuteurs et l'auditoire ; des outils algorithmiques ; délimiter les paradigmes de raisonnement exprimables." },
+            { titre: "La contribution", t: "Toutes les approches logiques de l'argumentation fondent le conflit sur l'**incohérence**. Ici, on y ajoute un autre conflit (la contrariété), sans perdre le raisonnement complet. Le cadre conditionnel contient celui de Besnard et Hunter (les undercuts restent des defeaters) et ajoute une classe d'attaques, le **challenge**. L'extension à K est esquissée par des exemples. La thèse soutient aussi que les undercuts canoniques de Besnard et Hunter se retrouvent parmi les defeaters pertinents : ils restent des defeaters, mais être pertinent demande davantage (un support minimal pour contrarier, une conclusion qu'on ne peut plus affaiblir), et la thèse ne le démontre pas." },
+            { titre: "Les perspectives de la thèse", t: "Des conflits propres au conditionnel : « si $φ$ alors $¬ψ$ » et « si $φ$ alors $ψ$ » sont conjointement satisfaisables dans MP, mais on peut vouloir les compter comme en conflit ; comparer et rationaliser les arbres ; prendre en compte les locuteurs et l'auditoire ; des outils algorithmiques ; délimiter les paradigmes de raisonnement exprimables. Et aller au-delà de MP et de K : vers les systèmes conditionnels plus forts notés C4, C4.3 et C5 (voir « Les systèmes conditionnels » de la logique « Logique conditionnelle ») et vers les systèmes modaux S4, S4.3 et S5 (voir « T, B, S4, S5 et les autres » de la logique « Logique modale »), dont les axiomes feraient naître des formes de conflit propres." },
             { titre: "Pour CL", t: "CL est une logique pour raisonner avec des ressources limitées, avec une méthode de déduction dédiée, très proche de la logique propositionnelle. Deux pistes restent ouvertes : **générer** automatiquement les arguments et les arbres ; **choisir** des arguments préférés à partir des arbres. La thèse revendique le premier système d'argumentation logique sur une logique de ressources (seul travail antérieur cité : Rotstein et al., 2011, qui contraint par les ressources le choix des arguments acceptables à la Dung). CL n'a pas de sémantique et la thèse ne démontre pas la correction et la complétude de ses tableaux." },
             { titre: "Ce qui reste ouvert", t: "La proposition 52 au-delà du premier niveau ; la clause complète du challenge ; l'extension modale, seulement illustrée ; les exemples de contrariété, qui portent sur des conditionnels plats à antécédents propositionnels." },
           ],
@@ -922,5 +991,29 @@ export const conflits: Chapitre = {
       o("Proposition 52 : tout nœud d'un sous-arbre est un nœud de l'arbre principal.", "Faux : seul le support inclus est conservé.", true),
       o("Proposition 45 : un argument contrarié a au moins un undercut.", "Vrai : on prend un sous-multi-ensemble minimal de la partie cohérente qui prouve la négation."),
     ], true),
+    qcm("c50", 2, ["arbre-cond", "sans-contradiction"], "A1 : « s'il y a un match, Paul ira au stade » ($p □→ r$). A2 : « il n'ira que s'il a de l'argent, et il est à découvert » ($((p ∧ q) □→ r) ∧ s$). A3 : « il n'est pas à découvert » ($¬s$). Que vaut la racine A1 au marquage U / D ?", [
+      o("U : son seul fils, A2, est battu par A3, qui reste sans réponse.", "A3 est une feuille (U), A2 a un fils U (D), et A1 n'a plus de fils U : $p □→ r$ est justifiée.", true),
+      o("D : A2 l'a contrariée.", "A2 l'attaque, mais A2 est lui-même battu : une attaque battue ne compte plus."),
+      o("Ni U ni D : un conflit sans contradiction ne se juge pas.", "Le marquage U / D s'applique à tout arbre, que les attaques soient des contradictions ou des contrariétés."),
+    ]),
+    vf("c54", 2, ["modal"], "Dans la contrariété modale, il suffit que l'une des deux formules exclue $χ$ pendant que les deux ensemble rendent $χ$ possible.", false, "Cette lecture rendrait la relation symétrique, et $◇p$ contrarierait $¬p$. La définition exige que l'attaquant exclue $χ$ (II.1), ou que la cible exclue $χ$ et le dise possible à la fois (II.2, auto-contrariété)."),
+    vf("c58", 2, ["conservatif"], "⟨${p ∧ q}$, $p ∧ q$⟩ et ⟨${p ∧ q}$, $(¬p → p) ∧ q$⟩ sont quasi-identiques.", true, "Même support, et des conclusions équivalentes : $¬p → p$ équivaut à $p$. La quasi-identité couvre les équivalences de MP comme celles de la logique propositionnelle."),
+    nb("c48", 3, ["pertinent"], "Combien l'argument *A* du fil rouge a-t-il de defeaters pertinents, comptés par leur support ?", 5, "Un par support minimal : ${¬q}$, ${p □→ q}$, ${p □→ r}$, ${(p ∧ t) □→ (q ∧ r)}$ et ${(p ∧ ¬t) □→ r}$. *D₃*, de support ${p □→ q, p □→ r}$, est dominé, et les variantes quasi-identiques ne comptent pas."),
+    nb("c56", 3, ["cl-sous"], "Combien de sous-arguments minimaux a l'argument ⟨${p, p ∧ q}$, $p ∧ q ∧ p$⟩ de CL ?", 3, "⟨${p}$, $p$⟩, ⟨${p ∧ q}$, $p$⟩ et ⟨${p ∧ q}$, $q$⟩. Le quatrième sous-argument, ⟨${p ∧ q}$, $p ∧ q$⟩, n'est pas minimal : sa conclusion est une conjonction."),
+    qcm("c57", 3, ["cl-total"], "Dans $Δ$ = ${p, ¬p ∨ q, ¬p ∨ r, p, ¬q, ¬r ∨ ¬p}$, quelle partie cohérente de $Δ$ prouve $¬p$, la négation de l'élément $p$ du support de ⟨${¬p ∨ q, ¬p ∨ r, p, p}$, $q ∧ r$⟩ ?", [
+      o("${p, ¬p ∨ r, ¬r ∨ ¬p}$", "Avec un seul $p$, elle est cohérente dans CL ; ajoutons $p$ pour la réfutation : un $p$ ferme la branche $¬p$ de $¬p ∨ r$, $r$ ferme la branche $¬r$ de $¬r ∨ ¬p$, l'autre $p$ ferme sa branche $¬p$.", true),
+      o("${p, ¬q}$", "Elle prouve $p ∧ ¬q$, qui nie l'élément $¬p ∨ q$, non l'élément $p$."),
+      o("${¬q}$", "Seule, elle ne dit rien de $p$."),
+    ]),
+    vf("c51", 4, ["contrariete"], "$(p ∧ ¬t) □→ r$ contrarie $p □→ q$.", true, "On dérive $(p ∧ ¬t) □→ (q ∨ r)$ et $p □→ (q ∨ r)$ en affaiblissant les conséquents : même conséquent, antécédent strictement plus fort d'un côté, et $q ∨ r$ ne suit pas de $p ∧ ¬t$. Le cas II porte sur les conditionnels dérivables, non sur ceux qui sont écrits."),
+    nb("c49", 4, ["arbre-cond"], "Combien de nœuds a l'arbre complet de l'argument *A* du fil rouge ?", 10, "La racine, ses cinq fils, et deux fils sous ${p □→ q}$ comme sous ${p □→ r}$ : les deux conditionnels plus précis. 1 + 5 + 4 = 10."),
+    qcm("c55", 4, ["modal"], "La formule $¬p ∧ ◇p$ est cohérente dans K. Pourquoi la formule $q$, qui n'en dit rien, la contrarie-t-elle ?", [
+      o("La cible exclut $p$ et le dit possible à la fois : elle est auto-contrariée (cas II.2), et toute formule la contrarie.", "Comme une formule incohérente, une formule auto-contrariée est contrariée par n'importe quelle formule.", true),
+      o("Parce que $q$ contredit $¬p$.", "$q$ et $¬p$ sont compatibles : le cas I ne s'applique pas."),
+      o("Parce que $q$ exclut $p$.", "$q$ n'entraîne pas $¬p$ : le cas II.1 ne s'applique pas."),
+      o("Elle ne la contrarie pas.", "Le cas II.2 s'applique, puisque la cible prouve $¬p ∧ ◇p$."),
+    ]),
+    nb("c52", 4, ["cl-arbre"], "Dans $Δ$ = ${p, p, ¬p ∨ q, ¬p, ¬q, s, ¬s ∨ ¬q, ¬s, ¬q ∨ ¬p}$, combien de fils a la racine ⟨${p, p, ¬p ∨ q}$, $q ∧ p$⟩ dans son arbre complet ?", 4, "Les supports ${¬p}$, ${¬q}$, ${s, ¬s ∨ ¬q}$ et ${¬q ∨ ¬p}$. Seul le troisième a un fils, de support ${¬s}$."),
+    vf("c53", 5, ["cl-undercut", "cl-sous"], "Dans cette base, ${¬q ∨ ¬p}$ est le support d'un undercut du sous-argument ⟨${p, ¬p ∨ q}$, $q$⟩.", false, "Contre ce sous-argument, qui n'a qu'un exemplaire de $p$, la branche $¬p$ de $¬q ∨ ¬p$ ne trouve plus de $p$ libre : il faut ajouter le second $p$ de la base, d'où le support ${p, ¬q ∨ ¬p}$ dans le sous-arbre. Contre la racine, qui a deux $p$, ${¬q ∨ ¬p}$ suffisait."),
   ]),
 };
