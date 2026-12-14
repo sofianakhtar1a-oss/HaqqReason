@@ -1,4 +1,13 @@
-import type { Chapitre } from "../types";
+import type { Chapitre, StructureSaisie } from "../types";
+
+/**
+ * Le boîtier du chapitre « Tables de vérité et valuations » : six réglages (sélecteur 1, 2 ou 3 ; bouton haut ou bas),
+ * quatre voyants. A s'allume quand le sélecteur est sur 1, B sur 2 avec le bouton en haut, C sur 3, D bouton en haut.
+ */
+const BOITIER: StructureSaisie = {
+  domaine: ["1h", "1b", "2h", "2b", "3h", "3b"],
+  predicats: { A: ["1h", "1b"], B: ["2h"], C: ["3h", "3b"], D: ["1h", "2h", "3h"] },
+};
 
 export const raisonnements: Chapitre = {
   id: "raisonnements",
@@ -69,6 +78,7 @@ export const raisonnements: Chapitre = {
   nom: "Récurrence et bon ordre : justifications, récurrence forte ramenée à la simple",
 },
     { id: "port-royal", nom: "La méthode des géomètres de Port-Royal" },
+    { id: "implicites", nom: "Prémisses implicites : ce que l'énoncé ne dit pas" },
   ],
   sections: [
     {
@@ -86,6 +96,11 @@ export const raisonnements: Chapitre = {
             "Un **axiome** est un énoncé qu'on pose sans le démontrer ; une **définition** introduit un mot ou un symbole nouveau à l'aide de notions déjà connues. Un **théorème** est un énoncé démontré qu'on juge important ; une **proposition** est un résultat moins central ; un **lemme** est un résultat intermédiaire, établi pour servir à la preuve d'un autre ; un **corollaire** est une conséquence rapide d'un résultat précédent. Une **conjecture** est un énoncé qu'on croit vrai sans l'avoir démontré (la conjecture de Goldbach : tout entier pair supérieur à 2 est somme de deux nombres premiers).",
             "Une **démonstration** (ou **preuve**) d'un énoncé est une suite d'énoncés dont le dernier est celui qu'on veut établir, et dont chacun est un axiome, une hypothèse, un résultat déjà établi, ou découle des précédents par une règle de raisonnement.",
           ],
+        },
+        {
+          b: "ex",
+          titre: "un théorème, et ce qu'on en tire",
+          t: "Le théorème de Pythagore découle des seuls axiomes de la géométrie : c'est un énoncé universel, « pour tout triangle rectangle… ». « La diagonale de ce terrain de 100 m sur 75 m mesure 125 m » n'est pas un théorème : on l'obtient en appliquant le théorème à ce terrain-là (on instancie le « pour tout », c'est la règle ∀E) et en y ajoutant des mesures, qui sont des faits : 100² + 75² = 15 625 = 125². Cette conclusion vaut ce que valent les mesures. Le chapitre « Les systèmes axiomatiques » de la logique propositionnelle (section « L'idée d'un système axiomatique ») oppose de même ce qui découle des seuls axiomes, $⊢ φ$, et ce qui découle de données de fait, $Γ ⊢ φ$.",
         },
         {
           b: "histoire",
@@ -154,12 +169,8 @@ export const raisonnements: Chapitre = {
             { titre: "Ou", t: "Le $∨$ des mathématiciens est **inclusif** : « P ou Q » est vrai quand l'un, l'autre, ou les deux sont vrais. Quand on veut l'exclusion, on dit « ou bien… ou bien »." },
             { titre: "Si et seulement si, ssi", t: "L'équivalence $↔$. Dans une **définition**, « on dit que n est pair si n = 2k » se lit comme une équivalence : par convention, le « si » d'une définition vaut « si et seulement si »." },
             {
-              titre: "Lorsque, forcément, toujours, un",
-              t: "« Lorsque A, B », « si A alors forcément B », « A entraîne toujours B », « dans tous les cas » : ces mots disent « pour tout » sans dire sur quoi, car ils ne nomment pas les variables concernées, qu'il faut rétablir. L'article indéfini fait de même : « un multiple de 4 est pair » veut dire « tout multiple de 4 est pair » (le chapitre « Traduire en langage du premier ordre » distingue le « un » générique du « un » existentiel).",
-            },
-            {
-              titre: "Avec, tel que",
-              t: "Dans « si 4 divise n, alors n = 2k avec k entier », le mot « avec » introduit un $∃$, placé **après** le $∀$ : la phrase se lit $∀x(Div(4, x) → ∃y x = 2 × y)$, avec $x$ pour n et $y$ pour k ; le $y$ dépend du $x$.",
+              titre: "Lorsque, forcément, toujours, un, avec",
+              t: "Ces mots cachent un quantificateur sans nommer sa variable : « lorsque », « forcément », « toujours » et l'article « un » (« un multiple de 4 est pair ») disent « pour tout » ; « avec » introduit un $∃$ placé après le $∀$ (« si 4 divise n, alors n = 2k avec k entier » : $∀x(Div(4, x) → ∃y x = 2 × y)$, où le $y$ dépend du $x$). La liste complète et ses pièges : chapitre « Traduire en langage du premier ordre », section « Les quantificateurs cachés ».",
             },
           ],
         },
@@ -176,22 +187,30 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "p",
-          t: "Une démonstration rédigée mêle donc deux couches : la couche **mathématique** (les propositions sur les objets) et la couche **épimathématique** (« soit », « donc », « d'où », « d'après le théorème », « on procède par récurrence »), qui guide le lecteur. Les démonstrations écrites diffèrent ainsi de la déduction naturelle formelle : celle-ci écrit toutes les inférences, le mathématicien en saute beaucoup, que tout lecteur compétent comble. Pour lire une preuve, apprends à séparer les deux couches ; pour en écrire une, n'oublie pas que le commentaire de la seconde couche porte la structure logique (voir « Les preuves vues par la logique formelle » plus bas).",
+          t: "Une démonstration rédigée mêle donc deux couches : la couche **mathématique** (les propositions sur les objets) et la couche **épimathématique** (« soit », « donc », « d'où », « d'après le théorème », « on procède par récurrence »), qui guide le lecteur. Les démonstrations écrites diffèrent ainsi de la déduction naturelle formelle : celle-ci écrit toutes les inférences, le mathématicien en saute beaucoup, que tout lecteur compétent comble. Une phrase comme « n est pair, donc n² est pair » appartient d'ailleurs aux deux couches : ce n'est pas une proposition, vraie ou fausse, mais un pas de raisonnement, valide ou non (son instance « 3 est pair, donc 3² est pair » serait bizarre, puisqu'elle affirme que 3 est pair) ; la proposition qui lui correspond est « si n est pair, alors n² est pair », avec son « pour tout » caché (voir le chapitre « Raisonner, argumenter, valider », section « La validité », intertitre « « Donc » n'est ni vrai ni faux »). Pour lire une preuve, apprends à séparer les deux couches ; pour en écrire une, n'oublie pas que le commentaire de la seconde couche porte la structure logique (voir « Les preuves vues par la logique formelle » plus bas).",
         },
         {
           b: "rem",
           titre: "deux sens de « logique »",
-          t: "La **logique mathématique** est une branche des mathématiques : l'étude des langages et des systèmes formels, dont traite l'essentiel de ce cours. La **logique des mathématiques** désigne les connaissances logiques que les mathématiciens mettent réellement en œuvre quand ils raisonnent et écrivent, le plus souvent sans les nommer. Ce chapitre relève de la seconde : il met des noms sur des gestes que l'on fait déjà.",
+          t: "La **logique mathématique** est une branche des mathématiques : l'étude des langages et des systèmes formels, dont traite l'essentiel de ce cours. La **logique des mathématiques** désigne les connaissances logiques que les mathématiciens mettent réellement en œuvre quand ils raisonnent et écrivent, le plus souvent sans les nommer. Ce chapitre relève de la seconde : il met des noms sur des gestes que l'on fait déjà, et fait ainsi de la logique, simple **outil** jusque-là, un **objet** d'étude (la distinction outil/objet, due à Régine Douady, est présentée au chapitre « Raisonner, argumenter, valider », section « Parler de la langue »). Les deux ne s'emboîtent pas l'une dans l'autre : même le logicien qui construit un système formel raisonne d'abord avec une logique préalable, celle de sa langue de travail (voir le chapitre « Langage et métalangage » de la métathéorie).",
         },
         { b: "h", t: "Dépister les affirmations cachées" },
         {
           b: "p",
-          t: "Avant de démontrer un énoncé, cherche s'il contient plusieurs affirmations en une : chacune est une étape de la preuve. « Exactement un » cache une existence et une unicité ; « seulement » cache une propriété et une exclusivité ; « sauf » un cas général et une exception ; « à partir de » une propriété et un changement (le chapitre « Traduire en langage du premier ordre » détaille « seuls » et « sauf »). Exemple : « 2 est le seul nombre premier pair » dit deux choses, que la preuve traitera séparément : 2 est premier et pair ; tout nombre premier pair vaut 2.",
+          t: "Avant de démontrer un énoncé, cherche s'il contient plusieurs affirmations en une : chacune est une étape de la preuve. « Exactement un » cache une existence et une unicité ; « seulement » cache une propriété et une exclusivité ; « sauf » un cas général et une exception ; « à partir de » une propriété et, dans la langue courante, un changement (en mathématiques, on prend le sens large : « croissante à partir du rang 6 » ne dit rien des termes d'avant). Le chapitre « Traduire en langage du premier ordre », section « « Seuls », « seulement » et « sauf » », détaille ces trois tournures. Exemple : « 2 est le seul nombre premier pair » dit deux choses, que la preuve traitera séparément : 2 est premier et pair ; tout nombre premier pair vaut 2.",
         },
         {
           b: "ex",
           titre: "« 1 et 2 » : un « et » qui se traduit par un « ou »",
-          t: "« Les solutions de l'équation $f(x) = 0$ sont 1 et 2 » se formalise $∀x(f(x) = 0 ↔ (x = 1 ∨ x = 2))$ : le « et » de « 1 et 2 » énumère les éléments d'un ensemble de solutions {1, 2}, et il devient un $∨$ dans la condition qui porte sur $x$. Piège : écrire $x = 1 ∧ x = 2$ ne laisserait aucune solution. De même, « $f(x) = 0$ si et seulement si $x = 1$ ou $x = 2$, donc les solutions sont 1 et 2 » emploie, dans la même phrase, un « ou » dans la condition et un « et » dans la liste.",
+          t: "« Les solutions de $f(x) = 0$ sont 1 et 2 » cache trois affirmations (1 est solution, 2 aussi, et il n'y en a pas d'autre) : $∀x(f(x) = 0 ↔ (x = 1 ∨ x = 2))$, où le « et » de la liste devient un $∨$. Détail au chapitre « Traduire en langage du premier ordre », section « Les quantificateurs cachés », exemple « les solutions de (x − 1)(x − 3) = 0 sont 1 et 3 ».",
+        },
+        {
+          b: "ex",
+          titre: "une prémisse cachée dans un mot : les logigrammes",
+          t: [
+            "Les énigmes logiques (les logigrammes) reposent sur des prémisses que personne n'écrit. « Le gagnant est enfant unique ; Léa est la sœur de Tom ; donc le gagnant n'est ni Léa ni Tom. » Le raisonnement semble immédiat. Écrivons-le, avec $Fratrie(x, y)$ pour « x est le frère ou la sœur de y » : les prémisses sont $¬∃y Fratrie(gagnant, y)$ (« enfant unique » veut dire : sans frère ni sœur) et $Fratrie(lea, tom)$ ; la conclusion est $gagnant ≠ lea ∧ gagnant ≠ tom$.",
+            "Le gagnant n'est pas Léa : Léa a un frère, Tom. Mais pour exclure Tom, il faut savoir que Tom a une sœur, c'est-à-dire $Fratrie(tom, lea)$, que les prémisses ne disent pas : il manque la prémisse implicite « si x est le frère ou la sœur de y, y est le frère ou la sœur de x », $∀x∀y(Fratrie(x, y) → Fratrie(y, x))$. Le sens des mots la fournit ; la logique demande qu'on l'écrive. Les logigrammes du chapitre « Traduire le français en formules » cachent de même « chacun a un sport et un seul » ou « les personnes nommées sont distinctes ».",
+          ],
         },
         { b: "h", t: "Dire un énoncé de plusieurs façons" },
         {
@@ -221,7 +240,7 @@ export const raisonnements: Chapitre = {
             },
             {
               titre: "2. Registre intermédiaire",
-              t: "« Si 4 divise n, alors n = 2k avec k entier » : des variables, mais des quantificateurs sous-entendus (carte « Avec, tel que » plus haut).",
+              t: "« Si 4 divise n, alors n = 2k avec k entier » : des variables, mais des quantificateurs sous-entendus (carte « Lorsque, forcément, toujours, un, avec » plus haut).",
             },
             {
               titre: "3. Registre formalisé",
@@ -266,7 +285,7 @@ export const raisonnements: Chapitre = {
         { b: "h", t: "Déplier un énoncé avant de le démontrer ou de l'utiliser" },
         {
           b: "p",
-          t: "Les énoncés **informels** (« une fonction dérivable est continue ») sont plus parlants pour l'intuition ; les énoncés **formels**, construits avec connecteurs et quantificateurs explicites, contiennent la précision qu'il faut pour valider une preuve. Mettre au jour la structure logique d'un énoncé informel s'appelle le **déplier** (on dit en anglais *unpacking*). Voici la marche à suivre.",
+          t: "Les énoncés **informels** (« une fonction dérivable est continue ») sont plus parlants pour l'intuition ; les énoncés **formels**, construits avec connecteurs et quantificateurs explicites, contiennent la précision qu'il faut pour valider une preuve. Mettre au jour la structure logique d'un énoncé informel s'appelle le **déplier** (on dit en anglais *unpacking*, depuis un article d'Annie et John Selden paru en 1995). Voici la marche à suivre.",
         },
         {
           b: "liste",
@@ -280,7 +299,7 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "p",
-          t: "Conséquence pour la preuve : pour **démontrer** l'énoncé, on commence par « soit f dérivable » et l'on termine par « donc f est continue » ; pour l'**utiliser**, on l'applique à une fonction f particulière. Pour retenir un théorème, on le garde avec une **image** riche : plusieurs formulations équivalentes, un exemple qui l'illustre, un contre-exemple qui montre qu'on ne peut pas supprimer une hypothèse (la valeur absolue en 0 pour la réciproque ci-dessus), un schéma, deux ou trois conséquences.",
+          t: "Conséquence pour la preuve : pour **démontrer** l'énoncé, on commence par « soit f dérivable » et l'on termine par « donc f est continue » ; pour l'**utiliser**, on l'applique à une fonction f particulière. La forme logique dicte ainsi le **cadre** de la preuve (sa première et sa dernière ligne) avant toute idée mathématique. Pour retenir un théorème, on le garde avec une **image** riche : plusieurs formulations équivalentes, un exemple qui l'illustre, un contre-exemple qui montre qu'on ne peut pas supprimer une hypothèse (la valeur absolue en 0 pour la réciproque ci-dessus), un schéma, deux ou trois conséquences.",
         },
         {
           b: "rem",
@@ -291,6 +310,11 @@ export const raisonnements: Chapitre = {
         {
           b: "p",
           t: "Une démonstration ne repart pas des axiomes : elle emploie des théorèmes déjà établis (lemmes, résultats du cours) comme des **boîtes**, dont on utilise l'énoncé sans en refaire la preuve, comme un programme appelle une fonction déjà écrite. Pour prouver que la somme de deux entiers pairs est paire, on se sert de la définition de « pair » et du calcul usuel, sans redémontrer l'associativité de l'addition. Cette **modularité** rend les preuves lisibles et vérifiables, parce que chaque boîte se contrôle à part. En rédigeant, on occupe tour à tour deux positions : celle du **démonstrateur** (qui doit établir un énoncé) et celle de l'**utilisateur** (qui s'appuie sur des énoncés déjà admis) ; la section sur les énoncés quantifiés montre ce que chacun doit faire.",
+        },
+        {
+          b: "piege",
+          titre: "un canevas rempli n'est pas une preuve",
+          t: "Au collège, on apprend souvent à rédiger dans un canevas : « On sait que… Or… Donc… ». Le canevas place les mots au bon endroit, mais il ne garantit rien. Exemple bien rempli et pourtant faux : « On sait que ABCD a quatre côtés égaux. Or un carré a quatre côtés égaux. Donc ABCD est un carré. » La propriété citée après « or » va du carré vers les côtés ; il fallait l'inverse. C'est la **réciproque** qui servirait, et elle est fausse (un losange). Un « donc » n'est juste que si la propriété citée a pour hypothèse ce qu'on sait, et pour conclusion ce qu'on écrit.",
         },
       ],
     },
@@ -321,6 +345,11 @@ export const raisonnements: Chapitre = {
           b: "ex",
           titre: "une implication vraie, sa réciproque fausse",
           t: "« Si un entier est multiple de 6, il est pair » est vrai. Sa réciproque, « si un entier est pair, il est multiple de 6 », est fausse : 4 est pair sans être multiple de 6. Sa contraposée, « si un entier est impair, il n'est pas multiple de 6 », est vraie, comme l'implication.",
+        },
+        {
+          b: "ex",
+          titre: "la réciproque d'une implication à conclusion disjonctive",
+          t: "La réciproque de « pour tout réel x, si x² = 5, alors x = √5 ou x = −√5 » a une disjonction pour hypothèse ; elle se coupe en deux implications à vérifier chacune, car $(P ∨ Q) → R$ équivaut à $(P → R) ∧ (Q → R)$ (ce qui ne vaut pas pour une conjonction, $(P ∧ Q) → R$). L'exemple est détaillé au chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet », exemple « de l'équation à la phrase ».",
         },
         {
           b: "def",
@@ -427,9 +456,24 @@ export const raisonnements: Chapitre = {
           ],
         },
         {
+          b: "p",
+          t: "Dans une formation à la logique, on a demandé aux participants de se prononcer, sans plus de consigne, sur trois phrases où n est un entier non précisé : (1) « n est un carré et n est impair » ; (2) « n est impair ⇒ n est premier » ; (3) « n n'est pas multiple de 4 ou n est multiple de 5 ». Leurs réponses sont celles qu'on entend partout ; les voici, avec ce qu'elles valent.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sur (2) : « faux, 9 est impair et n'est pas premier »", t: "Presque unanime : on lit le ∀ caché de l'implication, et dans cette lecture la réponse est juste (voir l'exemple « « n est impair ⇒ n est premier » » ci-dessous)." },
+            { titre: "Sur (2) : « pas toujours vrai »", t: "La réponse la plus fidèle à la lettre : sans quantificateur écrit, la valeur de l'implication dépend de n." },
+            { titre: "Sur (1) et (3) : « vrai pour certains n, faux pour d'autres »", t: "Juste : la phrase n'a pas de valeur tant que n n'est pas fixé. Pour (1), elle est vraie de 1, 9, 25… et fausse de 3 ou de 4. On peut même dire exactement pour quels n elle est vraie." },
+            { titre: "Sur (1) et (3) : « faux », avec un contre-exemple", t: "On a lu un « pour tout » que rien n'annonce : une conjonction ou une disjonction à variable libre ne porte pas de ∀ implicite." },
+            { titre: "Sur (1) et (3) : « on ne peut rien dire »", t: "Juste à la lettre, mais on peut dire mieux : pour quelles valeurs la phrase est vraie." },
+            { titre: "« C'est « n est le carré d'un nombre impair » » ; « c'est « si 4 divise n, alors 5 divise n » »", t: "Des reformulations équivalentes : utiles, mais ce ne sont pas des valeurs de vérité. Réécrite avec « si… alors », la phrase (3) se lit aussitôt avec un ∀, et devient fausse (n = 4) : voir la carte « Une disjonction déguisée » du chapitre « Les connecteurs, un par un »." },
+          ],
+        },
+        {
           b: "piege",
           titre: "tu peux garder l'habitude, à condition de savoir rétablir",
-          t: "Écrire les théorèmes sans quantificateur est légitime, mais cela suppose que le lecteur sache les rétablir. Quand tu nies, réfutes ou prends la réciproque, **écris explicitement** les ∀ et les ∃ : sinon on confond « faux pour certaines valeurs » et « faux pour toutes ». Entraîne-toi dans les deux sens : quantifier un énoncé implicite (« le carré d'un réel est positif » devient $∀x x × x ≥ 0$ sur les réels) et rendre implicite un énoncé quantifié. Les tournures qui cachent le ∀ sont nombreuses : l'implication, l'article « un », « lorsque », « forcément », « toujours » (carte « Lorsque, forcément, toujours, un » plus haut), ou encore une consigne comme « x est un réel, montre que x² ≥ 0 ».",
+          t: "Écrire les théorèmes sans quantificateur est légitime, mais cela suppose que le lecteur sache les rétablir. Quand tu nies, réfutes ou prends la réciproque, **écris explicitement** les ∀ et les ∃ : sinon on confond « faux pour certaines valeurs » et « faux pour toutes ». Entraîne-toi dans les deux sens : quantifier un énoncé implicite (« le carré d'un réel est positif » devient $∀x x × x ≥ 0$ sur les réels) et rendre implicite un énoncé quantifié. Les tournures qui cachent le ∀ sont nombreuses : l'implication, l'article « un », « lorsque », « forcément », « toujours » (carte « Lorsque, forcément, toujours, un, avec » plus haut), ou encore une consigne comme « x est un réel, montre que x² ≥ 0 ».",
         },
         {
           b: "ex",
@@ -453,7 +497,7 @@ export const raisonnements: Chapitre = {
         { b: "h", t: "Exemple, contre-exemple, hors-sujet" },
         {
           b: "p",
-          t: "Pour tester un énoncé $∀x(P(x) → Q(x))$, trois sortes de valeurs de x se présentent. On ne les range pas dans la même case, et l'erreur la plus fréquente est de les confondre.",
+          t: "Pour tester un énoncé $∀x(P(x) → Q(x))$, trois sortes de valeurs de x se présentent. On ne les range pas dans la même case, et l'erreur la plus fréquente est de les confondre. (Le chapitre « Les connecteurs, un par un », section « Tester une implication : exemples, contre-exemples, hors-sujet », fait le même classement pour une implication entre propositions.)",
         },
         {
           b: "cartes",
@@ -476,6 +520,20 @@ export const raisonnements: Chapitre = {
           b: "ex",
           titre: "si n est pair, alors 4 divise n",
           t: "L'énoncé est faux. 4 est un **exemple** (pair, divisible par 4) : il ne le démontre pas. 2 est un **contre-exemple** (pair, non divisible par 4) : il le réfute. 3 est **hors-sujet** (impair) : il ne dit rien. Deux erreurs d'élèves : proposer un hors-sujet pour infirmer (3 ne réfute rien), proposer un exemple pour réfuter (4 est un exemple, pas un contre-exemple) ou pour démontrer.",
+        },
+        {
+          b: "ex",
+          titre: "le « pour tout » des réglages",
+          t: [
+            "Reprenons le boîtier du chapitre « Tables de vérité et valuations » (section « Lire une table », exemple « un boîtier à six réglages ») : six réglages, quatre voyants A, B, C, D, et un modèle fixé d'avance, où un voyant s'allume exactement quand sa règle le dit. La conjecture « si je vois D allumé, je suis certain que C est éteint » ne parle pas d'un réglage : le « je suis certain » dit qu'elle vaut pour **tous**. Avec $x$ pour un réglage et $Dx$ pour « D est allumé au réglage x », elle s'écrit $∀x(Dx → ¬Cx)$ sur le domaine des six réglages : c'est un énoncé du premier ordre, qu'on juge dans la structure ci-dessous.",
+            "Les réponses d'élèves à une telle conjecture se rangent en cinq familles. Deux tiennent au modèle et à la quantification : « faux, une ampoule peut être grillée » et « on ne sait pas, on ne connaît pas le réglage » (voir le piège « répondre sur un cas au lieu de répondre sur la loi », plus bas). Trois tiennent à la lecture de l'implication : prendre un exemple pour une preuve, un hors-sujet pour une réfutation, ou ne regarder que la conclusion (chapitre « Les connecteurs, un par un », piège « trois erreurs d'élève »).",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: BOITIER,
+          formules: ["∀x(Dx → ¬Cx)", "∀x(Bx → Dx)", "∀x(Bx → Cx)", "∀x((Ax ∧ Cx) → Bx)"],
+          legende: "1h désigne le réglage (1, haut), 1b le réglage (1, bas), et ainsi de suite. La première conjecture est fausse : le réglage 3h la réfute. La deuxième est vraie. La troisième est fausse sans avoir aucun exemple : le réglage 2h la réfute. La quatrième est vraie « à vide » : A et C ne sont jamais allumés ensemble.",
         },
         {
           b: "piege",
@@ -570,7 +628,10 @@ export const raisonnements: Chapitre = {
         {
           b: "piege",
           titre: "des exemples ne font pas une preuve",
-          t: "Vérifier $φ(0), φ(1), φ(2), …$ jusqu'à mille n'établit pas ∀n φ(n). Le polynôme n² + n + 41 prend des valeurs **premières** pour n = 0, 1, …, 39 (quarante valeurs de suite), et pourtant l'énoncé « pour tout entier n, n² + n + 41 est premier » est faux : pour n = 40, on trouve 1681 = 41². Même les nombres de Fermat 2^(2^n) + 1, premiers pour n de 0 à 4, cessent de l'être pour n = 5 : 4 294 967 297 = 641 × 6 700 417 (Euler, 1732).",
+          t: [
+            "Vérifier $φ(0), φ(1), φ(2), …$ jusqu'à mille n'établit pas ∀n φ(n). Le polynôme n² + n + 41 prend des valeurs **premières** pour n = 0, 1, …, 39 (quarante valeurs de suite), et pourtant l'énoncé « pour tout entier n, n² + n + 41 est premier » est faux : pour n = 40, on trouve 1681 = 41². Même les nombres de Fermat 2^(2^n) + 1, premiers pour n de 0 à 4, cessent de l'être pour n = 5 : 4 294 967 297 = 641 × 6 700 417 (Euler, 1732).",
+            "Un paradoxe s'observe en classe : écrire explicitement « pour tout » peut faire revenir la vérification sur des exemples (« comme c'est vrai pour tout, essayons beaucoup de valeurs »). Le « pour tout » dit ce qu'il faut couvrir, non comment le couvrir : on y parvient par un raisonnement sur un élément quelconque, jamais par une liste d'essais.",
+          ],
         },
         {
           b: "h",
@@ -579,6 +640,11 @@ export const raisonnements: Chapitre = {
         {
           b: "p",
           t: "Pour démontrer $∃x φ(x)$, la voie directe est d'**exhiber un témoin** t et de vérifier φ(t). « Il existe un nombre premier pair » : 2 est premier et pair. On parle de preuve **constructive** quand le témoin est calculé.",
+        },
+        {
+          b: "ex",
+          titre: "un ∃ caché dans « est un carré »",
+          t: "« Pour tout entier n, (n − 3)(n + 3) + 9 est le carré d'un entier. » Le mot « carré » cache un $∃$ : l'énoncé dit que, pour tout n, **il existe** un entier k tel que (n − 3)(n + 3) + 9 = k². On développe : (n − 3)(n + 3) + 9 = n² − 9 + 9 = n². Le témoin est k = n, et il dépend de n (un $∀$ puis un $∃$). La consigne « montre que c'est un carré » et la technique du développement font souvent oublier qu'on vient d'exhiber un témoin : c'est pourtant ce qu'on a fait.",
         },
         {
           b: "ex",
@@ -607,12 +673,20 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "p",
-          t: "Comme $¬∀x φ(x) ≡ ∃x ¬φ(x)$, **réfuter** un énoncé universel revient à **prouver** un énoncé existentiel : il suffit d'un **contre-exemple**, un x pour lequel φ(x) est faux. « Tout nombre premier est impair » est réfuté par 2. Pour une implication $∀x(P(x) → Q(x))$, un contre-exemple est un x qui vérifie P et ne vérifie pas Q.",
+          t: "Dans la vie courante, on le fait sans y penser : « tous les mois ont au moins trente jours » tombe devant février. Comme $¬∀x φ(x) ≡ ∃x ¬φ(x)$, **réfuter** un énoncé universel revient à **prouver** un énoncé existentiel : il suffit d'un **contre-exemple**, un x pour lequel φ(x) est faux. « Tout nombre premier est impair » est réfuté par 2. Pour une implication $∀x(P(x) → Q(x))$, un contre-exemple est un x qui vérifie P et ne vérifie pas Q.",
         },
         {
           b: "piege",
           titre: "exemple, contre-exemple : une asymétrie",
           t: "Un exemple **prouve** un ∃ et **réfute** un ∀ (via sa négation) ; il ne prouve jamais un ∀ ni ne réfute un ∃, sauf dans un domaine fini dont on a épuisé tous les éléments. Pour réfuter « il existe un entier x tel que x² = 2 », il faut un argument général, pas des essais. Un élève habitué aux énoncés universels croit parfois à tort qu'un exemple « ne prouve rien » : pour un ∃, un témoin suffit.",
+        },
+        {
+          b: "ex",
+          titre: "réfuter un « il n'existe pas » : le domaine compte",
+          t: [
+            "« Il n'existe pas de nombre dont le produit par 3 est 2 » est un universel déguisé : « pour tout nombre x, 3x ≠ 2 ». Pour le réfuter, un témoin suffit : 2/3, car 3 × 2/3 = 2. L'énoncé est donc faux.",
+            "Un élève répond : « il y a bien deux tiers, mais ce n'est pas un nombre ». Son raisonnement est juste, mais sur un autre domaine : pour lui, les « nombres » sont les entiers ou les décimaux, et dans ces domaines l'énoncé est vrai (aucun entier, aucun décimal n'a pour triple 2). Le désaccord ne porte pas sur la logique, mais sur le domaine : il fallait le dire, « aucun **rationnel** », « aucun **entier** ».",
+          ],
         },
         { b: "h", t: "Soit x quelconque : ce que la rédaction cache" },
         {
@@ -623,7 +697,7 @@ export const raisonnements: Chapitre = {
         {
           b: "piege",
           titre: "« x est un réel, montre que x² ≥ 0 » : un ∀ sans marqueur",
-          t: "Les exercices sont souvent donnés sous la forme « soit x un réel, montrer P(x) », voire « x est un réel. Montrer P(x) » : plus aucun mot ne signale le « pour tout ». C'est pourtant l'énoncé universel $∀x x × x ≥ 0$ sur les réels. Et l'on emploie le plus souvent la **même lettre** pour la variable quantifiée de l'énoncé et pour l'élément pris dans la preuve. L'élève qui a démontré x² ≥ 0 pour ce x doit comprendre qu'il l'a démontré pour **tous** les réels, parce que x était quelconque.",
+          t: "Les exercices sont souvent donnés sous la forme « soit x un réel, montrer P(x) », voire « x est un réel. Montrer P(x) » : plus aucun mot ne signale le « pour tout ». C'est pourtant l'énoncé universel $∀x x × x ≥ 0$ sur les réels. Et l'on emploie le plus souvent la **même lettre** pour la variable quantifiée de l'énoncé et pour l'élément pris dans la preuve. L'élève qui a démontré x² ≥ 0 pour ce x doit comprendre qu'il l'a démontré pour **tous** les réels, parce que x était quelconque. Les didacticiens parlent de **présentation-quantification universelle différée** (F. Rakotovoavy, 1983) : « soit x un réel » présente l'objet, et le « pour tout » ne se lit qu'à la fin, quand on sait que x était quelconque. Or la rédaction s'arrête presque toujours sur « donc x² ≥ 0 », sans écrire « nous avons montré que, pour tout réel x, x² ≥ 0 » : la généralisation (la règle ∀I) reste muette, et avec elle les questions qu'elle pose (vaut-il pour tous les x ? et la réciproque ?).",
         },
         {
           b: "rem",
@@ -791,6 +865,11 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "ex",
+          titre: "la contraposée dans un magasin",
+          t: "Le gérant affirme : « tout article soldé porte une étiquette rouge ». C'est exactement dire : « tout article sans étiquette rouge n'est pas soldé ». Pour le vérifier, il peut donc passer en revue soit les articles soldés (ont-ils tous une étiquette rouge ?), soit les articles sans étiquette rouge (aucun n'est-il soldé ?) : les deux contrôles établissent le même énoncé, $∀x(Solde(x) → Rouge(x))$ ou sa contraposée $∀x(¬Rouge(x) → ¬Solde(x))$. On choisit le plus commode.",
+        },
+        {
+          b: "ex",
           titre: "si n² est pair, alors n est pair",
           t: "Prouvons la contraposée : si n est impair, alors n² est impair. Si n = 2k + 1, alors n² = 4k² + 4k + 1 = 2(2k² + 2k) + 1, qui est impair. Partir de « n² est pair » aurait été moins commode : on ne sait pas extraire une racine carrée de 2k.",
         },
@@ -798,6 +877,11 @@ export const raisonnements: Chapitre = {
           b: "ex",
           titre: "la contraposée, quand l'hypothèse est une négation",
           t: "Montrons que si x est un rationnel non nul et y un irrationnel, alors xy est irrationnel. L'hypothèse (« y est irrationnel ») et la conclusion (« xy n'est pas rationnel ») sont des négations : l'énoncé direct donne peu de prise. Prouvons la contraposée : si xy est rationnel, alors y est rationnel. Écrivons x = p/q (p et q non nuls) et xy = a/b (b non nul) ; alors y = (xy)/x = (a/b) × (q/p) = aq/(bp), quotient de deux entiers avec bp non nul : y est rationnel. La contraposée est prouvée, donc l'implication aussi.",
+        },
+        {
+          b: "piege",
+          titre: "la contraposée garde le « pour tout » et le domaine",
+          t: "On ne contrapose que l'hypothèse et la conclusion, jamais le quantificateur ni le domaine. « Pour tout réel x > 0, si x² > 4, alors x > 2 » a pour contraposée « pour tout réel x > 0, si x ≤ 2, alors x² ≤ 4 » : le « pour tout » reste, et la condition x > 0, qui dit sur quels réels on parle, reste aussi. Oublier la condition donne « pour tout réel x, si x ≤ 2, alors x² ≤ 4 », qui est faux (x = −3). Et transformer le $∀$ en $∃$, comme pour une négation, donnerait un tout autre énoncé : contraposer n'est pas nier.",
         },
         {
           b: "rem",
@@ -815,6 +899,11 @@ export const raisonnements: Chapitre = {
             "Pour démontrer un énoncé P, on **suppose sa négation** ¬P et l'on en tire une **contradiction** (une absurdité : un énoncé et sa négation, ou une impossibilité connue). On conclut que ¬P est impossible, donc que P est vrai.",
             "Pour démontrer une implication $P → Q$, on suppose $P ∧ ¬Q$ et l'on cherche une contradiction. Elle diffère de la contraposée : celle-ci suppose seulement ¬Q et veut arriver à ¬P ; l'absurde garde P **et** ¬Q et peut aboutir à n'importe quelle absurdité.",
           ],
+        },
+        {
+          b: "ex",
+          titre: "trente élèves, vingt-six lettres",
+          t: "Dans une classe de 30 élèves, deux au moins ont un prénom qui commence par la même lettre (sans tenir compte des accents). Supposons le contraire : les 30 prénoms commencent par 30 lettres toutes différentes. Il faudrait 30 lettres distinctes, et l'alphabet n'en a que 26 : c'est impossible. L'hypothèse est donc fausse, et l'énoncé vrai. La preuve ne dit pas **quels** élèves partagent une initiale : elle établit une existence sans témoin, comme le principe des tiroirs.",
         },
         {
           b: "ex",
@@ -870,12 +959,17 @@ export const raisonnements: Chapitre = {
           t: "Dans une rédaction par l'absurde, écris d'abord noir sur blanc « supposons le contraire : … », c'est-à-dire la négation **exacte** de ce qu'on veut démontrer (pour un énoncé universel ou une implication, voir « Nier un énoncé mathématique »). Certains manuels disent « contraire » pour « négation » : le mot est à éviter, car le contraire d'un ∀ est un ∀¬, plus fort que sa négation. Enfin, certains manuels ne présentent l'absurde que pour les implications A ⇒ B (supposer A et non B) ; dans le cas général, la première étape, prendre la négation de la proposition à démontrer, doit être explicite.",
         },
         {
+          b: "piege",
+          titre: "supposer le contraire au lieu de la négation",
+          t: "Pour démontrer par l'absurde que **tous** les élèves ont rendu leur copie, $∀x Rendu(x)$, il faut supposer qu'**au moins un** élève ne l'a pas rendue, $∃x ¬Rendu(x)$. Supposer qu'**aucun** ne l'a rendue, $∀x ¬Rendu(x)$, c'est supposer le contraire, bien plus fort : en tirer une contradiction prouve seulement $¬∀x ¬Rendu(x)$, c'est-à-dire qu'un élève **au moins** a rendu sa copie. On croit avoir tout prouvé, on n'a prouvé presque rien.",
+        },
+        {
           b: "h",
           t: "Disjonction des cas",
         },
         {
           b: "p",
-          t: "Si l'on sait que $P ∨ R$, et que $P → Q$ et $R → Q$ sont vrais, alors Q l'est. En pratique, on **découpe** une situation en cas qui la couvrent entièrement (pair ou impair, positif ou négatif ou nul), et l'on traite chaque cas. La preuve est valide à deux conditions : les cas doivent être **exhaustifs**, et chacun doit être **entièrement** traité. L'exemple « n(n+1) est pair » ci-dessus en est une application.",
+          t: "Si l'on sait que $P ∨ R$, et que $P → Q$ et $R → Q$ sont vrais, alors Q l'est. En pratique, on **découpe** une situation en cas qui la couvrent entièrement (pair ou impair, positif ou négatif ou nul), et l'on traite chaque cas. La preuve est valide à deux conditions : les cas doivent être **exhaustifs**, et chacun doit être **entièrement** traité. L'exemple « n(n+1) est pair » ci-dessus en est une application. Souvent, chaque cas donne plus qu'il ne faut (« dans le premier cas, Q et S ; dans le second, T et Q ») : on extrait d'abord de chaque cas la conclusion commune, Q, puis on conclut (chapitre « La déduction naturelle », remarque « DC, puis Taut : la ruse des manuels sans Dil »).",
         },
         {
           b: "piege",
@@ -1005,6 +1099,11 @@ export const raisonnements: Chapitre = {
           t: "Les entiers naturels se construisent à partir de 0 en prenant des successeurs, et chacun s'atteint ainsi en un nombre fini d'étapes. De cette idée vient le principe de **récurrence**, la méthode de preuve propre aux entiers (et, plus généralement, aux objets construits pas à pas).",
         },
         {
+          b: "ex",
+          titre: "le bouche-à-oreille",
+          t: "Dans une file d'attente, la première personne apprend une nouvelle, et chaque personne qui la connaît la dit à la suivante. Alors toute la file finit par la connaître, aussi longue soit-elle. Il faut les deux conditions : si personne n'apprend la nouvelle au départ, rien ne se passe ; et si une seule personne, quelque part, oublie de transmettre, rien ne garantit la suite. C'est la récurrence : un point de départ (l'**initialisation**) et une transmission qui marche à **chaque** rang (l'**hérédité**).",
+        },
+        {
           b: "def",
           titre: "récurrence simple",
           t: [
@@ -1018,8 +1117,8 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "piege",
-          titre: "deux erreurs de syntaxe en récurrence",
-          t: "(1) « Supposons que pour tout n, P(n) ; montrons P(n + 1). » Dans l'hypothèse, le n est **muet** (lié par « pour tout ») ; dans la conclusion, il est libre et jamais introduit. Pire : on suppose ce qu'on veut prouver. (2) « Supposons qu'il existe n tel que P(n) ; montrons P(n + 1). » De même, le n de la conclusion n'est pas celui de l'hypothèse. **Remède** : change de lettre dans l'hérédité, « soit k ≥ n₀ tel que P(k) ; montrons P(k + 1) », et garde la lettre n pour la conclusion « pour tout n ≥ n₀, P(n) ». On écrit ainsi $∀x(P(x) → P(x + 1))$ et l'on voit qu'on ne suppose pas P pour le n de la conclusion.",
+          titre: "trois écritures fautives de l'hérédité",
+          t: "(1) « Supposons que pour tout n, P(n) ; montrons P(n + 1). » Dans l'hypothèse, le n est **muet** (lié par « pour tout ») ; dans la conclusion, il est libre et jamais introduit. Pire : on suppose ce qu'on veut prouver. (2) « Supposons qu'il existe n tel que P(n) ; montrons P(n + 1). » De même, le n de la conclusion n'est pas celui de l'hypothèse. (3) Même « supposons P(n) vraie pour un n quelconque » est ambigu : « un n quelconque » peut s'entendre « pour tout n ». **Remède** : change de lettre dans l'hérédité, « soit k ≥ n₀ fixé tel que P(k) ; montrons P(k + 1) », et garde la lettre n pour la conclusion « pour tout n ≥ n₀, P(n) ». On écrit ainsi $∀x(P(x) → P(x + 1))$ et l'on voit qu'on ne suppose pas P pour le n de la conclusion.",
         },
         {
           b: "formule",
@@ -1083,7 +1182,7 @@ export const raisonnements: Chapitre = {
         },
         {
           b: "rem",
-          t: "Récurrence simple, double et forte sont **équivalentes** entre elles, et équivalentes à la propriété que toute partie non vide de ℕ a un plus petit élément (le « bon ordre »). On peut d'ailleurs démontrer par ce bon ordre qu'aucune suite d'entiers ne décroît indéfiniment : c'est la **descente infinie** de Fermat. Les logiciens généralisent le principe aux objets construits par étapes (termes, formules, preuves) : c'est la **récurrence structurelle**, par laquelle on démontre qu'une propriété est vraie de toutes les formules (voir la preuve de la correction dans la métathéorie). Dans le premier ordre, un schéma de récurrence ne porte que sur les propriétés exprimables ; la récurrence « pour toute partie » est du second ordre.",
+          t: "Récurrence simple, double et forte sont **équivalentes** entre elles, et équivalentes à la propriété que toute partie non vide de ℕ a un plus petit élément (le « bon ordre »). On peut d'ailleurs démontrer par ce bon ordre qu'aucune suite d'entiers ne décroît indéfiniment : c'est la **descente infinie** de Fermat. Les logiciens généralisent le principe aux objets construits par étapes (termes, formules, preuves) : c'est la **récurrence structurelle**, par laquelle on démontre qu'une propriété est vraie de toutes les formules (voir la preuve de la correction dans la métathéorie). Dans le premier ordre, un schéma de récurrence ne porte que sur les propriétés exprimables ; la récurrence « pour toute partie » est du second ordre. Dans l'arithmétique de Peano, récurrence forte et principe du moindre élément se démontrent à partir du schéma (chapitre « L'arithmétique formelle », théorème « Récurrence forte et moindre élément »).",
         },
         {
           b: "thm",
@@ -1095,6 +1194,11 @@ export const raisonnements: Chapitre = {
           b: "rem",
           titre: "vérifier n'est pas découvrir",
           t: "La récurrence **vérifie** une formule, elle ne la **trouve** pas. Pour prouver 1 + 2 + … + n = n(n + 1)/2, il faut déjà connaître le second membre : on le devine en calculant les premiers cas, ou par un argument direct (la méthode de Gauss : écrire la somme à l'endroit et à l'envers). De même, la formule de Taylor-Young se démontre par récurrence sur l'ordre, mais l'idée de la poser vient d'une réflexion sur l'approximation par des polynômes. On distingue donc la **découverte** (conjecture, induction au sens des sciences expérimentales) de la **preuve** (déduction).",
+        },
+        {
+          b: "histoire",
+          titre: "d'où vient la récurrence",
+          t: "On trouve des raisonnements de ce type chez Francesco Maurolico (1575). Pascal, dans son *Traité du triangle arithmétique* (écrit vers 1654), en dégage la forme : pour établir une propriété de toutes les lignes du triangle, il démontre deux « lemmes » : qu'elle vaut pour une ligne de départ, et que si elle vaut pour une ligne, elle vaut pour la suivante. Dedekind (1888) et Peano (1889) en font un axiome des entiers : c'est le schéma de récurrence du chapitre « Théories et modèles ».",
         },
       ],
     },
@@ -1192,7 +1296,7 @@ export const raisonnements: Chapitre = {
               titre: "Indépendance linéaire",
               t: "Une famille (v₁, …, vₙ) d'un espace vectoriel est libre quand, pour tous les coefficients (λ₁, …, λₙ), (λ₁v₁ + … + λₙvₙ = 0) ⇒ (pour tout i, λᵢ = 0). Négation, obtenue mécaniquement : il existe des coefficients (λ₁, …, λₙ) tels que (λ₁v₁ + … + λₙvₙ = 0) et (il existe i tel que λᵢ ≠ 0) : une combinaison linéaire nulle à coefficients non tous nuls (la famille est liée). On n'a pas eu besoin de savoir ce qu'est un vecteur : on a appliqué les règles (∀ devient ∃, l'implication devient une conjonction avec la négation du conséquent, « tous nuls » devient « l'un est non nul »). C'est la lecture formelle : manipuler sans chercher le sens.",
             },
-            { titre: "Continuité uniforme", t: "Avec $∀x$ pour ε, $∃y$ pour δ, $∀u$ pour le point et $∀z$ pour un second point : l'ordre $∀x$, $∃y$, $∀u$, $∀z$ donne la continuité **uniforme** (le δ ne dépend pas du point) ; l'ordre $∀u$, $∀x$, $∃y$, $∀z$ donne la continuité **en tout point** (le δ dépend du point u). L'ordre des quantificateurs fait toute la différence." },
+            { titre: "Continuité uniforme", t: "Mêmes quantificateurs que la continuité en tout point, mais le $∃$ du δ passe devant le $∀$ du point : le δ ne dépend plus du point. Formules complètes : chapitre « Les quantificateurs », section « L'ordre des quantificateurs », exemple « en mathématiques »." },
           ],
         },
         {
@@ -1236,12 +1340,12 @@ export const raisonnements: Chapitre = {
         {
           b: "piege",
           titre: "« si quelqu'un… » est un quantificateur universel caché",
-          t: "« Si quelqu'un triche, le jury est informé » signifie « s'il existe un tricheur, le jury est informé », soit $(∃x Triche(x)) → Info$, qui est équivalent à $∀x(Triche(x) → Info)$ : le $∃$ placé dans la prémisse d'une implication devient un $∀$. Le contraire (« si tout le monde triche… ») est tout autre.",
+          t: "« Si quelqu'un triche, le jury est informé » se lit $(∃x Triche(x)) → Info$, équivalent à $∀x(Triche(x) → Info)$ : un $∃$ placé dans l'antécédent devient un $∀$ devant l'implication. Voir le chapitre « Traduire en langage du premier ordre », section « Quelqu'un, personne, un », piège « un indéfini dans l'antécédent : ∃ ou ∀ ? ».",
         },
         {
           b: "piege",
           titre: "« tous… ne… pas » est ambigu",
-          t: "« Tous les étudiants ne réussiront pas » peut vouloir dire $¬∀x Reussit(x)$ (certains échoueront) ou $∀x ¬Reussit(x)$ (aucun ne réussira). En mathématiques, on lève l'ambiguïté en écrivant les quantificateurs dans l'ordre où ils agissent.",
+          t: "« Tous les étudiants ne réussiront pas » se lit « pas tous » ($¬∀x Reussit(x)$) ou « aucun » ($∀x ¬Reussit(x)$) ; en mathématiques, on écrit la lecture voulue. Voir le chapitre « Traduire en langage du premier ordre », section « Ambiguïtés de portée ».",
         },
         {
           b: "piege",
@@ -1475,6 +1579,40 @@ export const raisonnements: Chapitre = {
       affirmation: "Le petit carré ∎ à la fin d'une preuve remplace l'ancien « CQFD » (ce qu'il fallait démontrer).",
       juste: true,
       pourquoi: "C'est le symbole de Halmos, popularisé vers 1950 ; il marque la fin d'une démonstration ou d'un exemple.",
+    },
+    {
+      id: "m129",
+      niveau: 1,
+      notions: ["absurde"],
+      type: "qcm",
+      question: "« Supposons qu'il existe un plus grand entier naturel N. Alors N + 1 est un entier naturel plus grand que N, ce qui contredit le choix de N. Il n'y a donc pas de plus grand entier naturel. » Quel raisonnement est employé ?",
+      options: [
+        { t: "Un raisonnement par l'absurde.", juste: true, pourquoi: "On suppose le contraire de ce qu'on veut établir (« il existe un plus grand entier ») et l'on aboutit à une contradiction : l'hypothèse est donc fausse." },
+        { t: "Une disjonction des cas.", pourquoi: "Il n'y a pas d'alternative de départ, « P ou R », dont on traiterait chaque cas." },
+        { t: "Une récurrence.", pourquoi: "Il n'y a ni initialisation ni passage d'un rang au suivant : on ne démontre pas une propriété de chaque entier, on réfute une existence." },
+        { t: "Un simple contre-exemple.", pourquoi: "Un contre-exemple réfute un énoncé universel par un objet précis ; ici on réfute une existence, ce qui demande un argument valable pour n'importe quel N." },
+      ],
+    },
+    {
+      id: "m144",
+      niveau: 1,
+      notions: ["contre-exemple"],
+      type: "vraifaux",
+      affirmation: "Pour réfuter « tous les mois de l'année ont au moins trente jours », il suffit de citer février.",
+      juste: true,
+      pourquoi: "Février a 28 ou 29 jours : c'est un contre-exemple, et un seul suffit, car la négation de l'énoncé est « il existe un mois qui a moins de trente jours ». Citer avril (30 jours) n'aurait rien réfuté : c'est un exemple.",
+    },
+    {
+      id: "m151",
+      niveau: 1,
+      notions: ["vocabulaire"],
+      type: "qcm",
+      question: "« La diagonale de ce terrain rectangulaire de 100 m sur 75 m mesure 125 m. » Comment qualifier cet énoncé ?",
+      options: [
+        { t: "Une application du théorème de Pythagore à des mesures : il dépend de faits, pas des seuls axiomes.", juste: true, pourquoi: "On applique le théorème, vrai de tout triangle rectangle, à ce terrain-là, et l'on y ajoute des mesures : 100² + 75² = 125². Si les mesures sont fausses, la conclusion peut l'être." },
+        { t: "Un théorème de géométrie.", pourquoi: "Un théorème découle des seuls axiomes ; celui-ci a besoin de données de fait, les longueurs mesurées." },
+        { t: "Un axiome.", pourquoi: "Un axiome est posé au départ d'une théorie ; cet énoncé est obtenu par un calcul, à partir d'un théorème et de mesures." },
+      ],
     },
     {
       id: "m46",
@@ -1862,6 +2000,116 @@ export const raisonnements: Chapitre = {
       dictionnaire: { Div: "Div(x, y) : x divise y" },
       attendue: "∃x(Div(6, x) ∧ ¬Div(3, x))",
       explication: "C'est la négation de « tout multiple de 6 est multiple de 3 ». Cette négation est fausse, donc l'énoncé de départ est vrai.",
+    },
+    {
+      id: "m130",
+      niveau: 2,
+      notions: ["contraposee"],
+      type: "qcm",
+      question: "« Si n est impair, n = 2k + 1, et n² = 2(2k² + 2k) + 1 est impair. Ainsi, tout entier dont le carré est pair est lui-même pair. » Quel raisonnement est employé ?",
+      options: [
+        { t: "Une preuve par contraposée.", juste: true, pourquoi: "On veut « si n² est pair, alors n est pair » ; on démontre « si n est impair, alors n² est impair », sa contraposée, qui lui est équivalente." },
+        { t: "Une preuve directe.", pourquoi: "Une preuve directe partirait de « n² est pair » pour arriver à « n est pair » ; ici on part de la négation de la conclusion." },
+        { t: "Une preuve par l'absurde.", pourquoi: "On ne suppose pas à la fois « n² pair » et « n impair » pour chercher une contradiction : on démontre directement l'implication contraposée." },
+        { t: "La preuve de la réciproque.", pourquoi: "La réciproque serait « si n est pair, alors n² est pair » : un autre énoncé, qui ne prouve pas celui-ci." },
+      ],
+    },
+    {
+      id: "m131",
+      niveau: 2,
+      notions: ["langage-discours", "implication"],
+      type: "qcm",
+      plusieurs: true,
+      question: "« A, donc B » affirme A, puis B, en disant que B découle de A ; « A, car B » affirme A en donnant B pour raison. Le triangle ABC a pour côtés AB = 3, AC = 4 et BC = 5. Quelles phrases emploient correctement « donc » ou « car » ?",
+      options: [
+        { t: "« x = 3, donc x² = 9. »", juste: true, pourquoi: "Si x = 3, alors x² = 9 : la conclusion découle de ce qui précède." },
+        { t: "« x² = 9, car x = 3. »", juste: true, pourquoi: "On affirme x² = 9 et l'on en donne la raison, x = 3, qui l'entraîne bien." },
+        { t: "« x = 3, car x² = 9. »", pourquoi: "x² = 9 n'entraîne pas x = 3, puisque x peut valoir −3 : la raison donnée ne justifie pas ce qu'on affirme." },
+        { t: "« ABC est rectangle en A, car AB² + AC² = BC². »", juste: true, pourquoi: "9 + 16 = 25 : la réciproque du théorème de Pythagore donne bien l'angle droit en A." },
+        { t: "« ABC est rectangle, donc ses côtés mesurent 3, 4 et 5. »", pourquoi: "Être rectangle n'entraîne pas ces longueurs : l'inférence va dans l'autre sens, des longueurs vers l'angle droit." },
+      ],
+    },
+    {
+      id: "m134",
+      niveau: 2,
+      notions: ["implicite", "variable-libre"],
+      type: "qcm",
+      question: "n désigne un entier qu'on ne précise pas. Que répondre, au plus juste, à la question : « la phrase « n est un carré et n est impair » est-elle vraie ? »",
+      options: [
+        { t: "Elle est vraie pour certains n (1, 9, 25…) et fausse pour d'autres (3, 4…) : sa valeur dépend de n.", juste: true, pourquoi: "Une conjonction à variable libre n'a pas de valeur tant que n n'est pas fixé, et rien n'y annonce un « pour tout » : on dit pour quelles valeurs elle est vraie (les carrés d'entiers impairs)." },
+        { t: "Elle est fausse, puisque 4 est un carré pair.", pourquoi: "Ce serait juste pour « tout entier est un carré impair » ; mais la phrase ne porte pas de « pour tout » : une conjonction n'a pas de ∀ implicite." },
+        { t: "Elle est vraie, puisque 9 est un carré impair.", pourquoi: "Un cas où elle est vraie ne la rend pas vraie en général : pour n = 4, elle est fausse." },
+      ],
+    },
+    {
+      id: "m137",
+      niveau: 2,
+      notions: ["implicite", "cas-types"],
+      type: "qcm",
+      question: "Pour le boîtier à six réglages, un élève répond à la conjecture « si je vois D allumé, je suis certain que C est éteint » : « on ne sait pas, on ne connaît pas le réglage ». Qu'en dire ?",
+      options: [
+        { t: "Il lit la conjecture sur un réglage inconnu, sans son « pour tout » : elle porte sur tous les réglages, qu'on peut passer en revue, et le réglage 3h la réfute.", juste: true, pourquoi: "« Je suis certain » signale un ∀ sur les réglages : ∀x(Dx → ¬Cx). On n'a pas besoin de connaître le réglage ; il faut les examiner tous." },
+        { t: "Il a raison : sans connaître le réglage, on ne peut rien conclure.", pourquoi: "Cela vaudrait pour une phrase sur un réglage précis ; la conjecture parle de tous les réglages, et elle est fausse (en 3h, D et C sont allumés)." },
+        { t: "Il a tort, car la conjecture est vraie : au réglage 1h, D est allumé et C éteint.", pourquoi: "Un exemple ne prouve pas un énoncé universel ; et le réglage 3h est un contre-exemple." },
+      ],
+    },
+    {
+      id: "m140",
+      niveau: 2,
+      notions: ["negation", "ordre-quantif"],
+      type: "formaliser",
+      phrase: "Il y a au moins une nuit pendant laquelle un chat au moins n'est pas gris.",
+      dictionnaire: { Nuit: "x est une nuit", Chat: "x est un chat", Gris: "x est gris pendant la nuit y" },
+      attendue: "∃x(Nuit(x) ∧ ∃y(Chat(y) ∧ ¬Gris(y, x)))",
+      explication: "C'est la négation complète de « la nuit, tous les chats sont gris », qui cache deux « pour tout » : ∀x(Nuit(x) → ∀y(Chat(y) → Gris(y, x))). Chaque ∀ devient un ∃. Le détail, avec les erreurs à éviter, est au chapitre « Les quantificateurs », exemple « « la nuit, tous les chats sont gris » ».",
+    },
+    {
+      id: "m145",
+      niveau: 2,
+      notions: ["absurde", "negation"],
+      type: "qcm",
+      question: "On veut démontrer par l'absurde que tous les élèves ont rendu leur copie. Que faut-il supposer ?",
+      options: [
+        { t: "Qu'au moins un élève n'a pas rendu sa copie.", juste: true, pourquoi: "C'est la négation exacte de ∀x Rendu(x), soit ∃x ¬Rendu(x). Si elle mène à une contradiction, l'énoncé universel est établi." },
+        { t: "Qu'aucun élève n'a rendu sa copie.", pourquoi: "C'est le contraire, plus fort que la négation : le réfuter prouve seulement qu'au moins un élève a rendu sa copie." },
+        { t: "Que tous les élèves ont rendu leur copie.", pourquoi: "C'est ce qu'on veut démontrer : le supposer serait une pétition de principe." },
+      ],
+    },
+    {
+      id: "m147",
+      niveau: 2,
+      notions: ["recurrence"],
+      type: "qcm",
+      question: "Dans une file, la première personne apprend une nouvelle, et chaque personne qui la connaît la dit à la suivante, sauf la dixième, qui oublie. Que peut-on conclure ?",
+      options: [
+        { t: "Les dix premières la connaissent ; pour la onzième et les suivantes, on ne peut rien conclure.", juste: true, pourquoi: "L'initialisation et la transmission jusqu'au dixième rang donnent les dix premières personnes. Mais l'hérédité doit valoir à **chaque** rang : une seule rupture bloque la conclusion pour toute la suite." },
+        { t: "Toute la file la connaît, puisque la première l'a apprise.", pourquoi: "L'initialisation ne suffit pas : il faut aussi que la transmission marche à chaque rang." },
+        { t: "Personne ne la connaît, puisque la transmission échoue.", pourquoi: "Elle n'échoue qu'au dixième rang : les dix premières personnes la connaissent bien." },
+      ],
+    },
+    {
+      id: "m148",
+      niveau: 2,
+      notions: ["tout"],
+      type: "qcm",
+      question: "Une démonstration commence par « Soit x un réel » et se termine par « donc x² + 1 > 0 ». Qu'a-t-elle établi ?",
+      options: [
+        { t: "Pour tout réel x, x² + 1 > 0.", juste: true, pourquoi: "« Soit x un réel » introduit un réel quelconque : ce qui est démontré de lui vaut pour tous (règle ∀I). Le « pour tout » n'est pas écrit à la fin, mais c'est bien lui qui est établi." },
+        { t: "Seulement que x² + 1 > 0 pour le réel x choisi au début.", pourquoi: "On n'a rien supposé de x, sinon qu'il est réel : le raisonnement vaut pour n'importe lequel." },
+        { t: "Qu'il existe un réel x tel que x² + 1 > 0.", pourquoi: "C'est vrai, mais bien plus faible que ce qui a été démontré : un réel quelconque, donc tous." },
+      ],
+    },
+    {
+      id: "m150",
+      niveau: 2,
+      notions: ["pieges", "reciproque"],
+      type: "qcm",
+      question: "« On sait que ABCD a quatre côtés égaux. Or un carré a quatre côtés égaux. Donc ABCD est un carré. » Où est la faute ?",
+      options: [
+        { t: "La propriété citée va du carré vers les côtés ; il faudrait sa réciproque, qui est fausse (un losange a quatre côtés égaux sans être un carré).", juste: true, pourquoi: "Un « donc » n'est juste que si la propriété citée a pour hypothèse ce qu'on sait (quatre côtés égaux) et pour conclusion ce qu'on écrit (un carré). C'est l'erreur d'affirmer le conséquent." },
+        { t: "Il n'y a pas de faute : les trois étapes du canevas sont présentes.", pourquoi: "Le canevas « on sait que, or, donc » est rempli, mais la propriété n'est pas la bonne : la forme ne garantit pas la validité." },
+        { t: "La faute est dans « on sait que » : on ne peut pas savoir que ABCD a quatre côtés égaux.", pourquoi: "C'est une donnée de l'exercice ; le problème est dans le passage de « or » à « donc »." },
+      ],
     },
     {
       id: "m17",
@@ -2521,7 +2769,7 @@ export const raisonnements: Chapitre = {
       phrase: "Au moins un chat n'est pas gris la nuit.",
       dictionnaire: { Chat: "x est un chat", Gris: "x est gris la nuit" },
       attendue: "∃x(Chat(x) ∧ ¬Gris(x))",
-      explication: "Négation de « la nuit, tous les chats sont gris » : ¬∀x(Chat(x) → Gris(x)) ≡ ∃x(Chat(x) ∧ ¬Gris(x)).",
+      explication: "Négation de « la nuit, tous les chats sont gris » : ¬∀x(Chat(x) → Gris(x)) ≡ ∃x(Chat(x) ∧ ¬Gris(x)). Ici « gris la nuit » est traité comme une propriété ; si l'on parle des nuits elles-mêmes, la phrase cache deux « pour tout » (chapitre « Les quantificateurs », exemple « « la nuit, tous les chats sont gris » »).",
     },
     {
       id: "m109",
@@ -2588,6 +2836,99 @@ export const raisonnements: Chapitre = {
           pourquoi: "On peut transformer une inégalité par des équivalences.",
         },
       ],
+    },
+    {
+      id: "m132",
+      niveau: 3,
+      notions: ["reciproque", "implication"],
+      type: "equivalence",
+      l: "prop",
+      a: "(p ∨ q) → r",
+      b: "(p → r) ∧ (q → r)",
+      explication: "Une implication dont l'hypothèse est une disjonction se coupe en deux : la réciproque de « si x² = 5, alors x = √5 ou x = −√5 » se démontre par deux calculs, un par cas.",
+    },
+    {
+      id: "m133",
+      niveau: 3,
+      notions: ["reciproque", "implication"],
+      type: "equivalence",
+      l: "prop",
+      a: "(p ∧ q) → r",
+      b: "(p → r) ∧ (q → r)",
+      explication: "Elles ne sont pas équivalentes : avec p vrai, q faux et r faux, la première est vraie (son hypothèse est fausse) et la seconde fausse (p → r l'est). Une hypothèse conjonctive ne se coupe pas en deux implications.",
+    },
+    {
+      id: "m135",
+      niveau: 3,
+      notions: ["implicite", "cas-types"],
+      type: "modele",
+      structure: BOITIER,
+      formule: "∀x(Bx → Cx)",
+      consigne: "Le boîtier : 1h désigne le réglage (1, haut), et ainsi de suite ; $Bx$ se lit « B est allumé au réglage x ». La conjecture « si B est allumé, alors C est allumé » est-elle vraie ? Aucun réglage n'allume B et C ensemble : est-ce la bonne raison de conclure ?",
+      explication: "Elle est fausse, mais pas parce qu'elle n'a aucun exemple : le réglage 2h est un contre-exemple (B allumé, C éteint). L'absence d'exemple ne décide de rien ; seul un contre-exemple réfute.",
+    },
+    {
+      id: "m136",
+      niveau: 3,
+      notions: ["implicite", "cas-types"],
+      type: "modele",
+      structure: BOITIER,
+      formule: "∀x((Ax ∧ Cx) → Bx)",
+      consigne: "Même boîtier. La conjecture « si A et C sont allumés, alors B est allumé » est-elle vraie ?",
+      explication: "Elle est vraie « à vide » : A (sélecteur sur 1) et C (sélecteur sur 3) ne sont jamais allumés ensemble. Tous les réglages sont hors-sujet, aucun n'est un contre-exemple.",
+    },
+    {
+      id: "m138",
+      niveau: 3,
+      notions: ["quatre-taches", "existe"],
+      type: "nombre",
+      question: "Combien de ces quatre énoncés sont vrais ? (1) Il n'existe pas de rationnel x tel que 3x = 2. (2) Pour tout entier n, (n − 3)(n + 3) + 9 est le carré d'un entier. (3) Pour tous réels a et b, (a + b)² = a² + b². (4) Il n'existe pas d'entier x tel que 3x = 2.",
+      reponse: 2,
+      pourquoi: "(1) est faux : 2/3 est un rationnel témoin. (2) est vrai : l'expression vaut n², carré de l'entier n (un ∃ caché, dont n est le témoin). (3) est faux : a = b = 1 donne 4 ≠ 2, et un contre-exemple suffit. (4) est vrai : 3x = 2 impose x = 2/3, qui n'est pas entier ; c'est un universel, « pour tout entier x, 3x ≠ 2 », établi par un argument général. Deux énoncés vrais : (2) et (4).",
+    },
+    {
+      id: "m139",
+      niveau: 3,
+      notions: ["quatre-taches", "contre-exemple"],
+      type: "qcm",
+      question: "À l'affirmation « il n'existe pas de nombre dont le produit par 3 est 2 », un élève répond : « il y a bien deux tiers, mais ce n'est pas un nombre ». Qu'en penser ?",
+      options: [
+        { t: "Son raisonnement est juste pour les entiers ou les décimaux, où l'affirmation est vraie ; pour les rationnels, 2/3 est un témoin qui la réfute. Il faut préciser le domaine.", juste: true, pourquoi: "L'affirmation est un universel, « pour tout x, 3x ≠ 2 », dont la valeur dépend du domaine : vraie dans les entiers et les décimaux, fausse dans les rationnels." },
+        { t: "Il se trompe en logique : un témoin suffit toujours à réfuter un « il n'existe pas ».", pourquoi: "Un témoin suffit, à condition d'appartenir au domaine ; l'élève ne conteste pas la logique, il conteste que 2/3 soit dans le domaine." },
+        { t: "Il a raison : 2/3 n'est pas un nombre.", pourquoi: "2/3 est un nombre rationnel ; c'est seulement un nombre non décimal." },
+      ],
+    },
+    {
+      id: "m142",
+      niveau: 3,
+      notions: ["implicites"],
+      type: "validite",
+      premisses: ["¬∃y Fratrie(gagnant, y)", "Fratrie(lea, tom)"],
+      conclusion: "gagnant ≠ lea ∧ gagnant ≠ tom",
+      consigne: "$Fratrie(x, y)$ se lit « x est le frère ou la sœur de y ». « Le gagnant est enfant unique ; Léa est la sœur de Tom ; donc le gagnant n'est ni Léa ni Tom. » Sans autre prémisse, l'argument est-il valide ?",
+      explication: "Non. Si $Fratrie$ ne contient que le couple (Léa, Tom) et que le gagnant est Tom, les prémisses sont vraies (dans cette structure, Tom n'est le frère de personne) et la conclusion fausse. Il manque la prémisse implicite : la relation est symétrique.",
+    },
+    {
+      id: "m146",
+      niveau: 3,
+      notions: ["contraposee", "implication"],
+      type: "qcm",
+      question: "Quelle est la contraposée de « pour tout réel x > 0, si x² > 4, alors x > 2 » ?",
+      options: [
+        { t: "Pour tout réel x > 0, si x ≤ 2, alors x² ≤ 4.", juste: true, pourquoi: "On nie et on échange l'hypothèse et la conclusion, en gardant le « pour tout » et le domaine (x > 0). Elle est vraie, comme l'énoncé de départ." },
+        { t: "Pour tout réel x, si x ≤ 2, alors x² ≤ 4.", pourquoi: "On a perdu la condition x > 0, qui fixe le domaine : l'énoncé obtenu est faux (x = −3)." },
+        { t: "Il existe un réel x > 0 tel que x ≤ 2 et x² > 4.", pourquoi: "C'est la négation de l'énoncé (un ∃, puis une conjonction), non sa contraposée ; elle est d'ailleurs fausse." },
+        { t: "Pour tout réel x > 0, si x > 2, alors x² > 4.", pourquoi: "C'est la réciproque (on échange sans nier) : un autre énoncé, vrai ici, mais qu'il faudrait démontrer à part." },
+      ],
+    },
+    {
+      id: "m149",
+      niveau: 3,
+      notions: ["langage-discours"],
+      type: "vraifaux",
+      affirmation: "« n est pair, donc n² est pair » est une proposition vraie.",
+      juste: false,
+      pourquoi: "Ce n'est pas une proposition, vraie ou fausse, mais un pas de raisonnement, valide ou non (ici valide). La proposition qui lui correspond est « si n est pair, alors n² est pair », lue avec son « pour tout » caché : elle, elle est vraie.",
     },
     {
       id: "m28",
@@ -2940,6 +3281,41 @@ export const raisonnements: Chapitre = {
           pourquoi: "(pⁿ)ⁿ = pⁿ², qui n'est pas pⁿᵐ en général.",
         },
       ],
+    },
+    {
+      id: "m141",
+      niveau: 4,
+      notions: ["cas", "formel"],
+      type: "deduction",
+      premisses: ["∀x(Fx ∨ Gx)", "∀x(Fx → (Hx ∧ Jx))", "∀x(Gx → (Kx ∧ Hx))"],
+      conclusion: "∀x Hx",
+      consigne: "Chaque cas donne plus qu'il ne faut. Prends un a quelconque, raisonne par cas sur $Fa ∨ Ga$ en tirant de chaque cas la conclusion commune $Ha$, puis généralise.",
+      solution: [
+        ["∀x(Fx ∨ Gx)", 0, "hyp"],
+        ["∀x(Fx → (Hx ∧ Jx))", 0, "hyp"],
+        ["∀x(Gx → (Kx ∧ Hx))", 0, "hyp"],
+        ["Fa ∨ Ga", 0, "toutE", 1],
+        ["Fa → (Ha ∧ Ja)", 0, "toutE", 2],
+        ["Ga → (Ka ∧ Ha)", 0, "toutE", 3],
+        ["Fa", 1, "hyp"],
+        ["Ha ∧ Ja", 1, "impE", 5, 7],
+        ["Ha", 1, "etE", 8],
+        ["Ga", 1, "hyp"],
+        ["Ka ∧ Ha", 1, "impE", 6, 10],
+        ["Ha", 1, "etE", 11],
+        ["Ha", 0, "ouE", 4, { de: 7, a: 9 }, { de: 10, a: 12 }],
+        ["∀x Hx", 0, "toutI", 13],
+      ],
+    },
+    {
+      id: "m143",
+      niveau: 4,
+      notions: ["implicites"],
+      type: "validite",
+      premisses: ["¬∃y Fratrie(gagnant, y)", "Fratrie(lea, tom)", "∀x∀y(Fratrie(x, y) → Fratrie(y, x))"],
+      conclusion: "gagnant ≠ lea ∧ gagnant ≠ tom",
+      consigne: "Même argument, avec la prémisse implicite écrite : « si x est le frère ou la sœur de y, alors y est le frère ou la sœur de x ». L'argument est-il valide ?",
+      explication: "Oui. Si le gagnant était Léa, on aurait $Fratrie(gagnant, tom)$ ; si c'était Tom, la symétrie donnerait $Fratrie(tom, lea)$, donc $Fratrie(gagnant, lea)$. Dans les deux cas, le gagnant aurait un frère ou une sœur, contre la première prémisse.",
     },
     {
       id: "m38",

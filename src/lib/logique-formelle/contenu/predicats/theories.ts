@@ -30,6 +30,25 @@ const S3: StructureSaisie = {
 /** Une chaîne de trois éléments. */
 const CHAINE3: StructureSaisie = { domaine: ["a", "b", "c"], predicats: { "<": [["a", "b"], ["a", "c"], ["b", "c"]] } };
 
+/** « Est un ancêtre de » dans une petite famille : un ordre strict partiel (les deux petits-enfants sont incomparables). */
+const FAMILLE: StructureSaisie = {
+  domaine: ["gm", "mere", "oncle", "fille", "cousin"],
+  predicats: {
+    Anc: [["gm", "mere"], ["gm", "oncle"], ["gm", "fille"], ["gm", "cousin"], ["mere", "fille"], ["oncle", "cousin"]],
+  },
+};
+
+/** Les axiomes de l'arbre binaire (racine r, fils gauche G, fils droit D), connexité comprise, en un seul énoncé. */
+const AXIOMES_ARBRE =
+  "∀x∀y∀z((G(x, y) ∧ G(x, z)) → y = z) ∧ ∀x∀y∀z((D(x, y) ∧ D(x, z)) → y = z) ∧ ∀x∀y∀z((G(x, y) ∧ D(x, z)) → y ≠ z) ∧ ∀x∀y∀z((G(x, z) ∧ G(y, z)) → x = y) ∧ ∀x∀y∀z((D(x, z) ∧ D(y, z)) → x = y) ∧ ∀x∀y∀z((G(x, z) ∧ D(y, z)) → x = y) ∧ ∀x ¬G(x, r) ∧ ∀x ¬D(x, r) ∧ ∀x(∃y G(x, y) ↔ ∃z D(x, z)) ∧ ∀y(y ≠ r → ∃x(G(x, y) ∨ D(x, y)))";
+
+/** Une structure finie qui satisfait tous ces axiomes sans être d'un seul morceau : a est son propre fils gauche. */
+const ARBRE_CYCLE: StructureSaisie = {
+  domaine: ["r", "a", "b"],
+  constantes: { r: "r" },
+  predicats: { G: [["a", "a"]], D: [["a", "b"]] },
+};
+
 /** Un ordre partiel qui n'est pas total : un losange (un plus petit, deux incomparables, un plus grand). */
 const LOSANGE: StructureSaisie = {
   domaine: ["bas", "g", "d", "haut"],
@@ -65,6 +84,19 @@ export const theories: Chapitre = {
       blocs: [
         {
           b: "p",
+          t: "Une **théorie**, c'est une liste de règles qu'on se donne au départ, les **axiomes**, avec tout ce qui en découle, les **théorèmes**. Un **modèle**, c'est une situation où toutes ces règles sont vraies. Tu en connais sans le savoir : les règles des échecs ne disent nulle part qu'« un fou reste toujours sur des cases de la même couleur », et pourtant cela découle de la règle qui le fait avancer en diagonale. C'est un théorème des règles du jeu, pas une règle de plus.",
+        },
+        {
+          b: "ex",
+          titre: "deux règles, plusieurs modèles",
+          t: [
+            "Pose deux règles sur une relation « passe avant » : (1) personne ne passe avant soi-même ; (2) si A passe avant B et B avant C, alors A passe avant C. La file d'attente d'une boulangerie les respecte : c'est un **modèle** de ces deux règles. La relation « est un ancêtre de », dans une famille, les respecte aussi : c'est un autre modèle, très différent, où deux cousins ne passent ni l'un avant l'autre, ni l'inverse.",
+            "« Si A passe avant B, alors B ne passe pas avant A » n'est pas une troisième règle : elle découle des deux premières. En effet, si B passait aussi avant A, la règle 2 ferait passer A avant lui-même, ce que la règle 1 interdit. C'est donc un **théorème**, vrai dans **tous** les modèles. « Deux personnes quelconques sont comparables » est vrai dans la file et faux dans la famille : les deux règles ne le **tranchent** pas.",
+            "Même chose en arithmétique : « pour tous entiers relatifs x et y, x + y et x − y ont la même parité » vaut pour une infinité de couples. Aucune liste d'essais ne l'établit ; on le démontre une fois pour toutes à partir des propriétés de l'addition (leur différence, 2y, est paire) : c'est un théorème de l'arithmétique.",
+          ],
+        },
+        {
+          b: "p",
           t: "Un groupe, un ordre, les entiers : les mathématiques ne parlent pas d'objets isolés, mais de **structures** qui vérifient certaines propriétés. La logique du premier ordre fournit le langage pour dire ces propriétés (les **axiomes**) et la sémantique pour parler de leurs réalisations (les **modèles**). Ce chapitre est consacré à ce va-et-vient entre ce qu'on écrit et ce qui le réalise.",
         },
         {
@@ -76,7 +108,7 @@ export const theories: Chapitre = {
           b: "def",
           titre: "théorie, axiomes, schéma d'axiomes",
           t: [
-            "Un ensemble Σ d'énoncés est une **axiomatique** ; ses éléments sont des **axiomes**. Sa **théorie** est l'ensemble des énoncés qui en sont conséquence : T = {φ : Σ ⊨ φ}. Une théorie est donc un ensemble d'énoncés **fermé par conséquence** (tout énoncé qui en découle y est déjà), et Σ en est une **axiomatisation**. Beaucoup d'auteurs appellent déjà « théorie » l'ensemble Σ des axiomes ; la différence est sans conséquence, puisque deux axiomatiques ont la même théorie exactement quand elles ont les mêmes modèles.",
+            "Un ensemble Σ d'énoncés est une **axiomatique** ; ses éléments sont des **axiomes**. Sa **théorie** est l'ensemble des énoncés qui en sont conséquence : T = {φ : Σ ⊨ φ}, qui se lit « T est l'ensemble des énoncés φ tels que φ est conséquence de Σ ». Une théorie est donc un ensemble d'énoncés **fermé par conséquence** (tout énoncé qui en découle y est déjà), et Σ en est une **axiomatisation**. Beaucoup d'auteurs appellent déjà « théorie » l'ensemble Σ des axiomes ; la différence est sans conséquence, puisque deux axiomatiques ont la même théorie exactement quand elles ont les mêmes modèles.",
             "Un **schéma d'axiomes** est un énoncé « à trous », dans lequel une lettre de formule peut être remplacée par n'importe quelle formule : il représente **une infinité** d'axiomes, un par formule. Une théorie est **finiment axiomatisable** si elle a une axiomatisation finie.",
           ],
         },
@@ -84,13 +116,37 @@ export const theories: Chapitre = {
           b: "def",
           titre: "modèle d'une théorie",
           t: [
-            "Un **modèle** de Σ est une structure dans laquelle tous les axiomes sont vrais ; on écrit M ⊨ Σ. La classe de ses modèles est notée Mod(Σ). Un énoncé φ est **conséquence** de Σ, Σ ⊨ φ, quand il est vrai dans **tous** les modèles de Σ.",
-            "La théorie d'une structure M est l'ensemble Th(M) des énoncés vrais dans M.",
+            "Un **modèle** de Σ est une structure dans laquelle tous les axiomes sont vrais ; on écrit M ⊨ Σ, qui se lit « M est un modèle de Σ » (ou « M satisfait Σ »). La classe de ses modèles est notée Mod(Σ), « les modèles de Σ ». Un énoncé φ est **conséquence** de Σ, Σ ⊨ φ, qui se lit « φ est conséquence de Σ », quand il est vrai dans **tous** les modèles de Σ.",
+            "La théorie d'une structure M est l'ensemble Th(M), « la théorie de M », des énoncés vrais dans M. Le même signe ⊨ a donc deux emplois : à sa gauche, une structure (M ⊨ Σ) ou un ensemble d'énoncés (Σ ⊨ φ) ; le chapitre « Structures et vérité » les compare.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« théorie » et « modèle » ne sont pas pris au sens courant",
+          t: [
+            "Dans la langue courante, « ce n'est qu'une théorie » veut dire « une hypothèse dont on doute ». En logique, une théorie n'est ni douteuse ni certaine en elle-même : c'est un ensemble d'énoncés, et la question est de savoir dans quelles structures ils sont vrais. Les axiomes des groupes ne sont ni vrais ni faux « en général » : ils sont vrais dans (ℤ, +) et faux dans (ℕ, +).",
+            "« Modèle » se lit même à l'envers. Un physicien appelle modèle une description simplifiée du monde, faite de lois et d'équations : pour le logicien, c'est une théorie. Pour le logicien, le modèle est l'objet qui rend vrais les énoncés, comme un monde qui obéit aux règles : (ℤ, +) est un modèle de la théorie des groupes.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "des tables, des chaises et des chopes de bière",
+          t: [
+            "Hilbert, qui reprend en 1899 l'axiomatique de la géométrie (*Grundlagen der Geometrie*), aurait dit, selon son élève Otto Blumenthal, qu'on doit pouvoir remplacer partout « points, droites, plans » par « tables, chaises, chopes de bière » sans qu'aucune démonstration ne change. Une démonstration n'emploie que ce que disent les axiomes, jamais ce que les mots évoquent : les mêmes axiomes peuvent avoir des modèles très différents.",
+            "Au XXᵉ siècle, Bourbaki organise toute la mathématique autour de **structures** définies par des axiomes (« L'architecture des mathématiques », 1948), avec trois grandes familles : les structures algébriques (les groupes), les structures d'ordre et les structures topologiques. Dans les années 1950, Tarski et son école font de l'étude des modèles une branche des mathématiques, la **théorie des modèles**, dont ce chapitre présente les premières notions. (L'apport de Bourbaki aux notations logiques est au chapitre « Au-delà des propositions ».)",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une énigme est une petite théorie",
+          t: [
+            "Reprends le logigramme du chapitre « Traduire le français en formules » (section « Modéliser un petit monde : cohérence, énigmes, logigrammes ») : Ana, Ben et Cléo pratiquent chacun un sport différent parmi le judo, la natation et le tennis ; Ana ne fait pas de judo ; Ben ne fait ni natation ni judo. Ses indices sont les axiomes d'une petite théorie. Les règles du jeu en sont aussi, même quand on ne les écrit pas : chacun pratique exactement un sport, et deux personnes n'ont pas le même.",
+            "Un modèle est une façon de remplir la grille qui respecte tout cela. Ici il n'y en a qu'un (Ana nage, Ben joue au tennis, Cléo fait du judo) : « Cléo fait du judo » est donc une **conséquence** des axiomes. Oublie la règle implicite « deux personnes n'ont pas le même sport » : Ana et Cléo peuvent alors nager toutes les deux, la grille a plusieurs modèles, et « Cléo fait du judo » n'est plus une conséquence. Résoudre une énigme, c'est montrer que ses axiomes, implicites compris, n'ont qu'un modèle.",
           ],
         },
         {
           b: "p",
-          t: "Pour établir qu'un énoncé n'est **pas** conséquence d'axiomes, on exhibe un modèle des axiomes où il est faux : c'est le **contre-modèle**, déjà rencontré dans la sémantique du premier ordre. Pour établir qu'il l'est, on le démontre à partir des axiomes (déduction naturelle, tableaux, résolution) ; la **complétude** de Gödel garantit que ces deux voies se rejoignent (voir la métathéorie).",
+          t: "Pour établir qu'un énoncé φ n'est **pas** conséquence d'axiomes Σ, on exhibe un modèle des axiomes où il est faux : c'est le **contre-modèle**, déjà rencontré dans la sémantique du premier ordre (autrement dit, Σ ∪ {¬φ} a un modèle : chapitre « Structures et vérité », section « Validité, satisfiabilité, conséquence, équivalence »). Pour établir qu'il l'est, on le démontre à partir des axiomes (déduction naturelle, tableaux, résolution) ; la **complétude** de Gödel garantit que ces deux voies se rejoignent (voir la métathéorie).",
         },
         {
           b: "h",
@@ -119,12 +175,9 @@ export const theories: Chapitre = {
           t: "Exhiber un modèle prouve une **cohérence relative** : on a montré que la théorie est cohérente **si** la théorie dans laquelle on construit le modèle l'est. Beltrami (1868) construit un modèle de la géométrie non euclidienne de Bolyai-Lobachevski à l'intérieur de la géométrie euclidienne : si l'une est contradictoire, l'autre l'est aussi. Gödel (1931) a montré qu'une théorie arithmétique cohérente, assez riche et récursivement axiomatisée ne démontre pas sa propre cohérence : voir le chapitre sur les théorèmes d'incomplétude.",
         },
         {
-          b: "def",
-          titre: "isomorphisme et équivalence élémentaire",
-          t: [
-            "Un **isomorphisme** entre deux structures M et N de même signature est une bijection h du domaine de M sur celui de N qui respecte les symboles : h(c) est la constante c de N, h(f(a₁, …, aₖ)) = f(h(a₁), …, h(aₖ)), et R(a₁, …, aₖ) est vrai dans M si et seulement si R(h(a₁), …, h(aₖ)) est vrai dans N. Deux structures isomorphes sont des copies l'une de l'autre.",
-            "Deux structures sont **élémentairement équivalentes**, M ≡ N, quand elles satisfont les **mêmes énoncés** : Th(M) = Th(N).",
-          ],
+          b: "rem",
+          titre: "rappel : isomorphisme et équivalence élémentaire",
+          t: "Deux structures sont **isomorphes** quand une bijection entre leurs domaines respecte tous les symboles ; elles sont **élémentairement équivalentes**, M ≡ N, quand elles satisfont les mêmes énoncés, Th(M) = Th(N). Des structures isomorphes sont élémentairement équivalentes : définitions et preuve au chapitre « Structures et vérité », section « Modèles ». Ce chapitre se sert de ces deux notions pour comparer les modèles d'une théorie.",
         },
         {
           b: "cartes",
@@ -139,18 +192,9 @@ export const theories: Chapitre = {
             },
             {
               titre: "M ≡ N : deux structures",
-              t: "Équivalence élémentaire : *M* et *N* rendent vrais **les mêmes énoncés**. Ce n'est pas l'isomorphisme : les structures (ℚ, <) et (ℝ, <) sont élémentairement équivalentes sans être isomorphes, l'une étant dénombrable et l'autre non."
+              t: "Équivalence élémentaire : *M* et *N* rendent vrais **les mêmes énoncés**. Ce n'est pas l'isomorphisme : les structures (ℚ, <) et (ℝ, <) sont élémentairement équivalentes sans être isomorphes, l'une étant dénombrable et l'autre non (la preuve est dans la section « Les théories des ordres », par le théorème de Cantor)."
             }
           ]
-        },
-        {
-          b: "thm",
-          nom: "isomorphe entraîne élémentairement équivalent",
-          t: "Si M et N sont isomorphes, elles sont élémentairement équivalentes. La réciproque est **fausse**.",
-          preuve: [
-            "Par un isomorphisme h, la valeur d'un terme dans N est l'image de sa valeur dans M ; par récurrence sur la formule, M satisfait φ[a₁, …, aₖ] si et seulement si N satisfait φ[h(a₁), …, h(aₖ)]. Les quantificateurs passent parce que h est bijective. En particulier, M et N satisfont les mêmes énoncés.",
-            "Contre-exemple pour la réciproque : (ℚ, <) et (ℝ, <) satisfont les mêmes énoncés (voir plus bas), mais ne sont pas isomorphes, puisque ℚ est dénombrable et ℝ non.",
-          ],
         },
       ],
     },
@@ -184,7 +228,7 @@ export const theories: Chapitre = {
         },
         {
           b: "p",
-          t: "Il n'y a donc pas une axiomatique unique des ensembles : une même théorie peut avoir plusieurs axiomatisations, et deux axiomatisations ne démontrent pas les mêmes énoncés. Dans ZF, nombres, fonctions et couples sont tous codés par des ensembles : on gagne l'unité (une seule sorte de variable, une seule relation, $∈$) mais on perd l'intuition (on ne pense pas « l'entier 2 est l'ensemble {∅, {∅}} » en calculant).",
+          t: "Il n'y a donc pas une axiomatique unique des ensembles : une même théorie peut avoir plusieurs axiomatisations, et deux axiomatisations ne démontrent pas les mêmes énoncés. Dans ZF, nombres, fonctions et couples sont tous codés par des ensembles : on gagne l'unité (une seule sorte de variable, une seule relation, $∈$) mais on perd l'intuition (on ne pense pas « l'entier 2 est l'ensemble {∅, {∅}} » en calculant). La liste complète des axiomes de ZF est au chapitre « Rappels de théorie des ensembles » de la métathéorie (section « Les axiomes de ZF »).",
         },
       ],
     },
@@ -209,7 +253,18 @@ export const theories: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le dernier axiome permet de remonter de n'importe quel sommet jusqu'à la racine, donc que l'arbre soit d'un seul morceau, **à condition que l'arbre soit fini et sans cycle**. Dans un arbre infini, rien n'interdit de remonter indéfiniment sans jamais atteindre la racine : l'axiome ne suffit plus.",
+          t: "Le dernier axiome permet de remonter, de parent en parent, depuis n'importe quel sommet. Si la structure est **finie et sans cycle**, la remontée s'arrête forcément, et seulement sur un sommet sans parent, c'est-à-dire sur la racine : l'arbre est alors d'un seul morceau. Dans une structure infinie, rien n'interdit de remonter indéfiniment sans jamais atteindre la racine : l'axiome ne suffit plus.",
+        },
+        {
+          b: "piege",
+          titre: "« fini » ne suffit pas : il faut aussi « sans cycle »",
+          t: "On lit parfois que, pour un arbre fini, l'axiome de connexité suffit. C'est faux. Prends trois sommets : la racine $r$, sans fils ; un sommet $a$ qui est son propre fils gauche ; un sommet $b$, fils droit de $a$, sans fils. Tous les axiomes de la liste sont vrais, connexité comprise ($a$ a un parent, lui-même ; $b$ a pour parent $a$), et pourtant on ne remonte jamais de $a$ ni de $b$ jusqu'à $r$ : la structure est en deux morceaux. Il faut donc aussi interdire les cycles, ce que fait le schéma qui suit.",
+        },
+        {
+          b: "structure",
+          structure: ARBRE_CYCLE,
+          titre: "un « arbre » fini en deux morceaux",
+          legende: "$G(a, a)$ : le sommet $a$ est son propre fils gauche ; $D(a, b)$ : $b$ est son fils droit. Tous les axiomes, connexité comprise, sont vrais, mais la racine $r$ est isolée.",
         },
         {
           b: "p",
@@ -223,40 +278,7 @@ export const theories: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Avec le symbole $=$, la logique du premier ordre parle d'**identité** : il se lit toujours comme « est le même objet que » (c'est ce qu'on appelle un modèle **normal**), et il obéit à des lois qui font partie de la logique elle-même.",
-        },
-        {
-          b: "def",
-          titre: "les lois de l'égalité",
-          t: [
-            "**Réflexivité** : $∀x x = x$. **Substitutivité** (principe de Leibniz) : pour toute formule φ, $∀x∀y(x = y → (φ(x) → φ(y)))$ ; c'est un **schéma**, un axiome par formule φ.",
-            "Les autres propriétés s'en déduisent. **Symétrie** : prenons φ(z) = $z = x$ ; de $x = y$ et de $x = x$, on tire $y = x$. **Transitivité** : prenons φ(z) = $x = z$ ; de $y = z$ et de $x = y$, on tire $x = z$.",
-          ],
-        },
-        {
-          b: "p",
-          t: "L'égalité permet de **compter** avec la seule logique. On écrit « il y a au moins n éléments » par un énoncé qui dit que n éléments sont deux à deux distincts, « au plus n » en disant que parmi n + 1 éléments, deux sont égaux, « exactement n » en les conjoignant.",
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Au moins 2", t: "$∃x∃y x ≠ y$." },
-            { titre: "Au plus 2", t: "$∀x∀y∀z(x = y ∨ x = z ∨ y = z)$ : parmi trois éléments, deux coïncident." },
-            { titre: "Exactement 2", t: "$∃x∃y(x ≠ y ∧ ∀z(z = x ∨ z = y))$ : deux éléments distincts, et tout élément est l'un d'eux." },
-            { titre: "Au moins 3", t: "$∃x∃y∃z(x ≠ y ∧ x ≠ z ∧ y ≠ z)$ : et ainsi de suite, avec n(n−1)/2 inégalités pour « au moins n »." },
-          ],
-        },
-        {
-          b: "structure",
-          structure: { domaine: ["1", "2"] },
-          titre: "une structure à deux éléments",
-          legende: "Aucun symbole que l'identité : seul le **nombre** d'éléments compte.",
-        },
-        {
-          b: "evaluateur-po",
-          structure: { domaine: ["1", "2"] },
-          formules: ["∃x∃y x ≠ y", "∀x∀y∀z(x = y ∨ x = z ∨ y = z)", "∃x∃y(x ≠ y ∧ ∀z(z = x ∨ z = y))", "∃x∃y∃z(x ≠ y ∧ x ≠ z ∧ y ≠ z)"],
-          legende: "Dans une structure à deux éléments, « au moins 2 », « au plus 2 » et « exactement 2 » sont vrais, « au moins 3 » est faux.",
+          t: "Le symbole $=$ se lit toujours « est le même objet que », et ses lois (réflexivité, substitutivité des identiques, d'où la symétrie et la transitivité) font partie de la logique elle-même. Avec lui, on écrit sans autre symbole des énoncés de **dénombrement** : « il y a au moins n éléments », « au plus n », « exactement n » ; ainsi $∃x∃y(x ≠ y ∧ ∀z(z = x ∨ z = y))$ n'est vrai que dans les structures à deux éléments. Leur écriture et leurs lois sont au chapitre « L'identité et le dénombrement » (sections « Les propriétés de l'identité », « Compter avec l'identité » et « Structures avec identité et taille du domaine »). Ici, ils servent d'**axiomes** : ajoutés à une théorie, ils fixent ou bornent la taille de ses modèles (les groupes à n éléments, plus bas).",
         },
         {
           b: "p",
@@ -266,14 +288,11 @@ export const theories: Chapitre = {
           b: "thm",
           nom: "l'infini n'est pas axiomatisable par un énoncé, le fini ne l'est pas du tout",
           t: "(1) Aucun ensemble d'énoncés n'a pour modèles exactement les structures **finies**. (2) Aucun énoncé n'a pour modèles exactement les structures **infinies**.",
-          preuve: [
-            "(1) Supposons qu'un ensemble Σ d'énoncés ait pour modèles exactement les structures finies ; il a donc des modèles de chaque taille n. Alors Σ ∪ {λₙ : n ≥ 1} est finiment satisfiable : une partie finie ne contient que des λₙ avec n ≤ N, et Σ a un modèle de taille N. Par compacité, tout l'ensemble a un modèle, qui est infini et qui est un modèle de Σ : contradiction avec l'hypothèse que Σ n'a que des modèles finis.",
-            "(2) Si un énoncé φ avait pour modèles exactement les structures infinies, ¬φ aurait pour modèles exactement les structures finies, ce qui contredit (1).",
-          ],
+          preuve: "Idée : un ensemble d'énoncés qui a des modèles finis de toute taille a aussi un modèle infini, par le **théorème de compacité**. Un ensemble dont les modèles seraient exactement les structures finies en aurait donc un infini : contradiction, d'où (1). Et si un énoncé φ avait pour modèles exactement les structures infinies, ¬φ aurait pour modèles exactement les finies, ce qui contredit (1). La preuve détaillée est au chapitre « La compacité », section « La finitude n'est pas exprimable ».",
         },
         {
           b: "rem",
-          t: "Ce phénomène est une conséquence du **théorème de compacité**, étudié en détail dans la métathéorie. Il explique pourquoi « être fini » ou « être dénombrable » ne sont pas des propriétés exprimables au premier ordre.",
+          t: "« Être fini » n'est donc pas une propriété exprimable au premier ordre. « Être dénombrable » ne l'est pas davantage : une théorie d'un langage dénombrable qui a un modèle infini en a de toute taille infinie (chapitre « Löwenheim-Skolem »).",
         },
       ],
     },
@@ -290,7 +309,7 @@ export const theories: Chapitre = {
           titre: "ordre partiel strict",
           t: [
             "La théorie des **ordres partiels stricts** a deux axiomes. **Irréflexivité** : $∀x ¬(x < x)$. **Transitivité** : $∀x∀y∀z(x < y ∧ y < z → x < z)$.",
-            "On en déduit l'**asymétrie** $∀x∀y(x < y → ¬(y < x))$ : si l'on avait $x < y$ et $y < x$, la transitivité donnerait $x < x$.",
+            "L'**asymétrie** $∀x∀y(x < y → ¬(y < x))$ n'est pas un axiome de plus : c'est un théorème de cette théorie (preuve au chapitre « Les propriétés des relations », section « Implications entre propriétés »).",
           ],
         },
         {
@@ -361,6 +380,15 @@ export const theories: Chapitre = {
             "**Associativité** : $∀x∀y∀z m(m(x, y), z) = m(x, m(y, z))$.",
             "**Élément neutre** : $∀x(m(x, e) = x ∧ m(e, x) = x)$.",
             "**Inverse** : $∀x(m(x, inv(x)) = e ∧ m(inv(x), x) = e)$.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "mêmes axiomes, trois structures",
+          t: [
+            "Lisons les trois axiomes dans (ℤ, +, 0), où $m$ est l'addition et $e$ le nombre 0 : l'addition est associative ; 0 est neutre (x + 0 = 0 + x = x) ; l'opposé −x est un inverse (x + (−x) = 0). Les trois sont vrais : c'est un **modèle**, un groupe.",
+            "Dans (ℤ, ×, 1), où $m$ est la multiplication et $e$ le nombre 1 : la multiplication est associative, 1 est neutre ; mais 2 n'a pas d'inverse, puisqu'il faudrait b entier avec 2 × b = 1, et 1/2 n'est pas entier. Le troisième axiome est faux : ce n'est pas un groupe. Dans (ℚ ∖ {0}, ×, 1), au contraire, chaque élément x a pour inverse 1/x : c'est un groupe.",
+            "Les axiomes n'ont pas changé ; seule la structure où on les lit a changé.",
           ],
         },
         {
@@ -439,8 +467,9 @@ export const theories: Chapitre = {
           titre: "les axiomes de base",
           t: [
             "Le successeur : $∀x s(x) ≠ 0$ (0 n'est le successeur de rien) et $∀x∀y(s(x) = s(y) → x = y)$ (le successeur est injectif).",
-            "L'addition : $∀x x + 0 = x$ et $∀x∀y x + s(y) = s(x + y)$.",
-            "La multiplication : $∀x x × 0 = 0$ et $∀x∀y x × s(y) = x × y + x$.",
+            "L'addition : $∀x x + 0 = x$ (ajouter 0 ne change rien) et $∀x∀y x + s(y) = s(x + y)$ (ajouter le successeur de y, c'est ajouter y, puis prendre le successeur).",
+            "La multiplication : $∀x x × 0 = 0$ et $∀x∀y x × s(y) = x × y + x$ (multiplier par le successeur de y, c'est multiplier par y, puis ajouter x).",
+            "L'ordre, si l'on prend $<$ comme symbole de base (sinon on le définit : voir la remarque plus bas) : $∀x ¬(x < 0)$, qui se lit « aucun entier n'est strictement plus petit que 0 », et $∀x∀y(x < s(y) ↔ (x < y ∨ x = y))$, « x est plus petit que le successeur de y si et seulement si x est plus petit que y ou égal à y ». Comme les deux paires précédentes pour + et ×, ces deux axiomes définissent $<$ de proche en proche.",
           ],
         },
         {
@@ -462,17 +491,22 @@ export const theories: Chapitre = {
           t: "Écrivons 2 comme $s(s(0))$ et 4 comme $s(s(s(s(0))))$. L'axiome $x + s(y) = s(x + y)$ donne, avec $x = s(s(0))$ et $y = s(0)$ : $s(s(0)) + s(s(0)) = s(s(s(0)) + s(0))$. Encore une fois, avec $y = 0$ : $s(s(0)) + s(0) = s(s(s(0)) + 0)$, et $s(s(0)) + 0 = s(s(0))$ par $x + 0 = x$, donc $s(s(0)) + s(0) = s(s(s(0)))$. En remontant : $s(s(0)) + s(s(0)) = s(s(s(s(0))))$. On n'a employé **aucune** récurrence.",
         },
         {
+          b: "ex",
+          titre: "1 < 2, par les axiomes de l'ordre",
+          t: "Prenons $x = s(0)$ et $y = s(0)$ dans le second axiome de l'ordre : $s(0) < s(s(0)) ↔ (s(0) < s(0) ∨ s(0) = s(0))$. Le membre de droite est vrai, puisque $s(0) = s(0)$ ; donc $s(0) < s(s(0))$, c'est-à-dire 1 < 2. Le premier axiome donne directement $¬(s(0) < 0)$ : 1 n'est pas plus petit que 0. Pour obtenir $¬(s(0) < s(0))$, il faut en plus l'axiome $∀x s(x) ≠ 0$ (exercice).",
+        },
+        {
           b: "formule",
           f: "(0 + 0 = 0 ∧ ∀x(0 + x = x → 0 + s(x) = s(x))) → ∀x 0 + x = x",
-          legende: "Une instance du schéma de récurrence, pour φ(x) = $0 + x = x$. Le premier terme se démontre par $x + 0 = x$, le second par $x + s(y) = s(x + y)$ : $0 + s(x) = s(0 + x)$, qui vaut $s(x)$ grâce à l'hypothèse $0 + x = x$. On conclut $∀x 0 + x = x$ : un énoncé que les axiomes de base seuls ne démontrent pas.",
+          legende: "Une instance du schéma de récurrence, pour φ(x) = $0 + x = x$. Avec les deux axiomes de l'addition, elle donne $∀x 0 + x = x$, que les axiomes de base seuls ne démontrent pas. La preuve ligne à ligne, et un modèle des axiomes de base où cet énoncé est faux, sont au chapitre « L'arithmétique formelle » de la métathéorie (sections « L'arithmétique de Robinson Q » et « L'arithmétique de Peano PA »).",
         },
         {
           b: "rem",
-          t: "Certains auteurs écrivent (∀x, y) pour ∀x∀y : un seul quantificateur porte alors sur plusieurs variables. Ni cette écriture ni la lettre choisie ne changent les axiomes. Autre signature possible : au lieu de définir $x ≤ y$ par $∃z x + z = y$, on prend $<$ comme symbole de base et on lui donne deux axiomes, $∀x ¬(x < 0)$ (aucun entier n'est plus petit que 0) et $∀x∀y(x < s(y) ↔ (x < y ∨ x = y))$ (les entiers plus petits que le successeur de $y$ sont ceux plus petits que $y$, plus $y$ lui-même). Ces deux axiomes décrivent complètement $<$ sur les entiers standard.",
+          t: "Certains auteurs écrivent (∀x, y) pour ∀x∀y : un seul quantificateur porte alors sur plusieurs variables ; ni cette écriture ni la lettre choisie ne changent les axiomes. Sans $<$ dans la signature, on le définit : $x ≤ y$ abrège $∃z x + z = y$, et $x < y$ abrège $∃z x + s(z) = y$ (chapitre « L'arithmétique formelle », section « Le langage de l'arithmétique »). Avec $<$ comme symbole de base, ses deux axiomes le décrivent complètement sur les entiers standard.",
         },
         {
           b: "rem",
-          t: "L'arithmétique de **Robinson** (Q) garde les six axiomes de base et remplace le schéma par l'unique axiome $∀x(x ≠ 0 → ∃y x = s(y))$. Elle est finiment axiomatisable, assez forte pour que les théorèmes d'incomplétude s'y appliquent, mais trop faible pour démontrer, par exemple, que l'addition est commutative. L'**arithmétique de Presburger** (1929), qui ne garde que l'addition, est au contraire complète et décidable (la preuve passe par l'élimination des quantificateurs dans un langage enrichi de ≤ et des congruences).",
+          t: "Deux voisines de PA sont étudiées au chapitre « L'arithmétique formelle » : l'arithmétique de **Robinson** (Q), qui remplace le schéma par le seul axiome $∀x(x ≠ 0 → ∃y x = s(y))$ et ne démontre presque aucune loi générale, et celle de **Presburger** (1929), sans multiplication, complète et décidable.",
         },
         {
           b: "h",
@@ -490,7 +524,7 @@ export const theories: Chapitre = {
         },
         {
           b: "p",
-          t: "Voici ce qu'on sait de ces modèles. Un modèle non standard dénombrable de PA a pour type d'ordre ℕ suivi d'un nombre de copies de ℤ rangées comme ℚ (le type ℕ + ℤ·ℚ). Il commence par une copie de ℕ (les « entiers standard »), puis vient une profusion d'éléments « infinis ». Ils satisfont tous les axiomes de PA, mais pas exactement les mêmes énoncés que ℕ : tout énoncé vrai dans ℕ n'y est pas forcément vrai (par exemple l'énoncé de Gödel de PA, ou « PA est cohérente »). Tennenbaum (1959) a montré qu'aucun modèle non standard dénombrable n'a une addition ou une multiplication **calculable**. Et par Löwenheim-Skolem, PA a des modèles de **toute cardinalité** infinie.",
+          t: "Un modèle non standard commence par une copie de ℕ (les entiers « standard »), suivie d'éléments « infinis », plus grands que tous les entiers standard. Certains satisfont exactement les énoncés vrais dans ℕ ; d'autres rendent faux un énoncé vrai dans ℕ, comme l'énoncé de Gödel de PA. La forme exacte de leur ordre est au chapitre « La compacité » (section « Modèles non standard de l'arithmétique ») ; le théorème de Tennenbaum (aucun modèle non standard dénombrable n'a une addition ou une multiplication calculable), au chapitre « L'arithmétique formelle ».",
         },
         {
           b: "rem",
@@ -498,7 +532,7 @@ export const theories: Chapitre = {
         },
         {
           b: "rem",
-          t: "Lecture épistémologique du premier théorème d'incomplétude : un système assez riche et cohérent ne démontre pas sa propre cohérence (second théorème), de sorte que l'arithmétique ne peut se garantir elle-même contre l'apparition future d'une contradiction. On invoque cet argument dans la crise des fondements pour souligner la faillibilité des mathématiques. Les énoncés sont précis : le premier théorème vaut pour toute théorie **cohérente, récursivement axiomatisable, qui contient un fragment d'arithmétique** (par exemple Q) ; « vrai » y veut dire « vrai dans le modèle standard » ; l'arithmétique de Presburger, sans multiplication, est complète. Ce qui échoue n'est donc pas la complétude seule, ni la cohérence seule, mais la conjonction complétude, cohérence, axiomatisation effective et arithmétique : on ne peut les avoir toutes à la fois.",
+          t: "Le second théorème d'incomplétude (une théorie cohérente assez riche ne démontre pas sa propre cohérence) est souvent invoqué pour dire que l'arithmétique ne peut se garantir elle-même contre une contradiction future. Ses hypothèses exactes (cohérence, axiomatisation récursive, un fragment d'arithmétique comme Q), et ce qu'il ne dit pas, sont au chapitre « Les théorèmes d'incomplétude », section « Ce qu'ils ne disent pas ».",
         },
       ],
     },
@@ -569,7 +603,7 @@ export const theories: Chapitre = {
         },
         {
           b: "p",
-          t: "Ce test donne la complétude de DLO sans extrémités (ℵ₀-catégorique), de la théorie des ensembles infinis (κ-catégorique pour tout κ), de la théorie des espaces vectoriels non triviaux sur ℚ (catégorique en toute cardinalité non dénombrable), et de la théorie des corps algébriquement clos de caractéristique donnée. Morley (1965) a montré qu'une théorie d'un langage dénombrable catégorique pour **un** cardinal non dénombrable l'est pour **tous**. DLO, elle, n'est catégorique en aucun cardinal non dénombrable.",
+          t: "Ce test donne la complétude de DLO sans extrémités (ℵ₀-catégorique), de la théorie des ensembles infinis (κ-catégorique pour tout κ), de la théorie des espaces vectoriels non triviaux sur ℚ (catégorique en toute cardinalité non dénombrable), et de la théorie des corps algébriquement clos de caractéristique donnée. La catégoricité en un cardinal non dénombrable (DLO ne l'a en aucun) et le théorème de Morley sont au chapitre « Löwenheim-Skolem », section « κ-catégoricité : les ordres denses ».",
         },
       ],
     },
@@ -599,7 +633,7 @@ export const theories: Chapitre = {
         {
           b: "histoire",
           titre: "le cinquième postulat",
-          t: "Pendant plus de deux mille ans, on a cherché à démontrer le postulat des parallèles d'Euclide à partir des autres. Bolyai et Lobachevski (vers 1830) ont construit des géométries où il est faux ; Beltrami (1868), Klein et Poincaré en ont donné des **modèles** à l'intérieur de la géométrie euclidienne. Le postulat est donc **indépendant** des autres axiomes (Hilbert, 1899, en a donné un système d'axiomes complet, où cette indépendance se démontre précisément). Même méthode au XXᵉ siècle : l'axiome du choix est indépendant de ZF, et l'hypothèse du continu de ZFC. Gödel (1938) montre que l'un et l'autre sont cohérents avec la théorie des ensembles (par l'univers constructible) ; Cohen (1963) montre la cohérence de leur négation, par la méthode du « forcing ».",
+          t: "Pendant plus de deux mille ans, on a cherché à démontrer le postulat des parallèles d'Euclide à partir des autres. Bolyai et Lobachevski (vers 1830) ont construit des géométries où il est faux ; Beltrami (1868), Klein et Poincaré en ont donné des **modèles** à l'intérieur de la géométrie euclidienne. Le postulat est donc **indépendant** des autres axiomes (Hilbert, 1899, en a donné un système d'axiomes complet, où cette indépendance se démontre précisément). Même méthode au XXᵉ siècle : l'axiome du choix est indépendant de ZF, et l'hypothèse du continu de ZFC, par des modèles de Gödel (1938) et de Cohen (1963), présentés au chapitre « Rappels de théorie des ensembles » de la métathéorie (sections « L'axiome du choix » et « Cardinaux, alephs et hypothèse du continu »).",
         },
         {
           b: "p",
@@ -657,7 +691,7 @@ export const theories: Chapitre = {
           b: "thm",
           nom: "invariance par automorphisme",
           t: "Soit M une structure et h un **automorphisme** de M (un isomorphisme de M sur M). Si une relation est définissable **sans paramètres**, alors elle est préservée par h : h envoie la relation sur elle-même.",
-          preuve: "Si φ définit R sans paramètres, M satisfait φ[a₁, …, aₙ] si et seulement si M satisfait φ[h(a₁), …, h(aₙ)], d'après la préservation des énoncés par isomorphisme (voir plus haut). Donc (a₁, …, aₙ) est dans R si et seulement si (h(a₁), …, h(aₙ)) y est.",
+          preuve: "Si φ définit R sans paramètres, M satisfait φ[a₁, …, aₙ] si et seulement si M satisfait φ[h(a₁), …, h(aₙ)], d'après la préservation des formules par isomorphisme (chapitre « Structures et vérité », théorème « les isomorphes sont indiscernables »). Donc (a₁, …, aₙ) est dans R si et seulement si (h(a₁), …, h(aₙ)) y est.",
         },
         {
           b: "cartes",
@@ -683,6 +717,7 @@ export const theories: Chapitre = {
           b: "retenir",
           t: [
             "Une théorie est un ensemble d'énoncés fermé par conséquence ; un modèle en est une structure où les axiomes sont vrais. Cohérent = a un modèle.",
+            "« Théorie » et « modèle » n'ont pas leur sens courant : une théorie n'est pas une hypothèse douteuse, et le modèle est ce qui rend les énoncés vrais. Une énigme bien posée est une théorie qui n'a qu'un modèle ; oublier un axiome implicite en ajoute d'autres.",
             "Pour montrer l'indépendance d'un énoncé, exhiber deux modèles qui se séparent dessus ; pour le montrer démontrable, le démontrer.",
             "Schéma de récurrence de PA : un axiome par formule, non un axiome unique ; il y a des modèles non standard (compacité).",
             "Complète (tranche tout) ≠ complétude de Gödel (la logique). Catégorique (un seul modèle à isomorphisme près) est impossible pour l'infini au premier ordre (Löwenheim-Skolem) ; ℵ₀-catégorique + sans modèle fini donne la complétude (Łoś-Vaught).",
@@ -751,6 +786,27 @@ export const theories: Chapitre = {
         { t: "$⊆$, « est inclus dans ».", pourquoi: "L'inclusion n'est pas primitive : $x ⊆ y$ abrège $∀z(z ∈ x → z ∈ y)$." },
         { t: "$∅$, « l'ensemble vide ».", pourquoi: "L'ensemble vide n'est pas un symbole du langage : son existence est affirmée par un axiome, $∃x∀y ¬(y ∈ x)$." },
       ],
+    },
+    {
+      id: "t69",
+      niveau: 1,
+      notions: ["theorie"],
+      type: "qcm",
+      question: "Les règles des échecs disent que le fou se déplace en diagonale. « Un fou reste toujours sur des cases de la même couleur » est, pour ces règles :",
+      options: [
+        { t: "un théorème : cela découle de la règle du déplacement, sans être écrit dans les règles.", juste: true, pourquoi: "Une case voisine en diagonale a toujours la même couleur : de pas en pas, le fou ne change jamais de couleur. On le démontre à partir des règles ; on n'a pas besoin de le poser." },
+        { t: "un axiome : c'est une règle du jeu.", pourquoi: "Les règles ne le disent pas : elles disent seulement comment le fou se déplace. Ce qui en découle est un théorème, non un axiome de plus." },
+        { t: "un modèle : c'est une situation de jeu.", pourquoi: "Un modèle est une situation qui respecte les règles (une partie, un échiquier) ; ici on a un énoncé, vrai dans toutes ces situations." },
+      ],
+    },
+    {
+      id: "t70",
+      niveau: 1,
+      notions: ["theorie", "modele-theorie"],
+      type: "vraifaux",
+      affirmation: "En logique comme en physique, un modèle est une description simplifiée du monde, faite de lois.",
+      juste: false,
+      pourquoi: "C'est le sens du physicien : pour le logicien, une telle description est une théorie (un ensemble d'énoncés). Le modèle logique est l'inverse : une structure qui rend vrais les énoncés, comme (ℤ, +) pour la théorie des groupes.",
     },
     {
       id: "t6",
@@ -929,6 +985,24 @@ export const theories: Chapitre = {
       affirmation: "⟨ℕ, +, 0⟩ est un groupe.",
       juste: false,
       pourquoi: "L'associativité et le neutre 0 sont vrais, mais l'inverse échoue : 1 n'a pas d'opposé dans ℕ.",
+    },
+    {
+      id: "t71",
+      niveau: 2,
+      notions: ["ordres", "modele-theorie"],
+      type: "modele",
+      structure: FAMILLE,
+      formule: "∀x∀y∀z((Anc(x, y) ∧ Anc(y, z)) → Anc(x, z))",
+      consigne: "Dans cette famille, $Anc(x, y)$ veut dire « x est un ancêtre de y » (gm est la grand-mère ; mere et oncle sont ses enfants ; fille est l'enfant de mere, cousin celui d'oncle). La règle « si A passe avant B et B avant C, alors A passe avant C » est-elle vraie ?",
+    },
+    {
+      id: "t72",
+      niveau: 2,
+      notions: ["ordres", "modele-theorie"],
+      type: "modele",
+      structure: FAMILLE,
+      formule: "∀x∀y(x = y ∨ Anc(x, y) ∨ Anc(y, x))",
+      consigne: "Même famille. La règle « deux personnes quelconques sont comparables » est-elle vraie ? Si elle est fausse, cherche deux personnes dont aucune n'est l'ancêtre de l'autre.",
     },
     {
       id: "t16",
@@ -1185,6 +1259,40 @@ export const theories: Chapitre = {
       pourquoi: "Un carré de côté πR/2 (ou une ellipse bien choisie) a le même périmètre. Ce qui caractérise le cercle, c'est d'être à distance R d'un point fixe.",
     },
     {
+      id: "t73",
+      niveau: 3,
+      notions: ["modele-theorie", "theorie"],
+      type: "contremodele",
+      vraies: [
+        "ana ≠ ben ∧ ana ≠ cleo ∧ ben ≠ cleo",
+        "¬Judo(ana)",
+        "¬Natation(ben) ∧ ¬Judo(ben)",
+        "∀x(Judo(x) ∨ Natation(x) ∨ Tennis(x))",
+        "∀x(¬(Judo(x) ∧ Natation(x)) ∧ ¬(Judo(x) ∧ Tennis(x)) ∧ ¬(Natation(x) ∧ Tennis(x)))",
+      ],
+      fausses: ["Judo(cleo)"],
+      tailleMax: 3,
+      consigne: "Le logigramme d'Ana, Ben et Cléo, avec ses indices et la règle « chacun pratique un sport et un seul », mais **sans** la règle « deux personnes n'ont pas le même sport ». Construis une grille (une structure) où tout cela est vrai et où Cléo ne fait pas de judo.",
+      explication: "Par exemple : Ana et Cléo nagent, Ben joue au tennis. Sans la règle implicite, la théorie a plusieurs modèles, et « Cléo fait du judo » n'en est plus une conséquence.",
+    },
+    {
+      id: "t74",
+      niveau: 3,
+      notions: ["peano"],
+      type: "deduction",
+      premisses: ["∀x∀y(x < s(y) ↔ (x < y ∨ x = y))"],
+      conclusion: "0 < s(0)",
+      consigne: "Démontre 0 < 1 à partir du second axiome de l'ordre : instancie-le deux fois avec 0, puis sers-toi de $0 = 0$.",
+      solution: [
+        ["∀x∀y(x < s(y) ↔ (x < y ∨ x = y))", 0, "hyp"],
+        ["∀y(0 < s(y) ↔ (0 < y ∨ 0 = y))", 0, "toutE", 1],
+        ["0 < s(0) ↔ (0 < 0 ∨ 0 = 0)", 0, "toutE", 2],
+        ["0 = 0", 0, "egalI"],
+        ["0 < 0 ∨ 0 = 0", 0, "ouI", 4],
+        ["0 < s(0)", 0, "eqE", 3, 5],
+      ],
+    },
+    {
       id: "t30",
       niveau: 4,
       notions: ["groupes", "independance"],
@@ -1338,6 +1446,43 @@ export const theories: Chapitre = {
       ],
     },
     {
+      id: "t75",
+      niveau: 4,
+      notions: ["modele-theorie", "theorie"],
+      type: "validite",
+      premisses: [
+        "ana ≠ ben ∧ ana ≠ cleo ∧ ben ≠ cleo",
+        "¬Judo(ana)",
+        "¬Natation(ben) ∧ ¬Judo(ben)",
+        "∀x(Judo(x) ∨ Natation(x) ∨ Tennis(x))",
+        "∀x∀y((Natation(x) ∧ Natation(y)) → x = y)",
+        "∀x∀y((Tennis(x) ∧ Tennis(y)) → x = y)",
+      ],
+      conclusion: "Judo(cleo)",
+      consigne: "Le logigramme d'Ana, Ben et Cléo, avec cette fois la règle « deux personnes n'ont pas le même sport » (pour la natation et le tennis). « Cléo fait du judo » est-il une conséquence ?",
+      explication: "Ben ne fait ni natation ni judo : il joue au tennis. Ana ne fait pas de judo, et ne peut pas jouer au tennis (c'est le sport de Ben) : elle nage. Cléo ne peut ni nager (c'est le sport d'Ana) ni jouer au tennis : il lui reste le judo. Même avec d'autres personnes dans le domaine, le raisonnement tient.",
+    },
+    {
+      id: "t76",
+      niveau: 4,
+      notions: ["arbre", "independance"],
+      type: "modele",
+      structure: ARBRE_CYCLE,
+      formule: AXIOMES_ARBRE,
+      consigne: "Trois sommets : la racine $r$, sans fils ; $a$, son propre fils gauche ; $b$, fils droit de $a$. La conjonction de tous les axiomes de l'arbre binaire, connexité comprise, est-elle vraie dans cette structure ?",
+      explication: "Oui : chaque axiome est vrai, et chaque sommet autre que $r$ a un parent ($a$ est le sien). Pourtant on ne remonte jamais de $a$ ni de $b$ jusqu'à $r$ : même dans le fini, ces axiomes n'assurent pas que l'arbre soit d'un seul morceau.",
+    },
+    {
+      id: "t78",
+      niveau: 4,
+      notions: ["arbre", "independance"],
+      type: "modele",
+      structure: ARBRE_CYCLE,
+      formule: "∀x ¬G(x, x)",
+      consigne: "Même structure. Le premier énoncé du schéma qui interdit les cycles, « aucun sommet n'est son propre fils gauche », y est-il vrai ?",
+      explication: "Non : $G(a, a)$. Avec l'exercice précédent, cette structure montre que l'interdiction des cycles ne découle pas des autres axiomes, même pour les structures finies : elle est indépendante, et il faut l'ajouter.",
+    },
+    {
       id: "t41",
       niveau: 5,
       notions: ["isomorphisme", "ordres"],
@@ -1396,6 +1541,32 @@ export const theories: Chapitre = {
       affirmation: "La multiplication est définissable dans (ℕ, +) par une formule du premier ordre.",
       juste: false,
       pourquoi: "Si elle l'était, la théorie de (ℕ, +, ×), qui est indécidable, se ramènerait à celle de (ℕ, +). Or celle-ci, l'arithmétique de Presburger, est complète et décidable.",
+    },
+    {
+      id: "t77",
+      niveau: 5,
+      notions: ["peano"],
+      type: "deduction",
+      premisses: ["∀x ¬(x < 0)", "∀x∀y(x < s(y) ↔ (x < y ∨ x = y))", "∀x s(x) ≠ 0"],
+      conclusion: "¬(s(0) < s(0))",
+      consigne: "Démontre que 1 n'est pas plus petit que lui-même. Suppose $s(0) < s(0)$ : le second axiome de l'ordre en tire une disjonction ; montre que chacun de ses deux cas mène à une contradiction.",
+      solution: [
+        ["∀x ¬(x < 0)", 0, "hyp"],
+        ["∀x∀y(x < s(y) ↔ (x < y ∨ x = y))", 0, "hyp"],
+        ["∀x s(x) ≠ 0", 0, "hyp"],
+        ["∀y(s(0) < s(y) ↔ (s(0) < y ∨ s(0) = y))", 0, "toutE", 2],
+        ["s(0) < s(0) ↔ (s(0) < 0 ∨ s(0) = 0)", 0, "toutE", 4],
+        ["s(0) < s(0)", 1, "hyp"],
+        ["s(0) < 0 ∨ s(0) = 0", 1, "eqE", 5, 6],
+        ["s(0) < 0", 2, "hyp"],
+        ["¬(s(0) < 0)", 2, "toutE", 1],
+        ["⊥", 2, "nonE", 8, 9],
+        ["s(0) = 0", 2, "hyp"],
+        ["s(0) ≠ 0", 2, "toutE", 3],
+        ["⊥", 2, "nonE", 11, 12],
+        ["⊥", 1, "ouE", 7, { de: 8, a: 10 }, { de: 11, a: 13 }],
+        ["¬(s(0) < s(0))", 0, "nonI", { de: 6, a: 14 }],
+      ],
     },
   ],
 };
