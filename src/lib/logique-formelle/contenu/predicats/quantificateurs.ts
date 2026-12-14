@@ -23,10 +23,20 @@ const sansLicorne: StructureSaisie = {
   predicats: { Licorne: [], Blanche: ["1"] },
 };
 
+/** Quatre villes et deux pays : Paris est la capitale de la France, Rome celle de l'Italie. */
+const capitales: StructureSaisie = {
+  domaine: ["Paris", "Lyon", "Rome", "Milan", "France", "Italie"],
+  predicats: {
+    Ville: ["Paris", "Lyon", "Rome", "Milan"],
+    Pays: ["France", "Italie"],
+    Capitale: [["Paris", "France"], ["Rome", "Italie"]],
+  },
+};
+
 export const quantificateurs: Chapitre = {
   id: "quantificateurs",
   titre: "Les quantificateurs",
-  resume: "∀ et ∃ sur un domaine, leur dualité, les quantificateurs restreints et leurs pièges, l'ordre des quantificateurs, les prédicats vides, la négation d'un énoncé quantifié, ∃!, les écritures des mathématiciens, la lecture en classes, le glissement de quantificateurs.",
+  resume: "∀ et ∃ sur un domaine, leur dualité, les quantificateurs restreints et leurs pièges, « la plupart » et les quantificateurs généralisés, l'ordre des quantificateurs, les prédicats vides, la négation d'un énoncé quantifié, ∃!, les écritures des mathématiciens, la lecture en classes, le glissement de quantificateurs.",
   notions: [
     { id: "sens", nom: "Sens de ∀ et de ∃ sur un domaine" },
     { id: "lectures", nom: "Lectures françaises des quantificateurs" },
@@ -47,6 +57,7 @@ export const quantificateurs: Chapitre = {
     { id: "glissement", nom: "Le glissement de quantificateurs et l'ordre en mathématiques" },
     { id: "binaire", nom: "Les six formules à deux variables" },
     { id: "temoin", nom: "Négation, contraire, témoin et forme négative" },
+    { id: "generalises", nom: "« La plupart » : les quantificateurs généralisés" },
   ],
   sections: [
     {
@@ -56,6 +67,10 @@ export const quantificateurs: Chapitre = {
         {
           b: "p",
           t: "En logique des propositions, « tout homme est mortel » est une phrase indivisible : on ne voit pas qu'elle parle de *chaque* homme. Les **quantificateurs** ouvrent cette phrase. Le chapitre « Le langage du premier ordre » a donné leur écriture et leur syntaxe ; ici, on s'occupe de ce qu'ils *veulent dire*, de ce qu'on peut en faire, et des erreurs que tout le monde commet au début.",
+        },
+        {
+          b: "p",
+          t: "L'idée tient en deux gestes. Pour savoir si « tous les œufs de la boîte sont frais », tu les examines **un par un**, et un seul œuf gâté suffit à rendre la phrase fausse : c'est un **contre-exemple**. Pour savoir si « un œuf de la boîte est fêlé », il suffit d'en **trouver un** : c'est un **témoin**. Les deux quantificateurs ne disent rien de plus. Ils répondent à la question « combien ? » de la façon la plus grossière : **tous**, ou **au moins un**.",
         },
         {
           b: "def",
@@ -78,7 +93,7 @@ export const quantificateurs: Chapitre = {
           titre: "domaine de discours",
           t: [
             "Le **domaine** est l'ensemble des individus dont on parle : les variables le parcourent, et les quantificateurs portent sur lui. Il n'est jamais vide (c'est une convention de la logique classique, qu'on discute plus bas).",
-            "Le chapitre « Structures et vérité » définit tout cela proprement (assignations, satisfaction selon Tarski). Pour l'instant, une image suffit : pour savoir si $∀x φ$ est vraie, on **essaie chaque élément** à la place de $x$ ; pour $∃x φ$, on cherche **un témoin**.",
+            "Le chapitre « Structures et vérité » définit tout cela proprement (assignations, satisfaction selon Tarski). Pour l'instant, les deux gestes de la boîte d'œufs suffisent : pour $∀x φ$, on **essaie chaque élément** à la place de $x$ ; pour $∃x φ$, on cherche **un témoin**.",
           ],
         },
         {
@@ -99,6 +114,15 @@ export const quantificateurs: Chapitre = {
             "∃x(Chat(x) ∧ ¬Noir(x))",
           ],
           legende: "Choisis une formule : le calcul passe élément par élément. Remarque que $∀x Dort(x)$ est fausse à cause du seul animal 4, et que $∃x Noir(x)$ est vraie grâce à 1 (et à 2).",
+        },
+        {
+          b: "ex",
+          titre: "vérifier à la main, élément par élément",
+          t: [
+            "$∀x(Chat(x) → Dort(x))$ se lit « pour tout $x$, si $x$ est un chat, alors $x$ dort ». On passe les quatre animaux. 1 est un chat et dort : l'implication est vraie pour lui ; de même pour 2 et pour 3. 4 n'est pas un chat : l'implication est vraie pour lui, sans qu'on regarde s'il dort (la section « Les quantificateurs restreints » explique pourquoi « tous les chats » s'écrit avec $→$). Aucun animal ne la rend fausse : la formule est **vraie**.",
+            "$∃x(Chat(x) ∧ ¬Noir(x))$ se lit « il existe un $x$ qui est un chat et qui n'est pas noir ». On cherche un témoin : 1 est noir, 2 aussi ; 3 est un chat qui n'est pas noir. On s'arrête là, un témoin suffit : la formule est **vraie**.",
+            "$∀x Dort(x)$ se lit « tout dort ». 1, 2 et 3 dorment, 4 ne dort pas : ce contre-exemple suffit, la formule est **fausse**.",
+          ],
         },
         {
           b: "h",
@@ -136,7 +160,7 @@ export const quantificateurs: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Écritures concurrentes", t: "Chez Russell, $∀x$ s'écrit (*x*) et $∃x$ s'écrit (∃*x*) ; chez Peirce et Schröder, Π*x* et Σ*x*, par analogie avec le produit et la somme (une conjonction et une disjonction généralisées) ; certains manuels écrivent ⋀*x* et ⋁*x*. Ces écritures rappellent qu'un $∀$ est une conjonction généralisée et un $∃$ une disjonction généralisée (voir plus bas « quantificateurs et domaine fini »)." },
+            { titre: "Écritures concurrentes", t: "Russell écrit (*x*) pour $∀x$ et (∃*x*) pour $∃x$. Les autres écritures (Π*x* et Σ*x* chez Peirce et Mitchell, ⋀*x* et ⋁*x*) sont présentées au chapitre « Le langage du premier ordre », section « Conventions d'écriture », et leur histoire au chapitre « Au-delà des propositions ». Toutes rappellent qu'un $∀$ est une conjonction généralisée et un $∃$ une disjonction généralisée (voir plus bas « quantificateurs et domaine fini »)." },
             { titre: "Lectures scolaires traditionnelles", t: "Dans les manuels français de la fin des années 1950 : ⇒ se lit « entraîne », ⇔ « équivaut à », ∀ « quel que soit » ou « pour tout », ∃ « il existe au moins un… tel que »." },
           ],
         },
@@ -174,11 +198,11 @@ export const quantificateurs: Chapitre = {
         {
           b: "piege",
           titre: "∀ n'est pas la conjonction des individus nommés",
-          t: "On pourrait croire que « tout le monde est heureux » s'écrit $H(e) ∧ H(g) ∧ H(m)$, avec Elsa, Gregor et Marybeth. Cette conjonction dit seulement que ces trois-là sont heureux ; elle ne dit rien des personnes qui n'ont pas de nom dans le dictionnaire. Le quantificateur $∀$ est fait pour parler de **tous** les éléments du domaine, nommés ou non.",
+          t: "On pourrait croire que « tout le monde est heureux » s'écrit $H(e) ∧ H(g) ∧ H(m)$, avec Elsa, Gregor et Marybeth. Cette conjonction ne dit rien des personnes sans nom dans le dictionnaire : $∀$ parle de **tous** les éléments du domaine, nommés ou non (la raison de fond est dans la remarque « pourquoi ne pas écrire une longue conjonction ? » du chapitre « Au-delà des propositions »).",
         },
         {
           b: "rem",
-          t: "Cette réduction ne vaut que pour un domaine fini. Une formule est un mot de **longueur finie** : il n'existe pas de conjonction infinie, même quand le domaine est dénombrable, comme ℕ. On peut garder l'image pour l'intuition : sur *x₁, …, xₙ, …*, $∀x P(x)$ se comprend comme « $P(x₁)$ et $P(x₂)$ et … », $∃x P(x)$ comme « … ou … », ce qui aide à retenir que $∀$ commute avec $∧$ et $∃$ avec $∨$ ; mais ce n'est pas une définition. Dans ℕ ou ℝ, $∀$ et $∃$ disent donc **plus** qu'un « et » ou un « ou » ordinaire : ils s'étendent à une totalité ouverte (« tous les chevaux sont des mammifères », même ceux à venir), et c'est ce qui donne au premier ordre sa puissance (et ses limites).",
+          t: "Cette réduction ne vaut que pour un domaine fini. Une formule est un mot de **longueur finie** : il n'existe pas de conjonction infinie, même quand le domaine est dénombrable, comme ℕ. On peut garder l'image pour l'intuition : sur *x₁, …, xₙ, …*, $∀x P(x)$ se comprend comme « $P(x₁)$ et $P(x₂)$ et … », $∃x P(x)$ comme « … ou … », ce qui aide à retenir que $∀$ commute avec $∧$ et $∃$ avec $∨$ ; mais ce n'est pas une définition.",
         },
         {
           b: "rem",
@@ -188,7 +212,10 @@ export const quantificateurs: Chapitre = {
         {
           b: "histoire",
           titre: "faut-il écrire ∀ et ∃ ? un débat français de 1961",
-          t: "Trois positions s'affrontent en 1961 chez des enseignants de mathématiques français. J. Dixmier voudrait interdire les quantificateurs symboliques dans les copies : trop subtils pour les élèves. J.-L. Audirac les tolère comme abréviations expliquées : un symbole est légitime s'il possède une algèbre, c'est-à-dire des règles de manipulation claires. G. Walusinski les promeut : traduire entre le français et les symboles renouvelle l'exercice de thème et de version, et les erreurs que les symboles font commettre révèlent les quantifications cachées de la langue, car les quantificateurs disent tout haut ce que tout le monde pense tout bas.",
+          t: [
+            "Trois positions s'affrontent en 1961 chez des enseignants de mathématiques français. J. Dixmier voudrait interdire les quantificateurs symboliques dans les copies : trop subtils pour les élèves. J.-L. Audirac les tolère comme abréviations expliquées : un symbole est légitime s'il possède une algèbre, c'est-à-dire des règles de manipulation claires. G. Walusinski les promeut : traduire entre le français et les symboles renouvelle l'exercice de thème et de version, et les erreurs que les symboles font commettre révèlent les quantifications cachées de la langue, car les quantificateurs disent tout haut ce que tout le monde pense tout bas.",
+            "Le balancier n'a pas cessé d'osciller. La réforme des « mathématiques modernes », dans les années 1970, fait de la logique un objet d'enseignement explicite ; les programmes des décennies suivantes la réduisent presque à rien ; le programme de seconde de 2009 la réintroduit discrètement, sous le titre « Notations et raisonnement mathématiques » : employer à bon escient « pour tout » et « il existe », repérer les quantifications implicites, notamment dans les implications, sans exiger les symboles $∀$ et $∃$.",
+          ],
         },
         {
           b: "rem",
@@ -276,6 +303,14 @@ export const quantificateurs: Chapitre = {
         },
         {
           b: "rem",
+          titre: "plusieurs contraires, une seule contradictoire",
+          t: [
+            "Une phrase n'a qu'**une** contradictoire, mais elle peut avoir **plusieurs** contraires. « Le feu est rouge » a pour contradictoire « le feu n'est pas rouge », et pour contraires « le feu est vert » et « le feu est orange ». La fausseté d'une phrase n'entraîne donc pas la vérité de l'un de ses contraires : si le feu n'est pas rouge, il n'est pas forcément vert. La langue courante confond volontiers les deux, et c'est de là que viennent la plupart des fausses négations (« aucun » pour nier « tous ») ; la distinction elle-même est posée au chapitre « Les connecteurs, un par un » (définition « contradictoires et contraires »).",
+            "On étend ces mots aux prédicats : deux prédicats sont **contradictoires** quand, dits d'un même sujet, ils forment deux phrases contradictoires. Pour une personne adulte, « marié » et « célibataire » le sont, si « célibataire » veut dire « non marié » ; « grand » et « petit » ne sont que contraires, puisqu'on peut être de taille moyenne. La sémantique lexicale parle d'antonymes complémentaires et d'antonymes graduables (espace « Philosophie », chapitre « Vocabulaire sémantique et sémiotique »).",
+          ],
+        },
+        {
+          b: "rem",
           t: "Ces lois sont classiques. En logique intuitionniste, $¬∀x φ → ∃x ¬φ$ n'est pas démontrable : savoir qu'il est absurde que tout soit $φ$ ne fournit aucun témoin du contraire (voir le chapitre sur cette logique). Ici, tout est classique.",
         },
       ],
@@ -300,6 +335,14 @@ export const quantificateurs: Chapitre = {
         {
           b: "p",
           t: "Pourquoi ces deux connecteurs et pas les autres ? Parce que le quantificateur parcourt **tout le domaine**, y compris les individus qui ne sont pas $F$. Ceux-là ne doivent pas faire échouer un « tous les $F$ » : l'implication, vraie quand l'antécédent est faux, les laisse passer. Et ils ne doivent pas servir de témoin à un « quelque $F$ » : la conjonction, fausse quand l'un de ses termes est faux, les écarte.",
+        },
+        {
+          b: "ex",
+          titre: "le contrôleur du train",
+          t: [
+            "« Tous les voyageurs ont un billet. » Le contrôleur traverse un wagon où il y a aussi des valises et un chien. Devant chaque chose, il se demande : « si c'est un voyageur, a-t-il un billet ? » Une valise n'est pas un voyageur : elle ne met pas la règle en défaut, l'implication est vraie pour elle. Seul un voyageur sans billet rend la phrase fausse : $∀x(Voyageur(x) → Billet(x))$, où $Billet(x)$ dit « $x$ a un billet ».",
+            "« Un voyageur dort. » Il faut trouver quelque chose qui est un voyageur **et** qui dort : $∃x(Voyageur(x) ∧ Dort(x))$. Le chien qui dort ne compte pas. Avec une implication, $∃x(Voyageur(x) → Dort(x))$, n'importe quelle valise, qui n'est pas un voyageur, rendrait l'implication vraie et servirait de faux témoin.",
+          ],
         },
         {
           b: "evaluateur-po",
@@ -370,6 +413,28 @@ export const quantificateurs: Chapitre = {
         },
         {
           b: "h",
+          t: "Et « la plupart » ?",
+        },
+        {
+          b: "p",
+          t: "« Tous », « quelques », « aucun » se ramènent à $∀$ et $∃$ grâce à un connecteur. D'autres déterminants résistent : « la plupart », « plus de la moitié », « beaucoup », « une infinité ». En termes de classes, « la plupart des $F$ sont $G$ » dit que les $F$ qui sont $G$ sont **plus nombreux** que les $F$ qui ne le sont pas. C'est une comparaison de deux nombres, et ni $∀$ ni $∃$ ne savent compter.",
+        },
+        {
+          b: "ex",
+          titre: "aucun connecteur ne convient",
+          t: [
+            "Un village de 100 habitants compte 10 pêcheurs, dont 4 ont un bateau. « La plupart des pêcheurs ont un bateau » est **fausse** : 4 sur 10.",
+            "Essayons l'implication : « pour la plupart des habitants $x$, si $x$ est pêcheur, il a un bateau ». L'implication est vraie pour les 90 non-pêcheurs et pour les 4 pêcheurs qui ont un bateau, soit pour 94 habitants sur 100 : cette lecture est **vraie**, à tort. Les non-pêcheurs, qui rendaient service sous $∀$, faussent ici le compte.",
+            "Essayons la conjonction : « pour la plupart des habitants $x$, $x$ est pêcheur et a un bateau ». Elle est fausse (4 sur 100), mais pour une mauvaise raison : elle le resterait si les 10 pêcheurs avaient tous un bateau, alors que la phrase deviendrait vraie.",
+          ],
+        },
+        {
+          b: "histoire",
+          titre: "les quantificateurs généralisés",
+          t: "Andrzej Mostowski (1957) définit de nouveaux quantificateurs, comme « il existe une infinité de $x$ tels que » ; Per Lindström (1966) les étend aux relations entre plusieurs classes ; Jon Barwise et Robin Cooper (1981) en font l'outil de la sémantique des déterminants de la langue (« la plupart », « exactement trois », « peu de »). Barwise et Cooper énoncent, et l'on a démontré, que « la plupart des $F$ sont $G$ » ne s'obtient pas, même dans les domaines finis, à partir de « la plupart des choses sont… » et des moyens du premier ordre : c'est une relation entre deux classes. A fortiori, « la plupart » ne se définit pas avec $∀$, $∃$ et l'identité. Les limites du premier ordre sont dressées au chapitre « Au-delà des propositions », section « Ce que dit le premier ordre, et ce qu'il ne dit pas » ; le théorème de Lindström, qui explique pourquoi l'on s'en tient pourtant au premier ordre, est au chapitre « Löwenheim-Skolem » du module « Métathéorie ».",
+        },
+        {
+          b: "h",
           t: "Les écritures restreintes des mathématiciens",
         },
         {
@@ -387,6 +452,7 @@ export const quantificateurs: Chapitre = {
             "Avec $∀$ : $→$. Avec $∃$ : $∧$. C'est la règle d'or.",
             "$∀x(Fx ∧ Gx)$ dit que tout est $F$ et $G$ ; $∃x(Fx → Gx)$ est vraie dès qu'un élément n'est pas $F$.",
             "$¬∀x(Fx → Gx) ≡ ∃x(Fx ∧ ¬Gx)$ ; $¬∃x(Fx ∧ Gx) ≡ ∀x(Fx → ¬Gx)$.",
+            "« La plupart des $F$ sont $G$ » compare deux nombres : aucun connecteur ne la ramène à $∀$ ou à $∃$. C'est un quantificateur généralisé.",
           ],
         },
       ],
@@ -431,7 +497,7 @@ export const quantificateurs: Chapitre = {
         },
         {
           b: "p",
-          t: "La tradition issue d'Aristote range les quatre formes « tous les $F$ sont $G$ » ($A$), « aucun $F$ n'est $G$ » ($E$), « quelque $F$ est $G$ » ($I$) et « quelque $F$ n'est pas $G$ » ($O$) dans un **carré** (les lettres sont les voyelles des mots latins « affirmo » pour $A$ et $I$, « nego » pour $E$ et $O$ ; la figure date de la tradition médiévale). Avec la lecture moderne, seules certaines relations du carré survivent.",
+          t: "La tradition issue d'Aristote range les quatre formes « tous les $F$ sont $G$ » ($A$), « aucun $F$ n'est $G$ » ($E$), « quelque $F$ est $G$ » ($I$) et « quelque $F$ n'est pas $G$ » ($O$) dans un **carré** (les lettres sont les voyelles des mots latins « affirmo » pour $A$ et $I$, « nego » pour $E$ et $O$ ; la figure, qu'on ne trouve pas chez Aristote, apparaît chez Apulée puis chez Boèce, qui la lègue au Moyen Âge : voir le chapitre « Le carré logique et l'hexagone » de la syllogistique). Avec la lecture moderne, seules certaines relations du carré survivent.",
         },
         {
           b: "cartes",
@@ -439,7 +505,7 @@ export const quantificateurs: Chapitre = {
             { titre: "Contradictoires ($A$ et $O$, $E$ et $I$)", t: "Toujours vraies, avec ou sans $F$ : $¬∀x(Fx → Gx) ≡ ∃x(Fx ∧ ¬Gx)$, et $¬∃x(Fx ∧ Gx) ≡ ∀x(Fx → ¬Gx)$. Elles ne sont jamais vraies ensemble ni fausses ensemble." },
             { titre: "Contraires ($A$ et $E$)", t: "Traditionnellement : jamais vraies ensemble. Aujourd'hui : $A ∧ E ≡ ∀x ¬Fx$, vraie quand rien n'est $F$. Elles ne sont contraires que s'il y a des $F$." },
             { titre: "Subcontraires ($I$ et $O$)", t: "Traditionnellement : jamais fausses ensemble. Aujourd'hui : $I ∨ O ≡ ∃x Fx$ ; fausses ensemble quand rien n'est $F$." },
-            { titre: "Subalternes ($A$ vers $I$, $E$ vers $O$)", t: "Traditionnellement : si tous sont $G$, certains le sont. Aujourd'hui : $∀x(Fx → Gx) ⊭ ∃x(Fx ∧ Gx)$ ; l'inférence ne redevient valide qu'en ajoutant $∃x Fx$." },
+            { titre: "Subalternes ($A$ vers $I$, $E$ vers $O$)", t: "Traditionnellement : si tous sont $G$, certains le sont. Aujourd'hui : $∀x(Fx → Gx) ⊭ ∃x(Fx ∧ Gx)$ ; l'inférence ne redevient valide qu'en ajoutant $∃x Fx$. Exemple dans ℕ : « tout entier dont le carré vaut 3 est nul » est vraie, faute d'un tel entier ; « un entier dont le carré vaut 3 est nul » est fausse." },
           ],
         },
         {
@@ -475,7 +541,19 @@ export const quantificateurs: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Dès qu'une relation est en jeu, on empile des quantificateurs, et l'ordre compte. Prenons $Aime(x, y)$ : « $x$ aime $y$ ».",
+          t: "Dès qu'une relation est en jeu, on empile des quantificateurs, et l'ordre compte : il dit **qui choisit en premier**.",
+        },
+        {
+          b: "ex",
+          titre: "une clé pour chaque porte, ou un passe-partout",
+          t: [
+            "« Chaque porte de l'immeuble s'ouvre avec une clé » et « une clé ouvre chaque porte de l'immeuble » emploient presque les mêmes mots. La première est vraie dans tout immeuble où l'on n'a perdu aucune clé : chaque porte a **sa** clé. La seconde annonce un **passe-partout**, une même clé pour toutes les portes.",
+            "Avec $Porte(x)$, $Clé(y)$ et $Ouvre(y, x)$ : « $y$ ouvre $x$ », la première s'écrit $∀x(Porte(x) → ∃y(Clé(y) ∧ Ouvre(y, x)))$ et se lit « pour toute porte $x$, il existe une clé $y$ qui ouvre $x$ » : la clé est choisie **après** la porte, elle peut changer d'une porte à l'autre. La seconde s'écrit $∃y(Clé(y) ∧ ∀x(Porte(x) → Ouvre(y, x)))$ et se lit « il existe une clé $y$ telle que, pour toute porte $x$, $y$ ouvre $x$ » : la clé est choisie **avant**, une fois pour toutes.",
+          ],
+        },
+        {
+          b: "p",
+          t: "Avec la relation $Aime(x, y)$ : « $x$ aime $y$ », les quatre façons de combiner un $∀$ et un $∃$ disent quatre choses différentes.",
         },
         {
           b: "cartes",
@@ -525,6 +603,16 @@ export const quantificateurs: Chapitre = {
         },
         {
           b: "ex",
+          titre: "« chaque marin rêve d'un port » : une phrase, deux lectures",
+          t: "La lecture la plus naturelle donne à chaque marin son port : $∀x(Marin(x) → ∃y(Port(y) ∧ Rêve(x, y)))$. Une autre lecture, plus rare, parle d'un même port dont rêvent tous les marins : $∃y(Port(y) ∧ ∀x(Marin(x) → Rêve(x, y)))$. Le français ne tranche pas ; la formule oblige à choisir. La seconde entraîne la première, l'inverse est faux : le marin breton peut rêver de Brest, et le marin grec du Pirée.",
+        },
+        {
+          b: "rem",
+          titre: "une erreur étudiée : lire « ∃ puis ∀ » comme « ∀ puis ∃ »",
+          t: "Ed Dubinsky et Olga Yiparaki (2000) ont soumis à des étudiants des phrases de la vie courante et des énoncés mathématiques à deux quantificateurs. Beaucoup lisent spontanément « pour tout… il existe », même quand l'énoncé dit « il existe… pour tout ». Sur le domaine des réels strictement positifs, « pour tout *a*, il existe *b* plus petit que *a* », $∀x ∃y(y < x)$, est vraie : on prend pour *b* la moitié de *a*. Mais « il existe *b* plus petit que tout *a* », $∃y ∀x(y < x)$, est fausse : en prenant *a* = *b*, on aurait *b* < *b*. Qui lit la seconde comme la première la croit vraie. La langue courante favorise la confusion, parce que le bon sens corrige la phrase : « il y a un professeur pour tous les élèves » s'entend souvent « chaque élève a un professeur ». L'écriture formelle rend l'inversion visible.",
+        },
+        {
+          b: "ex",
           titre: "en mathématiques",
           t: [
             "Dans les entiers naturels, « tout entier a un successeur strictement plus grand » ($∀x ∃y x < y$) est **vrai**, et « il y a un entier plus grand que tous » ($∃y ∀x x < y$) est **faux** : même si $y$ est grand, $y + 1$ l'est plus.",
@@ -568,16 +656,16 @@ export const quantificateurs: Chapitre = {
         {
           b: "piege",
           titre: "« M majore A » n'est pas « A est majoré »",
-          t: "Des étudiants écrivent « *M* est un majorant de *A* » sous la forme *∀x ∈ A, ∃M ∈ ℝ, x ≤ M*. Cette formule dit seulement que chaque élément de *A* est majoré par un réel *M* qui peut dépendre de *x* : c'est vrai de **tout** ensemble de réels. La bonne définition de « *M* majore *A* » est *∀x ∈ A, x ≤ M*, avec *M* libre ; « *A* est majoré » s'écrit *∃M ∈ ℝ, ∀x ∈ A, x ≤ M*, où *M* est liée. Ces étudiants tendent à préférer l'ordre « pour tout… il existe » à « il existe… pour tout » (Dubinsky et Yiparaki), et ignorent que l'ordre change le sens.",
+          t: "Des étudiants écrivent « *M* est un majorant de *A* » sous la forme *∀x ∈ A, ∃M ∈ ℝ, x ≤ M*. Cette formule dit seulement que chaque élément de *A* est majoré par un réel *M* qui peut dépendre de *x* : c'est vrai de **tout** ensemble de réels. La bonne définition de « *M* majore *A* » est *∀x ∈ A, x ≤ M*, avec *M* libre ; « *A* est majoré » s'écrit *∃M ∈ ℝ, ∀x ∈ A, x ≤ M*, où *M* est liée. C'est encore la préférence pour « pour tout… il existe » décrite plus haut (remarque sur Dubinsky et Yiparaki).",
         },
         {
-          b: "cartes",
-          items: [
-            { titre: "∀x ∃y P(x, y) : y dépend de x", t: "Pour celui qui **démontre** l'énoncé, on subit un $x$ arbitraire, puis on choisit $y$ en fonction de $x$. Pour celui qui l'**utilise**, on choisit $x$ et l'on reçoit un $y$." },
-            { titre: "∃y ∀x P(x, y) : y ne dépend pas de x", t: "Le démonstrateur choisit $y$ d'abord, sans voir $x$, et ce $y$ doit convenir pour tous les $x$. L'utilisateur reçoit un $y$ fixé, puis peut l'appliquer à autant de valeurs de $x$ qu'il veut." },
-            { titre: "Illustration", t: "$∀x ∃y(y > x)$ est vraie sur ℕ ($y = x + 1$) ; $∃y ∀x(y > x)$ est fausse, car aucun $y$ ne dépasse tous les $x$." },
-            { titre: "La définition de la limite", t: "« *f(x)* tend vers ℓ quand *x* tend vers *a* » s'écrit avec trois quantificateurs imbriqués, *∀ε > 0, ∃δ > 0, ∀x (|x − a| < δ ⇒ |f(x) − ℓ| < ε)* (voir le chapitre « Raisonnements mathématiques »). Le démonstrateur subit ε, choisit δ, subit *x* ; l'utilisateur, qui sait que la limite est ℓ, choisit ε, subit δ, choisit *x*." },
-          ],
+          b: "p",
+          t: "Pour qui **démontre** un énoncé, *∀x ∃y* se lit : « je subis un $x$ quelconque, puis je choisis un $y$, qui peut dépendre de $x$ » ; *∃y ∀x* : « je choisis $y$ d'abord, et il doit convenir pour tous les $x$ ». Pour qui **utilise** l'énoncé, les rôles s'échangent. Le tableau complet des rôles, avec l'exemple de la limite (le démonstrateur subit ε, choisit δ, subit *x*), est au chapitre « Raisonnements mathématiques », section « Prouver et réfuter un énoncé quantifié ».",
+        },
+        {
+          b: "piege",
+          titre: "un témoin dépend de ce qui le précède",
+          t: "Quand on se sert de « pour tout ε > 0, il existe *N* tel que… », le *N* obtenu pour ε = 1 n'est pas celui qu'on obtient pour ε = 1/2 : il **dépend** de ε, et l'on écrit volontiers *N*(ε) pour ne pas l'oublier. La faute classique consiste à choisir un témoin pour un ε donné, puis à le garder fixe pendant que ε change (en faisant tendre ε vers 0, par exemple) : on raisonne alors comme si l'on savait « il existe *N* tel que, pour tout ε… », bien plus fort que ce qu'on sait. C'est le glissement de quantificateurs (voir plus haut), commis au milieu d'une preuve.",
         },
         {
           b: "piege",
@@ -635,11 +723,28 @@ export const quantificateurs: Chapitre = {
           t: "Les seules implications sont celles-ci, et aucune n'est réversible : $∀x ∀y R$ entraîne $∃x ∀y R$ et $∃y ∀x R$ ; $∃x ∀y R$ entraîne $∀y ∃x R$ ; $∃y ∀x R$ entraîne $∀x ∃y R$ ; ces deux dernières entraînent $∃x ∃y R$. Les deux formules en *∃∀* sont incomparables entre elles, comme les deux formules en *∀∃*.",
         },
         {
+          b: "ex",
+          titre: "les capitales",
+          t: "Avec $Capitale(x, y)$ : « $x$ est la capitale de $y$ », sur un domaine qui mêle des villes et des pays, les formules se lisent aussitôt. « Tout pays a une capitale » est vraie. « Toute ville est la capitale d'un pays » est fausse : Lyon n'est la capitale de rien. « Une ville est la capitale de tous les pays » est fausse aussi. Comme le domaine contient deux sortes d'objets, chaque quantificateur reçoit son prédicat de sorte, $Ville$ ou $Pays$ (voir le chapitre « Traduire en langage du premier ordre », section « La méthode », intertitre « Un seul domaine : l'union des sortes »).",
+        },
+        {
+          b: "evaluateur-po",
+          structure: capitales,
+          formules: [
+            "∀y(Pays(y) → ∃x(Ville(x) ∧ Capitale(x, y)))",
+            "∀x(Ville(x) → ∃y(Pays(y) ∧ Capitale(x, y)))",
+            "∃x(Ville(x) ∧ ∀y(Pays(y) → Capitale(x, y)))",
+            "∃y(Pays(y) ∧ ∀x(Ville(x) → Capitale(x, y)))",
+          ],
+          legende: "Quatre villes et deux pays : Paris est la capitale de la France, Rome celle de l'Italie ; Lyon et Milan ne sont capitales de rien. Seule la première formule est vraie.",
+        },
+        {
           b: "retenir",
           t: [
             "*∀∃* et *∃∀* ne se permutent pas ; *∃∀* entraîne *∀∃*.",
             "*∀∀* et *∃∃* se permutent librement.",
-            "Pour lire un énoncé à plusieurs quantificateurs, lis de gauche à droite : chaque $∃$ peut dépendre des $∀$ qui le précèdent.",
+            "Pour lire un énoncé à plusieurs quantificateurs, lis de gauche à droite : chaque $∃$ peut dépendre des $∀$ qui le précèdent ; un témoin choisi après ε se note *N*(ε).",
+            "Une phrase française ne fixe pas toujours l'ordre (« chaque marin rêve d'un port ») : écris la lecture que tu veux dire.",
           ],
         },
       ],
@@ -656,7 +761,16 @@ export const quantificateurs: Chapitre = {
           b: "liste",
           items: [
             "Un quantificateur universel ne se distribue pas sur une disjonction, ni un existentiel sur une conjonction : « chaque élément est $F$ ou $G$ » est bien plus faible que « tous sont $F$, ou tous sont $G$ ».",
-            "Une implication dont l'antécédent contient un quantificateur est un terrain miné : à cet endroit, $∀$ et $∃$ se **renversent** (le chapitre des lois en donne la raison).",
+            "Une implication dont l'antécédent contient un quantificateur est un terrain miné : à cet endroit, $∀$ et $∃$ se **renversent** (le chapitre des lois en donne la raison). C'est aussi pourquoi « s'il existe un $x$ tel que $P(x)$, alors $Q(x)$ », où le $x$ de la fin reprend celui du début, est un énoncé **universel**, $∀x(P(x) → Q(x))$ (chapitre « Traduire en langage du premier ordre », section « Quelqu'un, personne, un »).",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une parenthèse change tout",
+          t: [
+            "Sur le domaine des personnes, soit $S(x)$ : « $x$ sait réparer la machine », et $l$ : Léa. La formule $∀x S(x) → S(l)$ se lit, portée minimale oblige, $(∀x S(x)) → S(l)$ : « si tout le monde sait réparer la machine, Léa le sait ». C'est une vérité logique : ce qui vaut de tous vaut de Léa.",
+            "La formule $∀x(S(x) → S(l))$ dit tout autre chose : « pour toute personne, si elle sait réparer la machine, Léa le sait », c'est-à-dire « si quelqu'un sait la réparer, Léa le sait », $∃x S(x) → S(l)$. Elle peut être fausse : il suffit que Marc sache et que Léa ne sache pas.",
+            "La négation offre le même contraste : $¬S(m) → S(l)$ (« si Marc ne sait pas, Léa sait ») n'est pas $¬(S(m) → S(l))$ (« Marc sait et Léa ne sait pas »). Dans les deux cas, ce qui change, c'est la partie de la formule que commande l'opérateur, $¬$ ou $∀x$.",
           ],
         },
         {
@@ -667,8 +781,8 @@ export const quantificateurs: Chapitre = {
           b: "piege",
           titre: "trois raisons de rétablir le ∀",
           t: [
-            "En mathématiques, on écrit souvent « si $P(x)$ alors $Q(x)$ » sans quantificateur. Comme proposition ouverte, elle n'a pas de valeur de vérité, et l'élève qui refuse d'y répondre n'a pas tort. Faire « comme s'il y avait un pour tout » est pourtant la bonne pratique, pour trois raisons.",
-            "**Nier** : il faut écrire « il existe $x$ tel que $P(x)$ et non $Q(x)$ », ce qu'on ne voit que si $∀$ est explicite. **Le domaine** : « si *x*² ≥ 4 alors *x* ≥ 2 » est vraie quand *x* parcourt ℝ₊ et fausse sur ℝ (*x* = −3). **La portée** du quantificateur omis peut changer le sens, comme dans l'exemple suivant. La pratique implicite concerne surtout les implications : on explicite « pour tout » plus volontiers dans « il n'existe pas… ».",
+            "Une implication écrite sans quantificateur, « si $P(x)$ alors $Q(x)$ », se lit comme précédée d'un « pour tout » : c'est une convention d'écriture des mathématiciens, expliquée au chapitre « Variables libres et liées, substitution », section « Formules closes et formules ouvertes ». Il vaut la peine de rétablir ce $∀$, pour trois raisons.",
+            "**Nier** : la négation est « il existe $x$ tel que $P(x)$ et non $Q(x)$ », ce qu'on ne voit que si $∀$ est explicite. **Le domaine** : la valeur de l'énoncé dépend de l'ensemble que parcourt $x$ (exemple « si *x*² > 1 alors *x* > 1 », dans la même section). **La portée** du quantificateur omis peut changer le sens, comme dans l'exemple suivant.",
           ],
         },
         {
@@ -712,7 +826,7 @@ export const quantificateurs: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Savoir nier un énoncé, c'est savoir ce qu'il faut montrer pour le **réfuter**. C'est la compétence centrale des preuves de mathématiques (contre-exemple, absurde). La méthode est mécanique : on **pousse la négation vers l'intérieur** en appliquant, de l'extérieur vers l'intérieur, la bonne loi à chaque étape.",
+          t: "Savoir nier un énoncé, c'est savoir ce qu'il faut montrer pour le **réfuter**. Pour nier « tous les trains de ce matin sont à l'heure », demande-toi ce qui la rendrait fausse : un seul train en retard suffit. La négation est donc « au moins un train de ce matin est en retard », et non « tous les trains de ce matin sont en retard », qui en dit bien plus. C'est la compétence centrale des preuves de mathématiques (contre-exemple, absurde). La méthode est mécanique : on **pousse la négation vers l'intérieur** en appliquant, de l'extérieur vers l'intérieur, la bonne loi à chaque étape.",
         },
         {
           b: "cartes",
@@ -748,7 +862,7 @@ export const quantificateurs: Chapitre = {
         {
           b: "piege",
           titre: "nier « tous… ne… pas »",
-          t: "« Tous les élèves ne sont pas venus » est ambigu en français : « pas tous » ($¬∀x(Élève(x) → Vient(x))$) ou « aucun » ($∀x(Élève(x) → ¬Vient(x))$) ? L'ambiguïté vient de la portée de la négation par rapport à « tous ». Ne nie jamais « en passant le $¬$ devant le prédicat » sans décider ; le chapitre de traduction y revient.",
+          t: "« Tous les élèves ne sont pas venus » est ambigu en français : « pas tous » ($¬∀x(Élève(x) → Vient(x))$) ou « aucun » ($∀x(Élève(x) → ¬Vient(x))$) ? L'ambiguïté vient de la portée de la négation par rapport à « tous ». Ne nie jamais « en passant le $¬$ devant le prédicat » sans décider ; le chapitre « Traduire en langage du premier ordre » y revient, section « Ambiguïtés de portée ».",
         },
         {
           b: "ex",
@@ -786,7 +900,7 @@ export const quantificateurs: Chapitre = {
         {
           b: "ex",
           titre: "nier la convergence d'une suite",
-          t: "« (*uₙ*) converge vers ℓ » s'écrit *∀ε > 0, ∃N ∈ ℕ, ∀n ∈ ℕ (n ≥ N → |uₙ − ℓ| < ε)* ; le ∀*n* est souvent omis à l'écrit. On échange chaque quantificateur et l'on nie l'intérieur : *∃ε > 0, ∀N ∈ ℕ, ∃n ∈ ℕ (n ≥ N ∧ |uₙ − ℓ| ≥ ε)*. En français : il existe un écart ε tel que, aussi loin qu'on aille, la suite le dépasse encore. Si l'on oublie le ∀*n* sous-entendu, on ne sait plus d'où vient le « il existe *n* » de la négation.",
+          t: "« (*uₙ*) converge vers ℓ » s'écrit *∀ε > 0, ∃N ∈ ℕ, ∀n ∈ ℕ (n ≥ N → |uₙ − ℓ| < ε)*. On échange chaque quantificateur et l'on nie l'intérieur : *∃ε > 0, ∀N ∈ ℕ, ∃n ∈ ℕ (n ≥ N ∧ |uₙ − ℓ| ≥ ε)*. En français : il existe un écart ε tel que, aussi loin qu'on aille, la suite le dépasse encore. Le ∀*n* est souvent omis à l'écrit, et l'on ne sait plus alors d'où vient le « il existe *n* » de la négation : voir le chapitre « Raisonnements mathématiques », piège « la définition de la limite d'une suite, écrite avec un ∀ caché ».",
         },
         {
           b: "rem",
@@ -804,6 +918,7 @@ export const quantificateurs: Chapitre = {
           t: [
             "Pour nier $∀x P(x)$, on fait **deux** choses : $∀$ devient $∃$ **et** $P$ devient $¬P$. Écrire $∃x P(x)$ ne nie pas $∀x P(x)$ : les deux peuvent être vraies ensemble (tous les entiers naturels sont ≥ 0, et il en existe un qui l'est). Écrire $∀x ¬P(x)$ ne la nie pas non plus : c'est le **contraire**, plus fort, et les deux peuvent être fausses ensemble (« tous les chats dorment » et « aucun chat ne dort » sont fausses si certains dorment seulement). Test : une négation et sa phrase ne sont **jamais vraies ensemble ni fausses ensemble**.",
             "Il faut aussi distinguer la **négation** d'une phrase (vraie exactement quand l'autre est fausse), son **contraire** (incompatible, mais pas exclusif d'une troisième possibilité) et une simple **forme négative** (une phrase où figure « ne… pas », qui n'est pas forcément la négation). « Tous les chats ne sont pas gris » est une forme négative ambiguë ; « aucun chat n'est gris » est le contraire de « tous les chats sont gris » ; sa négation est « il existe au moins un chat qui n'est pas gris ».",
+            "Même faux ami en analyse : « lim *uₙ* ≠ ℓ » suppose que la limite existe, et n'est donc pas la négation de « lim *uₙ* = ℓ » (les deux sont fausses pour une suite qui ne converge pas) ; voir le chapitre « Raisonnements mathématiques », section « Nier un énoncé mathématique ».",
           ],
         },
         {
@@ -913,7 +1028,7 @@ export const quantificateurs: Chapitre = {
       options: [
         { t: "Aucun élève n'a réussi.", pourquoi: "Trop fort : elle exige que personne n'ait réussi. Or la négation de « tous ont réussi » est déjà vraie quand un seul a échoué, même si tous les autres ont réussi." },
         { t: "Au moins un élève n'a pas réussi.", juste: true, pourquoi: "C'est $¬∀x(Élève(x) → Réussi(x)) ≡ ∃x(Élève(x) ∧ ¬Réussi(x))$ : un seul contre-exemple suffit à réfuter un « tous »." },
-        { t: "Tous les élèves ont échoué.", pourquoi: "C'est la même erreur que la première : on a nié le prédicat mais pas changé de quantificateur." },
+        { t: "Tous les élèves ont échoué.", pourquoi: "C'est la même erreur que « aucun élève n'a réussi » : on a nié le prédicat sans changer de quantificateur. On obtient le contraire, trop fort." },
         { t: "Au moins un élève a réussi.", pourquoi: "Cette phrase est compatible avec la phrase de départ (si tous ont réussi, au moins un a réussi), elle n'en est donc pas la négation." },
       ],
     },
@@ -969,6 +1084,15 @@ export const quantificateurs: Chapitre = {
         { t: "Que les classes des $F$ et des $G$ sont égales.", pourquoi: "Ce serait $∀x(Fx ↔ Gx)$." },
         { t: "Que les classes des $F$ et des $G$ sont disjointes.", pourquoi: "Disjointes veut dire intersection vide : $¬∃x(Fx ∧ Gx)$." },
       ],
+    },
+    {
+      id: "q82",
+      niveau: 1,
+      notions: ["temoin", "carre"],
+      type: "vraifaux",
+      affirmation: "Si « le feu est rouge » est fausse, alors « le feu est vert » est vraie.",
+      juste: false,
+      pourquoi: "« Le feu est vert » est un contraire de « le feu est rouge », non sa contradictoire : le feu peut être orange, ou éteint. La fausseté d'une phrase n'entraîne que la vérité de sa contradictoire, « le feu n'est pas rouge ».",
     },
     {
       id: "q37",
@@ -1130,6 +1254,69 @@ export const quantificateurs: Chapitre = {
       affirmation: "Pour une fonction $f$ de ℝ dans ℝ, l'énoncé $∃y ∀x(y = f(x))$ n'est vrai que si $f$ est constante.",
       juste: true,
       pourquoi: "Un même $y$ doit être égal à $f(x)$ pour tous les $x$ : $f$ prend toujours la valeur $y$. À l'inverse, $∀x ∃y(y = f(x))$ est vrai de toute fonction ($y = f(x)$ dépend de $x$).",
+    },
+    {
+      id: "q83",
+      niveau: 2,
+      notions: ["temoin", "carre"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquelles de ces phrases sont des **contraires** de « Léa est à Paris » (incompatibles avec elle, sans en être la négation) ?",
+      options: [
+        { t: "Léa est à Lyon.", juste: true, pourquoi: "On ne peut pas être à Paris et à Lyon au même moment ; mais les deux phrases peuvent être fausses ensemble, si Léa est à Rome : ce sont des contraires." },
+        { t: "Léa est à Marseille.", juste: true, pourquoi: "Même raisonnement : incompatible avec « Léa est à Paris », et fausse en même temps qu'elle si Léa est ailleurs. Une phrase peut avoir ainsi beaucoup de contraires." },
+        { t: "Léa n'est pas à Paris.", pourquoi: "C'est la contradictoire : exactement l'une des deux phrases est vraie. Une phrase n'a qu'une contradictoire, à l'équivalence près." },
+        { t: "Léa est en France.", pourquoi: "Elle est compatible avec « Léa est à Paris », qui l'entraîne même : ce n'est ni un contraire ni la contradictoire." },
+      ],
+    },
+    {
+      id: "q84",
+      niveau: 2,
+      notions: ["vide", "carre"],
+      type: "vraifaux",
+      affirmation: "Dans ℕ, l'énoncé « pour tout entier *n*, si *n*² = 3, alors *n* = 0 » est vrai.",
+      juste: true,
+      pourquoi: "Aucun entier n'a pour carré 3 : l'antécédent est faux pour chaque *n*, donc l'implication est vraie pour chacun. En revanche, « il existe un entier *n* tel que *n*² = 3 et *n* = 0 » est faux : on ne passe pas de « tous » à « quelques » sans savoir qu'il existe des entiers dont le carré vaut 3.",
+    },
+    {
+      id: "q85",
+      niveau: 2,
+      notions: ["generalises", "restreints"],
+      type: "vraifaux",
+      affirmation: "« Pour la plupart des habitants *x*, si *x* est pêcheur, *x* a un bateau » dit la même chose que « la plupart des pêcheurs ont un bateau ».",
+      juste: false,
+      pourquoi: "Les non-pêcheurs rendent l'implication vraie. Dans un village où les pêcheurs sont rares, la première phrase est donc vraie même si presque aucun pêcheur n'a de bateau. « La plupart des pêcheurs » compare les pêcheurs qui ont un bateau à ceux qui n'en ont pas ; l'implication ne fait pas cette comparaison.",
+    },
+    {
+      id: "q92",
+      niveau: 2,
+      notions: ["binaire", "ordre"],
+      type: "modele",
+      structure: capitales,
+      formule: "∀x(Ville(x) → ∃y(Pays(y) ∧ Capitale(x, y)))",
+      explication: "La formule dit que toute ville est la capitale d'un pays. Lyon (ou Milan) en est un contre-exemple : elle est fausse. L'autre ordre, « tout pays a une capitale », est vrai dans cette structure.",
+    },
+    {
+      id: "q94",
+      niveau: 2,
+      notions: ["portee"],
+      type: "validite",
+      premisses: [],
+      conclusion: "∀x S(x) → S(l)",
+      consigne: "Le quantificateur ne commande que $S(x)$ : la formule se lit $(∀x S(x)) → S(l)$. Est-elle vraie dans toute structure ?",
+    },
+    {
+      id: "q96",
+      niveau: 2,
+      notions: ["sens", "implicite"],
+      type: "qcm",
+      question: "On complète « … réel *x*, *x*² ≥ *x* » par « pour tout » ou par « il existe ». Quel choix donne un énoncé vrai ?",
+      options: [
+        { t: "« Il existe » seulement : *x* = 2 convient, mais *x* = 1/2 réfute « pour tout ».", juste: true, pourquoi: "4 ≥ 2 fournit un témoin ; 1/4 < 1/2 est un contre-exemple à l'énoncé universel." },
+        { t: "« Pour tout » : un carré est toujours plus grand que le nombre.", pourquoi: "C'est faux entre 0 et 1 : (1/2)² = 1/4 est plus petit que 1/2." },
+        { t: "Les deux conviennent.", pourquoi: "« Pour tout » est faux à cause de *x* = 1/2 ; seul « il existe » donne un énoncé vrai." },
+        { t: "Aucun ne convient.", pourquoi: "*x* = 2 (ou *x* = 0) rend vrai l'énoncé avec « il existe »." },
+      ],
     },
     {
       id: "q15",
@@ -1415,6 +1602,85 @@ export const quantificateurs: Chapitre = {
       pourquoi: "Elle peut se lire *∀y ∃x (x² = y)* (tout réel positif a une racine carrée : vrai) ou *∃x ∀y (x² = y)* (un réel dont le carré vaut tous les réels positifs : faux). Le remède est de placer les quantificateurs devant, dans l'ordre voulu.",
     },
     {
+      id: "q86",
+      niveau: 3,
+      notions: ["generalises", "restreints"],
+      type: "nombre",
+      question: "Un club de 50 membres compte 20 nageurs, dont 8 savent plonger. Pour combien de membres l'implication « s'il nage, il sait plonger » est-elle vraie ?",
+      reponse: 38,
+      pourquoi: "Elle est vraie pour les 30 membres qui ne nagent pas (antécédent faux) et pour les 8 nageurs qui plongent : 38 sur 50, la plupart des membres. Pourtant « la plupart des nageurs savent plonger » est fausse : 8 sur 20. C'est pourquoi « la plupart » ne se traduit pas avec $→$.",
+    },
+    {
+      id: "q88",
+      niveau: 3,
+      notions: ["ordre", "lectures"],
+      type: "formaliser",
+      phrase: "Une clé ouvre toutes les portes de l'immeuble (un passe-partout).",
+      dictionnaire: { Clé: "x est une clé", Porte: "x est une porte de l'immeuble", Ouvre: "x ouvre y" },
+      attendue: "∃y(Clé(y) ∧ ∀x(Porte(x) → Ouvre(y, x)))",
+      explication: "La clé est choisie avant les portes : $∃$ en tête. « Chaque porte s'ouvre avec une clé » mettrait le $∀$ en tête, et serait bien plus faible.",
+    },
+    {
+      id: "q89",
+      niveau: 3,
+      notions: ["ordre"],
+      type: "formaliser",
+      phrase: "Chaque marin rêve d'un port (chacun du sien, éventuellement).",
+      dictionnaire: { Marin: "x est un marin", Port: "x est un port", Rêve: "x rêve de y" },
+      attendue: "∀x(Marin(x) → ∃y(Port(y) ∧ Rêve(x, y)))",
+    },
+    {
+      id: "q90",
+      niveau: 3,
+      notions: ["ordre", "glissement"],
+      type: "contremodele",
+      vraies: ["∀x(Marin(x) → ∃y(Port(y) ∧ Rêve(x, y)))"],
+      fausses: ["∃y(Port(y) ∧ ∀x(Marin(x) → Rêve(x, y)))"],
+      tailleMax: 4,
+      consigne: "Construis une situation où chaque marin rêve d'un port, sans qu'un même port fasse rêver tous les marins. Deux marins et deux ports suffisent.",
+    },
+    {
+      id: "q91",
+      niveau: 3,
+      notions: ["ordre", "glissement"],
+      type: "vraifaux",
+      affirmation: "Sur le domaine des réels strictement positifs, $∃y ∀x(y < x)$ est vraie, puisqu'il y a des réels positifs aussi petits qu'on veut.",
+      juste: false,
+      pourquoi: "« Aussi petits qu'on veut » dit $∀x ∃y(y < x)$ : pour chaque *a*, un *b* plus petit, qui dépend de *a* (sa moitié). $∃y ∀x(y < x)$ demande un même *b* plus petit que **tous** les *a*, y compris *b* lui-même : impossible, puisque *b* < *b* est faux. C'est l'inversion étudiée par Dubinsky et Yiparaki.",
+    },
+    {
+      id: "q93",
+      niveau: 3,
+      notions: ["binaire", "restreints"],
+      type: "formaliser",
+      phrase: "Tout pays a une capitale.",
+      consigne: "Le domaine contient des villes et des pays : garde les prédicats de sorte.",
+      dictionnaire: { Ville: "x est une ville", Pays: "x est un pays", Capitale: "x est la capitale de y" },
+      attendue: "∀y(Pays(y) → ∃x(Ville(x) ∧ Capitale(x, y)))",
+    },
+    {
+      id: "q95",
+      niveau: 3,
+      notions: ["portee"],
+      type: "validite",
+      premisses: [],
+      conclusion: "∀x(S(x) → S(l))",
+      consigne: "Cette fois, $∀x$ commande toute l'implication : « si quelqu'un sait réparer la machine, Léa le sait ». Si la formule n'est pas valide, construis une structure où elle est fausse.",
+    },
+    {
+      id: "q97",
+      niveau: 3,
+      notions: ["sens", "implicite"],
+      type: "qcm",
+      question: "On complète « … entier relatif *n*, *n*² ≥ *n* » par « pour tout » ou par « il existe ». Les deux donnent un énoncé vrai : lequel faut-il choisir ?",
+      options: [
+        { t: "« Pour tout » : l'énoncé est vrai de chaque entier, et c'est le plus informatif.", juste: true, pourquoi: "Pour *n* ≤ 0, *n*² ≥ 0 ≥ *n* ; pour *n* ≥ 1, *n*² = *n* × *n* ≥ *n*. L'énoncé universel entraîne l'existentiel (le domaine n'est pas vide) et en dit davantage : c'est lui qu'on attend quand on demande de compléter." },
+        { t: "« Il existe » : c'est plus prudent.", pourquoi: "L'énoncé est vrai, mais il dit moins que ce qu'on sait : *n* = 0 suffit à le rendre vrai, et il ne dit rien des autres entiers." },
+        { t: "Les deux disent la même chose, puisqu'ils sont vrais tous les deux.", pourquoi: "Deux énoncés vrais ne sont pas pour autant équivalents : « pour tout » entraîne « il existe », pas l'inverse." },
+        { t: "Aucun, car l'inégalité est fausse pour les entiers négatifs.", pourquoi: "Pour *n* = −3, *n*² = 9 ≥ −3 : un carré est positif, donc plus grand que tout nombre négatif." },
+      ],
+    },
+    {
       id: "q25",
       niveau: 4,
       notions: ["restreints", "negation"],
@@ -1586,6 +1852,41 @@ export const quantificateurs: Chapitre = {
       ],
     },
     {
+      id: "q87",
+      niveau: 4,
+      notions: ["generalises"],
+      type: "qcm",
+      question: "Pourquoi « la plupart des élèves ont réussi » ne s'écrit-elle pas avec $∀$, $∃$ et un connecteur ?",
+      options: [
+        { t: "Parce qu'elle compare le nombre des élèves qui ont réussi à celui des élèves qui ont échoué, et que $∀$ et $∃$ ne comptent pas.", juste: true, pourquoi: "« La plupart » est une relation entre deux classes, dont on compare les tailles : c'est un quantificateur généralisé, qui ne se définit pas au premier ordre, même sur un domaine fini." },
+        { t: "Parce qu'il faudrait un domaine infini.", pourquoi: "La difficulté est la même dans une classe de trente élèves : il s'agit de comparer deux nombres, ce que $∀$ et $∃$ ne font pas." },
+        { t: "Parce qu'il suffit d'écrire $∀x(Élève(x) → Réussi(x))$ : « la plupart » est une façon polie de dire « tous ».", pourquoi: "« La plupart » laisse place à des échecs : la formule universelle est fausse dès qu'un élève échoue, alors que « la plupart des élèves ont réussi » peut rester vraie." },
+        { t: "Parce que « la plupart » est une modalité, comme « nécessairement ».", pourquoi: "« La plupart » porte sur des individus (les élèves), non sur des situations possibles : c'est un déterminant, comme « tous » ou « quelques »." },
+      ],
+    },
+    {
+      id: "q98",
+      niveau: 4,
+      notions: ["pieges-restreints", "negation"],
+      type: "qcm",
+      question: "Peut-on compléter l'énoncé *∃x ∈ ℝ (x² ≠ 36 → …)* par une condition qui le rende **faux** ?",
+      options: [
+        { t: "Non : avec *x* = 6, l'antécédent *x*² ≠ 36 est faux, donc l'implication est vraie, quelle que soit la condition.", juste: true, pourquoi: "C'est le piège de $∃$ avec $→$ : un seul élément qui rend l'antécédent faux sert de témoin. L'énoncé équivaut à *∃x (x² = 36) ∨ ∃x (…)*, dont le premier terme est vrai." },
+        { t: "Oui : il suffit que la condition soit toujours fausse.", pourquoi: "Même alors, *x* = 6 rend l'antécédent faux et l'implication vraie : l'énoncé reste vrai." },
+        { t: "Oui : il suffit que la condition soit *x*² = 36.", pourquoi: "L'implication *x*² ≠ 36 → *x*² = 36 équivaut alors à *x*² = 36, qui est vraie pour *x* = 6 : l'énoncé est vrai." },
+        { t: "Non, parce qu'un énoncé existentiel est toujours vrai.", pourquoi: "*∃x ∈ ℝ (x² = −1)* est faux. Ici, c'est la forme « $∃$ avec $→$ » qui rend l'énoncé vrai, non le seul $∃$." },
+      ],
+    },
+    {
+      id: "q99",
+      niveau: 4,
+      notions: ["ordre", "glissement"],
+      type: "vraifaux",
+      affirmation: "Si l'on sait que « pour tout ε > 0, il existe *N* tel que… », on peut fixer un *N* une fois pour toutes et le garder pour tous les ε.",
+      juste: false,
+      pourquoi: "Le *N* est choisi **après** ε et dépend de lui (on le note *N*(ε)) : celui qui convient pour ε = 1 peut ne pas convenir pour ε = 1/100. Garder le même *N* pour tous les ε, c'est passer de « pour tout ε, il existe *N* » à « il existe *N* tel que, pour tout ε » : un glissement de quantificateurs.",
+    },
+    {
       id: "q33",
       niveau: 5,
       notions: ["dualite", "negation"],
@@ -1622,7 +1923,7 @@ export const quantificateurs: Chapitre = {
         { t: "Aucun étudiant ne triche.", juste: true, pourquoi: "C'est la lecture directe de « il n'y a pas d'étudiant qui triche »." },
         { t: "Tout étudiant triche.", pourquoi: "Elle dit tout autre chose : $∀x(Étudiant(x) → Triche(x))$, que tout étudiant triche." },
         { t: "Certains étudiants ne trichent pas.", pourquoi: "Cette phrase dit $∃x(Étudiant(x) ∧ ¬Triche(x))$ : elle est compatible avec des étudiants qui trichent." },
-        { t: "Il y a quelqu'un qui ne triche pas, et c'est un étudiant.", pourquoi: "C'est la même phrase que la précédente, avec les mêmes limites." },
+        { t: "Il y a quelqu'un qui ne triche pas, et c'est un étudiant.", pourquoi: "Elle dit, comme « certains étudiants ne trichent pas », $∃x(Étudiant(x) ∧ ¬Triche(x))$ : compatible avec des étudiants qui trichent, ce n'est pas « aucun »." },
       ],
     },
     {
