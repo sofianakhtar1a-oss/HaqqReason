@@ -54,15 +54,15 @@ export const atomes: Chapitre = {
           b: "def",
           titre: "atome (simple)",
           t: [
-            "Un **atome** (ou **simple**) est une chose qui n'a aucune partie propre : $At(x)$ abrège $∀u(P(u, x) → u = x)$.",
-            "Le mot ne désigne pas les atomes de la physique : un atome méréologique est ce qui est sans partie *pour la théorie*, qu'il soit petit ou grand, ponctuel ou étendu.",
+            "Un **atome** (ou **simple**) est une chose qui n'a aucune partie propre : $At(x)$ abrège $∀u(P(u, x) → u = x)$, qu'on lit « toute partie de $x$ est $x$ lui-même ».",
+            "Le mot ne désigne pas les atomes de la physique : un atome méréologique est ce qui est sans partie *pour la théorie*, qu'il soit petit ou grand, ponctuel ou étendu. Dans une théorie des constructions en Lego, par exemple, chaque brique est un atome : on ne compte pas ses morceaux de plastique.",
           ],
         },
         {
           b: "cartes",
           items: [
             { titre: "L'atomisme", t: "$∀x∃y(At(y) ∧ P(y, x))$ : toute chose a un atome pour partie. Pas de descente sans fin." },
-            { titre: "Le gunk", t: "$∀x∃y Pp(y, x)$ : toute chose a une partie propre. Aucune chose n'est un atome : la descente ne s'arrête jamais. Le mot est de Lewis (*Parts of Classes*, 1991) : le gunk est une « matière sans grain »." },
+            { titre: "Le gunk", t: "$∀x∃y Pp(y, x)$ : toute chose a une partie propre. Aucune chose n'est un atome : la descente ne s'arrête jamais, comme un segment de droite a une moitié, qui a elle-même une moitié, et ainsi sans fin. Le mot est de Lewis (*Parts of Classes*, 1991) : le gunk est une « matière sans grain »." },
             { titre: "Le monde mixte", t: "Rien n'interdit un monde où certaines choses ont des atomes et d'autres sont du gunk. L'atomisme et le gunk sont donc **contraires** (ils ne sont pas vrais ensemble dès qu'il y a une chose) mais non **contradictoires** : un monde mixte les rend tous deux faux." },
           ],
         },
@@ -169,7 +169,7 @@ export const atomes: Chapitre = {
           b: "thm",
           nom: "GEM ne tranche pas",
           t: "Ni l'atomisme ni le gunk ne sont des théorèmes de GEM. Plus précisément, GEM + atomisme et GEM + gunk sont tous deux consistants.",
-          preuve: "GEM + atomisme a le modèle à trois atomes. Pour GEM + gunk, on prend l'algèbre de Boole des **ouverts réguliers** de la droite réelle (un ouvert est régulier quand il est l'intérieur de son adhérence), privée de son zéro (l'ouvert vide) : c'est une algèbre de Boole complète sans atome, et par le théorème de Tarski un modèle de GEM. Une chose y est un ouvert régulier non vide, par exemple un intervalle ouvert ; on peut toujours en prendre une moitié.",
+          preuve: "GEM + atomisme a le modèle à trois atomes. Pour GEM + gunk, on prend l'algèbre de Boole des **ouverts réguliers** de la droite réelle (un ouvert est régulier quand il est l'intérieur de son adhérence), privée de son zéro (l'ouvert vide) : c'est une algèbre de Boole complète sans atome, et par le théorème de Tarski un modèle de GEM. Une chose y est un ouvert régulier non vide, par exemple un intervalle ouvert ; on peut toujours en prendre une moitié. (Un ouvert régulier n'a pas de « fente » : la réunion de ]0, 1[ et de ]1, 2[ n'est pas régulière, car il lui manque le point 1 ; dans ce modèle, la fusion de ]0, 1[ et de ]1, 2[ est ]0, 2[ tout entier.)",
         },
         {
           b: "h",
@@ -320,6 +320,12 @@ export const atomes: Chapitre = {
       { t: "Une chose qui n'est partie de rien.", pourquoi: "Ce serait un sommet, non un atome." },
       { t: "Une chose disjointe de tout le reste.", pourquoi: "Un atome est une partie de bien des choses." },
     ] },
+    { id: "at21", niveau: 1, notions: ["atome"], type: "qcm", question: "Que dit la formule $∀u(P(u, a) → u = a)$ ?", options: [
+      { t: "Toute partie de $a$ est $a$ lui-même : $a$ est un atome.", juste: true, pourquoi: "« Pour toute chose $u$, si $u$ est une partie de $a$, alors $u$ est $a$ » : $a$ n'a pas de partie propre." },
+      { t: "$a$ est une partie de toute chose.", pourquoi: "Ce serait $∀u P(a, u)$." },
+      { t: "$a$ n'a aucune partie.", pourquoi: "$a$ a au moins une partie, lui-même : la partie au sens large est réflexive." },
+      { t: "Il existe une chose égale à $a$.", pourquoi: "Ce serait $∃u(u = a)$, toujours vrai ; la formule dit beaucoup plus." },
+    ] },
     { id: "t05", niveau: 1, notions: ["atome"], type: "modele", structure: sept, formule: `∃x ${At("x")}`, consigne: "Dans les sept parties non vides de trois atomes, y a-t-il un atome ?" },
     { id: "t10", niveau: 1, notions: ["gunk"], type: "qcm", question: "Qui a introduit le mot « gunk » en méréologie ?", options: [
       { t: "David Lewis, dans *Parts of Classes* (1991)", juste: true, pourquoi: "Il désigne ainsi une matière dont toute partie a elle-même des parties." },
@@ -444,6 +450,12 @@ export const atomes: Chapitre = {
       { t: "Parce qu'elle nie l'existence de l'espace.", pourquoi: "Elle décrit l'espace, par des régions." },
       { t: "Parce qu'elle admet des atomes de volume nul.", pourquoi: "Ce serait des points." },
       { t: "Parce qu'elle rejette la transitivité.", pourquoi: "Elle la conserve." },
+    ] },
+    { id: "at22", niveau: 4, notions: ["topologie", "gunk"], type: "qcm", question: "Dans le modèle des ouverts réguliers de la droite réelle, quelle est la fusion des intervalles ]0, 1[ et ]1, 2[ ?", options: [
+      { t: "L'intervalle ]0, 2[ tout entier.", juste: true, pourquoi: "La fusion est le plus petit ouvert régulier qui contient les deux intervalles : la « fente » au point 1 est bouchée." },
+      { t: "La réunion ]0, 1[ ∪ ]1, 2[.", pourquoi: "Elle n'est pas un ouvert régulier : il lui manque le point 1, elle n'est donc pas une chose de ce modèle." },
+      { t: "L'intervalle fermé [0, 2].", pourquoi: "Un intervalle fermé n'est pas un ouvert : ce n'est pas une chose de ce modèle." },
+      { t: "Elle n'existe pas, car les deux intervalles sont disjoints.", pourquoi: "Dans GEM, deux choses quelconques ont une fusion, disjointes ou non ; c'est le produit qui manque aux choses disjointes." },
     ] },
     { id: "at07", niveau: 4, notions: ["bases"], type: "qcm", question: "Dans un système à base $F$ (SF6 et SF7), les objets de base sont-ils nécessairement des atomes ?", options: [
       { t: "Non : ils peuvent être eux-mêmes divisibles, la base n'étant qu'un repère d'identité.", juste: true, pourquoi: "La base joue le rôle des atomes pour l'extensionnalité sans être une dernière étape." },

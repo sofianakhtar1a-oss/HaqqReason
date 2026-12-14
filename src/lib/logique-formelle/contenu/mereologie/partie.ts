@@ -33,6 +33,8 @@ export const partie: Chapitre = {
   resume:
     "D'où vient la méréologie, quelle différence elle fait avec la théorie des ensembles ; la relation de partie P, la partie propre, le chevauchement, la disjonction ; le choix de la primitive ; les premières propriétés de la partie chez Fakhr al-Dīn al-Rāzī.",
   notions: [
+    { id: "lecture", nom: "Lire les formules : variables, noms, connecteurs, quantificateurs ; la structure comme petit monde" },
+    { id: "vocab-relations", nom: "Réflexive, symétrique, antisymétrique, transitive : décrire une relation ; l'ordre partiel" },
     { id: "ambigu", nom: "Les sens du mot « partie » ; partie et appartenance" },
     { id: "histoire", nom: "Husserl, Leśniewski, Leonard et Goodman" },
     { id: "ensembles", nom: "Classe collective et classe distributive" },
@@ -64,7 +66,7 @@ export const partie: Chapitre = {
         },
         {
           b: "p",
-          t: "Elle se présente comme une **théorie du premier ordre** dont l'unique relation primitive est (en général) la relation de partie, notée $P$. Tu connais déjà le langage utilisé (voir la logique des prédicats) : ce chapitre n'apporte aucun symbole nouveau, seulement un vocabulaire et des définitions écrites avec lui. Les théories elles-mêmes (les axiomes) sont l'objet du chapitre suivant.",
+          t: "Pour répondre avec précision, la méréologie écrit ses thèses avec quelques signes. Une seule relation y sert de point de départ, celle de partie, notée $P$ ; tout le reste se définit à partir d'elle. Tu n'as besoin d'aucune connaissance préalable : la section suivante donne la lecture à voix haute de chaque signe. (Pour qui connaît déjà la logique : c'est une **théorie du premier ordre** avec identité, dont $P$ est le seul symbole propre ; voir la logique des prédicats.) Les théories elles-mêmes (les axiomes) sont l'objet du chapitre suivant.",
         },
         {
           b: "h",
@@ -101,6 +103,61 @@ export const partie: Chapitre = {
       ],
     },
     {
+      id: "lire",
+      titre: "Lire les formules sans rien savoir de la logique",
+      blocs: [
+        {
+          b: "p",
+          t: "Une formule n'est qu'une phrase abrégée. Pour la lire, on remplace chaque signe par quelques mots, de gauche à droite, comme on déchiffre une abréviation. Ce module n'emploie qu'une poignée de signes : les voici, chacun avec sa lecture à voix haute.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Des lettres pour les choses", t: "Les lettres $x$, $y$, $z$, $u$, $v$, $w$ désignent des choses quelconques, comme « une chose », « une autre chose » dans une phrase ordinaire : ce sont des **variables**. Deux lettres différentes peuvent désigner la même chose. Les lettres $a$, $b$, $c$ et les mots comme $pouce$ ou $main$ sont des **noms** : chacun désigne une chose précise." },
+            { titre: "P(x, y) : « x est une partie de y »", t: "C'est la seule relation de départ du module. L'ordre des lettres compte : $P(pouce, main)$ se lit « le pouce est une partie de la main », ce qui est vrai ; $P(main, pouce)$ se lit « la main est une partie du pouce », ce qui est faux." },
+            { titre: "¬, ∧, ∨ : « non », « et », « ou »", t: "$¬φ$ se lit « il est faux que φ » ; $φ ∧ ψ$, « φ et ψ » ; $φ ∨ ψ$, « φ ou ψ », au sens large : au moins l'une des deux, peut-être les deux. Les lettres grecques φ et ψ tiennent la place de phrases quelconques." },
+            { titre: "→ et ↔ : « si… alors », « si et seulement si »", t: "$φ → ψ$ se lit « si φ, alors ψ » : il est exclu que φ soit vraie et ψ fausse. $φ ↔ ψ$ se lit « φ si et seulement si ψ » : les deux sont vraies ensemble ou fausses ensemble." },
+            { titre: "∀ et ∃ : « pour toute chose », « il existe »", t: "$∀x$ se lit « pour toute chose $x$ » ; $∃x$ se lit « il existe au moins une chose $x$ telle que ». Ce sont les **quantificateurs** : ils disent de combien de choses on parle, de toutes ou d'au moins une." },
+            { titre: "= et ≠ : « est la même chose que »", t: "$x = y$ se lit « $x$ est la même chose que $y$ » ; $x ≠ y$, « $x$ est une autre chose que $y$ ». Les parenthèses, enfin, regroupent comme en calcul : ce qui est entre elles se lit d'un bloc." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "lire une formule pas à pas",
+          t: [
+            "Prenons $∃z(P(z, x) ∧ P(z, y))$. On lit de gauche à droite : $∃z$, « il existe une chose $z$ telle que » ; puis, entre les parenthèses, $P(z, x)$, « $z$ est une partie de $x$ » ; $∧$, « et » ; $P(z, y)$, « $z$ est une partie de $y$ ».",
+            "Bout à bout : « il existe une chose qui est à la fois une partie de $x$ et une partie de $y$ ». En bon français : **$x$ et $y$ ont une partie commune**. Cette formule définira plus bas le chevauchement.",
+            "Autre exemple : $∀x P(x, x)$ se lit « pour toute chose $x$, $x$ est une partie de $x$ », c'est-à-dire « toute chose est une partie d'elle-même ».",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« il existe » veut dire « au moins un »",
+          t: "$∃z$ n'affirme pas qu'il y a **une seule** chose $z$ : il en faut au moins une, il peut y en avoir mille. De même, « ou » laisse ouverte la possibilité que les deux membres soient vrais. Enfin, une formule dont les lettres sont des variables ne parle d'aucune chose en particulier : $P(x, y)$ n'est ni vraie ni fausse tant qu'on n'a pas dit ce que désignent $x$ et $y$.",
+        },
+        {
+          b: "def",
+          titre: "structure (un petit monde)",
+          t: [
+            "Une **structure** (on dit aussi un **modèle**) est un petit monde imaginaire : une liste de choses et, pour la relation $P$, la liste des couples ($x$, $y$) tels que $x$ est une partie de $y$. Dans une structure, une phrase comme $P(pouce, main)$ ou $∀x P(x, x)$ est vraie ou fausse : on le vérifie en regardant la liste.",
+            "Les dessins de ce module montrent de tels petits mondes : un point par chose, une flèche de $x$ vers $y$ quand $x$ est une partie de $y$. Les exercices « modèle » demandent si une formule est vraie dans une structure donnée ; les exercices « contre-modèle » demandent d'en construire une.",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Pourquoi tant de signes ? Parce que le français est ambigu (« partie » a plusieurs sens, on vient de le voir) et que les signes ne le sont pas. Une fois la phrase écrite en formule, on peut **vérifier** un raisonnement pas à pas, ou **calculer** si une phrase est vraie dans un petit monde. Pour aller plus loin, la logique « Logique des prédicats » présente ce langage en détail (chapitres « Le langage du premier ordre » et « Les quantificateurs »).",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Variables ($x$, $y$, $z$) : des choses quelconques ; noms ($a$, $pouce$) : des choses précises.",
+            "$¬$ non, $∧$ et, $∨$ ou (au moins l'un des deux), $→$ si… alors, $↔$ si et seulement si, $∀x$ pour toute chose $x$, $∃x$ il existe au moins une chose $x$.",
+            "$P(x, y)$ : « $x$ est une partie de $y$ » ; l'ordre des lettres compte.",
+          ],
+        },
+      ],
+    },
+    {
       id: "histoire",
       titre: "Histoire de la méréologie",
       blocs: [
@@ -115,7 +172,7 @@ export const partie: Chapitre = {
             "**Brentano et Husserl.** Franz Brentano est le premier à proposer une analyse systématique des touts et des parties, dans sa *Kategorienlehre* (publiée après sa mort, en 1933 ; traduction anglaise *The Theory of Categories*, 1981), mais sans la formaliser ni l'axiomatiser. Son élève Husserl en donne une théorie pure, systématique et semi-formalisée, mais ni symbolisée ni axiomatisée. Dans la troisième des *Recherches logiques* (1901 ; seconde édition en 1913), « Sur la doctrine des touts et des parties », il distingue les **morceaux** (*Stücke*), parties qui peuvent exister indépendamment du tout, et les **moments**, parties dépendantes (la couleur d'une surface ne se détache pas d'elle). Il énonce des lois sur la dépendance et la fondation : c'est une méréologie *a priori*, sans formalisme.",
             "**Stanisław Leśniewski** (1886-1939) publie en 1916 les *Fondements de la théorie générale des ensembles* (*Podstawy ogólnej teorii mnogości*), première théorie formelle de la partie. Il invente le nom *mereologia* en 1927 et l'enchâsse, avec la « Protothétique » et l'« Ontologie », dans un système de logique fondé sur ses propres règles. La primitive y a varié : la partie propre en 1916, puis l'« ingrédient » (la partie au sens large).",
             "**Alfred Tarski** (élève de Leśniewski) donne en 1929 une version géométrique (« Les fondements de la géométrie des solides ») et montre ensuite (1935, puis dans un appendice de 1937 au livre de J. H. Woodger) comment la méréologie extensionnelle correspond à une algèbre de Boole privée de son zéro : voir le chapitre « Sommes et fusions ».",
-            "**Henry S. Leonard et Nelson Goodman** publient en 1940 « The Calculus of Individuals and Its Uses ». C'est la même théorie, mais écrite dans la logique ordinaire du premier ordre, sans l'appareil de Leśniewski, avec un but philosophique précis, le nominalisme : parler de touts sans parler de classes. Leur but n'est pas, comme celui de Leśniewski, d'éviter le paradoxe de Russell, mais de formaliser les rapports de la partie au tout dans un langage clair, pour éclairer des problèmes philosophiques. La théorie est comparable à l'algèbre de Boole des classes, mais refuse de poser une classe nulle : elle garde les opérations booléennes sans élément « zéro » dont le produit avec $x$ serait nul. Goodman la reprend en 1951 dans *The Structure of Appearance*, sans aucune classe, ce qui répond pleinement à l'exigence nominaliste, avec le chevauchement comme primitive.",
+            "**Henry S. Leonard et Nelson Goodman** publient en 1940 « The Calculus of Individuals and Its Uses ». C'est la même théorie, mais écrite dans la logique ordinaire du premier ordre, sans l'appareil de Leśniewski, avec un but philosophique précis, le nominalisme : parler de touts sans parler de classes. Leur but n'est pas, comme celui de Leśniewski, d'éviter le paradoxe de Russell, mais de formaliser les rapports de la partie au tout dans un langage clair, pour éclairer des problèmes philosophiques. La théorie est comparable à l'algèbre de Boole des classes (le calcul de la réunion, de l'intersection et du complément), mais refuse de poser une classe nulle : elle garde les opérations booléennes sans élément « zéro » dont le produit avec $x$ serait nul. Goodman la reprend en 1951 dans *The Structure of Appearance*, sans aucune classe, ce qui répond pleinement à l'exigence nominaliste, avec le chevauchement comme primitive.",
             "**Trois formulations d'une même théorie.** La méréologie de Leśniewski ne s'appuie pas sur la logique usuelle du premier ordre. Sa **Protothétique** est un calcul des propositions étendu (on y quantifie sur les propositions et sur les fonctions propositionnelles) ; son **Ontologie** est un calcul des noms, qui tient la place du calcul des prédicats ; la méréologie est bâtie au-dessus des deux. Leonard et Goodman, puis Simons, reprennent la théorie dans la logique standard des prédicats du premier ordre. On dit les trois systèmes équivalents au sens où l'on peut traduire les théorèmes de l'un en théorèmes des autres ; ils ne sont pas rigoureusement identiques, car leurs primitives et leurs logiques diffèrent.",
             "**Peter Simons**, *Parts : A Study in Ontology* (1987), en donne l'exposé de référence, avec la hiérarchie des systèmes (M, MM, EM, GEM) étudiée au chapitre suivant. **Casati et Varzi**, *Parts and Places* (1999), relient la partie à l'espace ; **Varzi** a écrit l'article « Mereology » de la *Stanford Encyclopedia of Philosophy*, et **Cotnoir et Varzi** un manuel (*Mereology*, 2021).",
           ],
@@ -142,11 +199,11 @@ export const partie: Chapitre = {
         {
           b: "rem",
           titre: "les « monstres ontologiques »",
-          t: "Du même coup, Leśniewski écarte deux « monstres » de la théorie des classes : la **classe vide** (un tout sans partie n'existe pas) et la **classe unitaire distincte de son élément** (un tout qui n'a qu'une seule partie est cette partie). L'innocence de la somme, dont on reparle plus loin (voir le chapitre « Sommes et fusions »), repose sur le même refus : rassembler des parties ne crée pas un objet d'un autre genre qu'elles.",
+          t: "Du même coup, Leśniewski écarte deux « monstres » de la théorie des classes : la **classe vide** (un tout sans partie n'existe pas) et la **classe unitaire distincte de son élément** (un tout qui n'a qu'une seule partie est cette partie). L'innocence de la somme, dont on reparle plus loin (chapitre « Composition, coïncidence, et Rāzī », section « La composition comme identité »), repose sur le même refus : rassembler des parties ne crée pas un objet d'un autre genre qu'elles.",
         },
         {
           b: "rem",
-          t: "L'ensemble est donc, pour Leśniewski, l'objet obtenu en rassemblant des parties, non un objet d'un autre genre qu'elles. La méréologie n'est pas pour autant une théorie des ensembles au rabais : elle ne distingue pas un objet de son singleton, ni un ensemble de ses éléments, et ne connaît pas d'ensemble vide. Elle est plus faible sur certains points (on ne construit pas les nombres avec elle) et exprime d'autres choses (la composition des objets concrets).",
+          t: "La méréologie n'est pas pour autant une théorie des ensembles au rabais. Elle est plus faible sur certains points (on ne construit pas les nombres avec elle) et exprime d'autres choses (la composition des objets concrets).",
         },
       ],
     },
@@ -196,11 +253,11 @@ export const partie: Chapitre = {
             },
             {
               "titre": "∈ : l'appartenance",
-              "t": "a ∈ A : a est un élément de A. Elle n'est pas transitive : Platon ∈ {disciples de Socrate} ∈ {écoles de pensée}, sans que Platon appartienne aux écoles. La partie, elle, est transitive."
+              "t": "a ∈ A : a est un élément de A. Elle n'est pas transitive, à la différence de la partie (voir l'encadré « partie et appartenance », plus haut)."
             },
             {
               "titre": "Où l'erreur se cache",
-              "t": "Si l'on lit la partie comme l'appartenance, le singleton de a devient distinct de a (en théorie des ensembles, {a} ≠ a) et la transitivité s'effondre. C'est précisément cette confusion que Leśniewski dénonce en séparant la classe distributive (l'ensemble) de la classe collective (le tout) pour traiter le paradoxe de Russell."
+              "t": "Lire la partie comme l'appartenance, c'est la confusion que Leśniewski dénonce (voir « classes collectives et classes distributives », dans l'histoire de la méréologie)."
             }
           ]
         },
@@ -226,6 +283,14 @@ export const partie: Chapitre = {
           legende: "On lit successivement : le pouce est une partie du bras (vrai) ; le bras n'est pas une partie du pouce (faux) ; le pouce est une partie propre de la main (vrai) ; aucune chose n'est une partie propre d'elle-même (faux) ; le pouce et l'index n'ont rien en commun, ni la main et le coude (les deux chevauchements sont faux) ; la main et le bras se chevauchent (vrai) ; tout est partie du bras (vrai).",
         },
         {
+          b: "ex",
+          titre: "vérifier un chevauchement pas à pas",
+          t: [
+            "La main et le bras se chevauchent-ils ? On cherche dans la liste une chose qui soit à la fois une partie de la main et une partie du bras. Le pouce convient : $P(pouce, main)$ et $P(pouce, bras)$ figurent dans la liste. Un seul témoin suffit : $O(main, bras)$ est vraie.",
+            "La main et le coude ? On essaie chaque chose. Les parties de la main sont le pouce, l'index, la paume et la main elle-même ; la seule partie du coude est le coude. Aucune chose n'est dans les deux listes : pas de témoin, donc $O(main, coude)$ est fausse, et la main et le coude sont disjoints, $D(main, coude)$.",
+          ],
+        },
+        {
           b: "formule",
           f: "∃z(P(z, x) ∧ P(z, y))",
           legende: "$O(x, y)$ : le chevauchement. C'est la disjonction qui est la plus simple à voir à l'œil nu (« rien en commun »).",
@@ -233,7 +298,7 @@ export const partie: Chapitre = {
         {
           b: "ex",
           titre: "des exemples vivants",
-          t: "La France et l'Europe chevauchent la Normandie (qui est une partie des deux) ; la Normandie est une partie propre de la France. La France et le Brésil sont disjoints. Un chat et le tapis où il dort sont disjoints (le chat est *sur* le tapis, non *dans* lui). Mais la page 12 et le chapitre 2 du livre chevauchent si le chapitre commence à la page 12. Une région et un pays se chevauchent et la région peut être en plus une partie propre du pays : la région Provence-Alpes-Côte d'Azur et la France partagent le département du Var (la région chevauche la France et en est une partie propre ; comme toute chose, elle est aussi partie d'elle-même). Autre exemple, qui suppose qu'on compte la frontière comme une partie (choix contesté, voir l'encadré suivant) : lorsqu'une cellule-œuf se divise en deux cellules, on peut dire qu'elles se chevauchent par la membrane qu'elles partagent.",
+          t: "La France et l'Europe chevauchent la Normandie (qui est une partie des deux) ; la Normandie est une partie propre de la France. La France et le Brésil sont disjoints. Un chat et le tapis où il dort sont disjoints (le chat est *sur* le tapis, non *dans* lui). Mais la page 12 et le chapitre 2 du livre chevauchent si le chapitre commence à la page 12. Une région et un pays se chevauchent et la région peut être en plus une partie propre du pays : la région Provence-Alpes-Côte d'Azur et la France partagent le département du Var (la région chevauche la France et en est une partie propre ; comme toute chose, elle est aussi partie d'elle-même). Un cas discuté : quand une cellule-œuf se divise, les deux cellules filles restent accolées. Si l'on tient leur surface de contact pour une frontière commune, partie de l'une et de l'autre, elles se chevauchent par elle ; si chacune a sa propre limite (en biologie, chaque cellule a sa propre membrane), elles se touchent sans se chevaucher. Tout dépend du statut des frontières (voir l'encadré suivant).",
         },
         {
           b: "piege",
@@ -261,7 +326,28 @@ export const partie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Quelles propriétés de $P$ faut-il imposer ? On discute les axiomes au chapitre suivant ; ici, on retient ce qui suit **de la seule** hypothèse que $P$ est un ordre partiel (réflexif, antisymétrique, transitif) pour les relations dérivées.",
+          t: "Quelles propriétés de $P$ faut-il imposer ? On discute les axiomes au chapitre suivant ; ici, on retient ce qui suit **de la seule** hypothèse que $P$ est un ordre partiel (réflexif, antisymétrique, transitif) pour les relations dérivées. Ces mots décrivent la manière dont une relation se comporte ; chacun se comprend sur un exemple de la vie courante (la logique des prédicats les étudie en détail, chapitre « Les propriétés des relations »).",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Réflexive", t: "Toute chose est en relation avec elle-même : « avoir le même âge que », ou « être une partie de » au sens large, $∀x P(x, x)$." },
+            { titre: "Irréflexive", t: "Aucune chose n'est en relation avec elle-même : « être plus âgé que », « être une partie propre de »." },
+            { titre: "Symétrique", t: "Si $x$ est en relation avec $y$, alors $y$ l'est avec $x$ : « être voisin de », « chevaucher »." },
+            { titre: "Asymétrique", t: "Jamais dans les deux sens : si Ali est le père de Karim, Karim n'est pas le père d'Ali. « Être une partie propre de » est asymétrique." },
+            { titre: "Antisymétrique", t: "Dans les deux sens seulement entre une chose et elle-même : si $x$ est une partie de $y$ et $y$ une partie de $x$, alors $x = y$. « Être inférieur ou égal à », entre nombres, est aussi antisymétrique." },
+            { titre: "Transitive", t: "Si $x$ est en relation avec $y$, et $y$ avec $z$, alors $x$ l'est avec $z$ : « être plus âgé que », « être une partie de » (le pouce, la main, le bras). Contre-exemple : « être ami de »." },
+          ],
+        },
+        {
+          b: "def",
+          titre: "ordre partiel",
+          t: "Une relation **réflexive**, **antisymétrique** et **transitive** est un **ordre partiel**. « Ordre », parce qu'elle range les choses de la plus petite à la plus grande ; « partiel », parce que deux choses peuvent n'être comparables dans aucun sens : le pouce n'est pas une partie de l'index, ni l'index du pouce. « Être inférieur ou égal à », entre nombres, est au contraire un ordre **total** : deux nombres sont toujours comparables.",
+        },
+        {
+          b: "piege",
+          titre: "antisymétrique ne veut pas dire « pas symétrique »",
+          t: "« Aimer » n'est ni symétrique (on peut aimer sans être aimé) ni antisymétrique (deux personnes distinctes peuvent s'aimer l'une l'autre). À l'inverse, l'identité $=$ est à la fois symétrique et antisymétrique. L'antisymétrie interdit seulement l'aller-retour entre deux choses **distinctes**.",
         },
         {
           b: "thm",
@@ -307,7 +393,7 @@ export const partie: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Aucune des quatre relations n'est plus fondamentale que les autres : sous des axiomes convenables, chacune définit les trois autres. La littérature en retient quatre points de départ.",
+          t: "Une notion **primitive** est une notion qu'on ne définit pas : on la prend comme point de départ et l'on définit les autres à partir d'elle, comme le point et la droite en géométrie. Ce chapitre a pris $P$ ; ce n'est pas le seul choix. Aucune des quatre relations n'est plus fondamentale que les autres : sous des axiomes convenables, chacune définit les trois autres. La littérature en retient quatre points de départ.",
         },
         {
           b: "cartes",
@@ -420,6 +506,11 @@ export const partie: Chapitre = {
           t: "Un **attribut**, au sens de Rāzī, est tout ce qui est en relation d'**inhérence** (*ḥulūl*) avec une chose : un accident, mais aussi une partie formelle, la forme. La propriété [3] devient alors frappante : une forme est une partie, donc antérieure au tout, mais, si elle inhère dans la matière, elle est postérieure à celle-ci. Il n'y a pas de contradiction (lecture de l'interprète) : la forme suit la matière où elle inhère et précède le tout qu'elle contribue à former ; [3] interdit seulement de prendre une partie pour un attribut du **tout**.",
         },
         {
+          b: "rem",
+          titre: "deux difficultés que Rāzī voit lui-même",
+          t: "D'après l'étude de Zamboni, Rāzī se fait une objection : ce qui inhère dans un sujet pourrait en être la cause, et alors ne pas lui être postérieur ; et il reconnaît une conséquence gênante de [3] : si une partie n'est jamais un attribut, une phrase comme « l'homme est rationnel », où la rationalité serait une partie de l'humanité, perd son fondement. Les deux sont discutées au chapitre « Composition, coïncidence, et Rāzī ».",
+        },
+        {
           b: "thm",
           nom: "Les deux priorités sont coextensives à la partité",
           t: [
@@ -471,12 +562,27 @@ export const partie: Chapitre = {
             { titre: "Textes fondateurs", t: "S. Leśniewski, *Sur les fondements de la mathématique* (traduction de G. Kalinowski, 1989 ; sa théorie générale des ensembles de 1916 est le premier exposé formel). H. S. Leonard et N. Goodman, « The Calculus of Individuals and Its Uses » (1940). N. Goodman, *The Structure of Appearance* (1951). B. Sobociński, « Atomistic Mereology » (1971). P. Simons, *Parts : A Study in Ontology* (1987)." },
             { titre: "Introductions à Leśniewski", t: "D. Miéville, *Introduction à l'œuvre de S. Leśniewski* (2001, 2004) ; N. Gessler, *Introduction à l'ontologie de Leśniewski* (2005)." },
             { titre: "Autour du tout et des parties", t: "B. Smith (dir.), *Parts and Moments* (1982) ; K. Fine, « Compounds and Aggregates » (1994) ; D. Lewis, *Parts of Classes* (1991) ; P. van Inwagen, *Material Beings* (1990) ; R. Casati et A. Varzi, *Parts and Places* (1999)." },
+            { titre: "Le tout et les parties en terre d'islam", t: "F. O. Zamboni, « Falling to Pieces : Fakhr al-Dīn al-Rāzī's Mereology and the Dilemma of Multi-Located Accidents » (*Nazariyat*, 11/2, 2025) ; B. Ibrahim, « Beyond Atoms and Accidents » (*Oriens*, 48, 2020), sur la nouvelle ontologie du kalām après Rāzī ; A. Shihadeh, « Mereology in Kalām : A New Reading of the Proof from Accidents for Creation » (*Oriens*, 48, 2020)." },
           ],
         },
       ],
     },
   ],
   exercices: [
+    { id: "l01", niveau: 1, notions: ["lecture"], type: "qcm", question: "Comment se lit $∃z(P(z, a) ∧ P(z, b))$ ?", options: [
+      { t: "Il existe une chose qui est à la fois une partie de $a$ et une partie de $b$ : $a$ et $b$ ont une partie commune.", juste: true, pourquoi: "$∃z$ se lit « il existe une chose $z$ telle que », puis vient « $z$ est une partie de $a$ et $z$ est une partie de $b$ »." },
+      { t: "Toute partie de $a$ est une partie de $b$.", pourquoi: "Ce serait $∀z(P(z, a) → P(z, b))$ : « pour toute chose » et « si… alors », non « il existe » et « et »." },
+      { t: "$a$ est une partie de $b$.", pourquoi: "Ce serait $P(a, b)$ ; la formule parle d'une troisième chose, $z$, commune aux deux." },
+      { t: "$a$ et $b$ n'ont aucune partie commune.", pourquoi: "C'est la négation de la formule : $¬∃z(P(z, a) ∧ P(z, b))$." },
+    ] },
+    { id: "l02", niveau: 1, notions: ["lecture"], type: "formaliser", phrase: "Le pouce est une partie de la main, et la main est une partie du bras.", dictionnaire: { P: "x est une partie de y", pouce: "le pouce", main: "la main", bras: "le bras" }, attendue: "P(pouce, main) ∧ P(main, bras)" },
+    { id: "l03", niveau: 1, notions: ["lecture"], type: "vraifaux", affirmation: "$P(pouce, main)$ et $P(main, pouce)$ disent la même chose.", juste: false, pourquoi: "L'ordre des lettres compte : la première dit que le pouce est une partie de la main (vrai), la seconde que la main est une partie du pouce (faux)." },
+    { id: "r01", niveau: 1, notions: ["vocab-relations"], type: "qcm", question: "La relation « être voisin de », entre deux maisons, est…", options: [
+      { t: "symétrique", juste: true, pourquoi: "Si la maison A est voisine de la maison B, B est voisine de A." },
+      { t: "transitive", pourquoi: "A voisine de B et B voisine de C n'entraînent pas que A soit voisine de C : C peut être deux maisons plus loin." },
+      { t: "réflexive", pourquoi: "Une maison n'est pas sa propre voisine." },
+      { t: "asymétrique", pourquoi: "C'est l'inverse : elle vaut toujours dans les deux sens." },
+    ] },
     { id: "p01", niveau: 1, notions: ["ambigu"], type: "vraifaux", affirmation: "La relation « est une partie de » est transitive, alors que l'appartenance ne l'est pas.", juste: true, pourquoi: "Le pouce est partie de la main, la main du bras, donc le pouce du bras. En revanche $a ∈ b$ et $b ∈ c$ n'entraînent pas $a ∈ c$ : Platon appartient à l'ensemble des disciples de Socrate, qui appartient à l'ensemble des écoles de pensée, sans que Platon y appartienne." },
     { id: "p02", niveau: 1, notions: ["ambigu"], type: "qcm", question: "Lequel de ces énoncés exprime la partie au sens de la méréologie ?", options: [
       { t: "Le moteur est une partie de la voiture.", juste: true, pourquoi: "Une pièce détachable : le cas de référence." },
@@ -714,5 +820,36 @@ export const partie: Chapitre = {
       { t: "Parce que « immédiat » veut dire « connu sans aucun autre concept ».", pourquoi: "Rāzī admet que le concept d'une relation dépend de celui de ses termes." },
     ] },
     { id: "pr12", niveau: 4, notions: ["razi-coextension"], type: "vraifaux", affirmation: "Dans sa réponse à l'objection du feu, Rāzī note que la chaleur peut exister sans le feu : la priorité du feu est celle d'une condition suffisante, non nécessaire.", juste: true, pourquoi: "La chaleur peut venir du frottement. La priorité de la partie, elle, est nécessaire : sans partie, pas de tout." },
+    { id: "l04", niveau: 2, notions: ["lecture"], type: "qcm", question: "Que dit $∀x P(x, x)$ ?", options: [
+      { t: "Toute chose est une partie d'elle-même.", juste: true, pourquoi: "« Pour toute chose $x$, $x$ est une partie de $x$ »." },
+      { t: "Il existe une chose qui est une partie d'elle-même.", pourquoi: "Ce serait $∃x P(x, x)$ : « il existe » au lieu de « pour toute chose »." },
+      { t: "Toute chose est une partie de toute chose.", pourquoi: "Ce serait $∀x∀y P(x, y)$, avec deux variables différentes." },
+      { t: "Aucune chose n'est une partie d'elle-même.", pourquoi: "Ce serait $∀x ¬P(x, x)$ : la formule ne contient pas de négation." },
+    ] },
+    { id: "l05", niveau: 2, notions: ["lecture", "disjoint"], type: "formaliser", phrase: "Rien n'est à la fois une partie du pouce et une partie de l'index.", dictionnaire: { P: "x est une partie de y", pouce: "le pouce", index: "l'index" }, attendue: "¬∃z(P(z, pouce) ∧ P(z, index))" },
+    { id: "l06", niveau: 2, notions: ["lecture"], type: "modele", structure: bras, formule: "P(main, pouce)", consigne: "Dans le dessin du bras, la main est-elle une partie du pouce ?" },
+    { id: "r02", niveau: 2, notions: ["vocab-relations", "propre"], type: "vraifaux", affirmation: "La relation « être une partie propre de » est réflexive.", juste: false, pourquoi: "Elle est irréflexive : aucune chose n'est une partie propre d'elle-même. C'est la partie au sens large, $P$, qui est réflexive." },
+    { id: "r03", niveau: 2, notions: ["vocab-relations"], type: "qcm", plusieurs: true, question: "Lesquelles de ces relations sont transitives ?", options: [
+      { t: "être plus âgé que", juste: true, pourquoi: "Si Ali est plus âgé que Karim et Karim plus âgé qu'Inès, Ali est plus âgé qu'Inès." },
+      { t: "être une partie de", juste: true, pourquoi: "Le pouce est une partie de la main, la main du bras, donc le pouce du bras." },
+      { t: "être ami de", pourquoi: "Les amis de mes amis ne sont pas forcément mes amis." },
+      { t: "chevaucher", pourquoi: "Deux choses disjointes peuvent chevaucher une même troisième : le pouce et le coude chevauchent tous deux le bras, sans se chevaucher entre eux." },
+    ] },
+    { id: "r04", niveau: 3, notions: ["vocab-relations"], type: "qcm", question: "Pourquoi dit-on que la relation de partie est un ordre **partiel** ?", options: [
+      { t: "Parce que deux choses peuvent n'être comparables dans aucun sens : le pouce n'est pas une partie de l'index, ni l'index du pouce.", juste: true, pourquoi: "« Partiel » s'oppose à « total », où deux choses sont toujours comparables, comme deux nombres." },
+      { t: "Parce qu'elle ne s'applique qu'à une partie des choses.", pourquoi: "Elle s'applique à toutes : toute chose est au moins une partie d'elle-même." },
+      { t: "Parce qu'elle n'est pas transitive.", pourquoi: "Elle est transitive ; c'est le chevauchement qui ne l'est pas." },
+      { t: "Parce qu'elle est symétrique.", pourquoi: "Elle est antisymétrique : deux choses distinctes ne sont jamais parties l'une de l'autre." },
+    ] },
+    { id: "r06", niveau: 3, notions: ["vocab-relations"], type: "validite", premisses: ["∀x∀y(P(x, y) → ¬P(y, x))"], conclusion: "∀x ¬P(x, x)", consigne: "Une relation asymétrique est-elle toujours irréflexive ?", explication: "Oui : prends $y = x$ dans l'asymétrie. Si $P(x, x)$, alors $¬P(x, x)$ : contradiction. Donc $¬P(x, x)$." },
+    { id: "r05", niveau: 4, notions: ["vocab-relations"], type: "contremodele", vraies: ["∃x P(x, x)", "∀x∀y(P(x, y) → P(y, x))", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)"], fausses: [], consigne: "Construis une relation à la fois symétrique et antisymétrique, qui relie au moins une chose à elle-même : antisymétrique ne veut pas dire « pas symétrique »." },
+    { id: "p35", niveau: 4, notions: ["disjoint", "chevauche"], type: "nombre", question: "Dans la structure du bras (six éléments, donc 36 couples ordonnés), combien de couples ordonnés vérifient $D(x, y)$ ?", reponse: 14, pourquoi: "$D$ est la négation de $O$ : des 36 couples, on retire les 22 couples qui se chevauchent, il en reste 14. Ce sont les sept paires de choses distinctes sans partie commune (le pouce, l'index et la paume deux à deux, chacun des trois avec le coude, la main avec le coude), comptées dans les deux sens." },
+    { id: "p34", niveau: 5, notions: ["primitive", "chevauche"], type: "contremodele", vraies: ["∀x P(x, x)", "∀x∀y(P(x, y) ∧ P(y, x) → x = y)", "∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))", `∃x∃y(¬P(x, y) ∧ ∀z(${O("z", "x")} → ${O("z", "y")}))`], fausses: [], consigne: "Construis un ordre partiel où une chose $x$ n'est pas une partie de $y$, alors que tout ce qui chevauche $x$ chevauche $y$ : sans supplémentation forte, la définition de Goodman ne retrouve pas la partie." },
+    { id: "pr15", niveau: 5, notions: ["razi-coextension", "razi-immediat"], type: "qcm", question: "Pour Rāzī, [1] et [2] pris ensemble sont coextensifs à la partité. Pourquoi n'est-ce pas, pour lui, une définition de la partie ?", options: [
+      { t: "Parce que la partité est un concept immédiat : la coextension dit que les deux notions valent des mêmes choses, elle ne fait pas connaître la partité par des notions mieux connues.", juste: true, pourquoi: "Une équivalence n'est pas une définition réelle ; la partie reste indéfinissable." },
+      { t: "Parce que la coextension est fausse : le feu est antérieur à la chaleur en connaissance et en existence.", pourquoi: "C'est l'objection que Rāzī écarte : la priorité du feu est celle d'une condition suffisante, et connaître la cause ne fait pas connaître l'effet." },
+      { t: "Parce que [1.1] et [2.1] suffiraient à définir la partie.", pourquoi: "Au contraire : un implicat nécessaire, comme la risibilité, les possède aussi sans être une partie." },
+      { t: "Parce qu'une définition doit être circulaire.", pourquoi: "Une définition circulaire n'apprend rien ; ce n'est pas la raison invoquée." },
+    ] },
   ],
 };

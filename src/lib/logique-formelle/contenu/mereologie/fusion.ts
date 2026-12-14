@@ -45,6 +45,8 @@ export const fusion: Chapitre = {
     { id: "universalisme", nom: "L'universalisme et la prolifération" },
     { id: "nihilisme", nom: "Le nihilisme" },
     { id: "scq", nom: "La question spéciale de la composition ; composition restreinte" },
+    { id: "gcq", nom: "La question générale de la composition (qu'est-ce que composer ?)" },
+    { id: "multiples", nom: "Le problème des multiples (Unger, Geach, Lewis)" },
     { id: "vague", nom: "L'argument du flou contre la composition restreinte (vagueness)" },
     { id: "integral", nom: "Touts intégraux et agrégats ; les théories de la composition (contact, fixation, fusion, Koslicki, organicisme)" },
     { id: "monisme-priorite", nom: "Monisme de priorité (Schaffer) et blobjectivisme (Horgan et Potrč)" },
@@ -75,6 +77,11 @@ export const fusion: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une paire de chaussures",
+          t: "Prends tes deux chaussures, la gauche et la droite. Leur fusion est un objet dont chaque chaussure est une partie, et dont chaque partie a quelque chose en commun avec l'une des deux : le lacet gauche, la semelle droite, ou la paire tout entière. Ce n'est pas l'ensemble formé des deux chaussures, objet abstrait à deux éléments : c'est un objet concret, qui pèse le poids des deux, et qui reste un seul objet, éparpillé, si tu ranges les chaussures dans deux pièces. Ta chaussette n'en fait pas partie : elle n'a rien en commun avec l'une ou l'autre chaussure.",
+        },
+        {
           b: "def",
           titre: "limite supérieure (borne supérieure)",
           t: "$z$ est une **limite supérieure** (ou borne supérieure) des $φ$ quand il y a au moins un $φ$ et que chaque $φ$ est une partie de $z$ : $∃x φ(x) ∧ ∀x(φ(x) → P(x, z))$. Une limite supérieure n'a aucune raison d'être serrée. Si $φ$ est « objet matériel » et si le Cosmos est le tout matériel dont tous les objets matériels sont parties, le Cosmos est une limite supérieure de n'importe quels objets matériels, y compris de deux grains de sable. Pour cerner un objet précis, il faut la plus petite des limites supérieures.",
@@ -82,7 +89,10 @@ export const fusion: Chapitre = {
         {
           b: "def",
           titre: "plus petite borne supérieure",
-          t: "$z$ est la **plus petite borne supérieure** des $φ$ quand chaque $φ$ est partie de $z$ ((i) ci-dessus), et que $z$ est partie de toute chose $v$ dont chaque $φ$ est partie. En théorie des ordres, c'est le supremum.",
+          t: [
+            "$z$ est la **plus petite borne supérieure** des $φ$ quand chaque $φ$ est partie de $z$ ((i) ci-dessus), et que $z$ est partie de toute chose $v$ dont chaque $φ$ est partie. En théorie des ordres, c'est le supremum.",
+            "Exemple : une raquette faite d'un manche et d'une tête. Le manche et la tête sont tous deux parties de la raquette, mais aussi de la raquette avec sa housse, ou du Cosmos : autant de bornes supérieures. La raquette est la plus petite d'entre elles, car elle est partie de chacune des autres.",
+          ],
         },
         {
           b: "thm",
@@ -135,7 +145,7 @@ export const fusion: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Produit $x × y$", t: "La fusion de toutes les parties communes à $x$ et à $y$. Il existe quand $x$ et $y$ **se chevauchent** : s'ils sont disjoints, il n'y a aucune partie commune, donc rien à fusionner (pas d'« intersection vide »)." },
+            { titre: "Produit $x × y$", t: "La fusion de toutes les parties communes à $x$ et à $y$. Il existe quand $x$ et $y$ **se chevauchent** : s'ils sont disjoints, il n'y a aucune partie commune, donc rien à fusionner (pas d'« intersection vide »). Deux départements voisins, la Haute-Corse et la Corse-du-Sud, n'ont ainsi un produit, leur frontière, que si l'on compte cette frontière comme une partie de l'un et de l'autre, ce qui est discuté (voir « chevaucher n'est pas toucher », au chapitre « La relation de partie ») ; sinon, ils sont disjoints et n'ont pas de produit." },
             { titre: "Produit général", t: "Le produit des objets qui satisfont $φ$ (au moins un) est l'unique objet $z$ dont les parties sont exactement les parties communes à tous les $φ$ : $∀y(P(y, z) ↔ ∀x(φ(x) → P(y, x)))$. Il généralise le produit binaire. Dans GEM, il existe si et seulement si les $φ$ ont au moins une partie commune, car il est alors la fusion de toutes leurs parties communes. Les quatre départements bretons n'ont, par exemple, aucun produit : ils sont deux à deux disjoints, donc sans partie commune, et il n'y a pas de zéro." },
             { titre: "Somme $x + y$", t: "La fusion de $x$ et de $y$ (la condition est « être $x$ ou être $y$ »)." },
             { titre: "Différence $x − y$", t: "La fusion des parties de $x$ disjointes de $y$. Elle existe quand $x$ n'est **pas** une partie de $y$ : SSP garantit qu'il y a au moins une telle partie." },
@@ -252,23 +262,39 @@ export const fusion: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On s'est demandé si une pluralité a une fusion **dans la théorie**. Reste la question métaphysique : dans le monde, quand a-t-elle un objet qu'elle compose ? Mon bras et ma jambe composent mon corps, mais mon bras et la tour Eiffel ?",
+          t: "On s'est demandé si une pluralité a une fusion **dans la théorie**. Reste la question métaphysique : **dans le monde**, quand plusieurs choses en forment-elles une seule ? Pense à des briques de Lego. Clipsées ensemble, elles forment une petite maison : un nouvel objet, semble-t-il. Éparpillées sur le tapis, forment-elles encore quelque chose ? Et tes deux chaussures, rangées dans deux pièces ? Et ton nez avec la tour Eiffel ? Le sens commun répond oui, sans doute, peut-être, non. La philosophie demande où passe la frontière, et s'il y en a une.",
         },
         {
           b: "def",
           titre: "composer",
           t: [
-            "Les $xx$ **composent** $y$ quand : (i) chacune des $xx$ est une partie de $y$ ; (ii) deux des $xx$ ne se chevauchent jamais ; (iii) chaque partie de $y$ chevauche au moins une des $xx$. C'est la définition de van Inwagen. Sans la condition (ii), $y$ est une **somme** des $xx$.",
-            "**Question spéciale de la composition** (van Inwagen, *Material Beings*, 1990) : pour quelles pluralités $xx$ existe-t-il un objet $y$ qu'elles composent ? On exige une réponse **non circulaire** : elle ne doit pas elle-même employer le vocabulaire de la partie.",
+            "Pour parler de plusieurs choses à la fois, on écrit $xx$ (on lit « les x », au pluriel) : les briques, les cellules, les musiciens d'un orchestre.",
+            "Les $xx$ **composent** $y$ quand : (i) chacune des $xx$ est une partie de $y$ ; (ii) deux des $xx$ ne se chevauchent jamais, pour ne pas compter deux fois la même matière ; (iii) chaque partie de $y$ chevauche au moins une des $xx$, si bien que rien d'étranger n'entre dans $y$. C'est la définition de van Inwagen. Sans la condition (ii), $y$ est une **somme** des $xx$.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Deux questions de van Inwagen",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "La question générale : qu'est-ce que composer ?", t: "Elle demande en quoi **consiste** la composition : quand des choses en composent une autre, que se passe-t-il au juste ? Une réponse serait une analyse de la relation elle-même, sans dire quand elle a lieu. La thèse de la composition comme identité (dernier chapitre) peut se lire comme une réponse : composer, ce serait être identique. Van Inwagen pose cette question, mais son livre porte sur la seconde." },
+            { titre: "La question spéciale : quand des choses composent-elles quelque chose ?", t: "Elle demande à quelles **conditions** des choses composent un objet (van Inwagen, *Material Beings*, 1990) : pour quelles pluralités $xx$ existe-t-il un objet $y$ qu'elles composent ? Une réponse trie les pluralités, par exemple les briques clipsées d'un côté, mon nez et la tour Eiffel de l'autre, sans dire ce qu'est composer." },
           ],
         },
         {
           b: "p",
-          t: "Voici la formulation de Markosian (1998) de la question de van Inwagen : quelles sont les conditions conjointement nécessaires et suffisantes pour que plusieurs $xx$ soient telles qu'il y ait un objet composé de ces $xx$ ? Une **théorie de la composition** est une réponse à cette question.",
+          t: "Voici la formulation de Markosian (1998) de la question spéciale : quelles sont les conditions conjointement nécessaires et suffisantes pour que plusieurs $xx$ soient telles qu'il y ait un objet composé de ces $xx$ ? Une **théorie de la composition** est une réponse à cette question.",
         },
         {
           b: "p",
           t: "Une exigence pèse sur toute réponse : la **non-circularité**. « Composer » se définit en termes de parties et de chevauchement ; une réponse qui emploierait ces mots reviendrait à dire « les $xx$ composent $y$ si et seulement si les $xx$ composent $y$ », une réponse triviale (Markosian). Une réponse informative a la forme : les $xx$ composent $y$ (chacune est partie de $y$, deux d'entre elles ne se chevauchent jamais, toute partie de $y$ chevauche l'une d'elles) si et seulement si (…), où (…) énonce un principe de composition sans aucun terme méréologique, par exemple « les $xx$ sont en contact ». Les touts intégraux sont alors les objets que ce principe produit.",
+        },
+        {
+          b: "piege",
+          titre: "ne pas confondre les deux questions",
+          t: "« Composer, c'est être identique » répond à la question générale, mais ne dit pas **quand** des choses composent. « Des choses composent un objet quand elles se touchent » répond à la question spéciale, mais ne dit pas **ce qu'est** composer. Et une réponse à la question spéciale qui emploierait le mot « partie » tournerait en rond.",
         },
         {
           b: "def",
@@ -278,8 +304,8 @@ export const fusion: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Universalisme", t: "Toute pluralité non vide compose quelque chose. C'est la fusion de GEM, prise à la lettre, comme thèse sur le monde (Lewis 1986, Sider 2001 ; Heller 1990, Jubien 1993, Rea 1998)." },
-            { titre: "Nihilisme", t: "Aucune pluralité de deux choses ou plus ne compose rien : il n'y a que des simples (Unger 1979 ; Merricks 2001, Dorr et Rosen 2002 défendent des variantes)." },
+            { titre: "Universalisme", t: "Toute pluralité non vide compose quelque chose. C'est la fusion de GEM, prise à la lettre, comme thèse sur le monde (Lewis 1986, Sider 2001 ; Heller 1990, Jubien 1993, Rea 1998). Schaffer (« On What Grounds What », 2009) tient ces questions d'existence pour faciles : il est prêt à admettre les sommes, et déplace le débat vers la question de ce qui est fondamental (voir le monisme de priorité). L'universalisme donne un nombre immense de touts ; savoir s'il est la bonne théorie dépasse la méréologie elle-même." },
+            { titre: "Nihilisme", t: "Aucune pluralité de deux choses ou plus ne compose rien : il n'y a que des simples (Unger 1979). Merricks (2001) en défend une variante qui garde les personnes ; Dorr (thèse de 2002, *The Simplicity of Everything*), Dorr et Rosen (« Composition as a Fiction », 2002), Grupp (2006) et Sider (« Against Parthood », 2013) le défendent sous diverses formes." },
             { titre: "Composition restreinte", t: "Certaines pluralités composent et d'autres non. Les réponses diffèrent par le critère retenu : contact, fixation, fusion, composants formels, vie (voir ci-dessous)." },
             { titre: "Monisme de priorité (Schaffer 2010)", t: "Il existe bien des parties, mais le seul objet fondamental est le tout, le cosmos ; les parties en dérivent, et non l'inverse. Il s'oppose à l'universalisme ordinaire, où ce sont les simples qui sont premiers, tout en admettant lui aussi que la composition est universelle. Ce « monisme » n'est pas celui du dernier chapitre (la thèse selon laquelle la statue et l'argile sont une seule chose)." },
             { titre: "Blobjectivisme (Horgan et Potrč 2008)", t: "Il n'y a qu'un seul objet concret, un « blobject » : le cosmos entier, doté d'une structure interne. Les phrases ordinaires sur les tables et les chats sont vraies grâce à une sémantique qui dépend du contexte, non parce qu'il y aurait de nombreux objets." },
@@ -309,6 +335,18 @@ export const fusion: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "trois cas, quatre réponses",
+          t: [
+            "Trois cas : (1) deux briques de Lego clipsées ; (2) ton nez et la tour Eiffel ; (3) les particules d'un chat vivant.",
+            "**Universalisme** : un objet dans les trois cas, puisque toute pluralité compose quelque chose.",
+            "**Nihilisme** : aucun objet, nulle part ; il n'y a que des simples, disposés en briques, en nez ou en chat.",
+            "**Contact** : un objet en (1) et en (3), dont les parties se touchent ; aucun en (2).",
+            "**Organicisme** : un objet en (3) seulement, car l'activité de ces particules constitue une vie. Pour van Inwagen, les briques elles-mêmes n'existent pas : il n'y a que des simples disposés en briques.",
+            "Le même cas reçoit des verdicts opposés. La logique ne tranche pas : elle oblige chaque théorie à énoncer son critère, puis permet d'en tirer les conséquences.",
+          ],
+        },
+        {
           b: "piege",
           titre: "existence et unicité, deux questions",
           t: "L'universalisme dit que la fusion **existe**. L'**unicité** de la fusion est un autre fait : en méréologie extensionnelle, elle est un théorème. Qui refuse l'extensionnalité (statue et argile) peut accepter l'universalisme sans l'unicité. On ne confond pas non plus « somme » et « composent » : la seconde notion exige que les $xx$ ne se chevauchent pas.",
@@ -319,7 +357,51 @@ export const fusion: Chapitre = {
             "Fusion : chaque $φ$ est partie de $z$, et chaque partie de $z$ chevauche un $φ$. Elle est unique dans EM, et c'est plus fort que la plus petite borne supérieure.",
             "Pas de zéro : le produit n'existe que si les deux choses se chevauchent, le complément n'existe que pour ce qui n'est pas l'univers.",
             "GEM = EM + un schéma de fusion ; au niveau pluriel, les modèles sont les algèbres de Boole complètes sans zéro (Tarski).",
+            "Deux questions (van Inwagen) : la question générale (qu'est-ce que composer ?) et la question spéciale (quand des choses composent-elles quelque chose ?).",
             "Universalisme, nihilisme, composition restreinte : trois réponses à la question spéciale de la composition.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "multiples",
+      titre: "Trop de candidats : le problème des multiples",
+      blocs: [
+        {
+          b: "p",
+          t: "Peter Unger (« The Problem of the Many », 1980) a montré qu'un simple nuage pose un problème de **nombre**. La méréologie classique, loin de le résoudre, le rend plus aigu.",
+        },
+        {
+          b: "ex",
+          titre: "le nuage et ses candidats",
+          t: [
+            "Un nuage a un cœur dense de gouttelettes et un bord qui s'effiloche. Prends le cœur avec toutes les gouttelettes du bord ; ou avec toutes sauf une ; ou toutes sauf deux… Chacune de ces pluralités de gouttelettes est un aussi bon candidat que les autres au titre de « nuage ».",
+            "Le principe de fusion de GEM donne une fusion à chacune : tous les candidats existent. L'extensionnalité ajoute que deux candidats qui diffèrent d'une seule gouttelette n'ont pas les mêmes parties : ce sont deux objets distincts. Avec vingt gouttelettes douteuses au bord, on a déjà 2²⁰, soit 1 048 576 candidats distincts.",
+            "Si chacun est un nuage, il y a plus d'un million de nuages là où l'on en voit un ; si aucun ne l'est, il n'y a pas de nuage. Peter Geach (*Reference and Generality*, 3ᵉ édition, 1980) pose la même énigme avec un chat et ses poils : « mille et un chats » sur le paillasson.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Unger : aucun nuage", t: "Aucun candidat n'a plus de droit qu'un autre au titre de nuage ; donc aucun n'est un nuage. Unger accepte la conclusion : il n'y a, à proprement parler, ni nuages, ni pierres, ni personnes. C'est le nihilisme, poussé jusqu'au bout." },
+            { titre: "Geach : un seul chat, beaucoup de morceaux", t: "Geach y voit un argument pour l'identité relative : les candidats sont autant de morceaux de matière distincts, mais un seul et même chat." },
+            { titre: "Lewis : beaucoup, mais presque un", t: "Dans « Many, but Almost One » (1993), Lewis remarque que les candidats se **chevauchent** presque entièrement : deux d'entre eux partagent presque toutes leurs parties. Ils sont plusieurs, mais presque identiques ; en comptant par presque-identité, il y a presque exactement un nuage. Il propose aussi une seconde voie : « nuage » est un mot vague, et « il y a exactement un nuage » est vrai de quelque façon admissible qu'on précise ce mot." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "presque identique n'est pas identique",
+          t: "Deux candidats qui partagent 999 gouttelettes sur 1 000 se chevauchent massivement, mais ils restent deux objets : l'extensionnalité les distingue. La réponse de Lewis ne nie pas qu'ils soient plusieurs ; elle change la manière de **compter**. Et la composition restreinte n'aide guère : pour le chat de Geach, un critère comme la fixation, qui accepte le chat avec tous ses poils, accepte aussi le chat moins un poil, dont les parties sont tout autant attachées.",
+        },
+        {
+          b: "rem",
+          t: "Le problème est repris du point de vue de l'identité (le chat de Geach, la superévaluation, la constitution) dans l'espace « Philosophie », au chapitre « Identité relative, identité floue et critères d'identité », section « Le problème des multiples ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Le problème des multiples (Unger 1980, Geach 1980) : beaucoup de candidats également bons au titre de « nuage » ; GEM les fait tous exister, l'extensionnalité les rend tous distincts.",
+            "Réponses : aucun nuage (Unger, nihilisme) ; un seul chat, plusieurs morceaux (Geach, identité relative) ; beaucoup, mais presque un (Lewis : chevauchement massif, ou mot vague).",
           ],
         },
       ],
@@ -331,6 +413,18 @@ export const fusion: Chapitre = {
       { t: "La fusion est l'ensemble de ces choses.", pourquoi: "Une fusion est un objet, non un ensemble." },
       { t: "La fusion est une partie commune à toutes.", pourquoi: "C'est le produit, non la fusion." },
       { t: "La fusion est leur plus grande partie commune.", pourquoi: "Même confusion." },
+    ] },
+    { id: "fu17", niveau: 1, notions: ["fusion-def"], type: "qcm", question: "Qu'est-ce que la fusion de ta chaussure gauche et de ta chaussure droite ?", options: [
+      { t: "Un objet concret dont chaque chaussure est une partie, et dont chaque partie a quelque chose en commun avec l'une des deux.", juste: true, pourquoi: "C'est la définition : les deux chaussures en sont parties, et rien d'étranger n'y entre." },
+      { t: "L'ensemble formé des deux chaussures.", pourquoi: "Un ensemble est un objet abstrait à deux éléments ; la fusion est un objet concret, qui pèse le poids des deux chaussures." },
+      { t: "La partie commune aux deux chaussures.", pourquoi: "Ce serait leur produit ; deux chaussures distinctes n'ont pas de partie commune, donc pas de produit." },
+      { t: "Rien, si les chaussures sont rangées dans deux pièces.", pourquoi: "La fusion n'exige pas que les parties se touchent : elle est alors un objet éparpillé." },
+    ] },
+    { id: "g01", niveau: 1, notions: ["gcq"], type: "qcm", question: "Laquelle de ces questions est la question **générale** de la composition ?", options: [
+      { t: "Qu'est-ce que composer, pour des choses ?", juste: true, pourquoi: "Elle demande en quoi consiste la composition, non quand elle a lieu." },
+      { t: "Quand des choses composent-elles un objet ?", pourquoi: "C'est la question spéciale : elle demande à quelles conditions." },
+      { t: "Existe-t-il des atomes ?", pourquoi: "C'est la question de l'atomisme et du gunk." },
+      { t: "Un tout a-t-il un complément ?", pourquoi: "C'est une question sur l'univers et le complément, traitée au dernier chapitre." },
     ] },
     { id: "f02", niveau: 2, notions: ["fusion-def"], type: "formaliser", phrase: "z est une fusion de a et de b : a et b sont parties de z, et toute partie de z chevauche a ou b.", dictionnaire: { P: "x est une partie de y", a: "la chose a", b: "la chose b", z: "la chose z" }, attendue: `P(a, z) ∧ P(b, z) ∧ ∀v(P(v, z) → (${O("v", "a")} ∨ ${O("v", "b")}))` },
     {
@@ -529,6 +623,40 @@ export const fusion: Chapitre = {
       { t: "Il prouve qu'il n'y a pas d'atomes.", pourquoi: "Il ne dit rien des atomes." },
       { t: "Il montre que la relation de partie est vague.", pourquoi: "Ce n'est pas la thèse." },
     ] },
+    { id: "fu18", niveau: 2, notions: ["borne"], type: "qcm", question: "Une raquette n'est faite que d'un manche et d'une tête. Lequel de ces objets est la plus petite borne supérieure du manche et de la tête ?", options: [
+      { t: "La raquette.", juste: true, pourquoi: "Le manche et la tête en sont des parties, et elle est partie de toute autre chose dont ils sont tous deux parties." },
+      { t: "La raquette avec sa housse.", pourquoi: "C'est une borne supérieure, mais pas la plus petite : la raquette en est une partie." },
+      { t: "Le Cosmos.", pourquoi: "C'est une borne supérieure de n'importe quels objets matériels, très loin d'être la plus petite." },
+      { t: "Le manche.", pourquoi: "La tête n'est pas une partie du manche : ce n'est même pas une borne supérieure." },
+    ] },
+    { id: "g02", niveau: 2, notions: ["gcq", "scq"], type: "qcm", question: "« Des choses composent un objet si et seulement si elles se touchent. » À quelle question cette thèse répond-elle ?", options: [
+      { t: "À la question spéciale : elle dit quand des choses composent quelque chose.", juste: true, pourquoi: "Elle donne une condition, le contact, sans dire ce qu'est composer." },
+      { t: "À la question générale : elle dit ce qu'est composer.", pourquoi: "Elle ne donne pas d'analyse de la composition, seulement un critère pour savoir quand il y en a une." },
+      { t: "Aux deux à la fois.", pourquoi: "Un critère d'existence n'est pas une analyse de la relation." },
+      { t: "À aucune : elle emploie un terme méréologique.", pourquoi: "« Se toucher » n'est pas un terme de la méréologie pure : la réponse n'est pas circulaire." },
+    ] },
+    { id: "m01", niveau: 2, notions: ["multiples"], type: "qcm", question: "Selon le problème des multiples (Unger, 1980), pourquoi y aurait-il des millions de nuages là où l'on en voit un ?", options: [
+      { t: "Parce que beaucoup de pluralités de gouttelettes, qui diffèrent par quelques gouttelettes du bord, sont d'aussi bons candidats que les autres au titre de « nuage ».", juste: true, pourquoi: "Rien ne permet d'élire un candidat plutôt qu'un autre : ou tous sont des nuages, ou aucun." },
+      { t: "Parce que chaque gouttelette est un petit nuage.", pourquoi: "Une gouttelette n'est pas un nuage ; les candidats sont de grands ensembles de gouttelettes." },
+      { t: "Parce que le nuage change à chaque instant.", pourquoi: "Le problème se pose à un instant donné, sans aucun changement." },
+      { t: "Parce que les nuages sont des ensembles infinis.", pourquoi: "Un nombre fini de gouttelettes suffit à produire le problème." },
+    ] },
+    { id: "g03", niveau: 3, notions: ["gcq"], type: "vraifaux", affirmation: "La thèse de la composition comme identité est une réponse à la question spéciale de la composition.", juste: false, pourquoi: "Elle dit ce qu'est composer (une forme d'identité) : c'est une réponse à la question générale. La question spéciale demande quand des choses composent quelque chose." },
+    { id: "m02", niveau: 3, notions: ["multiples", "gem"], type: "nombre", question: "Un nuage a un cœur net et trois gouttelettes de bord douteuses. On appelle candidat la fusion du cœur et de certaines de ces trois gouttelettes (aucune, une, deux ou les trois). Combien de candidats distincts GEM fournit-il ?", reponse: 8, pourquoi: "Chaque gouttelette douteuse est dedans ou dehors : 2 × 2 × 2 = 8 choix. Chaque choix a une fusion (GEM), et deux choix différents donnent deux fusions qui n'ont pas les mêmes parties, donc distinctes (extensionnalité)." },
+    { id: "m03", niveau: 3, notions: ["multiples"], type: "vraifaux", affirmation: "Pour Lewis (« Many, but Almost One », 1993), deux candidats-nuages qui ne diffèrent que par une gouttelette sont identiques.", juste: false, pourquoi: "Ils restent deux objets, que l'extensionnalité distingue. Lewis dit qu'ils sont presque identiques, parce qu'ils se chevauchent presque entièrement, et propose de compter par presque-identité." },
+    { id: "g04", niveau: 4, notions: ["gcq", "integral"], type: "qcm", question: "Selon l'organicisme de van Inwagen, lequel de ces cas donne un objet composé ?", options: [
+      { t: "Les particules d'un chat vivant.", juste: true, pourquoi: "Leur activité constitue une vie : elles composent un organisme." },
+      { t: "Deux briques de Lego clipsées.", pourquoi: "Aucune vie : pour van Inwagen, il n'y a même pas de briques, seulement des simples disposés en briques." },
+      { t: "Ton nez et la tour Eiffel.", pourquoi: "Seul l'universalisme admet cet objet." },
+      { t: "Un tas de sable.", pourquoi: "Aucune vie ne s'y déroule : il n'y a que des simples disposés en tas." },
+    ] },
+    { id: "m04", niveau: 4, notions: ["multiples", "nihilisme"], type: "qcm", question: "Quelle réponse au problème des multiples revient au nihilisme méréologique ?", options: [
+      { t: "Celle d'Unger : aucun candidat n'est un nuage, et il n'y a, à proprement parler, ni nuages, ni pierres, ni personnes.", juste: true, pourquoi: "Faute de pouvoir élire un candidat, Unger les rejette tous." },
+      { t: "Celle de Lewis : beaucoup de candidats, mais presque un.", pourquoi: "Lewis garde les candidats et change la manière de compter." },
+      { t: "Celle de Geach : un seul chat, beaucoup de morceaux.", pourquoi: "Geach garde le chat et invoque l'identité relative." },
+      { t: "L'universalisme : chaque candidat est un nuage.", pourquoi: "C'est l'autre branche du dilemme, celle des millions de nuages." },
+    ] },
+    { id: "m05", niveau: 4, notions: ["multiples", "fusion-def"], type: "nombre", question: "Dans le même nuage (un cœur et trois gouttelettes douteuses, huit candidats), combien de paires de candidats distincts se chevauchent ?", reponse: 28, pourquoi: "Tous les candidats contiennent le cœur : deux candidats quelconques ont donc une partie commune. Il y a 8 × 7 / 2 = 28 paires, qui se chevauchent toutes, alors qu'aucune n'est faite d'un même objet compté deux fois : c'est la situation que Lewis décrit par « beaucoup, mais presque un »." },
     { id: "f36", niveau: 5, notions: ["vague", "scq"], type: "vraifaux", affirmation: "Pour échapper à l'argument du flou, van Inwagen accepte que l'existence des organismes soit floue.", juste: true, pourquoi: "Il admet que « vie » est vague, donc que l'existence d'un organisme peut l'être : c'est le prix de la composition restreinte." },
   ],
 };

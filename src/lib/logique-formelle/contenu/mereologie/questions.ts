@@ -37,12 +37,15 @@ export const questions: Chapitre = {
     { id: "holisme", nom: "Holisme et atomisme des relations ; agrégat et être organisé" },
     { id: "tout-dehors", nom: "Un tout a-t-il un complément ? Le tout de la nature, l'altérité" },
     { id: "razi-contexte", nom: "Rāzī : héritages (falsafa et kalām), œuvres et sources" },
-    { id: "razi-causalite", nom: "Rāzī : causalité efficiente, dépendance infra-parties et extra-parties, la fièvre" },
+    { id: "razi-causalite", nom: "Rāzī : causalité efficiente, dépendance intra-parties et extra-parties, la fièvre" },
     { id: "razi-typologie", nom: "Rāzī : les structures qui produisent un tout" },
     { id: "razi-avicenne", nom: "Rāzī : Avicenne contre le réductionnisme, l'oxymel, la trichotomie" },
     { id: "razi-effondrement", nom: "Rāzī : l'objection de l'effondrement méréologique" },
     { id: "razi-regle", nom: "Rāzī : la règle contre les accidents multi-localisés et ses fondements" },
     { id: "razi-sorties", nom: "Rāzī : les structures combinatoires comme accidents multi-localisés, les sorties et leurs échecs" },
+    { id: "razi-heritage", nom: "Rāzī et Avicenne : genre et différence, matière et forme ; partie formelle au sens large ; composition mentale ; prédication des parties" },
+    { id: "razi-forme", nom: "Rāzī : distinctivité contextuelle ; l'objection à l'argument de circularité ; la forme réduite à un accident, différence et propre relatifs" },
+    { id: "razi-tradition", nom: "La règle dans la tradition : défenseurs, exceptions (relations symétriques, taʾlīf), analogie du corps et du lieu, définition de l'inhérence" },
     {
       "id": "signes-identite",
       "nom": "= (identité ordinaire), identité plurielle, coïncidence : trois notions, un seul signe ="
@@ -59,7 +62,11 @@ export const questions: Chapitre = {
         },
         {
           b: "p",
-          t: "Un sculpteur façonne une statue, *Goliath*, dans un bloc d'argile, *Lumpl* (les noms sont de Gibbard, 1975, « Contingent Identity »). On l'écrase : Lumpl survit, Goliath n'existe plus. Ils ont donc des propriétés différentes (Lumpl peut survivre à l'aplatissement, Goliath non), alors qu'ils semblent occuper le même lieu et avoir les mêmes parties. Par la loi de Leibniz (voir « L'identité et le dénombrement » dans la logique des prédicats), ils sont distincts : on a deux objets coïncidents.",
+          t: "Un sculpteur façonne une statue dans un bloc d'argile. Les deux occupent le même lieu et semblent avoir les mêmes parties ; pourtant, si l'on écrase la statue en boule, le bloc survit et la statue non. Ils ont donc des propriétés différentes, et par la loi de Leibniz (voir « L'identité et le dénombrement » dans la logique des prédicats), ils seraient distincts : deux objets **coïncidents**. Dans le cas ordinaire, le bloc existait d'ailleurs avant la statue.",
+        },
+        {
+          b: "p",
+          t: "Allan Gibbard (« Contingent Identity », 1975) a donné au cas sa forme la plus aiguë et ses noms. Le sculpteur modèle deux moitiés, puis les colle : la statue, *Goliath*, et le morceau d'argile, *Lumpl*, commencent d'exister au même instant, et ils sont détruits ensemble. Ils ont exactement la même histoire ; seule demeure une différence **modale** : Lumpl *pourrait* survivre à un écrasement, Goliath non. Gibbard en conclut, lui, qu'ils sont identiques, mais de façon contingente (voir, dans l'espace « Philosophie », le chapitre « Identité, nécessité et référence : de Frege à Kripke »).",
         },
         {
           b: "def",
@@ -79,16 +86,16 @@ export const questions: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Monisme (identité)", t: "Il n'y a qu'un objet. Les propriétés qui semblent différer se disent autrement : selon le « sortal » dont on part (« statue », « motte »), le même objet est dit survivre ou non (Geach, identité relative ; Lewis, théorie des contreparties, qui en fait des cas de *contreparties* différentes pour un même objet)." },
-            { titre: "Pluralisme (constitution)", t: "Il y a deux objets, dont l'un, la statue, est **constitué** par l'autre. La constitution n'est pas l'identité (Wiggins, Baker 2000, Fine 2003). Le prix : accepter des objets coïncidents, donc rejeter l'extensionnalité au sens fort." },
+            { titre: "Monisme (identité)", t: "Il n'y a qu'un objet. Les propriétés qui semblent différer se disent autrement : selon le « sortal » dont on part (« statue », « motte »), le même objet est dit survivre ou non (Geach, identité relative ; Gibbard 1975, identité contingente ; Lewis, théorie des contreparties, qui en fait des cas de *contreparties* différentes pour un même objet)." },
+            { titre: "Pluralisme (constitution)", t: "Il y a deux objets, dont l'un, la statue, est **constitué** par l'autre. La constitution n'est pas l'identité (Wiggins, « On Being in the Same Place at the Same Time », 1968 ; Baker 2000, Fine 2003). Le prix : accepter des objets coïncidents, donc rejeter l'extensionnalité au sens fort. Le cas de Wiggins, un chat et sa partie sans la queue, est présenté dans « Changer et durer : persistance, navire de Thésée et constitution » (espace « Philosophie »)." },
             { titre: "Éliminativisme", t: "Ni la statue ni l'argile, au sens ordinaire, n'existent : il n'y a que des atomes arrangés en forme de statue (van Inwagen, qui ne garde que les simples et les organismes, Merricks ; voir le nihilisme et l'organicisme dans « Sommes et fusions »)." },
-            { titre: "Quatre-dimensionnalisme", t: "Les deux objets sont composés de parties temporelles et ne coïncident que **pendant la période** où la statue existe. Goliath est une partie temporelle de Lumpl : il n'y a pas deux choses aux mêmes parties propres (section suivante)." },
+            { titre: "Quatre-dimensionnalisme", t: "Les objets ont des parties temporelles. Dans le cas ordinaire, le bloc existe avant la statue et lui survit : il est plus étendu dans le temps, et la statue n'est qu'une de ses parties temporelles ; ils n'ont donc pas les mêmes parties (section suivante). Cette réponse a des racines chez Quine et chez Goodman (*The Structure of Appearance*, 1951), et le recueil de Rea (*Material Constitution*, 1997) la range parmi les réponses classiques. Le cas de Gibbard lui résiste : Goliath et Lumpl ont la même histoire, donc les mêmes parties temporelles ; le perdurantiste doit les identifier, et expliquer autrement leur différence modale (par les contreparties de Lewis, par exemple)." },
           ],
         },
         {
           b: "piege",
           titre: "ce que prouve l'exemple, et ce qu'il ne prouve pas",
-          t: "L'argument de Gibbard est une preuve de non-identité **si** on admet que Goliath et Lumpl ont des propriétés différentes. Le monisme nie la prémisse, ou dit qu'« avoir des propriétés modales » dépend du nom employé. La méréologie ne tranche pas : elle donne seulement le vocabulaire (même $Pp$, même $O$) dans lequel chaque camp s'exprime, et dit exactement quel axiome (SSP) chacun accepte.",
+          t: "L'argument par la loi de Leibniz est une preuve de non-identité **si** on admet que la statue et le bloc ont des propriétés différentes. Le monisme nie la prémisse, ou dit qu'« avoir des propriétés modales » dépend du nom employé : c'est la voie de Gibbard, qui n'a donc pas forgé ses noms pour prouver la non-identité. La méréologie ne tranche pas : elle donne seulement le vocabulaire (même $Pp$, même $O$) dans lequel chaque camp s'exprime, et dit exactement quel axiome (SSP) chacun accepte.",
         },
       ],
     },
@@ -98,7 +105,7 @@ export const questions: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La méréologie de M à GEM est **atemporelle** : $P(x, y)$ est vraie ou fausse, sans date. Or les parties d'un objet changent : un arbre perd une branche, un navire change de planches. Comment en rendre compte ?",
+          t: "La méréologie de M à GEM est **atemporelle** : $P(x, y)$ est vraie ou fausse, sans date. Or les parties d'un objet changent : un arbre perd une branche, un navire change de planches. Comment en rendre compte ? Le problème du changement, la persistance et le navire de Thésée sont étudiés pour eux-mêmes dans l'espace « Philosophie » (chapitre « Changer et durer : persistance, navire de Thésée et constitution ») ; on ne retient ici que ce qu'ils font aux axiomes de la partie.",
         },
         {
           b: "cartes",
@@ -110,7 +117,7 @@ export const questions: Chapitre = {
         },
         {
           b: "p",
-          t: "Le perdurantisme a un avantage logique : il garde les axiomes tels quels. Les parties temporelles se traitent comme les parties spatiales, et l'extensionnalité, appliquée à des objets à quatre dimensions, devient plausible (Goliath est une partie temporelle de Lumpl). Il s'attaque aussi au **problème des intrinsèques temporaires** (Lewis 1986) : comment la même chose peut-elle être assise puis debout, si « assis » et « debout » sont incompatibles ? Pour le perdurantiste, ce sont ses stades qui ont ces formes ; l'endurantiste doit relativiser les propriétés au temps.",
+          t: "Le perdurantisme a un avantage logique : il garde les axiomes tels quels. Les parties temporelles se traitent comme les parties spatiales, et l'extensionnalité, appliquée à des objets à quatre dimensions, devient plausible (dans le cas ordinaire, la statue est une partie temporelle du bloc d'argile). Il s'attaque aussi au **problème des intrinsèques temporaires** (Lewis 1986) : comment la même chose peut-elle être assise puis debout, si « assis » et « debout » sont incompatibles ? Pour le perdurantiste, ce sont ses stades qui ont ces formes ; l'endurantiste doit relativiser les propriétés au temps.",
         },
         {
           b: "p",
@@ -174,7 +181,7 @@ export const questions: Chapitre = {
             },
             {
               "titre": "Coïncidence : pas =",
-              "t": "Goliath et Lumpl coïncident : mêmes parties propres, mais ils ne sont pas identiques (Goliath ne survit pas à l'aplatissement). La coïncidence n'est donc pas =, et c'est justement ce qu'elle a de problématique."
+              "t": "Pour le pluraliste, la statue et le bloc coïncident : mêmes parties propres, sans identité (la statue ne survivrait pas à un écrasement, le bloc si). La coïncidence n'est donc pas =, et c'est justement ce qu'elle a de problématique."
             },
             {
               "titre": "Où l'erreur se cache",
@@ -279,12 +286,24 @@ export const questions: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour Rāzī, un « vrai tout » n'est pas une collection quelconque : il exige que **l'une au moins de ses parties dépende des autres de façon asymétrique**, c'est-à-dire sans que les autres dépendent d'elle. Le cas typique est l'**inhérence** (*ḥulūl*) : une partie « formelle » inhère dans une ou plusieurs parties « matérielles » (la forme corporelle dans la matière première). Une dépendance envers un tiers extérieur (deux accidents dans une même substance) ne suffit pas.",
+          t: "Pour Rāzī, un « vrai tout » n'est pas une collection quelconque : il exige que **l'une au moins de ses parties dépende des autres de façon asymétrique**, c'est-à-dire sans que les autres dépendent d'elle. Le cas typique est l'**inhérence** (*ḥulūl*) : une partie « formelle » inhère dans une ou plusieurs parties « matérielles » (la forme corporelle dans la matière première). Une dépendance envers un tiers extérieur ne suffit pas : la volonté et la blancheur d'un même homme dépendent toutes deux de lui, mais aucune ne dépend de l'autre, et leur assemblage n'est qu'une quiddité « incomplète ».",
         },
         {
           b: "def",
-          titre: "dépendance infra-parties, dépendance extra-parties",
-          t: "Dans la formulation de l'inhérentisme d'après l'interprétation d'Ibrahim (2020), la dépendance requise est une dépendance entre une partie du tout et les autres : on la dit **infra-parties**. On l'oppose à la dépendance **extra-parties**, celle d'une partie envers quelque chose qui n'est pas une partie du tout. Les conditions auxquelles une collection est un vrai tout s'appellent conditions de composition (ou de constitution) méréologique : c'est le problème de la « question spéciale de la composition » (voir « Sommes et fusions »), que l'universalisme résout d'un mot en disant que toute collection compose un tout.",
+          titre: "partie formelle, partie matérielle, partie distinctive",
+          t: [
+            "Dans un tout, la **partie matérielle** est celle qui reçoit : la matière, ou le sujet dans lequel autre chose inhère. La **partie formelle** est celle qui inhère dans une autre partie. Une partie est **distinctive** quand elle permet de distinguer le tout de toutes les autres quiddités.",
+            "Avec Zamboni, on prend « partie formelle » au sens large : toute partie qui inhère dans une autre, **sans supposer** qu'elle soit distinctive. Ce choix de vocabulaire est nécessaire, car Rāzī admet des parties formelles qui ne distinguent rien (question 3 ci-dessous).",
+          ],
+        },
+        {
+          b: "p",
+          t: "**L'héritage d'Avicenne.** Pour Avicenne, une définition réelle énumère toutes et seulement les parties essentielles d'une quiddité, et sa structure double celle de la chose : la **différence** répond à la partie formelle distinctive, le **genre** à la partie matérielle non distinctive. L'humain est ainsi une âme rationnelle (la différence « rationnel ») dans un corps animal (le genre « animal ») ; le nombre dix, une pluralité d'unités (le genre « multiplicité discrète ») qui reçoit une forme, la dixité (la différence de « dix »). Là où la chose n'a pas de telles parties (une couleur, une âme), Avicenne remarque que genre et différence sont construits par l'esprit, remarque dont l'école avicennienne fera la doctrine de la **composition mentale** (*tarkīb dhihnī*) ; Rāzī la refuse et conclut plutôt que ces quiddités ne sont pas définissables. Ces points sont développés dans l'espace « Philosophie », chapitre « Identité, individuation, universaux, parties et touts », section « Parties formelles et matérielles ».",
+        },
+        {
+          b: "def",
+          titre: "dépendance intra-parties, dépendance extra-parties",
+          t: "Dans la formulation de l'inhérentisme d'après l'interprétation d'Ibrahim (2020), la dépendance requise est une dépendance entre une partie du tout et les autres : on la dit **intra-parties** (la traduction française de l'étude de Zamboni écrit « infra-parties »). On l'oppose à la dépendance **extra-parties**, celle d'une partie envers quelque chose qui n'est pas une partie du tout. Les conditions auxquelles une collection est un vrai tout s'appellent conditions de composition (ou de constitution) méréologique : c'est le problème de la « question spéciale de la composition » (voir « Sommes et fusions »), que l'universalisme résout d'un mot en disant que toute collection compose un tout.",
         },
         {
           b: "p",
@@ -293,10 +312,10 @@ export const questions: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Question 1 : l'inhérence est-elle toujours requise ?", t: "Oui : c'est la forme que prend la dépendance asymétrique entre parties dans presque tous les cas. L'hypothèse concurrente serait la causalité efficiente : une cause et son effet constitueraient deux parties, l'effet dépendant de la cause et non l'inverse. Les exemples de Rāzī (dix, une préparation médicinale, une armée) ne prouvent l'inhérence que pour ces touts, car il les présente seulement pour couper court à une objection ; mais d'autres textes montrent qu'elle est toujours requise : sans elle, cause et effet ne forment pas un tout. Le raisonnement vaut pour toute cause efficiente : Dieu, cause efficiente absolue de l'univers, en gouverne aussi le cours (*tadbīr*) ; si la causalité efficiente suffisait, Dieu et le monde formeraient un tout, ce que Rāzī ne peut admettre. La causalité efficiente est souvent inutile et toujours insuffisante : elle est présente soit en conséquence de l'inhérence (cas de la fièvre), soit à côté d'elle (la matière est cause de la forme qu'elle porte). Un seul cas ne montre pas d'inhérence entre les parties, la fièvre : il y a pourtant inhérence, mais des deux attributs dans un même sujet (extra-parties)." },
-            { titre: "Question 2 : suffit-elle ?", t: "Non. La fièvre est faite de deux attributs d'un même corps : la corruption des humeurs, plus étroite en extension, et l'élévation de la chaleur, plus large, que la première cause ; leur somme porte un nom unique. Structure à deux couches : (1) extra-parties, chacun des deux attributs inhère dans le même sujet (le corps) ; (2) infra-parties, la corruption cause la chaleur. Ni l'inhérence extra-parties seule, ni la causalité seule ne donnent la dépendance monodirectionnelle requise : il faut leur combinaison. Ici le genre (la fièvre comme chaleur) est l'attribut causé, large ; la différence est l'attribut-cause, étroit." },
-            { titre: "Question 3 : les parties formelles sont-elles toujours distinctives ?", t: "Non : la capacité de différencier la quiddité composée des autres varie avec le contexte (genre ou différence selon ce qu'on veut distinguer). Elle n'est pas réservée à la forme : pour les philosophes, le « corps » est composé de matière première et de forme corporelle, et l'une comme l'autre distinguent le corps de ce qui n'est pas corporel (un ange, une intelligence). Rāzī n'accepte pas cet hylomorphisme du corps, mais s'en sert pour montrer que la situation est conceptuellement possible." },
-            { titre: "Question 4 : la forme peut-elle causer la matière ?", t: "Non : la matière subsiste quand la forme est anéantie, alors qu'un effet ne survit pas à sa cause. Le corps d'un cheval persiste après la mort du cheval : la forme, ce par quoi il était cheval, a disparu, la matière demeure ; si la forme causait la matière, celle-ci disparaîtrait avec elle (cet argument ne vaut que pour les formes qui apparaissent puis disparaissent). De plus la forme dépend déjà de la matière par l'inhérence, ce qui rendrait la causalité circulaire. Des causes de même espèce n'ont pas d'effets différents." },
+            { titre: "Question 1 : l'inhérence est-elle toujours requise ?", t: "Oui : c'est la forme que prend la dépendance asymétrique entre parties dans presque tous les cas. L'hypothèse concurrente serait la causalité efficiente : une cause et son effet constitueraient deux parties, l'effet dépendant de la cause et non l'inverse. Les exemples de Rāzī (dix, une préparation médicinale, une armée) ne prouvent l'inhérence que pour ces touts, car il les présente seulement pour couper court à une objection ; mais d'autres textes montrent qu'elle est toujours requise : sans elle, cause et effet ne forment pas un tout. Le raisonnement vaut pour toute cause efficiente : Dieu, cause efficiente absolue de l'univers, en gouverne aussi le cours (*tadbīr*) ; si la causalité efficiente suffisait, Dieu et le monde formeraient un tout, ce que Rāzī ne peut admettre. Il en tire une objection contre Avicenne : l'âme rationnelle n'inhère pas dans le corps, elle le gouverne seulement, si bien que l'humain avicennien ne serait pas une quiddité vraiment une (voir « Âme et volonté dans la tradition islamique », espace « Philosophie »). La causalité efficiente est souvent inutile et toujours insuffisante : elle accompagne l'inhérence, soit en conséquence d'elle (la fièvre, question 2), soit à côté d'elle (la matière est cause de la forme qu'elle porte)." },
+            { titre: "Question 2 : suffit-elle ?", t: "Non. La fièvre est faite de deux attributs d'un même corps : la corruption des humeurs, plus étroite en extension, et l'élévation de la chaleur, plus large, que la première cause ; leur somme porte un nom unique. Structure à deux couches : (1) extra-parties, chacun des deux attributs inhère dans le même sujet (le corps) ; (2) intra-parties, la corruption cause la chaleur. Ni l'inhérence extra-parties seule, ni la causalité seule ne donnent la dépendance monodirectionnelle requise : il faut leur combinaison. Ici le genre (la fièvre comme chaleur) est l'attribut causé, large ; la différence est l'attribut-cause, étroit." },
+            { titre: "Question 3 : les parties formelles sont-elles toujours distinctives ?", t: "Non, et de trois façons. (a) Matière et forme peuvent être également distinctives : pour les philosophes, le « corps » est fait de matière première et de forme corporelle, et l'une comme l'autre le distinguent de ce qui n'est pas corporel (un ange, une intelligence) ; Rāzī n'accepte pas cet hylomorphisme du corps, mais s'en sert pour montrer que le cas est concevable. (b) La matière peut être distinctive et la forme non : si « humain blanc » et « mur blanc » sont de vrais touts, le blanc, leur partie formelle, leur est commun, et ce sont les sujets, l'humain et le mur, qui les distinguent. Rāzī abandonne ainsi l'hypothèse avicennienne d'une forme toujours distinctive. (c) Surtout, la distinctivité dépend du contexte, alors qu'Avicenne la tenait pour fixe. Dans le composé d'« animal » et de « blancheur », si l'on veut le distinguer de l'animal non blanc, « animal » joue le rôle de genre et « blanc » celui de différence ; si l'on veut le distinguer du blanc non animal, c'est l'inverse." },
+            { titre: "Question 4 : la forme peut-elle causer la matière ?", t: "Avicenne le soutenait : la différence, c'est-à-dire la forme, serait cause de l'existence de la portion de matière où elle se trouve. Rāzī répond non : la matière subsiste quand la forme est anéantie, alors qu'un effet ne survit pas à sa cause. Le corps d'un cheval persiste après la mort du cheval : la forme, ce par quoi il était cheval, a disparu, la matière demeure ; si la forme causait la matière, celle-ci disparaîtrait avec elle (cet argument ne vaut que pour les formes qui apparaissent puis disparaissent). De plus la forme dépend déjà de la matière par l'inhérence, ce qui rendrait la causalité circulaire. Des causes de même espèce n'ont pas d'effets différents." },
           ],
         },
         {
@@ -311,6 +330,15 @@ export const questions: Chapitre = {
             "Des causes de même espèce ont des effets de même espèce.",
             "Supposons que la partie distinctive soit l'effet de la non distinctive : elle serait alors présente, elle aussi, dans l'autre quiddité, et ne distinguerait rien.",
             "C'est absurde : donc la partie non distinctive ne cause pas la distinctive.",
+          ],
+        },
+        {
+          b: "rem",
+          titre: "deux suites de la question 4",
+          t: [
+            "**L'objection à l'argument de circularité.** Un avicennien peut répondre que la forme causerait d'abord la matière, puis y inhérerait, sans dépendre d'elle pour exister : plus de cercle. Dans le *Mulakhkhaṣ*, Rāzī avoue ne pas avoir de réponse décisive, mais note que l'objection coûte cher aux avicenniens, car elle les oblige à renoncer à d'autres de leurs thèses ; dans les *Maṭālib*, il l'écarte par une évidence : la dépendance est comprise dans le concept même d'inhérence. D'après Zamboni, c'est aussi la discussion qui répond à l'objection que Rāzī se faisait contre la propriété [3] : ce qui inhère pourrait causer son sujet, et donc ne pas lui être postérieur (voir « La relation de partie »).",
+            "**La forme n'est plus qu'un accident.** Pour Avicenne, ce qui sépare une forme substantielle d'un accident est sa causalité sur son sujet. Si la forme ne cause pas la matière, la différence n'est plus qu'un propre de la matière, et être différence ou propre devient **relatif** au tout considéré : la chaleur est la différence de « corps chaud », et la légèreté un propre qui l'accompagne ; dans « corps léger », c'est l'inverse. Relatif n'est pas arbitraire : être parent ou enfant dépend aussi du terme considéré, et c'est un fait objectif.",
+            "Ces deux points sont développés dans « Identité, individuation, universaux, parties et touts » (espace « Philosophie », section « Parties formelles et matérielles ») et dans « Les cinq universaux » de la logique arabe classique (manṭiq).",
           ],
         },
         {
@@ -336,12 +364,21 @@ export const questions: Chapitre = {
           t: "On rapproche volontiers cette thèse de la **composition restreinte** (van Inwagen, Koslicki : voir « Sommes et fusions ») : tous les ensembles ne composent pas un vrai tout. Mais Rāzī répond à sa propre question et n'emploie pas le vocabulaire moderne ; on ne lui attribue pas la réponse de van Inwagen.",
         },
         {
+          b: "rem",
+          titre: "un problème laissé ouvert : la prédication des parties",
+          t: "Pour Rāzī, une prédication vraie se fonde toujours sur un rapport entre une entité et un attribut. Or, par la propriété [3], une partie n'est jamais un attribut du tout. Que fonde alors « l'homme est rationnel », si la rationalité est une partie de l'humanité ? Rāzī envisage que la partie et le tout partagent la même existence, et rejette aussitôt l'idée : une existence unique dans plusieurs parties serait un accident multi-localisé (section 3), et la partie perdrait sa priorité d'existence, ou bien existerait deux fois. D'après Zamboni, le problème reste sans solution chez Rāzī. Les trois structures de la prédication qu'il admet sont exposées dans « Identité, individuation, universaux, parties et touts », section « Parties et touts » (espace « Philosophie »).",
+        },
+        {
           b: "h",
           t: "2. Le réductionnisme : le tout est la somme de ses parties",
         },
         {
           b: "p",
           t: "D'origine kalāmique (Ibn al-Malāḥimī, atomiste : seuls existent les atomes, les accidents et Dieu), le réductionnisme dit que **le tout est identique à la somme de ses parties** : énumérer toutes les parties épuise le tout. Il s'oppose au non-réductionnisme d'Avicenne (le tout est autre chose, une entité émergente). Ibn al-Malāḥimī argumente : le tout et la somme sont inséparables dans la pensée, donc identiques. Rāzī refuse cette prémisse : père et fils sont inséparables sans être identiques.",
+        },
+        {
+          b: "p",
+          t: "Le kalām n'est pas d'un seul bloc. Ses accidents forment une catégorie plus étroite que celle d'Aristote (qualités sensibles, vie, *akwān* ou déterminations de lieu, *taʾlīf* ou adhésion), où un tout irréductible n'a pas de place. Les ashʿarites refusent toute unité réelle aux touts, même aux humains. Pour Ibn al-Malāḥimī, un organisme n'est un qu'en un sens extrinsèque ou métaphorique : il est difficile à défaire, il a des pouvoirs que ses parties isolées n'ont pas, et il porte un nom qui ne leur convient pas. Les Bahshamites sont peut-être non réductionnistes : Benevich lit leurs humains comme des « composés substantiels », lecture qui demanderait une catégorie propre (peut-être les *aḥwāl*). Voir « Ontologie du kalām et des falāsifa », dans « Identité, individuation, universaux, parties et touts » (espace « Philosophie »).",
         },
         {
           b: "ex",
@@ -374,6 +411,11 @@ export const questions: Chapitre = {
           t: "Deux conséquences. D'abord, une **définition réelle** qui énumère toutes les parties d'une chose n'est pas informative : le définiens, antérieur au défini, serait identique à lui. Ensuite, si le tout est la somme de ses parties, comment ses parties lui seraient-elles antérieures ? Rāzī distingue la **priorité distributive** (chaque partie est antérieure au tout) de la **priorité collective** (les parties prises ensemble le seraient) : seule la première est acceptée, car elle se lit comme la conjonction « $P_1$ est antérieure au tout et $P_2$ est antérieure au tout », et non comme une priorité de la somme, qui est le tout.",
         },
         {
+          b: "histoire",
+          titre: "après Rāzī : la définition informe-t-elle ?",
+          t: "Naṣīr al-Dīn al-Ṭūsī (1201-1274) défend la définition des philosophes contre Rāzī en soutenant que le tout excède la somme de ses parties. La plupart des auteurs postérieurs (al-Khūnajī, al-Abharī, al-Kātibī, al-Ījī, al-Jurjānī, Quṭb al-Dīn al-Taḥtānī) gardent au contraire un réductionnisme proche du sien, et cherchent ailleurs ce que la définition apprend. Le débat est exposé au chapitre « La définition » de la logique arabe classique (manṭiq).",
+        },
+        {
           b: "piege",
           titre: "une tension non levée",
           t: "La distinction collectif/distributif écarte l'auto-antériorité mais pas l'objection de fond : sous un réductionnisme strict, la loi de Leibniz exigerait que les parties, prises ensemble, aient les propriétés du tout, y compris celle d'être antérieures à chacune de ses parties (voir plus haut Sider 2007, Cotnoir 2013). Cette difficulté est celle de la littérature moderne, non celle que Rāzī formule.",
@@ -404,6 +446,18 @@ export const questions: Chapitre = {
         {
           b: "p",
           t: "Rāzī invoque la règle dans plusieurs contextes : contre la forme unitaire spécifique d'un nombre, qui ne peut inhérer à toutes ses unités ; contre une efficacité causale unique qui serait à la fois dans l'existence et dans la quiddité d'une cause ; contre une forme corporelle unique d'un corps continu, qui ne peut inhérer à plusieurs portions de matière à la fois ; contre une existence unique commune à toutes les parties d'une quiddité composée.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Une règle commune aux deux traditions", t: "Le refus des accidents multi-localisés est l'opinion courante de la falsafa et du kalām : Ibn Fūrak l'attribue à al-Ashʿarī lui-même ; Abū l-Ḥusayn al-Baṣrī et Ibn al-Malāḥimī la défendent ; Avicenne refuse qu'un accident soit dans deux sujets, sous réserve des formes substantielles, qui ne sont pas pour lui des accidents." },
+            { titre: "Des exceptions", t: "Les deux traditions ont leurs minorités. Certains premiers falāsifa tiennent une relation symétrique (la fraternité, la proximité) pour un seul accident présent dans ses deux termes. La plupart des Bahshamites font de l'adhésion (*taʾlīf*), l'accident qui fonde la solidité des corps, un seul accident dans deux atomes à la fois ; selon Ibn Mattawayh, Abū l-Hudhayl fut le premier à le soutenir." },
+            { titre: "L'analogie du corps et du lieu, et la définition de l'inhérence", t: "Pour certains théologiens, l'analogie est plus qu'une analogie : inhérer, ce serait occuper un lieu par dérivation, là où se trouve le sujet. Rāzī refuse cette conception : l'inhérence est pour lui l'attache particulière d'une chose à une autre, telle que l'une soit qualifiée par l'autre (le mur est dit blanc par sa blancheur). D'après la lecture de Zamboni, il garde l'analogie parce que l'inhérence et l'occupation de l'espace sont deux « marqueurs de multiplication » : une localisation, une entité ; plusieurs localisations, plusieurs entités. Al-Kātibī jugera l'analogie injustifiée." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces trois points sont développés, avec les références, dans « Identité, individuation, universaux, parties et touts », section « Inhérence » (espace « Philosophie »). On en retient ici que la règle n'allait pas de soi : la même tradition qui la pose admet, pour l'adhésion, un accident unique dans deux atomes.",
         },
         {
           b: "p",
@@ -441,7 +495,7 @@ export const questions: Chapitre = {
         },
         {
           b: "p",
-          t: "Deux sorties échouent : poser un sujet unitaire pour l'accident, ou faire de l'accident un accident composé ; elles ne font que déplacer le problème. Le dilemme sur l'unité des parties assemblées : elles acquièrent toutes une unité unique (accident multi-localisé), chacune une portion (l'unité se divise), ou aucune (pas d'unité de composé, donc les simples ne sont parties de rien). L'antinomie reste ouverte dans l'article. Remarque du rédacteur du cours, non de Zamboni : l'argument d'indiscernabilité passe de ce qu'on ne saurait plus *distinguer* (indiscernabilité épistémique) à ce qui n'*existe* pas ; la littérature sur Leibniz sépare ces deux plans.",
+          t: "Les deux sorties ne font donc que déplacer le problème. Le dilemme sur l'unité des parties assemblées : elles acquièrent toutes une unité unique (accident multi-localisé), chacune une portion (l'unité se divise), ou aucune (pas d'unité de composé, donc les simples ne sont parties de rien). L'antinomie reste ouverte dans l'article. Remarque du rédacteur du cours, non de Zamboni : l'argument d'indiscernabilité passe de ce qu'on ne saurait plus *distinguer* (indiscernabilité épistémique) à ce qui n'*existe* pas ; la littérature sur Leibniz sépare ces deux plans.",
         },
         {
           b: "rem",
@@ -460,9 +514,10 @@ export const questions: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Inhérentisme : un tout exige une dépendance asymétrique entre ses parties, en général l'inhérence d'une partie formelle dans une partie matérielle. Quatre points : (1) l'inhérence est requise ; (2) une causalité conditionnée par l'inhérence est possible, parfois nécessaire ; (3) les parties formelles ne sont pas toujours distinctives, la distinctivité est contextuelle ; (4) la forme ne cause pas la matière.",
+            "Inhérentisme : un tout exige une dépendance asymétrique entre ses parties, en général l'inhérence d'une partie formelle dans une partie matérielle. Quatre points : (1) l'inhérence est requise ; (2) une causalité conditionnée par l'inhérence est possible, parfois nécessaire ; (3) les parties formelles ne sont pas toujours distinctives, la distinctivité est contextuelle ; (4) la forme ne cause pas la matière, et n'est donc plus qu'un accident : différence et propre deviennent relatifs au tout.",
+            "Rāzī hérite d'Avicenne la correspondance entre genre et différence d'un côté, matière et forme de l'autre, mais refuse la composition mentale ; la prédication des parties au tout reste chez lui sans fondement.",
             "Réductionnisme : le tout est la somme de ses parties ; la priorité est distributive, jamais collective ; la tension avec la loi de Leibniz subsiste.",
-            "L'antinomie des accidents multi-localisés reste ouverte : trois principes incompatibles.",
+            "L'antinomie des accidents multi-localisés reste ouverte : trois principes incompatibles. La règle est commune au kalām et à la falsafa, avec des exceptions (relations symétriques, adhésion).",
           ],
         },
       ],
@@ -482,7 +537,7 @@ export const questions: Chapitre = {
       { t: "Un objet n'a pas de parties.", pourquoi: "Cela décrit un simple, non une thèse sur la persistance." },
     ] },
     { id: "q02", niveau: 2, notions: ["coincidence"], type: "modele", structure: coincidents, formule: `∃x∃y(x ≠ y ∧ ∃z ${Pp("z", "x")} ∧ ∀z(${Pp("z", "x")} ↔ ${Pp("z", "y")}))`, consigne: "Y a-t-il deux choses distinctes qui ont les mêmes parties propres (et au moins une) ?" },
-    { id: "q04", niveau: 2, notions: ["coincidence"], type: "vraifaux", affirmation: "L'argument de Gibbard contre l'identité de Goliath et de Lumpl repose sur la loi de Leibniz.", juste: true, pourquoi: "Si Goliath et Lumpl étaient identiques, ils auraient exactement les mêmes propriétés (indiscernabilité des identiques) ; or l'un survit à l'aplatissement et pas l'autre." },
+    { id: "q04", niveau: 2, notions: ["coincidence"], type: "vraifaux", affirmation: "L'argument pluraliste contre l'identité de la statue et du bloc d'argile repose sur la loi de Leibniz.", juste: true, pourquoi: "S'ils étaient identiques, ils auraient exactement les mêmes propriétés (indiscernabilité des identiques) ; or le bloc survivrait à un écrasement, et la statue non. Gibbard, qui a nommé Goliath et Lumpl, refuse cette conclusion : il les tient pour identiques, de façon contingente." },
     { id: "q05", niveau: 2, notions: ["reponses"], type: "qcm", question: "Quelle réponse refuse d'admettre deux objets coïncidents en niant la prémisse sur les propriétés ?", options: [
       { t: "Le monisme", juste: true, pourquoi: "Il identifie la statue et l'argile et relativise les propriétés au sortal." },
       { t: "Le pluralisme de la constitution", pourquoi: "Il admet deux objets distincts." },
@@ -555,7 +610,8 @@ export const questions: Chapitre = {
       { t: "Ni l'un ni l'autre n'existe.", pourquoi: "C'est l'éliminativisme." },
       { t: "La statue est une partie temporelle de l'argile.", pourquoi: "C'est le quatre-dimensionnalisme." },
     ] },
-    { id: "q07", niveau: 3, notions: ["reponses", "endurance"], type: "vraifaux", affirmation: "Pour un perdurantiste, Goliath est une partie temporelle de Lumpl : ils ne coïncident que pendant une période, sans avoir exactement les mêmes parties propres.", juste: true, pourquoi: "Lumpl a des parties temporelles (avant et après la statue) que Goliath n'a pas : ils n'ont pas les mêmes parties propres." },
+    { id: "q07", niveau: 3, notions: ["reponses", "endurance"], type: "vraifaux", affirmation: "Dans le cas ordinaire où le bloc d'argile existe avant la statue et lui survit, le perdurantiste dit que la statue est une partie temporelle du bloc : ils n'ont pas les mêmes parties propres.", juste: true, pourquoi: "Le bloc a des parties temporelles (avant la statue, après sa destruction) que la statue n'a pas : il est plus étendu dans le temps." },
+    { id: "q34", niveau: 4, notions: ["endurance", "reponses"], type: "vraifaux", affirmation: "Dans le cas de Gibbard, où Goliath et Lumpl commencent et cessent d'exister au même instant, le perdurantisme suffit à distinguer la statue et le morceau d'argile.", juste: false, pourquoi: "Ils ont la même histoire, donc les mêmes parties temporelles : le perdurantiste doit les identifier. Il reste à expliquer leur différence modale (Lumpl pourrait survivre à un écrasement), par exemple avec les contreparties de Lewis." },
     { id: "q09", niveau: 3, notions: ["endurance"], type: "qcm", question: "Quel est le « problème des intrinsèques temporaires » (Lewis 1986) ?", options: [
       { t: "Une chose a des propriétés intrinsèques incompatibles à des moments différents (assise puis debout) sans contradiction.", juste: true, pourquoi: "Le perdurantiste attribue les formes aux stades ; l'endurantiste les relativise au temps." },
       { t: "Une chose perd toutes ses parties.", pourquoi: "C'est le bateau de Thésée." },
@@ -597,7 +653,7 @@ export const questions: Chapitre = {
       "type": "vraifaux",
       "affirmation": "Si Goliath (la statue) et Lumpl (l'argile) coïncident, alors Goliath = Lumpl au sens de l'identité ordinaire.",
       "juste": false,
-      "pourquoi": "La coïncidence (mêmes parties propres, mêmes lieux) n'implique pas l'identité : Goliath et Lumpl ont des propriétés différentes (survivre à l'aplatissement), donc, par la loi de Leibniz, ils ne sont pas identiques."
+      "pourquoi": "Par définition, coïncider, c'est avoir les mêmes parties propres **sans** être identiques : l'affirmation se contredit. Le débat porte sur la question de savoir si Goliath et Lumpl coïncident (le pluraliste, au nom de la loi de Leibniz) ou ne font qu'un (le moniste, et Gibbard, pour qui leur identité est contingente)."
     },
     {
       "id": "sg2",
@@ -719,11 +775,11 @@ export const questions: Chapitre = {
       { t: "Le feu précède la chaleur ; la chaleur précède le feu ; ni l'un ni l'autre.", pourquoi: "C'est un exemple sur la causalité." },
     ] },
     { id: "q32", niveau: 4, notions: ["razi-antinomie"], type: "vraifaux", affirmation: "Rāzī rejette l'accident multi-localisé en partie parce qu'on ne pourrait plus distinguer un accident unique en plusieurs sujets de plusieurs accidents, un par sujet.", juste: true, pourquoi: "C'est son argument d'indiscernabilité : un accident multi-localisé équivaudrait, en toutes ses propriétés, à plusieurs accidents mono-localisés, et l'on ne saurait plus dire s'il y en a un ou plusieurs, ce qu'il juge absurde." },
-    { id: "qx13", niveau: 4, notions: ["razi-causalite"], type: "qcm", question: "Dans la fièvre, l'inhérence est-elle infra-parties ou extra-parties ?", options: [
-      { t: "Extra-parties : les deux attributs inhèrent dans un même sujet, le corps, qui n'est pas l'une des parties.", juste: true, pourquoi: "C'est la couche extérieure ; la causalité, elle, est infra-parties (la corruption cause la chaleur)." },
+    { id: "qx13", niveau: 4, notions: ["razi-causalite"], type: "qcm", question: "Dans la fièvre, l'inhérence est-elle intra-parties ou extra-parties ?", options: [
+      { t: "Extra-parties : les deux attributs inhèrent dans un même sujet, le corps, qui n'est pas l'une des parties.", juste: true, pourquoi: "C'est la couche extérieure ; la causalité, elle, est intra-parties (la corruption cause la chaleur)." },
       { t: "Infra-parties : l'un des attributs inhère dans l'autre.", pourquoi: "Ce serait l'inhérence d'une partie dans une autre." },
       { t: "Ni l'une ni l'autre.", pourquoi: "Il y a bien inhérence, mais extra-parties." },
-      { t: "Les deux à la fois.", pourquoi: "L'inhérence est extra-parties ; seule la causalité est infra-parties." },
+      { t: "Les deux à la fois.", pourquoi: "L'inhérence est extra-parties ; seule la causalité est intra-parties." },
     ] },
     { id: "qx15", niveau: 4, notions: ["razi-typologie"], type: "qcm", question: "Dans la même typologie, où classer une armée ?", options: [
       { t: "(aa) : la structure d'ensemble (forme distinctive) inhère dans les soldats (matière non distinctive).", juste: true, pourquoi: "La forme impose une organisation, sans causalité entre les parties." },
@@ -752,6 +808,96 @@ export const questions: Chapitre = {
       { t: "Parce que la règle n'est pas respectée.", pourquoi: "Elle l'est ; c'est la régression qui est en cause." },
     ] },
     { id: "qx31", niveau: 4, notions: ["razi-sorties"], type: "vraifaux", affirmation: "Rāzī formule explicitement, comme telle, l'antinomie des accidents multi-localisés.", juste: false, pourquoi: "Il ne la formule jamais : elle reste implicite, ce qui la distingue d'autres antinomies qu'il laisse sans solution (comme la connaissabilité du non-être)." },
+    { id: "qh01", niveau: 2, notions: ["razi-heritage"], type: "qcm", question: "Chez Avicenne, à quoi répond la différence « rationnel », dans la définition de l'humain ?", options: [
+      { t: "À la partie formelle distinctive de l'humain, l'âme rationnelle.", juste: true, pourquoi: "La différence répond à la forme, qui distingue ; le genre « animal » répond au corps animal, la matière commune à tous les animaux." },
+      { t: "À la partie matérielle, le corps animal.", pourquoi: "Le corps animal répond au genre « animal », commun à l'humain et aux autres animaux." },
+      { t: "À un accident de l'humain, comme la blancheur.", pourquoi: "Un accident n'entre pas dans la définition réelle : celle-ci n'énumère que des parties essentielles." },
+      { t: "À rien dans la chose : la définition n'est qu'un mot.", pourquoi: "C'est justement ce qu'Avicenne refuse pour les substances corporelles : la structure de la définition double celle de la chose." },
+    ] },
+    { id: "qh02", niveau: 2, notions: ["razi-heritage", "razi-inherence"], type: "vraifaux", affirmation: "Au sens large adopté dans ce chapitre, une partie formelle est toujours distinctive.", juste: false, pourquoi: "Au sens large, une partie formelle est toute partie qui inhère dans une autre, distinctive ou non : le blanc de « humain blanc » est une partie formelle qui ne distingue pas ce tout de « mur blanc »." },
+    { id: "qd01", niveau: 2, notions: ["razi-forme"], type: "qcm", question: "Si « humain blanc » et « mur blanc » sont de vrais touts, quelle partie distingue chacun de l'autre ?", options: [
+      { t: "La partie matérielle, l'humain ou le mur : le blanc, partie formelle, leur est commun.", juste: true, pourquoi: "Ici la matière est distinctive et la forme non : c'est le cas qui fait abandonner à Rāzī l'hypothèse avicennienne." },
+      { t: "La partie formelle, le blanc.", pourquoi: "Le blanc est le même dans les deux touts : il ne les distingue pas." },
+      { t: "Aucune : les deux touts sont identiques.", pourquoi: "Ils ont des sujets différents, l'humain et le mur." },
+      { t: "Les deux parties, à égalité.", pourquoi: "Le blanc, commun aux deux, ne distingue pas ces deux touts." },
+    ] },
+    { id: "qt01", niveau: 2, notions: ["razi-tradition"], type: "qcm", question: "Quel accident la plupart des Bahshamites tiennent-ils pour un seul accident présent dans deux atomes à la fois ?", options: [
+      { t: "L'adhésion (*taʾlīf*), qui fonde la solidité des corps.", juste: true, pourquoi: "Selon Ibn Mattawayh, Abū l-Hudhayl fut le premier à le soutenir : c'est une exception à la règle contre la multi-localisation." },
+      { t: "La couleur.", pourquoi: "Dans l'atomisme du kalām, chaque couleur est l'accident d'un seul atome : deux atomes noirs, deux noirceurs." },
+      { t: "La vie.", pourquoi: "Ce n'est pas l'exemple que donne la tradition." },
+      { t: "Le mouvement.", pourquoi: "Le mouvement est une détermination de lieu (*kawn*) de chaque atome, non un accident partagé par deux atomes." },
+    ] },
+    { id: "qk01", niveau: 2, notions: ["razi-contexte"], type: "qcm", question: "Quelle position du kalām refuse toute unité réelle aux touts, même aux êtres humains ?", options: [
+      { t: "Celle des ashʿarites.", juste: true, pourquoi: "Il n'y a pour eux que des atomes et des accidents." },
+      { t: "Celle des Bahshamites, selon la lecture de Benevich.", pourquoi: "Benevich lit au contraire leurs humains comme des « composés substantiels »." },
+      { t: "Celle d'Avicenne.", pourquoi: "Avicenne n'est pas un théologien du kalām, et il tient le composé pour une vraie unité." },
+      { t: "Celle des falāsifa.", pourquoi: "Ils admettent de vraies unités : pour eux, le tout est autre chose que la somme." },
+    ] },
+    { id: "qh03", niveau: 3, notions: ["razi-heritage"], type: "qcm", question: "Une couleur n'a pas, hors de l'esprit, de parties qui répondent au genre et à la différence de sa définition. Que proposent les avicenniens, et que répond Rāzī ?", options: [
+      { t: "Ils parlent de composition mentale (*tarkīb dhihnī*) : la couleur n'est composée que dans l'esprit. Rāzī refuse, et conclut que de telles quiddités ne sont pas définissables.", juste: true, pourquoi: "Rāzī rejette le conceptualisme : faute de parties hors de l'esprit, il n'y a pas de définition réelle." },
+      { t: "Ils cherchent dans la couleur des parties matérielles cachées ; Rāzī les approuve.", pourquoi: "Personne ne propose cela : Avicenne reconnaît lui-même que ces parties manquent." },
+      { t: "Ils renoncent à définir quoi que ce soit ; Rāzī défend la définition.", pourquoi: "C'est presque l'inverse : les avicenniens sauvent la définition, Rāzī y renonce pour ces quiddités." },
+      { t: "Ils font de la couleur une substance ; Rāzī en fait un accident.", pourquoi: "Le débat ne porte pas sur la catégorie de la couleur, mais sur la composition de sa quiddité." },
+    ] },
+    { id: "qh04", niveau: 3, notions: ["razi-heritage"], type: "vraifaux", affirmation: "Pour Rāzī, « l'homme est rationnel », où la rationalité serait une partie de l'humanité, est une prédication sans difficulté, fondée sur la relation de partie à tout.", juste: false, pourquoi: "Pour lui, seule une relation entre une entité et un attribut fonde une prédication ; or une partie n'est jamais un attribut du tout (propriété [3]). Le problème reste ouvert chez Rāzī." },
+    { id: "qd02", niveau: 3, notions: ["razi-forme"], type: "qcm", question: "Dans le composé d'« animal » et de « blancheur », lequel joue le rôle de genre ?", options: [
+      { t: "Cela dépend de ce dont on veut le distinguer : de l'animal non blanc, « animal » est le genre et « blanc » la différence ; du blanc non animal, c'est l'inverse.", juste: true, pourquoi: "Pour Rāzī, la distinctivité dépend du contexte de comparaison." },
+      { t: "Toujours « animal ».", pourquoi: "Ce serait une distinctivité fixe, la thèse d'Avicenne que Rāzī abandonne." },
+      { t: "Toujours « blanc ».", pourquoi: "Même erreur : aucun des deux n'est genre dans tous les contextes." },
+      { t: "Aucun, car ce composé n'a pas de parties.", pourquoi: "Il a deux parties, l'animal et la blancheur." },
+    ] },
+    { id: "qd03", niveau: 3, notions: ["razi-forme"], type: "vraifaux", affirmation: "Pour Avicenne, la partie distinctive d'une quiddité composée reste la même quel que soit ce à quoi on la compare.", juste: true, pourquoi: "Avicenne tient la distinctivité pour invariante, et propre à la forme ; Rāzī admet au contraire qu'elle varie avec le contexte." },
+    { id: "qt02", niveau: 3, notions: ["razi-tradition"], type: "vraifaux", affirmation: "Certains premiers falāsifa tenaient la fraternité de deux frères pour un seul accident présent dans les deux.", juste: true, pourquoi: "Ils voyaient dans chaque relation symétrique (fraternité, proximité) un accident unique dans ses deux termes : une exception à la règle contre la multi-localisation." },
+    { id: "qt03", niveau: 3, notions: ["razi-tradition"], type: "qcm", question: "Pourquoi, pour certains théologiens, l'analogie « un accident dans deux sujets, un corps en deux lieux » est-elle plus qu'une analogie ?", options: [
+      { t: "Parce que, pour eux, inhérer, c'est occuper un lieu par dérivation, là où se trouve le sujet.", juste: true, pourquoi: "L'inhérence devient une façon d'occuper l'espace : les deux cas n'en font qu'un." },
+      { t: "Parce qu'un accident est un corps.", pourquoi: "Aucun d'eux ne confond accident et corps." },
+      { t: "Parce que les accidents n'ont pas de sujet.", pourquoi: "Un accident est toujours dans un sujet : c'est ce qui le définit." },
+      { t: "Parce qu'un corps peut être en deux lieux.", pourquoi: "C'est justement ce que tous refusent : l'analogie sert à exclure le cas des accidents." },
+    ] },
+    { id: "qk02", niveau: 3, notions: ["razi-contexte", "razi-reduction"], type: "qcm", question: "Après Rāzī, que font la plupart des auteurs (al-Khūnajī, al-Abharī, al-Kātibī…) face à sa critique de la définition réelle ?", options: [
+      { t: "Ils gardent un réductionnisme proche du sien, et cherchent ailleurs ce que la définition apprend.", juste: true, pourquoi: "Ṭūsī fait exception : il défend la définition des philosophes en soutenant que le tout excède la somme de ses parties." },
+      { t: "Ils soutiennent tous que le tout excède la somme de ses parties.", pourquoi: "C'est la réponse de Ṭūsī, qui reste minoritaire." },
+      { t: "Ils renoncent à toute définition.", pourquoi: "Ils défendent au contraire l'informativité de la définition." },
+      { t: "Ils reviennent à la composition mentale.", pourquoi: "Ce n'est pas la voie qu'on leur prête ici." },
+    ] },
+    { id: "qk03", niveau: 3, notions: ["razi-contexte"], type: "qcm", question: "Selon Ibn al-Malāḥimī, pourquoi un organisme paraît-il un, alors qu'il n'est que ses parties ?", options: [
+      { t: "Il est difficile à défaire, il a des pouvoirs que ses parties isolées n'ont pas, et il porte un nom qui ne leur convient pas.", juste: true, pourquoi: "Son unité est extrinsèque ou métaphorique : elle ne suppose aucune entité de plus." },
+      { t: "Il a une forme substantielle qui cause sa matière.", pourquoi: "C'est la thèse avicennienne, que les théologiens refusent." },
+      { t: "Ses parties ont un unique *ḥāl*.", pourquoi: "C'est une lecture proposée pour les Bahshamites, non la thèse d'Ibn al-Malāḥimī." },
+      { t: "Il est une seule substance indivisible.", pourquoi: "Un organisme est fait de nombreux atomes : il n'est pas indivisible." },
+    ] },
+    { id: "qh05", niveau: 4, notions: ["razi-heritage", "razi-regle"], type: "qcm", question: "Pourquoi Rāzī rejette-t-il l'idée que prédiquer une partie du tout, c'est dire que la partie et le tout partagent une même existence ?", options: [
+      { t: "Une existence unique dans plusieurs parties serait un accident multi-localisé ; et la partie perdrait sa priorité d'existence, ou bien existerait deux fois.", juste: true, pourquoi: "Ces issues heurtent des thèses qu'il tient : la règle contre la multi-localisation et la priorité existentielle de la partie [2]." },
+      { t: "Parce que la partie n'existe pas.", pourquoi: "Rāzī tient au contraire que la partie existe avant le tout." },
+      { t: "Parce que le tout n'existe pas.", pourquoi: "Ce serait le nihilisme, que Rāzī n'adopte pas." },
+      { t: "Parce qu'une partie est toujours un attribut du tout.", pourquoi: "C'est l'inverse : par [3], une partie n'est jamais un attribut du tout." },
+    ] },
+    { id: "qd04", niveau: 4, notions: ["razi-forme"], type: "qcm", question: "Si la forme ne cause pas la matière, pourquoi la différence spécifique n'est-elle plus, pour Rāzī, qu'un propre ?", options: [
+      { t: "Parce que, pour Avicenne, c'est sa causalité sur la matière qui séparait la forme substantielle d'un accident : sans elle, la forme n'est qu'un accident propre à sa matière.", juste: true, pourquoi: "Le rapport du genre à la différence devient celui d'une espèce à ses propres." },
+      { t: "Parce que la forme cesse d'inhérer dans la matière.", pourquoi: "Elle y inhère toujours : c'est même ce qui interdit qu'elle la cause." },
+      { t: "Parce que la différence devient une partie matérielle.", pourquoi: "Elle reste une partie formelle : elle inhère dans la matière." },
+      { t: "Parce que la matière cause toujours la forme.", pourquoi: "Rāzī ne dit pas cela : la matière cause la forme dans certains touts, pas dans tous." },
+    ] },
+    { id: "qd05", niveau: 4, notions: ["razi-forme"], type: "vraifaux", affirmation: "Si être différence ou propre dépend du tout considéré, ces notions deviennent arbitraires.", juste: false, pourquoi: "Relatif n'est pas arbitraire : être parent ou enfant dépend du terme considéré, et c'est pourtant un fait objectif. La chaleur est la différence de « corps chaud » et un propre de « corps léger », sans caprice de personne." },
+    { id: "qd06", niveau: 4, notions: ["razi-forme", "razi-causalite"], type: "qcm", question: "Comment Rāzī écarte-t-il, dans les *Maṭālib*, l'objection selon laquelle la forme pourrait causer la matière, puis y inhérer sans dépendre d'elle ?", options: [
+      { t: "Par une évidence : la dépendance est comprise dans le concept même d'inhérence, donc rien n'inhère sans dépendre.", juste: true, pourquoi: "Dans le *Mulakhkhaṣ*, il avouait n'avoir pas de réponse décisive, tout en notant que l'objection coûte cher aux avicenniens." },
+      { t: "Par l'expérience : on voit la matière précéder la forme.", pourquoi: "L'argument n'est pas expérimental : il porte sur le concept d'inhérence." },
+      { t: "En admettant l'objection.", pourquoi: "Il ne l'admet pas : il y répond, d'abord faiblement, puis par une évidence." },
+      { t: "En niant que la forme inhère dans la matière.", pourquoi: "C'est au contraire la prémisse qu'il garde." },
+    ] },
+    { id: "qt04", niveau: 4, notions: ["razi-tradition"], type: "qcm", question: "Comment Rāzī définit-il l'inhérence, et quel effet cette définition a-t-elle sur l'analogie du corps et du lieu ?", options: [
+      { t: "Comme l'attache d'une chose à une autre, telle que l'une soit qualifiée par l'autre ; l'analogie perd son fondement spatial, et al-Kātibī la jugera injustifiée.", juste: true, pourquoi: "Zamboni lit alors l'analogie comme un rapprochement entre deux « marqueurs de multiplication »." },
+      { t: "Comme une occupation d'espace dérivée ; l'analogie devient une identité.", pourquoi: "C'est la conception de certains théologiens, que Rāzī refuse." },
+      { t: "Comme une causalité efficiente ; l'analogie devient inutile.", pourquoi: "L'inhérence n'est pas la causalité : Rāzī les distingue (question 1)." },
+      { t: "Il ne la définit pas, car c'est un concept immédiat.", pourquoi: "Il en donne bien une définition, dans les *Mabāḥith*." },
+    ] },
+    { id: "qt05", niveau: 4, notions: ["razi-tradition", "razi-regle"], type: "vraifaux", affirmation: "D'après la lecture de Zamboni, Rāzī tient l'inhérence et l'occupation de l'espace pour deux « marqueurs de multiplication » : une localisation, une entité ; plusieurs localisations, plusieurs entités.", juste: true, pourquoi: "C'est ce qui justifierait l'analogie : la même règle vaudrait pour les accidents et leurs sujets, et pour les corps et leurs lieux." },
     { id: "q29", niveau: 5, notions: ["razi-reduction", "cai"], type: "vraifaux", affirmation: "La distinction collectif/distributif suffit à lever toute difficulté du réductionnisme strict.", juste: false, pourquoi: "Sous une composition strictement identique, la loi de Leibniz force à attribuer aux parties prises ensemble les propriétés du tout, y compris « antérieur à chacune de ses parties » : la tension subsiste (Sider, Cotnoir)." },
+    { id: "qh06", niveau: 5, notions: ["razi-heritage", "razi-regle"], type: "qcm", question: "Deux thèses de Rāzī laissent sans fondement la prédication d'une partie au tout. Lesquelles ?", options: [
+      { t: "Une partie n'est jamais un attribut du tout (propriété [3]), et aucun accident n'est dans plusieurs sujets.", juste: true, pourquoi: "La première écarte le rapport sujet-attribut, le seul qui fonde une prédication ; la seconde interdit de la fonder sur une existence unique, partagée par les parties et le tout." },
+      { t: "Le tout est la somme de ses parties, et les définitions réelles ne sont pas informatives.", pourquoi: "Ces thèses relèvent du réductionnisme : elles ne touchent pas la prédication des parties." },
+      { t: "Il n'y a pas d'infini de parties, et pas de partie négative.", pourquoi: "Ce sont les propriétés [7] et [4], sans rapport avec la prédication." },
+      { t: "La causalité efficiente ne suffit pas à faire un tout, et la forme ne cause pas la matière.", pourquoi: "Ce sont des thèses de l'inhérentisme, non celles qui bloquent la prédication." },
+    ] },
   ],
 };

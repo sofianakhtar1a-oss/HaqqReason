@@ -86,15 +86,15 @@ export const axiomes: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le chapitre précédent a défini $Pp$, $O$ et $D$ à partir de $P$ ; il n'a rien supposé sur $P$ sauf quand c'était dit. Une **théorie méréologique** est une théorie du premier ordre avec identité dont le seul symbole non logique est $P$ ; on la décrit par ses axiomes. Les systèmes qu'on étudie sont emboîtés : chacun ajoute un axiome au précédent. Les notations $Pp$, $O$ et $D$ restent des abréviations (voir le chapitre « La relation de partie »).",
+          t: "Le chapitre précédent a défini $Pp$, $O$ et $D$ à partir de $P$ ; il n'a rien supposé sur $P$ sauf quand c'était dit. Une **théorie méréologique** est une liste d'**axiomes** : des phrases qu'on pose comme vraies au départ, écrites avec le seul signe propre $P$ (en termes savants, une théorie du premier ordre avec identité dont le seul symbole non logique est $P$). Tout ce qui se déduit des axiomes est un **théorème** de la théorie. Les systèmes qu'on étudie sont emboîtés : chacun ajoute un axiome au précédent. Les notations $Pp$, $O$ et $D$ restent des abréviations (voir le chapitre « La relation de partie »).",
         },
         {
           b: "def",
           titre: "le système M (méréologie de base)",
           t: [
             "**M** est la théorie dont les axiomes sont les trois suivants :",
-            "(**réflexivité**) $∀x P(x, x)$ ; (**antisymétrie**) $∀x∀y(P(x, y) ∧ P(y, x) → x = y)$ ; (**transitivité**) $∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))$.",
-            "Autrement dit : $P$ est un **ordre partiel** (réflexif, antisymétrique, transitif). Tout ce que l'on a démontré sur $Pp$, $O$ et $D$ au chapitre précédent vaut dans M.",
+            "(**réflexivité**) $∀x P(x, x)$ : « toute chose est une partie d'elle-même » ; (**antisymétrie**) $∀x∀y(P(x, y) ∧ P(y, x) → x = y)$ : « si deux choses sont parties l'une de l'autre, ce sont la même chose » ; (**transitivité**) $∀x∀y∀z(P(x, y) ∧ P(y, z) → P(x, z))$ : « une partie d'une partie est une partie du tout », comme le pouce, partie de la main, est partie du bras.",
+            "Autrement dit : $P$ est un **ordre partiel** (voir « Premières propriétés », au chapitre précédent). Tout ce que l'on a démontré sur $Pp$, $O$ et $D$ au chapitre précédent vaut dans M.",
           ],
         },
         {
@@ -146,6 +146,7 @@ export const axiomes: Chapitre = {
           titre: "supplémentation faible (WSP)",
           t: [
             "**Supplémentation faible** : $∀x∀y(Pp(x, y) → ∃z(P(z, y) ∧ D(z, x)))$ — si $x$ est une partie propre de $y$, alors $y$ a une partie disjointe de $x$.",
+            "Exemple : le moteur est une partie propre de la voiture ; la voiture a donc une autre partie, une roue par exemple, qui n'a rien de commun avec le moteur. Un tout ne se réduit jamais à une seule de ses parties propres.",
             "**MM** (méréologie minimale) est la théorie M + WSP.",
           ],
         },
@@ -154,7 +155,7 @@ export const axiomes: Chapitre = {
           titre: "supplémentation forte (SSP)",
           t: [
             "**Supplémentation forte** : $∀x∀y(¬P(x, y) → ∃z(P(z, x) ∧ D(z, y)))$ — si $x$ n'est pas une partie de $y$, alors $x$ a une partie disjointe de $y$.",
-            "**EM** (méréologie extensionnelle) est la théorie M + SSP. On lit la formule ainsi : si $x$ « dépasse » $y$, ce dépassement est une partie de $x$ qui n'a rien de commun avec $y$.",
+            "**EM** (méréologie extensionnelle) est la théorie M + SSP. On lit la formule ainsi : si $x$ « dépasse » $y$, ce dépassement est une partie de $x$ qui n'a rien de commun avec $y$. Exemple : le bras n'est pas une partie de la main ; il a en effet une partie, le coude, qui n'a rien de commun avec la main.",
           ],
         },
         {
@@ -172,7 +173,7 @@ export const axiomes: Chapitre = {
         {
           b: "def",
           titre: "principe des parties propres (PPP)",
-          t: "**Principe des parties propres** (Simons) : $∀x∀y((∃z Pp(z, x) ∧ ∀z(Pp(z, x) → Pp(z, y))) → P(x, y))$ — si $x$ a au moins une partie propre et que chacune de ses parties propres est aussi partie propre de $y$, alors $x$ est une partie de $y$.",
+          t: "**Principe des parties propres** (Simons) : $∀x∀y((∃z Pp(z, x) ∧ ∀z(Pp(z, x) → Pp(z, y))) → P(x, y))$ — si $x$ a au moins une partie propre et que chacune de ses parties propres est aussi partie propre de $y$, alors $x$ est une partie de $y$. Exemple : si toutes les parties propres d'une table (son plateau, ses pieds, leurs vis…) sont des parties propres du mobilier de la pièce, la table elle-même est une partie de ce mobilier. La clause « au moins une partie propre » écarte les atomes, qui n'en ont aucune.",
         },
         {
           b: "thm",
@@ -427,6 +428,18 @@ export const axiomes: Chapitre = {
   exercices: [
     { id: "a01", niveau: 1, notions: ["ordre"], type: "vraifaux", affirmation: "M est la théorie qui dit seulement que la relation de partie est un ordre partiel : réflexive, antisymétrique et transitive.", juste: true, pourquoi: "Ce sont exactement les trois axiomes de M." },
     { id: "a02", niveau: 1, notions: ["ordre"], type: "modele", structure: chaine, formule: A, consigne: "La relation de la chaîne $a ≤ b$ est-elle antisymétrique ?" },
+    { id: "a36", niveau: 1, notions: ["wsp"], type: "qcm", question: "Le moteur est une partie propre de la voiture. Que garantit la supplémentation faible ?", options: [
+      { t: "La voiture a une autre partie, qui n'a rien de commun avec le moteur.", juste: true, pourquoi: "Si $x$ est une partie propre de $y$, alors $y$ a une partie disjointe de $x$ : une roue, par exemple." },
+      { t: "Le moteur a une partie qui n'est pas dans la voiture.", pourquoi: "C'est impossible : toute partie du moteur est une partie de la voiture (transitivité)." },
+      { t: "La voiture est une partie du moteur.", pourquoi: "C'est faux : la partie propre va dans un seul sens (asymétrie)." },
+      { t: "Le moteur n'a aucune partie.", pourquoi: "La supplémentation ne dit rien des parties du moteur." },
+    ] },
+    { id: "a37", niveau: 2, notions: ["ssp"], type: "qcm", question: "Le bras n'est pas une partie de la main. Que garantit la supplémentation forte ?", options: [
+      { t: "Le bras a une partie qui n'a rien de commun avec la main, le coude par exemple.", juste: true, pourquoi: "Si $x$ n'est pas une partie de $y$, alors $x$ a une partie disjointe de $y$ : c'est ce « dépassement » qui fait que $x$ n'est pas contenu dans $y$." },
+      { t: "La main a une partie qui n'a rien de commun avec le bras.", pourquoi: "C'est faux ici : toute partie de la main est une partie du bras. SSP part de la chose qui n'est pas contenue, ici le bras." },
+      { t: "La main et le bras sont disjoints.", pourquoi: "Ils se chevauchent : la main est une partie du bras." },
+      { t: "Le bras est un atome.", pourquoi: "Le bras a de nombreuses parties." },
+    ] },
     { id: "a03", niveau: 1, notions: ["wsp"], type: "modele", structure: chaine, formule: WSP, consigne: "Cette chaîne à deux éléments satisfait-elle la supplémentation faible ?" },
     { id: "a04", niveau: 2, notions: ["wsp", "independance"], type: "contremodele", vraies: [R, A, T], fausses: [WSP], consigne: "Construis un modèle de M qui n'est pas un modèle de MM : tu montres que WSP est indépendant de M." },
     { id: "a05", niveau: 2, notions: ["ordre", "pp-primitive"], type: "vraifaux", affirmation: "Si la relation $Pp$ est irréflexive et transitive, alors elle est asymétrique.", juste: true, pourquoi: "Si $Pp(x, y)$ et $Pp(y, x)$, la transitivité donne $Pp(x, x)$, ce que l'irréflexivité interdit." },
