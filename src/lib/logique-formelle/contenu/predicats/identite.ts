@@ -23,6 +23,12 @@ const jumeaux: StructureSaisie = {
   domaine: ["1", "2"],
 };
 
+/** Une maison : un seul chat (Félix) et un chien (Rex). */
+const unChat: StructureSaisie = {
+  domaine: ["Félix", "Rex"],
+  predicats: { Chat: ["Félix"], Chien: ["Rex"] },
+};
+
 /** Pas de roi de France. */
 const sansRoi: StructureSaisie = {
   domaine: ["1", "2", "3"],
@@ -76,7 +82,7 @@ export const identite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le langage du premier ordre peut s'enrichir d'un symbole spécial, le signe **=**. Il se lit « est identique à » ou « est le même que ». Avec lui, on écrit $a = b$ (« $a$ et $b$ sont un seul et même individu ») et sa négation $a ≠ b$, abréviation de $¬(a = b)$. Ce petit symbole fait faire un bond à l'expressivité : on peut compter, parler d'unicité, d'« un autre », de « le seul ». Nous employons l'identité en permanence sans le savoir (« c'est bien lui », « ce sont les mêmes ») ; la logique la rend explicite.",
+          t: "Le langage du premier ordre peut s'enrichir d'un symbole spécial, le signe **=**. Il se lit « est identique à » ou « est le même que ». Avec lui, on écrit $a = b$ (« $a$ et $b$ sont un seul et même individu ») et sa négation $a ≠ b$, abréviation de $¬(a = b)$, qui se lit « $a$ est différent de $b$ » ou « $a$ et $b$ sont deux ». Ce petit symbole fait faire un bond à l'expressivité : on peut compter, parler d'unicité, d'« un autre », de « le seul ». Nous employons l'identité en permanence sans le savoir (« c'est bien lui », « ce sont les mêmes ») ; la logique la rend explicite.",
         },
         {
           b: "def",
@@ -141,12 +147,25 @@ export const identite: Chapitre = {
           t: "Pour trancher, on essaie de permuter : « Cicéron est Tullius » reste vraie en échangeant les noms (« Tullius est Cicéron ») ; « Socrate est sage » ne peut pas devenir « sage est Socrate » ; « le chat est un mammifère » non plus.",
         },
         {
+          b: "piege",
+          titre: "« est un » ou « est le » : quand écrire =",
+          t: [
+            "On n'écrit $=$ qu'entre deux **termes** : des noms, ou des expressions qui désignent chacune un individu. « Socrate est un homme » ne s'écrit pas avec $=$ : « homme » ne nomme personne, c'est un terme général, et la formule est $Homme(s)$.",
+            "L'article est un bon indice. « Pierre est **un** menteur » est une prédication, $Menteur(p)$. « Pierre est **le** menteur » est une identité entre Pierre et une description : il y a un seul menteur, et c'est lui, soit $Menteur(p) ∧ ∀x(Menteur(x) → x = p)$ (section « Les descriptions définies de Russell »). « Paris est la capitale de la France » est de même une identité, deux façons de désigner une seule ville ; avec un symbole de fonction, $p = capitale(f)$ (chapitre « Fonctions et termes »).",
+          ],
+        },
+        {
           b: "h",
           t: "Plusieurs noms, un objet",
         },
         {
           b: "p",
           t: "Deux constantes différentes peuvent nommer le **même** individu : rien dans le langage n'oblige $a ≠ b$. C'est la remarque de Frege dans « Sens et dénotation » (1892) : « l'étoile du matin est l'étoile du soir » apprend quelque chose, alors que « l'étoile du soir est l'étoile du soir » ne dit rien. De même, les Anciens appelaient Hespérus l'astre du soir et Phosphorus l'astre du matin ; c'est la même planète, Vénus. Au niveau de la **dénotation** (ce que le nom désigne), les deux noms désignent le même objet, ce que $=$ exprime. Au niveau du **sens** (la façon de le désigner), ils diffèrent.",
+        },
+        {
+          b: "rem",
+          titre: "l'identité informative",
+          t: "Si les noms et les objets se correspondaient un à un, $=$ ne servirait à rien : toute identité vraie aurait la forme $a = a$. C'est parce qu'un même objet peut porter plusieurs noms qu'une identité vraie entre deux noms différents peut être une **découverte**. Comment $a = b$ peut-il apprendre quelque chose, quand $a = a$ n'apprend rien ? Cette énigme et ses solutions (Frege, Russell, la référence directe) relèvent de la philosophie du langage : voir « Identité, nécessité et référence : de Frege à Kripke » (domaine « Philosophie de l'identité ») et « Sens, référence, vérité et signification » (domaine « Philosophie du langage »).",
         },
         {
           b: "histoire",
@@ -262,7 +281,7 @@ export const identite: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans cette structure, 1 et 2 sont deux, mais rien dans le langage ne les distingue : toute formule $φ(x)$ ne contenant que $=$ a la même valeur pour 1 et pour 2 (on peut échanger 1 et 2 sans que rien ne change). Le philosophe Max Black avait imaginé en 1952 deux sphères de fer identiques dans un univers vide, pour mettre en cause le principe. Attention à ce que « discernable » veut dire. Si l'on compte $=$ parmi les formules, le principe est trivial : $x$ est discernable de $y$ par la formule $z = x$. Il n'a de contenu que relativement aux **autres** propriétés, celles que disent les prédicats du langage ; or ici le langage n'en a aucun, et 1 et 2 sont distincts sans être discernables. Le principe n'est donc pas une loi logique.",
+          t: "Dans cette structure, 1 et 2 sont deux, mais rien dans le langage ne les distingue : toute formule $φ(x)$ ne contenant que $=$ a la même valeur pour 1 et pour 2 (on peut échanger 1 et 2 sans que rien ne change). Le philosophe Max Black avait imaginé en 1952 deux sphères de fer identiques dans un univers vide, pour mettre en cause le principe. Attention à ce que « discernable » veut dire. Si l'on compte $=$ parmi les formules, le principe est trivial : $x$ est discernable de $y$ par la formule $z = x$. Il n'a de contenu que relativement aux **autres** propriétés, celles que disent les prédicats du langage ; or ici le langage n'en a aucun, et 1 et 2 sont distincts sans être discernables. Le principe n'est donc pas une loi logique. Le débat philosophique (les sphères de Black et leurs réponses, les particules quantiques, les contextes opaques) est développé dans « La logique de l'identité : loi de Leibniz et indiscernables » (domaine « Philosophie de l'identité »).",
         },
         {
           b: "histoire",
@@ -288,10 +307,26 @@ export const identite: Chapitre = {
           t: "Sans le signe $=$, aucune formule ne peut dire « il y a au moins deux $F$ » : $∃x∃y(Fx ∧ Fy)$ est vraie dès qu'il y a **un** $F$, puisque $x$ et $y$ peuvent désigner le même élément. Avec $=$, on exige que les témoins soient **différents**.",
         },
         {
+          b: "ex",
+          titre: "« il y a au moins deux chats », pas à pas",
+          t: [
+            "1. Premier essai : $∃x∃y(Chat(x) ∧ Chat(y))$, « il y a un chat $x$ et un chat $y$ ».",
+            "2. On l'essaie dans une maison où vit un seul chat, Félix. On peut prendre Félix pour $x$, et Félix encore pour $y$ : rien n'interdit aux deux variables de désigner le même animal. La formule est vraie alors qu'il n'y a qu'un chat : elle ne compte pas jusqu'à deux.",
+            "3. On exige que les deux témoins soient différents : $∃x∃y(Chat(x) ∧ Chat(y) ∧ x ≠ y)$. Avec Félix seul, aucun choix ne convient : la formule est fausse, comme il faut ; avec deux chats, elle est vraie.",
+            "4. Lecture à voix haute : « il existe un $x$ et un $y$, tous deux chats, et $x$ n'est pas $y$ ».",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: unChat,
+          formules: ["∃x∃y(Chat(x) ∧ Chat(y))", "∃x∃y(Chat(x) ∧ Chat(y) ∧ x ≠ y)", "∀x∀y((Chat(x) ∧ Chat(y)) → x = y)", "∃x(Chat(x) ∧ ∀y(Chat(y) → y = x))"],
+          legende: "Une maison avec un seul chat, Félix, et un chien, Rex. Sans inégalité, la formule est vraie : elle ne compte pas. Avec $x ≠ y$, elle est fausse. « Au plus un chat » et « exactement un chat » sont vraies.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Au moins un", t: "$∃x Fx$." },
-            { titre: "Au moins deux", t: "$∃x∃y(Fx ∧ Fy ∧ x ≠ y)$." },
+            { titre: "Au moins deux", t: "$∃x∃y(Fx ∧ Fy ∧ x ≠ y)$ : « il y a un $x$ et un $y$, tous deux $F$, et différents »." },
             { titre: "Au moins trois", t: "$∃x∃y∃z(Fx ∧ Fy ∧ Fz ∧ x ≠ y ∧ x ≠ z ∧ y ≠ z)$. Trois inégalités : toutes les paires." },
             { titre: "Au moins n", t: "$n$ quantificateurs $∃$, les $n$ conditions $F$, et les *n(n − 1)/2* inégalités entre toutes les paires." },
           ],
@@ -299,7 +334,7 @@ export const identite: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Au plus un", t: "$∀x∀y((Fx ∧ Fy) → x = y)$. Deux éléments $F$ quelconques sont égaux." },
+            { titre: "Au plus un", t: "$∀x∀y((Fx ∧ Fy) → x = y)$ : « si $x$ et $y$ sont tous deux $F$, alors $x$ est $y$ ». Deux éléments $F$ quelconques sont égaux. Attention : elle est vraie aussi quand il n'y a **aucun** $F$ (il n'y a alors rien à tester) ; « au plus un » n'affirme pas qu'il y en a un." },
             { titre: "Au plus deux", t: "$∀x∀y∀z((Fx ∧ Fy ∧ Fz) → (x = y ∨ x = z ∨ y = z))$. Parmi trois éléments $F$, deux sont égaux." },
             { titre: "Au plus n", t: "Il n'y a pas $n$ + 1 éléments $F$ distincts : c'est la négation de « au moins $n$ + 1 ». Une formule universelle à $n$ + 1 quantificateurs et la disjonction de toutes les égalités." },
           ],
@@ -351,11 +386,16 @@ export const identite: Chapitre = {
           t: "Chaque énoncé de dénombrement est écrit à la main, pour chaque $n$. Aucune formule ne dit « il y a un nombre fini de $F$ » : il faudrait une disjonction infinie. Le chapitre « Théories et modèles » en explique la raison (compacité).",
         },
         {
+          b: "rem",
+          titre: "compter les dieux",
+          t: "Les thèses sur le nombre des dieux sont des énoncés de dénombrement : l'athéisme nie qu'il y en ait au moins un, $¬∃x Dieu(x)$ ; le monothéisme affirme qu'il y en a exactement un, $∃x(Dieu(x) ∧ ∀y(Dieu(y) → y = x))$ ; le polythéisme, qu'il y en a au moins deux. L'unicité de nombre du *tawḥīd*, et le problème logique de la Trinité, sont étudiés avec ces outils dans « Identité et théologie : unicité, attributs, Trinité » (domaine « Philosophie de l'identité »).",
+        },
+        {
           b: "retenir",
           t: [
             "Au moins $n$ : $n$ témoins deux à deux différents. Au plus $n$ : parmi $n$ + 1 éléments $F$, deux sont égaux.",
             "Exactement $n$ = au moins $n$ + au plus $n$.",
-            "Sans $≠$, $∃x∃y(Fx ∧ Fy)$ ne dit pas « deux ».",
+            "Sans $≠$, $∃x∃y(Fx ∧ Fy)$ ne dit pas « deux ». Et « au plus » n'affirme rien : sans aucun $F$, « au plus un $F$ » est vrai.",
           ],
         },
       ],
@@ -403,7 +443,7 @@ export const identite: Chapitre = {
         },
         {
           b: "p",
-          t: "La négation de $∃!x φ$ a deux visages : il n'y a **aucun** élément qui satisfait $φ$, ou il y en a **au moins deux**. On le voit avec la forme (3) : $¬∃x φ ∨ ∃x∃y(φ(x) ∧ φ(y) ∧ x ≠ y)$.",
+          t: "Rappel (chapitre « Les quantificateurs », section « Il existe un unique : ∃! ») : $∃!x φ$ est fausse quand rien ne satisfait $φ$, ou quand deux éléments au moins la satisfont. La forme (3) donne cette négation en une formule : $¬∃x φ ∨ ∃x∃y(φ(x) ∧ φ(y) ∧ x ≠ y)$.",
         },
         {
           b: "piege",
@@ -483,13 +523,13 @@ export const identite: Chapitre = {
           titre: "comparatif, superlatif, exceptif",
           t: [
             "Un **comparatif** dit qu'un objet a plus d'un trait qu'un autre objet ou qu'une collection. Un **superlatif** est un comparatif avec **tous** les autres membres d'une **classe** : il est relatif à cette classe (« la plus haute des tours » n'est pas forcément « la plus haute chose »), et toute comparaison exclut l'individu lui-même.",
-            "Un **exceptif** compare l'individu à la classe privée d'un ou plusieurs individus : « à part Callie, Fenton est le plus grand détective » se dit $Détective(fenton) ∧ ∀x((Détective(x) ∧ x ≠ fenton ∧ x ≠ callie) → Plus(fenton, x))$ avec $Plus(x, y)$ pour « $x$ est plus grand que $y$ ». On ne dit rien du rapport entre Fenton et Callie.",
+            "Un **exceptif** compare l'individu à la classe privée d'un ou plusieurs individus, et l'exception en est vraiment une : « à part Callie, Fenton est le plus grand détective » dit que Fenton dépasse tous les autres détectives, mais pas Callie. Sa formalisation (une inégalité par exception, puis la clause qui dit que l'exception échappe à la comparaison) est donnée au chapitre « Traduire en langage du premier ordre », section « « Seuls », « seulement » et « sauf » », avec l'exemple de Clio et d'Euterpe.",
           ],
         },
         {
           b: "piege",
           titre: "oublier d'écarter l'exception",
-          t: "Écrire $∀x((Détective(x) ∧ x ≠ fenton) → Plus(fenton, x))$ dirait aussi que Fenton dépasse Callie, ce qui contredit « à part Callie ». Le superlatif se combine volontiers avec d'autres opérateurs (« si le plus grand coureur est rapide, alors… ») : la description reste alors dans l'antécédent, avec sa propre clause $y ≠ x$.",
+          t: "Avec $Plus(x, y)$ pour « $x$ est plus grand que $y$ », écrire $∀x((Détective(x) ∧ x ≠ fenton) → Plus(fenton, x))$ dirait aussi que Fenton dépasse Callie, ce qui contredit « à part Callie ». Le superlatif se combine volontiers avec d'autres opérateurs (« si le plus grand coureur est rapide, alors… ») : la description reste alors dans l'antécédent, avec sa propre clause $y ≠ x$.",
         },
         {
           b: "retenir",
@@ -674,7 +714,7 @@ export const identite: Chapitre = {
           b: "cartes",
           items: [
             { titre: "=I (introduction)", t: "On peut écrire $t = t$ à n'importe quelle ligne, sans rien citer, pour tout terme $t$ : l'identité est réflexive. Dans le moteur, la règle s'appelle *egalI*." },
-            { titre: "=E (élimination)", t: "De $s = t$ et de $φ(s)$, on tire $φ(t)$ : on remplace $s$ par $t$ dans une partie ou dans toutes ses occurrences. C'est la loi de Leibniz en règle. Dans le moteur : *egalE*." },
+            { titre: "=E (élimination)", t: "De $s = t$ et de $φ(s)$, on tire $φ(t)$ : on remplace $s$ par $t$ dans une partie ou dans toutes ses occurrences. Le remplacement vaut dans les deux sens (de $s = t$ et $φ(t)$, on tire aussi $φ(s)$), et les deux lignes se citent dans n'importe quel ordre ; certains manuels, comme *forall x*, citent l'identité en premier. C'est la loi de Leibniz en règle. Dans le moteur : *egalE*." },
           ],
         },
         {
@@ -749,6 +789,10 @@ export const identite: Chapitre = {
           legende: "**La symétrie comme théorème.** Les deux noms $a$ et $b$ ne sont dans aucune prémisse ouverte : on peut généraliser sur $b$, puis sur $a$.",
         },
         {
+          b: "p",
+          t: "La règle =I, qui semble ne rien dire, a deux emplois typiques, qu'on retrouve au chapitre « La déduction naturelle du premier ordre ». Elle **fournit un témoin** à une conclusion existentielle qui contient une identité : de $A(b)$, on tire $∃x(A(x) ∧ x = b)$ en écrivant $b = b$, puis ∃I (preuve commentée dans la section « L'identité » de ce chapitre). Elle **alimente un biconditionnel** dont un côté est une identité : de $∀x∀y(R(x, y) ↔ x = y)$, on tire $∀x R(x, x)$ en instanciant deux fois avec le même nom $a$, puis en lisant $R(a, a) ↔ a = a$ grâce à $a = a$ (exercice de niveau 4 du même chapitre).",
+        },
+        {
           b: "h",
           t: "Prouver qu'il y a deux individus",
         },
@@ -778,14 +822,25 @@ export const identite: Chapitre = {
           t: "Dans une preuve comme celle de l'unicité, la structure est toujours la même : on **ouvre** un témoin par $∃E$, on utilise l'unicité par $∀E$ et *→E*, et on conclut par une égalité. Les exercices en proposent quelques-unes.",
         },
         {
+          b: "ex",
+          titre: "un argument de dénombrement : « exactement deux »",
+          t: [
+            "Il y a exactement un $F$, exactement un $G$, et rien n'est à la fois $F$ et $G$ ; donc il y a exactement deux choses qui sont $F$ ou $G$. La preuve est longue, mais son plan tient en quatre étapes.",
+            "1. **Ouvrir les témoins** : par ∃E, un $a$ qui est l'unique $F$, puis un $b$ qui est l'unique $G$.",
+            "2. **Les séparer** : on suppose $a = b$ ; par =E, $b$ serait $F$, donc $F$ et $G$ à la fois, ce que la troisième prémisse interdit ; ¬I donne $a ≠ b$.",
+            "3. **Fermer la liste** : pour un nom $c$ quelconque, on montre $(F(c) ∨ G(c)) ↔ (c = a ∨ c = b)$. De gauche à droite, par les clauses d'unicité : un $F$ est $a$, un $G$ est $b$. De droite à gauche, par =E : si $c = a$, $c$ hérite de $F(a)$ ; si $c = b$, de $G(b)$. Puis ∀I.",
+            "4. **Refermer** : ∃I deux fois, puis on décharge les deux ∃E. La preuve complète, ligne à ligne, est proposée en exercice au niveau 5.",
+          ],
+        },
+        {
           b: "rem",
           t: "Les deux règles reviennent à une axiomatisation de l'identité : la réflexivité $∀x x = x$ et le schéma de Leibniz (une instance par formule $φ$). On en tire tout le reste, symétrie et transitivité comprises, comme ci-dessus ; la congruence des symboles de fonction et de prédicat n'est qu'un cas particulier du schéma. Le premier ordre avec identité reste complet pour ces règles (Gödel). Autrement dit, on peut se passer de la règle =E en posant comme axiomes la réflexivité $∀x x = x$ et, pour chaque formule $φ$, l'axiome $∀x∀y(x = y → (φ(x) ↔ φ(y)))$ : ce second axiome est un **schéma** (une infinité d'axiomes, un par formule $φ$), non une formule unique du premier ordre. Les deux présentations démontrent les mêmes séquents.",
         },
         {
           b: "retenir",
           t: [
-            "=I : $t = t$ sans citation. =E : de $s = t$ et $φ(s)$, on tire $φ(t)$.",
-            "Symétrie et transitivité se démontrent avec =I et =E.",
+            "=I : $t = t$ sans citation. =E : de $s = t$ et $φ(s)$, on tire $φ(t)$ (et inversement).",
+            "Symétrie et transitivité se démontrent avec =I et =E ; =I sert aussi à fournir un témoin, ou à alimenter un biconditionnel.",
             "Les noms généralisés par $∀I$ ne doivent figurer dans aucune prémisse ou hypothèse encore ouverte.",
           ],
         },
@@ -879,6 +934,28 @@ export const identite: Chapitre = {
       affirmation: "Il vaut mieux dire que l'expression (a − 7)² − a(a − 14) prend la valeur 49, pour toute valeur de a, que dire qu'elle « est » le nombre 49.",
       juste: true,
       pourquoi: "L'expression est un nom (qui dépend de a) ; le nombre 49 est l'objet qu'elle désigne. En développant, (a − 7)² = a² − 14a + 49 et a(a − 14) = a² − 14a : la différence vaut 49 quelle que soit la valeur de a. Dire que l'expression « est » 49 confondrait le nom et l'objet.",
+    },
+    {
+      id: "n33",
+      niveau: 1,
+      notions: ["est"],
+      type: "vraifaux",
+      affirmation: "« Socrate est un homme » se formalise $s = h$, avec $s$ pour Socrate et $h$ pour « homme ».",
+      juste: false,
+      pourquoi: "« Homme » ne nomme aucun individu : c'est un terme général, qui se traduit par un prédicat, $Homme(s)$. Le signe $=$ ne relie que deux termes qui désignent chacun un individu, comme dans « Cicéron est Tullius ».",
+    },
+    {
+      id: "n34",
+      niveau: 1,
+      notions: ["numerique", "egal-def"],
+      type: "qcm",
+      question: "Que dit la formule $∃x∃y(Chat(x) ∧ Chat(y) ∧ x ≠ y)$ ?",
+      options: [
+        { t: "Il y a au moins deux chats.", juste: true, pourquoi: "Deux témoins, tous deux chats, et différents : il y en a au moins deux, peut-être davantage." },
+        { t: "Il y a exactement deux chats.", pourquoi: "Rien n'interdit un troisième chat : il manque la clause « tout chat est l'un des deux »." },
+        { t: "Il y a au moins un chat.", pourquoi: "C'est vrai, mais la formule en dit plus : la clause $x ≠ y$ demande deux chats distincts, et un seul chat ne suffit pas à la rendre vraie." },
+        { t: "Tous les chats sont différents les uns des autres.", pourquoi: "Cette phrase n'affirme l'existence d'aucun chat ; la formule, elle, affirme qu'il en existe deux distincts." },
+      ],
     },
     {
       id: "i05",
@@ -996,6 +1073,38 @@ export const identite: Chapitre = {
         { t: "Elle est générique : elle parle de l'espèce, et la question « quelle baleine ? » n'a pas de sens.", juste: true, pourquoi: "Ce n'est pas une description définie à la Russell, qui prétendrait désigner un individu unique." },
         { t: "Elle est une description définie : elle désigne l'unique baleine.", pourquoi: "Il y a beaucoup de baleines ; la phrase parle de l'espèce." },
         { t: "Elle est une description indéfinie, comme « une baleine ».", pourquoi: "Une description indéfinie ne désigne aucun individu en particulier ; ici l'article défini porte sur toute l'espèce." },
+      ],
+    },
+    {
+      id: "n35",
+      niveau: 2,
+      notions: ["numerique"],
+      type: "modele",
+      structure: unChat,
+      formule: "∃x∃y(Chat(x) ∧ Chat(y))",
+      consigne: "Dans cette maison vit un seul chat. La formule est-elle vraie ?",
+      explication: "Elle est vraie : on prend Félix pour $x$, et Félix encore pour $y$. C'est pourquoi elle ne dit pas « au moins deux chats » : il faut ajouter $x ≠ y$.",
+    },
+    {
+      id: "n36",
+      niveau: 2,
+      notions: ["numerique"],
+      type: "vraifaux",
+      affirmation: "Dans un pays sans roi, « il y a au plus un roi », $∀x∀y((Roi(x) ∧ Roi(y)) → x = y)$, est fausse.",
+      juste: false,
+      pourquoi: "Elle est vraie : sans roi, l'antécédent $Roi(x) ∧ Roi(y)$ n'est jamais vrai, et l'implication est vraie pour tout couple (vacuité). « Au plus un » n'affirme pas qu'il y en a un ; pour « exactement un », il faut ajouter l'existence.",
+    },
+    {
+      id: "n37",
+      niveau: 2,
+      notions: ["numerique", "unicite"],
+      type: "qcm",
+      question: "Soit $D(x)$ : « $x$ est un dieu ». Laquelle de ces correspondances est juste ?",
+      options: [
+        { t: "Monothéisme : $∃x(D(x) ∧ ∀y(D(y) → y = x))$.", juste: true, pourquoi: "Il y a un dieu, et tout dieu est celui-là : exactement un." },
+        { t: "Polythéisme : $∃x D(x)$.", pourquoi: "$∃x D(x)$ dit seulement qu'il y a au moins un dieu, ce que le monothéiste affirme aussi. Le polythéisme dit « au moins deux » : $∃x∃y(D(x) ∧ D(y) ∧ x ≠ y)$." },
+        { t: "Athéisme : $∀x∀y((D(x) ∧ D(y)) → x = y)$.", pourquoi: "C'est « au plus un dieu », que le monothéiste accepte aussi. L'athéisme dit qu'il n'y en a aucun : $¬∃x D(x)$." },
+        { t: "Agnosticisme : « au plus un dieu ».", pourquoi: "L'agnosticisme n'est pas une thèse de dénombrement : il suspend le jugement sur l'existence de dieux, sans rien affirmer de leur nombre." },
       ],
     },
     {
@@ -1259,6 +1368,44 @@ export const identite: Chapitre = {
       ],
     },
     {
+      id: "n38",
+      niveau: 3,
+      notions: ["deduction-egal", "leibniz"],
+      type: "deduction",
+      l: "po",
+      premisses: ["∃x(A(x) ∧ x = b)"],
+      conclusion: "A(b)",
+      consigne: "La réciproque de « de $A(b)$, on tire $∃x(A(x) ∧ x = b)$ » : ouvre un témoin $c$, puis transporte $A$ de $c$ à $b$ par =E.",
+      solution: [
+        ["∃x(A(x) ∧ x = b)", 0, "hyp"],
+        ["A(c) ∧ c = b", 1, "hyp"],
+        ["A(c)", 1, "etE", 2],
+        ["c = b", 1, "etE", 2],
+        ["A(b)", 1, "egalE", 4, 3],
+        ["A(b)", 0, "existeE", 1, { de: 2, a: 5 }],
+      ],
+    },
+    {
+      id: "n39",
+      niveau: 3,
+      notions: ["russell", "seul-autre"],
+      type: "equivalence",
+      a: "T(n) ∧ ∀y(T(y) → n = y)",
+      b: "∀y(T(y) ↔ y = n)",
+      consigne: "Deux façons d'écrire « Nick est le traître ». Sont-elles équivalentes ?",
+      explication: "Elles le sont : le sens ← du biconditionnel, pris pour $y$ égal à $n$, donne $T(n)$ ; le sens → dit que tout traître est Nick. C'est la forme compacte de « seul $a$ est $G$ ».",
+    },
+    {
+      id: "n40",
+      niveau: 3,
+      notions: ["seul-autre"],
+      type: "formaliser",
+      phrase: "Inès fait confiance à Hugo, et à personne d'autre.",
+      dictionnaire: { C: "x fait confiance à y", i: "Inès", h: "Hugo" },
+      attendue: "C(i, h) ∧ ∀x(C(i, x) → x = h)",
+      explication: "Deux clauses, comme pour « seul » : Inès fait confiance à Hugo, et quiconque reçoit sa confiance est Hugo.",
+    },
+    {
       id: "i24",
       niveau: 4,
       notions: ["deduction-egal", "leibniz"],
@@ -1390,9 +1537,10 @@ export const identite: Chapitre = {
       notions: ["exceptif"],
       type: "formaliser",
       phrase: "À part Callie, Fenton est le plus grand détective.",
-      consigne: "On ne dit rien du rapport entre Fenton et Callie.",
+      consigne: "Callie et Fenton sont des détectives, et l'exception est réelle : Fenton ne dépasse pas Callie.",
       dictionnaire: { "S": "x est un détective", "G": "x est plus grand que y", "c": "Callie", "f": "Fenton" },
-      attendue: "S(f) ∧ ∀x((S(x) ∧ x ≠ f ∧ x ≠ c) → G(f, x))",
+      attendue: "S(f) ∧ S(c) ∧ ∀x((S(x) ∧ x ≠ f ∧ x ≠ c) → G(f, x)) ∧ ¬G(f, c)",
+      explication: "Deux inégalités écartent Fenton lui-même (nul n'est plus grand que soi) et l'exception ; la dernière clause dit que Callie échappe à la comparaison. La phrase ne dit pas pour autant que Callie est plus grande : ils peuvent être de même taille.",
     },
     {
       id: "n18",
@@ -1532,6 +1680,52 @@ export const identite: Chapitre = {
         { t: "La négation englobe la description (négation externe) : la phrase est vraie s'il n'y a pas de roi.", pourquoi: "C'est la « portée large **de la négation** » ; les deux expressions décrivent la même ambiguïté depuis deux opérateurs différents." },
         { t: "La description n'a pas de portée.", pourquoi: "Elle en a une, comme tout quantificateur ; c'est ce qui rend la phrase ambiguë." },
       ],
+    },
+    {
+      id: "n41",
+      niveau: 4,
+      notions: ["deduction-egal", "proprietes"],
+      type: "deduction",
+      l: "po",
+      premisses: ["∀x∀y(R(x, y) ↔ x = y)"],
+      conclusion: "∀x∀y(R(x, y) → R(y, x))",
+      consigne: "Une relation qui « n'est que l'identité » hérite aussi de sa symétrie. Suppose $R(a, b)$, tire $a = b$, retourne l'égalité, puis lis le biconditionnel en sens inverse.",
+      solution: [
+        ["∀x∀y(R(x, y) ↔ x = y)", 0, "hyp"],
+        ["R(a, b)", 1, "hyp"],
+        ["∀y(R(a, y) ↔ a = y)", 1, "toutE", 1],
+        ["R(a, b) ↔ a = b", 1, "toutE", 3],
+        ["a = b", 1, "eqE", 4, 2],
+        ["a = a", 1, "egalI"],
+        ["b = a", 1, "egalE", 5, 6],
+        ["∀y(R(b, y) ↔ b = y)", 1, "toutE", 1],
+        ["R(b, a) ↔ b = a", 1, "toutE", 8],
+        ["R(b, a)", 1, "eqE", 9, 7],
+        ["R(a, b) → R(b, a)", 0, "impI", { de: 2, a: 10 }],
+        ["∀y(R(a, y) → R(y, a))", 0, "toutI", 11],
+        ["∀x∀y(R(x, y) → R(y, x))", 0, "toutI", 12],
+      ],
+    },
+    {
+      id: "n42",
+      niveau: 4,
+      notions: ["russell", "portee-russell"],
+      type: "formaliser",
+      phrase: "La personne qui connaît le code du coffre n'est pas une espionne.",
+      consigne: "Lecture naturelle : il y a une seule personne qui connaît le code, et elle n'est pas espionne (négation de portée étroite).",
+      dictionnaire: { K: "x connaît le code du coffre", S: "x est une espionne" },
+      attendue: "∃x(K(x) ∧ ∀y(K(y) → y = x) ∧ ¬S(x))",
+    },
+    {
+      id: "n43",
+      niveau: 4,
+      notions: ["numerique", "seul-autre"],
+      type: "formaliser",
+      phrase: "Un seul animal du pré a des ailes ; les autres animaux du pré n'en ont pas.",
+      consigne: "Le domaine est celui des animaux.",
+      dictionnaire: { P: "x est dans le pré", A: "x a des ailes" },
+      attendue: "∃x(P(x) ∧ A(x) ∧ ∀y((P(y) ∧ y ≠ x) → ¬A(y)))",
+      explication: "La seconde moitié (« les autres n'en ont pas ») est la clause d'unicité, écrite avec $≠$ ; elle équivaut à $∀y((P(y) ∧ A(y)) → y = x)$.",
     },
     {
       id: "i35",
@@ -1717,6 +1911,17 @@ export const identite: Chapitre = {
         { t: "Il interprète la description à l'extérieur de l'attitude (portée large) : pour la taille réelle $t$, l'invité a cru que le yacht dépassait $t$.", pourquoi: "C'est la lecture sensée de l'invité, non celle du propriétaire." },
         { t: "Il comprend que l'invité ne parle pas de son yacht.", pourquoi: "La phrase de l'invité parle bien du yacht ; l'écart tient à la portée de la description." },
       ],
+    },
+    {
+      id: "n44",
+      niveau: 5,
+      notions: ["russell", "unicite"],
+      type: "formaliser",
+      phrase: "Si l'as de cœur est un joker, alors il y a exactement un joker.",
+      consigne: "Le domaine est celui des cartes d'un jeu ; « l'as de cœur » est une description définie.",
+      dictionnaire: { A: "x est un as", C: "x est un cœur", J: "x est un joker" },
+      attendue: "∃x(A(x) ∧ C(x) ∧ ∀y((A(y) ∧ C(y)) → y = x) ∧ J(x)) → ∃x(J(x) ∧ ∀y(J(y) → y = x))",
+      explication: "L'antécédent est une description de Russell (un seul as de cœur, et il est joker) ; le conséquent dit « exactement un joker ». Chaque quantificateur reste dans son membre de l'implication.",
     },
     {
       id: "n32",

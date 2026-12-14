@@ -31,6 +31,18 @@ export const fonctions: Chapitre = {
           t: "Les mathématiques posent le même problème avec plus de force : « le double de $x$ », « la somme de $x$ et de $y$ », « le successeur de 5 ». Ces expressions construisent un objet à partir d'autres objets. En logique, on les écrit avec des **symboles de fonction**.",
         },
         {
+          b: "p",
+          t: "Une telle expression marche comme une machine : on lui donne un individu (ou plusieurs), elle en désigne un, toujours un seul. La langue en est pleine ; voici comment on les écrit, et comment on les lit à voix haute.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "« la mère de »", t: "$mère(x)$ se lit « la mère de $x$ ». Chacun a une mère, et une seule : $mère(léa)$ désigne une personne, et $mère(mère(léa))$, « la mère de la mère de Léa », sa grand-mère maternelle." },
+            { titre: "« le successeur de »", t: "$s(x)$ se lit « le successeur de $x$ » : le nombre qui vient juste après. $s(3)$ désigne 4 ; $s(s(0))$, « le successeur du successeur de zéro », désigne 2." },
+            { titre: "« la somme de »", t: "$x + y$ se lit « $x$ plus $y$ », ou « la somme de $x$ et de $y$ » : une fonction à **deux** arguments. $2 + 3$ et $5$ sont deux noms d'un même nombre." },
+          ],
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Un prédicat", t: "Il se combine avec des termes pour donner une **formule**, qui est vraie ou fausse. $Homme(x)$ : « $x$ est un homme »." },
@@ -40,7 +52,7 @@ export const fonctions: Chapitre = {
         {
           b: "piege",
           titre: "un terme n'est pas une formule",
-          t: "$père(jean)$ n'est ni vrai ni faux : c'est un individu (ou plutôt un nom d'individu). Pour obtenir une formule, il faut un prédicat ou l'identité : $Homme(père(a))$, $père(a) = b$. Une règle de lecture pour ne pas se tromper : un prédicat commence par une **majuscule** (Homme, R), un symbole de fonction ou une constante par une minuscule.",
+          t: "Rappel : $père(jean)$ n'est ni vrai ni faux, il nomme quelqu'un ; pour obtenir une formule, il faut un prédicat ou l'identité, $Homme(père(jean))$ ou $père(jean) = marc$. Le piège est détaillé au chapitre « Le langage du premier ordre », section « Les termes : nommer des individus ».",
         },
         {
           b: "histoire",
@@ -59,22 +71,17 @@ export const fonctions: Chapitre = {
           t: [
             "Un **symbole de fonction** est un symbole muni d'une **arité** : un entier $n ≥ 0$, le nombre d'arguments qu'il attend. Il est **unaire** si $n = 1$, **binaire** si $n = 2$, et ainsi de suite.",
             "Dans le langage de ce cours, on écrit $f$, $g$, $h$ ou un mot en minuscules collé à sa parenthèse : $f(x)$, $g(x, y)$, $père(x)$, $s(x)$. Les symboles *+* et *×* s'écrivent entre leurs deux arguments : $x + y$, $x × y$. L'arité est **fixe** : un même symbole ne peut pas, dans une même formule, avoir une fois un argument et une fois deux.",
+            "*f(t₁, …, tₙ)* se lit « $f$ de *t₁, …, tₙ* » : l'objet que la fonction associe à ces arguments. Quand le dictionnaire donne un sens au symbole, on lit ce sens : $père(x)$, « le père de $x$ ».",
           ],
         },
         {
           b: "rem",
-          t: "Une **constante** est un symbole de fonction d'arité 0 : elle n'attend aucun argument et désigne un individu fixé. C'est pourquoi on parle parfois de « symboles de fonction (constantes comprises) ». L'ensemble des constantes, des symboles de fonction et des prédicats d'un langage, avec leurs arités, s'appelle sa **signature**.",
+          t: "Rappel (chapitre « Le langage du premier ordre ») : une **constante** est un symbole de fonction d'arité 0, et la liste des constantes, symboles de fonction et prédicats d'un langage, avec leurs arités, est sa **signature**.",
         },
         {
           b: "def",
-          titre: "terme",
-          t: [
-            "Les **termes** se définissent par induction :",
-            "1. toute **variable** est un terme ;",
-            "2. toute **constante** est un terme ;",
-            "3. si $f$ est un symbole de fonction d'arité $n ≥ 1$ et si *t₁, …, tₙ* sont des termes, alors *f(t₁, …, tₙ)* est un terme ;",
-            "4. rien d'autre n'est un terme.",
-          ],
+          titre: "terme (rappel)",
+          t: "Les **termes** sont les variables, les constantes, et les expressions *f(t₁, …, tₙ)* obtenues en appliquant un symbole de fonction d'arité $n ≥ 1$ à $n$ termes ; rien d'autre n'en est un. La définition inductive est au chapitre « Le langage du premier ordre », section « Les termes : nommer des individus ».",
         },
         {
           b: "ex",
@@ -116,8 +123,8 @@ export const fonctions: Chapitre = {
         },
         {
           b: "def",
-          titre: "terme clos",
-          t: "Les **variables d'un terme** sont celles qui y apparaissent : $g(x, f(y), x)$ a pour variables $x$ et $y$. Un terme est **clos** quand il n'en a aucune : $f(f(a))$, $g(a, 0)$, $s(s(0))$ sont clos ; $f(x)$ ne l'est pas.",
+          titre: "variables d'un terme",
+          t: "Les **variables d'un terme** sont celles qui y apparaissent : $g(x, f(y), x)$ a pour variables $x$ et $y$. Un terme qui n'en a aucune est **clos** (définition au chapitre « Le langage du premier ordre ») : $f(f(a))$, $g(a, 0)$, $s(s(0))$ le sont ; $f(x)$ ne l'est pas.",
         },
         {
           b: "p",
@@ -258,14 +265,8 @@ export const fonctions: Chapitre = {
           ],
         },
         {
-          b: "thm",
-          nom: "substituer dans une formule universelle",
-          t: "Si $∀x φ$ est vraie dans une structure, alors *φ[t/x]* l'est aussi pour tout terme $t$ qui est libre pour $x$ dans $φ$ (aucune de ses variables n'est capturée), sous toute assignation.",
-          preuve: "Soit $d$ la valeur de $t$ sous l'assignation considérée. Comme $∀x φ$ est vraie, $φ$ est vraie quand $x$ prend la valeur $d$. Or, quand aucune variable de $t$ n'est capturée, *φ[t/x]* est vraie exactement quand $φ$ l'est avec $x$ valant la valeur de $t$ : c'est le lemme de substitution. La condition de non-capture est indispensable : avec $∀x∃y x ≠ y$ (vraie dès que le domaine a deux éléments) et $t$ égal à $y$, la substitution naïve donnerait $∃y y ≠ y$, fausse.",
-        },
-        {
           b: "p",
-          t: "C'est la règle ∀E de la déduction naturelle, et son pendant ∃I : de $∀x φ$, on tire *φ[t/x]* pour n'importe quel terme $t$, et de *φ[t/x]*, on tire $∃x φ$. On fait toujours attention à la capture. On verra l'**unification** (trouver un terme qui rend deux expressions identiques) dans le chapitre sur la résolution.",
+          t: "Rappel : quand $t$ est libre pour $x$ dans $φ$, *φ[t/x]* dit de la valeur de $t$ ce que $φ$ disait de $x$ (lemme de substitution, chapitre « Variables libres et liées, substitution », section « La substitution »). C'est ce qui permet à ∀E d'instancier $∀x φ$ par **n'importe quel terme**, composé ou non ($f(a)$, $f(f(a))$, $g(a, b)$), et à ∃I de généraliser un terme composé. On verra l'**unification** (trouver un terme qui rend deux expressions identiques) dans le chapitre sur la résolution.",
         },
       ],
     },
@@ -289,14 +290,14 @@ export const fonctions: Chapitre = {
           b: "thm",
           nom: "éliminer un terme fonctionnel",
           t: "Supposons que $R$ soit le graphe d'une fonction $f$ : $∀x∃!y R(x, y)$. Alors, pour toute formule $φ(y)$, les trois énoncés $φ(f(t))$, $∃y(R(t, y) ∧ φ(y))$ et $∀y(R(t, y) → φ(y))$ sont équivalents.",
-          preuve: "Sous l'hypothèse, il y a **exactement** un $y$ tel que $R(t, y)$ : c'est $f(t)$. Dire que $φ$ est vraie de ce $y$-là, c'est dire que $φ$ est vraie de quelque $y$ en relation avec $t$ ($∃$ avec ∧), ou de tous les $y$ en relation avec $t$ ($∀$ avec →) : il n'y en a qu'un. Sans l'hypothèse, les deux dernières formules diffèrent : si $t$ n'a aucune image, la première est fausse et la seconde vraie.",
+          preuve: "Sous l'hypothèse, $f(t)$ est l'**unique** $y$ tel que $R(t, y)$ : un $y$ en relation avec $t$ est donc $f(t)$ lui-même, et $∃y(R(t, y) ∧ φ(y))$ revient à $φ(f(t))$ (loi de Leibniz). L'équivalence avec $∀y(R(t, y) → φ(y))$ est le théorème « un unique objet : « il existe » et « pour tout » coïncident » du chapitre « L'identité et le dénombrement ». Sans l'hypothèse, les deux dernières formules diffèrent : si $t$ n'a aucune image, la première est fausse et la seconde vraie.",
         },
         {
           b: "def",
           titre: "bijection, relation biunivoque",
           t: [
             "Une fonction (ou une relation) entre deux ensembles est une **bijection** quand elle associe à chaque élément de départ **exactement un** élément d'arrivée, et à chaque élément d'arrivée **exactement un** élément de départ : elle est à la fois **injective** (deux éléments distincts n'ont jamais la même image) et **surjective** (tout élément d'arrivée est atteint). Pour une relation $R$ sur un seul domaine : $∀x∃!y R(x, y) ∧ ∀y∃!x R(x, y)$.",
-            "On dit aussi **biunivoque** (« correspondance biunivoque », un-à-un) ; certains auteurs réservent toutefois ce mot à l'injectivité : on précise le sens employé. Attention à ne pas dire qu'une bijection associe chaque élément de départ à **chaque** élément d'arrivée : c'est un seul élément pour chacun. Entre deux ensembles de *n* éléments, il y a *n*! bijections (24 pour *n* = 4).",
+            "On dit aussi **biunivoque** (« correspondance biunivoque », un-à-un) ; certains auteurs réservent toutefois ce mot à l'injectivité : on précise le sens employé. Attention à ne pas dire qu'une bijection associe chaque élément de départ à **chaque** élément d'arrivée : c'est un seul élément pour chacun. Entre deux ensembles de *n* éléments, il y a *n*! bijections (24 pour *n* = 4). Les bijections servent à comparer la taille des ensembles, même infinis : voir la section « Équipotence et cardinal » du chapitre « Rappels de théorie des ensembles » (métathéorie).",
           ],
         },
         {
@@ -560,6 +561,19 @@ export const fonctions: Chapitre = {
       pourquoi: "L'interprétation d'une fonction est une fonction **totale** : c'est ce qui permet de calculer la valeur de n'importe quel terme, quel que soit son emboîtement.",
     },
     {
+      id: "f48",
+      niveau: 1,
+      notions: ["symbole", "terme"],
+      type: "qcm",
+      question: "Avec $mère(x)$ pour « la mère de $x$ », comment se lit le terme $mère(mère(léa))$ ?",
+      options: [
+        { t: "« La mère de la mère de Léa » : sa grand-mère maternelle.", juste: true, pourquoi: "On lit de l'extérieur vers l'intérieur, et l'on calcule de l'intérieur vers l'extérieur : d'abord la mère de Léa, puis la mère de celle-ci." },
+        { t: "« Léa est la mère de sa mère. »", pourquoi: "Ce serait une phrase, vraie ou fausse ; l'expression est un terme, qui désigne une personne sans rien affirmer." },
+        { t: "« La grand-mère paternelle de Léa. »", pourquoi: "Ce serait $mère(père(léa))$, la mère du père." },
+        { t: "« La mère de Léa », écrit deux fois pour insister.", pourquoi: "Appliquer deux fois la fonction ne redonne pas la même personne : on remonte d'une génération à chaque application." },
+      ],
+    },
+    {
       id: "f42",
       niveau: 2,
       notions: ["clos", "symbole"],
@@ -709,6 +723,16 @@ export const fonctions: Chapitre = {
       affirmation: "Le symbole $f$ peut être interprété par $f(x) = x − 1$ sur le domaine des entiers naturels.",
       juste: false,
       pourquoi: "En 0, la valeur serait −1, qui n'appartient pas au domaine : une fonction du langage doit donner, pour chaque élément du domaine, une valeur **dans** le domaine. Sur les réels strictement négatifs, au contraire, $x − 1$ reste strictement négatif et convient.",
+    },
+    {
+      id: "f49",
+      niveau: 2,
+      notions: ["traduction", "symbole"],
+      type: "formaliser",
+      phrase: "Léa et Tom ont la même mère.",
+      dictionnaire: { mère: "mère(x) : la mère de x", léa: "Léa", tom: "Tom" },
+      attendue: "mère(léa) = mère(tom)",
+      explication: "« La mère de Léa » et « la mère de Tom » sont deux termes ; la phrase dit qu'ils désignent la même personne : une identité entre termes, sans prédicat.",
     },
     {
       id: "f20",

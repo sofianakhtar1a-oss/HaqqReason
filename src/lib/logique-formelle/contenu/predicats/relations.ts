@@ -3,9 +3,10 @@ import type { Chapitre } from "../types";
 export const relations: Chapitre = {
   id: "relations",
   titre: "Les propriétés des relations",
-  resume: "Relations binaires et leur graphe ; réflexivité, symétrie, transitivité et leurs variantes ; équivalences, ordres, préordres ; implications entre propriétés, prouvées ou réfutées par contre-modèle.",
+  resume: "Relations binaires et leur graphe, le couple ordonné de Kuratowski ; réflexivité, symétrie, transitivité et leurs variantes ; équivalences, ordres, préordres ; implications entre propriétés, prouvées ou réfutées par contre-modèle.",
   notions: [
     { id: "binaire", nom: "Relation binaire, couples, notation x R y" },
+    { id: "couple", nom: "Le couple ordonné en théorie des ensembles (Wiener, Kuratowski)" },
     { id: "graphe", nom: "Représentation d'une relation par un graphe" },
     { id: "operations", nom: "Converse et composition" },
     { id: "reflexivite", nom: "Réflexivité et irréflexivité" },
@@ -85,6 +86,61 @@ export const relations: Chapitre = {
           b: "rem",
           t: "En composant une relation avec elle-même autant de fois qu'on veut, on obtient « ancêtre de » à partir de « parent de ». Mais **« il existe un nombre fini quelconque d'étapes »** n'est pas exprimable en une seule formule du premier ordre : c'est la limite classique de ce langage, que le second ordre lève. La transitivité, étudiée plus loin, dit seulement que la composée de la relation avec elle-même est déjà contenue dans la relation.",
         },
+        {
+          b: "h",
+          t: "Pour aller plus loin : qu'est-ce qu'un couple ?",
+        },
+        {
+          b: "p",
+          t: "Un ensemble n'a pas d'ordre : {Anne, Luc} et {Luc, Anne} sont le même ensemble, puisqu'ils ont les mêmes éléments. Un couple en a un : (Anne, Luc) n'est pas (Luc, Anne). Comment la théorie des ensembles, qui ne connaît que des ensembles, fabrique-t-elle des couples ? On ne demande au couple qu'**une** chose : deux couples sont égaux exactement quand leurs premiers éléments sont égaux et leurs seconds aussi.",
+        },
+        {
+          b: "def",
+          titre: "couple de Kuratowski",
+          t: [
+            "Le couple de a et de b, dans cet ordre, est l'ensemble (a, b) = {{a}, {a, b}}, qui se lit « l'ensemble formé du singleton de a et de la paire de a et de b ». Le **singleton** {a} est l'ensemble dont a est le seul élément ; la **paire** {a, b}, celui dont les éléments sont a et b.",
+            "Le premier élément se reconnaît : c'est celui qui appartient à tous les éléments du couple (a est dans {a} et dans {a, b}). Le second est l'élément qui reste dans la paire, ou a lui-même si la paire se réduit à {a}.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "calculer quelques couples",
+          t: [
+            "(1, 2) = {{1}, {1, 2}} et (2, 1) = {{2}, {1, 2}} : deux ensembles différents, puisque {1} n'est pas {2}. L'ordre est rendu par des ensembles qui n'en ont pas.",
+            "(3, 3) = {{3}, {3, 3}} = {{3}} : quand les deux éléments sont égaux, le couple n'a qu'un élément, le singleton {3}.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "la propriété caractéristique du couple",
+          t: "(a, b) = (c, d) si et seulement si a = c et b = d.",
+          preuve: [
+            "Si a = c et b = d, les deux ensembles ont les mêmes éléments : ils sont égaux. Réciproquement, supposons {{a}, {a, b}} = {{c}, {c, d}}.",
+            "Cas a = b : le premier ensemble est {{a}}, qui n'a qu'un élément ; donc {c} = {a} et {c, d} = {a}, d'où c = a et d = a = b.",
+            "Cas a ≠ b : le premier ensemble a deux éléments, un singleton et une paire à deux éléments ; le second en a donc deux aussi, ce qui force c ≠ d. Le singleton {a} est un élément du second ensemble ; il ne peut pas être la paire {c, d}, qui a deux éléments : donc {a} = {c}, et a = c. Il reste {a, b} = {a, d} ; comme b appartient à {a, d} et que b ≠ a, on a b = d.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "la paire n'est pas le couple",
+          t: "La paire {a, b} ne convient pas : {a, b} = {b, a}. Avec « (a, b) = {a, b} », aucune flèche ne se distinguerait de sa flèche retour, et toute relation deviendrait symétrique. Il faut un ingrédient qui marque la première place : c'est le rôle du singleton {a}.",
+        },
+        {
+          b: "histoire",
+          titre: "Wiener, Hausdorff, Kuratowski",
+          t: [
+            "Norbert Wiener donne en 1914 la première définition du couple par des ensembles : (a, b) = {{{a}, ∅}, {{b}}}. Felix Hausdorff, la même année, prend {{a, 1}, {b, 2}}, avec deux objets 1 et 2 distincts de a et de b. Kazimierz Kuratowski propose en 1921 la forme {{a}, {a, b}}, devenue l'usage.",
+            "Les trois définitions ont la propriété caractéristique, et c'est elle seule qui compte : on dit qu'elles **représentent** le couple. A-t-on pour autant réduit les relations à des ensembles ? Ce débat est exposé dans la section « Une relation est-elle un ensemble de couples ? » du chapitre « La métaphysique analytique : renaissance, méthodes et critiques » (domaine « Philosophie analytique ») ; la paire comme modèle d'« explication » chez Quine, dans « Les méthodes : analyse, explication, intuitions, expériences de pensée » ; les axiomes qui garantissent l'existence de ces ensembles (paire, réunion), au chapitre « Rappels de théorie des ensembles » de la métathéorie.",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une relation binaire est un ensemble de couples ; on la dessine par un graphe (flèches et boucles).",
+            "La converse retourne les flèches ; la composée enchaîne une flèche de $R$ puis une flèche de $S$.",
+            "Un couple a un ordre, une paire n'en a pas : (a, b) = {{a}, {a, b}} (Kuratowski), et (a, b) = (c, d) si et seulement si a = c et b = d.",
+          ],
+        },
       ],
     },
     {
@@ -96,6 +152,11 @@ export const relations: Chapitre = {
           t: "Dans cette section et les suivantes, on étudie des propriétés d'**une** relation $R$ sur un domaine non vide. Chaque propriété est une formule close ; une relation « a » la propriété quand la formule est vraie dans la structure. Le vocabulaire varie d'un manuel à l'autre ; les définitions ci-dessous sont celles du cours, et les variantes sont signalées.",
         },
         {
+          b: "rem",
+          titre: "à quoi servent ces propriétés",
+          t: "Elles permettent de reconnaître les grandes familles de relations : une relation d'**équivalence** (réflexive, symétrique, transitive) regroupe les objets (même âge, même reste dans la division par 3) ; un **ordre** les range (≤ sur les nombres, l'inclusion entre ensembles). Elles se mettent en prémisse quand un raisonnement repose sur le sens d'une relation (section « Dire les propriétés en français ») ; en logique modale, elles décrivent les cadres de Kripke (logique « Logique modale »). Chacune se lit sur le dessin de la relation : c'est la méthode des pages qui suivent.",
+        },
+        {
           b: "h",
           t: "Réflexivité",
         },
@@ -103,8 +164,8 @@ export const relations: Chapitre = {
           b: "def",
           titre: "réflexive, irréflexive",
           t: [
-            "$R$ est **réflexive** quand chaque élément est en relation avec lui-même (une boucle partout) : $∀x R(x, x)$.",
-            "$R$ est **irréflexive** quand aucun ne l'est (aucune boucle) : $∀x ¬R(x, x)$.",
+            "$R$ est **réflexive** quand chaque élément est en relation avec lui-même (une boucle partout) : $∀x R(x, x)$, qui se lit « pour tout $x$, $x$ est en relation avec lui-même ».",
+            "$R$ est **irréflexive** quand aucun ne l'est (aucune boucle) : $∀x ¬R(x, x)$, « pour tout $x$, $x$ n'est pas en relation avec lui-même ».",
           ],
         },
         {
@@ -117,6 +178,22 @@ export const relations: Chapitre = {
           t: "Il y a trois cas : toutes les boucles, aucune, ou certaines seulement. La négation de $∀x R(x, x)$ est $∃x ¬R(x, x)$ (il manque *une* boucle), non $∀x ¬R(x, x)$ (il n'y en a *aucune*). Même piège pour toutes les propriétés qui suivent : « non symétrique » et « asymétrique » sont deux choses différentes.",
         },
         {
+          b: "evaluateur-po",
+          structure: {
+            domaine: ["Ali", "Bea", "Cyril"],
+            predicats: {
+              R: [
+                ["Ali", "Ali"],
+                ["Ali", "Bea"],
+                ["Bea", "Cyril"],
+                ["Cyril", "Cyril"],
+              ],
+            },
+          },
+          formules: ["∀x R(x, x)", "∀x ¬R(x, x)", "∃x ¬R(x, x)", "∃x R(x, x)"],
+          legende: "$R(x, y)$ : « $x$ admire $y$ ». Ali et Cyril s'admirent eux-mêmes (une boucle), Bea non. La relation n'est **ni** réflexive (il manque la boucle de Bea) **ni** irréflexive (Ali a la sienne) : c'est le troisième cas. Avec une boucle de plus, sur Bea, elle deviendrait réflexive.",
+        },
+        {
           b: "h",
           t: "Symétrie, asymétrie, antisymétrie",
         },
@@ -124,9 +201,9 @@ export const relations: Chapitre = {
           b: "def",
           titre: "symétrique, asymétrique, antisymétrique",
           t: [
-            "$R$ est **symétrique** quand chaque flèche a sa flèche retour : $∀x∀y(R(x, y) → R(y, x))$.",
-            "$R$ est **asymétrique** quand aucune flèche n'a de flèche retour, boucles comprises : $∀x∀y(R(x, y) → ¬R(y, x))$.",
-            "$R$ est **antisymétrique** quand la seule façon d'avoir une flèche et son retour, c'est d'aller d'un sommet à lui-même : $∀x∀y((R(x, y) ∧ R(y, x)) → x = y)$.",
+            "$R$ est **symétrique** quand chaque flèche a sa flèche retour : $∀x∀y(R(x, y) → R(y, x))$, qui se lit « pour tous $x$ et $y$, si $x$ est en relation avec $y$, alors $y$ est en relation avec $x$ ».",
+            "$R$ est **asymétrique** quand aucune flèche n'a de flèche retour, boucles comprises : $∀x∀y(R(x, y) → ¬R(y, x))$, « si $x$ est en relation avec $y$, alors $y$ ne l'est pas avec $x$ ».",
+            "$R$ est **antisymétrique** quand la seule façon d'avoir une flèche et son retour, c'est d'aller d'un sommet à lui-même : $∀x∀y((R(x, y) ∧ R(y, x)) → x = y)$, « si $x$ est en relation avec $y$ et $y$ avec $x$, alors $x$ et $y$ sont le même ».",
           ],
         },
         {
@@ -148,6 +225,21 @@ export const relations: Chapitre = {
           t: "L'asymétrie interdit tout aller-retour, même d'un sommet à lui-même : elle entraîne l'irréflexivité. L'antisymétrie autorise les boucles : elle tolère l'aller-retour d'un sommet sur lui-même et rien d'autre. Une relation vide, ou une relation qui ne contient que des boucles, est antisymétrique ; la seconde n'est pas asymétrique. Et « non symétrique » dit seulement qu'**une** flèche n'a pas de retour.",
         },
         {
+          b: "evaluateur-po",
+          structure: {
+            domaine: ["Ali", "Bea", "Cyril"],
+            predicats: {
+              R: [
+                ["Ali", "Bea"],
+                ["Bea", "Ali"],
+                ["Cyril", "Ali"],
+              ],
+            },
+          },
+          formules: ["∀x∀y(R(x, y) → R(y, x))", "∃x∃y(R(x, y) ∧ ¬R(y, x))", "∀x∀y(R(x, y) → ¬R(y, x))", "∀x∀y((R(x, y) ∧ R(y, x)) → x = y)"],
+          legende: "$R(x, y)$ : « $x$ aime $y$ ». Ali et Bea s'aiment l'un l'autre ; Cyril aime Ali sans retour. Cette seule flèche sans retour suffit : la relation n'est pas symétrique. Elle n'est pas non plus asymétrique, ni antisymétrique, à cause de l'aller-retour entre Ali et Bea : « non symétrique » ne veut pas dire « asymétrique ».",
+        },
+        {
           b: "h",
           t: "Transitivité",
         },
@@ -157,6 +249,7 @@ export const relations: Chapitre = {
           t: [
             "$R$ est **transitive** quand deux flèches bout à bout se raccourcissent en une :",
             "$∀x∀y∀z((R(x, y) ∧ R(y, z)) → R(x, z))$.",
+            "Se lit : « pour tous $x$, $y$ et $z$, si $x$ est en relation avec $y$ et $y$ avec $z$, alors $x$ est en relation avec $z$ ». Les trois variables peuvent désigner le même élément : avec $z$ égal à $x$, la formule dit qu'un aller-retour de $x$ à $y$ entraîne une boucle sur $x$.",
           ],
         },
         {
@@ -209,11 +302,19 @@ export const relations: Chapitre = {
             },
           },
           formules: ["∀x R(x, x)", "∀x ¬R(x, x)", "∀x∀y(R(x, y) → R(y, x))", "∀x∀y(R(x, y) → ¬R(y, x))", "∀x∀y((R(x, y) ∧ R(y, x)) → x = y)", "∀x∀y∀z((R(x, y) ∧ R(y, z)) → R(x, z))"],
-          legende: "Une chaîne 1 → 2 → 3, sans le raccourci 1 → 3. Elle est asymétrique, mais pas transitive : le contre-exemple est la paire de flèches 1 → 2 → 3.",
+          legende: "Une chaîne 1 → 2 → 3, sans le raccourci 1 → 3. Lis $R(x, y)$ comme « $x$ est le parent de $y$ » : 1 est la grand-mère, 2 la mère, 3 la fille. Elle est asymétrique, mais pas transitive : le contre-exemple est la paire de flèches 1 → 2 → 3.",
         },
         {
           b: "rem",
           t: "Tout se passe pour la vérité d'une formule universelle comme pour une loi : une relation **vide** (aucune flèche) rend vraies toutes les formules « si une flèche, alors… » : elle est irréflexive, symétrique, asymétrique, antisymétrique et transitive ; en revanche, elle n'est pas réflexive (sur un domaine non vide). C'est la vacuité, déjà rencontrée avec $∀$ et →.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Réflexive : une boucle sur chaque point. Symétrique : chaque flèche a son retour. Transitive : deux flèches bout à bout ont leur raccourci.",
+            "Pour réfuter une propriété, un seul témoin suffit : une boucle qui manque, une flèche sans retour, une chaîne sans raccourci.",
+            "« Pas réflexive » n'est pas « irréflexive », « pas symétrique » n'est pas « asymétrique », « pas transitive » n'est pas « intransitive ».",
+          ],
         },
       ],
     },
@@ -316,7 +417,7 @@ export const relations: Chapitre = {
         },
         {
           b: "p",
-          t: "Toute relation réflexive est dense (prendre $z = x$), mais pas forcément convergente : deux boucles et deux flèches 1 → 2 et 1 → 3 ne se rejoignent pas. Une relation transitive et symétrique, ou fonctionnelle et réflexive, est convergente. L'ordre strict sur les rationnels est dense ; sur les entiers, il ne l'est pas : entre $n$ et $n + 1$, il n'y a rien. Ces deux propriétés servent surtout en logique modale, pour décrire les cadres de Kripke.",
+          t: "Toute relation réflexive est dense (prendre $z = x$), mais pas forcément convergente : sur {1, 2, 3}, avec les trois boucles et les deux flèches 1 → 2 et 1 → 3, les sommets 2 et 3 ne mènent qu'à eux-mêmes et ne se rejoignent pas. Une relation transitive et symétrique, ou fonctionnelle et réflexive, est convergente. L'ordre strict sur les rationnels est dense ; sur les entiers, il ne l'est pas : entre $n$ et $n + 1$, il n'y a rien. Ces deux propriétés servent surtout en logique modale, pour décrire les cadres de Kripke.",
         },
       ],
     },
@@ -358,12 +459,36 @@ export const relations: Chapitre = {
           ],
         },
         {
+          b: "evaluateur-po",
+          structure: {
+            domaine: ["Ali", "Bea", "Cyril"],
+            predicats: {
+              R: [
+                ["Ali", "Bea"],
+                ["Bea", "Ali"],
+                ["Bea", "Cyril"],
+                ["Cyril", "Bea"],
+              ],
+            },
+          },
+          formules: ["∀x∀y(R(x, y) → R(y, x))", "∀x∀y∀z((R(x, y) ∧ R(y, z)) → R(x, z))", "∀x R(x, x)"],
+          legende: "$R(x, y)$ : « $x$ est un ami de $y$ ». Symétrique, mais ni transitive (Ali est ami de Bea, Bea est amie de Cyril, Ali n'est pas ami de Cyril) ni réflexive (aucune boucle) : ce n'est pas une équivalence. Une équivalence ressemble au contraire à la première relation explorée dans la section « Réflexivité, symétrie, transitivité » : des paquets, où chacun est relié à tous les membres de son paquet, lui compris.",
+        },
+        {
           b: "p",
           t: "Toute fonction $f$ définit une équivalence : $x$ et $y$ sont équivalents quand $f(x) = f(y)$ (le **noyau** de $f$). Les classes sont les ensembles d'éléments qui ont la même image. C'est ainsi que « avoir le même père » se formalise : $père(x) = père(y)$.",
         },
         {
           b: "rem",
           t: "Deux autres jeux de propriétés suffisent à les engendrer : une relation **réflexive et euclidienne** est déjà une équivalence, et une relation **symétrique, transitive et sérielle** aussi (on le démontre plus bas). La réflexivité ne peut pas être supprimée sans condition : sans elle, un élément sans aucun voisin n'a pas de boucle.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Équivalence = réflexive + symétrique + transitive : elle dit « même… » et découpe le domaine en classes (une partition).",
+            "Sur le dessin : des paquets séparés, chacun complètement relié à lui-même, boucles comprises.",
+            "Toute fonction $f$ donne une équivalence, « avoir la même image » : $f(x) = f(y)$.",
+          ],
         },
       ],
     },
@@ -390,6 +515,25 @@ export const relations: Chapitre = {
           b: "ex",
           titre: "un préordre qui n'est pas un ordre : « n'est pas plus âgé que »",
           t: "« $x$ n'est pas plus âgé que $y$ » est réflexive et transitive, donc un préordre ; elle n'est pas antisymétrique, puisque deux personnes distinctes du même âge sont chacune « pas plus âgée » que l'autre. En revanche, ≤ sur les nombres est un ordre large : réflexif, transitif **et** antisymétrique.",
+        },
+        {
+          b: "evaluateur-po",
+          structure: {
+            domaine: ["Ali", "Bea", "Cyril"],
+            predicats: {
+              R: [
+                ["Ali", "Ali"],
+                ["Ali", "Bea"],
+                ["Bea", "Ali"],
+                ["Bea", "Bea"],
+                ["Cyril", "Ali"],
+                ["Cyril", "Bea"],
+                ["Cyril", "Cyril"],
+              ],
+            },
+          },
+          formules: ["∀x R(x, x)", "∀x∀y∀z((R(x, y) ∧ R(y, z)) → R(x, z))", "∀x∀y((R(x, y) ∧ R(y, x)) → x = y)"],
+          legende: "$R(x, y)$ : « $x$ n'est pas plus âgé que $y$ », avec Ali et Bea du même âge et Cyril plus jeune. Réflexive et transitive : un préordre. Mais Ali et Bea sont reliés dans les deux sens sans être la même personne : l'antisymétrie tombe, ce n'est pas un ordre.",
         },
         {
           b: "structure",
@@ -496,6 +640,14 @@ export const relations: Chapitre = {
           b: "p",
           t: "Un préordre définit un ordre par un passage au quotient : la relation « $R(x, y)$ et $R(y, x)$ » est une équivalence (réflexive par réflexivité, symétrique par construction, transitive par transitivité de $R$), et $R$ devient un ordre large sur les classes. Le préordre « divise », sur les entiers relatifs, regroupe ainsi $n$ et −$n$.",
         },
+        {
+          b: "retenir",
+          t: [
+            "Préordre = réflexive + transitive ; ordre large = préordre antisymétrique ; ordre strict = irréflexive + transitive.",
+            "Un ordre est total quand deux éléments distincts sont toujours comparables ; la divisibilité et l'inclusion ne le sont pas.",
+            "Minimal (rien au-dessous) n'est pas « le plus petit » (au-dessous de tout), sauf dans un ordre total.",
+          ],
+        },
       ],
     },
     {
@@ -529,8 +681,13 @@ export const relations: Chapitre = {
           preuve: "Soit $a$. Par sérialité, il existe $b$ avec $R(a, b)$ ; par symétrie $R(b, a)$ ; par transitivité, de $R(a, b)$ et $R(b, a)$, on tire $R(a, a)$. La sérialité sert exactement à fournir le $b$ : sans elle, un élément isolé échappe à la preuve.",
         },
         {
-          b: "p",
-          t: "Sans la sérialité, la conclusion tombe : prends le domaine {1, 2} et la relation réduite à la boucle sur 1 ; elle est symétrique et transitive, mais 2 n'a pas de boucle. C'est l'erreur classique « symétrique et transitive donc réflexive », qui oublie le cas de l'élément sans voisin.",
+          b: "piege",
+          titre: "« symétrique et transitive, donc réflexive » : où est la faute ?",
+          t: [
+            "Voici une « preuve » qu'on rencontre souvent. Soit $x$ un élément ; prenons $y$ tel que $R(x, y)$. Par symétrie, $R(y, x)$ ; par transitivité, de $R(x, y)$ et $R(y, x)$ on tire $R(x, x)$. Donc toute relation symétrique et transitive serait réflexive.",
+            "La faute est dans « prenons $y$ tel que $R(x, y)$ » : rien ne garantit qu'un tel $y$ existe. La preuve suppose sans le dire que chaque élément a au moins un voisin, c'est-à-dire la **sérialité** : c'est exactement l'hypothèse de plus du théorème précédent.",
+            "Sans elle, la conclusion tombe. Contre-modèle : le domaine {1, 2} et la relation réduite à la boucle sur 1 ; elle est symétrique et transitive, mais 2, qui n'a aucun voisin, n'a pas de boucle. Cas extrême : la relation vide sur un domaine non vide, symétrique et transitive par vacuité, et réflexive nulle part.",
+          ],
         },
         {
           b: "thm",
@@ -727,6 +884,28 @@ export const relations: Chapitre = {
       pourquoi: "La relation d'identité (chaque élément en relation avec lui-même seulement) est antisymétrique, mais ses boucles violent l'asymétrie : $R(a, a)$ et $R(a, a)$.",
     },
     {
+      id: "p67",
+      niveau: 1,
+      notions: ["reflexivite"],
+      type: "vraifaux",
+      affirmation: "Une relation qui n'est pas réflexive est forcément irréflexive.",
+      juste: false,
+      pourquoi: "Il y a un troisième cas : des boucles sur certains éléments seulement. « Pas réflexive » dit qu'il manque au moins une boucle, $∃x ¬R(x, x)$ ; « irréflexive » dit qu'il n'y en a aucune, $∀x ¬R(x, x)$. La relation « admire », où certains s'admirent et d'autres non, n'est ni l'une ni l'autre.",
+    },
+    {
+      id: "p68",
+      niveau: 1,
+      notions: ["symetrie"],
+      type: "qcm",
+      question: "Comment se lit la formule $∀x∀y(R(x, y) → R(y, x))$ ?",
+      options: [
+        { t: "Pour tous $x$ et $y$, si $x$ est en relation avec $y$, alors $y$ est en relation avec $x$.", juste: true, pourquoi: "C'est la symétrie : chaque flèche a sa flèche retour. La formule ne dit pas qu'il y a des flèches, seulement que chacune revient." },
+        { t: "Tout élément est en relation avec tous les éléments.", pourquoi: "Ce serait $∀x∀y R(x, y)$, la relation pleine. Ici, une relation vide convient aussi : elle n'a aucune flèche à faire revenir." },
+        { t: "Il existe deux éléments reliés dans les deux sens.", pourquoi: "Ce serait $∃x∃y(R(x, y) ∧ R(y, x))$, qui ne dit rien des autres flèches." },
+        { t: "Si $x$ est en relation avec $y$, alors $x$ et $y$ sont le même élément.", pourquoi: "Ce serait $∀x∀y(R(x, y) → x = y)$ : seules des boucles seraient permises. La symétrie autorise des flèches entre éléments distincts, pourvu qu'elles reviennent." },
+      ],
+    },
+    {
       id: "p09",
       niveau: 2,
       notions: ["symetrie"],
@@ -873,6 +1052,24 @@ export const relations: Chapitre = {
         { t: "« Est plus grand que ».", pourquoi: "Elle est transitive : le raccourci existe toujours." },
         { t: "« A le même âge que ».", pourquoi: "Elle est transitive (et symétrique, réflexive)." },
       ],
+    },
+    {
+      id: "p69",
+      niveau: 2,
+      notions: ["couple", "binaire"],
+      type: "vraifaux",
+      affirmation: "On pourrait définir le couple (a, b) comme la paire {a, b}.",
+      juste: false,
+      pourquoi: "La paire n'a pas d'ordre : {a, b} = {b, a}. Avec cette définition, (a, b) et (b, a) seraient le même objet, et aucune flèche ne se distinguerait de sa flèche retour. Kuratowski ajoute le singleton {a}, qui marque la première place : (a, b) = {{a}, {a, b}}.",
+    },
+    {
+      id: "p70",
+      niveau: 2,
+      notions: ["couple"],
+      type: "nombre",
+      question: "Combien d'éléments a l'ensemble (a, b) = {{a}, {a, b}} quand a et b sont différents ?",
+      reponse: 2,
+      pourquoi: "Ses éléments sont le singleton {a} et la paire {a, b} ; ils sont différents, puisque l'un a un élément et l'autre deux. On compte les éléments du couple lui-même, {a} et {a, b}, et non ce qu'ils contiennent.",
     },
     {
       id: "p19",
@@ -1068,6 +1265,37 @@ export const relations: Chapitre = {
       attendue: "F(a) ∧ E(l, a)",
     },
     {
+      id: "p71",
+      niveau: 3,
+      notions: ["couple"],
+      type: "nombre",
+      question: "Combien d'éléments a l'ensemble (5, 5) = {{5}, {5, 5}} ?",
+      reponse: 1,
+      pourquoi: "{5, 5} est le même ensemble que {5} : un ensemble ne compte pas deux fois le même élément. Donc (5, 5) = {{5}, {5}} = {{5}}, un seul élément. C'est le cas à traiter à part dans la preuve de la propriété caractéristique.",
+    },
+    {
+      id: "p73",
+      niveau: 3,
+      notions: ["couple"],
+      type: "vraifaux",
+      affirmation: "La définition de Kuratowski, (a, b) = {{a}, {a, b}}, est la seule façon de coder les couples par des ensembles.",
+      juste: false,
+      pourquoi: "Wiener (1914) et Hausdorff (1914) en ont donné d'autres. Toute définition qui a la propriété caractéristique, (a, b) = (c, d) si et seulement si a = c et b = d, fait l'affaire : c'est pourquoi on dit que ces définitions représentent le couple.",
+    },
+    {
+      id: "p74",
+      niveau: 3,
+      notions: ["implications", "serialite", "reflexivite"],
+      type: "qcm",
+      question: "Une élève démontre : « Soit $x$ ; prenons $y$ tel que $R(x, y)$. Par symétrie, $R(y, x)$ ; par transitivité, $R(x, x)$. Donc toute relation symétrique et transitive est réflexive. » Où est la faute ?",
+      options: [
+        { t: "Dans « prenons $y$ tel que $R(x, y)$ » : rien ne garantit qu'un tel $y$ existe.", juste: true, pourquoi: "La preuve suppose que chaque élément a un voisin, c'est-à-dire la sérialité. Contre-modèle : le domaine {1, 2} avec la seule boucle sur 1 ; l'élément 2, sans voisin, n'a pas de boucle." },
+        { t: "Dans l'emploi de la symétrie : de $R(x, y)$, on ne peut pas tirer $R(y, x)$.", pourquoi: "C'est exactement ce que dit la symétrie, $∀x∀y(R(x, y) → R(y, x))$." },
+        { t: "Dans l'emploi de la transitivité : il faudrait trois éléments différents.", pourquoi: "La transitivité vaut pour tous $x$, $y$, $z$, même égaux : avec $z$ égal à $x$, de $R(x, y)$ et $R(y, x)$ elle donne $R(x, x)$." },
+        { t: "Nulle part : la preuve est correcte.", pourquoi: "Sa conclusion est fausse : la relation vide sur un domaine non vide est symétrique et transitive sans être réflexive." },
+      ],
+    },
+    {
       id: "p31",
       niveau: 4,
       notions: ["implications", "serialite", "equivalence"],
@@ -1247,6 +1475,19 @@ export const relations: Chapitre = {
       explication: "« Même âge » n'est pas un prédicat du dictionnaire : on le dit avec $J$, dans les deux sens.",
     },
     {
+      id: "p72",
+      niveau: 4,
+      notions: ["couple"],
+      type: "qcm",
+      question: "On suppose {{a}, {a, b}} = {{c}, {c, d}}, avec a différent de b. Pourquoi a-t-on a = c ?",
+      options: [
+        { t: "Le singleton {a} est un élément du second ensemble ; il ne peut pas être la paire {c, d}, qui a deux éléments ; donc {a} = {c}.", juste: true, pourquoi: "Le second ensemble a deux éléments, comme le premier, ce qui force c ≠ d : {c, d} n'est pas un singleton. Il reste {a} = {c}, d'où a = c." },
+        { t: "Parce que a est écrit en premier dans les deux ensembles.", pourquoi: "L'ordre d'écriture des éléments d'un ensemble ne compte pas : c'est justement le problème que la définition résout." },
+        { t: "Parce que {a, b} = {c, d} entraîne toujours a = c.", pourquoi: "C'est faux : {1, 2} = {2, 1}, et pourtant 1 ≠ 2." },
+        { t: "On ne peut pas le démontrer : c'est un axiome de la théorie des ensembles.", pourquoi: "C'est un théorème. Il se démontre à partir de l'extensionnalité : deux ensembles sont égaux quand ils ont les mêmes éléments." },
+      ],
+    },
+    {
       id: "p43",
       niveau: 5,
       notions: ["implications", "symetrie", "reflexivite"],
@@ -1339,6 +1580,17 @@ export const relations: Chapitre = {
         ["∀y(R(a, y) → ¬R(y, a))", 0, "toutI", 13],
         ["∀x∀y(R(x, y) → ¬R(y, x))", 0, "toutI", 14],
       ],
+    },
+    {
+      id: "p75",
+      niveau: 5,
+      notions: ["parente", "operations"],
+      type: "formaliser",
+      phrase: "Léa est une belle-sœur de Max : elle est l'épouse d'un frère de Max.",
+      consigne: "Un frère de Max est un homme, autre que Max, qui a un parent en commun avec lui.",
+      dictionnaire: { H: "x est un homme", E: "x est un enfant de y", W: "x est l'épouse de y", l: "Léa", m: "Max" },
+      attendue: "∃z(H(z) ∧ z ≠ m ∧ ∃w(E(z, w) ∧ E(m, w)) ∧ W(l, z))",
+      explication: "On compose deux relations dérivées : « $z$ est un frère de Max » (un homme distinct de Max, avec un parent commun $w$), puis « Léa est l'épouse de $z$ ». Le $∃z$ porte sur le frère, le $∃w$ sur le parent commun.",
     },
     {
       id: "p65",

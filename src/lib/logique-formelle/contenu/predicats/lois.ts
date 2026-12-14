@@ -55,7 +55,7 @@ export const lois: Chapitre = {
           items: [
             { titre: "Pour établir une équivalence", t: "Raisonne sur une structure quelconque et deux sens (si $φ$ est vraie, alors $ψ$ l'est ; et réciproquement), ou enchaîne des lois connues grâce au théorème de remplacement, ou bien démontre les deux séquents en déduction naturelle, ou ferme l'arbre de $¬(φ ↔ ψ)$." },
             { titre: "Pour réfuter une équivalence", t: "Exhibe **un contre-modèle** : une structure (et, si la formule a des variables libres, une assignation) où l'une est vraie et l'autre fausse. Cherche d'abord les domaines de deux éléments : presque toutes les non-équivalences classiques en ont un." },
-            { titre: "Ce qu'on ne peut pas faire", t: "Épuiser toutes les structures. Il en existe une infinité, de toutes les tailles. Si l'on ne trouve pas de contre-modèle, cela ne prouve rien : il faut une preuve." },
+            { titre: "Ce qu'on ne peut pas faire", t: "Épuiser toutes les structures : il y en a une infinité (chapitre « Structures et vérité », section « Raisonner sur toutes les structures »). Ne pas trouver de contre-modèle ne prouve donc rien : il faut une preuve." },
           ],
         },
         {
@@ -120,7 +120,7 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
-          t: "On se souvient de ces lois par une formule : *le universel va avec la conjonction, l'existentiel avec la disjonction*. Dans le premier cas, il faut le même quantificateur partout : chaque élément doit tout vérifier. Dans le second, un seul témoin suffit, et il peut vérifier l'un ou l'autre des membres.",
+          t: "On se souvient de ces lois par une formule : *l'universel va avec la conjonction, l'existentiel avec la disjonction*. Dans le premier cas, il faut le même quantificateur partout : chaque élément doit tout vérifier. Dans le second, un seul témoin suffit, et il peut vérifier l'un ou l'autre des membres. En phrases courantes : « tout le monde a voté et signé » revient à « tout le monde a voté, et tout le monde a signé » ; « quelqu'un parle arabe ou turc » revient à « quelqu'un parle arabe, ou quelqu'un parle turc ».",
         },
         {
           b: "h",
@@ -166,7 +166,7 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
-          t: "À un seul élément $a$, $∀x Fx → ∀x Gx$ et $∀x(Fx → Gx)$ s'écrivent toutes deux $Fa → Ga$ : aucun domaine d'un élément ne les sépare, et il en faut deux, comme dans le contre-modèle ci-dessus. Le sens de ces conséquences se retient ainsi : une règle « tout $F$ est $G$ » transporte les propriétés d'un prédicat à l'autre, et ce transport préserve la vérité de « tous » et celle de « quelqu'un », mais il ne peut pas remonter.",
+          t: "En phrases courantes : « tout chat est un mammifère » entraîne « si tout est chat, tout est mammifère » et « s'il y a un chat, il y a un mammifère ». Mais « si tout le monde parle chinois, tout le monde aime le thé » est vraie pour une raison qui ne dit rien des locuteurs du chinois : il est faux que tout le monde parle chinois, l'antécédent est donc faux. Elle n'entraîne donc pas « tout locuteur du chinois aime le thé ». Pour séparer ces formules, il faut deux éléments, comme dans le contre-modèle ci-dessus : sur un seul, elles se confondent (le calcul est fait au chapitre « Structures et vérité », section « Contre-modèles : les petits domaines »). Le sens de ces conséquences se retient ainsi : une règle « tout $F$ est $G$ » transporte les propriétés d'un prédicat à l'autre, et ce transport préserve la vérité de « tous » et celle de « quelqu'un », mais il ne peut pas remonter.",
         },
         {
           b: "retenir",
@@ -189,10 +189,10 @@ export const lois: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Avec $∧$", t: "$∀x(Fx ∧ P) ≡ ∀x Fx ∧ P$ et $∃x(Fx ∧ P) ≡ ∃x Fx ∧ P$." },
-            { titre: "Avec $∨$", t: "$∀x(Fx ∨ P) ≡ ∀x Fx ∨ P$ et $∃x(Fx ∨ P) ≡ ∃x Fx ∨ P$." },
+            { titre: "Avec $∧$", t: "$∀x(Fx ∧ P) ≡ ∀x Fx ∧ P$ et $∃x(Fx ∧ P) ≡ ∃x Fx ∧ P$. « Pour chaque invité : il est venu, et il pleut » revient à « tous les invités sont venus, et il pleut »." },
+            { titre: "Avec $∨$", t: "$∀x(Fx ∨ P) ≡ ∀x Fx ∨ P$ et $∃x(Fx ∨ P) ≡ ∃x Fx ∨ P$. « Pour chaque invité : il est venu, ou la salle était fermée » revient à « tous les invités sont venus, ou la salle était fermée »." },
             { titre: "Avec $→$ : $P$ à droite", t: "$∀x(Fx → P) ≡ ∃x Fx → P$ et $∃x(Fx → P) ≡ ∀x Fx → P$. Le quantificateur **se renverse**." },
-            { titre: "Avec $→$ : $P$ à gauche", t: "$∀x(P → Fx) ≡ P → ∀x Fx$ et $∃x(P → Fx) ≡ P → ∃x Fx$. Le quantificateur **reste le même**." },
+            { titre: "Avec $→$ : $P$ à gauche", t: "$∀x(P → Fx) ≡ P → ∀x Fx$ et $∃x(P → Fx) ≡ P → ∃x Fx$. Le quantificateur **reste le même**. « Pour chaque passant : s'il pleut, il ouvre son parapluie » revient à « s'il pleut, tous les passants ouvrent leur parapluie »." },
           ],
         },
         {
@@ -219,7 +219,12 @@ export const lois: Chapitre = {
         {
           b: "histoire",
           titre: "le paradoxe du buveur",
-          t: "La loi $∃x(Fx → ∀y Fy)$, valide, se lit : « il y a quelqu'un tel que, s'il boit, tout le monde boit ». C'est le « paradoxe du buveur », popularisé par Raymond Smullyan : dans tout bar non vide il y a un client tel que, s'il boit, tout le monde boit. Ce n'est pas un paradoxe mais une conséquence du renversement et de la logique classique : si tout le monde boit, n'importe qui convient ; sinon, prends quelqu'un qui ne boit pas, l'antécédent est faux.",
+          t: "La loi $∃x(Fx → ∀y Fy)$, valide, se lit : « il y a quelqu'un tel que, s'il boit, tout le monde boit ». C'est le « paradoxe du buveur », popularisé par Raymond Smullyan : dans tout bar non vide, il y a un client tel que, s'il boit, tout le monde boit. Le renversement en donne la clé. Sortir $∃x$ de l'antécédent le change en $∀x$ : $∃x(Fx → ∀y Fy) ≡ ∀x Fx → ∀y Fy$, c'est-à-dire « si tout le monde boit, tout le monde boit ». Ce n'est donc pas un paradoxe, mais une loi qui repose sur le domaine non vide ; sa preuve en déduction naturelle est au chapitre « La déduction naturelle du premier ordre », section « Théorèmes classiques ».",
+        },
+        {
+          b: "piege",
+          titre: "la portée change tout, même avec le même prédicat",
+          t: "Rappel du chapitre « Les quantificateurs » (section « Portée et parenthèses ») : $∀x Cx → Cb$, où $∀x$ ne porte que sur $Cx$, est valide (« si tout le monde chante, Béa chante »), tandis que $∀x(Cx → Cb)$ ne l'est pas. Les lois de passage disent exactement ce qu'affirme la seconde : $Cb$ ne contient pas $x$, donc $∀x(Cx → Cb) ≡ ∃x Cx → Cb$, « si quelqu'un chante, Béa chante ». Et dans l'autre sens, $∃x(Cx → Cb) ≡ ∀x Cx → Cb$ : celle-là est valide.",
         },
         {
           b: "h",
@@ -237,11 +242,11 @@ export const lois: Chapitre = {
         {
           b: "def",
           titre: "quantificateur vide",
-          t: "Un quantificateur est **vide** quand sa variable n'est pas libre dans sa portée. Alors $∀x P ≡ P$ et $∃x P ≡ P$ : quantifier une phrase qui ne parle pas de $x$ ne change rien.",
+          t: "Un quantificateur est **vide** quand sa variable n'est pas libre dans sa portée. Alors $∀x P ≡ P$ et $∃x P ≡ P$ : quantifier une phrase qui ne parle pas de $x$ ne change rien. « Pour toute chose, il pleut » dit seulement « il pleut ».",
         },
         {
           b: "p",
-          t: "Cette loi suppose que les domaines sont **non vides**, convention déjà rencontrée au chapitre « Les quantificateurs » : dans un domaine vide, « pour tout $x$, $P$ » serait vrai sans condition et « il existe un $x$ tel que $P$ » faux, quelle que soit $P$, et les deux lois s'effondreraient.",
+          t: "Cette loi suppose les domaines **non vides** : la raison en est donnée au chapitre « Structures et vérité », remarque « le quantificateur vide ».",
         },
         {
           b: "p",
@@ -267,17 +272,7 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
-          t: "La variable d'un quantificateur est une variable **muette** : elle sert à relier les places, et son nom n'a pas d'importance. $∀x Fx$ et $∀y Fy$ disent la même chose, comme ∫ f(x) dx et ∫ f(t) dt. On appelle **α-équivalentes** deux formules qui ne diffèrent que par le nom de leurs variables liées.",
-        },
-        {
-          b: "thm",
-          nom: "Renommage des variables liées",
-          t: "Si la variable $y$ n'apparaît pas dans $φ$ (ni libre ni liée), alors $∀x φ$ est équivalente à la formule $∀y φ(y)$ obtenue en remplaçant par $y$ chaque occurrence libre de $x$ dans $φ$. De même pour $∃$.",
-        },
-        {
-          b: "piege",
-          titre: "choisir un nom déjà pris",
-          t: "Renommer $x$ en $y$ dans $∀x ∃y Rxy$ donne $∀y ∃y Ryy$, qui dit tout autre chose : le $y$ de la seconde place est capturé par le quantificateur intérieur. Il faut un nom **neuf** : $∀z ∃y Rzy$. C'est pourquoi la condition porte sur toute apparition de $y$, libre ou liée : en pratique, prends toujours une lettre qui n'apparaît nulle part.",
+          t: "Rappel : une variable liée est **muette**, et on la renomme sans changer le sens de la formule, pourvu que la nouvelle lettre soit **neuve**, c'est-à-dire qu'elle n'apparaisse nulle part dans la formule, ni libre ni liée. Les conditions exactes, les renommages interdits et la preuve sont au chapitre « Variables libres et liées, substitution », section « Variables muettes et renommage ». Ici, le renommage sert d'outil : c'est lui qui rend sûres les lois de passage et la mise en forme prénexe.",
         },
         {
           b: "liaisons",
@@ -386,7 +381,7 @@ export const lois: Chapitre = {
         },
         {
           b: "p",
-          t: "La forme prénexe a de nombreux usages. Elle permet de classer les formules par la complexité de leur préfixe (la hiérarchie arithmétique de la théorie de la calculabilité repose sur ce classement) ; elle est la première étape de la skolémisation et de la forme clausale ; elle est aussi à la base de l'étude des fragments décidables : les formules dont le préfixe est formé d'existentiels suivis d'universels (classe de Bernays–Schönfinkel–Ramsey), ou d'existentiels, d'un seul universel, puis d'existentiels (classe d'Ackermann), sans symbole de fonction, forment des fragments décidables, de même que la classe de Gödel (des existentiels, deux universels, puis des existentiels, sans identité). En revanche un préfixe qui enchaîne un universel, un existentiel et un universel suffit pour que le problème de la validité soit indécidable.",
+          t: "La forme prénexe a de nombreux usages. Elle permet de classer les formules par la complexité de leur préfixe (la hiérarchie arithmétique de la théorie de la calculabilité repose sur ce classement) ; elle est la première étape de la skolémisation et de la forme clausale ; elle est aussi à la base de l'étude des fragments décidables. Pour la **satisfiabilité**, les formules sans symbole de fonction dont le préfixe est formé d'existentiels suivis d'universels (classe de Bernays–Schönfinkel–Ramsey), ou d'existentiels, d'un seul universel, puis d'existentiels (classe d'Ackermann), forment des fragments décidables, de même que la classe de Gödel (des existentiels, deux universels, puis des existentiels, sans identité). En revanche, le seul préfixe ∀∃∀ (un universel, un existentiel, un universel) suffit à rendre la satisfiabilité indécidable (Kahr, Moore et Wang, 1962). Pour la validité, qui se ramène à l'insatisfiabilité de la négation, les préfixes s'échangent : c'est ∃∀∃ qui donne une classe indécidable, tandis que la validité des formules de préfixe ∀∃∀ se décide (leur négation tombe dans la classe d'Ackermann).",
         },
         {
           b: "retenir",
@@ -404,6 +399,11 @@ export const lois: Chapitre = {
         {
           b: "p",
           t: "On voudrait parfois se passer des $∃$. Le moyen est de donner un **nom** aux témoins : dans $∃x Fx$, on appelle $c$ un témoin et l'on écrit $Fc$. Quand le témoin dépend d'éléments qui le précèdent, ce nom devient une **fonction** de ces éléments. Cette idée, due à Thoralf Skolem (1920), est le point de départ de la preuve automatique du premier ordre.",
+        },
+        {
+          b: "ex",
+          titre: "« toute personne a une mère »",
+          t: "Avec $Mxy$ : « $y$ est la mère de $x$ », la phrase s'écrit $∀x ∃y Mxy$. Le témoin dépend de $x$ : chacun a la sienne. On lui donne donc un nom qui dépend de $x$, « la mère de $x$ », c'est-à-dire un symbole de fonction neuf $m$, et l'on écrit $∀x M(x, m(x))$. Le $∃$ a disparu, remplacé par une fonction qui choisit le témoin. Pour « il y a quelqu'un dont tout le monde descend », $∃y ∀x Dxy$, le témoin ne dépend de personne : une simple constante suffit, $∀x D(x, c)$.",
         },
         {
           b: "def",
@@ -455,8 +455,8 @@ export const lois: Chapitre = {
         },
         {
           b: "histoire",
-          titre: "de Skolem à Herbrand, puis à la machine",
-          t: "Skolem introduit ses fonctions en 1920 pour simplifier la preuve du théorème de Löwenheim, et Jacques Herbrand (1930) en tire un critère : une formule universelle est insatisfiable si et seulement si un ensemble fini d'instances sans variable (de son « univers de Herbrand ») est contradictoire. C'est l'ancêtre de toute la démonstration automatique : Davis et Putnam (1960) en font une procédure, puis John Alan Robinson (1965) invente la résolution, qui travaille sur la forme clausale décrite ensuite.",
+          titre: "Skolem, 1920",
+          t: "Skolem introduit ses fonctions en 1920 pour simplifier la preuve du théorème de Löwenheim (1915). Ce que la démonstration automatique en a tiré, du théorème de Herbrand (1930) à la résolution de Robinson (1965), est raconté au chapitre « Unification et résolution », repère « de Herbrand à Prolog ».",
         },
         {
           b: "retenir",
@@ -804,6 +804,25 @@ export const lois: Chapitre = {
       formule: "¬(∀x Fx → ∃y Gy)",
     },
     {
+      id: "lo51",
+      niveau: 3,
+      notions: ["passage", "implication"],
+      type: "equivalence",
+      a: "∀x(Cx → Cb)",
+      b: "∃x Cx → Cb",
+      indice: "$Cb$ ne contient pas $x$ : sors le quantificateur de l'antécédent, en le renversant.",
+    },
+    {
+      id: "lo52",
+      niveau: 3,
+      notions: ["passage", "implication"],
+      type: "validite",
+      premisses: [],
+      conclusion: "∃x(Cx → Cb)",
+      consigne: "« Il y a quelqu'un tel que, s'il chante, Béa chante. » Est-ce valide ?",
+      explication: "Par le renversement, la formule équivaut à $∀x Cx → Cb$, qui est valide. On le voit aussi directement : Béa elle-même est un témoin, puisque $Cb → Cb$ est toujours vraie. Comparer avec $∀x(Cx → Cb)$, qui, elle, n'est pas valide.",
+    },
+    {
       id: "lo25",
       niveau: 4,
       notions: ["prenexe", "passage", "implication"],
@@ -869,6 +888,14 @@ export const lois: Chapitre = {
       notions: ["prenexe", "passage", "renommage"],
       type: "prenexe",
       formule: "∃x((Dx ∧ ∀y(Dy → x = y)) ∧ ¬∃z(Tz ∧ Lxz))",
+    },
+    {
+      id: "lo53",
+      niveau: 4,
+      notions: ["renommage", "prenexe"],
+      type: "prenexe",
+      formule: "∃x(∀x Fx → Gx)",
+      consigne: "La variable $x$ est liée deux fois : le $x$ de $Fx$ appartient au $∀$ intérieur, celui de $Gx$ au $∃$ extérieur. Renomme d'abord le quantificateur intérieur avec une lettre neuve, puis mets la formule sous forme prénexe.",
     },
     {
       id: "lo32",

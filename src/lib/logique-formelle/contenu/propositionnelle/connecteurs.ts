@@ -2478,11 +2478,11 @@ export const connecteurs: Chapitre = {
       niveau: 4,
       notions: ["cas-impl", "imp"],
       type: "qcm",
-      question: "Même circuit que ci-dessus, mais avec une troisième lampe : (S0, T0) : L1 = 0, L3 = 0 ; (S0, T1) : L1 = 1, L3 = 0 ; (S1, T0) : L1 = 1, L3 = 0 ; (S1, T1) : L1 = 1, L3 = 1 (1 = allumée). La conjecture « si L3 est allumée et L1 éteinte, alors L2 est allumée » est :",
+      question: "Un circuit à deux interrupteurs S et T commande trois lampes (1 = allumée, 0 = éteinte) : (S0, T0) : L1 = 0, L2 = 0, L3 = 0 ; (S0, T1) : L1 = 1, L2 = 0, L3 = 0 ; (S1, T0) : L1 = 1, L2 = 1, L3 = 0 ; (S1, T1) : L1 = 1, L2 = 1, L3 = 1. La conjecture « si L3 est allumée et L1 éteinte, alors L2 est allumée » est :",
       options: [
         { t: "vraie : sa prémisse n'est vraie dans aucun cas, tous les cas sont des hors-sujet.", juste: true, pourquoi: "L3 est allumée seulement en (S1, T1), où L1 est allumée : la prémisse « L3 allumée et L1 éteinte » n'a jamais lieu." },
         { t: "fausse : aucun cas n'en est un exemple.", pourquoi: "Un contre-exemple devrait avoir la prémisse vraie ; il n'y en a aucun." },
-        { t: "indéterminée : il manque la colonne de L2.", pourquoi: "La colonne de L2 est inutile : la prémisse est toujours fausse, donc l'implication est vraie quelle que soit L2." },
+        { t: "indéterminée : aucun cas ne permet de la tester.", pourquoi: "Une implication dont la prémisse n'est jamais vraie est vraie dans tous les cas : aucun contre-exemple n'est possible, et la valeur de L2 n'y change rien." },
       ],
     },
     {

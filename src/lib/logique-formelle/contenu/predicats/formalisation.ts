@@ -577,7 +577,7 @@ export const formalisation: Chapitre = {
           titre: "« Clio est la muse la plus sage, sauf Euterpe »",
           t: [
             "$M(x)$ : « $x$ est une muse » ; $W(x, y)$ : « $x$ est plus sage que $y$ » ; $c$ : Clio ; $e$ : Euterpe. Clio est la plus sage des muses **autres qu'Euterpe** : $M(c) ∧ M(e) ∧ ∀x((M(x) ∧ x ≠ c ∧ x ≠ e) → W(c, x)) ∧ ¬W(c, e)$.",
-            "Le $x ≠ c$ évite de faire dire à Clio qu'elle est plus sage qu'elle-même. La phrase n'implique pas qu'Euterpe soit plus sage que Clio (elle peut l'être), seulement que Clio n'est pas plus sage qu'elle ; l'égalité de sagesse reste ouverte. Comparée à « Clio est la plus sage des muses », la phrase ne demande aucune comparaison avec Euterpe. Si l'on entend « sauf » comme « sauf peut-être », on omet la dernière clause et l'on ne dit rien du rapport entre Clio et Euterpe : c'est la lecture que retient le chapitre « L'identité et le dénombrement » (définition « comparatif, superlatif, exceptif »).",
+            "Le $x ≠ c$ évite de faire dire à Clio qu'elle est plus sage qu'elle-même. La phrase n'implique pas qu'Euterpe soit plus sage que Clio (elle peut l'être), seulement que Clio n'est pas plus sage qu'elle ; l'égalité de sagesse reste ouverte. Comparée à « Clio est la plus sage des muses », la phrase ne demande aucune comparaison avec Euterpe. Si l'on entend « sauf » comme « sauf peut-être », on omet la dernière clause et l'on ne dit rien du rapport entre Clio et Euterpe.",
           ],
         },
         {

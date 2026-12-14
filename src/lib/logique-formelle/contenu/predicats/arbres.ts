@@ -69,6 +69,15 @@ export const arbres: Chapitre = {
       titre: "Les règles pour les quantificateurs",
       blocs: [
         {
+          b: "p",
+          t: "L'idée, avant les règles. Construire un arbre, c'est mener une **enquête** : on cherche un monde où toutes les phrases de départ seraient vraies, et l'on note au fur et à mesure ce qu'il doit contenir. Une phrase « pour tout » est une **consigne permanente** : elle vaut pour chaque individu déjà rencontré, et pour chacun de ceux qui arriveront. Une phrase « il existe » annonce **un inconnu** : on lui donne un nom provisoire, neuf, pour ne pas le confondre avec quelqu'un qu'on connaît déjà.",
+        },
+        {
+          b: "ex",
+          titre: "l'enquête du vestiaire",
+          t: "Trois indices : « seuls des invités sont entrés », « tout invité a un badge », « quelqu'un est entré sans badge ». Le troisième annonce un inconnu : appelons-le $a$, avec « $a$ est entré » et « $a$ n'a pas de badge ». Les deux premiers sont des consignes permanentes ; appliquées à $a$, elles disent que $a$ est un invité, puisqu'il est entré, donc qu'il a un badge. Contradiction : les trois indices ne peuvent pas être vrais ensemble. C'est exactement ce que fait un arbre, règle après règle (un exercice te fait construire celui-ci).",
+        },
+        {
           b: "h",
           t: "La règle γ : « pour tout », avec n'importe quel nom",
         },
@@ -76,7 +85,7 @@ export const arbres: Chapitre = {
           b: "def",
           titre: "règle γ",
           t: [
-            "Si une branche contient $∀x φ$ et un nom *t* (n'importe lequel, y compris un nom apparu ailleurs sur la branche), on peut ajouter $φ(t)$ à la fin de la branche, où $φ(t)$ est $φ$ avec *t* à la place de $x$. Pour $¬∃x φ$, on ajoute $¬φ(t)$.",
+            "Si une branche contient $∀x φ$ et un nom *t* (n'importe lequel, y compris un nom apparu ailleurs sur la branche), on peut ajouter $φ(t)$ à la fin de la branche, où $φ(t)$ est $φ$ avec *t* à la place de $x$. Pour $¬∃x φ$, on ajoute $¬φ(t)$. Écrire $φ(t)$, c'est **instancier** la formule avec *t* : en tirer le cas particulier de *t* (l'« instance de substitution » du chapitre « Structures et vérité »).",
             "La formule γ **n'est jamais cochée** : elle reste valable pour tous les noms qui apparaîtront plus tard sur la branche, et il faut y revenir chaque fois qu'un nom nouveau apparaît.",
           ],
         },
@@ -108,13 +117,26 @@ export const arbres: Chapitre = {
         },
         {
           b: "p",
-          t: "Voici un premier exemple, le raisonnement « tous les $F$ sont $G$ ; il y a un $F$ ; donc il y a un $G$ ». On part des prémisses et de la négation de la conclusion. L'arbre introduit un nom pour le témoin de $∃x Fx$, instancie $∀x(Fx → Gx)$ avec ce nom, puis $¬∃x Gx$ avec le même : tout se ferme.",
+          t: "Voici un premier exemple, pas à pas : « tous les $F$ sont $G$ ; il y a un $F$ ; donc il y a un $G$ ». On part des prémisses et de la négation de la conclusion, puis on note, à chaque ligne, la règle employée.",
+        },
+        {
+          b: "liste",
+          num: true,
+          items: [
+            "$∀x(Fx → Gx)$ : prémisse, de type γ ; on y reviendra autant qu'il le faudra.",
+            "$∃x Fx$ : prémisse, de type δ.",
+            "$¬∃x Gx$ : négation de la conclusion, de type γ.",
+            "$Fa$ : règle δ sur la ligne 2, avec un nom $a$ neuf ; la ligne 2 est cochée.",
+            "$Fa → Ga$ : règle γ sur la ligne 1, avec le nom $a$, le seul de la branche.",
+            "$¬Ga$ : règle γ sur la ligne 3, avec le même nom.",
+            "Règle β sur la ligne 5 : à gauche $¬Fa$, qui contredit la ligne 4 ; à droite $Ga$, qui contredit la ligne 6. Les deux branches se ferment : l'argument est valide.",
+          ],
         },
         {
           b: "tableau",
           l: "po",
           formules: ["∀x(Fx → Gx)", "∃x Fx", "¬∃x Gx"],
-          legende: "Le nom $a$ est introduit par δ (pour $∃x Fx$). Puis γ donne $Fa → Ga$, qui se divise : $¬Fa$ contredit $Fa$, et $Ga$ contredit $¬Ga$, obtenu par γ à partir de $¬∃x Gx$. L'argument est valide.",
+          legende: "Le même arbre, construit par le moteur.",
         },
         {
           b: "tableau",
@@ -268,6 +290,21 @@ export const arbres: Chapitre = {
           formules: ["¬∃x(∃y Fy → Fx)"],
           legende: "La branche unique se ferme dès que la formule γ a été instanciée avec le nom $b$ créé par δ.",
         },
+        {
+          b: "ex",
+          titre: "avec une relation : choisir le bon nom",
+          t: [
+            "L'argument de De Morgan, « tout cheval est un animal ; donc toute tête de cheval est une tête d'animal », hors de portée de la syllogistique, est formalisé au chapitre « Traduire en langage du premier ordre » (exemple « un exemple de De Morgan, repris par Quine »). Avec $Hx$ : « $x$ est un cheval », $Ax$ : « $x$ est un animal » et $Txy$ : « $x$ est la tête de $y$ », on part de la prémisse $∀x(Hx → Ax)$ et de la négation de la conclusion, $¬∀x(∃y(Hy ∧ Txy) → ∃y(Ay ∧ Txy))$.",
+            "Les règles δ d'abord. La négation de la conclusion est de type δ : elle donne un nom neuf $a$ pour une tête, puis la règle α tire $∃y(Hy ∧ Tay)$ et $¬∃y(Ay ∧ Tay)$. La première est encore de type δ : un nom neuf $b$ pour le cheval, et la règle α donne $Hb$ et $Tab$.",
+            "Viennent les formules γ, et toute la question est : **avec quel nom** les instancier ? Avec $b$, le seul individu dont la branche dit quelque chose d'utile. $∀x(Hx → Ax)$ donne $Hb → Ab$ ; $¬∃y(Ay ∧ Tay)$ donne $¬(Ab ∧ Tab)$. Les deux divisions se ferment sur $Hb$, $Ab$ et $Tab$. Instancier avec $a$ serait permis, mais ne mènerait à rien : on ne sait pas si la tête est un cheval.",
+          ],
+        },
+        {
+          b: "tableau",
+          l: "po",
+          formules: ["∀x(Hx → Ax)", "¬∀x(∃y(Hy ∧ Txy) → ∃y(Ay ∧ Txy))"],
+          legende: "Toutes les branches se ferment : l'argument de De Morgan est valide. Le moteur instancie les formules γ dans l'ordre où les noms sont apparus : il essaie donc aussi $a$, ce qui est inutile mais pas faux ; l'arbre est seulement plus grand que celui qu'on construit à la main.",
+        },
       ],
     },
     {
@@ -343,6 +380,10 @@ export const arbres: Chapitre = {
           t: "Au propositionnel, l'arbre s'arrête toujours : chaque règle remplace une formule par des formules plus petites. Au premier ordre, une règle γ peut engendrer des formules qui font apparaître de nouveaux noms, qui engendrent à leur tour de nouvelles formules, et ainsi de suite.",
         },
         {
+          b: "p",
+          t: "Une image d'abord : « toute personne a une mère ». Pour rendre cette phrase vraie dans un monde où vit Ali, il faut une mère d'Ali ; on lui donne un nom neuf. Mais elle aussi est une personne : il lui faut une mère, qu'on nomme à son tour, et ainsi de suite. La consigne permanente (γ) et l'inconnu toujours neuf (δ) se relancent l'un l'autre sans fin : l'arbre ne devine pas que la chaîne pourrait boucler.",
+        },
+        {
           b: "ex",
           titre: "tout élément a un successeur",
           t: [
@@ -395,7 +436,7 @@ export const arbres: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le contraste est utile : le fait que la logique propositionnelle soit décidable repose sur la finitude des tables de vérité ; le fait que la logique du premier ordre ne le soit pas vient de la possibilité de **forcer des domaines infinis** par des axiomes simples. Chaque fragment décidable est un moyen de brider cette puissance. Une autre limite : sur les structures **finies**, Trakhtenbrot (1950) a montré que l'ensemble des formules vraies dans toutes les structures finies n'est même pas énumérable. Restreindre aux structures finies ne simplifie donc pas le problème.",
+          t: "Le contraste est utile : le fait que la logique propositionnelle soit décidable repose sur la finitude des tables de vérité ; le fait que la logique du premier ordre ne le soit pas vient de la possibilité de **forcer des domaines infinis** par des axiomes simples. Chaque fragment décidable est un moyen de brider cette puissance. Une autre limite : sur les structures **finies**, Trakhtenbrot (1950) a montré que l'ensemble des formules vraies dans toutes les structures finies n'est même pas énumérable. Restreindre aux structures finies ne simplifie donc pas le problème. Ces fragments et ces limites sont démontrés au chapitre « Décidabilité et calculabilité » de la métathéorie.",
         },
       ],
     },
@@ -405,7 +446,7 @@ export const arbres: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "On peut maintenant énoncer ce que valent les arbres. Les deux résultats suivants sont admis au prix d'une esquisse de preuve : leur démonstration complète est l'objet du chapitre de métathéorie sur la complétude.",
+          t: "On peut maintenant énoncer ce que valent les arbres. Les deux résultats suivants sont admis au prix d'une esquisse de preuve : leur démonstration complète est l'objet de la métathéorie (chapitre « La complétude », section « La complétude de la méthode des arbres », avec le lemme de Hintikka).",
         },
         {
           b: "thm",
@@ -434,7 +475,7 @@ export const arbres: Chapitre = {
           b: "liste",
           items: [
             "**Compacité.** Si $Γ ⊨ φ$, un sous-ensemble *fini* de $Γ$ suffit : un arbre fermé n'utilise qu'un nombre fini de formules de départ.",
-            "**Löwenheim–Skolem.** Si $Γ$ est satisfiable (dans un langage dénombrable), elle l'est dans une structure dont le domaine est dénombrable, puisque ce domaine est formé des noms de la branche.",
+            "**Löwenheim–Skolem.** Si $Γ$ est satisfiable (dans un langage dénombrable), il l'est dans une structure dont le domaine est dénombrable, puisque ce domaine est formé des noms de la branche.",
             "**Énumérabilité des théorèmes.** En parcourant systématiquement les arbres, on énumère toutes les formules valides : c'est la semi-décidabilité évoquée plus haut.",
           ],
         },
@@ -582,6 +623,14 @@ export const arbres: Chapitre = {
       formules: ["a = b", "¬b = a"],
     },
     {
+      id: "ar36",
+      niveau: 2,
+      notions: ["gamma", "delta", "principe"],
+      type: "refutation",
+      formules: ["∀x(Ex → Ix)", "∀x(Ix → Bx)", "∃x(Ex ∧ ¬Bx)"],
+      consigne: "L'enquête du vestiaire : « seuls des invités sont entrés », « tout invité a un badge », « quelqu'un est entré sans badge ». Ferme l'arbre : commence par la formule δ, puis applique les deux consignes permanentes au nom qu'elle a introduit.",
+    },
+    {
       id: "ar14",
       niveau: 3,
       notions: ["gamma", "delta", "decision"],
@@ -660,6 +709,32 @@ export const arbres: Chapitre = {
       pourquoi: "La première partie exige au moins deux éléments distincts. La seconde dit que, parmi trois éléments quelconques, deux au moins sont égaux : il y a au plus deux éléments. Le modèle a donc exactement deux éléments.",
     },
     {
+      id: "ar37",
+      niveau: 3,
+      notions: ["gamma", "strategie"],
+      type: "qcm",
+      question: "Une branche contient $∀x(Hx → Ax)$, $¬∃y(Ay ∧ Tay)$, $Hb$ et $Tab$ ; ses seuls noms sont $a$ et $b$. Avec quel nom instancier les deux formules γ pour fermer la branche au plus vite ?",
+      options: [
+        { t: "Avec $b$.", juste: true, pourquoi: "C'est de $b$ que la branche dit quelque chose d'utile. $Hb → Ab$ se divise : $¬Hb$ se ferme sur $Hb$, il reste $Ab$ ; puis $¬(Ab ∧ Tab)$ se divise en $¬Ab$ et $¬Tab$, qui se ferment sur $Ab$ et sur $Tab$." },
+        { t: "Avec $a$.", pourquoi: "C'est permis, mais inutile : on obtient $Ha → Aa$ et $¬(Aa ∧ Taa)$, et la branche ne dit ni si $a$ est un cheval, ni si $Taa$ est vrai. Aucune contradiction n'apparaît." },
+        { t: "Avec un nom neuf $c$.", pourquoi: "Pour une formule γ, un nom neuf ne sert que si la branche n'en a encore aucun. Ici, il gonfle l'arbre sans rien apporter, puisque la branche ne dit rien de $c$." },
+        { t: "Avec aucun : une fois les règles δ appliquées, on coche les formules γ.", pourquoi: "Une formule γ ne se coche jamais : elle vaut pour tous les noms de la branche, présents et à venir." },
+      ],
+    },
+    {
+      id: "ar39",
+      niveau: 3,
+      notions: ["infinie"],
+      type: "qcm",
+      question: "Pourquoi l'arbre de $∀x ∃y Mxy$ (« toute personne a une mère », avec $Mxy$ : « $y$ est la mère de $x$ ») ne s'arrête-t-il jamais ?",
+      options: [
+        { t: "Chaque nom neuf exigé par la règle δ relance la formule γ, qui doit être instanciée avec lui et produit un nouvel « il existe ».", juste: true, pourquoi: "C'est la boucle de γ et de δ : $∀x ∃y Mxy$ donne $∃y May$ ; δ donne $Mab$ avec $b$ neuf ; la formule γ doit valoir pour $b$, d'où $∃y Mby$, puis $Mbc$, et ainsi de suite." },
+        { t: "Parce que la formule est contradictoire.", pourquoi: "L'arbre d'une formule contradictoire se ferme ; celui-ci ne se ferme jamais. La formule est même satisfiable : un seul élément, relié à lui-même par $M$, en est un modèle." },
+        { t: "Parce qu'on a oublié de cocher la formule γ.", pourquoi: "Une formule γ ne se coche jamais. La cocher arrêterait l'arbre, mais la branche ne serait pas achevée, et la structure lue dessus rendrait la formule fausse : le dernier nom n'aurait pas de mère." },
+        { t: "Parce que le domaine pourrait être vide.", pourquoi: "Les domaines ne sont jamais vides, et la question n'est pas là : c'est l'exigence d'un nom neuf à chaque règle δ qui empêche l'arbre de s'arrêter." },
+      ],
+    },
+    {
       id: "ar23",
       niveau: 4,
       notions: ["identite", "gamma", "delta"],
@@ -720,6 +795,16 @@ export const arbres: Chapitre = {
       type: "validite",
       premisses: [],
       conclusion: "∀x(Fx → Gx) → (∃x(Fx ∧ Hx) → ∃x(Gx ∧ Hx))",
+    },
+    {
+      id: "ar38",
+      niveau: 4,
+      notions: ["strategie", "gamma", "delta"],
+      type: "validite",
+      premisses: ["∀x(Hx → Ax)"],
+      conclusion: "∀x(∃y(Hy ∧ Mxy) → ∃y(Ay ∧ Mxy))",
+      consigne: "« Tout cheval est un animal ; donc quiconque monte un cheval monte un animal. » ($Mxy$ : « $x$ monte $y$ ».) L'argument est-il valide ?",
+      indice: "Dans l'arbre, applique d'abord les deux règles δ (le cavalier, puis sa monture), puis instancie les formules γ avec le nom de la monture.",
     },
     {
       id: "ar30",
