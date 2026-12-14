@@ -47,6 +47,7 @@ export const langageOrdinaire: Chapitre = {
           t: [
             "La **philosophie du langage ordinaire** est une famille de méthodes, pratiquées à Cambridge puis à Oxford entre les années 1930 et 1960, selon lesquelles beaucoup de problèmes philosophiques naissent d'une méconnaissance du fonctionnement de la langue ordinaire, et se clarifient, ou se dissolvent, quand on examine l'emploi ordinaire des mots en cause.",
             "Ce n'est pas une doctrine commune, mais un style : partir des cas, de ce que « nous dirions » dans telle situation, plutôt que de définitions ou de théories ; se méfier des termes techniques des philosophes (« donnée sensorielle », « acte mental », « percevoir directement ») ; préférer les distinctions fines aux grandes thèses.",
+            "L'exemple y change de fonction. Chez l'épistémologue, un cas illustre ou prouve une thèse générale ; chez Austin ou Ryle, il explore les **limites** d'une notion : on fait varier la situation jusqu'au point où l'emploi d'un mot cesse d'aller de soi, et c'est là qu'on voit ce qu'il engage. Cette différence est étudiée dans « Métaphore, exemple et rhétorique de la philosophie » (domaine « Philosophie du langage », section « L'exemple en philosophie ») et dans « Modèles, technologie, sciences de l'ingénieur et objectivité » (domaine « Philosophie des sciences », intertitre « L'exemple comme preuve, l'exemple comme limite »).",
           ],
         },
         {
@@ -96,7 +97,7 @@ export const langageOrdinaire: Chapitre = {
           items: [
             { titre: "Friedrich Waismann (1896-1959)", t: "Membre du Cercle de Vienne passé à Oxford. Dans « Vérifiabilité » (1945), il montre que nos concepts empiriques ont une **texture ouverte** : aucune définition ne prévoit tous les cas inattendus, si bien qu'un énoncé empirique n'est jamais vérifié de façon concluante." },
             { titre: "John Wisdom (1904-1993)", t: "Disciple de Wittgenstein à Cambridge. « Les dieux » (« Gods », 1944) contient la parabole du jardinier, que Flew reprendra dans le débat sur la falsification des énoncés religieux (voir « Sens, référence, vérité et signification ») ; il voit dans les paradoxes philosophiques des symptômes à interpréter, presque au sens d'une cure." },
-            { titre: "Norman Malcolm (1911-1990)", t: "Élève et ami de Wittgenstein. Dans « Moore et le langage ordinaire » (1942), il soutient que le langage ordinaire est un langage **correct** : une thèse philosophique qui le contredit (« nous ne voyons jamais vraiment les choses ») est fausse, et Moore a raison contre les sceptiques pour cette raison même." },
+            { titre: "Norman Malcolm (1911-1990)", t: "Élève et ami de Wittgenstein. Dans « Moore et le langage ordinaire » (1942), il soutient que le langage ordinaire est un langage **correct** : une thèse philosophique qui le contredit (« nous ne voyons jamais vraiment les choses ») est fausse, et Moore a raison contre les sceptiques pour cette raison même. Dans *Dreaming* (1959), il applique la méthode au rêve : le sens de « rêver » est fixé par nos critères, au premier rang desquels le récit fait au réveil, non par un processus cérébral à découvrir (voir la définition « argument de Malcolm sur le rêve » du chapitre « Qu'est-ce que la philosophie de l'esprit ? »)." },
             { titre: "Anscombe (1919-2001), Hart (1907-1992), Hare (1919-2002)", t: "La méthode s'étend à d'autres domaines : *L'intention* d'Elizabeth Anscombe (1957) pour l'action, *Le concept de droit* de H. L. A. Hart (1961) pour le droit, *The Language of Morals* de R. M. Hare (« Le langage de la morale », 1952) pour l'éthique (voir la dernière section)." },
           ],
         },
@@ -140,6 +141,7 @@ export const langageOrdinaire: Chapitre = {
             { titre: "L'image augustinienne", t: "Les *Recherches* s'ouvrent sur une citation d'Augustin : les mots seraient des noms, et leur sens l'objet qu'ils désignent. Wittgenstein montre que cette image ne vaut que pour une petite partie du langage, et que la définition ostensive suppose déjà une pratique (§§ 1-38)." },
             { titre: "La signification comme emploi", t: "Dans une large classe de cas, la signification d'un mot est son emploi dans le langage (§ 43) ; parler fait partie d'une activité, d'un **jeu de langage**, inscrit dans une **forme de vie** (§§ 7, 19, 23)." },
             { titre: "Les ressemblances de famille", t: "Les jeux n'ont pas de trait commun à tous, mais un réseau de ressemblances qui se croisent (§§ 66-67) : un concept n'a pas besoin de conditions nécessaires et suffisantes pour être utilisable." },
+            { titre: "Les contours flous", t: "Un concept aux contours flous reste un concept (§§ 68-71) : on emploie correctement le mot « tas » sans savoir à partir de combien de grains il s'applique, et l'on peut tracer une frontière exacte pour un besoin particulier (§ 69). Ces paragraphes sont commentés dans la section « Signification et usage (Wittgenstein) » du chapitre « Définir, nommer, employer les mots » ; le paradoxe du tas lui-même, dans « Le vague et les degrés » (logique « Logique floue », section « Le sorite d'Eubulide »)." },
           ],
         },
         { b: "h", t: "La philosophie comme description" },
@@ -297,7 +299,7 @@ export const langageOrdinaire: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Gilbert Ryle relie deux âges de l'analyse : il commence en lecteur de Russell, qui cherchait sous la grammaire la forme logique des faits, et finit en maître de la philosophie d'Oxford. Sa philosophie de l'esprit (le fantôme dans la machine, les dispositions, le savoir-faire) est exposée dans le domaine « Philosophie de l'esprit », chapitres « Qu'est-ce que la philosophie de l'esprit ? », « Âme, corps et dualisme » et « Identité, fonctionnalisme et causalité mentale ». On suit ici sa **méthode**.",
+          t: "Gilbert Ryle relie deux âges de l'analyse : il commence en lecteur de Russell, qui cherchait sous la grammaire la forme logique des faits, et finit en maître de la philosophie d'Oxford. Sa philosophie de l'esprit (le fantôme dans la machine, les dispositions, le savoir-faire, irréductible au savoir-que, et l'argument de régression contre la « légende intellectualiste ») est exposée dans le domaine « Philosophie de l'esprit », chapitres « Qu'est-ce que la philosophie de l'esprit ? », « Âme, corps et dualisme » et « Identité, fonctionnalisme et causalité mentale » ; le savoir tacite de Michael Polanyi, qui lui est apparenté, dans « Introduction : questions, vocabulaire et histoire de la théorie de la connaissance » (section « Désespoir cognitif et savoir tacite (Gellner, Polanyi) »). On suit ici sa **méthode**.",
         },
         { b: "h", t: "« Expressions systématiquement trompeuses » (1932)" },
         {
@@ -433,7 +435,7 @@ export const langageOrdinaire: Chapitre = {
         { b: "h", t: "La parole comme action : rappel historique" },
         {
           b: "p",
-          t: "Austin a aussi lancé la théorie des **actes de langage**. Dès « Autrui » (1946), il note que dire « je sais » ou « je promets » n'est pas décrire un état intérieur ; dans les conférences William James de Harvard (1955), publiées sous le titre *Quand dire, c'est faire* (1962), il oppose énoncés performatifs et constatifs, puis abandonne cette opposition au profit de la force illocutoire de toute énonciation : affirmer est un acte parmi d'autres (voir aussi l'entrée « assertion » du chapitre « Vocabulaire sémantique et sémiotique »). Le détail (conditions de félicité, actes locutoire, illocutoire et perlocutoire, classes d'actes, prolongements de Searle, critique de Derrida) est dans le chapitre « Actes de langage, implicature et communication ». Dans l'histoire de la tradition, l'enjeu est net : la théorie s'en prend à l'« illusion descriptive » partagée par l'empirisme logique, pour qui un énoncé sérieux est vrai, faux, ou dépourvu de sens. Austin présente ses idées à Royaumont en 1958, devant des philosophes français (voir le chapitre « Analytique et continentale : un clivage et ses passages »).",
+          t: "Austin a aussi lancé la théorie des **actes de langage**. Dès « Autrui » (1946), il note que dire « je sais » ou « je promets » n'est pas décrire un état intérieur ; dans les conférences William James de Harvard (1955), publiées sous le titre *Quand dire, c'est faire* (1962), il oppose énoncés performatifs et constatifs, puis abandonne cette opposition au profit de la force illocutoire de toute énonciation : affirmer est un acte parmi d'autres (voir aussi, dans le chapitre « Vocabulaire sémantique et sémiotique », la section « Assertion, affirmation, jugement », et le piège « Performance, performatif », qui distingue le performatif d'Austin de la performance au sens d'un dépassement des acquis). Le détail (conditions de félicité, actes locutoire, illocutoire et perlocutoire, classes d'actes, prolongements de Searle, critique de Derrida) est dans le chapitre « Actes de langage, implicature et communication ». Dans l'histoire de la tradition, l'enjeu est net : la théorie s'en prend à l'« illusion descriptive » partagée par l'empirisme logique, pour qui un énoncé sérieux est vrai, faux, ou dépourvu de sens. Austin présente ses idées à Royaumont en 1958, devant des philosophes français (voir le chapitre « Analytique et continentale : un clivage et ses passages »).",
         },
         {
           b: "cartes",
@@ -604,10 +606,11 @@ export const langageOrdinaire: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "La pragmatique", t: "Les actes de langage (Searle, *Les actes de langage*, 1969) et les implicatures sont devenus des chapitres de la linguistique et de la philosophie du langage (voir « Actes de langage, implicature et communication »)." },
+            { titre: "La pragmatique", t: "Les actes de langage (Searle, *Les actes de langage*, 1969) et les implicatures sont devenus des chapitres de la linguistique et de la philosophie du langage (voir « Actes de langage, implicature et communication »). Le nom de la discipline vient de la tripartition de Charles Morris (1938), reprise par Carnap : syntaxe, sémantique, pragmatique (voir la section « Dimensions syntaxique, sémantique, pragmatique » du chapitre « Prédication et prétention à la validité »)." },
             { titre: "L'action", t: "*L'intention* d'Anscombe (1957), les analyses d'Austin sur les excuses et celles de Hart sur la responsabilité sont à l'origine de la philosophie de l'action contemporaine." },
             { titre: "Le droit", t: "H. L. A. Hart (*Le concept de droit*, 1961) emprunte à Waismann la **texture ouverte** : une règle comme « interdit aux véhicules dans le parc » a un noyau de cas clairs (les voitures) et une pénombre (un vélo, des patins à roulettes, une voiture-jouet) où le juge doit décider. Il distingue aussi le point de vue interne de celui qui suit une règle et le point de vue externe de l'observateur (voir le chapitre « Épistémologie du droit et interdisciplinarité » du domaine « Philosophie des sciences »)." },
             { titre: "La morale", t: "R. M. Hare (*The Language of Morals*, 1952) analyse « bon » et « devoir » par leur fonction de prescription : c'est le prescriptivisme (voir le chapitre « Métaéthique, valeurs et faits » du domaine « Morale et métaéthique »)." },
+            { titre: "Les sciences sociales", t: "Peter Winch (*L'idée d'une science sociale et sa relation à la philosophie*, 1958) applique aux sciences sociales la notion wittgensteinienne de règle : comprendre une action, c'est saisir les règles qu'elle suit dans une forme de vie, non lui chercher des causes comme à un fait naturel. Cet argument et ses critiques (Robin Horton, Percy Cohen) sont exposés dans « Individualisme et holisme, explication et compréhension, valeurs » (domaine « Philosophie des sciences », section « Les huit arguments de Gellner pour la spécificité des sciences humaines »)." },
             { titre: "La connaissance", t: "L'idée d'Austin qu'on sait quand on a écarté les possibilités pertinentes, et non toutes les possibilités, nourrit le contextualisme (voir « Scepticisme, doute et relativisme »)." },
             { titre: "Les méthodes", t: "La question de Mates revient avec la philosophie expérimentale, qui fait des enquêtes sur les intuitions (voir « Les méthodes : analyse, explication, intuitions, expériences de pensée »). Une philosophie du langage ordinaire renouvelée se réclame de Cavell et de Wittgenstein (Avner Baz, *When Words Are Called For*, 2012 ; Sandra Laugier)." },
           ],
@@ -1228,6 +1231,32 @@ export const langageOrdinaire: Chapitre = {
       affirmation: "Pour Wittgenstein lui-même, le paradoxe du § 201 conduit à un scepticisme sur la signification qu'il faut accepter et compenser par une « solution sceptique ».",
       juste: false,
       pourquoi: "C'est la lecture de Kripke (1982). Wittgenstein dit, dans le même paragraphe, que le paradoxe repose sur un malentendu : il y a une manière de saisir une règle qui n'est pas une interprétation. Les critiques de Kripke (Baker et Hacker, McDowell) s'appuient sur ce point.",
+    },
+    {
+      id: "l51",
+      niveau: 3,
+      notions: ["olp"],
+      type: "qcm",
+      question: "Chez Austin ou Ryle, à quoi sert d'abord un exemple ?",
+      options: [
+        o("À explorer les limites d'une notion : on fait varier la situation jusqu'au point où l'emploi d'un mot cesse d'aller de soi.", "C'est là qu'on voit ce que le mot engage (« par mégarde » et « par accident », « réel » et ses contraires).", true),
+        o("À prouver une loi générale par un cas.", "C'est l'usage de l'exemple chez l'épistémologue ; un cas ne prouve pas une loi universelle, et ce n'est pas ce que cherchent Austin et Ryle."),
+        o("À illustrer après coup une théorie déjà construite.", "La méthode part des cas pour éviter de plaquer une théorie : l'exemple vient d'abord."),
+        o("À remplacer toute distinction conceptuelle.", "Au contraire : les cas servent à trouver des distinctions fines."),
+      ],
+    },
+    {
+      id: "l52",
+      niveau: 3,
+      notions: ["heritage"],
+      type: "qcm",
+      question: "Que soutient Peter Winch dans *L'idée d'une science sociale* (1958) ?",
+      options: [
+        o("Que comprendre une action sociale, c'est saisir les règles qu'elle suit dans une forme de vie, plutôt que lui chercher des causes comme à un fait naturel.", "Il applique aux sciences sociales la notion wittgensteinienne de règle ; Horton et Cohen lui ont répondu.", true),
+        o("Que les sciences sociales doivent imiter la physique et chercher des lois causales.", "C'est la position que Winch combat."),
+        o("Que les règles sont des régularités statistiques de comportement.", "Une règle se distingue d'une régularité : on peut s'en écarter et être corrigé."),
+        o("Que le langage ordinaire doit être remplacé par un langage formel.", "C'est la voie du langage idéal, étrangère à Winch."),
+      ],
     },
   ],
 };

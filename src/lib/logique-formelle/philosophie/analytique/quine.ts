@@ -305,6 +305,7 @@ export const quine: Chapitre = {
           t: [
             "Une théorie est **engagée** envers des entités d'une certaine sorte si et seulement si ses variables liées doivent pouvoir prendre de telles entités pour valeurs pour que ce qu'elle affirme soit vrai. D'où la formule : **être, c'est être la valeur d'une variable**, qu'on trouve chez Quine dès 1939 et qui gouverne l'article de 1948.",
             "Sous forme enrégimentée : une théorie *T* s'engage envers des $F$ quand elle entraîne $∃x Fx$, qui se lit « il existe au moins un x tel que x est F ». Le quantificateur $∃x$ traduit « il y a » ; la variable $x$ est le pronom « quelque chose » ; être la **valeur** de la variable, c'est être l'une des choses que ce pronom peut désigner.",
+            "Dans ce vocabulaire, une **entité** est n'importe quoi dont on peut se demander s'il existe : objet physique, nombre, classe, propriété, événement. Le mot n'a pas ici le sens plus étroit que lui donnent certains lexiques de métaphysique (une réalité obtenue par abstraction de la pensée) : il désigne tout ce qu'une ontologie peut compter.",
           ],
         },
         {
@@ -495,7 +496,7 @@ export const quine: Chapitre = {
           items: [
             { titre: "Ce qu'ils partagent", t: "Le refus d'une métaphysique a priori, au-dessus des sciences ; l'idée que le choix des formes de langage et de théorie est pragmatique ; la logique comme instrument." },
             { titre: "Ce qui les sépare", t: "Pour Carnap, deux niveaux : le choix d'un cadre (pratique) et les assertions faites dans le cadre (théoriques). Pour Quine, un seul tissu, révisable partout. D'où deux verdicts sur « les nombres existent-ils ? » : pseudo-question pour Carnap ; vraie question pour Quine, qui répond oui (indispensabilité)." },
-            { titre: "La suite", t: "La victoire apparente de Quine, des années 1950 aux années 1970, a rendu sa respectabilité à l'ontologie et préparé la renaissance de la métaphysique (Kripke ; David Lewis, qui fut l'élève de Quine). Depuis les années 1990, le débat a repris : des néo-carnapiens contestent que les disputes d'ontologie soient substantielles, des néo-quiniens les défendent. Ces héritiers sont présentés dans le chapitre « La métaphysique analytique : renaissance, méthodes et critiques »." },
+            { titre: "La suite", t: "La victoire apparente de Quine, des années 1950 aux années 1970, a rendu sa respectabilité à l'ontologie et préparé la renaissance de la métaphysique (Kripke ; David Lewis, qui fut l'élève de Quine). Depuis les années 1990, le débat a repris : des néo-carnapiens contestent que les disputes d'ontologie soient substantielles, des néo-quiniens les défendent. Ces héritiers sont présentés dans le chapitre « La métaphysique analytique : renaissance, méthodes et critiques » (section « La métaontologie : Carnap, Quine et leurs héritiers »)." },
           ],
         },
         {
@@ -508,7 +509,7 @@ export const quine: Chapitre = {
           t: [
             "Carnap (1950) : un cadre linguistique introduit des termes, des variables et des règles ; les questions internes se tranchent par la logique ou l'expérience ; la question externe n'a pas de sens théorique et se réduit à un choix pratique.",
             "Quine (1951) : la distinction se ramène à celle des catégories et des sous-classes, qui dépend de la notation ; surtout, elle suppose l'analytique et le synthétique. Sans eux, l'ontologie est continue avec la science.",
-            "Les deux partagent l'antimétaphysique et le pragmatisme ; Quine l'étend à tout le tissu. Les héritiers du débat (métaontologie) sont présentés dans « La métaphysique analytique ».",
+            "Les deux partagent l'antimétaphysique et le pragmatisme ; Quine l'étend à tout le tissu. Les héritiers du débat (métaontologie) sont présentés dans « La métaphysique analytique : renaissance, méthodes et critiques » (section « La métaontologie : Carnap, Quine et leurs héritiers »).",
           ],
         },
       ],
@@ -640,12 +641,13 @@ export const quine: Chapitre = {
             { titre: "Extensionnalisme", t: "Le langage de la science est extensionnel : « nécessairement » et les contextes de croyance n'y figurent pas comme notions de base. D'où la méfiance de Quine envers la logique modale quantifiée (voir le chapitre « La logique modale du premier ordre » de la logique « Logique modale ») et envers les attitudes propositionnelles." },
             { titre: "Behaviorisme en sémantique", t: "En psychologie, on peut choisir d'être behavioriste ou non ; en linguistique, selon Quine, on n'a pas le choix, car chacun a appris sa langue en observant le comportement verbal des autres." },
             { titre: "Ontologie scientifique", t: "Ce qu'il y a, c'est ce sur quoi quantifie notre meilleure théorie d'ensemble : objets physiques et classes (voir la section sur l'engagement ontologique)." },
+            { titre: "Les dispositions", t: "Un terme de disposition (« soluble ») nomme, pour Quine, un état physique en attente d'une description de structure ; quand la chimie la donne, le terme devient respectable et, en principe, superflu (voir l'exemple « Les termes dispositionnels selon Quine » du chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section « Positivisme logique, Cercle de Vienne, Carnap et Quine »). La métaphysique récente a réhabilité les dispositions comme pouvoirs (voir la remarque « le retour des dispositions » dans « La métaphysique analytique : renaissance, méthodes et critiques », section « Les catégories : le carré ontologique de Lowe »)." },
           ],
         },
         { b: "h", t: "Ce que le naturalisme a changé" },
         {
           b: "p",
-          t: "Après Quine, une large part de la philosophie analytique américaine se pense comme continue avec les sciences. La philosophie de l'esprit cherche à **naturaliser** le contenu mental (Dretske, Fodor, Dennett, qui fut l'élève de Quine ; voir le domaine « Philosophie de l'esprit »), l'épistémologie devient fiabiliste (Goldman), la métaphysique se veut parfois « naturalisée » (Ladyman et Ross ; voir le chapitre « La métaphysique analytique : renaissance, méthodes et critiques »), et la philosophie expérimentale va jusqu'à faire des enquêtes sur nos intuitions (voir le chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée »). À l'inverse, des défenseurs de l'analyse conceptuelle et de l'a priori (Frank Jackson, George Bealer, Laurence BonJour) soutiennent que la philosophie garde une part de connaissance a priori ; et Timothy Williamson (*The Philosophy of Philosophy*, 2007) juge la frontière entre a priori et a posteriori moins profonde qu'on ne le croit, ce qui n'est ni un retour à Carnap ni une victoire de Quine.",
+          t: "Après Quine, une large part de la philosophie analytique américaine se pense comme continue avec les sciences. La philosophie de l'esprit cherche à **naturaliser** le contenu mental (Dretske, Fodor, Dennett, qui fut l'élève de Quine ; voir le domaine « Philosophie de l'esprit »), l'épistémologie devient fiabiliste (Goldman), la métaphysique se veut parfois « naturalisée » (Ladyman et Ross ; voir le chapitre « La métaphysique analytique : renaissance, méthodes et critiques », section « Métaphysique naturalisée et réalisme structural »), et la philosophie expérimentale va jusqu'à faire des enquêtes sur nos intuitions (voir le chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée »). À l'inverse, des défenseurs de l'analyse conceptuelle et de l'a priori (Frank Jackson, George Bealer, Laurence BonJour) soutiennent que la philosophie garde une part de connaissance a priori ; et Timothy Williamson (*The Philosophy of Philosophy*, 2007) juge la frontière entre a priori et a posteriori moins profonde qu'on ne le croit, ce qui n'est ni un retour à Carnap ni une victoire de Quine. Le philosophe et anthropologue Ernest Gellner range le pragmatisme de Quine parmi les grandes théories de la science (une amélioration par touches successives, en continuité avec l'évolution biologique) : voir « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société » (domaine « Philosophie des sciences », section « Les théories de la science et leurs thèmes ; le verdict de Gellner »).",
         },
         {
           b: "piege",
@@ -1242,6 +1244,19 @@ export const quine: Chapitre = {
         o("Carroll démontre que la logique est conventionnelle.", "Carroll montre plutôt les limites de toute réduction des règles à des prémisses."),
         o("Aucun : l'un parle de logique, l'autre d'athlétisme.", "Achille et la tortue ne sont qu'un décor : le sujet est l'inférence."),
         o("Quine reprend à Carroll l'idée que la logique est empirique.", "Ni Carroll ni le Quine de 1936 ne le soutiennent."),
+      ],
+    },
+    {
+      id: "q47",
+      niveau: 3,
+      notions: ["naturalisme"],
+      type: "qcm",
+      question: "Comment Quine traite-t-il un terme de disposition comme « soluble » ?",
+      options: [
+        o("Comme le nom provisoire d'un état physique durable, qu'une description de structure, celle de la chimie moléculaire, viendra préciser.", "C'est la lecture physicaliste des dispositions : le terme est admis, en attendant que la science dise quelle structure fait qu'un corps se dissout.", true),
+        o("Comme un pouvoir irréductible, aussi réel que les objets qui le portent.", "C'est la thèse que défendent aujourd'hui des métaphysiciens des pouvoirs, non celle de Quine."),
+        o("Comme un mot dénué de sens, à chasser de la science.", "Quine n'est pas aussi sévère : il garde le terme, à condition d'y voir un état physique."),
+        o("Comme une vérité analytique, vraie par le sens du mot.", "Quine rejette justement l'idée de vérités tenues pour vraies par le seul sens des mots."),
       ],
     },
   ],

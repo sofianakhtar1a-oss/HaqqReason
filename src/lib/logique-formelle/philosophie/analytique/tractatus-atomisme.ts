@@ -127,7 +127,7 @@ export const tractatusAtomisme: Chapitre = {
         { b: "h", t: "L'espace logique" },
         {
           b: "p",
-          t: "Wittgenstein parle d'**espace logique** (1.13) : l'ensemble de toutes les combinaisons possibles d'existence et de non-existence des états de choses. Chaque combinaison est un monde possible ; le monde réel en est une. Raymond Bradley (*The Nature of All Being*, 1992) a appelé cette conception un **atomisme modal** : les possibilités sont des recombinaisons des mêmes objets, et le nécessaire est ce qui vaut dans toutes. Elle tranche avec le traitement de Russell, qui, dans ses conférences de 1918, ramène la modalité aux fonctions propositionnelles : une fonction est nécessaire si elle est toujours vraie, possible si elle l'est parfois, impossible si elle ne l'est jamais. Pour le *Tractatus*, la possibilité est inscrite dans les objets eux-mêmes, dont la **forme** est la possibilité d'entrer dans des états de choses (2.014-2.0141). On en trouve l'écho dans l'histoire de la logique modale (voir le chapitre « Des mégariques à Kripke » de la logique « Logique modale »).",
+          t: "Wittgenstein parle d'**espace logique** (1.13) : l'ensemble de toutes les combinaisons possibles d'existence et de non-existence des états de choses. Chaque combinaison est un monde possible ; le monde réel en est une. Raymond Bradley (*The Nature of All Being*, 1992) a appelé cette conception un **atomisme modal** : les possibilités sont des recombinaisons des mêmes objets, et le nécessaire est ce qui vaut dans toutes. Elle tranche avec le traitement de Russell, qui, dans ses conférences de 1918, ramène la modalité aux fonctions propositionnelles : une fonction est nécessaire si elle est toujours vraie, possible si elle l'est parfois, impossible si elle ne l'est jamais. Pour le *Tractatus*, la possibilité est inscrite dans les objets eux-mêmes, dont la **forme** est la possibilité d'entrer dans des états de choses (2.014-2.0141). On en trouve l'écho dans l'histoire de la logique modale (voir le chapitre « Des mégariques à Kripke » de la logique « Logique modale »). Une proposition détermine un **lieu** dans l'espace logique (3.4) ; Wittgenstein rapproche ce lieu du lieu géométrique, l'un et l'autre étant la possibilité d'une existence (3.411). Ce vocabulaire spatial, et la thèse que le sujet est une limite du monde (5.632, 5.641), sont commentés dans « Espace et temps de Hegel à Deleuze » (domaine « Philosophie de la nature », section « L'espace vu et habité : Wittgenstein, Husserl, Heidegger, Merleau-Ponty, Bachelard »).",
         },
         {
           b: "structure",
@@ -202,7 +202,7 @@ export const tractatusAtomisme: Chapitre = {
         {
           b: "histoire",
           titre: "un accident d'automobile au tribunal",
-          t: "Le 29 septembre 1914, Wittgenstein note dans ses *Carnets* que, dans une proposition, un monde est assemblé à titre d'essai, comme lorsqu'au tribunal de Paris on représente un accident d'automobile au moyen de poupées. Il avait lu dans un magazine le récit d'un procès où l'accident était figuré par une maquette. L'idée lui vient là : des jouets disposés sur une table peuvent **dire** comment les choses se sont passées, parce que leur disposition peut correspondre à celle des voitures et des passants.",
+          t: "Le 29 septembre 1914, Wittgenstein note dans ses *Carnets* que, dans une proposition, un monde est assemblé à titre d'essai, comme lorsqu'au tribunal de Paris on représente un accident d'automobile au moyen de poupées. Il avait lu dans un magazine le récit d'un procès où l'accident était figuré par une maquette. L'idée lui vient là : des jouets disposés sur une table peuvent **dire** comment les choses se sont passées, parce que leur disposition peut correspondre à celle des voitures et des passants. Elle a aussi des sources savantes : Heinrich Hertz, dans ses *Principes de la mécanique* (1894), présente les théories physiques comme des images (*Bilder*) que nous nous faisons des choses, et le *Tractatus* renvoie à ses « modèles dynamiques » (4.04) ; Ludwig Boltzmann, auprès de qui le jeune Wittgenstein aurait voulu étudier, défendait lui aussi l'usage des modèles en physique.",
         },
         {
           b: "p",
@@ -246,7 +246,7 @@ export const tractatusAtomisme: Chapitre = {
           items: [
             { titre: "Le nom désigne, la proposition décrit", t: "Un nom signifie un objet ; l'objet est sa signification (3.203). Une situation, elle, ne se nomme pas : elle se décrit (3.144). Les noms ressemblent à des points, les propositions à des flèches : elles ont un sens, une direction." },
             { titre: "Le principe du contexte", t: "Seule la proposition a un sens ; c'est seulement dans le contexte d'une proposition qu'un nom a une signification (3.3). Le principe vient de Frege (*Les fondements de l'arithmétique*, 1884)." },
-            { titre: "Comprendre sans explication", t: "Comprendre une proposition, c'est savoir ce qui a lieu si elle est vraie (4.024). On comprend une proposition nouvelle, faite de mots connus, sans qu'on nous en explique le sens (4.021, 4.027) : la proposition **montre** son sens." },
+            { titre: "Comprendre sans explication", t: "Comprendre une proposition, c'est savoir ce qui a lieu si elle est vraie (4.024). On comprend une proposition nouvelle, faite de mots connus, sans qu'on nous en explique le sens (4.021, 4.027) : la proposition **montre** son sens (4.022), c'est-à-dire ce qu'il en est si elle est vraie, et elle **dit** qu'il en est ainsi." },
             { titre: "L'idée fondamentale", t: "Les « constantes logiques » ne tiennent lieu de rien (4.0312). Il n'y a dans le monde ni objet « négation » ni objet « ou » : $¬$ et $∨$ n'ont pas de correspondant, à la différence des noms." },
           ],
         },
@@ -557,7 +557,7 @@ export const tractatusAtomisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Le nom dit le programme. L'**atomisme** est une thèse sur le monde : il y a une pluralité de choses distinctes, et non une seule réalité dont tout serait un aspect, comme le voulait l'idéalisme de Bradley que Russell et Moore avaient quitté vers 1898 (voir « Les fondateurs : Frege, Moore et Russell »). Il est **logique**, parce que les atomes visés ne sont pas ceux de la physique : ce sont les derniers résidus de l'**analyse logique**, les termes que l'analyse ne décompose plus.",
+          t: "Le nom dit le programme. L'**atomisme** est une thèse sur le monde : il y a une pluralité de choses distinctes, et non une seule réalité dont tout serait un aspect, comme le voulait l'idéalisme de Bradley que Russell et Moore avaient quitté vers 1898 (voir « Les fondateurs : Frege, Moore et Russell »). Il est **logique**, parce que les atomes visés ne sont pas ceux de la physique : ce sont les derniers résidus de l'**analyse logique**, les termes que l'analyse ne décompose plus. C'est donc une ontologie, mais d'un genre particulier : elle ne commence pas par dresser la liste des catégories de l'être ; elle cherche la forme logique des faits, que l'analyse des propositions fait apparaître. Le *Tractatus* vise de même la forme du monde, mais il la saisit de l'intérieur du langage, à partir de ses limites.",
         },
         {
           b: "def",
@@ -568,10 +568,10 @@ export const tractatusAtomisme: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Les faits", t: "Le monde contient des faits, qui sont ce qu'ils sont quoi que nous en pensions, et des croyances, vraies ou fausses selon les faits. Un fait est ce qui rend une proposition vraie ou fausse ; il ne se nomme pas, il s'énonce. C'est une source de la théorie des vérifacteurs (voir « Ce qui rend vrai » dans la logique « Vérifacteurs : ce qui rend vrai »)." },
-            { titre: "Particuliers et noms logiquement propres", t: "Un particulier est un terme de relation dans un fait atomique : une tache de couleur, un son, une chose momentanée, connue par accointance. Le seul nom au sens logique est un mot comme « ceci », employé pour ce qu'on perçoit ; « Socrate » abrège une description (voir « accointance et description » dans le chapitre « Sens, référence, vérité et signification »)." },
+            { titre: "Particuliers et noms logiquement propres", t: "Un particulier est un terme de relation dans un fait atomique : une tache de couleur, un son, une chose momentanée, connue par accointance. Le seul nom au sens logique est un mot comme « ceci », employé pour ce qu'on perçoit ; « Socrate » abrège une description (voir la remarque « accointance et description : deux sortes de connaissance » dans le chapitre « Sens, référence, vérité et signification »)." },
             { titre: "Atomique et moléculaire", t: "Une proposition atomique attribue une qualité ou une relation à des particuliers ; une proposition moléculaire est faite de propositions atomiques reliées par « et », « ou », « si ». Il n'y a pas de faits moléculaires : aucun fait disjonctif ne rend vrai « p ou q »." },
             { titre: "Faits négatifs et faits généraux", t: "Russell admet des faits négatifs (il raconte qu'à Harvard, en 1914, la thèse faillit provoquer une émeute) et des faits généraux : la liste des faits particuliers ne suffit pas, il faut en plus le fait que ce sont tous les cas. Le débat est repris dans « Les vérités difficiles » (logique « Vérifacteurs : ce qui rend vrai »)." },
-            { titre: "L'existence", t: "L'existence est une propriété des fonctions propositionnelles : « il existe des hommes » veut dire que « x est un homme » est parfois vraie. Dire d'un particulier nommé qu'il existe n'a pas de sens. Voir « L'existence est-elle un prédicat ? » dans la logique « Logique libre »." },
+            { titre: "L'existence", t: "L'existence est une propriété des fonctions propositionnelles : « il existe des hommes » veut dire que « x est un homme » est parfois vraie. Dire d'un particulier nommé qu'il existe n'a pas de sens. Voir « L'existence est-elle un prédicat ? » dans la logique « Logique libre », et, pour le lien avec la théorie des descriptions, la section « Russell : relations, descriptions, constructions » du chapitre « Les fondateurs : Frege, Moore et Russell »." },
             { titre: "Les croyances", t: "« Othello croit que Desdemona aime Cassio » contient deux verbes : la croyance est une forme nouvelle de fait, qui ne se ramène pas aux faits atomiques. Russell reconnaît que sa forme logique reste à éclaircir." },
             { titre: "Les constructions logiques", t: "Maxime énoncée dès 1914 : partout où c'est possible, substituer des constructions logiques aux entités inférées. Les objets physiques, par exemple, sont construits à partir de données des sens (*Notre connaissance du monde extérieur*, 1914). C'est le rasoir d'Ockham érigé en programme." },
           ],
@@ -665,7 +665,7 @@ export const tractatusAtomisme: Chapitre = {
         { b: "h", t: "La critique du Tractatus par son auteur" },
         {
           b: "p",
-          t: "À partir de 1929, Wittgenstein démonte son propre livre. Le problème des couleurs ruine l'indépendance des propositions élémentaires (voir la section « Propositions élémentaires et fonctions de vérité »). Les *Recherches philosophiques* (1953) visent nommément « l'auteur du *Tractatus* » : il n'y a pas une forme générale de la proposition, mais une multitude de jeux de langage (§ 23) ; « simple » et « composé » ne se disent qu'à l'intérieur d'un jeu (§§ 46-48, où Wittgenstein rapproche ses anciens objets du rêve des éléments dans le *Théétète* de Platon) ; la pureté cristalline de la logique était une exigence, non un résultat (§ 107). Ces critiques sont exposées dans le chapitre « La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice » de ce domaine, et dans la section « Signification et usage (Wittgenstein) » du chapitre « Définir, nommer, employer les mots » (domaine « Philosophie du langage »).",
+          t: "À partir de 1929, Wittgenstein démonte son propre livre. Le problème des couleurs ruine l'indépendance des propositions élémentaires (voir la section « Propositions élémentaires et fonctions de vérité »). Les *Recherches philosophiques* (1953) visent nommément « l'auteur du *Tractatus* » : il n'y a pas une forme générale de la proposition, mais une multitude de jeux de langage (§ 23) ; « simple » et « composé » ne se disent qu'à l'intérieur d'un jeu (§§ 46-48, où Wittgenstein rapproche ses anciens objets du rêve des éléments dans le *Théétète* de Platon) ; la pureté cristalline de la logique était une exigence, non un résultat (§ 107) ; et l'exigence d'un sens déterminé (3.23) cède : un concept aux contours flous reste un concept (§ 71). La philosophie qui remplace celle du livre (l'usage, les jeux de langage, la grammaire, la philosophie comme description) est exposée dans « La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice » (section « Le second Wittgenstein : décrire la grammaire, dissoudre les problèmes ») et dans la section « Signification et usage (Wittgenstein) » du chapitre « Définir, nommer, employer les mots » (domaine « Philosophie du langage »).",
         },
         {
           b: "rem",
@@ -1239,6 +1239,32 @@ export const tractatusAtomisme: Chapitre = {
         o("La signification d'un mot est son usage dans le langage.", "C'est la thèse des *Recherches philosophiques* (§ 43), bien plus tardive, et opposée à l'esprit du critère."),
         o("Les limites de mon langage signifient les limites de mon monde.", "C'est la proposition 5.6 du *Tractatus*, sur le solipsisme."),
         o("Le monde est la totalité des faits, non des choses.", "C'est la proposition 1.1 du *Tractatus*, non une formule des conversations avec Waismann."),
+      ],
+    },
+    {
+      id: "t49",
+      niveau: 2,
+      notions: ["image"],
+      type: "qcm",
+      question: "D'où vient l'idée que la proposition est une image des faits ?",
+      options: [
+        o("D'une maquette d'accident décrite dans un procès (*Carnets*, 1914), et de la physique de Hertz, qui présente les théories comme des images des phénomènes (4.04).", "Wittgenstein s'inspire de la représentation par modèles, telle que la pratiquent les physiciens (Hertz, Boltzmann) et les tribunaux.", true),
+        o("De la dialectique de Hegel.", "La théorie de l'image ne doit rien à Hegel : c'est une thèse logique sur la représentation, issue de la réflexion sur les modèles."),
+        o("De l'écriture hiéroglyphique, dont la proposition serait la forme achevée.", "L'écriture qui dessine les choses montre seulement l'origine de l'idée (4.016) ; la ressemblance de la proposition avec ce qu'elle dit est logique, non visuelle."),
+        o("De la théorie de la relation multiple du jugement de Russell.", "Wittgenstein la critique (5.5422) : l'image remplace cette théorie, elle n'en vient pas."),
+      ],
+    },
+    {
+      id: "t50",
+      niveau: 4,
+      notions: ["heritage", "image"],
+      type: "qcm",
+      question: "Le *Tractatus* exigeait que le sens d'une proposition soit déterminé (3.23). Que disent les *Recherches philosophiques* d'un concept aux contours flous, comme « tas » ou « jeu » ?",
+      options: [
+        o("Qu'il reste un concept : on l'emploie correctement sans frontière exacte, et l'on peut en tracer une pour un besoin particulier (§§ 69-71).", "C'est l'un des points où Wittgenstein abandonne l'exigence de détermination du *Tractatus*.", true),
+        o("Qu'il est un non-sens, comme les propositions de la métaphysique.", "Ce serait la conséquence de l'exigence du *Tractatus*, que le second Wittgenstein rejette."),
+        o("Qu'il faut le remplacer par un concept exact pour pouvoir s'en servir.", "On s'en sert très bien sans cela ; remplacer un concept flou par un concept exact est le projet de l'explication de Carnap, non celui des *Recherches*."),
+        o("Qu'il désigne un objet simple de l'expérience.", "Les objets simples appartiennent à l'ontologie du *Tractatus*, que les *Recherches* abandonnent (§§ 46-48)."),
       ],
     },
   ],

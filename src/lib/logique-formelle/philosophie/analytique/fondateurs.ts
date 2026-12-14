@@ -49,7 +49,7 @@ export const fondateurs: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Gottlob Frege (1848-1925)", t: "Enseigne les mathématiques à Iéna (1874-1918). *Idéographie* (*Begriffsschrift*, 1879) ; *Les Fondements de l'arithmétique* (*Die Grundlagen der Arithmetik*, 1884) ; « Fonction et concept » (1891) ; « Sens et dénotation » et « Concept et objet » (1892) ; *Les Lois fondamentales de l'arithmétique* (*Grundgesetze der Arithmetik*, 1893 et 1903) ; « La pensée » (*Der Gedanke*, 1918). Thèse centrale : l'arithmétique est de la logique, et la logique, science des lois de l'être-vrai, n'est pas de la psychologie." },
+            { titre: "Gottlob Frege (1848-1925)", t: "Enseigne les mathématiques à Iéna (1874-1918). *Idéographie* (*Begriffsschrift*, 1879) ; *Les Fondements de l'arithmétique* (*Die Grundlagen der Arithmetik*, 1884) ; « Fonction et concept » (1891) ; « Sens et dénotation » et « Concept et objet » (1892) ; *Les Lois fondamentales de l'arithmétique* (*Grundgesetze der Arithmetik*, 1893 et 1903) ; « La pensée » (*Der Gedanke*, 1918). Les articles sont réunis en français dans *Écrits logiques et philosophiques* (1971). Thèse centrale : l'arithmétique est de la logique, et la logique, science des lois de l'être-vrai, n'est pas de la psychologie." },
             { titre: "George Edward Moore (1873-1958)", t: "Professeur à Cambridge (1925-1939), directeur de la revue *Mind* (1921-1947). « La nature du jugement » (1899) ; *Principia Ethica* (1903) ; « La réfutation de l'idéalisme » (1903) ; « Une défense du sens commun » (1925) ; « Preuve d'un monde extérieur » (1939). Thèse centrale : le monde existe indépendamment de l'esprit ; les vérités du sens commun sont plus sûres que toute thèse philosophique qui les nie, et la tâche du philosophe est d'en analyser le sens." },
             { titre: "Bertrand Russell (1872-1970)", t: "Logicien, philosophe, essayiste, prix Nobel de littérature (1950). *La Philosophie de Leibniz* (*A Critical Exposition of the Philosophy of Leibniz*, 1900) ; *Les Principes des mathématiques* (*The Principles of Mathematics*, 1903) ; « De la dénotation » (*On Denoting*, 1905) ; *Principia Mathematica* (avec Alfred North Whitehead, 1910-1913) ; *Problèmes de philosophie* (1912) ; *La Méthode scientifique en philosophie* (*Our Knowledge of the External World*, 1914) ; « La philosophie de l'atomisme logique » (1918) ; *L'Analyse de la matière* (1927). Thèse centrale : la logique est l'essence de la philosophie ; analyser, c'est trouver la forme logique cachée sous la grammaire et remplacer les entités douteuses par des constructions logiques." },
           ],
@@ -123,7 +123,7 @@ export const fondateurs: Chapitre = {
         {
           b: "rem",
           titre: "langue idéale et langues réelles",
-          t: "Le rêve d'une langue parfaitement logique remonte à Leibniz et à sa caractéristique universelle (voir « Port-Royal, Leibniz et Boole », logique « Syllogistique »). Les linguistes ont objecté qu'une perfection logique n'est pas une perfection linguistique, et que les langues artificielles se diversifient à leur tour : voir la section « Langue logique » du chapitre « Grammaire, logique et norme (linguistique) » (domaine « Philosophie du langage »). Frege ne voulait d'ailleurs pas remplacer la langue courante, mais la doubler d'un instrument précis pour la preuve (sa comparaison du microscope et de l'œil est rapportée dans « Au-delà des propositions »).",
+          t: "Le rêve d'une langue parfaitement logique remonte à Leibniz et à sa caractéristique universelle (voir « Port-Royal, Leibniz et Boole », logique « Syllogistique »). Les linguistes ont objecté qu'une perfection logique n'est pas une perfection linguistique, et que les langues artificielles se diversifient à leur tour : voir la section « Langue logique » du chapitre « Grammaire, logique et norme (linguistique) » (domaine « Philosophie du langage »). Frege ne voulait d'ailleurs pas remplacer la langue courante, mais la doubler d'un instrument précis pour la preuve (sa comparaison du microscope et de l'œil est rapportée dans « Au-delà des propositions »). Pour lui, cette écriture est une **langue** qui exprime un contenu, non un simple **calcul** à la manière de Boole : la distinction, due à Jean van Heijenoort, est présentée dans « Les méthodes : analyse, explication, intuitions, expériences de pensée » (section « Les méthodes formelles »).",
         },
         {
           b: "piege",
@@ -240,6 +240,11 @@ export const fondateurs: Chapitre = {
         },
         {
           b: "rem",
+          titre: "la réponse de Russell : tout est terme",
+          t: "Russell répond autrement dans les *Principes des mathématiques* (1903, chapitre IV). Tout ce qui peut être objet de pensée est un **terme**, et un concept peut figurer comme sujet sans changer de nature : l'adjectif « humain » et le nom « humanité » désignent, selon lui, un seul et même concept, employé de deux manières (§ 46). Le prix à payer est l'énigme de l'**unité de la proposition** : « A diffère de B » n'est pas la simple liste « A, différence, B », et Russell avoue (§ 54) ne pas savoir dire clairement ce qui distingue le verbe qui relie ses termes du même verbe pris comme terme. Frege paie par une phrase étrange, Russell par une énigme : la difficulté est réelle des deux côtés.",
+        },
+        {
+          b: "rem",
           titre: "sens et dénotation",
           t: "La distinction du sens et de la dénotation (1892) est la troisième grande contribution de Frege à la philosophie. Elle est développée dans « Sens, référence, vérité et signification » (domaine « Philosophie du langage ») et, pour les énoncés d'identité, dans « Identité, nécessité et référence : de Frege à Kripke » (domaine « Philosophie de l'identité ») ; on n'y revient pas.",
         },
@@ -281,7 +286,7 @@ export const fondateurs: Chapitre = {
         { b: "h", t: "La loi V et le paradoxe" },
         {
           b: "p",
-          t: "La définition explicite suppose que tout concept a une extension, et que les extensions sont des objets : c'est ce que garantit, dans les *Lois fondamentales* (1893), la **loi fondamentale V**. En juin 1902, Russell écrit à Frege que cette loi conduit à une contradiction : la classe de toutes les classes qui ne s'appartiennent pas à elles-mêmes s'appartient si et seulement si elle ne s'appartient pas. L'histoire de la lettre et de la réponse de Frege est dans « Les paradoxes des ensembles » (logique « Paradoxes et vérité ») ; la forme purement logique du paradoxe et la théorie des types, dans « Types et ordre supérieur » (logique « Second ordre et ordre supérieur ») ; la même structure, sous le nom de barbier, dans « La déduction naturelle du premier ordre » (logique « Logique des prédicats »).",
+          t: "La définition explicite suppose que tout concept a une extension, et que les extensions sont des objets : c'est ce que garantit, dans les *Lois fondamentales* (1893), la **loi fondamentale V** (deux concepts ont la même extension si et seulement s'ils s'appliquent aux mêmes objets). En juin 1902, Russell écrit à Frege que cette loi conduit à une contradiction : la classe de toutes les classes qui ne s'appartiennent pas à elles-mêmes s'appartient si et seulement si elle ne s'appartient pas. La loi V et la preuve pas à pas de sa contradiction sont dans « Est-ce encore de la logique ? » (logique « Second ordre et ordre supérieur », section « Un enjeu historique : le logicisme ») ; l'histoire de la lettre et de la réponse de Frege, dans « Les paradoxes des ensembles » (logique « Paradoxes et vérité ») ; le paradoxe de Russell sous sa forme logique et la théorie des types, dans « Types et ordre supérieur » (logique « Second ordre et ordre supérieur ») ; la même structure, sous le nom de barbier, dans « La déduction naturelle du premier ordre » (logique « Logique des prédicats »).",
         },
         {
           b: "cartes",
@@ -296,6 +301,11 @@ export const fondateurs: Chapitre = {
           b: "piege",
           titre: "Frege n'a pas tout perdu en 1902",
           t: "Le paradoxe frappe la loi V, non l'arithmétique ni toute la construction de Frege : du principe de Hume, ajouté à la logique du second ordre, on dérive les axiomes de l'arithmétique sans contradiction connue (le « théorème de Frege », voir « Est-ce encore de la logique ? »). La réparation de la loi V que Frege proposa dans l'appendice de 1903 s'est révélée elle aussi défaillante, et Frege renonça à la fin de sa vie au logicisme. Mais son langage, ses distinctions et son exigence de preuve sans lacune sont restés.",
+        },
+        {
+          b: "rem",
+          titre: "Russell contre Poincaré",
+          t: "Le logicisme a eu son grand adversaire français. Henri Poincaré tient le raisonnement par récurrence pour le type même du jugement synthétique a priori, irréductible à la logique (*La Science et l'hypothèse*, 1902) ; Russell y voit une conséquence de la définition même du nombre fini. Les deux hommes s'étaient déjà opposés sur la géométrie : le jeune Russell (*Essai sur les fondements de la géométrie*, 1897) tenait encore une partie de ses axiomes pour a priori, à la manière de Kant, point de vue qu'il abandonne ensuite ; pour Poincaré, les axiomes de la géométrie sont des conventions commodes, des définitions déguisées, et aucune expérience ne décide si notre espace est euclidien. Ces deux polémiques sont racontées dans « Modèles, technologie, sciences de l'ingénieur et objectivité » (domaine « Philosophie des sciences », section « Russell et Poincaré : géométrie, postulats, définitions ») ; la convention géométrique, dans « Espace et temps de Hegel à Deleuze » (domaine « Philosophie de la nature », section « Géométries, courbure et convention : de Riemann à Poincaré »).",
         },
         {
           b: "retenir",
@@ -315,7 +325,7 @@ export const fondateurs: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Imagine qu'on te dise : cette table n'existe que tant que quelqu'un la perçoit ; sors de la pièce, et elle cesse d'exister. L'idéalisme ne dit pas exactement cela, mais il soutient que la réalité est, d'une manière ou d'une autre, de nature mentale, ou n'est réelle que comme partie d'un tout spirituel. Moore a voulu montrer que l'argument central des idéalistes repose sur une confusion. On notera que ni lui ni Russell ne rejettent pour autant la métaphysique : ils veulent savoir ce qu'il y a vraiment (voir la remarque de Simon Blackburn dans « Qu'est-ce que la philosophie analytique ? », section « Définir par la doctrine »).",
+          t: "Imagine qu'on te dise : cette table n'existe que tant que quelqu'un la perçoit ; sors de la pièce, et elle cesse d'exister. L'idéalisme ne dit pas exactement cela, mais il soutient que la réalité est, d'une manière ou d'une autre, de nature mentale, ou n'est réelle que comme partie d'un tout spirituel. Moore a voulu montrer que l'argument central des idéalistes repose sur une confusion. On notera que ni lui ni Russell ne rejettent pour autant la métaphysique : ils veulent savoir ce qu'il y a vraiment (voir la remarque de Simon Blackburn dans « Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire », section « Définir par la doctrine : le tournant linguistique et les autres thèses »).",
         },
         {
           b: "histoire",
@@ -430,7 +440,7 @@ export const fondateurs: Chapitre = {
         {
           b: "def",
           titre: "analysandum et analysans",
-          t: "Pour Moore, analyser un concept, c'est le décomposer en concepts plus simples qui, pris ensemble, lui sont équivalents. Ce qu'on analyse est l'**analysandum** ; ce par quoi on l'analyse, l'**analysans**. Une analyse correcte, dit-il en substance, donne un analysans qui s'applique nécessairement aux mêmes choses que l'analysandum, que l'on ne peut savoir applicable sans savoir l'autre applicable, et qui pourtant est exprimé autrement, par des concepts plus simples. C'est l'analyse décompositionnelle décrite dans « Qu'est-ce que la philosophie analytique ? » (section « Définir par la méthode »).",
+          t: "Pour Moore, analyser un concept, c'est le décomposer en concepts plus simples qui, pris ensemble, lui sont équivalents. Ce qu'on analyse est l'**analysandum** ; ce par quoi on l'analyse, l'**analysans**. Une analyse correcte, dit-il en substance, donne un analysans qui s'applique nécessairement aux mêmes choses que l'analysandum, que l'on ne peut savoir applicable sans savoir l'autre applicable, et qui pourtant est exprimé autrement, par des concepts plus simples. C'est l'analyse décompositionnelle décrite dans « Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire » (section « Définir par la méthode : l'analyse »).",
         },
         {
           b: "ex",
@@ -494,7 +504,7 @@ export const fondateurs: Chapitre = {
         {
           b: "rem",
           titre: "ce qui en sortira",
-          t: "Cette défense des relations est l'une des sources de la métaphysique des relations et du réalisme structural (chapitre « La métaphysique analytique : renaissance, méthodes et critiques ») ; elle relance aussi la question de l'unité de la proposition, que reprend le chapitre « Qui sont les vérifacteurs ? » (logique « Vérifacteurs : ce qui rend vrai »). Les propriétés formelles des relations (symétrie, transitivité, ordres) sont étudiées dans « Les propriétés des relations » (logique « Logique des prédicats »).",
+          t: "Cette défense des relations est l'une des sources de la métaphysique des relations et du réalisme structural. Les trois réductions que Russell réfute (l'adjectif relatif, les fondements, le tout), la définition ensembliste d'une relation comme ensemble de couples ordonnés et le jugement réservé que Russell portera sur elle sont développés dans « La métaphysique analytique : renaissance, méthodes et critiques » (section « Les relations : catégorie mineure ou catégorie ultime ? »). La défense des relations relance aussi la question de l'unité de la proposition, que reprend le chapitre « Qui sont les vérifacteurs ? » (logique « Vérifacteurs : ce qui rend vrai »). Les propriétés formelles des relations (symétrie, transitivité, ordres) sont étudiées dans « Les propriétés des relations » (logique « Logique des prédicats »).",
         },
         { b: "h", t: "La théorie des descriptions, paradigme de la philosophie" },
         {
@@ -525,6 +535,14 @@ export const fondateurs: Chapitre = {
           ],
         },
         {
+          b: "rem",
+          titre: "« l'auteur de Waverley existe »",
+          t: [
+            "La même analyse règle les jugements d'existence. « L'auteur de *Waverley* existe » devient $∃x(Wx ∧ ∀y(Wy → y = x))$ : il y a un auteur, et un seul. L'existence n'est plus dite d'un individu, mais d'une fonction propositionnelle, « x a écrit Waverley », dont on affirme qu'elle est vraie pour au moins une valeur. C'est le sens qu'a « il existe » dans « il existe un nombre premier pair », et Russell l'étend aux emplois courants : exister, en ce sens, n'est pas être dans l'espace et le temps.",
+            "« Romulus a existé » n'attribue donc pas une propriété à Romulus : un nom dont le porteur pourrait ne pas exister est, pour Russell, une description déguisée (« l'homme qu'on appelait Romulus »), et seuls des démonstratifs comme « ceci » seraient des noms au sens logique. Moore (« Is Existence a Predicate ? », 1936) défend une position plus nuancée : « des tigres apprivoisés existent » n'a pas la forme de « des tigres apprivoisés grognent ». Ces thèses sont développées dans « L'existence est-elle un prédicat ? » (logique « Logique libre ») et, pour les conférences de 1918, dans « Le Tractatus de Wittgenstein et l'atomisme logique » (section « L'atomisme logique de Russell (1918) »).",
+          ],
+        },
+        {
           b: "piege",
           titre: "un paradigme n'est pas une vérité établie",
           t: "Strawson (1950) conteste que l'analyse rende l'usage ordinaire des descriptions, Donnellan (1966) distingue un usage référentiel, et la logique libre propose d'autres traitements. Être un paradigme, c'est être un **modèle de méthode** que tout le monde discute, non une théorie que tout le monde accepte.",
@@ -547,7 +565,7 @@ export const fondateurs: Chapitre = {
         {
           b: "rem",
           titre: "après 1914",
-          t: "Le programme culmine dans *La construction logique du monde* de Carnap (1928), qui veut reconstruire les concepts de la science à partir de l'expérience (chapitre « Le Cercle de Vienne et l'empirisme logique »). Russell, lui, l'infléchit : dans *L'Analyse de la matière* (1927), il soutient que nous connaissons le monde physique comme la cause de nos perceptions, et seulement par sa **structure** ; cette connaissance n'est démontrée ni par l'absurde ni par déduction, mais elle a les garanties ordinaires d'une théorie scientifique (relier les faits connus, n'avoir aucune conséquence démontrée fausse, permettre des prédictions vérifiées). Le mathématicien Max Newman objecte dès 1928 qu'une connaissance de la seule structure est presque vide. Le débat nourrit le réalisme structural (chapitre « La métaphysique analytique »).",
+          t: "Le programme culmine dans *La construction logique du monde* de Carnap (1928), qui veut reconstruire les concepts de la science à partir de l'expérience (chapitre « Le Cercle de Vienne et l'empirisme logique »). Russell, lui, l'infléchit : dans *L'Analyse de la matière* (1927), il soutient que nous connaissons le monde physique comme la cause de nos perceptions, et seulement par sa **structure** ; cette connaissance n'est démontrée ni par l'absurde ni par déduction, mais elle a les garanties ordinaires d'une théorie scientifique (relier les faits connus, n'avoir aucune conséquence démontrée fausse, permettre des prédictions vérifiées). Le mathématicien Max Newman objecte dès 1928 qu'une connaissance de la seule structure est presque vide. Le débat nourrit le réalisme structural (« La métaphysique analytique : renaissance, méthodes et critiques », section « Métaphysique naturalisée et réalisme structural »).",
         },
         {
           b: "rem",
@@ -606,7 +624,7 @@ export const fondateurs: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Evans : la pensée d'abord", t: "Gareth Evans (*The Varieties of Reference*, 1982) explique la référence des mots par la manière dont la pensée se rapporte aux objets (la perception, la mémoire, le témoignage), renversant l'ordre de Dummett. Les conséquences de ce renversement pour la définition de la tradition sont discutées dans « Analytique et continentale », section « Dummett »." },
+            { titre: "Evans : la pensée d'abord", t: "Gareth Evans (*The Varieties of Reference*, 1982) explique la référence des mots par la manière dont la pensée se rapporte aux objets (la perception, la mémoire, le témoignage), renversant l'ordre de Dummett. Les conséquences de ce renversement pour la définition de la tradition sont discutées dans « Analytique et continentale : un clivage et ses passages », section « Dummett : une source commune, Frege et Husserl »." },
             { titre: "Williamson : le monde, non les mots", t: "Timothy Williamson (*The Philosophy of Philosophy*, 2007) soutient que la plupart des questions philosophiques ne portent ni sur les mots ni sur les concepts, mais sur le monde : se demander si Mars a toujours été soit sèche, soit non sèche, c'est parler de Mars, non du mot « sec ». Le tournant, utile comme méthode, serait faux comme doctrine." },
           ],
         },
@@ -626,7 +644,7 @@ export const fondateurs: Chapitre = {
         },
         {
           b: "p",
-          t: "Ces trois héritages se retrouvent, mêlés, dans toute la suite : le premier chez Wittgenstein et Carnap, le deuxième à Oxford et dans l'analyse conceptuelle d'aujourd'hui, le troisième chez Quine et dans le naturalisme. Le chapitre « Qu'est-ce que la philosophie analytique ? » montre pourquoi aucun ne suffit à définir la tradition.",
+          t: "Ces trois héritages se retrouvent, mêlés, dans toute la suite : le premier chez Wittgenstein et Carnap, le deuxième à Oxford et dans l'analyse conceptuelle d'aujourd'hui, le troisième chez Quine et dans le naturalisme. Le chapitre « Qu'est-ce que la philosophie analytique ? Définitions, frontières, histoire » montre pourquoi aucun ne suffit à définir la tradition.",
         },
         {
           b: "retenir",
@@ -1031,6 +1049,29 @@ export const fondateurs: Chapitre = {
       o("Traduire toute phrase dans une écriture logique.", "C'est l'héritage de Frege."),
       o("Construire le monde à partir des données des sens.", "C'est le programme de Russell, puis de Carnap."),
       o("Réduire la philosophie à l'histoire de la philosophie.", "Aucun des trois ne soutient cela."),
+    ]),
+    // ── compléments
+    qcm("f61", 3, ["logicisme"], "Sur quel point Poincaré s'oppose-t-il au logicisme de Russell ?", [
+      o("Il tient le raisonnement par récurrence pour un jugement synthétique a priori, irréductible à la logique ; Russell y voit une conséquence de la définition du nombre fini.", "C'est la seconde de leurs polémiques ; la première portait sur les axiomes de la géométrie, que Poincaré tient pour des conventions.", true),
+      o("Il soutient, comme Mill, que l'arithmétique généralise l'expérience.", "Poincaré n'est pas empiriste sur l'arithmétique : la récurrence est pour lui une intuition a priori de l'esprit."),
+      o("Il refuse les géométries non euclidiennes.", "Il les accepte : pour lui, le choix d'une géométrie est une affaire de commodité, non de vérité."),
+      o("Il découvre le paradoxe qui ruine la loi V de Frege.", "C'est Russell qui l'écrit à Frege en 1902 ; Poincaré s'en servira contre les logiciens."),
+    ]),
+    {
+      id: "f62",
+      niveau: 3,
+      notions: ["descriptions"],
+      type: "formaliser",
+      phrase: "L'auteur de Waverley existe (analyse de Russell).",
+      dictionnaire: { W: "x a écrit Waverley" },
+      attendue: "∃x(Wx ∧ ∀y(Wy → y = x))",
+      explication: "Il existe quelqu'un qui a écrit Waverley, et personne d'autre ne l'a écrit. « Existe » n'est pas un prédicat appliqué à l'auteur : il est rendu par le quantificateur, qui dit que la fonction propositionnelle « x a écrit Waverley » est vraie pour une valeur et une seule.",
+    },
+    qcm("f63", 4, ["concept-objet"], "Comment Russell (*Principes des mathématiques*, 1903) échappe-t-il à la conclusion de Frege selon laquelle « le concept cheval n'est pas un concept » ?", [
+      o("Tout ce qui peut être objet de pensée est pour lui un terme : un concept peut être sujet sans changer de nature, au prix de l'énigme de l'unité de la proposition.", "« Humain » et « humanité » désignent selon lui le même concept ; il avoue ne pas savoir dire ce qui distingue le verbe qui relie du verbe pris comme terme.", true),
+      o("Il admet, comme Frege, qu'un concept devient un objet dès qu'on en parle.", "C'est la position de Frege, que Russell refuse."),
+      o("Il nie qu'il existe des concepts.", "Russell admet au contraire concepts et relations parmi les constituants des propositions."),
+      o("Il juge qu'on ne peut que montrer, non dire, ce qu'est un concept.", "C'est la leçon que Wittgenstein tirera dans le *Tractatus*, non la réponse de Russell en 1903."),
     ]),
   ],
 };

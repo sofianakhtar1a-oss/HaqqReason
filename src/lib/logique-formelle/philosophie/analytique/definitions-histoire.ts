@@ -85,13 +85,13 @@ export const definitionsHistoire: Chapitre = {
             { titre: "Le Tractatus de Wittgenstein et l'atomisme logique", t: "Le monde comme totalité des faits, la proposition comme image, dire et montrer ; l'atomisme logique de Russell (1918)." },
             { titre: "Le Cercle de Vienne et l'empirisme logique", t: "Le manifeste de 1929, le critère de vérification, l'élimination de la métaphysique, l'unité de la science, Ayer et Popper." },
             { titre: "Quine : les deux dogmes, le holisme et le naturalisme", t: "La critique de la distinction de l'analytique et du synthétique, l'engagement ontologique, l'indétermination de la traduction, l'épistémologie naturalisée." },
-            { titre: "La philosophie du langage ordinaire", t: "Le second Wittgenstein, Ryle, Austin, Strawson, Grice : l'usage, les jeux de langage, les actes de langage, les implicatures." },
-            { titre: "Davidson, Kripke, Putnam", t: "Vérité et interprétation, noms propres et nécessité, Terre jumelle et externalisme : le retour de la métaphysique." },
-            { titre: "La métaphysique analytique", t: "Sa renaissance (Lewis, Armstrong, Fine), la métaontologie, la fondation et l'essence, la métaphysique naturalisée et ses critiques." },
-            { titre: "Les grandes branches", t: "Esprit, connaissance, éthique, religion : ce que la tradition a fait de chaque domaine." },
-            { titre: "Les méthodes", t: "Analyse conceptuelle et paradoxe de l'analyse, contre-exemples, explication, équilibre réfléchi, expériences de pensée, intuitions, méthodes formelles." },
-            { titre: "Analytique et continentale", t: "Un clivage, ses épisodes (Davos, Royaumont, Derrida et Searle) et ses passages ; la philosophie analytique en France." },
-            { titre: "Méthodes analytiques et pensée islamique", t: "Ce que l'analyse apporte à l'étude du kalām et de la falsafa, et ce qu'elle risque (l'anachronisme)." },
+            { titre: "La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice", t: "L'usage, les jeux de langage, les règles, les erreurs de catégorie, les actes de langage, la métaphysique descriptive, les implicatures." },
+            { titre: "Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique", t: "Vérité et interprétation, noms propres et nécessité, Terre jumelle et externalisme : le retour de la métaphysique." },
+            { titre: "La métaphysique analytique : renaissance, méthodes et critiques", t: "Sa renaissance (Lewis, Armstrong, Fine), la métaontologie, la fondation et l'essence, la métaphysique naturalisée et ses critiques." },
+            { titre: "Les grandes branches : esprit, connaissance, éthique, religion", t: "Ce que la tradition a fait de chaque domaine : l'esprit, la connaissance après Gettier, l'éthique et la métaéthique, la religion." },
+            { titre: "Les méthodes : analyse, explication, intuitions, expériences de pensée", t: "Analyse conceptuelle et paradoxe de l'analyse, contre-exemples, explication, équilibre réfléchi, expériences de pensée, intuitions, méthodes formelles." },
+            { titre: "Analytique et continentale : un clivage et ses passages", t: "Un clivage, ses épisodes (Davos, Royaumont, Derrida et Searle) et ses passages ; la philosophie analytique en France." },
+            { titre: "Méthodes analytiques et pensée islamique : kalām et falsafa relus", t: "Ce que l'analyse apporte à l'étude du kalām et de la falsafa, et ce qu'elle risque (l'anachronisme)." },
           ],
         },
         {
@@ -205,7 +205,7 @@ export const definitionsHistoire: Chapitre = {
         {
           b: "def",
           titre: "style analytique",
-          t: "On appelle **style analytique** un ensemble de traits d'écriture et de discussion : (1) la **clarté** : dire ce qu'on soutient en termes définis ; (2) l'**argumentation explicite** : donner des prémisses et montrer que la conclusion en découle, trait que Dagfinn Føllesdal tient pour le plus distinctif de la tradition ; (3) la **précision** des distinctions (« en un sens… en un autre sens… ») ; (4) le travail **par problèmes**, un à la fois, plutôt que par systèmes ; (5) l'usage d'**exemples et de contre-exemples** ; (6) le dialogue avec la **logique** et les **sciences**.",
+          t: "On appelle **style analytique** un ensemble de traits d'écriture et de discussion : (1) la **clarté** : dire ce qu'on soutient en termes définis ; (2) l'**argumentation explicite** : donner des prémisses et montrer que la conclusion en découle, trait que Dagfinn Føllesdal tient pour le plus distinctif de la tradition ; (3) la **précision** des distinctions (« en un sens… en un autre sens… ») ; (4) le travail **par problèmes**, un à la fois, plutôt que par systèmes : poser une bonne question ne suffit pas, il faut proposer une réponse et la soumettre à l'évaluation des autres, quitte à se tromper ; (5) l'usage d'**exemples et de contre-exemples** ; (6) le dialogue avec la **logique** et les **sciences**.",
         },
         {
           b: "ex",
@@ -237,7 +237,7 @@ export const definitionsHistoire: Chapitre = {
         {
           b: "histoire",
           titre: "l'article, unité de travail",
-          t: "Au cours du XXᵉ siècle, le travail analytique se fait de plus en plus par **articles** soumis à des revues qui les font évaluer par d'autres spécialistes (*Mind*, fondée en 1876 ; *The Philosophical Review*, 1892 ; *Analysis*, 1933 ; *Noûs*, 1967…), et l'on y répond à un article précédent. Cette forme favorise les problèmes précis et la discussion cumulative ; elle rend plus rares les grands systèmes. Elle explique aussi qu'un article de trois pages ait pu changer une discipline : Edmund Gettier, « Is Justified True Belief Knowledge ? » (*Analysis*, 1963).",
+          t: "Au cours du XXᵉ siècle, le travail analytique se fait de plus en plus par **articles** soumis à des revues qui les font évaluer par d'autres spécialistes (*Mind*, fondée en 1876 ; *The Philosophical Review*, 1892 ; *Analysis*, 1933 ; *Noûs*, 1967…), et l'on y répond à un article précédent. Cette forme favorise les problèmes précis et la discussion cumulative ; elle rend plus rares les grands systèmes. Elle explique aussi qu'un article de trois pages ait pu changer une discipline : Edmund Gettier, « Is Justified True Belief Knowledge ? » (*Analysis*, 1963). Le philosophe travaille ainsi comme d'autres chercheurs, avec des congrès, des revues et des répliques ; depuis 2009, un index en ligne, PhilPapers (créé par David Bourget et David Chalmers), recense l'essentiel des publications philosophiques.",
         },
         {
           b: "retenir",
@@ -263,7 +263,7 @@ export const definitionsHistoire: Chapitre = {
           titre: "définition par la doctrine ; le critère de Dummett",
           t: [
             "Une **définition par la doctrine** dit : est philosophe analytique quiconque soutient telle thèse. La candidate la plus célèbre est celle de Michael Dummett (*Les origines de la philosophie analytique*, 1988 en allemand ; traduction française, 1991) : la tradition se définirait par la conviction qu'on rend compte philosophiquement de la **pensée** par le **langage**, et seulement ainsi. C'est le **tournant linguistique** pris comme critère.",
-            "Le tournant lui-même est défini dans le chapitre « Le langage et le signe » (domaine « Philosophie du langage ») ; ce qu'en ont fait les fondateurs est étudié dans la dernière section de « Les fondateurs : Frege, Moore et Russell » ; le critère de Dummett et ses difficultés propres sont discutés dans « Analytique et continentale : un clivage et ses passages » (section « Dummett : une source commune, Frege et Husserl »). On regarde ici la méthode générale : comment éprouver une définition par la doctrine.",
+            "Le tournant lui-même est défini dans le chapitre « Le langage et le signe » (domaine « Philosophie du langage ») ; ce qu'en ont fait les fondateurs est étudié dans « Les fondateurs : Frege, Moore et Russell » (section « Le tournant linguistique ») ; le critère de Dummett et ses difficultés propres sont discutés dans « Analytique et continentale : un clivage et ses passages » (section « Dummett : une source commune, Frege et Husserl »). On regarde ici la méthode générale : comment éprouver une définition par la doctrine.",
           ],
         },
         {
@@ -283,7 +283,7 @@ export const definitionsHistoire: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Le tournant linguistique (Dummett)", t: "Moore et le premier Russell analysent des concepts et des propositions, qu'ils tiennent pour des entités indépendantes des mots ; d'autres analytiques expliquent le langage par la pensée, et non l'inverse (voir « Analytique et continentale », section « Dummett »). Et la métaphysique contemporaine (Lewis, Fine) parle du monde, non des mots." },
+            { titre: "Le tournant linguistique (Dummett)", t: "Moore et le premier Russell analysent des concepts et des propositions, qu'ils tiennent pour des entités indépendantes des mots ; d'autres analytiques expliquent le langage par la pensée, et non l'inverse (voir « Analytique et continentale : un clivage et ses passages », section « Dummett : une source commune, Frege et Husserl »). Et la métaphysique contemporaine (Lewis, Fine) parle du monde, non des mots." },
             { titre: "Le refus de la métaphysique", t: "C'est la thèse du Cercle de Vienne et d'Ayer. Mais les fondateurs étaient métaphysiciens (voir la remarque qui suit), l'atomisme logique de Russell (1918) est une métaphysique, et la métaphysique est redevenue depuis les années 1970 un domaine central de la tradition (« La métaphysique analytique : renaissance, méthodes et critiques »)." },
             { titre: "La distinction de l'analytique et du synthétique", t: "Clé de la philosophie de Carnap ; Quine la rejette (1951), sans cesser d'être analytique (« Quine : les deux dogmes, le holisme et le naturalisme »)." },
             { titre: "L'antipsychologisme", t: "Frege sépare la logique de la psychologie ; une large part de la philosophie analytique contemporaine, naturaliste, étudie l'esprit avec les sciences cognitives, et Dummett y voyait un retour du psychologisme (voir « Qu'est-ce que la philosophie de l'esprit ? », domaine « Philosophie de l'esprit », section « Le retour de l'esprit et le naturalisme »)." },
@@ -361,17 +361,17 @@ export const definitionsHistoire: Chapitre = {
         { b: "h", t: "Deux fausses pistes : le sujet et la géographie" },
         {
           b: "p",
-          t: "On a cru parfois que la philosophie analytique se définissait par ses **sujets** : la logique et le langage. Depuis longtemps, elle traite de tout, de l'éthique à l'esthétique, de la politique à la religion (chapitre « Les grandes branches : esprit, connaissance, éthique, religion »). On l'a dite aussi « **anglo-saxonne** » : c'est faux pour ses origines (Frege est allemand, le Cercle de Vienne autrichien, l'école de Lwów-Varsovie polonaise) comme pour son présent. Les critères du lieu et de la langue, avec leurs contre-exemples, sont examinés dans « Analytique et continentale : un clivage et ses passages » (section « Deux traditions ? Ce que recouvre le clivage »).",
+          t: "On a cru parfois que la philosophie analytique se définissait par ses **sujets** : la logique et le langage. Depuis longtemps, elle traite de tout, de l'éthique à l'esthétique, de la politique à la religion (chapitre « Les grandes branches : esprit, connaissance, éthique, religion »). On l'a dite aussi « **anglo-saxonne** » : c'est faux pour ses origines (Frege est allemand, le Cercle de Vienne autrichien, l'école de Lwów-Varsovie polonaise) comme pour son présent. Les critères du lieu et de la langue, avec leurs contre-exemples, sont examinés dans « Analytique et continentale : un clivage et ses passages » (section « Deux traditions ? Ce que recouvre le clivage »). Yann Schmitt (2022) écarte de même les critères géographique, linguistique, méthodologique (logicisme, scientisme) et politique, et retient une pratique : construire des problèmes pour y répondre par des hypothèses argumentées et discutables publiquement (même chapitre, section « La philosophie analytique en France »).",
         },
         { b: "h", t: "Frontières" },
         {
           b: "cartes",
           items: [
             { titre: "Avec la phénoménologie", t: "Frege et Husserl partent d'un même refus du psychologisme, puis leurs chemins se séparent. Cette source commune, selon Dummett, est étudiée dans « Analytique et continentale : un clivage et ses passages »." },
-            { titre: "Avec le pragmatisme", t: "Peirce est un grand logicien ; Quine, Putnam, Rorty et Robert Brandom se réclament du pragmatisme américain. La frontière est poreuse ; on parle de « néopragmatisme »." },
-            { titre: "Avec les sciences", t: "La philosophie des sciences (Carnap, Hempel, Popper, Kuhn) et les sciences cognitives prolongent la tradition ; la philosophie expérimentale mène des enquêtes (chapitre « Les méthodes »)." },
+            { titre: "Avec le pragmatisme", t: "Peirce est un grand logicien ; Quine, Putnam, Rorty et Robert Brandom se réclament du pragmatisme américain. La frontière est poreuse ; on parle de « néopragmatisme ». La maxime pragmatique de Peirce est expliquée dans « Définir, nommer, employer les mots » (domaine « Philosophie du langage », section « Maxime pragmatique »)." },
+            { titre: "Avec les sciences", t: "La philosophie des sciences (Carnap, Hempel, Popper, Kuhn) et les sciences cognitives prolongent la tradition ; la philosophie expérimentale mène des enquêtes (chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée »). En France, on l'a d'abord présentée comme une épistémologie, ou comme un empirisme logique (Pierre Jacob, *L'empirisme logique*, 1980) : voir « Modèles, technologie, sciences de l'ingénieur et objectivité » (domaine « Philosophie des sciences », section « Distinction des ordres et description empirique de l'épistémologie »). En philosophie des sciences, on oppose souvent deux mouvements, la philosophie analytique des sciences et l'épistémologie historique (Bachelard, Canguilhem, Koyré) ; la formule qui fait de la philosophie la « science des énoncés » est une thèse de la première, non une définition neutre (voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section « Le mot et la discipline : définitions, étymologie, périmètre »)." },
             { titre: "Avec la logique", t: "La logique philosophique (modale, temporelle, épistémique, déontique…) est née en grande partie dans la tradition ; les logiques de cet espace en exposent les systèmes." },
-            { titre: "« Post-analytique »", t: "Des philosophes formés à l'analyse, qui en contestent le programme sans passer à la tradition continentale (Rorty, Putnam, Cavell) : voir « Analytique et continentale »." },
+            { titre: "« Post-analytique »", t: "Des philosophes formés à l'analyse, qui en contestent le programme sans passer à la tradition continentale (Rorty, Putnam, Cavell) : voir « Analytique et continentale : un clivage et ses passages » (section « Deux traditions ? Ce que recouvre le clivage »)." },
             { titre: "« Analytique » comme adjectif", t: "Thomisme analytique, marxisme analytique (Gerald Cohen, Jon Elster), théologie analytique, histoire analytique de la philosophie : l'adjectif désigne désormais une **manière de travailler** qu'on applique à d'autres traditions ou à d'autres objets." },
           ],
         },
@@ -402,11 +402,11 @@ export const definitionsHistoire: Chapitre = {
             { titre: "1879-1914 : la fondation", t: "Frege invente la logique moderne (*Idéographie*, 1879) et veut y fonder l'arithmétique ; Moore et Russell rompent avec l'idéalisme (1898-1903) ; Russell publie « De la dénotation » (1905) et, avec Whitehead, les *Principia Mathematica* (1910-1913). Chapitre « Les fondateurs : Frege, Moore et Russell »." },
             { titre: "1914-1929 : l'atomisme logique", t: "Russell expose « la philosophie de l'atomisme logique » (1918) ; Wittgenstein publie le *Tractatus logico-philosophicus* (1921) ; Ramsey le discute. Chapitre « Le Tractatus de Wittgenstein et l'atomisme logique »." },
             { titre: "1929-1950 : l'empirisme logique", t: "Le Cercle de Vienne (manifeste de 1929), le groupe de Berlin (Reichenbach), l'école de Lwów-Varsovie (Tarski et la vérité, 1933), Ayer en Angleterre (1936) ; puis l'exil devant le nazisme. Chapitre « Le Cercle de Vienne et l'empirisme logique »." },
-            { titre: "1945-1965 : le langage ordinaire", t: "À Oxford, Ryle (*La notion d'esprit*, 1949), Austin, Strawson, Grice ; à Cambridge, l'enseignement du second Wittgenstein (*Recherches philosophiques*, 1953). Chapitre « La philosophie du langage ordinaire »." },
+            { titre: "1945-1965 : le langage ordinaire", t: "À Oxford, Ryle (*La notion d'esprit*, 1949), Austin, Strawson, Grice ; à Cambridge, l'enseignement du second Wittgenstein (*Recherches philosophiques*, 1953). Chapitre « La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice »." },
             { titre: "1950-1970 : la critique de l'empirisme", t: "Quine rejette la distinction de l'analytique et du synthétique (1951) et naturalise l'épistémologie (1969) ; Sellars dénonce le « mythe du donné » (1956) ; Kuhn fait entrer l'histoire dans la philosophie des sciences (1962) ; Gettier relance la théorie de la connaissance (1963). Chapitre « Quine : les deux dogmes, le holisme et le naturalisme »." },
             { titre: "1960-1980 : vérité, référence, nécessité", t: "Davidson (« Vérité et signification », 1967), Kripke (*La logique des noms propres*, conférences de 1970), Putnam (« The Meaning of ‹ Meaning › », 1975), Lewis (*Counterfactuals*, 1973). Chapitre « Davidson, Kripke, Putnam : vérité, référence et retour de la métaphysique »." },
-            { titre: "Depuis 1970 : métaphysique et branches", t: "Renaissance de la métaphysique (Lewis, Armstrong, Fine), philosophie de l'esprit (fonctionnalisme, conscience), éthique et politique (Rawls, *Théorie de la justice*, 1971), philosophie de la religion (Plantinga, Swinburne). Chapitres « La métaphysique analytique » et « Les grandes branches »." },
-            { titre: "Depuis 1990 : la tradition s'examine", t: "Débats de méthode (intuitions, philosophie expérimentale, métaphilosophie), histoire de la philosophie analytique devenue un domaine de recherche, théologie analytique, dialogues avec la tradition continentale, mondialisation. Chapitres « Les méthodes », « Analytique et continentale » et « Méthodes analytiques et pensée islamique »." },
+            { titre: "Depuis 1970 : métaphysique et branches", t: "Renaissance de la métaphysique (Lewis, Armstrong, Fine), philosophie de l'esprit (fonctionnalisme, conscience), éthique et politique (Rawls, *Théorie de la justice*, 1971), philosophie de la religion (Plantinga, Swinburne). Chapitres « La métaphysique analytique : renaissance, méthodes et critiques » et « Les grandes branches : esprit, connaissance, éthique, religion »." },
+            { titre: "Depuis 1990 : la tradition s'examine", t: "Débats de méthode (intuitions, philosophie expérimentale, métaphilosophie), histoire de la philosophie analytique devenue un domaine de recherche, théologie analytique, dialogues avec la tradition continentale, mondialisation. Chapitres « Les méthodes : analyse, explication, intuitions, expériences de pensée », « Analytique et continentale : un clivage et ses passages » et « Méthodes analytiques et pensée islamique : kalām et falsafa relus »." },
           ],
         },
         {
@@ -468,6 +468,11 @@ export const definitionsHistoire: Chapitre = {
           t: "On présente souvent la tradition comme une affaire d'hommes. Susan Stebbing (1885-1943), qui a fait connaître l'analyse en Angleterre (*A Modern Introduction to Logic*, 1930), Elizabeth Anscombe (1919-2001), Ruth Barcan Marcus (1921-2012), Philippa Foot (1920-2010), Iris Murdoch (1919-1999) et Mary Midgley (1919-2018) y ont tenu une place de premier plan.",
         },
         {
+          b: "rem",
+          titre: "lire la tradition en français",
+          t: "Pour une première approche en français : Pascal Engel, *La dispute. Une introduction à la philosophie analytique* (1997), et le *Précis de philosophie analytique* qu'il a dirigé (2000) ; sur l'empirisme logique, Pierre Jacob, *L'empirisme logique, ses antécédents, ses critiques* (1980), l'anthologie qu'il a dirigée, *De Vienne à Cambridge. L'héritage du positivisme logique de 1950 à nos jours* (1980), et le recueil *Manifeste du Cercle de Vienne et autres écrits* (dir. Antonia Soulez, 1985) ; en philosophie de l'esprit, Pierre Jacob, *Pourquoi les choses ont-elles un sens ?* (1997) ; en philosophie du langage et de la logique, François Recanati, *Les énoncés performatifs* (1981), et Pascal Engel, *La norme du vrai* (1989). D'autres repères (collections, éditeurs, encyclopédie en ligne) sont donnés dans « Analytique et continentale : un clivage et ses passages », section « La philosophie analytique en France ».",
+        },
+        {
           b: "retenir",
           t: [
             "Foyers : Iéna, Cambridge, Vienne et Berlin, Lwów-Varsovie, Oxford, Harvard et Princeton, Pittsburgh, l'Australie ; aujourd'hui, partout.",
@@ -495,31 +500,26 @@ export const definitionsHistoire: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Le scientisme", t: "**Reproche** : la tradition croirait que seule la science connaît, et ferait de la philosophie sa servante. Bernard Williams (« Philosophy as a Humanistic Discipline », 2000) demande, de l'intérieur même, que la philosophie reste une discipline humaniste. **Réponse** : le scientisme n'est qu'une branche de la tradition ; le second Wittgenstein, Strawson ou Plantinga le combattent avec les mêmes outils." },
-            { titre: "L'oubli de l'histoire", t: "**Reproche** : on traiterait Platon ou Kant comme des collègues d'aujourd'hui, sans souci du contexte (l'anachronisme), ou l'on ne les lirait plus. **Réponse** : l'histoire analytique de la philosophie (reconstruire les arguments d'un auteur avec rigueur et précaution) est devenue un domaine majeur, jusque dans l'étude de la falsafa et du kalām (les travaux de Peter Adamson sur Rāzī, par exemple ; voir « Méthodes analytiques et pensée islamique »), et l'histoire de la tradition elle-même est étudiée depuis les années 1980." },
-            { titre: "La technicité stérile", t: "**Reproche** : des débats minuscules, une scolastique de spécialistes. Ernest Gellner (*Words and Things*, 1959, avec une préface de Russell) accuse la philosophie d'Oxford de réduire la philosophie à l'étude des mots ; Herbert Marcuse (*L'Homme unidimensionnel*, 1964) reproche à l'analyse du langage de se borner à décrire ce qui est, sans plus rien critiquer. **Réponse** : le travail par problèmes précis est la condition des progrès ; et depuis 1970 la tradition s'est saisie de la justice, de la bioéthique, de la guerre, de la pauvreté (Rawls, Peter Singer)." },
-            { titre: "Le culte de la clarté", t: "**Reproche** : une clarté de surface, qui écarte d'avance ce qui ne se dit pas simplement, et un mépris pour les autres traditions (l'affaire du doctorat de Derrida à Cambridge, en 1992, est racontée dans « Analytique et continentale »). **Réponse** : la clarté est une exigence de discussion, non un jugement sur les sujets dignes d'intérêt ; et les passages entre traditions sont nombreux (chapitre « Analytique et continentale »)." },
+            { titre: "L'oubli de l'histoire", t: "**Reproche** : on traiterait Platon ou Kant comme des collègues d'aujourd'hui, sans souci du contexte (l'anachronisme), ou l'on ne les lirait plus. **Réponse** : l'histoire analytique de la philosophie (reconstruire les arguments d'un auteur avec rigueur et précaution) est devenue un domaine majeur, jusque dans l'étude de la falsafa et du kalām (les travaux de Peter Adamson sur Rāzī, par exemple ; voir « Méthodes analytiques et pensée islamique : kalām et falsafa relus »), et l'histoire de la tradition elle-même est étudiée depuis les années 1980." },
+            { titre: "La technicité stérile", t: "**Reproche** : des débats minuscules, une scolastique de spécialistes. Ernest Gellner (*Words and Things*, 1959, avec une préface de Russell) accuse la philosophie d'Oxford de réduire la philosophie à l'étude des mots (l'attaque et la querelle qu'elle déclenche sont racontées dans « La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice », section « Critiques, déclin et héritage ») ; Herbert Marcuse (*L'Homme unidimensionnel*, 1964) reproche à l'analyse du langage de se borner à décrire ce qui est, sans plus rien critiquer. **Réponse** : le travail par problèmes précis est la condition des progrès ; et depuis 1970 la tradition s'est saisie de la justice, de la bioéthique, de la guerre, de la pauvreté (Rawls, Peter Singer)." },
+            { titre: "Le culte de la clarté", t: "**Reproche** : une clarté de surface, qui écarte d'avance ce qui ne se dit pas simplement, et un mépris pour les autres traditions (l'affaire du doctorat de Derrida à Cambridge, en 1992, est racontée dans « Analytique et continentale : un clivage et ses passages », section « Derrida, Searle et Rorty : polémiques et ponts »). **Réponse** : la clarté est une exigence de discussion, non un jugement sur les sujets dignes d'intérêt ; et les passages entre traditions sont nombreux (même chapitre, section « Les passages : herméneutique, analyse, phénoménologie »)." },
           ],
         },
         { b: "h", t: "Les critiques internes" },
         {
           b: "cartes",
           items: [
-            { titre: "Wittgenstein contre lui-même", t: "Les *Recherches philosophiques* (1953) critiquent le *Tractatus* : il n'y a pas, sous le langage, une forme logique cachée et unique, mais des usages multiples (chapitre « La philosophie du langage ordinaire »)." },
-            { titre: "Quine contre l'analyse", t: "Si aucune vérité n'est vraie par le seul sens des mots, l'analyse conceptuelle perd son statut de savoir a priori : ses résultats deviennent révisables comme le reste de notre théorie (chapitre « Quine »)." },
-            { titre: "Rorty et le miroir", t: "*L'Homme spéculaire* (1979) met en cause l'image de l'esprit comme miroir de la nature, et avec elle l'idée d'une philosophie qui fonde les autres savoirs ; voir « Analytique et continentale », section « Derrida, Searle et Rorty : polémiques et ponts »." },
-            { titre: "La philosophie expérimentale", t: "Depuis les années 2000, des enquêtes montrent que des intuitions invoquées comme évidentes varient selon les personnes et les cultures (Weinberg, Nichols et Stich, 2001 ; Machery et ses collègues, 2004, sur un cas de Kripke). **Réponses** : les philosophes seraient des experts, dont les intuitions valent mieux ; ou bien les intuitions ne sont que des jugements ordinaires, à discuter comme les autres (Williamson). Chapitre « Les méthodes »." },
-            { titre: "La fin du tournant linguistique", t: "Timothy Williamson et la métaphysique contemporaine soutiennent que la plupart des questions philosophiques portent sur le monde, non sur les mots ou les concepts (voir « Les fondateurs », section « Le tournant linguistique »)." },
+            { titre: "Wittgenstein contre lui-même", t: "Les *Recherches philosophiques* (1953) critiquent le *Tractatus* : il n'y a pas, sous le langage, une forme logique cachée et unique, mais des usages multiples (« La philosophie du langage ordinaire : le second Wittgenstein, Ryle, Austin, Strawson, Grice », section « Le second Wittgenstein : décrire la grammaire, dissoudre les problèmes »)." },
+            { titre: "Quine contre l'analyse", t: "Si aucune vérité n'est vraie par le seul sens des mots, l'analyse conceptuelle perd son statut de savoir a priori : ses résultats deviennent révisables comme le reste de notre théorie (chapitre « Quine : les deux dogmes, le holisme et le naturalisme »)." },
+            { titre: "Rorty et le miroir", t: "*L'Homme spéculaire* (1979) met en cause l'image de l'esprit comme miroir de la nature, et avec elle l'idée d'une philosophie qui fonde les autres savoirs ; voir « Analytique et continentale : un clivage et ses passages », section « Derrida, Searle et Rorty : polémiques et ponts »." },
+            { titre: "La philosophie expérimentale", t: "Depuis les années 2000, des philosophes soumettent à des enquêtes les intuitions invoquées comme évidentes, et rapportent qu'elles varient selon les personnes et les cultures (Weinberg, Nichols et Stich, 2001, sur des cas de Gettier ; Machery et ses collègues, 2004, sur un cas de Kripke). Ces résultats restent discutés : pour les cas de Gettier, des études plus larges (Kim et Yuan, 2015 ; Machery et ses collègues, « Gettier Across Cultures », 2017) n'ont pas retrouvé la variation annoncée. **Réponses** : les philosophes seraient des experts, dont les intuitions valent mieux ; ou bien les intuitions ne sont que des jugements ordinaires, à discuter comme les autres (Williamson). Voir « Les méthodes : analyse, explication, intuitions, expériences de pensée », section « Les intuitions et la philosophie expérimentale »." },
+            { titre: "La fin du tournant linguistique", t: "Timothy Williamson et la métaphysique contemporaine soutiennent que la plupart des questions philosophiques portent sur le monde, non sur les mots ou les concepts (voir « Les fondateurs : Frege, Moore et Russell », section « Le tournant linguistique »)." },
           ],
         },
         {
           b: "piege",
           titre: "critiquer une période n'est pas critiquer une tradition",
           t: "Beaucoup de reproches visent une période (le positivisme logique, la philosophie d'Oxford des années 1950) et sont ensuite étendus à toute la tradition. Avant d'accepter ou de rejeter un reproche, demande : qui vise-t-il, à quelle époque, et vaut-il encore pour les autres ? C'est la question même de ce chapitre : si la tradition n'a pas d'essence commune, un reproche général a peu de chances de la toucher tout entière.",
-        },
-        {
-          b: "histoire",
-          titre: "l'affaire Gellner (1959)",
-          t: "Quand Gellner publie *Words and Things*, Gilbert Ryle, qui dirige la revue *Mind*, refuse d'en faire rendre compte, jugeant le livre injurieux ; Russell proteste dans le *Times*, et la querelle occupe la presse pendant des semaines. L'épisode montre qu'une tradition se définit aussi par ses disputes.",
         },
         {
           b: "retenir",
@@ -645,11 +645,11 @@ export const definitionsHistoire: Chapitre = {
       o("Parce que l'analyse est interdite en philosophie.", "Rien ne l'interdit ; la question est de savoir si elle définit la tradition."),
       o("Parce que la tradition ne compte que trois philosophes.", "Elle en compte des milliers ; c'est justement pourquoi une définition doit les couvrir."),
     ]),
-    qcm("d19", 3, ["methode", "analyse"], "Que dit le paradoxe de l'analyse (Langford, 1942) ?", [
-      o("Si l'analyse dit exactement la même chose que le concept analysé, elle n'apprend rien ; si elle dit autre chose, elle est fausse.", "C'est le dilemme posé à propos de Moore : comment une analyse peut-elle être à la fois exacte et instructive ?", true),
-      o("Toute analyse est contradictoire.", "Le paradoxe ne dit pas que les analyses se contredisent, mais qu'elles semblent ou triviales ou incorrectes."),
-      o("On ne peut analyser que des concepts simples.", "C'est l'inverse : on analyse des concepts complexes en concepts plus simples."),
-      o("Les analyses sont toujours plus longues que les concepts.", "Ce n'est pas un paradoxe, et ce n'est pas ce que dit Langford."),
+    qcm("d19", 3, ["methode", "analyse"], "Chez Descartes et chez Newton, qu'est-ce qui oppose l'analyse à la synthèse ?", [
+      o("L'analyse est une méthode de découverte, qui remonte de ce qu'on cherche aux principes ; la synthèse, une méthode d'exposition, qui redescend des principes aux conséquences.", "C'est le sens hérité des géomètres grecs (l'analyse régressive de Pappus), avant que Moore et Russell n'appliquent l'analyse aux concepts et aux propositions.", true),
+      o("L'analyse relève de l'expérience, la synthèse des mathématiques.", "Newton dit que les deux méthodes valent en mathématiques comme en philosophie naturelle ; ce qui les distingue, c'est le sens du parcours."),
+      o("L'analyse porte sur les mots, la synthèse sur les choses.", "C'est une confusion avec le tournant linguistique, bien plus tardif."),
+      o("Ce sont deux noms d'une même méthode.", "Elles parcourent le même chemin en sens inverse : l'une pour trouver, l'autre pour exposer."),
     ]),
     // ── style
     vf("d20", 1, ["style"], "Selon Dagfinn Føllesdal, le trait le plus distinctif de la philosophie analytique est le souci de l'argumentation et de la justification.", true, "C'est sa thèse : plus que des doctrines communes, les analytiques partagent l'exigence de donner des arguments explicites et de les examiner."),
@@ -708,11 +708,11 @@ export const definitionsHistoire: Chapitre = {
       explication: "Pour tout x, si x est un événement, il existe un y qui en est la cause. Attention à l'ordre des places : Cyx se lit « y est cause de x ».",
     },
     // ── doctrine
-    qcm("d28", 2, ["doctrine"], "Selon Michael Dummett, qu'est-ce qui distingue la philosophie analytique ?", [
-      o("La conviction qu'on rend compte philosophiquement de la pensée par le langage, et seulement ainsi.", "C'est le tournant linguistique pris comme critère de la tradition.", true),
-      o("Le refus de toute métaphysique.", "C'est la thèse du Cercle de Vienne, non le critère de Dummett."),
-      o("L'usage de l'anglais.", "Dummett insiste au contraire sur les origines allemandes et autrichiennes de la tradition."),
-      o("La croyance que la science explique tout.", "C'est une forme de naturalisme, que Dummett ne retient pas comme critère."),
+    qcm("d28", 2, ["doctrine"], "Le critère de Dummett (rendre compte de la pensée par le langage, et seulement ainsi) est une définition par la doctrine. Que faut-il pour la réfuter ?", [
+      o("Un seul philosophe analytique qui ne soutient pas cette thèse, comme Moore ou le premier Russell, qui analysent des propositions tenues pour indépendantes des mots.", "Une définition par la doctrine dit « tout philosophe analytique soutient D » : un seul contre-exemple suffit. Les objections propres à ce critère (Evans, Glock) sont discutées dans « Analytique et continentale : un clivage et ses passages ».", true),
+      o("Montrer que la thèse est fausse.", "Une tradition pourrait se définir par une thèse fausse que tous ses membres soutiendraient : ce qui réfute la définition, c'est un membre qui ne la soutient pas, non la fausseté de la thèse."),
+      o("Trouver de nombreux philosophes analytiques qui la soutiennent.", "Des cas favorables, si nombreux soient-ils, ne prouvent pas un énoncé universel ; ils ne le réfutent pas non plus."),
+      o("Montrer que Dummett n'était pas lui-même un philosophe analytique.", "Dummett est une figure de la tradition ; et la valeur d'une définition ne dépend pas de l'appartenance de son auteur."),
     ]),
     {
       id: "d29",
@@ -855,11 +855,11 @@ export const definitionsHistoire: Chapitre = {
       o("Qu'aucun philosophe analytique n'a jamais été scientiste.", "C'est faux, et on remplacerait une généralisation hâtive par une autre."),
     ]),
     // ── critiques-internes
-    qcm("d53", 3, ["critiques-internes"], "Que montrent les enquêtes de la philosophie expérimentale (Weinberg, Nichols et Stich, 2001) ?", [
-      o("Que des intuitions invoquées comme évidentes varient selon les personnes et les cultures.", "C'est une critique de l'usage des intuitions comme données ; les réponses invoquent l'expertise ou font des intuitions de simples jugements.", true),
-      o("Que les intuitions sont toujours fausses.", "Les enquêtes montrent une variation, non une fausseté systématique."),
-      o("Que la logique est une science expérimentale.", "Elles portent sur les intuitions philosophiques, non sur la logique."),
-      o("Que les philosophes n'ont pas d'intuitions.", "Ce n'est pas ce que montrent les enquêtes."),
+    qcm("d53", 3, ["critiques-internes"], "Quelle critique interne la philosophie expérimentale (Weinberg, Nichols et Stich, 2001) adresse-t-elle à la tradition ?", [
+      o("Elle met à l'épreuve, par des enquêtes, les intuitions que les philosophes invoquent comme évidentes, et soutient qu'elles peuvent varier selon les personnes et les cultures.", "C'est une critique de l'usage des intuitions comme données. Mais un résultat doit être répliqué : la variation culturelle annoncée en 2001 pour les cas de Gettier n'a pas été retrouvée par des études plus larges (Kim et Yuan, 2015 ; Machery et ses collègues, « Gettier Across Cultures », 2017).", true),
+      o("Elle a établi que l'intuition qu'on ne sait pas, dans les cas de Gettier, change d'une culture à l'autre.", "C'était le résultat annoncé en 2001 ; des études plus larges (Kim et Yuan, 2015 ; « Gettier Across Cultures », 2017) ne l'ont pas retrouvé : le verdict « il ne sait pas » paraît largement partagé. Ce n'est donc pas un fait acquis."),
+      o("Elle soutient que les intuitions sont toujours fausses.", "Les enquêtes portent sur la stabilité et la variation des intuitions, non sur une fausseté systématique."),
+      o("Elle remplace l'argument par le vote d'une majorité.", "Une enquête n'est pas un vote : elle met à l'épreuve une prémisse que le philosophe tenait pour évidente."),
     ]),
     vf("d54", 4, ["critiques-internes"], "La critique du *Tractatus* dans les *Recherches philosophiques* est une critique venue de l'extérieur de la tradition.", false, "Elle vient de Wittgenstein lui-même, qui critique sa première philosophie : c'est l'exemple même d'une critique interne."),
     qcm("d55", 5, ["critiques-internes", "methode"], "Si Quine a raison qu'aucun énoncé n'est vrai par le seul sens des mots, quelle conséquence en tirer pour l'analyse conceptuelle ?", [

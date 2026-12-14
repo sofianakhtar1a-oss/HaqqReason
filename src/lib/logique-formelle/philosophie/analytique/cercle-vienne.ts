@@ -63,7 +63,7 @@ export const cercleVienne: Chapitre = {
         {
           b: "rem",
           titre: "les noms du mouvement",
-          t: "« Cercle de Vienne » (*Wiener Kreis*) vient du titre du manifeste de 1929. « Positivisme logique » est forgé en anglais par Feigl et Albert Blumberg (1931). « Empirisme logique », que beaucoup ont préféré ensuite, couvre aussi le groupe de Berlin. « Néo-positivisme » rappelle la filiation de Comte et de Mach. Le mouvement n'était pas homogène : une aile « gauche » (Neurath, Carnap, Hahn, Frank), engagée socialement, physicaliste, sensible à la révision de tout énoncé, et une aile proche de Wittgenstein (Schlick, Waismann), attachée à des fondements de la connaissance.",
+          t: "« Cercle de Vienne » (*Wiener Kreis*) vient du titre du manifeste de 1929. « Positivisme logique » est forgé en anglais par Feigl et Albert Blumberg (1931). « Empirisme logique », que beaucoup ont préféré ensuite, désigne souvent la version plus libérale du programme, après l'abandon de la vérification concluante, et couvre aussi le groupe de Berlin. « Néo-positivisme » rappelle la filiation de Comte et de Mach. Le mouvement n'était pas homogène : une aile « gauche » (Neurath, Carnap, Hahn, Frank), engagée socialement, physicaliste, sensible à la révision de tout énoncé, et une aile proche de Wittgenstein (Schlick, Waismann), attachée à des fondements de la connaissance. Le mot « positivisme » a pris depuis un sens polémique : on l'emploie souvent, péjorativement, pour la thèse qu'il n'y a qu'une méthode, celle des sciences de la nature, valable aussi pour l'homme et la société, à quoi les antipositivistes opposent la discontinuité de l'humain et de la nature. C'est en ce sens que, dans la « querelle du positivisme » ouverte en 1961, Adorno puis Habermas visaient Popper, qui récusait pourtant l'étiquette (voir « Individualisme et holisme, explication et compréhension, valeurs », domaine « Philosophie des sciences », section « Valeurs, neutralité et engagement »).",
         },
         {
           b: "piege",
@@ -114,7 +114,7 @@ export const cercleVienne: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Une phrase peut être vraie de deux manières. « Tout célibataire est non marié » est vraie par le seul sens des mots : nul besoin d'enquêter sur les célibataires. « Il pleut à Vienne » est vraie, ou fausse, selon le temps qu'il fait : il faut regarder. L'empirisme logique fait de cette différence le cadre de toute connaissance.",
+          t: "Une phrase peut être vraie de deux manières. « Tout célibataire est non marié » est vraie par le seul sens des mots : nul besoin d'enquêter sur les célibataires. « Il pleut à Vienne » est vraie, ou fausse, selon le temps qu'il fait : il faut regarder. L'empirisme logique fait de cette différence le cadre de toute connaissance. Ce qui le distingue de l'empirisme de Locke et de Hume tient dans l'adjectif : il ne parle plus d'idées dans l'esprit, mais d'énoncés et de leur forme logique ; c'est un empirisme du langage.",
         },
         {
           b: "def",
@@ -161,7 +161,7 @@ export const cercleVienne: Chapitre = {
         },
         {
           b: "p",
-          t: "Carnap précise l'idée dans la *Syntaxe logique du langage* (1934) : la philosophie doit être remplacée par la **logique de la science**, c'est-à-dire l'analyse logique des concepts et des énoncés scientifiques, qu'il conçoit d'abord comme pure syntaxe, puis, après 1935, aussi comme sémantique. La tripartition syntaxe, sémantique, pragmatique (Morris, 1938 ; Carnap) est présentée dans la section « Dimensions syntaxique, sémantique, pragmatique » du chapitre « Prédication et prétention à la validité » (domaine « Philosophie du langage »), où l'on trouve aussi la critique de Panis (l'encadré « Les empiristes analytiques, ou la validité réduite à deux prétentions »).",
+          t: "Carnap précise l'idée dans la *Syntaxe logique du langage* (1934) : la philosophie doit être remplacée par la **logique de la science**, c'est-à-dire l'analyse logique des concepts et des énoncés scientifiques, qu'il conçoit d'abord comme pure syntaxe, puis, après 1935, aussi comme sémantique. Le programme veut ainsi ramener tout le contenu théorique de la science à deux composantes : la syntaxe logique, qui fixe les règles et les définitions, et l'expérience, consignée dans des énoncés protocolaires que les lois généralisent. Cette réduction sera peu à peu abandonnée (les sections suivantes disent pourquoi), et l'opposition du formel et de l'empirique cédera la place à celle du langage et de l'empirique : c'est la lecture que donne « L'épistémologie entre science et philosophie : Poincaré et l'amphibologie » (domaine « Philosophie des sciences », section « Cercle de Vienne, logique et naissance de l'épistémologie »). La tripartition syntaxe, sémantique, pragmatique (Morris, 1938 ; Carnap) est présentée dans la section « Dimensions syntaxique, sémantique, pragmatique » du chapitre « Prédication et prétention à la validité » (domaine « Philosophie du langage »), où l'on trouve aussi la critique de Panis (l'encadré « Les empiristes analytiques, ou la validité réduite à deux prétentions »).",
         },
         {
           b: "retenir",
@@ -197,7 +197,7 @@ export const cercleVienne: Chapitre = {
         {
           b: "histoire",
           titre: "d'où vient le critère",
-          t: "Il a des ancêtres : la fourchette de Hume (les relations d'idées et les questions de fait), le phénoménisme de Mach, la maxime pragmatique de Peirce (à ne pas confondre avec le critère : voir la section « Maxime pragmatique » du chapitre « Définir, nommer, employer les mots »). Sa forme vient des conversations de Wittgenstein avec Schlick et Waismann (1929-1930), des « Thèses » rédigées par Waismann, puis des articles de Schlick : « Positivisme et réalisme » (1932) et « Signification et vérification » (1936).",
+          t: "Il a des ancêtres : la fourchette de Hume (les relations d'idées et les questions de fait), le phénoménisme de Mach, la maxime pragmatique de Peirce (à ne pas confondre avec le critère : voir la section « Maxime pragmatique » du chapitre « Définir, nommer, employer les mots »). Il a aussi un cousin chez les physiciens : l'**opérationnalisme** de Percy Bridgman (*The Logic of Modern Physics*, 1927), pour qui un concept se définit par les opérations de mesure qui l'appliquent : une thèse sur les concepts et leur définition, plutôt que sur le sens des énoncés (voir la section « Positivisme, conventionnalisme et pragmatisme » du chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants »). Sa forme vient des conversations de Wittgenstein avec Schlick et Waismann (1929-1930), des « Thèses » rédigées par Waismann, puis des articles de Schlick : « Positivisme et réalisme » (1932) et « Signification et vérification » (1936).",
         },
         {
           b: "cartes",
@@ -226,7 +226,7 @@ export const cercleVienne: Chapitre = {
         {
           b: "rem",
           titre: "vérifiable n'est pas vrai, et sens n'est pas vérification",
-          t: "Un énoncé vérifiable peut être faux : « il pleut à Vienne » a un sens les jours de soleil. Le critère trie ce qui a un sens, non ce qui est vrai. Il ne faut pas non plus le confondre avec la thèse, plus faible, que le sens d'une phrase est donné par ses conditions de vérité : on peut connaître celles-ci sans pouvoir les constater (voir la remarque « conditions de vérité et vérifiabilité : deux choses » du chapitre « Sens, référence, vérité et signification »). L'antiréalisme de Dummett reprendra, sous une autre forme, le lien entre sens et vérification (section « Le sens, la vérité et la preuve » du chapitre « Prouver, c'est construire », logique « Logique intuitionniste »).",
+          t: "Un énoncé vérifiable peut être faux : « il pleut à Vienne » a un sens les jours de soleil. Le critère trie ce qui a un sens, non ce qui est vrai. Il ne faut pas non plus le confondre avec la thèse, plus faible, que le sens d'une phrase est donné par ses conditions de vérité : on peut connaître celles-ci sans pouvoir les constater (voir la remarque « conditions de vérité et vérifiabilité : deux choses » du chapitre « Sens, référence, vérité et signification »). L'antiréalisme de Dummett reprendra, sous une autre forme, le lien entre sens et vérification (section « Le sens, la vérité et la preuve » du chapitre « Prouver, c'est construire », logique « Logique intuitionniste »). Ne confonds pas davantage le critère avec la théorie pragmatiste de la vérité (pour William James, est vrai ce qui réussit à l'épreuve de l'expérience), ni avec la logique inductive que Carnap construira plus tard (*Logical Foundations of Probability*, 1950) : le critère dit si un énoncé a un sens ; la logique inductive mesure jusqu'à quel point des données confirment une hypothèse qui en a un.",
         },
         {
           b: "retenir",
@@ -348,7 +348,7 @@ export const cercleVienne: Chapitre = {
           items: [
             { titre: "La première prémisse", t: "C'est le critère de vérification lui-même. Il n'est ni analytique ni vérifiable, et ses versions successives admettent trop ou trop peu (voir la section « Les difficultés logiques du critère »)." },
             { titre: "La seconde prémisse", t: "Elle suppose qu'aucun énoncé métaphysique ou théologique n'a de conséquence contrôlable. Les théologiens répondent que les énoncés sur Dieu ont des conséquences, et que le sens des noms divins se fixe souvent par leurs effets (voir la remarque « ce que le débat apporte à la théologie » et la section « Noms divins et véracité de la parole divine » du chapitre « Sens, référence, vérité et signification »)." },
-            { titre: "La lecture de Heidegger", t: "Pour Heidegger, le Néant n'est justement pas un étant ; sa question porte sur l'être de l'étant, que la quantification présuppose sans l'interroger. Carnap aurait analysé une phrase en lui prêtant une ontologie qu'elle conteste. Heidegger a répondu aux reproches d'« illogisme » dans la postface de 1943 à sa leçon ; Michael Friedman (*A Parting of the Ways*, 2000) a reconstitué le différend." },
+            { titre: "La lecture de Heidegger", t: "Pour Heidegger, le Néant n'est justement pas un étant ; sa question porte sur l'être de l'étant, que la quantification présuppose sans l'interroger. Carnap aurait analysé une phrase en lui prêtant une ontologie qu'elle conteste. Heidegger a répondu aux reproches d'« illogisme » dans la postface de 1943 à sa leçon ; Michael Friedman (*A Parting of the Ways*, 2000) a reconstitué le différend. Ce que Heidegger lui-même appelle « métaphysique » est présenté dans « Analytique et continentale : un clivage et ses passages » (section « Davos (1929) : la dispute sur Kant et la séparation des chemins »)." },
             { titre: "Formaliser n'est pas juger du sens", t: "Qu'une phrase ne passe pas dans un langage formel ne prouve pas qu'elle n'a pas de sens : la métaphore et l'implicite n'y passent pas non plus. Cette objection, formulée par un glossaire de métaphysique (Alphonse, 2004), est discutée dans la section « Positivisme logique et critique de la métaphysique » du chapitre « Sens, référence, vérité et signification »." },
           ],
         },
@@ -457,6 +457,11 @@ export const cercleVienne: Chapitre = {
           b: "p",
           t: "Reste l'objection la plus connue : l'énoncé « un énoncé n'a de sens que s'il est analytique ou vérifiable » n'est ni analytique ni vérifiable. S'il est vrai, il est dénué de sens. Carnap et Ayer répondent que le critère n'est pas une affirmation, mais une **proposition** (au sens d'une offre) : une définition de « signification cognitive », ou l'explication d'une notion floue, que l'on juge à ses fruits. La réponse est cohérente ; elle a un coût : celui qui refuse la proposition ne commet aucune faute, et le métaphysicien peut décliner l'offre. La même objection est examinée, sous d'autres angles, dans les chapitres « Sens, référence, vérité et signification » et « Science et philosophie : querelle, autonomisation, apports ».",
         },
+        { b: "h", t: "Comprendre avant de vérifier" },
+        {
+          b: "p",
+          t: "Une autre objection vise la formule même du critère. Pour savoir si un énoncé est vérifiable, il faut déjà le comprendre : on ne cherche pas comment contrôler une suite de mots qu'on n'entend pas. « Les anges existent » se comprend, et c'est parce qu'on la comprend qu'on peut se demander si une expérience la contrôlerait. Le sens précéderait donc la vérification, au lieu de se confondre avec elle. Schlick répond (« Signification et vérification », 1936) que comprendre un énoncé, c'est justement connaître les règles de son emploi, donc savoir dans quelles circonstances il serait vrai : la vérifiabilité n'est pas une enquête qui vient après la compréhension, elle est inscrite dans ces règles. La réplique déplace la question sans la clore : que veut dire savoir « en principe » ce qui vérifierait « les anges existent » ? C'est sur ce terrain que répondent les théologiens (voir plus bas la remarque « ce que le débat apporte à l'apologétique »).",
+        },
         {
           b: "piege",
           titre: "une critique n'en efface pas une autre",
@@ -469,6 +474,7 @@ export const cercleVienne: Chapitre = {
             "Le critère accepte S ∨ N (ou S ∧ N) avec N dénué de sens, et ne traite pas un énoncé et sa négation de la même façon.",
             "Le critère d'Ayer (1936) admet tout énoncé ; sa version de 1946 aussi, d'après Church (1949).",
             "Auto-application : le critère n'est ni analytique ni vérifiable ; on peut en faire une proposition, au prix de son autorité.",
+            "Comprendre avant de vérifier : pour Schlick, comprendre un énoncé, c'est déjà savoir ce qui le vérifierait.",
           ],
         },
       ],
@@ -528,7 +534,7 @@ export const cercleVienne: Chapitre = {
         },
         {
           b: "p",
-          t: "Les suites du programme (les termes dispositionnels comme « soluble », les énoncés de réduction de 1936-1937, l'épistémologie naturalisée de Quine) sont exposées dans la section « Positivisme logique, Cercle de Vienne, Carnap et Quine » du chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » (domaine « Philosophie des sciences »).",
+          t: "Les suites du programme (les termes dispositionnels comme « soluble », les énoncés de réduction de 1936-1937, l'épistémologie naturalisée de Quine) sont exposées dans la section « Positivisme logique, Cercle de Vienne, Carnap et Quine » du chapitre « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants » (domaine « Philosophie des sciences »). Les dispositions, que l'empirisme logique tenait pour suspectes (« ce vase est fragile » n'est ni analytique ni vérifiable tant qu'il ne se brise pas), sont revenues avec le déclin du mouvement : voir la remarque « le retour des dispositions » dans « La métaphysique analytique : renaissance, méthodes et critiques » (section « Les catégories : le carré ontologique de Lowe »).",
         },
         { b: "h", t: "Réalisme ou idéalisme ? Un pseudo-problème" },
         {
@@ -681,14 +687,14 @@ export const cercleVienne: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Hans Reichenbach (1891-1953)", t: "*Relativité et connaissance a priori* (1920), *Philosophie de l'espace et du temps* (1928), *Expérience et prédiction* (1938), *L'avènement de la philosophie scientifique* (1951). Exilé à Istanbul en 1933, puis à Los Angeles en 1938. Thèses : un a priori « relativisé » (des principes constitutifs qui changent avec les théories) ; des définitions de coordination qui fixent la géométrie physique ; une théorie probabiliste de la signification et une justification pragmatique de l'induction." },
-            { titre: "Carl Gustav Hempel (1905-1997)", t: "Formé à Berlin, émigré en Belgique (1934) puis aux États-Unis (1937). Le paradoxe des corbeaux (1945), le modèle déductif-nomologique de l'explication (avec Paul Oppenheim, 1948), la critique du critère de signification (1950, 1951). Voir les chapitres « Induction, abduction, confirmation et probabilité » et « Individualisme et holisme, explication et compréhension, valeurs »." },
+            { titre: "Hans Reichenbach (1891-1953)", t: "*Relativité et connaissance a priori* (1920), *Philosophie de l'espace et du temps* (1928), *Expérience et prédiction* (1938), *L'avènement de la philosophie scientifique* (1951). Exilé à Istanbul en 1933, puis à Los Angeles en 1938. Thèses : un a priori « relativisé » (des principes constitutifs qui changent avec les théories) ; des définitions de coordination qui fixent la géométrie physique ; une part de convention dans la simultanéité à distance (Einstein pose que la lumière met le même temps à l'aller et au retour, ce que l'expérience n'impose pas ; la thèse est discutée depuis, notamment par David Malament en 1977) ; une théorie probabiliste de la signification et une justification pragmatique de l'induction (sur le problème lui-même, voir la section « Le problème de l'induction : Hume, Mill, Wittgenstein » du chapitre « Induction, abduction, confirmation et probabilité »)." },
+            { titre: "Carl Gustav Hempel (1905-1997)", t: "Formé à Berlin, émigré en Belgique (1934) puis aux États-Unis (1937). Le paradoxe des corbeaux (1945), le modèle déductif-nomologique de l'explication (avec Paul Oppenheim, 1948), la critique du critère de signification (1950, 1951). Voir les chapitres « Induction, abduction, confirmation et probabilité » et « Individualisme et holisme, explication et compréhension, valeurs » (section « Expliquer et comprendre »)." },
             { titre: "Kurt Grelling (1886-1942)", t: "Logicien du paradoxe qui porte son nom (« hétérologique ») ; il meurt déporté à Auschwitz. Voir « Les paradoxes des ensembles » dans la logique « Paradoxes et vérité »." },
           ],
         },
         {
           b: "p",
-          t: "Reichenbach a donné son nom à une distinction devenue classique : le **contexte de découverte** (comment une idée vient au savant, affaire de psychologie et d'histoire) et le **contexte de justification** (ce qui la fonde, affaire de logique), dans *Expérience et prédiction* (1938). Elle est discutée dans le chapitre « Réfutabilité, démarcation et critique de la falsification » (domaine « Philosophie des sciences ») et dans « Qu'est-ce que la philosophie de l'esprit ? ». Contre la vérification concluante, il soutient que le sens d'un énoncé se mesure par son **poids** probabiliste : un énoncé a un sens s'il est possible de lui attribuer un degré de probabilité à partir de l'expérience.",
+          t: "Reichenbach a donné son nom à une distinction devenue classique : le **contexte de découverte** (comment une idée vient au savant, affaire de psychologie et d'histoire) et le **contexte de justification** (ce qui la fonde, affaire de logique), dans *Expérience et prédiction* (1938). Elle est discutée dans le chapitre « Réfutabilité, démarcation et critique de la falsification » (domaine « Philosophie des sciences ») et dans « Qu'est-ce que la philosophie de l'esprit ? ». Elle sépare la science comme corps de résultats justifiés, seul objet de la philosophie des sciences selon l'empirisme logique, et la science comme pratique de recherche (choix des problèmes et des instruments, intuitions, contraintes sociales), laissée à la psychologie et à l'histoire. C'est cette mise à l'écart de l'histoire que Kuhn et ses lecteurs reprocheront au mouvement (voir plus bas l'intertitre « Déclin et héritage »). Contre la vérification concluante, il soutient que le sens d'un énoncé se mesure par son **poids** probabiliste : un énoncé a un sens s'il est possible de lui attribuer un degré de probabilité à partir de l'expérience.",
         },
         { b: "h", t: "Ayer : l'empirisme logique en anglais" },
         {
@@ -713,25 +719,25 @@ export const cercleVienne: Chapitre = {
         { b: "h", t: "La réponse de Popper" },
         {
           b: "p",
-          t: "Karl Popper, Viennois, proche du Cercle sans en être membre, publie en 1934 la *Logik der Forschung* dans une collection du Cercle. Il en conteste deux points. D'abord, la vérification est impossible pour les lois universelles, alors qu'une seule observation contraire les réfute : la marque de la science est la **falsifiabilité**. Ensuite, et surtout, ce n'est pas un critère de **sens** mais de **démarcation** : un énoncé métaphysique peut être parfaitement sensé, et même fécond, sans être scientifique. Popper attaque aussi l'induction, que le Cercle cherchait à sauver par la probabilité. Ces thèses sont exposées en détail dans le chapitre « Réfutabilité, démarcation et critique de la falsification » (sections « Popper : conjectures, réfutations, asymétrie vérification/falsification » et « Le problème de la démarcation et la pseudo-science ») ; la vérisimilitude, dans « Progrès, vérisimilitude et démonstration dialectique » ; le rationalisme critique et sa justification, dans l'intertitre « Albert, Popper, Apel : le faillibilisme peut-il se justifier ? » du chapitre « Finitude cognitive et faillibilisme ».",
+          t: "Karl Popper, Viennois, proche du Cercle sans en être membre, publie en 1934 la *Logik der Forschung* dans une collection du Cercle. Il en conteste deux points. D'abord, la vérification est impossible pour les lois universelles, alors qu'une seule observation contraire les réfute : la marque de la science est la **falsifiabilité**. Ensuite, et surtout, ce n'est pas un critère de **sens** mais de **démarcation** : un énoncé métaphysique peut être parfaitement sensé, et même fécond, sans être scientifique. Popper attaque aussi l'induction, que le Cercle cherchait à sauver par la probabilité. Ces thèses sont exposées en détail dans le chapitre « Réfutabilité, démarcation et critique de la falsification » (sections « Popper : conjectures, réfutations, asymétrie vérification/falsification » et « Le problème de la démarcation et la pseudo-science ») ; la vérisimilitude, dans « Progrès, vérisimilitude et démonstration dialectique » ; le rationalisme critique et sa justification, dans l'intertitre « Albert, Popper, Apel : le faillibilisme peut-il se justifier ? » du chapitre « Finitude cognitive et faillibilisme » ; la lecture sociologique d'Ernest Gellner (la science comme institution d'une société ouverte, chez Popper, ou d'une communauté soumise à un paradigme, chez Kuhn), dans la section « Gellner : sociologisation de la science, Popper et Kuhn » du chapitre « Les sciences sociales sont-elles des sciences ? Scientificité, objectivité et société ».",
         },
         { b: "h", t: "Déclin et héritage" },
         {
           b: "p",
-          t: "Carnap n'a jamais cessé de transformer le programme. Dans la *Syntaxe logique du langage* (1934), il énonce le **principe de tolérance** : chacun est libre de construire la forme de langage qu'il veut, pourvu qu'il en donne les règles ; « en logique, il n'y a pas de morale » (*In der Logik gibt es keine Moral*). Sous l'influence de Tarski, qui présente sa théorie de la vérité au congrès de Paris de 1935, il ajoute la sémantique à la syntaxe (*Introduction à la sémantique*, 1942). Dans « Empirisme, sémantique et ontologie » (1950), il distingue les questions **internes** à un cadre linguistique (« y a-t-il un nombre premier entre 10 et 20 ? ») et les questions **externes** (« les nombres existent-ils ? »), qui ne sont pas théoriques mais pratiques : faut-il adopter ce cadre ? La tolérance et ce débat avec Quine sont exposés dans le chapitre « Quine : les deux dogmes, le holisme et le naturalisme » (section « Le débat avec Carnap : cadres linguistiques, questions internes et externes ») ; la métaontologie qui en est sortie, dans le chapitre « La métaphysique analytique : renaissance, méthodes et critiques ».",
+          t: "Carnap n'a jamais cessé de transformer le programme. Dans la *Syntaxe logique du langage* (1934), il énonce le **principe de tolérance** : chacun est libre de construire la forme de langage qu'il veut, pourvu qu'il en donne les règles ; « en logique, il n'y a pas de morale » (*In der Logik gibt es keine Moral*). Sous l'influence de Tarski, qui présente sa théorie de la vérité au congrès de Paris de 1935, il ajoute la sémantique à la syntaxe (*Introduction à la sémantique*, 1942). En 1950 enfin (« Empirisme, sémantique et ontologie »), il fait des questions d'existence posées hors de tout cadre linguistique des choix pratiques, non des questions théoriques. La tolérance est exposée dans le chapitre « Quine : les deux dogmes, le holisme et le naturalisme » (section « Analytique et synthétique : de Kant à Carnap »), le texte de 1950 et la réponse de Quine dans la section « Le débat avec Carnap : cadres linguistiques, questions internes et externes » du même chapitre ; la métaontologie qui en est sortie, dans « La métaphysique analytique : renaissance, méthodes et critiques » (section « La métaontologie : Carnap, Quine et leurs héritiers »).",
         },
         {
           b: "cartes",
           items: [
             { titre: "Quine (1951)", t: "« Les deux dogmes de l'empirisme » attaque la distinction de l'analytique et du synthétique et l'idée qu'un énoncé isolé a son contenu empirique : voir le chapitre « Quine : les deux dogmes, le holisme et le naturalisme » de ce domaine." },
-            { titre: "La critique de la « conception reçue »", t: "Putnam (« Ce que les théories ne sont pas », 1962) conteste la séparation nette des termes d'observation et des termes théoriques ; Kuhn (1962) fait entrer l'histoire dans l'évaluation des théories. Le modèle de la théorie comme système axiomatique interprété par l'observation perd son autorité." },
+            { titre: "La critique de la « conception reçue »", t: "La « conception reçue » des théories, dont Carnap donne une forme achevée en 1956, distingue un langage d'observation, un langage théorique (« électron », « champ ») et des règles de correspondance qui relient le second au premier. Hanson (1958) soutient que toute observation est déjà chargée de théorie ; Putnam (« Ce que les théories ne sont pas », 1962) conteste la séparation nette des termes d'observation et des termes théoriques ; Kuhn (1962) fait entrer l'histoire dans l'évaluation des théories (voir « Paradigmes, incommensurabilité et choix des théories », section « Kuhn : science normale, crise, révolution »). Le modèle de la théorie comme système axiomatique interprété par l'observation perd son autorité, et la question du statut des entités théoriques devient celle du réalisme scientifique (voir « Qu'est-ce que l'épistémologie ? Définitions, histoire et grands courants », section « Réalisme scientifique et instrumentalisme »)." },
             { titre: "Un verdict", t: "En 1967, l'historien de la philosophie John Passmore écrit dans une encyclopédie que le positivisme logique est mort, autant qu'un mouvement philosophique peut l'être." },
             { titre: "Une réhabilitation", t: "Depuis les années 1990, des historiens (Michael Friedman, Alan Richardson, Thomas Uebel ; l'Institut Wiener Kreis, fondé à Vienne en 1991) montrent un mouvement plus divers et plus subtil que sa caricature : néokantisme de Carnap, aile « gauche » engagée, sens de la tolérance." },
           ],
         },
         {
           b: "p",
-          t: "L'héritage est considérable : la philosophie des sciences comme discipline, avec ses revues et ses chaires ; l'usage des méthodes formelles en philosophie ; l'**explication** de concepts au sens de Carnap (voir la section « Définir en construisant le concept » du chapitre « Définir, nommer, employer les mots », et le chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée » de ce domaine) ; une exigence de clarté que même ses adversaires ont reprise. Le Cercle a perdu sur son critère ; il a gagné sur sa méthode.",
+          t: "L'héritage est considérable : la philosophie des sciences comme discipline, avec ses revues et ses chaires ; l'usage des méthodes formelles en philosophie ; l'**explication** de concepts au sens de Carnap (voir la section « Définir en construisant le concept » du chapitre « Définir, nommer, employer les mots », et le chapitre « Les méthodes : analyse, explication, intuitions, expériences de pensée » de ce domaine) ; une exigence de clarté que même ses adversaires ont reprise. Le Cercle a perdu sur son critère ; il a gagné sur sa méthode. En français, on lira Pierre Jacob, *L'empirisme logique, ses antécédents, ses critiques* (1980), et l'anthologie qu'il a dirigée, *De Vienne à Cambridge* (1980), ainsi que Gilles-Gaston Granger, *La vérification* (1992).",
         },
         {
           b: "retenir",
@@ -1258,12 +1264,12 @@ export const cercleVienne: Chapitre = {
       niveau: 5,
       notions: ["heritage"],
       type: "qcm",
-      question: "Que distingue Carnap dans « Empirisme, sémantique et ontologie » (1950) ?",
+      question: "On dit que le Cercle de Vienne « a perdu sur son critère et gagné sur sa méthode ». Que veut-on dire ?",
       options: [
-        o("Les questions internes à un cadre linguistique, qui se tranchent par la logique ou l'expérience, et les questions externes sur le cadre lui-même, qui sont des choix pratiques.", "« Y a-t-il un nombre premier entre 10 et 20 ? » est interne ; « les nombres existent-ils ? », externe : faut-il adopter le langage des nombres ?", true),
-        o("Les énoncés vrais et les énoncés faux.", "La distinction porte sur deux sortes de questions, non sur des valeurs de vérité."),
-        o("Le contexte de découverte et le contexte de justification.", "C'est la distinction de Reichenbach."),
-        o("La vérifiabilité forte et la vérifiabilité faible.", "C'est Ayer."),
+        o("Aucune formulation précise du critère de vérification n'a résisté aux objections, mais l'analyse logique, l'explication des concepts, les méthodes formelles et la philosophie des sciences comme discipline sont restées.", "C'est le bilan de la dernière section : l'échec du critère (Hempel, Church, Quine) n'efface pas l'héritage de méthode.", true),
+        o("Le critère a été démontré vrai, mais la méthode a été abandonnée.", "C'est l'inverse : le critère n'a pas tenu, la méthode a survécu."),
+        o("Le Cercle a gagné son combat contre la métaphysique, qui a disparu de la philosophie analytique.", "La métaphysique est redevenue un domaine central de la tradition depuis les années 1970 (chapitre « La métaphysique analytique : renaissance, méthodes et critiques »)."),
+        o("Le Cercle a renoncé à la logique pour l'histoire des sciences.", "C'est Kuhn qui fait entrer l'histoire dans la philosophie des sciences ; le Cercle reste attaché à l'analyse logique."),
       ],
     },
     {
@@ -1361,6 +1367,41 @@ export const cercleVienne: Chapitre = {
         o("Il faut tolérer la métaphysique comme une science.", "La tolérance porte sur les langages et les logiques, non sur la métaphysique."),
         o("Toutes les opinions sont également vraies.", "Ce n'est pas un relativisme de la vérité : à l'intérieur d'un langage, les règles décident."),
         o("Il faut être tolérant avec les erreurs de calcul.", "Sans rapport avec le principe."),
+      ],
+    },
+    {
+      id: "v54",
+      niveau: 4,
+      notions: ["verification"],
+      type: "qcm",
+      question: "Quelle objection vise la formule « le sens d'un énoncé est la méthode de sa vérification », et que répond Schlick ?",
+      options: [
+        o("Pour savoir comment vérifier un énoncé, il faut déjà le comprendre ; Schlick répond que comprendre, c'est connaître les règles d'emploi des mots, donc savoir ce qui vérifierait l'énoncé en principe.", "L'objection place le sens avant la vérification ; la réponse de Schlick (1936) fait de la vérifiabilité une affaire de règles, non d'enquête.", true),
+        o("Le critère n'est lui-même ni analytique ni vérifiable ; Schlick répond que c'est une loi de la nature.", "L'auto-application est une autre objection ; Carnap et Ayer y répondent en faisant du critère une proposition, non une loi."),
+        o("Les lois universelles ne sont pas vérifiables ; Schlick répond qu'elles sont analytiques.", "C'est l'objection des lois ; Schlick y répond en faisant des lois des règles pour former des énoncés, non des vérités analytiques."),
+        o("Le critère rend tout énoncé vérifiable ; Schlick répond par le critère d'Ayer.", "C'est l'objection faite au critère d'Ayer lui-même (Church, 1949)."),
+      ],
+    },
+    {
+      id: "v55",
+      niveau: 2,
+      notions: ["heritage"],
+      type: "vraifaux",
+      affirmation: "Dans la « querelle du positivisme » ouverte en 1961, Adorno puis Habermas visaient surtout Popper, qui récusait pourtant l'étiquette de positiviste.",
+      juste: true,
+      pourquoi: "Le mot y prend son sens polémique : la thèse d'une méthode unique, celle des sciences de la nature, valable aussi pour les sciences de l'homme. Popper, critique du Cercle, ne se disait pas positiviste.",
+    },
+    {
+      id: "v56",
+      niveau: 4,
+      notions: ["berlin"],
+      type: "qcm",
+      question: "Selon Reichenbach (*Philosophie de l'espace et du temps*, 1928), qu'est-ce qui relève d'une convention dans la simultanéité à distance ?",
+      options: [
+        o("Que la lumière mette le même temps à l'aller et au retour : Einstein le pose pour synchroniser des horloges éloignées, mais l'expérience ne l'impose pas.", "C'est un exemple de définition de coordination ; la thèse de la conventionnalité est discutée depuis (Malament, 1977).", true),
+        o("La durée d'un aller et retour de la lumière.", "Elle se mesure avec une seule horloge : ce n'est pas une convention."),
+        o("L'existence même de l'espace et du temps.", "Reichenbach ne tient pas l'espace-temps pour une convention ; seules certaines coordinations le sont."),
+        o("Toutes les lois de la physique.", "La thèse est locale : elle porte sur des définitions de coordination, non sur le contenu empirique des lois."),
       ],
     },
   ],
