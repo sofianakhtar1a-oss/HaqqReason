@@ -6,10 +6,11 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 
 ## Totaux
 
-24 fiches ; éléments : PRÉSENT 2332, PARTIEL 267, ABSENT 111, AILLEURS 166, illisibles 20.
+25 fiches ; éléments : PRÉSENT 2332, PARTIEL 267, ABSENT 111, AILLEURS 199, illisibles 20.
 
 ## Par fiche
 
+- A-philosophie-du-language-comp-1 : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 33
 - L-argu-1 : PRÉSENT 117, PARTIEL 7, ABSENT 0, AILLEURS 0
 - L-dialectique-hall-open-scienc-1 : PRÉSENT 14, PARTIEL 1, ABSENT 1, AILLEURS 31
 - L-epist-1 : PRÉSENT 25, PARTIEL 5, ABSENT 0, AILLEURS 22
@@ -46,7 +47,7 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - mereologie : PRÉSENT 125, PARTIEL 14, ABSENT 11, AILLEURS 0
 - verifacteurs : PRÉSENT 0, PARTIEL 1, ABSENT 0, AILLEURS 0
 - argumentation : PRÉSENT 314, PARTIEL 33, ABSENT 9, AILLEURS 15
-- analytique : PRÉSENT 5, PARTIEL 2, ABSENT 12, AILLEURS 34
+- analytique : PRÉSENT 5, PARTIEL 2, ABSENT 12, AILLEURS 67
 - autres : AILLEURS : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
 - autres : analytique non (didactique) : PRÉSENT 0, PARTIEL 0, ABSENT 1, AILLEURS 1
 - autres : conditionnelle : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
