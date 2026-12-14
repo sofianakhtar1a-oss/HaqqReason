@@ -145,7 +145,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "p",
-          t: "**Ibn Sīnā** (Avicenne, 980-1037) donne à la modalité une portée métaphysique. Avant lui, al-Fārābī (mort en 950) avait commenté le *De l'interprétation*, y compris son chapitre 9 sur les futurs contingents. Dans le *Shifāʾ* et les *Ishārāt*, il distingue trois modes d'être : le **nécessaire** (*wājib*, واجب), le **possible** (*mumkin*, ممكن) et l'**impossible** (*mumtaniʿ*, ممتنع). Il en déduit que tout ce qui existe est ou bien nécessaire par soi, ou bien possible par soi. Un être possible par soi, quand il existe, n'existe que parce qu'une cause le rend nécessaire : il est alors **nécessaire par un autre**. Il en tire une preuve de l'existence d'un être **nécessaire par soi** (*wājib al-wujūd*, واجب الوجود), qui met fin à la chaîne des causes. Cette preuve, dite de la contingence, est reprise et discutée au chapitre « Les arguments modaux ».",
+          t: "**Ibn Sīnā** (Avicenne, 980-1037) donne à la modalité une portée métaphysique. Avant lui, al-Fārābī (mort en 950) avait commenté le *De l'interprétation*, y compris son chapitre 9 sur les futurs contingents. Dans le *Shifāʾ* et les *Ishārāt*, il distingue trois modes d'être : le **nécessaire** (*wājib*), le **possible** (*mumkin*) et l'**impossible** (*mumtaniʿ*). Il en déduit que tout ce qui existe est ou bien nécessaire par soi, ou bien possible par soi. Un être possible par soi, quand il existe, n'existe que parce qu'une cause le rend nécessaire : il est alors **nécessaire par un autre**. Il en tire une preuve de l'existence d'un être **nécessaire par soi** (*wājib al-wujūd*, « le nécessaire d'existence »), qui met fin à la chaîne des causes. Cette preuve, dite de la contingence, est reprise et discutée au chapitre « Les arguments modaux ».",
         },
         {
           b: "cartes",
@@ -194,9 +194,9 @@ export const histoire: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Contingent = possible (XIIᵉ siècle)", t: "*Possibile* et *contingens* traduisent *dunaton* et *endechomenon* et sont synonymes : le possible **unilatéral**, « non impossible », dans la ligne de Théophraste." },
-            { titre: "Contingent bilatéral", t: "Certains auteurs opposent peu à peu *possibile* (unilatéral) à *contingens* (« peut être et peut ne pas être », bilatéral). La *Dialectica monacensis* (fin du XIIᵉ siècle) donne les deux acceptions du mot ; Occam (XIVᵉ siècle) emploie ainsi les deux termes." },
-            { titre: "Contingent = non nécessaire", t: "*Contingens* devient la simple négation du nécessaire : « il est contingent que $p$ » équivaut à « il est possible que non-$p$ » ($◇¬p$). Guillaume de Shyreswood et Pierre d'Espagne (XIIIᵉ siècle) en sont des témoins, et c'est le sens qui s'impose dans le carré médiéval (nécessaire et impossible en haut, possible et contingent en bas)." },
+            { titre: "Contingent = possible (XIIᵉ et XIIIᵉ siècles)", t: "*Possibile* et *contingens* traduisent *dunaton* et *endechomenon* et sont d'ordinaire synonymes : tous deux désignent le possible **unilatéral**, « non impossible », dans la ligne de Théophraste. On le voit dans le carré des modalités de trois traités anonymes de la fin du XIIᵉ siècle, la *Logica « Ut dicit »*, la *Logica « Cum sit nostra »* et la *Dialectica monacensis* (édités par L. M. de Rijk dans sa *Logica modernorum*), puis, au XIIIᵉ siècle, chez Guillaume de Shyreswood (ou Sherwood) et chez Pierre d'Espagne." },
+            { titre: "Contingent bilatéral", t: "Certains auteurs opposent déjà *possibile* (unilatéral) à *contingens* (« peut être et peut ne pas être », bilatéral). L'auteur de la *Dialectica monacensis* donne les deux acceptions du mot ; au XIVᵉ siècle, Occam réserve nettement *possibile* à l'unilatéral et *contingens* au bilatéral." },
+            { titre: "Contingent = non nécessaire", t: "Peu à peu, *contingens* devient la simple négation du nécessaire : « il est contingent que $p$ » équivaut à « il est possible que non-$p$ » ($◇¬p$). Le carré prend alors la forme qu'on lui connaît : nécessaire et impossible en haut, possible et contingent en bas. Leibniz, lecteur des scolastiques, le reproduit vers 1671-1672 dans ses ébauches des *Elementa juris naturalis*, et la plupart des auteurs modernes ont adopté cette terminologie." },
           ],
         },
         {
@@ -232,7 +232,7 @@ export const histoire: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Au XIXᵉ siècle, Boole, Frege et leurs successeurs font de la logique un calcul. L'implication qu'on y met, celle du connecteur $→$, a des conséquences curieuses : une proposition fausse implique n'importe quoi, et une proposition vraie est impliquée par n'importe quoi. Ces traits, que le chapitre « Les connecteurs, un par un » a vus, sont appelés les paradoxes de l'implication matérielle. Le logicien écossais **Hugh MacColl** (1837-1909) s'en préoccupe déjà, en proposant une implication plus forte, liée au possible.",
+          t: "Au XIXᵉ siècle, Boole, Frege et leurs successeurs font de la logique un calcul. L'implication qu'on y met, celle du connecteur $→$, a des conséquences curieuses : une proposition fausse implique n'importe quoi, et une proposition vraie est impliquée par n'importe quoi. Ces traits, que le chapitre « Les connecteurs, un par un » a vus, sont appelés les paradoxes de l'implication matérielle. Le logicien écossais **Hugh MacColl** (1837-1909) s'en préoccupe déjà. Dans ses articles « Symbolical Reasoning » (revue *Mind*, à partir de 1880), puis dans *Symbolic Logic and its Applications* (1906), il est le premier à faire entrer les modalités dans un calcul symbolique : il classe les énoncés en **certains**, **impossibles** et **variables** (ni certains ni impossibles : nos contingents), et il définit « A implique B » comme l'impossibilité d'avoir A sans B. C'est déjà, sous une autre forme, l'idée de l'implication stricte.",
         },
         {
           b: "p",
@@ -250,7 +250,7 @@ export const histoire: Chapitre = {
           b: "histoire",
           titre: "après Lewis : d'autres présentations",
           t: [
-            "L'impulsion de Lewis est suivie par d'autres présentations. Gödel (1933) montre qu'on peut prendre $□$ comme primitive et qu'une axiomatisation de S4 permet d'interpréter la logique intuitionniste (« $□p$ » se lit « $p$ est démontrable »). Feys (1937) puis von Wright (1951) isolent le système T, plus faible que S4. Ruth Barcan (1946) construit la première logique modale du premier ordre. Dès 1920, Łukasiewicz avait proposé une logique à trois valeurs dont la troisième, « possible », devait accueillir les futurs contingents d'Aristote.",
+            "L'impulsion de Lewis est suivie par d'autres présentations. Gödel (1933) se sert d'une axiomatisation de S4 où $□$ est primitive (voir l'encart suivant) pour interpréter la logique intuitionniste : « $□p$ » s'y lit « $p$ est démontrable ». Feys (1937) puis von Wright (1951) isolent le système T, plus faible que S4. Ruth Barcan (1946) construit la première logique modale du premier ordre. Dès 1920, Łukasiewicz avait proposé une logique à trois valeurs dont la troisième, « possible », devait accueillir les futurs contingents d'Aristote.",
             "Dans la foulée, McKinsey et Tarski (1944-1948) donnent à S4 une interprétation en topologie : $□$ y désigne l'intérieur d'un ensemble, et $◇$ son adhérence. Cette variété d'interprétations est un premier signe que le cadre est plus général que l'implication.",
           ],
         },
@@ -258,7 +258,7 @@ export const histoire: Chapitre = {
           b: "histoire",
           titre: "Gödel (1932) : prendre □ comme primitif",
           t: [
-            "En 1932, dans un exposé au colloque de Karl Menger à Vienne (un résumé d'une page environ), Kurt Gödel axiomatise S4 en prenant $□$ (noté $L$) comme primitif : (A1) toute tautologie ; (A2) $□(φ → ψ) → (□φ → □ψ)$ ; (A3) $□φ → φ$ ; (A4) $□φ → □□φ$ ; (R1) le modus ponens ; (R2) la nécessitation, de $φ$ on tire $□φ$.",
+            "En 1932, dans un exposé au colloque de Karl Menger à Vienne (un résumé d'une page environ, publié en 1933), Kurt Gödel axiomatise S4 en prenant $□$ (noté $L$) comme primitif : (A1) toute tautologie ; (A2) $□(φ → ψ) → (□φ → □ψ)$ ; (A3) $□φ → φ$ ; (A4) $□φ → □□φ$ ; (R1) le modus ponens ; (R2) la nécessitation, de $φ$ on tire $□φ$.",
             "Cette axiomatisation est plus simple que celle de Lewis, et c'est celle qu'on utilise aujourd'hui. Elle met en évidence les **couches** : en retirant A4, on obtient T (le système de Feys) ; en retirant A4 et A3, on obtient K (la lettre est de Lemmon, en l'honneur de Kripke, qui l'avait étudié sans le nommer).",
           ],
         },
@@ -280,7 +280,7 @@ export const histoire: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Wittgenstein (1921)", t: "Dans le *Tractatus*, les mondes sont des combinaisons possibles d'états de choses ; une tautologie est vraie dans tous, et c'est ce qui la rend nécessaire." },
-            { titre: "Carnap (1946-1947)", t: "Dans *Meaning and Necessity*, il définit les « descriptions d'état » (une distribution de valeurs aux phrases atomiques). Une phrase est **nécessaire** quand elle est vraie dans toutes les descriptions d'état. Tout se passe comme si tous les mondes se voyaient les uns les autres : c'est la logique S5." },
+            { titre: "Carnap (1946-1947)", t: "Dans « Modalities and Quantification » (1946) puis *Meaning and Necessity* (1947), il définit les « descriptions d'état » (une distribution de valeurs aux phrases atomiques). Une phrase est **nécessaire** quand elle est vraie dans toutes les descriptions d'état. Il n'y a pas de relation d'accessibilité : $□$ parcourt toutes les descriptions, comme si tous les mondes se voyaient les uns les autres, et c'est la logique S5." },
             { titre: "Kanger (1957), Hintikka (1957-1962), Montague (1960)", t: "Ils étudient des modèles où chaque monde ne voit qu'une partie des autres : Hintikka, dans *Knowledge and Belief* (1962), parle de mondes « alternatifs » pour modéliser le savoir ; Montague relie le possible à une relation entre mondes." },
             { titre: "Prior (1957)", t: "Dans *Time and Modality*, il interprète les modalités par le temps et ouvre la logique temporelle, qui utilise la même idée de mondes ordonnés." },
           ],
@@ -318,7 +318,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le contraste avec Leibniz éclaire l'apport de Kripke. Chez Leibniz (et chez Carnap), tous les mondes possibles sont accessibles à tous, ce qui correspond à S5. Chez Kripke, la relation est **quelconque** : ce qui est possible varie d'un monde à l'autre, et l'on obtient des sémantiques pour K, T, S4, B, D et bien d'autres.",
+          t: "En un mot : chez Leibniz et chez Carnap, tous les mondes se voient (S5) ; chez Kripke, la relation est **quelconque**, d'où K, T, B, D, S4 et les autres (voir l'encart « Kripke (1959-1963) »).",
         },
         {
           b: "rem",
@@ -326,11 +326,11 @@ export const histoire: Chapitre = {
         },
         {
           b: "rem",
-          t: "Le texte de 1959 est précédé d'un résumé de deux pages, « Semantical Analysis of Modal Logic » (*Journal of Symbolic Logic*, 24, p. 323-324), rédigé par Kripke, né en 1940, alors âgé d'environ dix-huit ou dix-neuf ans : la sémantique de mondes accessibles s'y annonce déjà. L'article complet de la même année démontre la complétude de S5 quantifié ; la généralisation à K, T, S4 et B date de 1963.",
+          t: "Le texte de 1959 est précédé d'un résumé de deux pages, « Semantical Analysis of Modal Logic » (*Journal of Symbolic Logic*, 24, p. 323-324), rédigé par Kripke, né en 1940, alors âgé d'environ dix-huit ou dix-neuf ans : la sémantique de mondes accessibles s'y annonce déjà, avant l'article complet de la même année (voir l'encart « Kripke (1959-1963) »).",
         },
         {
           b: "rem",
-          t: "L'idée de relation entre mondes n'est pas née chez Kripke seul : on la trouve chez Kanger, Hintikka, Montague, et des précurseurs algébriques (Jónsson et Tarski, 1951). Mais c'est Kripke qui l'applique de façon systématique aux systèmes propositionnels et lui donne des théorèmes de complétude. Le mot « accessibilité » s'impose ensuite. Retiens aussi que la sémantique des mondes possibles n'est pas un jeu de physique spéculative : les mondes sont des *points d'un modèle mathématique*, dont la nature métaphysique reste un débat à part.",
+          t: "L'idée de relation entre mondes n'est donc pas née chez Kripke seul (voir les remarques précédentes) ; mais c'est lui qui l'applique de façon systématique aux systèmes propositionnels et lui donne des théorèmes de complétude. Les mondes y sont des *points d'un modèle mathématique* ; leur nature métaphysique est un débat à part (voir « La sémantique de Kripke »).",
         },
       ],
     },
@@ -345,7 +345,7 @@ export const histoire: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Philosophie du langage", t: "Kripke, *La logique des noms propres* (conférences de 1970, publiées en 1972 sous le titre anglais *Naming and Necessity*), défend l'existence de nécessités a posteriori ; Lewis (David) étudie les contrefactuels avec des mondes possibles en 1973 (voir « Logique conditionnelle »)." },
+            { titre: "Philosophie du langage", t: "Kripke, *La logique des noms propres* (conférences de 1970, publiées en 1972 sous le titre anglais *Naming and Necessity*), défend l'existence de nécessités a posteriori ; Robert Stalnaker (1968) puis David Lewis (1973) analysent les conditionnels contrefactuels avec des mondes possibles (voir « Logique conditionnelle ») ; Stalnaker propose aussi de voir les mondes comme des manières dont les choses auraient pu être (1976), et il est l'un des pères de la sémantique bidimensionnelle (voir « Nécessaire, possible, contingent »)." },
             { titre: "Informatique", t: "Pratt (1976) invente la logique dynamique pour raisonner sur les programmes ; Pnueli (1977) introduit la logique temporelle pour la vérification (voir « Logique dynamique » et « LTL : le temps linéaire ») ; les structures de Kripke sont le modèle de la vérification de modèles." },
             { titre: "Intelligence artificielle", t: "La logique épistémique, d'après Hintikka, sert à modéliser ce que savent des agents (Fagin, Halpern, Moses, Vardi, 1995). Les logiques de description (années 1990) sont des logiques modales à plusieurs relations." },
             { titre: "Mathématiques", t: "Solovay (1976) montre que la logique de la prouvabilité GL est la logique modale de la démonstrabilité en arithmétique ; Sahlqvist (1975) et van Benthem (1976) étudient la correspondance entre formules modales et logique du premier ordre ; Fine et Thomason (1974) exhibent des logiques modales sans modèle de Kripke." },
@@ -357,7 +357,7 @@ export const histoire: Chapitre = {
         },
         {
           b: "p",
-          t: "Dans cette perspective, Johan van Benthem comprend la logique modale comme un langage pour décrire des structures relationnelles (graphes, systèmes de transitions) : c'est à l'origine de son théorème de caractérisation, selon lequel les formules modales sont exactement les formules du premier ordre invariantes par bisimulation. Ce point de vue a été combiné à la théorie de la représentation du discours d'un côté, à la sémantique de jeux de Hintikka (GTS) de l'autre.",
+          t: "Ce point de vue doit beaucoup à Johan van Benthem, dont il inspire le théorème de caractérisation : les formules modales sont exactement les formules du premier ordre invariantes par bisimulation. Il a été combiné à la théorie de la représentation du discours d'un côté, à la sémantique de jeux de Hintikka (GTS) de l'autre.",
         },
         {
           b: "histoire",
@@ -384,12 +384,12 @@ export const histoire: Chapitre = {
           b: "histoire",
           titre: "les modalités comme objet de rationalité : Gardies",
           t: [
-            "Jean-Louis Gardies publie en 1979 un *Essai sur la logique des modalités* (PUF). Il y poursuit l'analyse de la rationalité modale, après celle des normes puis celle du temps : une première partie rapproche les grands ordres de modalités (ontique, temporel, déontique, épistémique), en soulignant leurs ressemblances et leurs différences cachées ; une seconde étudie leur jeu composé, c'est-à-dire leur fonctionnement simultané dans un même raisonnement (normes et temps, normes et savoir). Il s'appuie sur la sémantique de Hintikka et de Kripke, avec peu d'appareil technique, dans une tradition qui va de Leibniz et de Bolzano à Carnap et à Husserl. C'est un ouvrage de synthèse en français.",
+            "Jean-Louis Gardies publie en 1979 un *Essai sur la logique des modalités* (PUF). Il y poursuit l'analyse de la rationalité modale, après celle des normes puis celle du temps : il compare les grands ordres de modalités (ontique, temporel, déontique, épistémique), puis étudie leur combinaison dans un même raisonnement (voir « Comparer, puis combiner », dans « Nécessaire, possible, contingent »). Il s'appuie sur la sémantique de Hintikka et de Kripke, avec peu d'appareil technique, dans une tradition qui va de Leibniz et de Bolzano à Carnap et à Husserl ; sa méthode est un va-et-vient entre le formel et l'intuitif, où l'intuition garde le dernier mot. C'est un ouvrage de synthèse en français.",
           ],
         },
         {
           b: "rem",
-          t: "Pour aller plus loin, parmi les ouvrages de référence : Robert Feys, *Modal Logics* (1965), première synthèse du domaine et qui fixe la notation $L$ et $M$ ; E. J. Lemmon, avec D. Scott et K. Segerberg, *An Introduction to Modal Logic* (« Lemmon notes », publiées en 1977), qui présente K, T, S4, S5, B et la complétude par modèles canoniques ; Brian Chellas, *Modal Logic: An Introduction* (1980) ; Richard McArthur, *Tense Logic* (1976), pour la logique temporelle ; Jules Vuillemin, *Nécessité ou contingence : l'aporie de Diodore et les systèmes philosophiques* (1984), qui reconstruit l'argument dominateur ; Alberto Bressan (1972). Avec Hughes et Cresswell, ce sont le socle des manuels.",
+          t: "Pour aller plus loin, parmi les ouvrages de référence : Robert Feys, *Modal Logics* (1965), première synthèse du domaine et qui fixe la notation $L$ et $M$ ; E. J. Lemmon, avec D. Scott et K. Segerberg, *An Introduction to Modal Logic* (« Lemmon notes », publiées en 1977), qui présente K, T, S4, S5, B et la complétude par modèles canoniques ; Brian Chellas, *Modal Logic: An Introduction* (1980) ; Richard McArthur, *Tense Logic* (1976), pour la logique temporelle ; Jules Vuillemin, *Nécessité ou contingence : l'aporie de Diodore et les systèmes philosophiques* (1984), qui reconstruit l'argument dominateur ; Alberto Bressan (1972). Avec Hughes et Cresswell, ce sont le socle des manuels. Pour apprendre aujourd'hui, trois manuels complets : G. E. Hughes et M. J. Cresswell, *A New Introduction to Modal Logic* (1996), qui refond leur manuel de 1968 ; Graham Priest, *An Introduction to Non-Classical Logic: From If to Is* (2ᵉ édition, 2008), qui traite les logiques modales par la méthode des arbres ; James Garson, *Modal Logic for Philosophers* (2ᵉ édition, 2013), qui présente chaque système en déduction naturelle, avec des sous-preuves en boîte, et va jusqu'à la logique modale quantifiée.",
         },
         {
           b: "liste",
@@ -398,6 +398,7 @@ export const histoire: Chapitre = {
             "Vers 350 avant notre ère : Aristote, le carré des modalités et la bataille navale ; vers 300 : Diodore Cronos et l'argument dominateur.",
             "Vers 1030 : Ibn Sīnā et la distinction du nécessaire par soi et du possible par soi.",
             "1710 : Leibniz, *Théodicée* et les mondes possibles.",
+            "1880-1906 : MacColl fait entrer les modalités dans un calcul symbolique.",
             "1912-1932 : Lewis et l'implication stricte ; les systèmes S1 à S5 (1932).",
             "1946-1957 : Barcan, Carnap, Kanger, Hintikka, Prior.",
             "1959-1965 : Kripke et la relation d'accessibilité.",
@@ -644,6 +645,21 @@ export const histoire: Chapitre = {
       ],
     },
     {
+      id: "h56",
+      niveau: 2,
+      notions: [
+        "lewis",
+      ],
+      type: "qcm",
+      question: "Qui fait le premier entrer les modalités dans un calcul symbolique, à la fin du XIXᵉ siècle, en classant les énoncés en certains, impossibles et variables ?",
+      options: [
+        { t: "Hugh MacColl.", juste: true, pourquoi: "Dans ses articles de *Mind* (à partir de 1880) et dans *Symbolic Logic and its Applications* (1906) ; il définit aussi « A implique B » comme l'impossibilité d'avoir A sans B." },
+        { t: "C. I. Lewis.", pourquoi: "Lewis vient ensuite : ses travaux sur l'implication stricte commencent en 1912." },
+        { t: "Saul Kripke.", pourquoi: "Kripke donne la sémantique des mondes possibles, entre 1959 et 1965." },
+        { t: "Leibniz.", pourquoi: "Leibniz parle des mondes possibles, mais ne construit pas de calcul symbolique des modalités." },
+      ],
+    },
+    {
       id: "h15",
       niveau: 3,
       notions: ["aristote"],
@@ -680,8 +696,8 @@ export const histoire: Chapitre = {
       question: "L'argument dominateur oppose trois propositions. Laquelle Diodore rejette-t-il ?",
       options: [
         { t: "Il y a du possible qui n'est ni ne sera vrai.", juste: true, pourquoi: "Diodore définit au contraire le possible comme ce qui est ou sera vrai." },
-        { t: "Tout le passé est vrai et nécessaire.", pourquoi: "C'est la première, que Cléanthe a rejetée." },
-        { t: "L'impossible ne suit pas du possible.", pourquoi: "C'est la deuxième, que Chrysippe a rejetée." },
+        { t: "Tout le passé est vrai et nécessaire.", pourquoi: "C'est la proposition (1) de l'argument, que Cléanthe a rejetée." },
+        { t: "L'impossible ne suit pas du possible.", pourquoi: "C'est la proposition (2) de l'argument, que Chrysippe a rejetée." },
       ],
     },
     {
@@ -801,6 +817,17 @@ export const histoire: Chapitre = {
       affirmation: "Avant 1960, la logique modale est essentiellement syntaxique : on définit des systèmes par des axiomes sans modèles pour dire ce que les formules signifient.",
       juste: true,
       pourquoi: "Les notions sémantiques (modèle, validité, cadre) arrivent avec Kripke, la complétude reliant les deux approches.",
+    },
+    {
+      id: "h57",
+      niveau: 3,
+      notions: [
+        "contingens",
+      ],
+      type: "vraifaux",
+      affirmation: "Chez Pierre d'Espagne (XIIIᵉ siècle), *possibile* et *contingens* sont synonymes : tous deux désignent le possible unilatéral.",
+      juste: true,
+      pourquoi: "C'est l'usage courant des XIIᵉ et XIIIᵉ siècles, qu'on trouve aussi chez Guillaume de Shyreswood et dans trois traités anonymes de la fin du XIIᵉ siècle. Le sens « non nécessaire » ne s'impose que peu à peu ; Leibniz le reprend vers 1671-1672.",
     },
     {
       id: "h29",

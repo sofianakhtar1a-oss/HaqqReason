@@ -62,6 +62,8 @@ export const modalites: Chapitre = {
     { id: "compossible", nom: "Compossibilité (Leibniz)" },
     { id: "termes-premiers", nom: "Les termes premiers de l'hexagone et les relations qui tiennent sans D" },
     { id: "ontique", nom: "Nécessité logique (aléthique) et nécessité ontique" },
+    { id: "attitudes", nom: "Les verbes d'attitude propositionnelle (savoir, croire, vouloir, exiger, affirmer…) et les verbes factifs" },
+    { id: "hypothese", nom: "Affirmer un conditionnel, poser une hypothèse" },
   ],
   sections: [
     {
@@ -73,12 +75,75 @@ export const modalites: Chapitre = {
           t: "La logique classique ne connaît que deux statuts : une proposition est vraie ou elle est fausse. Or nous parlons constamment de la *manière* dont une chose est vraie. « Deux et deux font quatre » est vraie ; « Paris est la capitale de la France » l'est aussi. Pourtant, la première ne pouvait pas être autrement, tandis que la seconde aurait pu l'être : une autre ville aurait pu être choisie. Cette différence de manière d'être vrai, ou d'être faux, s'appelle une **modalité**.",
         },
         {
+          b: "cartes",
+          items: [
+            { titre: "Vraie et nécessaire", t: "« Un triangle a trois côtés. » Elle ne pouvait pas être fausse." },
+            { titre: "Vraie et contingente", t: "« Il y a des nuages sur Laval en ce moment. » Elle est vraie, elle aurait pu être fausse." },
+            { titre: "Fausse mais possible", t: "« Il neige à Laval en plein mois d'août. » Elle est fausse, mais rien ne l'interdit absolument." },
+            { titre: "Fausse et impossible", t: "« Un triangle a quatre côtés. » Elle ne pouvait pas être vraie." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Ces quatre cas montrent que la valeur de vérité d'une phrase ne suffit pas à dire si elle est nécessaire ou seulement possible. Il faut donc des signes nouveaux, qui parlent de la manière d'être vrai : les opérateurs modaux.",
+        },
+        {
           b: "def",
           titre: "modalité et opérateur modal",
           t: [
             "Une **modalité** est une manière dont une proposition est vraie ou fausse : nécessairement, possiblement, contingemment, sûrement, de façon obligatoire, depuis toujours…",
             "En logique, on les traite par des **opérateurs modaux**, qui s'appliquent à une phrase entière pour en former une autre. Les deux opérateurs de base sont $□$ (« il est nécessaire que ») et $◇$ (« il est possible que »). Ainsi, $□p$ se lit « il est nécessaire que $p$ » et $◇p$ « il est possible que $p$ ».",
           ],
+        },
+        {
+          b: "rem",
+          titre: "lire les autres signes",
+          t: [
+            "Les formules de ce chapitre emploient aussi les signes de la logique propositionnelle. On les lit ainsi : $¬$ « non » (ou « il n'est pas vrai que »), $∧$ « et », $∨$ « ou », $→$ « si… alors », $↔$ « si et seulement si » ; $⊤$ est une phrase toujours vraie, $⊥$ une phrase toujours fausse. Plus loin, $∀$ se lit « pour tout » et $∃$ « il existe ».",
+            "Ainsi $◇p ∧ ◇¬p$ se lit « il est possible que $p$ et il est possible que non-$p$ », et $□p → p$ « s'il est nécessaire que $p$, alors $p$ ». Les lettres $p$, $q$, $r$ tiennent la place de phrases quelconques (« il pleut », « Paris est en France ») ; les lettres grecques $φ$ et $ψ$, de formules quelconques. Le détail est au chapitre « Les connecteurs, un par un » de la logique propositionnelle.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "$□$ n'est pas un connecteur vériconditionnel",
+          t: "Il n'existe aucune table de vérité pour $□$, c'est-à-dire aucune règle qui calcule la valeur de $□p$ à partir de la seule valeur de $p$, comme on le fait pour « non » : la valeur de $□p$ n'est pas déterminée par celle de $p$.",
+          preuve: "Prenons deux propositions vraies, « un triangle a trois côtés » (nécessaire) et « Paris est la capitale de la France » (contingente). Elles ont la même valeur, le vrai, mais la première rend $□p$ vraie et la seconde la rend fausse. Si $□$ avait une table de vérité, $□p$ aurait la même valeur dans les deux cas. Un argument parallèle vaut pour $◇$ avec deux propositions fausses, l'une impossible, l'autre simplement fausse.",
+        },
+        {
+          b: "p",
+          t: "Pour calculer $□p$, il faut donc regarder autre chose que la valeur actuelle de $p$ : ce qui se passe dans *d'autres situations*. C'est l'idée de Leibniz que Kripke a rendue précise (voir le chapitre « La sémantique de Kripke ») : une proposition est nécessaire quand elle est vraie dans toutes les situations envisageables, possible quand elle l'est dans au moins une. Voici un petit modèle pour s'en faire une première idée.",
+        },
+        {
+          b: "kripke",
+          modele: univ,
+          formules: ["p", "□p", "◇q", "□q", "◇r", "◇q ∧ ◇¬q"],
+          titre: "Trois situations qui se voient toutes",
+          legende: "Comment lire ce dessin : chaque point est une situation, qu'on appelle un **monde** ; une flèche de w1 vers w2 veut dire que, depuis w1, la situation w2 est envisageable (on dit que w1 **voit** w2). Ici, chaque monde voit les trois, lui compris. Touche un monde puis une formule pour suivre le calcul. $p$ est vraie dans les trois : $□p$ est vraie partout. $q$ est vraie en w1 et w2 seulement : $◇q$ est vraie partout, mais $□q$ est fausse partout. $r$ n'est vraie nulle part : $◇r$ est fausse partout. Enfin $◇q ∧ ◇¬q$ est vraie partout : $q$ est contingente.",
+        },
+        {
+          b: "rem",
+          titre: "trois mots des exercices",
+          t: "Les exercices emploient trois mots que les chapitres suivants définissent en détail. Une formule est **valide dans K** quand elle est vraie en tout monde de tout modèle, quelle que soit la façon dont les mondes se voient (voir « La sémantique de Kripke »). Elle est **valide dans S5** quand elle est vraie en tout monde des modèles où les mondes forment des groupes dont chaque membre voit tous les membres, lui compris, comme dans le dessin ci-dessus (voir « T, B, S4, S5 et les autres »). Un **contre-modèle** d'une formule est un modèle et un monde où elle est fausse : un seul suffit à prouver qu'elle n'est pas valide.",
+        },
+        {
+          b: "piege",
+          titre: "possible n'est pas probable, « nécessaire à » n'est pas « nécessaire que »",
+          t: [
+            "« Possible » ne veut pas dire « probable ». « Il est possible que je gagne au loto » est vraie, même si c'est très improbable : la logique modale ne mesure pas des chances, elle dit seulement si une chose peut être vraie ou non. Les degrés relèvent du calcul des probabilités.",
+            "« L'eau est nécessaire à la vie » ne veut pas dire « il est nécessaire que… » : elle dit que, sans eau, pas de vie, c'est-à-dire « s'il y a de la vie, il y a de l'eau ». C'est une **condition nécessaire**, qui s'écrit avec $→$, sans $□$. « Il est nécessaire que deux et deux fassent quatre » dit au contraire que la phrase ne pouvait pas être fausse : c'est le $□$ de ce chapitre.",
+          ],
+        },
+        {
+          b: "retenir",
+          t: [
+            "Une **modalité** dit comment une phrase est vraie ou fausse. $□p$ se lit « il est nécessaire que $p$ », $◇p$ « il est possible que $p$ ».",
+            "La valeur de vérité d'une phrase ne suffit pas à dire si elle est nécessaire : $□$ et $◇$ n'ont pas de table de vérité.",
+            "Nécessaire : vrai dans toutes les situations envisageables. Possible : vrai dans au moins une.",
+          ],
+        },
+        {
+          b: "h",
+          t: "Pour aller plus loin : le mot, les notations, les débats",
         },
         {
           b: "def",
@@ -123,38 +188,9 @@ export const modalites: Chapitre = {
           t: [
             "On appelle $□$ la **boîte** (*box*) et $◇$ le **diamant** (*diamond*) : ce sont leurs noms usuels dans la littérature. Chacun a plusieurs lectures : $□p$ se lit « nécessairement $p$ », « il faut que $p$ », « $p$ est vraie dans tous les mondes envisageables » ; $◇p$ se lit « possiblement $p$ », « il se peut que $p$ », « $p$ est vraie dans au moins un monde envisageable » (la clause de vérité exacte est au chapitre « La sémantique de Kripke »).",
             "Selon les auteurs, les deux opérateurs s'écrivent autrement. Łukasiewicz, Feys et von Wright notent **L** la nécessité et **M** la possibilité (*L p*, *M p*) ; certains manuels écrivent **N** (« necessarily ») et **P** (« possibly »). Les signes ☐ et ◊ ne sont que des variantes typographiques. Ce sont les mêmes opérateurs sous d'autres noms, et ce cours garde $□$ et $◇$. Mais ces lettres servent aussi ailleurs : **M** est le nom du système KT (voir « T, B, S4, S5 et les autres »), et **P** celui de « il a été le cas que » en logique du temps et de « permis » en logique déontique (voir plus bas).",
-            "Autres écritures encore : les crochets *[ ]* et *⟨ ⟩* de la logique dynamique et des modèles à plusieurs modalités (voir « La sémantique de Kripke »), où l'on écrit *[i]* et *⟨i⟩* pour la nécessité et la possibilité relatives à un indice $i$ ; et, chez les anciens auteurs, ~ pour $¬$ et ⊃ pour $→$ (écriture de Peano et de Russell, voir le chapitre « Les connecteurs, un par un » de la logique propositionnelle). Dans la notation de Feys (*Modal Logics*, 1965), on écrit donc *M x ≡ ~L~x*, c'est-à-dire notre dualité $◇φ ↔ ¬□¬φ$."
+            "Autres écritures encore : les crochets *[ ]* et *⟨ ⟩* de la logique dynamique et des modèles à plusieurs modalités (voir « La sémantique de Kripke »), où l'on écrit *[i]* et *⟨i⟩* pour la nécessité et la possibilité relatives à un indice $i$ ; et, chez les anciens auteurs, ~ pour $¬$ et ⊃ pour $→$ (écriture de Peano et de Russell, voir le chapitre « Les connecteurs, un par un » de la logique propositionnelle). Dans la notation de Feys (*Modal Logics*, 1965), on écrit donc *M x ≡ ~L~x*, c'est-à-dire notre dualité $◇φ ↔ ¬□¬φ$.",
+            "Gardies (*Essai sur la logique des modalités*, 1979) donne à chaque ordre de modalités ses lettres : *□'p* et *◇'p* pour l'inévitable et l'éventuel (voir la carte « Historique » de la section suivante) ; *Gp* « il se trouvera toujours que $p$ » et *Fp* « il se trouvera que $p$ » pour le futur, avec *Fₙp* « il se trouvera dans n unités de temps que $p$ » et *Pₙp* « il s'est trouvé, il y a n unités de temps, que $p$ » ; *Op* et *Pp* pour l'obligation forte et la permission faible, *O'p* et *P'p* pour l'obligation faible et la permission forte, avec un indice pour l'autorité qui oblige ou permet (*Oₓp* : « l'autorité x oblige à ce que $p$ ») ; enfin *Sₓp* « x sait que $p$ » et *Cₓp* « x croit que $p$ », que ce cours écrit $K_a$ et $B_a$. Le temps métrique et les deux sortes de permission ont leurs chapitres : « La logique des temps de Prior » et « Obligation, permission, interdiction »."
           ]
-        },
-        {
-          b: "cartes",
-          items: [
-            { titre: "Vraie et nécessaire", t: "« Un triangle a trois côtés. » Elle ne pouvait pas être fausse." },
-            { titre: "Vraie et contingente", t: "« Il y a des nuages sur Laval en ce moment. » Elle est vraie, elle aurait pu être fausse." },
-            { titre: "Fausse mais possible", t: "« Il neige à Laval en plein mois d'août. » Elle est fausse, mais rien ne l'interdit absolument." },
-            { titre: "Fausse et impossible", t: "« Un triangle a quatre côtés. » Elle ne pouvait pas être vraie." },
-          ],
-        },
-        {
-          b: "p",
-          t: "Ces quatre cas montrent que la valeur de vérité d'une phrase ne suffit pas à dire si elle est nécessaire ou seulement possible. C'est ce qui rend les opérateurs modaux différents de ceux que tu connais.",
-        },
-        {
-          b: "thm",
-          nom: "$□$ n'est pas un connecteur vériconditionnel",
-          t: "Il n'existe aucune table de vérité pour $□$ : la valeur de $□p$ n'est pas déterminée par celle de $p$.",
-          preuve: "Prenons deux propositions vraies, « un triangle a trois côtés » (nécessaire) et « Paris est la capitale de la France » (contingente). Elles ont la même valeur, le vrai, mais la première rend $□p$ vraie et la seconde la rend fausse. Si $□$ avait une table de vérité, $□p$ aurait la même valeur dans les deux cas. Un argument parallèle vaut pour $◇$ avec deux propositions fausses, l'une impossible, l'autre simplement fausse.",
-        },
-        {
-          b: "p",
-          t: "Pour calculer $□p$, il faut donc regarder autre chose que la valeur actuelle de $p$ : ce qui se passe dans *d'autres situations*. C'est l'idée de Leibniz que Kripke a rendue précise (voir le chapitre « La sémantique de Kripke ») : une proposition est nécessaire quand elle est vraie dans toutes les situations envisageables, possible quand elle l'est dans au moins une. Voici un petit modèle pour s'en faire une première idée.",
-        },
-        {
-          b: "kripke",
-          modele: univ,
-          formules: ["p", "□p", "◇q", "□q", "◇r", "◇q ∧ ◇¬q"],
-          titre: "Trois situations qui se voient toutes",
-          legende: "Les trois mondes sont les situations envisageables ; chacun les voit toutes. $p$ est vraie dans les trois : $□p$ est vraie partout. $q$ est vraie en w1 et w2 seulement : $◇q$ est vraie partout, mais $□q$ est fausse partout. $r$ n'est vraie nulle part : $◇r$ est fausse partout. Enfin $◇q ∧ ◇¬q$ est vraie partout : $q$ est contingente.",
         },
       ],
     },
@@ -175,6 +211,52 @@ export const modalites: Chapitre = {
             { titre: "Temporelle", t: "Toujours, un jour, jusqu'à ce que, désormais : « p sera toujours vrai », « p a été vrai ». Voir les « Logiques temporelles » (ce sont deux modalités, G pour le futur et H pour le passé, qui jouent le rôle de □)." },
             { titre: "Dynamique", t: "Ce qui est vrai après l'exécution d'un programme ou d'une action : « après toute exécution de a, p ». Voir la « Logique dynamique »." },
           ],
+        },
+        {
+          b: "p",
+          t: "La langue française mélange ces sens dans un même verbe. « **Pouvoir** » exprime selon le contexte une capacité (« il peut soulever cent kilos »), une permission (« tu peux sortir »), une possibilité aléthique (« un dé peut donner six ») ou une éventualité épistémique (« il peut être chez lui »). « **Devoir** » balance de même entre l'obligation (« tu dois payer »), la nécessité (« tout nombre pair doit être divisible par 2 ») et la conjecture (« il doit être chez lui » : sans doute y est-il). Avant de formaliser une phrase, il faut donc décider de quelle modalité on parle.",
+        },
+        {
+          b: "p",
+          t: "Pourquoi une seule logique pour tant de sens ? Parce que, dans chaque cas, « nécessaire » veut dire « vrai dans toutes les situations d'un certain ensemble » et « possible » « vrai dans au moins une ». Seul change l'ensemble de situations considéré : les situations compatibles avec ce que je sais (épistémique), celles où les règles sont respectées (déontique), les instants à venir (temporelle). Les linguistes disent que la modalité est toujours *relative* à une base de conversation (ce qu'on sait, ce que la loi impose, ce que les lois de la nature permettent) : le même mot « devoir » change de sens quand la base change. On étudie donc d'abord le cas aléthique, puis on adapte.",
+        },
+        {
+          b: "ex",
+          titre: "« Marie peut jouer de la clarinette à l'heure qu'il est »",
+          t: "Quatre lectures, qu'on sépare en complétant la phrase par « parce que… ». Une capacité (« parce qu'elle a appris »), une permission (« parce que le voisin ne s'en plaint pas »), une possibilité circonstancielle (« parce qu'elle a l'instrument et le temps »), une possibilité épistémique (« parce que l'orchestre répète à cette heure » : il se peut qu'elle joue en ce moment). De même « les domestiques doivent parler anglais à la maîtresse de maison » exprime une obligation imposée par la règle de la maison, ou la conclusion de qui sait que la maîtresse est anglaise.",
+        },
+        {
+          b: "kripke",
+          modele: ideal,
+          formules: ["p", "□p", "◇p", "□p → p"],
+          titre: "Il faut que p, mais p n'est pas vrai",
+          legende: "Au monde w1, les mondes accessibles (w2 et w3) sont ceux où la règle est respectée. $□p$ y est vraie (« il faut que $p$ »), alors que $p$ y est fausse. En lecture déontique, on ne s'étonne pas : on n'obéit pas toujours. En lecture aléthique, $□p → p$ doit au contraire être vraie : ce qui est nécessaire est vrai.",
+        },
+        {
+          b: "rem",
+          t: "Les principes qui valent pour une modalité ne valent pas pour une autre. « Ce qui est nécessaire est vrai » est une loi de la nécessité aléthique, mais « ce qui est obligatoire est fait » est faux. On verra dans le chapitre « Axiomes et propriétés des cadres » comment chaque principe se rattache à une propriété de la relation entre situations.",
+        },
+        {
+          b: "h",
+          t: "Les verbes d'attitude propositionnelle",
+        },
+        {
+          b: "p",
+          t: "Les modalités servent aussi à analyser les **verbes d'attitude propositionnelle** : des verbes qui relient une personne à une proposition introduite par « que » (« Marie croit *qu'il pleut* »). La phrase dit quelle attitude la personne prend envers cette proposition : elle la sait, la croit, la désire, l'exige, l'affirme… On les range selon la modalité qu'ils expriment.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Savoir, croire", t: "Épistémique et doxastique. « *a* sait que $p$ » : $p$ est vraie dans toutes les situations compatibles avec ce que *a* sait ; « *a* croit que $p$ » : dans toutes celles qui sont compatibles avec ce que *a* croit. La logique épistémique les note $K_a$ et $B_a$ (voir « Savoir et croire »)." },
+            { titre: "Vouloir, souhaiter, espérer, regretter", t: "Bouliques : ils parlent des désirs. On analyse « *a* veut que $p$ » de la même façon : $p$ est vraie dans toutes les situations conformes à ce que *a* désire (une analyse simple, que les linguistes affinent). « Regretter que $p$ » demande en plus que $p$ soit vraie : on ne regrette pas ce qui n'a pas eu lieu." },
+            { titre: "Exiger, permettre, refuser", t: "Déontiques : ils créent ou retirent des obligations et des permissions. « Le règlement exige que $p$ » : $p$ est vraie dans toutes les situations conformes au règlement ; « le directeur refuse que tu sortes » : il te l'interdit. Voir la « Logique déontique »." },
+            { titre: "Affirmer, nier, prétendre", t: "Ils rapportent ce qu'une personne dit ou conteste. « *a* affirme que $p$ » ne garantit pas $p$ : on peut affirmer le faux, et même affirmer sans croire." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "deux arguments, et la vérité de ce qui suit « que »",
+          t: "Une attitude a deux arguments : une personne et une proposition. C'est une modalité au sens large de Gardies (un foncteur dont un argument au moins est une proposition, voir « Au-delà du vrai et du faux »), et la logique la traite comme un $□$ muni d'un indice : une relation entre mondes par personne. Quelques verbes seulement sont **factifs**, c'est-à-dire entraînent la vérité de la proposition qui suit « que » : savoir et regretter le sont ; croire, vouloir, espérer et affirmer ne le sont pas. Et, comme pour $□$, la valeur de « Paul croit qu'il pleut » ne se calcule pas à partir de celle de « il pleut ».",
         },
         {
           b: "h",
@@ -201,9 +283,9 @@ export const modalites: Chapitre = {
         {
           b: "liste",
           items: [
-            "**Modalités de phrase** : les épistémiques (et les doxastiques) portent sur toute la proposition.",
-            "**Modalités radicales** (ou de syntagme verbal) : elles portent sur la relation entre le sujet et l'action. On y range les *prioritaires* (déontique, éthique, boulique, téléologique) et les *dynamiques* (habilitative, dispositionnelle, volitionnelle).",
-            "La **quantificationnelle** est à part ; l'**aléthique** et l'**ontique** relèvent plutôt de la philosophie.",
+            "**Modalités de phrase** : l'épistémique et sa variante doxastique portent sur toute la proposition (« Marie doit être arrivée » : d'après ce qu'on sait, elle l'est).",
+            "**Modalités radicales** (ou de syntagme verbal) : elles portent sur la relation entre le sujet et l'action. On y range les *prioritaires* (la déontique, dont l'éthique est un cas particulier, la boulique, la téléologique), qui disent ce qu'exigent une règle, un désir ou un but, et les *dynamiques*, qui disent ce que permettent les capacités ou les circonstances : l'habilitative et la dispositionnelle (que certains classements regroupent sous le nom de *volitionnelle*), et la **quantificationnelle** (l'araignée).",
+            "L'**aléthique** et l'**ontique** restent hors de ce classement de linguistes : elles relèvent plutôt de la philosophie.",
           ],
         },
         {
@@ -215,11 +297,6 @@ export const modalites: Chapitre = {
           ],
         },
         {
-          b: "ex",
-          titre: "« Marie peut jouer de la clarinette à l'heure qu'il est »",
-          t: "Quatre lectures. Une capacité (« parce qu'elle a appris »), une permission (« parce que le voisin ne s'en plaint pas »), une possibilité circonstancielle (« parce qu'elle a l'instrument et le temps »), une possibilité épistémique (« parce que l'orchestre répète à cette heure » : il se peut qu'elle joue en ce moment). De même « les domestiques doivent parler anglais à la maîtresse de maison » exprime une obligation imposée par la règle de la maison, ou la conclusion de qui sait que la maîtresse est anglaise.",
-        },
-        {
           b: "def",
           titre: "assertorique, apodictique, problématique",
           t: [
@@ -229,7 +306,7 @@ export const modalites: Chapitre = {
         },
         {
           b: "p",
-          t: "Voici, pour finir, six lectures de $□φ$ et de $◇φ$ qu'on rencontre dans la littérature.",
+          t: "Voici six lectures de $□φ$ et de $◇φ$ qu'on rencontre dans la littérature.",
         },
         {
           b: "liste",
@@ -248,6 +325,15 @@ export const modalites: Chapitre = {
           t: "Dans les quatre premières, $□$ et $◇$ se comportent comme $∀$ et $∃$ sur un domaine de contextes (états d'information, mondes, instants). La dualité en découle : $□φ ≡ ¬◇¬φ$ est l'analogue de « $∀x φ$ équivaut à $¬∃x ¬φ$ ».",
         },
         {
+          b: "piege",
+          titre: "mêmes lettres, autres sens",
+          t: [
+            "Les logiques voisines emploient des lettres qui existent déjà ici, avec un autre sens. Retiens les collisions, elles sont la source d'erreurs de lecture les plus fréquentes :",
+            "**P** : « il a été le cas que » en logique du temps (« La logique des temps de Prior »), « permis » en logique déontique (« Obligation, permission, interdiction »). **F** : « il sera le cas que » en logique du temps, « interdit » en logique déontique. **K** : le savoir de l'agent a ($K_a$, « Savoir et croire »), mais aussi l'axiome de distribution et le système minimal K de ce cours. **B** : la croyance ($B_a$), l'axiome de Brouwer et le système B. **D** : l'axiome de sérialité, et le savoir distribué $D_G$ (« Connaissance commune et distribuée »). **R** : la relation d'accessibilité, mais aussi l'opérateur de libération de la LTL (« LTL : le temps linéaire »). **W** : l'ensemble des mondes, mais aussi « jusqu'à faible » en LTL. **O** : l'obligation déontique, mais aussi le coin O du carré ci-dessous. **A**, **E**, **I**, **O** : les lettres des coins du carré viennent de la syllogistique d'Aristote, et ne sont ni les quantificateurs de chemins de la CTL (A, E), ni l'obligation.",
+            "Devant une lettre, demande-toi toujours dans quelle logique tu es et si elle est opérateur, axiome, système ou ensemble."
+          ]
+        },
+        {
           b: "h",
           t: "Comparer, puis combiner",
         },
@@ -261,32 +347,12 @@ export const modalites: Chapitre = {
           t: "Le privilège du nécessaire, de l'impossible, du possible et du contingent parmi toutes les modalités concevables n'a pas de justification purement logique : il tient à ce qu'Aristote en avait besoin pour sa philosophie (l'accident, la puissance). Rien n'empêche de traiter sur le même pied l'obligatoire, le su ou le futur, ce que fait la logique contemporaine. Le premier problème de toute théorie modale est d'ailleurs le choix des **termes premiers**, ceux qu'on prend sans définition pour définir les autres ; Aristote hésitait lui-même entre le possible et le contingent (voir « Le carré, le triangle et l'hexagone »).",
         },
         {
-          b: "p",
-          t: "La langue française mélange ces sens dans un même verbe. « **Pouvoir** » exprime selon le contexte une capacité (« il peut soulever cent kilos »), une permission (« tu peux sortir »), une possibilité aléthique (« un dé peut donner six ») ou une éventualité épistémique (« il peut être chez lui »). « **Devoir** » balance de même entre l'obligation (« tu dois payer »), la nécessité (« tout nombre pair doit être divisible par 2 ») et la conjecture (« il doit être chez lui » : sans doute y est-il). Avant de formaliser une phrase, il faut donc décider de quelle modalité on parle.",
-        },
-        {
-          b: "p",
-          t: "Pourquoi une seule logique pour tant de sens ? Parce que, dans chaque cas, « nécessaire » veut dire « vrai dans toutes les situations d'un certain ensemble » et « possible » « vrai dans au moins une ». Seul change l'ensemble de situations considéré : les situations compatibles avec ce que je sais (épistémique), celles où les règles sont respectées (déontique), les instants à venir (temporelle). Les linguistes disent que la modalité est toujours *relative* à une base de conversation (ce qu'on sait, ce que la loi impose, ce que les lois de la nature permettent) : le même mot « devoir » change de sens quand la base change. On étudie donc d'abord le cas aléthique, puis on adapte.",
-        },
-        {
-          b: "piege",
-          titre: "mêmes lettres, autres sens",
+          b: "retenir",
           t: [
-            "Les logiques voisines emploient des lettres qui existent déjà ici, avec un autre sens. Retiens les collisions, elles sont la source d'erreurs de lecture les plus fréquentes :",
-            "**P** : « il a été le cas que » en logique du temps (« La logique des temps de Prior »), « permis » en logique déontique (« Obligation, permission, interdiction »). **F** : « il sera le cas que » en logique du temps, « interdit » en logique déontique. **K** : le savoir de l'agent a ($K_a$, « Savoir et croire »), mais aussi l'axiome de distribution et le système minimal K de ce cours. **B** : la croyance ($B_a$), l'axiome de Brouwer et le système B. **D** : l'axiome de sérialité, et le savoir distribué $D_G$ (« Connaissance commune et distribuée »). **R** : la relation d'accessibilité, mais aussi l'opérateur de libération de la LTL (« LTL : le temps linéaire »). **W** : l'ensemble des mondes, mais aussi « jusqu'à faible » en LTL. **O** : l'obligation déontique, mais aussi le coin O du carré ci-dessous. **A**, **E**, **I**, **O** : les lettres des coins du carré viennent de la syllogistique d'Aristote, et ne sont ni les quantificateurs de chemins de la CTL (A, E), ni l'obligation.",
-            "Devant une lettre, demande-toi toujours dans quelle logique tu es et si elle est opérateur, axiome, système ou ensemble."
-          ]
-        },
-        {
-          b: "kripke",
-          modele: ideal,
-          formules: ["p", "□p", "◇p", "□p → p"],
-          titre: "Il faut que p, mais p n'est pas vrai",
-          legende: "Au monde w1, les mondes accessibles (w2 et w3) sont ceux où la règle est respectée. $□p$ y est vraie (« il faut que $p$ »), alors que $p$ y est fausse. En lecture déontique, on ne s'étonne pas : on n'obéit pas toujours. En lecture aléthique, $□p → p$ doit au contraire être vraie : ce qui est nécessaire est vrai.",
-        },
-        {
-          b: "rem",
-          t: "Les principes qui valent pour une modalité ne valent pas pour une autre. « Ce qui est nécessaire est vrai » est une loi de la nécessité aléthique, mais « ce qui est obligatoire est fait » est faux. On verra dans le chapitre « Axiomes et propriétés des cadres » comment chaque principe se rattache à une propriété de la relation entre situations.",
+            "Un même mot (« pouvoir », « devoir ») exprime des modalités différentes : aléthique, épistémique, déontique, temporelle et bien d'autres. Avant de formaliser, demande-toi laquelle.",
+            "Toutes ont la même forme : nécessaire veut dire « vrai dans toutes les situations d'un certain ensemble », possible « vrai dans au moins une ». Seul change l'ensemble de situations.",
+            "Les principes changent d'une modalité à l'autre : $□p → p$ vaut pour le nécessaire et pour le savoir, pas pour l'obligatoire.",
+          ],
         },
       ],
     },
@@ -309,6 +375,17 @@ export const modalites: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "classer une phrase, pas à pas",
+          t: [
+            "Pour classer une phrase, pose deux questions : peut-elle être vraie ? peut-elle être fausse ?",
+            "« Il pleut à Laval » : elle peut être vraie et elle peut être fausse. Les deux réponses sont oui : $◇p ∧ ◇¬p$, elle est **contingente**.",
+            "« Un carré a quatre côtés » : elle peut être vraie, mais ne peut pas être fausse. On a $¬◇¬p$, c'est-à-dire $□p$ : elle est **nécessaire**.",
+            "« Un carré a cinq côtés » : elle ne peut pas être vraie. On a $¬◇p$, c'est-à-dire $□¬p$ : elle est **impossible**.",
+            "Elle est **possible** dès que la première réponse est oui : les phrases contingentes et les nécessaires sont possibles, les impossibles ne le sont pas.",
+          ],
+        },
+        {
           b: "thm",
           nom: "la dualité de □ et de ◇",
           t: [
@@ -319,7 +396,15 @@ export const modalites: Chapitre = {
         },
         {
           b: "p",
-          t: "On dit que $□$ et $◇$ sont **duaux**. Tu connais déjà deux couples de ce genre : $∀$ et $∃$ (« ne pas tout vérifier » revient à « en avoir un qui échoue »), $∧$ et $∨$ (lois de De Morgan). La dualité permet de ne garder qu'un seul opérateur primitif, l'autre se définissant par lui : on y reviendra dans le chapitre « Le langage modal ».",
+          t: "On dit que $□$ et $◇$ sont **duaux**. Dans la vie courante : « tu n'es pas obligé de venir » revient à « tu as le droit de ne pas venir ». Si tu as déjà fait un peu de logique, tu connais deux couples de ce genre : $∀$ et $∃$ (« ne pas tout vérifier » revient à « en avoir un qui échoue »), $∧$ et $∨$ (lois de De Morgan). La dualité permet de ne garder qu'un seul opérateur primitif, l'autre se définissant par lui : on y reviendra dans le chapitre « Le langage modal ».",
+        },
+        {
+          b: "piege",
+          titre: "¬□p n'est pas □¬p",
+          t: [
+            "« Il n'est pas nécessaire qu'il pleuve » ($¬□p$) et « il est nécessaire qu'il ne pleuve pas » ($□¬p$) disent deux choses différentes : la première laisse la pluie possible, la seconde l'exclut. Tout dépend de la place de la négation : devant l'opérateur, elle le nie ; après lui, elle nie la phrase qu'il gouverne.",
+            "De même, « tu n'es pas obligé de venir » n'est pas « tu es obligé de ne pas venir ». La dualité fait passer de l'une des écritures à l'autre sans changer le sens : $¬□p$ revient à $◇¬p$, « il se peut qu'il ne pleuve pas ».",
+          ],
         },
         {
           b: "p",
@@ -355,7 +440,7 @@ export const modalites: Chapitre = {
         },
         {
           b: "p",
-          t: "Aristote distingue déjà deux manières d'entendre « possible ». Au sens **unilatéral**, « possible » veut dire « non impossible » : ce qui est nécessaire est alors possible a fortiori. Au sens **bilatéral**, il veut dire « qui peut aussi bien être que ne pas être » : ce qui est nécessaire n'est plus possible. Ce second sens correspond à ce qu'on appelle aujourd'hui le contingent. Le vocabulaire a longtemps flotté : au Moyen Âge, « contingens » a désigné tour à tour le possible, le possible bilatéral, puis le simple « non nécessaire ».",
+          t: "Aristote distingue déjà deux manières d'entendre « possible ». Au sens **unilatéral**, « possible » veut dire « non impossible » : ce qui est nécessaire est alors possible a fortiori. Au sens **bilatéral**, il veut dire « qui peut aussi bien être que ne pas être » : ce qui est nécessaire n'est plus possible. Ce second sens correspond à ce qu'on appelle aujourd'hui le contingent. Le vocabulaire a longtemps flotté : au Moyen Âge, « contingens » a désigné tour à tour le possible, le possible bilatéral, puis le simple « non nécessaire » (voir « Les trois sens de « contingent » » dans « Des mégariques à Kripke »).",
         },
         {
           b: "cartes",
@@ -436,7 +521,7 @@ export const modalites: Chapitre = {
           modele: isole,
           formules: ["□p", "□¬p", "◇p", "◇¬p", "□⊥"],
           titre: "Un monde sans issue",
-          legende: "Le monde w1 ne voit aucun monde : rien à vérifier pour $□$, rien à trouver pour $◇$. $□p$ et $□¬p$ sont vraies ensemble (les « contraires » ne le sont plus), $◇p$ et $◇¬p$ fausses ensemble (les « subcontraires » non plus), et $□p$ est vraie sans que $◇p$ le soit (la subalternation échoue). Seules restent les contradictions : $□p$ s'oppose à $◇¬p$ et $□¬p$ à $◇p$. La dernière formule, $□⊥$, utilise $⊥$, la constante du faux : elle est vraie en w1, faute de monde à examiner, et c'est le signe d'un monde sans issue.",
+          legende: "Le monde w1 ne voit aucun monde : rien à vérifier pour $□$, rien à trouver pour $◇$. $□p$ et $□¬p$ sont vraies ensemble (les « contraires » ne le sont plus), $◇p$ et $◇¬p$ fausses ensemble (les « subcontraires » non plus), et $□p$ est vraie sans que $◇p$ le soit (la subalternation échoue). Seules restent les contradictions : $□p$ s'oppose à $◇¬p$ et $□¬p$ à $◇p$. La dernière formule, $□⊥$, utilise $⊥$, la constante du faux : elle est vraie en w1, faute de monde à examiner, et c'est le signe d'un monde sans issue (voir « Les mondes sans successeur » dans « La sémantique de Kripke »).",
         },
         {
           b: "p",
@@ -490,6 +575,14 @@ export const modalites: Chapitre = {
             { titre: "Quatre exigent D", t: "A et E contraires ; A entraîne I ; E entraîne O ; I et O subcontraires. Elles tombent dans un monde sans successeur, et se rétablissent avec l'axiome $□p → ◇p$." },
           ],
         },
+        {
+          b: "retenir",
+          t: [
+            "Le carré range $□p$ (A), $□¬p$ (E), $◇p$ (I) et $◇¬p$ (O). Seules les contradictions (A et O, E et I) viennent de la dualité et valent toujours.",
+            "Les contraires, les subcontraires et les subalternes supposent que tout monde en voie au moins un ($□p → ◇p$).",
+            "L'hexagone de Blanché ajoute U, le déterminé ($□p ∨ □¬p$), et Y, le contingent ($◇p ∧ ◇¬p$) : trois couples de contradictoires, A et O, E et I, U et Y.",
+          ],
+        },
       ],
     },
     {
@@ -535,11 +628,19 @@ export const modalites: Chapitre = {
           t: [
             "Kripke a séparé trois notions que la tradition confondait. **Nécessaire** et **contingent** parlent de la manière dont une chose est vraie. **A priori** et **a posteriori** parlent de la manière dont on le sait (sans expérience, ou par l'expérience). **Analytique** et **synthétique** parlent de ce qui la rend vraie (le sens des mots ou le monde).",
             "« L'eau est H₂O » est nécessaire (si l'eau existe, c'est cette substance), mais on l'a appris par l'expérience : nécessaire a posteriori. « Le mètre étalon de Paris mesure un mètre » est connu sans mesurer, alors que l'objet aurait pu avoir une autre longueur : contingent a priori.",
+            "La sémantique dite **bidimensionnelle** (Stalnaker, 1978 ; Davies et Humberstone, 1980 ; puis Chalmers et Jackson) rend compte de ces cas en évaluant une phrase de deux façons : en faisant varier le monde qu'on prend pour le monde réel (si les lacs avaient contenu un autre liquide, « l'eau » l'aurait désigné, et « l'eau est H₂O » est alors contingente), ou en gardant le monde réel fixe et en faisant varier le monde où l'on évalue (elle est alors nécessaire). Ces trois distinctions et cette réponse sont développées, dans l'espace « Philosophie », au chapitre « Identité, nécessité et référence : de Frege à Kripke ».",
           ],
         },
         {
           b: "rem",
           t: "Le choix d'un système modal reflète une thèse sur le niveau de nécessité qu'on étudie. Si les situations se voient toutes, on obtient le système S5, traditionnellement associé à la nécessité logique ou métaphysique. Pour la nécessité physique, ou pour l'idée que ce qui est possible dépend de la situation de départ, des systèmes plus faibles sont plus naturels. Ce sera l'objet des chapitres « Axiomes et propriétés des cadres » et « T, B, S4, S5 et les autres ».",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Chaque niveau de nécessité retient un ensemble de situations : logiquement possibles, conceptuellement, métaphysiquement, physiquement possibles. Ce qui est logiquement nécessaire l'est à tous les niveaux ; ce qui est physiquement possible l'est à tous les niveaux.",
+            "Nécessaire ou contingent (comment c'est vrai), a priori ou a posteriori (comment on le sait), analytique ou synthétique (ce qui le rend vrai) : trois distinctions différentes.",
+          ],
         },
       ],
     },
@@ -570,7 +671,7 @@ export const modalites: Chapitre = {
         },
         {
           b: "p",
-          t: "L'exemple montre que, dans une phrase modale, on ne peut pas remplacer un terme par un autre qui désigne la même chose. « 8 est nécessairement supérieur à 7 » est vraie, « le nombre des planètes est égal à 8 » aussi, et pourtant « le nombre des planètes est nécessairement supérieur à 7 » est fausse en lecture de dicto. Quine en tirait un doute sur le sens de la modalité *de re* : à ses yeux, dire qu'un objet possède une propriété « nécessairement » dépend de la manière de le désigner. Kripke et d'autres ont répondu en distinguant les noms propres (qui désignent le même objet dans toute situation) des descriptions (qui peuvent changer de référent). La suite de cette logique, au premier ordre, y revient.",
+          t: "L'exemple montre que, dans une phrase modale, on ne peut pas remplacer un terme par un autre qui désigne la même chose. « 8 est nécessairement supérieur à 7 » est vraie, « le nombre des planètes est égal à 8 » aussi, et pourtant « le nombre des planètes est nécessairement supérieur à 7 » est fausse en lecture de dicto. Quine en tirait un doute sur le sens de la modalité *de re* : à ses yeux, dire qu'un objet possède une propriété « nécessairement » dépend de la manière de le désigner. Kripke et d'autres ont répondu en distinguant les noms propres (qui désignent le même objet dans toute situation) des descriptions (qui peuvent changer de référent). Le chapitre « La logique modale du premier ordre » y revient, avec le syllogisme d'Héraclès (« tous les hommes sont mortels ; il est possible qu'Héraclès soit un homme ; donc ? »), où tout dépend de la place de la nécessité.",
         },
         {
           b: "h",
@@ -590,6 +691,14 @@ export const modalites: Chapitre = {
         {
           b: "p",
           t: "Les médiévaux appelaient cette distinction *necessitas consequentiae* et *necessitas consequentis*. Elle explique de vieilles confusions. Aristote écrit que « ce qui est, quand il est, est nécessairement » : *si* Socrate est assis, *alors* il est assis nécessairement, c'est-à-dire $□(p → p)$, ce qui est trivial. Il ne faut surtout pas lire $p → □p$, qui dirait que tout ce qui est vrai est nécessaire, et supprimerait toute contingence. De même, « un homme debout peut être assis » est vraie au sens divisé (cet homme, debout, a la capacité de s'asseoir) et fausse au sens composé (il n'est pas possible d'être debout et assis à la fois : $◇(p ∧ q)$ avec $p$ « il est debout » et $q$ « il est assis »).",
+        },
+        {
+          b: "rem",
+          titre: "affirmer un conditionnel, poser une hypothèse",
+          t: [
+            "« Si l'eau bout, elle s'évapore » peut s'affirmer **sans réserve** : on n'affirme ni que l'eau bout, ni qu'elle s'évapore, mais le lien entre les deux ; et quand ce lien est une loi, on affirme sa nécessité, $□(p → q)$, la nécessité de la conséquence. « Supposons que l'eau boue » n'affirme rien : c'est une **hypothèse**, qu'on demande d'admettre pour voir ce qui en suit et qu'on pourra retirer, comme la ligne d'hypothèse d'une preuve en déduction naturelle.",
+            "Le mot « hypothétique » a donc deux usages. La logique traditionnelle appelle hypothétique toute proposition composée, conditionnelle ou disjonctive, par opposition à la catégorique (voir « Les propositions catégoriques » dans la logique syllogistique). D'autres auteurs le réservent à la supposition et opposent la proposition hypothétique (« supposons que… ») à la conditionnelle (« si… alors… »), qui peut fort bien être affirmée. Certains, comme Sylvain Panis (2007), rapprochent cette distinction du de dicto et du de re ; elle n'en est pourtant pas une variante, car elle oppose deux actes, affirmer et supposer, et non deux portées d'un même opérateur.",
+          ],
         },
         {
           b: "retenir",
@@ -739,6 +848,28 @@ export const modalites: Chapitre = {
       question: "Quatre modes (possible, contingent, impossible, nécessaire) ; chacun peut être affirmé ou nié, et joint à une proposition affirmative ou négative. Combien de propositions modales cela fait-il ?",
       reponse: 16,
       pourquoi: "Chaque mode donne $2 × 2 = 4$ propositions (affirmer ou nier le mode, affirmer ou nier la proposition) : $4 × 4 = 16$. La dualité en ramène beaucoup à des formules équivalentes, mais on les compte toutes.",
+    },
+    {
+      id: "m64",
+      niveau: 1,
+      notions: ["attitudes"],
+      type: "qcm",
+      question: "Dans laquelle de ces phrases la vérité de la phrase entière garantit-elle qu'il pleut ?",
+      options: [
+        { t: "Paul sait qu'il pleut.", juste: true, pourquoi: "Savoir est factif : on ne sait que ce qui est vrai. Si Paul sait qu'il pleut, il pleut." },
+        { t: "Paul croit qu'il pleut.", pourquoi: "Croire n'est pas factif : on peut croire le faux." },
+        { t: "Paul affirme qu'il pleut.", pourquoi: "On peut affirmer le faux, par erreur ou par mensonge." },
+        { t: "Paul espère qu'il pleut.", pourquoi: "Espérer suppose qu'on ne sait pas s'il pleut : rien n'est garanti." },
+      ],
+    },
+    {
+      id: "m70",
+      niveau: 1,
+      notions: ["statuts", "modalite"],
+      type: "vraifaux",
+      affirmation: "Dire qu'une chose est possible, c'est dire qu'elle est probable.",
+      juste: false,
+      pourquoi: "Faux : « il est possible que je gagne au loto » est vraie, alors que c'est très improbable. La logique modale dit seulement si une chose peut être vraie ou non ; les degrés relèvent du calcul des probabilités.",
     },
     {
       id: "m08",
@@ -915,6 +1046,51 @@ export const modalites: Chapitre = {
       affirmation: "Au sens d'Aristote (contingent bilatéral $◇p ∧ ◇¬p$), si $p$ est contingente, alors $¬p$ l'est aussi.",
       juste: true,
       pourquoi: "La formule $◇p ∧ ◇¬p$ est symétrique en $p$ et en $¬p$ : remplacer $p$ par $¬p$ donne $◇¬p ∧ ◇¬¬p$, équivalente à l'originale puisque $¬¬p$ équivaut à $p$. C'est ce qu'écrit Aristote (*Premiers analytiques*, I, 13).",
+    },
+    {
+      id: "m65",
+      niveau: 2,
+      notions: ["attitudes", "sortes"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Quels verbes expriment une attitude boulique, c'est-à-dire liée au désir ?",
+      options: [
+        { t: "vouloir", juste: true, pourquoi: "« *a* veut que $p$ » : $p$ est vraie dans les situations conformes à ce que *a* désire." },
+        { t: "espérer", juste: true, pourquoi: "On espère ce qu'on désire, sans savoir s'il arrivera." },
+        { t: "croire", pourquoi: "Croire est doxastique : il parle de ce qu'on tient pour vrai, non de ce qu'on désire." },
+        { t: "exiger", pourquoi: "Exiger est déontique : il crée une obligation." },
+      ],
+    },
+    {
+      id: "m67",
+      niveau: 2,
+      notions: ["hypothese"],
+      type: "vraifaux",
+      affirmation: "Affirmer « si l'eau bout, elle s'évapore », c'est affirmer que l'eau bout.",
+      juste: false,
+      pourquoi: "Faux : on affirme seulement le lien, « si l'une est vraie, l'autre l'est aussi ». Ni « l'eau bout » ni « l'eau s'évapore » n'est affirmée. Supposer que l'eau bout, c'est encore autre chose : on admet l'antécédent pour un temps, sans l'affirmer.",
+    },
+    {
+      id: "m69",
+      niveau: 2,
+      notions: ["dualite"],
+      type: "valide-modal",
+      formule: "¬□p ↔ □¬p",
+      systeme: "K",
+      consigne: "« Il n'est pas nécessaire que $p$ » revient-il à « il est nécessaire que non-$p$ » ? L'équivalence $¬□p ↔ □¬p$ est-elle valide dans K ? Sinon, construis un contre-modèle.",
+    },
+    {
+      id: "m71",
+      niveau: 2,
+      notions: ["notations"],
+      type: "qcm",
+      question: "Chez Gardies, que veut dire *Sₓp* ?",
+      options: [
+        { t: "« x sait que $p$ »", juste: true, pourquoi: "S comme savoir : c'est le $K_a$ de ce cours, avec un nom d'agent en indice." },
+        { t: "« x croit que $p$ »", pourquoi: "Gardies écrit la croyance *Cₓp* : C comme croire." },
+        { t: "« il se trouvera toujours que $p$ »", pourquoi: "C'est *Gp*, l'opérateur du futur." },
+        { t: "« il est inévitable que $p$ »", pourquoi: "C'est *□'p*, la nécessité historique." },
+      ],
     },
     {
       id: "m19",
@@ -1165,6 +1341,41 @@ export const modalites: Chapitre = {
       pourquoi: "La valeur de chaque expression y est entièrement fixée par le modèle. Un modèle de Kripke, lui, assemble de nombreux états : un par monde.",
     },
     {
+      id: "m66",
+      niveau: 3,
+      notions: ["attitudes", "sens-large"],
+      type: "vraifaux",
+      affirmation: "La valeur de vérité de « Paul croit qu'il pleut » se calcule à partir de celle de « il pleut ».",
+      juste: false,
+      pourquoi: "Faux : Paul peut croire qu'il pleut alors qu'il fait beau, et ne pas le croire alors qu'il pleut. Comme $□$, « croire que » n'a pas de table de vérité : il faut regarder les situations compatibles avec ce que Paul croit.",
+    },
+    {
+      id: "m68",
+      niveau: 3,
+      notions: ["hypothese", "portee"],
+      type: "qcm",
+      question: "« Supposons que le train ait du retard ; alors nous manquerons la correspondance. » Que fait la personne qui parle ?",
+      options: [
+        { t: "Elle pose une hypothèse et en tire une conséquence, sans affirmer que le train a du retard.", juste: true, pourquoi: "« Supposons » introduit une hypothèse : on l'admet pour voir ce qui en suit, et on peut la retirer ensuite." },
+        { t: "Elle affirme que le train a du retard.", pourquoi: "Une hypothèse n'est pas une affirmation : le retard est seulement supposé." },
+        { t: "Elle affirme qu'il est nécessaire que le train ait du retard.", pourquoi: "Aucune nécessité n'est affirmée, ni même le retard lui-même." },
+        { t: "Elle affirme qu'ils manqueront la correspondance.", pourquoi: "Elle ne le dit que sous l'hypothèse du retard : la conclusion dépend de la supposition." },
+      ],
+    },
+    {
+      id: "m72",
+      niveau: 3,
+      notions: ["categories"],
+      type: "qcm",
+      question: "Dans le classement des linguistes, où se range la modalité quantificationnelle (« une araignée, ça peut être venimeux ») ?",
+      options: [
+        { t: "Parmi les modalités radicales, dans la branche dynamique.", juste: true, pourquoi: "Elle dit ce que les choses peuvent être, comme les modalités de capacité et de circonstance : c'est une radicale de la branche dynamique." },
+        { t: "Parmi les modalités de phrase, avec l'épistémique.", pourquoi: "Les modalités de phrase portent sur ce qu'on sait de toute la proposition ; « ça peut être venimeux » ne parle du savoir de personne." },
+        { t: "Parmi les prioritaires, avec la déontique.", pourquoi: "Les prioritaires disent ce qu'exigent une règle, un désir ou un but ; aucune exigence ici." },
+        { t: "Hors du classement, avec l'aléthique.", pourquoi: "L'aléthique et l'ontique restent hors du classement des linguistes ; la quantificationnelle y figure, parmi les radicales." },
+      ],
+    },
+    {
       id: "m27",
       niveau: 4,
       notions: ["dicto-re"],
@@ -1294,7 +1505,7 @@ export const modalites: Chapitre = {
       notions: ["niveaux", "sortes"],
       type: "cadre",
       modele: quatre,
-      consigne: "Dans ce modèle, les quatre situations se voient toutes, comme dans la lecture traditionnelle de la nécessité logique. Quelles propriétés a la relation ?",
+      consigne: "Dans ce modèle, les quatre situations se voient toutes, comme dans la lecture traditionnelle de la nécessité logique. Quelles propriétés a la relation ? Ces propriétés (réflexive : chaque monde se voit ; symétrique ; transitive ; sérielle : chaque monde en voit un…) sont définies au chapitre « La sémantique de Kripke ».",
     },
     {
       id: "m37",
@@ -1302,7 +1513,7 @@ export const modalites: Chapitre = {
       notions: ["sortes", "carre"],
       type: "cadre",
       modele: ideal,
-      consigne: "Dans ce modèle déontique, w1 voit w2 et w3. Quelles propriétés a la relation ? En particulier, un monde sans successeur existe-t-il (rappel : il casse le carré) ?",
+      consigne: "Dans ce modèle déontique, w1 voit w2 et w3. Quelles propriétés a la relation ? En particulier, un monde sans successeur existe-t-il (rappel : il casse le carré) ? Les propriétés sont définies au chapitre « La sémantique de Kripke ».",
     },
   ],
 };

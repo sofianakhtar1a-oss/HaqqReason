@@ -90,6 +90,13 @@ const deuxPieces: ModeleSaisi = {
   valuation: { p: ["w2"] },
 };
 
+/** La ronde : w1 voit w2 ; w2 voit w3 et w4 ; w3 voit w1 et lui-même ; w4 voit w2. p vraie en w2 et w3, q en w1 et w3. */
+const ronde: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3", "w4"],
+  relations: { "": [["w1", "w2"], ["w2", "w3"], ["w2", "w4"], ["w3", "w1"], ["w3", "w3"], ["w4", "w2"]] },
+  valuation: { p: ["w2", "w3"], q: ["w1", "w3"] },
+};
+
 export const kripke: Chapitre = {
   id: "kripke",
   titre: "La sémantique de Kripke",
@@ -99,6 +106,7 @@ export const kripke: Chapitre = {
     { id: "sous-modele", nom: "Sous-modèle engendré" },
     { id: "cadre", nom: "Cadre : mondes et relation d'accessibilité" },
     { id: "modele", nom: "Modèle : cadre et valuation" },
+    { id: "fonction", nom: "Fonction : une seule valeur par argument ; la valuation comme fonction" },
     { id: "verite", nom: "Vérité en un monde : variables et connecteurs" },
     { id: "nec-pos", nom: "Les clauses de □ et de ◇" },
     { id: "stricte-sem", nom: "La clause de l'implication stricte" },
@@ -155,8 +163,12 @@ export const kripke: Chapitre = {
         },
         {
           b: "rem",
-          titre: "écrire la valuation",
-          t: "La valuation attribue à chaque monde $w$ et à chaque variable $p$ une valeur 0 ou 1. On écrit *V_w(p) = 1* ou *V(w, p) = 1* pour dire que $p$ est vraie en $w$ : c'est équivalent à « $w$ appartient à $V(p)$ », présentation retenue ici.",
+          titre: "une fonction, et deux façons d'écrire la valuation",
+          t: [
+            "Une **fonction** associe à chaque objet d'un ensemble de départ **une seule** valeur. « Ajouter 1 » associe 4 à 3 (on l'écrit *x ↦ x + 1*) ; l'addition associe à chaque couple de nombres leur somme, 7 au couple (3, 4) : c'est une fonction à deux arguments. Dans la vie courante, « la date de naissance de » est une fonction : chaque personne en a une, et une seule.",
+            "La valuation est une fonction de ce genre. On peut la voir comme une fonction à deux arguments, qui associe à chaque monde $w$ et à chaque variable $p$ la valeur 1 (vrai) ou 0 (faux) : on écrit *V_w(p) = 1* ou *V(w, p) = 1*. On peut aussi la voir comme une fonction à un argument, qui associe à chaque variable l'ensemble des mondes où elle est vraie : *V(p) = {w2, w3}*. Les deux disent la même chose ; ce cours suit la seconde, et « $p$ est vraie en $w$ » veut dire « $w$ appartient à *V(p)* ».",
+            "Parce que c'est une fonction, la valuation donne à $p$ **une seule** valeur en chaque monde : $p$ ne peut pas être à la fois vraie et fausse en $w$. Elle peut en revanche être vraie en un monde et fausse en un autre : c'est tout l'intérêt d'avoir plusieurs mondes.",
+          ],
         },
         {
           b: "p",
@@ -167,11 +179,11 @@ export const kripke: Chapitre = {
           modele: m1,
           formules: ["p", "q", "◇q", "□p"],
           titre: "Un modèle de quatre mondes",
-          legende: "w1 voit w2 et w3 ; w2 voit w4 ; w3 se voit lui-même ; w4 ne voit rien. $p$ est vraie en w2 et w3, $q$ en w3 et w4. Touche un monde et une formule pour voir son calcul.",
+          legende: "w1 voit w2 et w3 ; w2 voit w4 ; w3 se voit lui-même ; w4 ne voit rien. $p$ est vraie en w2 et w3, $q$ en w3 et w4. Écrit avec des ensembles, comme dans beaucoup de manuels : W = {w1, w2, w3, w4} ; R = {(w1, w2), (w1, w3), (w2, w4), (w3, w3)}, chaque couple étant une flèche ; V(p) = {w2, w3} et V(q) = {w3, w4}. Touche un monde et une formule pour voir son calcul.",
         },
         {
           b: "rem",
-          t: "Les mondes ne sont pas des univers physiques : ce sont des points d'une structure mathématique. Leur lecture (situations possibles, états de savoir, situations idéales, instants) dépend de la modalité étudiée, comme on l'a vu au chapitre « Nécessaire, possible, contingent » ; la mécanique, elle, ne change pas.",
+          t: "Les mondes ne sont pas des univers physiques : ce sont des points d'une structure mathématique. Leur lecture (situations possibles, états de savoir, situations idéales, instants) dépend de la modalité étudiée, comme on l'a vu au chapitre « Nécessaire, possible, contingent » ; la mécanique, elle, ne change pas. Ce que sont les mondes *en philosophie* est un autre débat : pour David Lewis, les autres mondes sont aussi concrets que le nôtre (le **réalisme modal**) ; pour les actualistes, comme Plantinga ou Stalnaker, ce sont des manières dont le monde aurait pu être, des objets abstraits du monde actuel. Voir « La logique modale du premier ordre ».",
         },
         {
           b: "rem",
@@ -340,7 +352,7 @@ export const kripke: Chapitre = {
             { titre: "Symétrique", t: "Si w voit v, alors v voit w : *∀w ∀v (wRv → vRw)*." },
             { titre: "Transitive", t: "Si w voit v et v voit u, alors w voit u : *∀w ∀v ∀u (wRv ∧ vRu → wRu)*. On peut raccourcir un trajet de deux pas." },
             { titre: "Sérielle", t: "Chaque monde voit au moins un monde : *∀w ∃v wRv*. Aucun monde n'est sans issue." },
-            { titre: "Euclidienne", t: "Si w voit v et w voit u, alors v voit u : *∀w ∀v ∀u (wRv ∧ wRu → vRu)*. Deux mondes vus d'un même monde se voient ; en particulier (v = u), tout monde vu se voit lui-même. On trouve aussi « circulaire » ou « cyclique » pour cette propriété." },
+            { titre: "Euclidienne", t: "Si w voit v et w voit u, alors v voit u : *∀w ∀v ∀u (wRv ∧ wRu → vRu)*. Deux mondes vus d'un même monde se voient ; en particulier (v = u), tout monde vu se voit lui-même. À ne pas confondre avec la relation **circulaire** : si w voit v et v voit u, alors u voit w (*∀w ∀v ∀u (wRv ∧ vRu → uRw)*). Les deux diffèrent (w1 → w2, w2 → w2 est euclidienne sans être circulaire), mais chacune, jointe à la réflexivité, donne une relation d'équivalence." },
             { titre: "Partiellement fonctionnelle", t: "Chaque monde voit au plus un monde : *∀w ∀v ∀u (wRv ∧ wRu → v = u)*. Si elle est aussi sérielle, on parle de relation fonctionnelle." },
             { titre: "Dense", t: "Si w voit v, il existe un monde u tel que w voit u et u voit v : *∀w ∀v (wRv → ∃u (wRu ∧ uRv))*. On peut toujours intercaler un monde." },
             { titre: "Convergente (confluente)", t: "Si w voit v et w voit u, il existe un monde t que v et u voient tous deux : *∀w ∀v ∀u (wRv ∧ wRu → ∃t (vRt ∧ uRt))*. Les trajets qui se séparent peuvent se rejoindre." },
@@ -355,10 +367,10 @@ export const kripke: Chapitre = {
           t: [
             "(1) Toute relation réflexive est sérielle.",
             "(2) Une relation symétrique et transitive est euclidienne.",
-            "(3) Une relation réflexive et euclidienne est une relation d'équivalence.",
+            "(3) Une relation est une relation d'équivalence si et seulement si elle est réflexive et euclidienne.",
             "(4) Une relation euclidienne n'est pas toujours symétrique.",
           ],
-          preuve: "(1) w voit w. (2) Si w voit v et w voit u : par symétrie v voit w, et par transitivité v voit u. (3) La réflexivité est donnée. Symétrie : si w voit v, comme w voit aussi w, l'euclidianité donne que v voit w. Transitivité : si w voit v et v voit u, alors v voit w (symétrie) et v voit u, donc w voit u par euclidianité appliquée à v, qui voit à la fois w et u. (4) Le modèle w1 → w2, w2 → w2 est euclidien (le seul monde vu est w2, qui se voit) mais n'est pas symétrique : w2 ne voit pas w1.",
+          preuve: "(1) w voit w. (2) Si w voit v et w voit u : par symétrie v voit w, et par transitivité v voit u. (3) Sens « si » : la réflexivité est donnée. Symétrie : si w voit v, comme w voit aussi w, l'euclidianité donne que v voit w. Transitivité : si w voit v et v voit u, alors v voit w (symétrie) et v voit u, donc w voit u par euclidianité appliquée à v, qui voit à la fois w et u. Sens « seulement si » : une équivalence est réflexive par définition, et euclidienne d'après (2), puisqu'elle est symétrique et transitive. (4) Le modèle w1 → w2, w2 → w2 est euclidien (le seul monde vu est w2, qui se voit) mais n'est pas symétrique : w2 ne voit pas w1.",
         },
         {
           b: "piege",
@@ -481,7 +493,12 @@ export const kripke: Chapitre = {
         {
           b: "rem",
           titre: "ce que la sémantique à une relation ne couvre pas",
-          t: "La sémantique de Kripke, avec une seule relation d'accessibilité, caractérise des logiques **normales** : celles qui contiennent K et sont closes par nécessitation (voir « Le système K »). Les logiques non normales (S1, S2, S3 de Lewis, S0.5 de Lemmon) lui échappent : elles demandent des mondes « non normaux » (voir « Quand la complétude échoue »). Kripke n'a d'ailleurs pas le monopole : les **modèles minimaux** de Chellas (1980), dits aussi modèles de voisinage, associent à chaque monde une famille d'ensembles de mondes ; ils conviennent aux logiques non normales, qui ne valident pas l'axiome K. La sémantique de Kripke reste la plus usuelle, parce qu'elle caractérise les logiques normales par de simples conditions sur les cadres. Ces conditions portent sur les cadres, non sur les modèles : on évalue les formules dans des modèles, mais c'est aux cadres que se rattache la logique.",
+          t: [
+            "La sémantique de Kripke, avec une seule relation d'accessibilité, caractérise des logiques **normales** : celles qui contiennent K et sont closes par nécessitation (voir « Le système K »). Les logiques non normales (S1, S2, S3 de Lewis, S0.5 de Lemmon) lui échappent : S2 et S3, par exemple, demandent des mondes « non normaux » (voir « Quand la complétude échoue »).",
+            "Kripke n'a d'ailleurs pas le monopole. Un **modèle de voisinage** (Scott et Montague, 1970 ; Chellas, 1980, dit **modèle minimal**) remplace la relation par une fonction *N* qui associe à chaque monde $w$ une famille d'ensembles de mondes, ses « voisinages » : les propositions tenues pour nécessaires en $w$. Une proposition étant l'ensemble des mondes où elle est vraie, la clause devient : $□φ$ est vraie en $w$ quand l'ensemble des mondes où $φ$ est vraie appartient à *N(w)*. Un modèle de Kripke en est un cas particulier : on prend pour voisinages de $w$ tous les ensembles qui contiennent tous les successeurs de $w$.",
+            "Sans condition sur *N*, des théorèmes de K tombent. Sur deux mondes, posons que le seul voisinage de w1 est {w1}, avec $p$ vraie en w1 seulement et $q$ vraie en w2 seulement. $□p$ est vraie en w1, puisque $p$ est vraie exactement en w1 ; mais $□(p ∨ q)$ y est fausse, puisque $p ∨ q$ est vraie en w1 et en w2 et que {w1, w2} n'est pas un voisinage de w1. Le théorème de K $□p → □(p ∨ q)$ est donc faux en w1. On retrouve les classes de Chellas (voir « Le système K ») en imposant des conditions à *N* : stabilité par agrandissement pour les logiques monotones, plus stabilité par intersection pour les régulières, plus présence de l'ensemble de tous les mondes pour les normales.",
+            "La sémantique de Kripke reste la plus usuelle, parce qu'elle caractérise les logiques normales par de simples conditions sur les cadres. Ces conditions portent sur les cadres, non sur les modèles : on évalue les formules dans des modèles, mais c'est aux cadres que se rattache la logique.",
+          ],
         },
         {
           b: "h",
@@ -697,6 +714,18 @@ export const kripke: Chapitre = {
       pourquoi: "C'est la définition : le couple *(M, w)* d'un modèle et d'un de ses mondes. La vérité d'une formule est toujours relative à un tel couple.",
     },
     {
+      id: "k87",
+      niveau: 1,
+      notions: [
+        "fonction",
+        "modele",
+      ],
+      type: "vraifaux",
+      affirmation: "Dans un modèle de Kripke, une variable peut être à la fois vraie et fausse en un même monde.",
+      juste: false,
+      pourquoi: "Faux : la valuation est une fonction, elle donne à chaque variable une seule valeur en chaque monde. Une variable peut en revanche être vraie en un monde et fausse en un autre.",
+    },
+    {
       id: "k48",
       niveau: 2,
       notions: ["nec-pos", "verite"],
@@ -872,6 +901,57 @@ export const kripke: Chapitre = {
         { t: "Leur clause de vérité.", pourquoi: "La clause est identique : « vraie dans tous les $w'$ tels que *w R_i w'* »." },
         { t: "La valuation, qui change selon l'indice.", pourquoi: "La valuation des variables est unique : elle ne dépend pas de l'indice." },
         { t: "L'ensemble de mondes, qui change selon l'indice.", pourquoi: "L'ensemble $W$ est le même pour tous les indices." },
+      ],
+    },
+    {
+      id: "k76",
+      niveau: 2,
+      notions: [
+        "nec-pos",
+      ],
+      type: "monde",
+      modele: ronde,
+      formule: "□q",
+      monde: "w3",
+      consigne: "Le modèle de la ronde : w1 voit w2 ; w2 voit w3 et w4 ; w3 voit w1 et se voit lui-même ; w4 voit w2. $p$ est vraie en w2 et w3, $q$ en w1 et w3. La formule $□q$ est-elle vraie en w3 ?",
+    },
+    {
+      id: "k77",
+      niveau: 2,
+      notions: [
+        "nec-pos",
+        "verite",
+      ],
+      type: "monde",
+      modele: ronde,
+      formule: "□¬(p → q)",
+      monde: "w1",
+      consigne: "Dans le modèle de la ronde, $□¬(p → q)$ est-elle vraie en w1 ? (Rappel : $¬(p → q)$ est vraie quand $p$ est vraie et $q$ fausse.)",
+    },
+    {
+      id: "k85",
+      niveau: 2,
+      notions: [
+        "proprietes",
+      ],
+      type: "vraifaux",
+      affirmation: "Toute relation d'équivalence est euclidienne.",
+      juste: true,
+      pourquoi: "Une équivalence est symétrique et transitive. Si w voit v et w voit u, la symétrie donne que v voit w, puis la transitivité (v voit w, w voit u) que v voit u. C'est le sens « seulement si » du théorème : réflexive et euclidienne revient exactement à équivalence.",
+    },
+    {
+      id: "k88",
+      niveau: 2,
+      notions: [
+        "fonction",
+      ],
+      type: "qcm",
+      question: "Laquelle de ces correspondances n'est pas une fonction ?",
+      options: [
+        { t: "À chaque nombre positif, un nombre dont le carré vaut ce nombre.", juste: true, pourquoi: "À 4 correspondent deux nombres, 2 et −2 : la correspondance ne donne pas une seule valeur. Ce n'est une fonction que si l'on choisit, par exemple, le nombre positif." },
+        { t: "À chaque personne, sa date de naissance.", pourquoi: "Chaque personne a une date de naissance, et une seule : c'est une fonction." },
+        { t: "À chaque couple de nombres, leur somme.", pourquoi: "C'est une fonction à deux arguments : chaque couple a une seule somme." },
+        { t: "À chaque variable d'un modèle de Kripke, l'ensemble des mondes où elle est vraie.", pourquoi: "C'est la valuation : à chaque variable, un seul ensemble de mondes." },
       ],
     },
     {
@@ -1086,6 +1166,84 @@ export const kripke: Chapitre = {
       ],
     },
     {
+      id: "k78",
+      niveau: 3,
+      notions: [
+        "nec-pos",
+        "verite",
+      ],
+      type: "monde",
+      modele: ronde,
+      formule: "□((p ∧ q) ∨ (¬p ∧ ¬q))",
+      monde: "w2",
+      consigne: "Dans le modèle de la ronde, $p$ et $q$ ont-elles la même valeur dans chacun des mondes que voit w2 ? Autrement dit, $□((p ∧ q) ∨ (¬p ∧ ¬q))$ est-elle vraie en w2 ?",
+    },
+    {
+      id: "k79",
+      niveau: 3,
+      notions: [
+        "nec-pos",
+      ],
+      type: "monde",
+      modele: ronde,
+      formule: "◇□p",
+      monde: "w1",
+      consigne: "Dans le modèle de la ronde, $◇□p$ est-elle vraie en w1 ? Cherche d'abord les mondes où $□p$ est vraie.",
+    },
+    {
+      id: "k80",
+      niveau: 3,
+      notions: [
+        "validite-modele",
+        "nec-pos",
+      ],
+      type: "mondes",
+      modele: ronde,
+      formule: "◇□p ∨ ◇◇□p",
+      consigne: "Dans le modèle de la ronde, touche les mondes où $◇□p ∨ ◇◇□p$ est vraie. Est-elle vraie dans tout le modèle ?",
+      explication: "Elle est vraie dans les quatre mondes, donc vraie dans ce modèle. $□p$ est vraie en w1 et en w4 (leur seul successeur, w2, vérifie $p$) ; w2 et w3 voient l'un de ces deux mondes en un pas, w1 et w4 en deux pas.",
+    },
+    {
+      id: "k81",
+      niveau: 3,
+      notions: [
+        "validite-modele",
+      ],
+      type: "mondes",
+      modele: ronde,
+      formule: "□p → ¬p",
+      consigne: "Dans le modèle de la ronde, touche les mondes où $□p → ¬p$ est vraie. Que dire de cette formule dans ce modèle ?",
+      explication: "Elle est vraie dans les quatre mondes : $□p$ n'est vraie qu'en w1 et en w4, où $p$ est fausse, et ailleurs l'antécédent est faux. Elle est donc vraie dans ce modèle, alors qu'elle dit « ce qui est nécessaire est faux » : c'est un fait de ce modèle, non une loi de la logique (voir l'exercice sur son cadre).",
+    },
+    {
+      id: "k82",
+      niveau: 3,
+      notions: [
+        "validite-modele",
+        "verite",
+      ],
+      type: "mondes",
+      modele: ronde,
+      formule: "(p → ◇p) ∧ (q → ◇q)",
+      consigne: "Dans le modèle de la ronde, touche les mondes où $(p → ◇p) ∧ (q → ◇q)$ est vraie. Est-elle vraie dans tout le modèle ?",
+      explication: "Non : elle est fausse en w1, où $q$ est vraie alors que le seul monde vu, w2, ne vérifie pas $q$. Un seul monde suffit pour qu'une formule ne soit pas vraie dans le modèle.",
+    },
+    {
+      id: "k89",
+      niveau: 3,
+      notions: [
+        "limites-kripke",
+      ],
+      type: "qcm",
+      question: "Dans un modèle de voisinage, quand $□φ$ est-elle vraie en un monde $w$ ?",
+      options: [
+        { t: "Quand l'ensemble des mondes où $φ$ est vraie est l'un des voisinages de $w$.", juste: true, pourquoi: "C'est la clause de Scott et Montague : on prend l'ensemble entier des mondes où $φ$ est vraie, et l'on demande s'il fait partie des voisinages de $w$." },
+        { t: "Quand $φ$ est vraie dans tous les mondes que $w$ voit.", pourquoi: "C'est la clause de Kripke ; un modèle de voisinage n'a pas de relation entre mondes." },
+        { t: "Quand $φ$ est vraie en $w$.", pourquoi: "La valeur de $φ$ en $w$ seul ne suffit pas, pas plus que dans un modèle de Kripke." },
+        { t: "Quand $φ$ est vraie dans au moins un monde d'un voisinage de $w$.", pourquoi: "Ce serait une condition d'existence, proche de la possibilité ; la clause de $□$ demande que l'ensemble des mondes où $φ$ est vraie soit lui-même un voisinage." },
+      ],
+    },
+    {
       id: "k33",
       niveau: 4,
       notions: ["contre-modele", "nec-pos"],
@@ -1138,6 +1296,44 @@ export const kripke: Chapitre = {
         { t: "Parce que les mondes lointains sont impossibles.", pourquoi: "Ils ne sont pas impossibles : ils sont simplement hors de portée de la formule." },
         { t: "Parce que la relation est transitive.", pourquoi: "Le théorème vaut pour toute relation, sans condition." },
       ],
+    },
+    {
+      id: "k83",
+      niveau: 4,
+      notions: [
+        "validite-cadre",
+        "proprietes",
+      ],
+      type: "vraifaux",
+      affirmation: "Sur le cadre de la ronde (w1 → w2 ; w2 → w3 et w4 ; w3 → w1 et w3 ; w4 → w2), la formule $□p → ◇p$ est valide : vraie en tout monde, quelle que soit la valuation.",
+      juste: true,
+      pourquoi: "Chaque monde voit au moins un monde : la relation est sérielle. Si $□p$ est vraie en un monde, $p$ est vraie dans tous les mondes qu'il voit, et il en voit un, donc $◇p$ est vraie. Le raisonnement ne dépend pas de la valuation : la formule est valide sur le cadre.",
+    },
+    {
+      id: "k86",
+      niveau: 4,
+      notions: [
+        "proprietes",
+      ],
+      type: "qcm",
+      question: "On veut montrer qu'une relation réflexive et euclidienne est symétrique : w voit v, et il faut que v voie w. Quels faits combine-t-on ?",
+      options: [
+        { t: "w voit v, et w voit w par réflexivité ; l'euclidianité, appliquée à ces deux mondes vus de w, donne que v voit w.", juste: true, pourquoi: "L'euclidianité dit que deux mondes vus d'un même monde se voient ; ici les deux mondes vus de w sont v et w lui-même." },
+        { t: "v voit v par réflexivité, et v voit w.", pourquoi: "« v voit w » est justement ce qu'on veut démontrer : on ne peut pas s'en servir." },
+        { t: "w voit v et v voit w, puis la transitivité.", pourquoi: "« v voit w » est encore la conclusion cherchée ; et la transitivité n'est pas encore établie." },
+        { t: "Aucun : il faut supposer en plus la symétrie.", pourquoi: "Inutile : la réflexivité et l'euclidianité suffisent, comme le montre le théorème." },
+      ],
+    },
+    {
+      id: "k90",
+      niveau: 4,
+      notions: [
+        "limites-kripke",
+      ],
+      type: "vraifaux",
+      affirmation: "Dans tout modèle de voisinage, si $□p$ est vraie en un monde, alors $□(p ∨ q)$ l'est aussi.",
+      juste: false,
+      pourquoi: "Faux : rien n'oblige les voisinages à être stables par agrandissement. L'ensemble des mondes où $p ∨ q$ est vraie, plus grand que celui de $p$, peut ne pas être un voisinage. Il faut imposer cette stabilité (les logiques monotones de Chellas) pour retrouver la règle ; les modèles de Kripke la vérifient toujours.",
     },
     {
       id: "k42",
@@ -1204,6 +1400,18 @@ export const kripke: Chapitre = {
         { t: "La seule formule $□p$.", pourquoi: "Elle donne $□p$ trivialement, mais elle ne traduit pas la prémisse : elle ne dit rien des mondes à deux pas ou plus." },
         { t: "Les formules $p$, $◇p$, $◇◇p$, $◇◇◇p$…", pourquoi: "Elles disent qu'il existe des trajets menant à des mondes où $p$ est vraie, non que $p$ soit vraie partout." },
       ],
+    },
+    {
+      id: "k84",
+      niveau: 5,
+      notions: [
+        "validite-cadre",
+        "validite-modele",
+      ],
+      type: "vraifaux",
+      affirmation: "La formule $□p → ¬p$, vraie dans tout le modèle de la ronde, est valide sur le cadre de ce modèle.",
+      juste: false,
+      pourquoi: "Faux : change la valuation et rends $p$ vraie en w1 et en w2. En w1, le seul monde vu, w2, vérifie $p$, donc $□p$ est vraie ; mais $p$ aussi, donc $□p → ¬p$ est fausse en w1. Une formule vraie dans un modèle peut tomber dès qu'on change la valuation ; seule la validité sur le cadre résiste à tous ces changements.",
     },
   ],
 };
