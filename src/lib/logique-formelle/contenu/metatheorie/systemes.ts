@@ -25,6 +25,7 @@ export const systemes: Chapitre = {
     { id: "tiroirs", nom: "Le principe des tiroirs et la résolution" },
     { id: "lemme-dn", nom: "Le lemme de la déduction en déduction naturelle : Γ, P ⊢ Q si et seulement si Γ ⊢ P → Q" },
     { id: "justification", nom: "Comment justifier les principes de la déduction ?" },
+    { id: "etages", nom: "Minimal, intuitionniste, classique : trois étages ; la loi de Peirce" },
   ],
   sections: [
     {
@@ -137,6 +138,11 @@ export const systemes: Chapitre = {
           t: "Deux systèmes de preuve $S$ et $S'$ pour le même langage sont **équivalents** s'ils définissent la même relation de dérivabilité : pour tout ensemble $Γ$ et toute formule $φ$, $Γ ⊢ φ$ dans *S* si et seulement si $Γ ⊢ φ$ dans *S'*. (Pour un système par réfutation, $Γ ⊢ φ$ veut dire que $Γ ∪ {¬φ}$ se réfute.)",
         },
         {
+          b: "ex",
+          titre: "deux cartes routières",
+          t: "Deux cartes routières relient les mêmes villes, l'une par les autoroutes, l'autre par les petites routes. Toute ville accessible sur l'une l'est sur l'autre : c'est l'équivalence. Mais un trajet d'une heure sur la première peut en demander dix sur la seconde : c'est la question de la longueur des preuves, traitée dans la dernière section.",
+        },
+        {
           b: "p",
           t: "Il y a deux manières de montrer une équivalence. La première passe par la **sémantique** : si $S$ et $S'$ sont tous deux corrects et complets, alors $Γ ⊢ φ$ dans *S* équivaut à $Γ ⊨ φ$, qui équivaut à $Γ ⊢ φ$ dans *S'*. Elle est économique, mais elle suppose la complétude de chacun des deux, qui est le résultat le plus profond de la logique du premier ordre. La seconde est **syntaxique** : on **traduit** chaque preuve de $S$ en preuve de $S'$ et réciproquement. C'est plus long, mais plus fin : elle ne mobilise pas les modèles, et elle indique comment les preuves se correspondent.",
         },
@@ -151,7 +157,7 @@ export const systemes: Chapitre = {
         {
           b: "rem",
           titre: "au premier ordre",
-          t: "Avec la règle de généralisation (de $φ$ on tire $∀x φ$), l'énoncé n'est plus vrai sans précaution. Si on pouvait appliquer le théorème à une dérivation qui généralise sur une variable libre de l'hypothèse, on obtiendrait $Fx ⊢ ∀x Fx$, donc $⊢ Fx → ∀x Fx$, ce qui est faux. Il faut donc ajouter : *aucune généralisation n'a été faite, dans la dérivation, sur une variable libre de $φ$*. Cette condition est la contrepartie, côté Hilbert, de la condition sur ∀I en déduction naturelle.",
+          t: "Le système de Hilbert du premier ordre ajoute aux trois schémas propositionnels deux schémas pour les quantificateurs, deux pour l'identité et la règle de généralisation ; la liste, avec la lecture de chaque axiome, est au chapitre « La correction », section « La correction du système de Hilbert ». Avec la règle de généralisation (de $φ$ on tire $∀x φ$), le théorème de la déduction n'est plus vrai sans précaution. Si on pouvait appliquer le théorème à une dérivation qui généralise sur une variable libre de l'hypothèse, on obtiendrait $Fx ⊢ ∀x Fx$, donc $⊢ Fx → ∀x Fx$, ce qui est faux. Il faut donc ajouter : *aucune généralisation n'a été faite, dans la dérivation, sur une variable libre de $φ$*. Cette condition est la contrepartie, côté Hilbert, de la condition sur ∀I en déduction naturelle.",
         },
         {
           b: "thm",
@@ -177,6 +183,27 @@ export const systemes: Chapitre = {
         },
         {
           b: "h",
+          t: "Un même système, trois étages",
+        },
+        {
+          b: "p",
+          t: "Comparer des systèmes, c'est aussi comparer des **logiques**. En partant des règles d'introduction et d'élimination de la déduction naturelle, où $¬φ$ abrège $φ → ⊥$, on obtient trois logiques emboîtées en ajoutant une règle à la fois, sans toucher aux autres. C'est ainsi que plusieurs cours présentent la déduction naturelle du premier et du second ordre.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Logique minimale (Johansson, 1937)", t: "Les règles d'introduction et d'élimination des connecteurs et des quantificateurs, et c'est tout : $⊥$ y est une formule comme une autre, sans règle propre. De $φ$ et $¬φ$, on tire $⊥$, mais rien de plus." },
+            { titre: "Logique intuitionniste", t: "On ajoute l'élimination de l'absurde ⊥E (*ex falso*) : de $⊥$, on tire n'importe quelle formule. On ne démontre toujours ni le tiers exclu, ni $¬¬φ → φ$." },
+            { titre: "Logique classique", t: "On ajoute un principe classique : la réduction à l'absurde, l'élimination de la double négation, le tiers exclu ou la **loi de Peirce** $((φ → ψ) → φ) → φ$. N'importe lequel suffit, puisqu'ils se démontrent les uns les autres au-dessus de la logique intuitionniste (chapitre « La déduction naturelle intuitionniste »)." },
+          ],
+        },
+        {
+          b: "rem",
+          titre: "la loi de Peirce, un principe classique sans négation",
+          t: "Parmi ces principes, la loi de Peirce est le seul qui ne parle ni de $¬$ ni de $⊥$ : elle n'emploie que la flèche. Elle sépare donc les deux logiques même dans le **fragment implicatif**, celui des formules écrites avec $→$ seul. Avec le modus ponens, les axiomes A1 et A2 de Łukasiewicz démontrent exactement les formules implicatives valides en logique intuitionniste ; en leur ajoutant la loi de Peirce, on obtient exactement les tautologies implicatives classiques. Par exemple, $((P → Q) → P) → P$ est une tautologie, mais A1 et A2 ne la démontrent pas : c'est l'axiome qu'il faut ajouter, là où un système qui dispose de la négation peut prendre A3.",
+        },
+        {
+          b: "h",
           t: "Séquents, arbres, résolution",
         },
         {
@@ -197,6 +224,7 @@ export const systemes: Chapitre = {
           t: [
             "Équivalents : mêmes $Γ$, mêmes $φ$ dérivables. Par traduction (syntaxique) ou par le pont $⊨$ (sémantique, qui suppose la complétude).",
             "Théorème de la déduction : relie l'hypothèse déchargée de la déduction naturelle aux axiomes de Hilbert ; au premier ordre, il faut contrôler la généralisation.",
+            "Trois étages : minimal ; intuitionniste (+ ⊥E) ; classique (+ un principe classique, par exemple la loi de Peirce, qui suffit même sans négation).",
             "Équivalence de deux systèmes ne dit rien de la taille des preuves.",
           ],
         },
@@ -254,11 +282,11 @@ export const systemes: Chapitre = {
         },
         {
           b: "p",
-          t: "La propriété de la sous-formule n'est pas un détail technique. Elle a des conséquences majeures, dont la première pour ce cours est la cohérence, qu'on vient de démontrer.",
+          t: "La propriété de la sous-formule n'est pas un détail technique. Elle a des conséquences majeures, dont la première, pour ce cours, est la cohérence du calcul.",
         },
         {
           b: "p",
-          t: "**Cohérence du calcul des séquents.** Le séquent vide $⊢$ n'a pas de preuve sans coupure : un axiome contient une formule de chaque côté, et chaque règle logique, structurelle ou d'échange a, dans sa conclusion, la formule qu'elle introduit, affaiblit ou contracte ; seule la coupure peut faire disparaître la formule coupée. Comme toute preuve se transforme en preuve sans coupure (Gentzen), $⊢ ⊥$ n'est pas dérivable (une coupure avec l'axiome $⊥ ⊢$ donnerait sinon le séquent vide) : le calcul est cohérent.",
+          t: "**Cohérence du calcul des séquents** (déjà esquissée, pour les propositions, au chapitre « Le calcul des séquents »). Le séquent vide $⊢$ n'a pas de preuve sans coupure : un axiome contient une formule de chaque côté, et chaque règle logique, structurelle ou d'échange a, dans sa conclusion, la formule qu'elle introduit, affaiblit ou contracte ; seule la coupure peut faire disparaître la formule coupée. Comme toute preuve se transforme en preuve sans coupure (Gentzen), $⊢ ⊥$ n'est pas dérivable (une coupure avec l'axiome $⊥ ⊢$ donnerait sinon le séquent vide) : le calcul est cohérent.",
         },
         {
           b: "p",
@@ -861,6 +889,61 @@ export const systemes: Chapitre = {
       affirmation: "La justification dialectique du tiers exclu est acceptée par tous les logiciens, puisque les logiques rivales ne résolvent aucun problème.",
       juste: false,
       pourquoi: "Faux. Les intuitionnistes et les logiques multivaluées rejettent le tiers exclu pour répondre à d'autres problèmes (la constructivité, le vague) ; et la thèse de la justification dialectique reste celle d'un interprète, non un résultat établi.",
+    },
+    {
+      id: "sy32",
+      niveau: 2,
+      notions: ["etages"],
+      type: "statut",
+      l: "prop",
+      formule: "((p → q) → p) → p",
+      consigne: "Quel est le statut de la loi de Peirce, qui ne contient que des flèches ?",
+      explication: "C'est une tautologie : si elle était fausse, $p$ serait faux et $(p → q) → p$ vrai ; or, avec $p$ faux, $p → q$ est vrai, donc $(p → q) → p$ est faux. Tautologie classique, elle n'est pourtant pas démontrable en logique intuitionniste.",
+    },
+    {
+      id: "sy33",
+      niveau: 4,
+      notions: ["etages", "dn"],
+      type: "deduction",
+      l: "prop",
+      premisses: [],
+      conclusion: "((p → q) → p) → p",
+      consigne: "Démontre la loi de Peirce en déduction naturelle. Tu auras besoin de la réduction à l'absurde : c'est elle qui fait passer de l'étage intuitionniste à l'étage classique.",
+      indice: "Suppose $(p → q) → p$, puis $¬p$ ; montre $p → q$ en tirant $q$ de l'absurde.",
+      solution: [
+        ["(p → q) → p", 1, "hyp"],
+        ["¬p", 2, "hyp"],
+        ["p", 3, "hyp"],
+        ["⊥", 3, "nonE", 3, 2],
+        ["q", 3, "botE", 4],
+        ["p → q", 2, "impI", { de: 3, a: 5 }],
+        ["p", 2, "impE", 1, 6],
+        ["⊥", 2, "nonE", 7, 2],
+        ["p", 1, "raa", { de: 2, a: 8 }],
+        ["((p → q) → p) → p", 0, "impI", { de: 1, a: 9 }],
+      ],
+    },
+    {
+      id: "sy34",
+      niveau: 4,
+      notions: ["etages", "hilbert"],
+      type: "qcm",
+      question: "Dans un système dont les formules ne s'écrivent qu'avec la flèche (ni $¬$, ni $⊥$), quel axiome faut-il ajouter à A1, A2 et au modus ponens pour démontrer toutes les tautologies de ce langage ?",
+      options: [
+        { t: "La loi de Peirce $((φ → ψ) → φ) → φ$.", juste: true, pourquoi: "A1 et A2 démontrent exactement les formules implicatives valides en logique intuitionniste ; la loi de Peirce, qui n'emploie que la flèche, comble l'écart avec la logique classique." },
+        { t: "L'axiome A3 de Łukasiewicz.", pourquoi: "A3 contient la négation : on ne peut même pas l'écrire dans ce langage." },
+        { t: "Le tiers exclu $φ ∨ ¬φ$.", pourquoi: "Il emploie $∨$ et $¬$, absents de ce langage." },
+        { t: "Aucun : A1 et A2 suffisent.", pourquoi: "Ils ne démontrent pas la loi de Peirce, qui est pourtant une tautologie : ils s'arrêtent à l'étage intuitionniste." },
+      ],
+    },
+    {
+      id: "sy35",
+      niveau: 3,
+      notions: ["etages"],
+      type: "vraifaux",
+      affirmation: "Ajouter à la logique minimale la seule règle ⊥E (de $⊥$, tirer n'importe quelle formule) suffit pour démontrer la loi de Peirce.",
+      juste: false,
+      pourquoi: "La logique minimale augmentée de ⊥E est la logique intuitionniste, qui ne démontre pas la loi de Peirce (un modèle de Kripke à deux mondes la réfute). Il faut monter d'un étage : ajouter un principe classique, comme la réduction à l'absurde ou la loi de Peirce elle-même.",
     },
   ]),
 };

@@ -12,11 +12,13 @@ export const ensembles: Chapitre = {
   id: "ensembles",
   titre: "Rappels de théorie des ensembles",
   resume:
-    "Équipotence et cardinal, ensembles dénombrables, théorème de Cantor, théorème de Cantor-Bernstein, ℝ et les parties de ℕ, axiomes de ZF, axiome du choix, hypothèse du continu : tout ce que la métathéorie suppose de la taille des ensembles.",
+    "Équipotence et cardinal, ensembles dénombrables et calcul avec ℵ₀, théorème de Cantor, théorème de Cantor-Bernstein, ℝ et les parties de ℕ, axiomes de ZF, ordinaux, axiome du choix, hypothèse du continu et forcing : tout ce que la métathéorie suppose de la taille des ensembles.",
   notions: [
     { id: "equipotence", nom: "Équipotence : une bijection ; relation d'équivalence" },
+    { id: "tout-partie", nom: "« Le tout est plus grand que la partie » : inclusion et taille" },
     { id: "cardinal-fini", nom: "Ensembles finis, cardinal, ensembles infinis" },
     { id: "denombrable", nom: "Ensembles dénombrables et au plus dénombrables ; ℵ₀" },
+    { id: "arithmetique-cardinaux", nom: "Calculer avec les cardinaux : ℵ₀ + 1 = ℵ₀, ℵ₀ × ℵ₀ = ℵ₀, pas de soustraction" },
     { id: "exemples-denombrables", nom: "ℕ ≃ ℤ et ℕ ≃ ℕ² : bijections explicites" },
     { id: "parties-de-n", nom: "Toute partie de ℕ est au plus dénombrable" },
     { id: "union-denombrable", nom: "Réunion dénombrable d'ensembles dénombrables" },
@@ -30,10 +32,13 @@ export const ensembles: Chapitre = {
     { id: "continu", nom: "ℝ ≃ 𝒫(ℕ) et ℝ² ≃ ℝ : le cardinal du continu" },
     { id: "russell", nom: "Le paradoxe de Russell : pas d'ensemble de tous les ensembles" },
     { id: "zf", nom: "Les axiomes de ZF" },
+    { id: "ordinaux", nom: "Les ordinaux : bons ordres, ω, ω + 1, successeur et limite" },
+    { id: "recurrence-transfinie", nom: "La récurrence transfinie" },
     { id: "choix", nom: "L'axiome du choix et ses équivalents" },
     { id: "choix-consequences", nom: "Ce que le choix permet : injection et surjection, comparabilité" },
     { id: "alephs", nom: "Cardinaux, alephs ; 2^ℵ₀ et ℵ₁" },
     { id: "hypothese-continu", nom: "L'hypothèse du continu et son indépendance" },
+    { id: "forcing", nom: "Gödel et Cohen : l'univers constructible et le forcing" },
   ],
   sections: [
     {
@@ -56,7 +61,7 @@ export const ensembles: Chapitre = {
         {
           b: "histoire",
           titre: "d'un monde d'objets divers à une seule sorte d'objets",
-          t: "Jusqu'à la fin du XIXᵉ siècle, nombres, figures et fonctions étaient des objets de natures différentes, étudiés par des spécialistes différents. La théorie des ensembles, élaborée par Cantor et Dedekind, puis axiomatisée par Zermelo et Fraenkel, permet de les voir tous comme des ensembles : on gagne en unité (une seule sorte d'objets), on perd en intuition (dire que le nombre 2 est un ensemble ne va pas de soi). C'est ce qui permet de démontrer, dans un même cadre, des théorèmes sur toutes les structures mathématiques.",
+          t: "Jusqu'à la fin du XIXᵉ siècle, nombres, figures et fonctions étaient des objets de natures différentes, étudiés par des spécialistes différents. La théorie des ensembles, élaborée par Cantor et Dedekind, puis axiomatisée par Zermelo et Fraenkel, permet de les voir tous comme des ensembles : on gagne en unité (une seule sorte d'objets), on perd en intuition (dire que le nombre 2 est un ensemble ne va pas de soi). C'est ce qui permet de démontrer, dans un même cadre, des théorèmes sur toutes les structures mathématiques. Le collectif Bourbaki en fait, à partir de 1939, le socle de ses *Éléments de mathématique* (carte « Bourbaki (1939-1954) » du chapitre « Au-delà des propositions » de la logique des prédicats).",
         },
       ],
     },
@@ -65,9 +70,14 @@ export const ensembles: Chapitre = {
       titre: "Équipotence et cardinal",
       blocs: [
         {
+          b: "ex",
+          titre: "des chaises et des invités",
+          t: "Pour savoir si une salle a autant de chaises que d'invités, inutile de compter : on fait asseoir tout le monde. S'il ne reste ni invité debout ni chaise vide, il y en a autant. Un berger qui ne sait pas compter fait de même avec des cailloux : il en met un de côté pour chaque mouton qui sort le matin, et en retire un pour chaque mouton qui rentre le soir. Cette mise en correspondance un à un, qui ne demande aucun nombre, est l'idée que Cantor étend aux ensembles infinis.",
+        },
+        {
           b: "def",
           titre: "équipotence",
-          t: "Deux ensembles *E* et *F* sont **équipotents**, ce qu'on écrit *E* ≃ *F*, s'il existe une **bijection** de *E* sur *F* : on peut apparier chaque élément de *E* avec un unique élément de *F*, sans reste de part ni d'autre. C'est la façon exacte de dire « autant d'éléments » sans compter, donc aussi pour les ensembles infinis. On écrit *E* ≄ *F* quand aucune bijection n'existe.",
+          t: "Deux ensembles *E* et *F* sont **équipotents**, ce qu'on écrit *E* ≃ *F* (lire « *E* est équipotent à *F* »), s'il existe une **bijection** de *E* sur *F* : on peut apparier chaque élément de *E* avec un unique élément de *F*, sans reste de part ni d'autre. C'est la façon exacte de dire « autant d'éléments » sans compter, donc aussi pour les ensembles infinis. On écrit *E* ≄ *F* quand aucune bijection n'existe.",
         },
         {
           b: "thm",
@@ -86,7 +96,7 @@ export const ensembles: Chapitre = {
           b: "def",
           titre: "ensemble fini, cardinal, ensemble infini",
           t: [
-            "Un ensemble *E* est **fini**, de **cardinal** *n* (noté card *E* = *n*, ou #*E* = *n*), s'il est équipotent à {1, 2, …, *n*}. Par convention, card ∅ = 0. Deux ensembles finis sont équipotents si et seulement s'ils ont le même cardinal : l'équipotence généralise donc la notion de « même nombre d'éléments ».",
+            "Un ensemble *E* est **fini**, de **cardinal** *n* (noté card *E* = *n*, ou #*E* = *n*, et lu « le cardinal de *E* est *n* »), s'il est équipotent à {1, 2, …, *n*}. Par convention, card ∅ = 0. Deux ensembles finis sont équipotents si et seulement s'ils ont le même cardinal : l'équipotence généralise donc la notion de « même nombre d'éléments ».",
             "Un ensemble qui n'est équipotent à aucun segment {1, …, *n*} est **infini**. L'ensemble ℕ des entiers naturels en est un. Écrire « card *E* = +∞ » ne veut pas dire que tous les ensembles infinis se valent : on verra plus bas qu'il y a des infinis de tailles différentes, par exemple ℕ et ℝ.",
           ],
         },
@@ -96,6 +106,14 @@ export const ensembles: Chapitre = {
           t: [
             "Les entiers naturels et les entiers relatifs sont équipotents, bien que ℕ soit contenu strictement dans ℤ. On range ℤ en alternant : 0, 1, −1, 2, −2, 3, −3, … La bijection φ : ℕ → ℤ est donnée par φ(*n*) = (*n* + 1)/2 si *n* est impair, et φ(*n*) = −*n*/2 si *n* est pair : 0 ↦ 0, 1 ↦ 1, 2 ↦ −1, 3 ↦ 2, 4 ↦ −2, … Les entiers impairs sont envoyés sur les entiers strictement positifs, les entiers pairs sur les entiers négatifs ou nuls, chacun exactement une fois.",
             "Un ensemble infini peut donc être équipotent à l'une de ses parties propres (déjà, *n* ↦ *n* + 1 est une bijection de ℕ sur ℕ privé de 0). C'est la marque des ensembles infinis : Dedekind en a fait la définition de l'infini (1888), qu'on retrouve au chapitre « Ce qu'on peut exprimer » de la logique du second ordre.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« le tout est plus grand que la partie » : deux sens de « plus grand »",
+          t: [
+            "La maxime figure parmi les notions communes d'Euclide, et la logique arabe en fait une évidence première (chapitre « Les cinq arts » de la logique arabe classique). Elle reste vraie si « plus grand » veut dire « contient strictement » : ℤ contient ℕ, et d'autres éléments en plus. Elle devient fausse si « plus grand » veut dire « a strictement plus d'éléments », au sens de l'équipotence : ℕ et ℤ en ont autant. Pour les ensembles finis, les deux sens coïncident ; pour les ensembles infinis, ils se séparent.",
+            "Galilée l'avait remarqué en 1638 : les carrés 1, 4, 9, 16, … ne sont qu'une partie des entiers, et pourtant *n* ↦ *n*² les apparie un à un avec eux. Il en concluait que « égal », « plus grand » et « plus petit » ne s'appliquent pas aux quantités infinies. Cantor fait le choix inverse : il garde l'équipotence comme mesure de la taille, et accepte qu'une partie propre ait la taille du tout. Ce choix mathématique ne tranche pas la question philosophique de savoir si un infini en acte peut exister dans le monde : l'argument qui s'appuie sur la maxime (le taṭbīq) est discuté au chapitre « Nécessaire, possible, cause et Dieu comme Être nécessaire » du domaine « Métaphysique » (espace « Philosophie »).",
           ],
         },
         {
@@ -117,6 +135,7 @@ export const ensembles: Chapitre = {
             "*E* ≃ *F* si et seulement s'il existe une bijection de *E* sur *F* ; la relation est réflexive, symétrique, transitive.",
             "Fini : équipotent à {1, …, *n*} ; cardinal *n*. Infini : tout le reste.",
             "Un ensemble infini peut être équipotent à une de ses parties propres (ℕ et ℤ, ℕ et ℕ*).",
+            "« Plus grand » au sens de l'inclusion et au sens de la taille ne coïncident que pour les ensembles finis.",
           ],
         },
       ],
@@ -129,9 +148,14 @@ export const ensembles: Chapitre = {
           b: "def",
           titre: "dénombrable, au plus dénombrable, ℵ₀",
           t: [
-            "Un ensemble équipotent à ℕ est **dénombrable** : on peut le ranger en une suite *x*₀, *x*₁, *x*₂, … sans répétition, qui épuise tous ses éléments. On note ℵ₀ (aleph zéro) le cardinal de ℕ ; un ensemble dénombrable a pour cardinal ℵ₀. Un ensemble est **au plus dénombrable** s'il est fini ou dénombrable.",
+            "Un ensemble équipotent à ℕ est **dénombrable** : on peut le ranger en une suite *x*₀, *x*₁, *x*₂, … sans répétition, qui épuise tous ses éléments. On note ℵ₀ (lire « aleph zéro » ; ℵ est la première lettre de l'alphabet hébreu) le cardinal de ℕ ; un ensemble dénombrable a pour cardinal ℵ₀. Un ensemble est **au plus dénombrable** s'il est fini ou dénombrable.",
             "Les chapitres sur la compacité et sur Löwenheim-Skolem emploient ce vocabulaire : un langage dénombrable, un modèle dénombrable.",
           ],
+        },
+        {
+          b: "ex",
+          titre: "des tickets numérotés",
+          t: "Un ensemble est dénombrable quand on peut donner à chacun de ses éléments un ticket numéroté 0, 1, 2, …, sans donner deux fois le même numéro et sans oublier personne. Les entiers pairs reçoivent leurs tickets par *n* ↦ 2*n* (le pair 2*n* reçoit le ticket *n*), les entiers relatifs par le rangement alterné de la section précédente, les fractions aussi (plus bas). Les points d'une droite, non : quelle que soit la distribution, il reste un point sans ticket (section suivante).",
         },
         {
           b: "thm",
@@ -166,11 +190,54 @@ export const ensembles: Chapitre = {
           t: "Les formules d'un langage dont l'alphabet est dénombrable sont des mots finis sur cet alphabet. Les mots de longueur *n* forment un ensemble dénombrable (un produit fini d'ensembles dénombrables, qu'on traite par récurrence avec ℕ² ≃ ℕ), et les formules sont la réunion, pour *n* ≥ 1, de ces ensembles. D'après le théorème, l'ensemble des formules est au plus dénombrable ; il est infini, donc dénombrable. C'est ce qui permet d'énumérer toutes les formules : φ₀, φ₁, φ₂, … dans la preuve du lemme de Lindenbaum.",
         },
         {
+          b: "h",
+          t: "Calculer avec ℵ₀",
+        },
+        {
+          b: "ex",
+          titre: "l'hôtel de Hilbert",
+          t: [
+            "Un hôtel a une chambre pour chaque entier 0, 1, 2, …, et toutes sont occupées. Un voyageur arrive : on demande à l'occupant de la chambre *n* de passer dans la chambre *n* + 1 ; la chambre 0 se libère, et personne ne reste dehors. Un car arrive ensuite, avec un voyageur pour chaque entier *k* : l'occupant de la chambre *n* passe dans la chambre 2*n*, toutes les chambres impaires se libèrent, et le voyageur *k* du car prend la chambre 2*k* + 1.",
+            "En langage d'ensembles : ℕ est équipotent à ℕ augmenté d'un élément, et à la réunion de deux copies disjointes de ℕ. L'histoire, attribuée à Hilbert, sert aussi d'objection contre l'infini en acte : voir le chapitre de philosophie cité dans la section précédente.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "somme et produit de cardinaux",
+          t: [
+            "Si *A* et *B* sont **disjoints** (sans élément commun), la **somme** card *A* + card *B* est le cardinal de leur réunion *A* ∪ *B*. Le **produit** card *A* × card *B* est le cardinal de l'ensemble *A* × *B* des couples (*a*, *b*).",
+            "Ces opérations ne dépendent que des tailles : si l'on remplace *A* et *B* par des ensembles qui leur sont équipotents (encore disjoints pour la somme), on trouve le même résultat. Pour des ensembles finis, on retrouve l'addition et la multiplication des entiers.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "L'arithmétique de ℵ₀",
+          t: "Pour tout entier *n*, ℵ₀ + *n* = ℵ₀. De plus, ℵ₀ + ℵ₀ = ℵ₀ et ℵ₀ × ℵ₀ = ℵ₀.",
+          preuve: [
+            "ℵ₀ + *n* = ℵ₀ : prenons ℕ et un ensemble {*a*₁, …, *a*ₙ} disjoint de ℕ. L'application qui envoie *a*ᵢ sur *i* − 1 et chaque entier *m* sur *m* + *n* est une bijection de leur réunion sur ℕ : c'est l'hôtel, avec *n* voyageurs.",
+            "ℵ₀ + ℵ₀ = ℵ₀ : les entiers pairs et les entiers impairs sont deux ensembles dénombrables disjoints, dont la réunion est ℕ.",
+            "ℵ₀ × ℵ₀ = ℵ₀ : c'est ℕ² ≃ ℕ, le parcours en diagonales de la section précédente. ∎",
+          ],
+        },
+        {
+          b: "rem",
+          t: "Avec l'axiome du choix, la règle est générale : si l'un au moins de deux cardinaux non nuls est infini, leur somme et leur produit valent le plus grand des deux. Le calcul des cardinaux infinis est donc très différent de celui des entiers : on ne peut pas y « simplifier », puisque ℵ₀ + 1 = ℵ₀ + 0 sans que 1 = 0.",
+        },
+        {
+          b: "piege",
+          titre: "ni soustraction, ni infini unique",
+          t: [
+            "Retirer un nombre fini d'éléments à un ensemble dénombrable laisse toujours un ensemble dénombrable. Mais on ne peut pas définir ℵ₀ − ℵ₀ : retirer de ℕ les entiers pairs laisse une infinité d'éléments (les impairs) ; retirer tous les entiers n'en laisse aucun ; retirer les entiers à partir de 3 en laisse trois. Le résultat dépend de **ce qu'on retire**, pas seulement de sa taille : la soustraction des cardinaux infinis n'est pas une opération.",
+            "Il n'y a pas non plus un infini unique, qui absorberait tout : le théorème de Cantor (section suivante) donne une suite sans fin de tailles d'infini, ℵ₀ < 2^ℵ₀ < 2^(2^ℵ₀) < … Et l'infini n'échappe pas aux mathématiques : ZF en pose l'existence par un axiome (l'axiome de l'infini, plus bas) et en étudie les tailles avec la même rigueur que le fini.",
+          ],
+        },
+        {
           b: "retenir",
           t: [
             "Dénombrable : équipotent à ℕ ; au plus dénombrable : fini ou dénombrable ; cardinal de ℕ : ℵ₀.",
             "Toute partie de ℕ est au plus dénombrable.",
             "Une réunion dénombrable d'ensembles au plus dénombrables l'est aussi (avec une pointe de choix dénombrable) : les formules d'un langage dénombrable forment un ensemble dénombrable.",
+            "ℵ₀ + *n* = ℵ₀ + ℵ₀ = ℵ₀ × ℵ₀ = ℵ₀ ; ℵ₀ − ℵ₀ n'a pas de valeur, et il y a une infinité de tailles d'infini.",
           ],
         },
       ],
@@ -191,9 +258,17 @@ export const ensembles: Chapitre = {
         {
           b: "thm",
           nom: "Théorème de Cantor",
-          t: "Pour tout ensemble *E*, *E* n'est pas équipotent à l'ensemble 𝒫(*E*) de ses parties. Plus précisément, aucune application de *E* dans 𝒫(*E*) n'est surjective.",
+          t: "Pour tout ensemble *E*, *E* n'est pas équipotent à l'ensemble 𝒫(*E*) de ses parties (lire « P de *E* », l'ensemble des parties de *E*). Plus précisément, aucune application de *E* dans 𝒫(*E*) n'est surjective.",
           preuve: [
             "Soit φ : *E* → 𝒫(*E*) une application quelconque. Considérons la partie *A* = {*x* ∈ *E* : *x* ∉ φ(*x*)} de *E*, qui est un élément de 𝒫(*E*). Supposons *A* = φ(*y*) pour un certain *y* de *E*. Si *y* ∈ *A*, alors, par définition de *A*, *y* ∉ φ(*y*) = *A* : impossible. Si *y* ∉ *A*, alors *y* ∉ φ(*y*), donc, par définition de *A*, *y* ∈ *A* : impossible aussi. L'ensemble *A* n'a donc pas d'antécédent : φ n'est pas surjective. ∎",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la partie oubliée, sur un petit exemple",
+          t: [
+            "Prenons *E* = {1, 2, 3} et l'application φ définie par φ(1) = {1, 2}, φ(2) = {3}, φ(3) = {1, 3}. Pour chaque élément, demandons s'il appartient à la partie qui lui est associée : 1 ∈ φ(1), oui ; 2 ∈ φ(2), non ; 3 ∈ φ(3), oui.",
+            "La partie *A* de la preuve rassemble les éléments qui répondent non : *A* = {2}. Elle diffère de φ(1) au sujet de 1 (1 est dans φ(1), pas dans *A*), de φ(2) au sujet de 2 (2 est dans *A*, pas dans φ(2)), de φ(3) au sujet de 3. Elle n'est l'image d'aucun élément. Pour un ensemble fini, on le savait en comptant (2³ = 8 parties pour 3 éléments) ; la recette, elle, fabrique une partie oubliée pour n'importe quelle application, même quand *E* est infini et qu'on ne peut plus compter.",
           ],
         },
         {
@@ -218,7 +293,7 @@ export const ensembles: Chapitre = {
         },
         {
           b: "p",
-          t: "Pour tout *E*, l'application *x* ↦ {*x*} est une injection de *E* dans 𝒫(*E*) : 𝒫(*E*) a au moins autant d'éléments que *E*. Le théorème de Cantor dit que cette inégalité est stricte. En l'appliquant à ℕ, puis à 𝒫(ℕ), puis à 𝒫(𝒫(ℕ)), etc., on obtient une suite d'ensembles de tailles de plus en plus grandes : **il y a une infinité de tailles d'infini**. On note 2^ℵ₀ le cardinal de 𝒫(ℕ) (ou 𝔠, « le continu », pour une raison qu'on verra) ; on a ℵ₀ < 2^ℵ₀ < 2^(2^ℵ₀) < …",
+          t: "Pour tout *E*, l'application *x* ↦ {*x*} est une injection de *E* dans 𝒫(*E*) : 𝒫(*E*) a au moins autant d'éléments que *E*. Le théorème de Cantor dit que cette inégalité est stricte. En l'appliquant à ℕ, puis à 𝒫(ℕ), puis à 𝒫(𝒫(ℕ)), etc., on obtient une suite d'ensembles de tailles de plus en plus grandes : **il y a une infinité de tailles d'infini**. On note 2^ℵ₀ (lire « deux puissance aleph zéro ») le cardinal de 𝒫(ℕ), ou 𝔠 (« le continu », pour une raison qu'on verra) ; on a ℵ₀ < 2^ℵ₀ < 2^(2^ℵ₀) < …",
         },
         {
           b: "piege",
@@ -235,7 +310,12 @@ export const ensembles: Chapitre = {
         },
         {
           b: "rem",
-          t: "L'argument est celui de Cantor : on y reconnaît la partie *A* = {*x* : *x* ∉ φ(*x*)}, avec φ(*x*) = *x*. Russell le découvre vers 1901 ; il oblige à restreindre la façon dont on forme des ensembles, ce que font les axiomes de séparation et de remplacement de ZF (plus bas).",
+          t: "L'argument est celui de Cantor : on y reconnaît la partie *A* = {*x* : *x* ∉ φ(*x*)}, avec φ(*x*) = *x*. Russell le découvre vers 1901 ; il oblige à restreindre la façon dont on forme des ensembles, ce que font les axiomes de séparation et de remplacement de ZF (plus bas). Son histoire (la lettre à Frege) et celle des autres paradoxes (Burali-Forti, Berry, Richard) sont racontées au chapitre « Les paradoxes des ensembles » de la logique « Paradoxes et vérité ».",
+        },
+        {
+          b: "piege",
+          titre: "le barbier n'est pas un paradoxe",
+          t: "On présente souvent Russell par une énigme : dans un village, le barbier rase tous ceux qui ne se rasent pas eux-mêmes, et seulement eux ; se rase-t-il ? Les deux réponses mènent à une contradiction, par le même raisonnement (écrit en déduction naturelle au chapitre « La déduction naturelle du premier ordre », section « Théorèmes classiques »). Mais la conclusion n'a rien d'inquiétant : un tel barbier n'existe pas, voilà tout. Le paradoxe de Russell est grave pour une autre raison : l'ensemble qu'il interdit semblait garanti par un principe qu'on tenait pour logique, « toute propriété définit un ensemble ». C'est ce principe qu'il a fallu abandonner.",
         },
         {
           b: "retenir",
@@ -259,7 +339,7 @@ export const ensembles: Chapitre = {
         {
           b: "def",
           titre: "subpotence",
-          t: "On écrit *E* ≼ *F* (« *E* a au plus autant d'éléments que *F* », ou card *E* ≤ card *F*) s'il existe une **injection** de *E* dans *F*. On écrit *E* ≺ *F* si *E* ≼ *F* et *E* ≄ *F*. Le théorème de Cantor s'énonce alors : *E* ≺ 𝒫(*E*).",
+          t: "On écrit *E* ≼ *F* (lire « *E* est subpotent à *F* » : *E* a au plus autant d'éléments que *F* ; on écrit aussi card *E* ≤ card *F*) s'il existe une **injection** de *E* dans *F*. On écrit *E* ≺ *F* si *E* ≼ *F* et *E* ≄ *F*. Le théorème de Cantor s'énonce alors : *E* ≺ 𝒫(*E*).",
         },
         {
           b: "thm",
@@ -386,7 +466,7 @@ export const ensembles: Chapitre = {
         {
           b: "rem",
           titre: "ZF parle de lui-même",
-          t: "Comme toute théorie du premier ordre dont les axiomes sont énumérables, ZF tombe sous les théorèmes d'incomplétude : si elle est cohérente, elle ne démontre pas sa propre cohérence (chapitre « Les théorèmes d'incomplétude »). Et, si elle a un modèle, elle en a un dénombrable (chapitre « Löwenheim-Skolem ») : c'est le paradoxe de Skolem, car ZF démontre l'existence d'ensembles non dénombrables. Il n'y a pas contradiction : « non dénombrable » signifie, dans le modèle, qu'il n'y a *dans le modèle* aucune bijection avec ℕ, alors qu'il peut en exister une vue de l'extérieur.",
+          t: "Comme toute théorie du premier ordre dont les axiomes sont énumérables, ZF tombe sous les théorèmes d'incomplétude : si elle est cohérente, elle ne démontre pas sa propre cohérence (chapitre « Les théorèmes d'incomplétude »). Et, si elle a un modèle, elle en a un dénombrable, bien qu'elle démontre l'existence d'ensembles non dénombrables : c'est le paradoxe de Skolem, qui se dissout quand on voit que « dénombrable » s'entend à l'intérieur du modèle (chapitre « Löwenheim-Skolem », section « Le paradoxe de Skolem »).",
         },
         {
           b: "retenir",
@@ -394,6 +474,89 @@ export const ensembles: Chapitre = {
             "ZF est une théorie du premier ordre, dont le seul symbole non logique est ∈.",
             "Ses axiomes : extensionnalité, paire, réunion, parties, séparation et remplacement (schémas), infini, fondation. ZFC y ajoute le choix.",
             "La séparation écarte la formation libre {*x* : *φ*} et donc le paradoxe de Russell.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "ordinaux",
+      titre: "Compter au-delà du fini : les ordinaux",
+      blocs: [
+        {
+          b: "p",
+          t: "Les cardinaux répondent à la question « combien ? ». Les **ordinaux** répondent à une autre : « à quelle place ? ». Pour le fini, les deux questions vont ensemble : la cinquième place d'une file vient après quatre autres, et toutes les façons de ranger cinq personnes en file ont la même forme. Pour l'infini, elles se séparent, et les ordinaux deviennent un outil à part entière : c'est avec eux qu'on prolonge une construction au-delà de toutes les étapes finies.",
+        },
+        {
+          b: "ex",
+          titre: "un retardataire devant une file infinie",
+          t: [
+            "Une file d'attente infinie a une personne à chaque place 0, 1, 2, … Un retardataire arrive. S'il se met **en tête**, chacun recule d'une place, et la file a exactement la même forme qu'avant : une première place, chaque place a une suivante, et il n'y a pas de dernière.",
+            "S'il se met **en queue**, « après tout le monde », la forme change : il y a maintenant quelqu'un qui a une infinité de personnes devant lui, ce qui n'arrivait à personne avant. Les deux files ont le même nombre de personnes, ℵ₀, mais pas le même **type d'ordre** : la première a le type noté ω, la seconde le type ω + 1.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "bon ordre, type d'ordre, ordinal",
+          t: [
+            "Un **bon ordre** est un ordre total dans lequel toute partie non vide a un plus petit élément (définition détaillée au chapitre « Les propriétés des relations » de la logique des prédicats, section « Préordres et ordres »). L'ordre usuel de ℕ en est un ; celui de ℤ non, puisque ℤ n'a pas de plus petit élément.",
+            "Deux bons ordres ont le même **type** s'il existe entre eux une bijection qui respecte l'ordre. Un **ordinal** est un représentant canonique d'un type. Le codage des entiers de von Neumann (section précédente) en donne le principe : chaque entier y est l'ensemble des entiers qui le précèdent, 3 = {0, 1, 2}. Les ordinaux prolongent ce codage au-delà du fini (von Neumann, 1923) : après tous les entiers vient ω = {0, 1, 2, …} (lire « oméga »), l'ensemble de tous les entiers, puis ω + 1 = {0, 1, 2, …, ω}, et ainsi de suite. Entre ordinaux, α < β veut dire α ∈ β.",
+            "Le **successeur** d'un ordinal α est α + 1 = α ∪ {α}. Un ordinal non nul qui n'est pas un successeur est un **ordinal limite** : il vient après une infinité d'ordinaux sans en avoir un juste avant lui. ω est le plus petit.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Tout bon ordre a un ordinal",
+          t: "Dans ZF, tout ensemble bien ordonné a le type d'un ordinal, et d'un seul.",
+          preuve: "Preuve admise. L'unicité vient de ce que deux ordinaux distincts ne sont jamais isomorphes (le plus petit est un segment initial strict du plus grand) ; l'existence se démontre par récurrence le long du bon ordre, en associant à chaque élément l'ordinal des éléments qui le précèdent, et elle emploie l'axiome de remplacement.",
+        },
+        {
+          b: "ex",
+          titre: "ranger ℕ de plusieurs façons",
+          t: [
+            "Chaque ordinal dénombrable est une façon de bien ordonner les entiers. L'ordre usuel 0 < 1 < 2 < … est de type ω.",
+            "En plaçant 0 après tous les autres, 1 < 2 < 3 < … < 0, on obtient un bon ordre de type ω + 1 : l'entier 0 a tous les autres devant lui.",
+            "En plaçant tous les pairs avant tous les impairs, 0 < 2 < 4 < … < 1 < 3 < 5 < …, on obtient deux copies de ω l'une après l'autre : le type ω + ω, noté ω·2. L'entier 1, premier des impairs, a une infinité de pairs devant lui sans en avoir un juste avant lui : il occupe une place limite.",
+            "On continue : ω·3, …, ω·ω = ω², …, ω^ω, …, jusqu'à l'ordinal ε₀, limite de la suite ω, ω^ω, ω^(ω^ω), …, qui mesure la force de l'arithmétique de Peano (chapitre « Les théorèmes d'incomplétude »). Tous ces ordinaux sont dénombrables.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "ordinal n'est pas cardinal",
+          t: [
+            "1 + ω = ω, mais ω + 1 ≠ ω. Ajouter un élément **en tête** d'une suite de type ω redonne le type ω (le retardataire en tête) ; l'ajouter **en queue** donne un type nouveau. L'addition des ordinaux n'est donc pas commutative.",
+            "Pourtant ω, ω + 1, ω·2 et ε₀ ont tous le même cardinal, ℵ₀ : il y a une infinité d'ordinaux dénombrables distincts. Pour le fini, ordinal et cardinal se confondent ; pour l'infini, l'ordinal décrit une **forme de rangement**, le cardinal seulement une **quantité**.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Récurrence transfinie",
+          t: [
+            "Soit *P* une propriété des ordinaux telle que, pour tout ordinal α, si *P* est vraie de tous les ordinaux strictement plus petits que α, alors *P* est vraie de α. Alors *P* est vraie de tous les ordinaux.",
+            "En pratique, on traite trois cas : 0 ; un successeur α + 1, en supposant *P* vraie de α ; un ordinal limite λ, en supposant *P* vraie de tous les ordinaux plus petits que λ.",
+          ],
+          preuve: "Supposons qu'un ordinal β ne vérifie pas *P*. Les ordinaux au plus égaux à β qui ne vérifient pas *P* forment une partie non vide de β + 1, qui est bien ordonné : elle a un plus petit élément α. Tous les ordinaux plus petits que α vérifient donc *P*, et l'hypothèse donne *P* pour α : contradiction. ∎",
+        },
+        {
+          b: "rem",
+          t: "C'est la récurrence ordinaire, prolongée au-delà de ω : le cas limite est le seul nouveau. Elle sert à poursuivre une construction après toutes les étapes finies, comme l'extension maximale de la preuve de complétude pour un langage non dénombrable (chapitre « La complétude »). Elle sert aussi à prouver qu'un processus s'arrête : on lui associe des ordinaux qui décroissent strictement à chaque pas, et une suite strictement décroissante d'ordinaux est toujours finie. C'est l'argument de Gentzen pour la cohérence de l'arithmétique et celui des suites de Goodstein (chapitre « Les théorèmes d'incomplétude »).",
+        },
+        {
+          b: "def",
+          titre: "ω₁, le premier ordinal non dénombrable",
+          t: "L'ensemble de tous les ordinaux dénombrables est lui-même un ordinal, noté ω₁ (lire « oméga un »), qui n'est pas dénombrable : c'est le plus petit ordinal non dénombrable. Son existence se démontre dans ZF, sans l'axiome du choix (Hartogs, 1915). Il n'y a pas, en revanche, d'ensemble de **tous** les ordinaux : ce serait un ordinal plus grand que lui-même, c'est le paradoxe de Burali-Forti (chapitre « Les paradoxes des ensembles »).",
+        },
+        {
+          b: "histoire",
+          titre: "Cantor, puis von Neumann",
+          t: "Cantor introduit les nombres ordinaux transfinis en 1883, dans ses *Fondements d'une théorie générale des ensembles* (*Grundlagen*), pour numéroter les étapes d'un procédé qu'il itérait au-delà de l'infini : retirer d'un ensemble de points de la droite ses points isolés, recommencer, et continuer après une infinité d'étapes. John von Neumann donne en 1923 la définition qui fait de chaque ordinal un ensemble, celle qu'on emploie aujourd'hui.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un ordinal est le type d'un bon ordre ; chez von Neumann, l'ensemble des ordinaux qui le précèdent : 0 = ∅, *n* + 1 = *n* ∪ {*n*}, ω = ℕ.",
+            "Successeur α + 1 ; ordinaux limites ω, ω·2, ω², … ; 1 + ω = ω mais ω + 1 ≠ ω.",
+            "ω, ω + 1, ω·2, ε₀ sont dénombrables : un ordinal décrit un rangement, un cardinal une quantité.",
+            "Récurrence transfinie : trois cas (0, successeur, limite). ω₁ est le premier ordinal non dénombrable.",
           ],
         },
       ],
@@ -424,10 +587,11 @@ export const ensembles: Chapitre = {
             "(2) le **théorème du bon ordre** (Zermelo, 1904) : tout ensemble peut être muni d'un bon ordre ;",
             "(3) la **comparabilité** : pour tous ensembles *E* et *F*, *E* ≼ *F* ou *F* ≼ *E* ;",
             "(4) le **théorème de Tychonoff** : tout produit d'espaces topologiques compacts est compact ;",
-            "(5) tout espace vectoriel a une base.",
+            "(5) tout espace vectoriel a une base (même ℝ vu comme espace vectoriel sur ℚ, dont personne ne sait écrire une base) ;",
+            "(6) le **théorème de Krull** : tout anneau commutatif unitaire non nul a un idéal maximal, c'est-à-dire un idéal propre qu'on ne peut pas agrandir sans obtenir l'anneau entier.",
           ],
           preuve: [
-            "Preuve admise. Zermelo introduit l'axiome du choix en 1904 pour démontrer le théorème du bon ordre, ce qui déclenche un débat célèbre sur la légitimité de l'axiome. Le lemme de Zorn est publié en 1935.",
+            "Preuve admise. Zermelo introduit l'axiome du choix en 1904 pour démontrer le théorème du bon ordre, ce qui déclenche un débat célèbre sur la légitimité de l'axiome. Le lemme de Zorn est publié en 1935. Krull démontre son théorème en 1929 ; Hodges établit en 1979 qu'il entraîne, à son tour, l'axiome du choix.",
           ],
         },
         {
@@ -446,16 +610,28 @@ export const ensembles: Chapitre = {
           ],
         },
         {
+          b: "piege",
+          titre: "pourquoi « E non vide » ?",
+          t: "Il existe toujours une injection de ∅ dans un ensemble *F* : l'application vide. Mais si *F* n'est pas vide, il n'existe aucune surjection de *F* sur ∅, ni même aucune application de *F* dans ∅ : on n'aurait nulle part où envoyer les éléments de *F*. L'équivalence « il y a une injection de *E* dans *F* si et seulement s'il y a une surjection de *F* sur *E* » est donc fausse pour *E* = ∅ et *F* non vide. Des cours l'énoncent sans la condition : c'est un oubli.",
+        },
+        {
           b: "thm",
           nom: "Comparabilité des cardinaux (avec le choix)",
           t: "Avec l'axiome du choix, pour tous ensembles *E* et *F*, *E* ≼ *F* ou *F* ≼ *E*.",
           preuve: [
-            "Par le théorème du bon ordre, *E* et *F* sont en bijection avec des ordinaux (des bons ordres canoniques), α et β. Deux ordinaux sont toujours comparables : α ≤ β ou β ≤ α. Dans le premier cas, α est contenu dans β, donc *E* s'injecte dans *F* ; dans le second, *F* s'injecte dans *E*. ∎ On a admis la comparabilité des ordinaux.",
+            "Par le théorème du bon ordre, *E* et *F* peuvent être bien ordonnés, donc mis en bijection avec des ordinaux α et β (section « Compter au-delà du fini : les ordinaux »). Deux ordinaux sont toujours comparables : α ≤ β ou β ≤ α. Dans le premier cas, α est contenu dans β, donc *E* s'injecte dans *F* ; dans le second, *F* s'injecte dans *E*. ∎ On a admis la comparabilité des ordinaux.",
           ],
         },
         {
           b: "rem",
           t: "La comparabilité est même équivalente à l'axiome du choix (Hartogs, 1915) : sans lui, il peut exister des ensembles incomparables en taille. Le choix a aussi des conséquences contre-intuitives, comme le paradoxe de Banach-Tarski (1924) : une boule de l'espace peut être découpée en un nombre fini de morceaux, qu'on réassemble en deux boules de même taille que la première.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Des parties de ℝ sans longueur (Vitali)", t: "La mesure de Lebesgue prolonge la longueur des intervalles à une immense famille de parties de ℝ. Vitali (1905) construit, avec le choix, une partie de [0, 1] à laquelle on ne peut attribuer aucune mesure : il garde un seul représentant dans chaque classe de la relation « *x* − *y* est rationnel ». On ne peut pas s'en passer : Solovay (1970) a construit un modèle de ZF, muni seulement d'une forme faible du choix, où toute partie de ℝ est mesurable (en supposant cohérente une hypothèse de « grand cardinal »)." },
+            { titre: "Prolonger une forme linéaire (Hahn-Banach)", t: "Le théorème de Hahn-Banach, pilier de l'analyse fonctionnelle, prolonge une forme linéaire continue définie sur un sous-espace sans augmenter sa norme. Dans le cas général, on le démontre avec le lemme de Zorn ; dans un espace séparable (qui a une partie dénombrable dense), une récurrence ordinaire suffit, sans aucun choix. Il découle d'ailleurs d'une forme plus faible du choix, le lemme de l'ultrafiltre, et ne lui est pas équivalent." },
+          ],
         },
         {
           b: "histoire",
@@ -465,9 +641,10 @@ export const ensembles: Chapitre = {
         {
           b: "retenir",
           t: [
-            "Choix : toute famille d'ensembles non vides a une fonction de choix ; équivalent à Zorn, au bon ordre, à la comparabilité, à Tychonoff.",
-            "Il y a une injection de *E* dans *F* si et seulement s'il y a une surjection de *F* sur *E* (*E* non vide) : le sens « surjection ⇒ injection » exige le choix.",
-            "Indépendant de ZF (Gödel 1938, Cohen 1963).",
+            "Choix : toute famille d'ensembles non vides a une fonction de choix ; équivalent à Zorn, au bon ordre, à la comparabilité, à Tychonoff, à l'existence de bases et au théorème de Krull.",
+            "Il y a une injection de *E* dans *F* si et seulement s'il y a une surjection de *F* sur *E* (*E* non vide : la condition est indispensable) ; le sens « surjection ⇒ injection » exige le choix.",
+            "Il donne des parties de ℝ non mesurables (Vitali) ; Hahn-Banach n'en demande qu'une forme faible, et aucune dans un espace séparable.",
+            "Indépendant de ZF, si ZF est cohérente (Gödel 1938, Cohen 1963).",
           ],
         },
       ],
@@ -478,13 +655,17 @@ export const ensembles: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Avec l'axiome du choix, tout ensemble est équipotent à un ordinal. On appelle **cardinal** d'un ensemble le plus petit ordinal qui lui est équipotent, et **cardinaux infinis** les ordinaux qu'on obtient ainsi : ℵ₀ = card ℕ, puis ℵ₁, ℵ₂, …, ℵ_ω, …, en suite croissante et indexée par les ordinaux. Le cardinal ℵ₁ est le plus petit cardinal strictement supérieur à ℵ₀, c'est-à-dire la plus petite taille d'ensemble non dénombrable. Par le théorème de Cantor, 2^ℵ₀ est un cardinal strictement plus grand que ℵ₀ ; il est donc au moins égal à ℵ₁. Mais est-il égal à ℵ₁ ?",
+          t: "Avec l'axiome du choix, tout ensemble est équipotent à un ordinal. On appelle **cardinal** d'un ensemble le plus petit ordinal qui lui est équipotent, et **cardinaux infinis** les ordinaux qu'on obtient ainsi : ℵ₀ = card ℕ (c'est ω), puis ℵ₁ (c'est ω₁), ℵ₂, …, ℵ_ω, …, en suite croissante et indexée par les ordinaux. Le cardinal ℵ₁ (lire « aleph un ») est le plus petit cardinal strictement supérieur à ℵ₀, c'est-à-dire la plus petite taille d'ensemble non dénombrable. Par le théorème de Cantor, 2^ℵ₀ est un cardinal strictement plus grand que ℵ₀ ; il est donc au moins égal à ℵ₁. Mais est-il égal à ℵ₁ ?",
+        },
+        {
+          b: "p",
+          t: "Posée sans symboles, la question est : entre la taille de ℕ (on peut numéroter ses éléments) et celle de ℝ (les points d'une droite), y a-t-il une taille intermédiaire ? Les parties de ℝ qu'on rencontre en analyse n'en fournissent jamais : Cantor démontre en 1884 qu'une partie fermée de ℝ est au plus dénombrable ou équipotente à ℝ (si elle n'est pas dénombrable, elle contient une partie « parfaite », qui a la taille du continu), et Alexandrov et Hausdorff étendent ce résultat aux boréliens en 1916. D'où la conviction de Cantor qu'il en va ainsi de toutes les parties de ℝ.",
         },
         {
           b: "def",
           titre: "hypothèse du continu",
           t: [
-            "L'**hypothèse du continu (CH)** affirme : 2^ℵ₀ = ℵ₁. De façon équivalente, toute partie infinie de ℝ est dénombrable ou équipotente à ℝ : il n'existe pas d'ensemble dont la taille soit strictement entre celle de ℕ et celle de ℝ.",
+            "L'**hypothèse du continu (CH)** affirme : 2^ℵ₀ = ℵ₁ (lire « deux puissance aleph zéro égale aleph un »). De façon équivalente, toute partie infinie de ℝ est dénombrable ou équipotente à ℝ : il n'existe pas d'ensemble dont la taille soit strictement entre celle de ℕ et celle de ℝ.",
             "L'**hypothèse généralisée du continu (GCH)** affirme que, pour tout cardinal infini κ, 2^κ est le successeur de κ.",
           ],
         },
@@ -495,6 +676,30 @@ export const ensembles: Chapitre = {
           preuve: [
             "Preuve admise : c'est le fruit de deux résultats. Gödel (1938), avec l'univers constructible *L*, démontre que si ZF est cohérente, ZFC avec CH (et même GCH) l'est aussi. Cohen (1963), par la méthode du forcing, démontre que si ZF est cohérente, ZFC avec la négation de CH l'est aussi. Il existe donc des modèles de ZFC où CH est vraie et des modèles où elle est fausse.",
           ],
+        },
+        {
+          b: "h",
+          t: "Comment Gödel et Cohen s'y sont pris",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Gödel (1938) : rétrécir l'univers", t: "À l'intérieur d'un modèle de ZF, Gödel isole les ensembles **constructibles** : on les obtient par étapes, indexées par les ordinaux, en ne gardant à chaque étape que les parties qu'une formule définit à partir de ce qui est déjà construit. Ces ensembles forment à eux seuls un modèle de ZF, l'univers constructible *L*, où l'axiome du choix et l'hypothèse généralisée du continu sont vrais." },
+            { titre: "Cohen (1963) : agrandir l'univers", t: "Cohen part d'un modèle dénombrable *M* de ZFC et lui ajoute un objet nouveau *G*, dit **générique**, décrit par des approximations finies qu'on appelle des **conditions**. Le **forcing** est la relation qui dit quelles conditions suffisent à rendre une phrase vraie dans le modèle agrandi *M*[*G*], lui aussi modèle de ZFC. En ajoutant ainsi ℵ₂ nouvelles parties de ℕ, Cohen obtient un modèle où 2^ℵ₀ vaut au moins ℵ₂ : l'hypothèse du continu y est fausse. La même méthode fournit un modèle de ZF où l'axiome du choix est faux." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "une partie générique, comme un questionnaire infini",
+          t: [
+            "Pour fabriquer une partie *G* de ℕ, on remplit un questionnaire infini : « 0 est-il dans *G* ? », « 1 est-il dans *G* ? », et ainsi de suite. Une **condition** est une fiche où l'on a déjà répondu à un nombre fini de questions, par exemple « 0 : oui ; 1 : non ; 5 : oui ».",
+            "Pour chaque partie *X* de ℕ qui appartient déjà au modèle *M*, une condition suffit à écarter *X* : il suffit de répondre, à une question encore libre, autrement que *X*. Une partie **générique** est une façon de remplir tout le questionnaire qui satisfait toutes les exigences de ce genre que *M* sait formuler ; comme *M* est dénombrable, on en construit une étape par étape. Elle n'est donc aucune des parties de ℕ que *M* possédait : c'est une partie vraiment nouvelle, qu'on ajoute au modèle.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "un modèle n'est pas une preuve de vérité",
+          t: "Gödel n'a pas démontré que l'hypothèse du continu est vraie, ni Cohen qu'elle est fausse : chacun a construit un **modèle**, une structure qui satisfait les axiomes au sens du chapitre « Structures et vérité » de la logique des prédicats. Leurs résultats sont de plus **relatifs** : ils supposent que ZF est cohérente. Si ZF était contradictoire, elle démontrerait tout, l'hypothèse du continu comme sa négation.",
         },
         {
           b: "histoire",
@@ -514,7 +719,8 @@ export const ensembles: Chapitre = {
           b: "retenir",
           t: [
             "ℵ₁ est le plus petit cardinal non dénombrable ; CH : 2^ℵ₀ = ℵ₁ ; GCH : 2^κ est le successeur de κ.",
-            "CH est indépendante de ZFC (Gödel 1938 : cohérente ; Cohen 1963 : sa négation aussi), si ZFC est cohérente.",
+            "CH est vraie des parties fermées de ℝ (Cantor, 1884) ; pour toutes les parties de ℝ, elle est indépendante de ZFC (Gödel 1938 : cohérente ; Cohen 1963 : sa négation aussi), si ZFC est cohérente.",
+            "Gödel rétrécit l'univers (les ensembles constructibles, *L*) ; Cohen l'agrandit par forcing, en ajoutant des parties génériques de ℕ.",
           ],
         },
       ],
@@ -976,6 +1182,242 @@ export const ensembles: Chapitre = {
       affirmation: "Deux ensembles finis sont équipotents si et seulement s'ils ont le même cardinal.",
       juste: true,
       pourquoi: "Chacun est en bijection avec {1, …, n} pour son cardinal n ; deux tels segments sont en bijection exactement quand leurs longueurs coïncident.",
+    },
+    {
+      id: "en46",
+      niveau: 1,
+      notions: ["equipotence"],
+      type: "qcm",
+      question: "Dans une salle, tous les invités sont assis et il ne reste aucune chaise vide. Que peut-on dire, sans rien compter ?",
+      options: [
+        o("Il y a autant de chaises que d'invités.", "Chaque invité est apparié à une chaise et chaque chaise à un invité : c'est une bijection, la définition même de l'équipotence.", true),
+        o("Il y a plus de chaises que d'invités.", "Il resterait alors au moins une chaise vide."),
+        o("On ne peut rien dire sans compter.", "La correspondance un à un suffit : c'est l'idée de Cantor, qui vaut aussi pour les ensembles infinis, où l'on ne peut plus compter."),
+      ],
+    },
+    {
+      id: "en47",
+      niveau: 1,
+      notions: ["arithmetique-cardinaux"],
+      type: "nombre",
+      question: "Dans l'hôtel de Hilbert, toutes les chambres 0, 1, 2, … sont occupées. Pour accueillir un voyageur, l'occupant de la chambre *n* passe dans la chambre *n* + 1. Dans quelle chambre va l'occupant de la chambre 41 ?",
+      reponse: 42,
+      pourquoi: "*n* ↦ *n* + 1 envoie 41 sur 42. La chambre 0 se libère pour le voyageur, et personne ne reste dehors : ℕ augmenté d'un élément reste équipotent à ℕ, ce qu'on écrit ℵ₀ + 1 = ℵ₀.",
+    },
+    {
+      id: "en48",
+      niveau: 2,
+      notions: ["arithmetique-cardinaux"],
+      type: "nombre",
+      question: "Un car arrive à l'hôtel de Hilbert, avec un voyageur pour chaque entier *k* = 0, 1, 2, … L'occupant de la chambre *n* passe dans la chambre 2*n*, et le voyageur *k* du car prend la chambre 2*k* + 1. Quelle chambre reçoit le voyageur numéro 7 du car ?",
+      reponse: 15,
+      pourquoi: "2 × 7 + 1 = 15. Les anciens occupants remplissent les chambres paires, les nouveaux les chambres impaires : la réunion de deux ensembles dénombrables disjoints est dénombrable, ℵ₀ + ℵ₀ = ℵ₀.",
+    },
+    {
+      id: "en49",
+      niveau: 2,
+      notions: ["arithmetique-cardinaux"],
+      type: "vraifaux",
+      affirmation: "On peut donner une valeur bien définie à ℵ₀ − ℵ₀.",
+      juste: false,
+      pourquoi: "Retirer de ℕ les entiers pairs laisse une infinité d'éléments, retirer tout ℕ n'en laisse aucun, retirer les entiers à partir de 3 en laisse trois : le résultat dépend de ce qu'on retire, pas seulement de sa taille. La soustraction des cardinaux infinis n'est pas une opération.",
+    },
+    {
+      id: "en50",
+      niveau: 2,
+      notions: ["tout-partie", "equipotence"],
+      type: "qcm",
+      question: "« Le tout est plus grand que la partie. » Que devient cette maxime pour ℕ et l'ensemble des entiers pairs ?",
+      options: [
+        o("Elle reste vraie au sens de l'inclusion (ℕ contient strictement les pairs) et devient fausse au sens de la taille (*n* ↦ 2*n* est une bijection de ℕ sur les pairs).", "Les deux sens de « plus grand » coïncident pour le fini et se séparent pour l'infini.", true),
+        o("Elle reste vraie dans tous les sens : ℕ a strictement plus d'éléments que les pairs.", "Faux au sens de l'équipotence : la bijection *n* ↦ 2*n* apparie exactement les deux ensembles."),
+        o("Elle est fausse dans tous les sens : les pairs ne forment pas une partie de ℕ.", "Les pairs forment bien une partie de ℕ, et même une partie stricte (1 n'est pas pair)."),
+      ],
+    },
+    {
+      id: "en51",
+      niveau: 3,
+      notions: ["tout-partie", "cardinal-fini"],
+      type: "vraifaux",
+      affirmation: "Pour un ensemble fini, une partie stricte a toujours strictement moins d'éléments que le tout.",
+      juste: true,
+      pourquoi: "Un ensemble fini n'est équipotent à aucune de ses parties strictes : pour le fini, inclusion stricte et taille vont ensemble. C'est l'infini qui sépare les deux sens de « plus grand », au point que Dedekind en a fait la définition de l'infini.",
+    },
+    {
+      id: "en52",
+      niveau: 3,
+      notions: ["arithmetique-cardinaux", "exemples-denombrables"],
+      type: "qcm",
+      question: "Que vaut le produit ℵ₀ × ℵ₀, cardinal de ℕ × ℕ ?",
+      options: [
+        o("ℵ₀", "Le parcours de ℕ² par diagonales range tous les couples en une seule suite : ℕ² ≃ ℕ.", true),
+        o("2^ℵ₀", "C'est le cardinal de 𝒫(ℕ), strictement plus grand : un produit de deux ensembles dénombrables reste dénombrable."),
+        o("On ne peut pas le savoir sans l'axiome du choix.", "La bijection de Cantor entre ℕ² et ℕ est explicite : aucun choix n'est nécessaire."),
+      ],
+    },
+    {
+      id: "en53",
+      niveau: 2,
+      notions: ["theoreme-cantor"],
+      type: "nombre",
+      question: "Soit *E* = {1, 2, 3, 4} et φ(1) = {2}, φ(2) = {1, 2}, φ(3) = ∅, φ(4) = {1, 4}. Combien d'éléments a la partie *A* = {*x* ∈ *E* : *x* ∉ φ(*x*)} de la preuve de Cantor ?",
+      reponse: 2,
+      pourquoi: "1 ∉ φ(1) = {2}, donc 1 ∈ *A* ; 2 ∈ φ(2), donc 2 ∉ *A* ; 3 ∉ ∅, donc 3 ∈ *A* ; 4 ∈ φ(4), donc 4 ∉ *A*. Ainsi *A* = {1, 3} : elle diffère de chaque φ(*x*) au sujet de *x*, et n'est l'image d'aucun élément.",
+    },
+    {
+      id: "en54",
+      niveau: 3,
+      notions: ["russell"],
+      type: "qcm",
+      question: "Pourquoi l'énigme du barbier (il rase exactement ceux qui ne se rasent pas eux-mêmes) n'est-elle pas un vrai paradoxe, alors que celui de Russell en est un ?",
+      options: [
+        o("Elle prouve seulement qu'un tel barbier n'existe pas ; celui de Russell réfute un principe qu'on tenait pour logique, « toute propriété définit un ensemble ».", "La forme du raisonnement est la même ; ce qui change, c'est ce que la contradiction met en cause : un villageois imaginaire, ou un principe de la théorie naïve des ensembles.", true),
+        o("Le raisonnement sur le barbier contient une faute de logique.", "Il est correct : il se formalise en déduction naturelle et démontre $¬∃x ∀y(Rxy ↔ ¬Ryy)$."),
+        o("Le barbier peut se raser sans contradiction.", "S'il se rase, il fait partie de ceux qu'il ne doit pas raser ; s'il ne se rase pas, il doit se raser : les deux cas sont contradictoires."),
+      ],
+    },
+    {
+      id: "en55",
+      niveau: 3,
+      notions: ["choix-consequences"],
+      type: "vraifaux",
+      affirmation: "Pour tous ensembles *E* et *F*, s'il existe une injection de *E* dans *F*, il existe une surjection de *F* sur *E*.",
+      juste: false,
+      pourquoi: "Faux pour *E* = ∅ et *F* non vide : l'application vide est une injection de ∅ dans *F*, mais il n'existe aucune application de *F* dans ∅, a fortiori aucune surjection. L'énoncé devient vrai dès que *E* n'est pas vide.",
+    },
+    {
+      id: "en56",
+      niveau: 1,
+      notions: ["ordinaux"],
+      type: "nombre",
+      question: "Dans la construction de von Neumann (0 = ∅, et *n* + 1 = *n* ∪ {*n*}), combien d'éléments a l'ordinal 4 ?",
+      reponse: 4,
+      pourquoi: "4 = {0, 1, 2, 3} : chaque ordinal est l'ensemble des ordinaux qui le précèdent, donc l'ordinal fini *n* a exactement *n* éléments.",
+    },
+    {
+      id: "en57",
+      niveau: 2,
+      notions: ["ordinaux"],
+      type: "vraifaux",
+      affirmation: "Pour les ordinaux, 1 + ω = ω + 1.",
+      juste: false,
+      pourquoi: "1 + ω place un élément en tête d'une suite de type ω, ce qui redonne le type ω. ω + 1 place un élément après toute la suite, ce qui donne un type nouveau, avec un dernier élément. L'addition des ordinaux n'est pas commutative.",
+    },
+    {
+      id: "en58",
+      niveau: 3,
+      notions: ["ordinaux"],
+      type: "qcm",
+      question: "On range les entiers ainsi : 1 < 2 < 3 < … < 0 (l'entier 0 est placé après tous les autres). Quel est le type de ce bon ordre ?",
+      options: [
+        o("ω + 1", "Une suite de type ω, puis un élément après elle : 0 a une infinité d'entiers devant lui.", true),
+        o("ω", "Dans un ordre de type ω, chaque élément n'a qu'un nombre fini d'éléments devant lui ; ici, 0 en a une infinité."),
+        o("1 + ω", "1 + ω place un élément avant une suite de type ω, ce qui vaut ω ; ici, l'élément est placé après."),
+        o("Ce n'est pas un bon ordre.", "C'en est un : une partie non vide a pour plus petit élément son plus petit entier non nul s'il y en a, et 0 sinon."),
+      ],
+    },
+    {
+      id: "en59",
+      niveau: 3,
+      notions: ["ordinaux", "alephs"],
+      type: "vraifaux",
+      affirmation: "Les ordinaux ω et ω + 1 ont le même cardinal.",
+      juste: true,
+      pourquoi: "Tous deux sont dénombrables : ω + 1 = {0, 1, 2, …, ω} se range en une suite ω, 0, 1, 2, … L'ordinal décrit la forme d'un rangement, le cardinal seulement la quantité ; pour l'infini, les deux se séparent.",
+    },
+    {
+      id: "en60",
+      niveau: 3,
+      notions: ["recurrence-transfinie"],
+      type: "qcm",
+      question: "Pour démontrer par récurrence transfinie qu'une propriété vaut de tous les ordinaux, quels cas traite-t-on en pratique ?",
+      options: [
+        o("0, les successeurs α + 1 et les ordinaux limites.", "Les deux premiers cas sont ceux de la récurrence ordinaire ; le cas limite, où il n'y a pas de prédécesseur immédiat, est le seul nouveau.", true),
+        o("0 et les successeurs seulement.", "On n'atteindrait jamais ω ni aucun autre ordinal limite : ils ne sont le successeur de personne."),
+        o("Les ordinaux limites seulement.", "0 et les successeurs ne sont pas des ordinaux limites : ils resteraient sans preuve."),
+      ],
+    },
+    {
+      id: "en61",
+      niveau: 4,
+      notions: ["recurrence-transfinie", "ordinaux"],
+      type: "vraifaux",
+      affirmation: "Il existe une suite infinie strictement décroissante d'ordinaux α₀ > α₁ > α₂ > …",
+      juste: false,
+      pourquoi: "Les ordinaux sont bien ordonnés : l'ensemble des termes d'une telle suite aurait un plus petit élément, alors que le terme suivant est encore plus petit. C'est ce qui permet de prouver qu'un processus s'arrête en lui associant des ordinaux qui décroissent (Gentzen, suites de Goodstein).",
+    },
+    {
+      id: "en62",
+      niveau: 4,
+      notions: ["ordinaux"],
+      type: "nombre",
+      question: "Combien y a-t-il d'ordinaux limites (non nuls) strictement plus petits que ω·2 = ω + ω ?",
+      reponse: 1,
+      pourquoi: "Les ordinaux plus petits que ω·2 sont 0, 1, 2, …, puis ω, ω + 1, ω + 2, … Seul ω est un ordinal limite : tous les autres, sauf 0, sont des successeurs.",
+    },
+    {
+      id: "en63",
+      niveau: 3,
+      notions: ["choix"],
+      type: "qcm",
+      question: "Lequel de ces énoncés ne peut pas se démontrer dans ZF sans aucune forme de l'axiome du choix ?",
+      options: [
+        o("Il existe une partie de [0, 1] qui n'est pas mesurable au sens de Lebesgue.", "Vitali (1905) la construit avec le choix ; Solovay (1970) a construit un modèle de ZF, avec seulement une forme faible du choix, où toute partie de ℝ est mesurable (sous une hypothèse de grand cardinal).", true),
+        o("Le théorème de Cantor-Bernstein.", "Il se démontre dans ZF, sans choix, par le lemme de Knaster-Tarski."),
+        o("ℚ est dénombrable.", "Les deux injections sont explicites : aucun choix n'est nécessaire."),
+        o("Le théorème de Hahn-Banach dans un espace séparable.", "Dans un espace séparable, une récurrence ordinaire suffit, sans choix."),
+      ],
+    },
+    {
+      id: "en64",
+      niveau: 4,
+      notions: ["choix"],
+      type: "vraifaux",
+      affirmation: "Dans ZF, le théorème de Krull (tout anneau commutatif unitaire non nul a un idéal maximal) est équivalent à l'axiome du choix, alors que le théorème de Hahn-Banach ne l'est pas.",
+      juste: true,
+      pourquoi: "Krull (1929) obtient son théorème grâce au choix, et Hodges (1979) montre la réciproque : il entraîne le choix. Hahn-Banach découle d'une forme plus faible, le lemme de l'ultrafiltre, qui n'entraîne pas le choix.",
+    },
+    {
+      id: "en65",
+      niveau: 4,
+      notions: ["forcing"],
+      type: "qcm",
+      question: "Que fait la méthode du forcing de Cohen (1963) ?",
+      options: [
+        o("Elle ajoute à un modèle dénombrable de ZFC un objet nouveau, générique, décrit par des approximations finies, et obtient un modèle plus grand de ZFC.", "En ajoutant ainsi ℵ₂ nouvelles parties de ℕ, Cohen obtient un modèle où l'hypothèse du continu est fausse.", true),
+        o("Elle démontre dans ZFC que l'hypothèse du continu est fausse.", "Elle construit un modèle où CH est fausse, ce qui montre seulement que ZFC ne démontre pas CH (si ZF est cohérente)."),
+        o("Elle ne garde, dans un modèle, que les ensembles définissables étape par étape.", "C'est la méthode de Gödel, l'univers constructible *L*, qui rétrécit l'univers au lieu de l'agrandir ; dans *L*, CH est vraie."),
+      ],
+    },
+    {
+      id: "en66",
+      niveau: 5,
+      notions: ["forcing", "hypothese-continu"],
+      type: "vraifaux",
+      affirmation: "Le forcing de Cohen démontre que l'hypothèse du continu est fausse, et l'univers constructible de Gödel qu'elle est vraie.",
+      juste: false,
+      pourquoi: "Chacun construit un modèle : Gödel un modèle de ZFC où CH est vraie, Cohen un modèle où elle est fausse. Ensemble, ils montrent que ZFC ne décide pas CH, si ZF est cohérente ; ils ne disent pas laquelle des deux est « la bonne ».",
+    },
+    {
+      id: "en67",
+      niveau: 5,
+      notions: ["hypothese-continu", "continu"],
+      type: "vraifaux",
+      affirmation: "Toute partie fermée de ℝ est au plus dénombrable ou équipotente à ℝ.",
+      juste: true,
+      pourquoi: "C'est un théorème de Cantor (1884) : une partie fermée non dénombrable contient une partie parfaite, qui a la taille du continu. L'hypothèse du continu est donc démontrable pour les fermés ; c'est pour l'ensemble de toutes les parties de ℝ qu'elle est indépendante de ZFC.",
+    },
+    {
+      id: "en68",
+      niveau: 4,
+      notions: ["forcing"],
+      type: "qcm",
+      question: "Dans le forcing qui ajoute une partie générique *G* de ℕ à un modèle dénombrable *M*, pourquoi *G* n'est-elle aucune des parties de ℕ que *M* contenait ?",
+      options: [
+        o("Parce que, pour chaque partie *X* de ℕ dans *M*, une condition suffit à faire différer *G* de *X*, et une partie générique satisfait toutes ces exigences.", "Il suffit de répondre autrement que *X* à une question encore libre du questionnaire ; la généricité garantit que *G* le fait pour chaque *X* de *M*.", true),
+        o("Parce que *G* est infinie.", "*M* contient aussi des parties infinies de ℕ, comme l'ensemble des pairs : être infinie ne suffit pas à être nouvelle."),
+        o("Parce que *G* est vide.", "La partie vide appartient déjà à *M* ; une partie générique contient au contraire une infinité d'entiers."),
+      ],
     },
   ]),
 };

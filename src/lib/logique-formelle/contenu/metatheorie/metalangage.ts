@@ -33,7 +33,12 @@ export const metalangage: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Jusqu'ici, tu as **employé** la logique : tu as écrit des formules, tu as calculé leur valeur, tu as construit des preuves. Ce chapitre ouvre la métathéorie, qui change de point de vue : on prend le calcul logique lui-même pour objet d'étude, et on démontre des théorèmes *sur* lui. Pour le faire sans confusion, il faut d'abord ranger les langues qu'on parle.",
+          t: "Dans les chapitres de logique, on **emploie** la logique : on écrit des formules, on calcule leur valeur, on construit des preuves. Ce chapitre ouvre la métathéorie, qui change de point de vue : on prend le calcul logique lui-même pour objet d'étude, et on démontre des théorèmes *sur* lui. Pour le faire sans confusion, il faut d'abord ranger les langues qu'on parle. Si tu commences par ici, il te suffit de savoir qu'une **formule** est une phrase écrite avec des symboles : $∀x(Fx → Gx)$ se lit « pour tout *x*, si *x* est *F*, alors *x* est *G* », c'est-à-dire « tout *F* est *G* » (les premiers chapitres de la logique des prédicats en donnent le détail).",
+        },
+        {
+          b: "ex",
+          titre: "deux langues dans un même manuel",
+          t: "Dans un manuel d'anglais écrit pour des francophones, on lit : « Le mot *cat* a trois lettres ; au pluriel, il prend un *s*. » Deux langues s'y côtoient : l'anglais, qu'on **étudie**, et le français, **dans lequel** on l'étudie. Personne ne les confond : la phrase française parle d'un mot anglais, elle ne parle pas de chats. La métathéorie fait de même avec les formules.",
         },
         {
           b: "def",
@@ -166,16 +171,12 @@ export const metalangage: Chapitre = {
         {
           b: "rem",
           titre: "les guillemets, en pratique",
-          t: "Dans ce cours, par commodité, on n'écrit pas toujours les guillemets : une formule composée avec $Γ ⊢ φ$ ou « la formule $φ → ψ$ » est lisible comme une mention. Le principe, lui, reste strict : *toute formule qui apparaît dans une phrase du métalangage y est mentionnée*. Quand on veut être précis, on utilise la **quasi-citation** de Quine (1940) : « la formule $φ → ψ$ » désigne la formule obtenue en écrivant ce qui est désigné par $φ$, puis la flèche, puis ce qui est désigné par $ψ$ ; les guillemets ordinaires ne le diraient pas, car ils citeraient les lettres grecques elles-mêmes. Ainsi, dans « si $φ$ est une formule, alors $¬φ$ en est une », $¬φ$ n'est ni du français ni du langage-objet : c'est une abréviation du métalangage pour « la suite obtenue en écrivant $¬$ devant la formule $φ$ ». On n'y met pas de guillemets, car « ¬φ » entre guillemets nommerait une suite de deux signes dont une lettre grecque, qui n'est pas une formule.",
+          t: "Dans ce cours, par commodité, on n'écrit pas toujours les guillemets : une formule composée avec $Γ ⊢ φ$ ou « la formule $φ → ψ$ » est lisible comme une mention. Le principe, lui, reste strict : *toute formule qui apparaît dans une phrase du métalangage y est mentionnée*. Une écriture où figure une lettre grecque, comme $¬φ$, n'est ni du français ni du langage-objet : elle se lit « la **concaténation** de $¬$ et de la formule $φ$ », et ni des guillemets ordinaires ni la simple juxtaposition des signes ne conviendraient. Le chapitre « Le langage des propositions » en donne la raison et le piège des parenthèses (section « Des phrases aux variables », remarque « que désigne au juste « $¬φ$ » ? »), avec les quasi-guillemets de Quine.",
         },
         {
           b: "histoire",
           titre: "Tarski, la vérité et la hiérarchie des langues",
-          t: [
-            "Alfred Tarski (1901-1983) publie en 1933 *Le concept de vérité dans les langages formalisés*. Son idée : on ne peut pas définir la vérité des phrases d'un langage *dans ce langage même* sans tomber dans le paradoxe du menteur. Il faut un métalangage plus riche, dans lequel on définit « vrai-dans-le-langage-objet ».",
-            "Il impose une condition d'adéquation, la **convention T** : une définition de la vérité est acceptable si elle entraîne, pour chaque phrase $φ$ du langage-objet, une équivalence de la forme « “$φ$” est vraie si et seulement si $φ$ ». L'exemple célèbre, avec une phrase du français : « *la neige est blanche* » est vraie si et seulement si la neige est blanche. À gauche, la phrase est mentionnée (entre guillemets) ; à droite, elle est employée, en métalangage.",
-            "Cette hiérarchie s'étend : le métalangage d'un langage peut devenir à son tour un langage-objet qu'on étudie depuis un méta-métalangage. Le chapitre « Codage de Gödel et diagonalisation » reprend le théorème de Tarski sur l'indéfinissabilité de la vérité arithmétique.",
-          ],
+          t: "Alfred Tarski montre en 1933 qu'on ne peut pas définir la vérité des phrases d'un langage *dans ce langage même* sans tomber dans le paradoxe du menteur : il faut un métalangage plus riche, qui peut devenir à son tour langage-objet d'un méta-métalangage. Sa **convention T** exige d'une définition de la vérité qu'elle entraîne, pour chaque phrase, une équivalence comme « *la neige est blanche* » est vraie si et seulement si la neige est blanche : la phrase est mentionnée à gauche et employée à droite. Le chapitre « Tarski et la hiérarchie des langages » de la logique « Paradoxes et vérité » développe ces idées ; le chapitre « Codage de Gödel et diagonalisation » démontre l'indéfinissabilité de la vérité arithmétique.",
         },
         {
           b: "retenir",
@@ -252,6 +253,11 @@ export const metalangage: Chapitre = {
         {
           b: "p",
           t: "Observe la structure de ce raisonnement, car c'est celle de toute la métathéorie. « MU n'est pas un théorème » n'est *pas* démontrable en dérivant dans MIU (aucune dérivation ne montre qu'il n'en existe pas). C'est un énoncé *sur* le système, démontré par un raisonnement mathématique ordinaire du métalangage : un invariant et une récurrence. Les théorèmes de correction, de complétude et d'incomplétude sont des raisonnements du même genre, sur des systèmes plus riches.",
+        },
+        {
+          b: "rem",
+          titre: "un axiome n'a pas à être évident",
+          t: "Au sens traditionnel, un axiome est une vérité évidente qu'on admet sans preuve (chapitre « Raisonnements mathématiques » de la logique des prédicats). Dans un système formel, c'est seulement une **formule de départ** : l'axiome MI du système MIU n'est ni évident, ni vrai, ni faux, c'est un mot. Qu'un axiome soit vrai, ou évident, est une question sur une **interprétation** du système, non sur le système lui-même. Et « indémontrable » n'a pas de sens absolu : dans son propre système, un axiome se démontre en une ligne. La bonne question est de savoir s'il est **indépendant**, c'est-à-dire non démontrable à partir des *autres* axiomes (chapitre « La correction », section « La correction du système de Hilbert »).",
         },
         {
           b: "cartes",
@@ -372,6 +378,11 @@ export const metalangage: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "la réponse qu'on attend",
+          t: "Tu as envoyé une lettre sans savoir si l'on te répondra, ni quand. Si la réponse arrive, tu le sais ; tant qu'elle n'est pas arrivée, tu ne peux jamais conclure qu'elle n'arrivera pas. Un ensemble semi-décidable ressemble à cela : le « oui » finit par arriver quand il est vrai, le « non » ne s'annonce jamais. Décider, c'est au contraire disposer d'une méthode qui conclut toujours, dans un sens ou dans l'autre, comme chercher un mot dans un dictionnaire : à sa place alphabétique, on le trouve ou l'on constate qu'il n'y est pas.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Les formules sont décidables", t: "Savoir si une suite de symboles est une formule bien formée est une analyse grammaticale. Elle réussit en temps fini grâce à la lecture unique : une formule a une et une seule décomposition en sous-formules." },
@@ -415,9 +426,19 @@ export const metalangage: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "$Γ ⊢ φ$ : la conséquence syntaxique", t: "Il existe une dérivation de $φ$ dont les hypothèses sont dans $Γ$. C'est une question d'*existence d'une preuve* : un objet fini, construit selon des règles, sans regard pour le sens des symboles." },
-            { titre: "$Γ ⊨ φ$ : la conséquence sémantique", t: "Dans toute structure et pour toute assignation des variables qui rend vraies toutes les formules de $Γ$, la formule $φ$ est vraie. C'est une question de *vérité dans tous les modèles* : une quantification sur une infinité de structures, dont certaines sont infinies." },
+            { titre: "$Γ ⊢ φ$ : la conséquence syntaxique", t: "Se lit « $Γ$ démontre $φ$ », ou « $φ$ est dérivable à partir de $Γ$ ». Il existe une dérivation de $φ$ dont les hypothèses sont dans $Γ$. C'est une question d'*existence d'une preuve* : un objet fini, construit selon des règles, sans regard pour le sens des symboles." },
+            { titre: "$Γ ⊨ φ$ : la conséquence sémantique", t: "Se lit « $Γ$ entraîne $φ$ », ou « $φ$ est conséquence (sémantique) de $Γ$ ». Dans toute structure et pour toute assignation des variables qui rend vraies toutes les formules de $Γ$, la formule $φ$ est vraie. C'est une question de *vérité dans tous les modèles* : une quantification sur une infinité de structures, dont certaines sont infinies." },
           ],
+        },
+        {
+          b: "rem",
+          titre: "lire les autres emplois",
+          t: "Sans rien à gauche, $⊢ φ$ se lit « $φ$ est un théorème » et $⊨ φ$ « $φ$ est valide ». Avec une structure à gauche, *M ⊨ φ* se lit « *M* satisfait $φ$ », ou « $φ$ est vraie dans *M* ». Les signes barrés nient : $Γ ⊬ φ$ se lit « $Γ$ ne démontre pas $φ$ », et $Γ ⊭ φ$ « $Γ$ n'entraîne pas $φ$ ». Les noms des signes (tourniquet, double tourniquet) et un moyen de ne pas les confondre sont au chapitre « Conséquence et équivalence ».",
+        },
+        {
+          b: "ex",
+          titre: "deux façons de savoir qu'une chose suit d'une autre",
+          t: "Aux échecs, on peut se demander si une position s'obtient depuis la position de départ par des coups permis. On le montre en exhibant une suite de coups, que l'arbitre vérifie un à un sans juger de la beauté de la partie : c'est l'esprit de $⊢$, des règles, une suite finie de pas, une vérification mécanique. La question « $φ$ est-elle vraie dans toutes les situations où les formules de $Γ$ le sont ? » est d'une autre nature : on ne regarde plus des coups, mais toutes les situations possibles. C'est $⊨$.",
         },
         {
           b: "def",
@@ -457,7 +478,7 @@ export const metalangage: Chapitre = {
         },
         {
           b: "rem",
-          t: "Ces trois propriétés (réflexivité, monotonie, coupure) définissent ce qu'est une « relation de conséquence » au sens de Tarski ; Tarski les écrit sur l'opérateur *Cn* qui à $Γ$ associe l'ensemble de ses conséquences : $Γ$ est inclus dans *Cn*($Γ$) ; si $Γ ⊆ Δ$, alors *Cn*($Γ$) est inclus dans *Cn*($Δ$) ; et *Cn*(*Cn*($Γ$)) = *Cn*($Γ$). Les ensembles égaux à leur propre clôture sont les théories (définies plus bas). Les logiques **non monotones** (raisonnement par défaut, logique des connaissances révisables) renoncent à la monotonie : on y retire des conclusions quand on ajoute des informations. Les logiques sous-structurales (logique linéaire, de la pertinence) en abandonnent d'autres. Ce cours reste dans le cadre classique, où les trois propriétés valent.",
+          t: "Ces trois propriétés (réflexivité, monotonie, coupure) définissent ce qu'est une « relation de conséquence » au sens de Tarski ; Tarski les écrit sur l'opérateur *Cn* qui à $Γ$ associe l'ensemble de ses conséquences : $Γ$ est inclus dans *Cn*($Γ$) ; si $Γ ⊆ Δ$, alors *Cn*($Γ$) est inclus dans *Cn*($Δ$) ; et *Cn*(*Cn*($Γ$)) = *Cn*($Γ$). Les ensembles égaux à leur propre clôture sont les théories (définies plus bas). Les logiques **non monotones** (raisonnement par défaut, logique des connaissances révisables) renoncent à la monotonie : on y retire des conclusions quand on ajoute des informations (exemple de l'oiseau Tweety au chapitre « Conséquence et équivalence »). Les logiques sous-structurales (logique linéaire, de la pertinence) en abandonnent d'autres. Ce cours reste dans le cadre classique, où les trois propriétés valent.",
         },
         {
           b: "h",
@@ -511,7 +532,7 @@ export const metalangage: Chapitre = {
             "(b) $Γ ⊢ φ$ si et seulement si $Γ ∪ {¬φ}$ est incohérent, dans tout système classique usuel.",
           ],
           preuve: [
-            "(a) Une structure satisfait $Γ ∪ {¬φ}$ exactement quand elle satisfait $Γ$ et ne satisfait pas $φ$. Il n'en existe aucune si et seulement si toute structure qui satisfait $Γ$ satisfait $φ$, c'est-à-dire $Γ ⊨ φ$.",
+            "(a) C'est le théorème du chapitre « Conséquence et équivalence », avec des structures à la place des valuations. Une structure satisfait $Γ ∪ {¬φ}$ exactement quand elle satisfait $Γ$ et ne satisfait pas $φ$. Il n'en existe aucune si et seulement si toute structure qui satisfait $Γ$ satisfait $φ$, c'est-à-dire $Γ ⊨ φ$.",
             "(b) Si $Γ ⊢ φ$, alors de $Γ ∪ {¬φ}$ on dérive à la fois $φ$ et $¬φ$, donc $⊥$ : l'ensemble est incohérent. Réciproquement, si $Γ ∪ {¬φ} ⊢ ⊥$, la règle de réduction à l'absurde donne $Γ ⊢ φ$. C'est ici qu'on utilise le caractère classique du système : en logique intuitionniste, seul le premier sens vaut.",
           ],
         },
@@ -629,11 +650,19 @@ export const metalangage: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "une image : le détecteur de fumée",
+          t: [
+            "Un système de preuve ressemble à un détecteur de fumée. Il « sonne » quand il démontre $φ$ à partir de $Γ$ ; il y a « vraiment le feu » quand $Γ ⊨ φ$. Un détecteur **correct** ne donne jamais de fausse alerte : s'il sonne, il y a le feu. Un détecteur **complet** ne laisse passer aucun feu : s'il y a le feu, il sonne.",
+            "Chacune des deux qualités est facile à obtenir seule : un détecteur débranché ne donne jamais de fausse alerte (il est correct), une sirène qui hurle sans arrêt ne manque aucun feu (elle est complète). On veut les deux à la fois, et la logique du premier ordre a des systèmes qui les ont (chapitres « La correction » et « La complétude »).",
+          ],
+        },
+        {
           b: "def",
           titre: "théorie, théorie complète, extension conservative",
           t: [
             "Une **théorie** est un ensemble de formules closes sous la conséquence : si $T ⊢ φ$ (avec $φ$ close), alors $φ ∈ T$. On la présente souvent par des **axiomes** : $Γ$ engendre la théorie des conséquences de $Γ$.",
-            "Une théorie cohérente $T$ est **complète** si, pour toute formule close $φ$ du langage, $T ⊢ φ$ ou $T ⊢ ¬φ$. (À ne pas confondre avec la complétude d'un système de preuve : voir le chapitre « La complétude ».)",
+            "Une théorie cohérente $T$ est **complète** si, pour toute formule close $φ$ du langage, $T ⊢ φ$ ou $T ⊢ ¬φ$. À ne pas confondre avec la complétude d'un système de preuve, qui démontre tout ce qui est valide (chapitre « La complétude »), ni avec la complétude fonctionnelle d'un ensemble de connecteurs, qui suffit à exprimer toutes les fonctions de vérité (chapitre « Fonctions de vérité, connecteurs et circuits » de la logique propositionnelle).",
             "Une théorie $T'$ est une **extension conservative** de $T$ si $T'$ prouve toutes les formules de $T$ et si les seules formules du langage de $T$ que $T'$ prouve sont déjà prouvées par $T$ : on a ajouté du vocabulaire ou des axiomes sans rien démontrer de nouveau sur l'ancien langage.",
           ],
         },
@@ -665,6 +694,15 @@ export const metalangage: Chapitre = {
           b: "rem",
           titre: "pour aller plus loin",
           t: "Trois lectures, en anglais : G. Hunter, *Metalogic: An Introduction to the Metatheory of Standard First-Order Logic* (1971), une introduction progressive ; S. C. Kleene, *Mathematical Logic* (1967), un traité classique ; P. Teller, *A Modern Formal Logic Primer* (1989), un cours élémentaire.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Un métathéorème parle d'un système ; un théorème du système est une formule qu'on y dérive.",
+            "Correction : pas de fausse alerte ($Γ ⊢ φ$ entraîne $Γ ⊨ φ$). Complétude : aucun feu manqué ($Γ ⊨ φ$ entraîne $Γ ⊢ φ$).",
+            "« Complet » a trois sens : un système de preuve (tout le valide est démontrable), une théorie (elle tranche toute phrase), un ensemble de connecteurs (il exprime toutes les fonctions de vérité).",
+            "Toute règle dérivable est admissible ; l'inverse est faux.",
+          ],
         },
       ],
     },
@@ -810,6 +848,30 @@ export const metalangage: Chapitre = {
       affirmation: "On peut voir un axiome comme une règle sans prémisse.",
       juste: true,
       pourquoi: "Une règle à prémisses transforme des formules déjà écrites ; une règle sans prémisse en pose une de plus : « on peut toujours écrire cette formule ». C'est ce qu'est un axiome, qui, dans la notation à barre, n'a rien au-dessus de la barre.",
+    },
+    {
+      id: "mt61",
+      niveau: 1,
+      notions: ["langage-objet"],
+      type: "qcm",
+      question: "Dans un manuel d'anglais écrit en français, on lit : « Le mot *cat* a trois lettres. » Quelle langue y joue le rôle de langage-objet ?",
+      options: [
+        { t: "L'anglais : c'est la langue étudiée, celle dont on parle.", juste: true, pourquoi: "La phrase parle d'un mot anglais : l'anglais est l'objet de l'étude." },
+        { t: "Le français : c'est la langue dans laquelle la phrase est écrite.", pourquoi: "Le français est ici le métalangage, la langue dans laquelle on parle de l'anglais." },
+        { t: "Aucune, puisqu'il n'y a pas de formule.", pourquoi: "Les deux rôles valent pour toutes les langues, pas seulement pour les formules : c'est ce que la logique reprend à son compte." },
+      ],
+    },
+    {
+      id: "mt62",
+      niveau: 1,
+      notions: ["fleches", "lexique-meta"],
+      type: "qcm",
+      question: "Comment lit-on « $Γ ⊢ φ$ » ?",
+      options: [
+        { t: "« $Γ$ démontre $φ$ » : il existe une dérivation de $φ$ dont les hypothèses sont prises dans $Γ$.", juste: true, pourquoi: "Le signe $⊢$ parle de preuve : c'est la conséquence syntaxique." },
+        { t: "« $φ$ est vraie dans toute structure où les formules de $Γ$ le sont ».", pourquoi: "C'est la lecture de $Γ ⊨ φ$, la conséquence sémantique, qui parle de vérité et non de preuve." },
+        { t: "« $Γ$ implique $φ$ », au sens du connecteur $→$.", pourquoi: "$⊢$ n'est pas un connecteur : il relie un ensemble de formules à une formule, dans le métalangage, et ne s'écrit jamais à l'intérieur d'une formule." },
+      ],
     },
     {
       id: "mt6",
@@ -984,6 +1046,51 @@ export const metalangage: Chapitre = {
       affirmation: "Dans un manuel qui emploie ⊂ pour l'inclusion large, la phrase « une partie finie Γ₀ ⊂ Γ » autorise Γ₀ = Γ.",
       juste: true,
       pourquoi: "Avec ⊂ au sens large, Γ₀ ⊂ Γ veut seulement dire que tout élément de Γ₀ est dans Γ. Pour exclure l'égalité, on écrit ⊊ (inclusion stricte). Dans ce cours, c'est ⊆ qui note l'inclusion large.",
+    },
+    {
+      id: "mt63",
+      niveau: 2,
+      notions: ["fleches", "lexique-meta"],
+      type: "qcm",
+      question: "*M* étant une structure, que dit « *M ⊨ φ* » ?",
+      options: [
+        { t: "*M* satisfait $φ$ : la formule $φ$ est vraie dans la structure *M*.", juste: true, pourquoi: "Avec une structure à gauche, le double tourniquet exprime la satisfaction (la vérité dans cette structure)." },
+        { t: "$φ$ est valide.", pourquoi: "La validité s'écrit $⊨ φ$, sans rien à gauche : vraie dans toutes les structures, pas seulement dans *M*." },
+        { t: "*M* démontre $φ$.", pourquoi: "Une structure ne démontre rien : elle rend des formules vraies ou fausses. La démonstration s'écrit avec $⊢$." },
+      ],
+    },
+    {
+      id: "mt64",
+      niveau: 2,
+      notions: ["metatheoremes"],
+      type: "qcm",
+      question: "Un système de preuve sans axiome ni règle ne « démontre » que ses hypothèses : $Γ ⊢ φ$ seulement si $φ$ est l'une des formules de $Γ$. Ce système est :",
+      options: [
+        { t: "correct, mais très incomplet.", juste: true, pourquoi: "C'est le détecteur débranché : jamais de fausse alerte (une hypothèse est bien conséquence de $Γ$), mais il manque presque toutes les conséquences, par exemple $Fa ∨ ¬Fa$, valide et non démontrée." },
+        { t: "complet, mais incorrect.", pourquoi: "C'est l'inverse : la sirène qui hurle sans arrêt, un système qui démontre toute formule, est complet et incorrect." },
+        { t: "correct et complet.", pourquoi: "Il ne démontre pas $Fa ∨ ¬Fa$, qui est valide : il n'est pas complet." },
+      ],
+    },
+    {
+      id: "mt65",
+      niveau: 2,
+      notions: ["semi-decidabilite"],
+      type: "vraifaux",
+      affirmation: "Pour un ensemble semi-décidable, quand un objet n'y appartient pas, l'algorithme finit toujours par répondre « non ».",
+      juste: false,
+      pourquoi: "Il peut ne jamais s'arrêter : comme pour une réponse qu'on attend sans délai annoncé, l'absence ne s'annonce pas. Seul le « oui » est garanti, quand il est vrai. Un algorithme qui répond toujours, oui ou non, est une procédure de décision.",
+    },
+    {
+      id: "mt66",
+      niveau: 2,
+      notions: ["usage-mention", "langage-objet"],
+      type: "qcm",
+      question: "Si $φ$ désigne la formule $Fa ∧ Ga$, quelle formule désigne $¬φ$ ?",
+      options: [
+        { t: "$¬(Fa ∧ Ga)$", juste: true, pourquoi: "On concatène $¬$ et la formule complète, avec ses parenthèses extérieures : la négation porte sur toute la conjonction." },
+        { t: "$¬Fa ∧ Ga$", pourquoi: "C'est une autre formule, dont la négation ne porte que sur $Fa$ : recoller les signes sans les parenthèses change le connecteur principal." },
+        { t: "$¬Fa ∧ ¬Ga$", pourquoi: "C'est encore une autre formule, plus forte : par De Morgan, $¬(Fa ∧ Ga)$ équivaut à $¬Fa ∨ ¬Ga$, et non à cette conjonction." },
+      ],
     },
     {
       id: "mt13",
@@ -1180,6 +1287,46 @@ export const metalangage: Chapitre = {
       pourquoi: "Frege fait précéder le trait de contenu d'un trait vertical qui signifie « ce contenu est affirmé ». Russell et Whitehead gardent ⊢ dans les *Principia* ; les manuels modernes en ont fait le signe de la dérivabilité.",
     },
     {
+      id: "mt67",
+      niveau: 3,
+      notions: ["usage-mention", "fleches"],
+      type: "equivalence",
+      a: "¬(Fa ∧ Ga)",
+      b: "¬Fa ∧ Ga",
+      explication: "Les deux écritures emploient les mêmes signes, mais pas dans le même ordre de construction : la première nie la conjonction, la seconde ne nie que $Fa$. Elles ne sont pas équivalentes : si *a* n'est ni $F$ ni $G$, la première est vraie et la seconde fausse. C'est pourquoi $¬φ$, pour $φ$ = $Fa ∧ Ga$, doit se lire $¬(Fa ∧ Ga)$.",
+    },
+    {
+      id: "mt68",
+      niveau: 3,
+      notions: ["systeme-formel"],
+      type: "vraifaux",
+      affirmation: "Dans un système formel, un axiome est par définition une vérité évidente.",
+      juste: false,
+      pourquoi: "C'est le sens traditionnel du mot. Dans un système formel, un axiome n'est qu'une formule de départ : MI, l'axiome du système MIU, n'est ni vrai ni faux, c'est un mot. Sa vérité éventuelle dépend d'une interprétation du système.",
+    },
+    {
+      id: "mt69",
+      niveau: 3,
+      notions: ["proprietes-conseq", "derivation"],
+      type: "vraifaux",
+      affirmation: "Si $Γ ⊢ φ$ et $φ ⊢ ψ$, alors $Γ ⊢ ψ$.",
+      juste: true,
+      pourquoi: "On recolle les deux dérivations : chaque fois que la seconde emploie l'hypothèse $φ$, on la remplace par la dérivation de $φ$ à partir de $Γ$. Avec les propriétés structurelles : la monotonie donne $Γ ∪ {φ} ⊢ ψ$, puis la coupure $Γ ⊢ ψ$.",
+    },
+    {
+      id: "mt71",
+      niveau: 3,
+      notions: ["metatheoremes"],
+      type: "qcm",
+      question: "Que veut dire « complète » dans « une théorie complète » ?",
+      options: [
+        { t: "Pour toute formule close $φ$ de son langage, la théorie démontre $φ$ ou démontre $¬φ$.", juste: true, pourquoi: "Une théorie complète tranche toute phrase de son langage. L'arithmétique de Peano, par exemple, ne l'est pas (Gödel)." },
+        { t: "Tout ce qui est valide s'y démontre.", pourquoi: "C'est la complétude d'un système de preuve, une autre notion : le calcul du premier ordre est complet en ce sens, alors que beaucoup de théories ne sont pas complètes." },
+        { t: "Ses axiomes sont nécessaires et suffisants.", pourquoi: "Ce n'est le sens d'aucun des emplois du mot « complet » en logique." },
+        { t: "Ses connecteurs expriment toutes les fonctions de vérité.", pourquoi: "C'est la complétude fonctionnelle, qui concerne un ensemble de connecteurs, non une théorie." },
+      ],
+    },
+    {
       id: "mt21",
       niveau: 4,
       notions: ["fleches", "proprietes-conseq"],
@@ -1223,7 +1370,7 @@ export const metalangage: Chapitre = {
       question: "On sait que $Γ ⊨ φ$ et que $Γ ∪ {φ} ⊨ ψ$. Que peut-on en conclure sur $Γ$ et $ψ$ ?",
       options: [
         { t: "$Γ ⊨ ψ$ : c'est la propriété de coupure.", juste: true, pourquoi: "Une structure qui satisfait $Γ$ satisfait $φ$ (première hypothèse), donc $Γ ∪ {φ}$, donc $ψ$ (seconde hypothèse)." },
-        { t: "$φ ⊨ ψ$.", pourquoi: "Rien n’autorise à oublier $Γ$ : $Γ ∪ {φ} ⊨ ψ$ n’entraîne pas $φ ⊨ ψ$ (on ne peut pas retirer des prémisses)." },
+        { t: "$φ ⊨ ψ$.", pourquoi: "Rien n'autorise à oublier $Γ$ : $Γ ∪ {φ} ⊨ ψ$ n'entraîne pas $φ ⊨ ψ$ (on ne peut pas retirer des prémisses)." },
         { t: "$Γ ⊨ φ → ψ$ seulement, mais pas $Γ ⊨ ψ$.", pourquoi: "C'est vrai (théorème de la déduction), mais on a mieux : puisque $φ$ elle-même est conséquence de $Γ$, la coupure donne $Γ ⊨ ψ$." },
       ],
     },
@@ -1319,6 +1466,18 @@ export const metalangage: Chapitre = {
         { t: "Un système formel est un modèle de l'activité mathématique, qu'on étudie avec rigueur sans le confondre avec elle.", juste: true, pourquoi: "Comme un espace vectoriel de dimension 3 modélise l'espace physique : on démontre des théorèmes sur la maquette, et l'on en tire des enseignements sur l'original." },
         { t: "Les mathématiciens écrivent leurs preuves en formules.", pourquoi: "Ils ne le font pas : ce qui est formalisé est un modèle de la preuve, non la preuve rédigée." },
         { t: "La logique est un jeu de symboles sans rapport avec les mathématiques.", pourquoi: "Elle en est au contraire un modèle mathématique." },
+      ],
+    },
+    {
+      id: "mt70",
+      niveau: 4,
+      notions: ["proprietes-conseq", "metatheoremes"],
+      type: "qcm",
+      question: "On veut établir « si $Γ ⊢ φ$ et $φ ⊢ ψ$, alors $Γ ⊢ ψ$ » sans recoller de dérivations, en passant par la sémantique. Quel chemin convient ?",
+      options: [
+        { t: "Par la correction, $Γ ⊨ φ$ et $φ ⊨ ψ$ ; donc $Γ ⊨ ψ$, car tout modèle de $Γ$ satisfait $φ$, donc $ψ$ ; enfin, par la complétude, $Γ ⊢ ψ$.", juste: true, pourquoi: "La correction fait descendre de $⊢$ vers $⊨$, où l'enchaînement est immédiat ; la complétude fait remonter vers $⊢$." },
+        { t: "Par la complétude seule, qui dit que $Γ ⊢ φ$ entraîne $Γ ⊨ φ$.", pourquoi: "Ce sens-là est la correction, non la complétude ; et il faut les deux théorèmes : l'un pour descendre vers $⊨$, l'autre pour remonter vers $⊢$." },
+        { t: "Par la correction seule : de $Γ ⊨ ψ$, elle donne $Γ ⊢ ψ$.", pourquoi: "La correction va dans l'autre sens ($⊢$ vers $⊨$) ; passer de $Γ ⊨ ψ$ à $Γ ⊢ ψ$ est le travail de la complétude." },
       ],
     },
     {

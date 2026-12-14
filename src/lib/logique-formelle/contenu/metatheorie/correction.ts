@@ -37,9 +37,14 @@ export const correction: Chapitre = {
           b: "def",
           titre: "correction",
           t: [
-            "Un système de preuve est **correct** (pour la sémantique de Tarski) si $Γ ⊢ φ$ entraîne $Γ ⊨ φ$, pour tout ensemble $Γ$ et toute formule $φ$. C'est la **correction forte**.",
+            "Un système de preuve est **correct** (pour la sémantique de Tarski) si $Γ ⊢ φ$ entraîne $Γ ⊨ φ$, pour tout ensemble $Γ$ et toute formule $φ$ ; en mots : « si $Γ$ démontre $φ$, alors $Γ$ entraîne $φ$ ». C'est la **correction forte**.",
             "Le cas $Γ = ∅$ donne la **correction faible** : si $⊢ φ$ alors $⊨ φ$ — tout théorème est une formule valide.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "le détecteur de fumée",
+          t: "Avec l'image du chapitre « Langage et métalangage » : un système correct est un détecteur qui ne donne jamais de fausse alerte. Chaque fois qu'il « sonne », c'est-à-dire qu'il démontre $φ$ à partir de $Γ$, il y a bien le feu : $Γ ⊨ φ$. La correction ne promet rien de plus : un détecteur correct peut rester muet devant un vrai feu, et c'est la complétude qui l'interdit.",
         },
         {
           b: "rem",
@@ -59,7 +64,7 @@ export const correction: Chapitre = {
           b: "ex",
           titre: "des règles qui ne passent pas l'épreuve",
           t: [
-            "**Affirmer le conséquent** : de $φ → ψ$ et $ψ$, conclure $φ$. Avec $φ$ fausse et $ψ$ vraie, les prémisses sont vraies et la conclusion fausse : la règle n'est pas correcte.",
+            "**Affirmer le conséquent** : de $φ → ψ$ et $ψ$, conclure $φ$. Avec $φ$ fausse et $ψ$ vraie, les prémisses sont vraies et la conclusion fausse : la règle n'est pas correcte. Au quotidien : « s'il a plu, la route est mouillée ; la route est mouillée ; donc il a plu » se trompe le jour où c'est la balayeuse qui l'a arrosée.",
             "**Généraliser sans précaution** : de $Fa$, conclure $∀x Fx$. C'est tentant (« $a$ est un individu quelconque »), mais si $a$ désigne un individu précis, rien ne dit que les autres sont $F$ : une structure à deux éléments où seul $a$ est $F$ rend la prémisse vraie et la conclusion fausse.",
             "**Utiliser deux fois le même témoin** : de $∃x Fx$ et $∃x Gx$, supposer $Fa$ et $Ga$ avec le même nom $a$, et conclure $∃x(Fx ∧ Gx)$. Les deux témoins peuvent être des éléments différents.",
           ],
@@ -193,15 +198,15 @@ export const correction: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Dans un système à la Hilbert, la preuve est bien plus courte, parce que les règles sont peu nombreuses : il suffit de montrer que **chaque axiome est valide** et que **chaque règle préserve la propriété**. On prend le système usuel (celui de Mendelson ou d'Enderton) : les trois axiomes propositionnels A1, A2, A3 du chapitre « Les systèmes axiomatiques », deux axiomes pour les quantificateurs, deux pour l'identité, et deux règles.",
+          t: "Dans un système à la Hilbert, la preuve est bien plus courte, parce que les règles sont peu nombreuses : il suffit de montrer que **chaque axiome est valide** et que **chaque règle préserve la propriété**. On prend le système de Mendelson : les trois axiomes propositionnels A1, A2, A3 du chapitre « Les systèmes axiomatiques », deux axiomes pour les quantificateurs, deux pour l'identité, et deux règles. (Enderton en donne une variante, aux axiomes un peu différents et sans règle de généralisation : il prend aussi pour axiomes toutes les formules obtenues en plaçant des $∀x$ devant un axiome, et garde le seul modus ponens.)",
         },
         {
           b: "liste",
           items: [
-            "(Q1) $∀x φ → φ(t)$, où $t$ est libre pour $x$ dans $φ$ ;",
-            "(Q2) $∀x(φ → ψ) → (φ → ∀x ψ)$, où $x$ n'est pas libre dans $φ$ ;",
-            "(E1) $x = x$ ; (E2) $x = y → (φ(x) → φ(y))$ ;",
-            "(MP) de $φ$ et $φ → ψ$, on tire $ψ$ ; (Gen) de $φ$, on tire $∀x φ$.",
+            "(Q1) $∀x φ → φ(t)$, où $t$ est libre pour $x$ dans $φ$ : « ce qui vaut de tout vaut de $t$ » (instanciation) ;",
+            "(Q2) $∀x(φ → ψ) → (φ → ∀x ψ)$, où $x$ n'est pas libre dans $φ$ : si $φ$, qui ne parle pas de $x$, entraîne $ψ$ pour tout $x$, alors $φ$ entraîne « $ψ$ pour tout $x$ » ;",
+            "(E1) $x = x$ : tout objet est égal à lui-même ; (E2) $x = y → (φ(x) → φ(y))$, où $y$ est libre pour $x$ dans $φ$ : des objets égaux ont les mêmes propriétés (loi de Leibniz) ;",
+            "(MP) de $φ$ et $φ → ψ$, on tire $ψ$ ; (Gen) de $φ$, on tire $∀x φ$ : ce qui est démontré pour un $x$ quelconque vaut pour tout $x$.",
           ],
           num: false,
         },
@@ -355,8 +360,8 @@ export const correction: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Correct mais incomplet", t: "Le système sans aucune règle est correct (il ne prouve que des hypothèses) et très incomplet. La déduction naturelle sans RAA, sans ¬¬E ni tiers exclu reste correcte mais ne prouve plus $¬¬P → P$ : elle est incomplète pour la sémantique classique (mais complète pour la sémantique de Kripke de la logique intuitionniste)." },
-            { titre: "Complet mais incorrect", t: "Le système qui prouve toute formule est complet et incorrect. Un système qui ajoute à Hilbert l'axiome $∀x ∀y x = y$ prouve tout ce qui est valide, et en plus une formule non valide ; il est pourtant cohérent (il a des modèles à un élément)." },
+            { titre: "Correct mais incomplet", t: "Le système sans aucune règle est correct (il ne prouve que des hypothèses) et très incomplet : c'est le détecteur débranché. La déduction naturelle sans RAA, sans ¬¬E ni tiers exclu reste correcte mais ne prouve plus $¬¬P → P$ : elle est incomplète pour la sémantique classique (mais complète pour la sémantique de Kripke de la logique intuitionniste)." },
+            { titre: "Complet mais incorrect", t: "Le système qui prouve toute formule est complet et incorrect : c'est la sirène qui hurle sans arrêt. Un système qui ajoute à Hilbert l'axiome $∀x ∀y x = y$ prouve tout ce qui est valide, et en plus une formule non valide ; il est pourtant cohérent (il a des modèles à un élément)." },
             { titre: "Cohérent mais incorrect", t: "L'exemple précédent montre que *cohérent* ne veut pas dire *correct* : un système peut ne pas être contradictoire et prouver pourtant des formules qui ne sont pas valides. La correction est une exigence plus forte que la cohérence." },
           ],
         },
@@ -423,6 +428,15 @@ export const correction: Chapitre = {
       affirmation: "Un argument valide dont une prémisse est fausse est un argument correct (au sens de l'anglais *sound*).",
       juste: false,
       pourquoi: "Un argument correct est valide **et** à prémisses toutes vraies ; une prémisse fausse suffit à le rendre incorrect, même si la forme est valide. Rien de tel pour un système de preuve : sa correction ne dépend d'aucune prémisse.",
+    },
+    {
+      id: "co40",
+      niveau: 1,
+      notions: ["enonce"],
+      type: "vraifaux",
+      affirmation: "Un système de preuve qui ne démontre rien d'autre que ses hypothèses est correct.",
+      juste: true,
+      pourquoi: "Tout ce qu'il démontre à partir de $Γ$ est une formule de $Γ$, donc une conséquence de $Γ$ : jamais de fausse alerte. C'est le détecteur débranché : correct, mais très incomplet, puisqu'il ne démontre même pas les formules valides.",
     },
     {
       id: "co5",
@@ -671,6 +685,18 @@ export const correction: Chapitre = {
       ],
     },
     {
+      id: "co41",
+      niveau: 3,
+      notions: ["hilbert-correction"],
+      type: "qcm",
+      question: "Comment lire l'axiome (Q2), $∀x(φ → ψ) → (φ → ∀x ψ)$, où $x$ n'est pas libre dans $φ$ ?",
+      options: [
+        { t: "Si $φ$, qui ne parle pas de $x$, entraîne $ψ$ pour chaque $x$, alors $φ$ entraîne que $ψ$ vaut pour tout $x$.", juste: true, pourquoi: "Comme $φ$ ne dépend pas de $x$, on peut faire sortir le quantificateur de l'antécédent : c'est ce qui permet de démontrer un énoncé universel sous une hypothèse fixe." },
+        { t: "Si $φ$ entraîne $ψ$ pour un certain $x$, alors $φ$ entraîne $ψ$ pour tout $x$.", pourquoi: "L'axiome part d'un énoncé universel, $∀x(φ → ψ)$, non d'un seul cas : un seul cas ne donnerait rien pour les autres." },
+        { t: "Ce qui vaut de tout vaut de chaque terme $t$.", pourquoi: "C'est la lecture de (Q1), l'axiome d'instanciation $∀x φ → φ(t)$." },
+      ],
+    },
+    {
       id: "co20",
       niveau: 4,
       notions: ["arbres-correction", "existeE"],
@@ -794,6 +820,18 @@ export const correction: Chapitre = {
         { t: "La condition de ∀I : $a$ figure dans l'hypothèse active $Fa$ de la sous-preuve ouverte.", juste: true, pourquoi: "∀I interdit que le nom apparaisse dans une hypothèse encore ouverte : ici $Fa$ est précisément l'hypothèse. (Le nom $a$ est ensuite absent de la conclusion $∀x Fx$, donc la condition de ∃E sur sa forme est respectée.)" },
         { t: "La condition de ∃E : $a$ apparaît dans la conclusion $∀x Fx$.", pourquoi: "Non : $∀x Fx$ ne contient pas $a$ (elle ne contient que des variables). La faute est ailleurs, dans l'application de ∀I." },
         { t: "Aucune : la conséquence $∃x Fx ⊨ ∀x Fx$ est valide.", pourquoi: "Elle ne l'est pas (un seul élément $F$ parmi deux) ; le système étant correct, aucune dérivation ne peut l'établir." },
+      ],
+    },
+    {
+      id: "co42",
+      niveau: 5,
+      notions: ["hilbert-correction", "lemme-substitution"],
+      type: "qcm",
+      question: "Pourquoi l'axiome (E2), $x = y → (φ(x) → φ(y))$, exige-t-il que $y$ soit libre pour $x$ dans $φ$ ? Prends pour $φ(x)$ la formule $∃y ¬(y = x)$.",
+      options: [
+        { t: "Sans la condition, on obtiendrait $x = y → (∃y ¬(y = x) → ∃y ¬(y = y))$, fausse dans une structure à deux éléments où $x$ et $y$ désignent le même élément.", juste: true, pourquoi: "Le $y$ substitué est capturé par $∃y$ : $∃y ¬(y = y)$ est toujours fausse, alors que $∃y ¬(y = x)$ est vraie dès que le domaine a deux éléments. L'instance ne serait pas valide, et le système cesserait d'être correct." },
+        { t: "Parce que $x = y$ n'est jamais vraie.", pourquoi: "Elle est vraie sous toute assignation qui donne à $x$ et à $y$ la même valeur ; c'est précisément le cas qui fait tomber l'instance capturée." },
+        { t: "La condition est inutile : toute instance de (E2) est valide.", pourquoi: "C'est faux dès qu'il y a capture, comme le montre l'exemple ; la condition est la même que pour (Q1) et pour le lemme de substitution." },
       ],
     },
   ],
