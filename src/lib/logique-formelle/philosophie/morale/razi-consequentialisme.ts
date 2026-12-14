@@ -731,7 +731,7 @@ export const raziConsequentialisme: Chapitre = {
         },
         {
           b: "p",
-          t: "Les preuves sont scripturaires et rationnelles. Un verset sur la création : « هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا » — « C'est Lui qui a créé pour vous tout ce qui est sur la terre » (Coran, 2:29, début). Un verset sur les bonnes choses : « يَسْـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمْ قُلْ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ » — « Ils t'interrogent sur ce qui leur est permis. Dis : Les bonnes choses vous sont permises » (Coran, 5:4, début). Un hadith sur le dommage : « لَا ضَرَرَ وَلَا ضِرَارَ » — « Pas de préjudice subi ni infligé » (Ibn Māja, n° 2340 ; repris par al-Nawawī dans ses *Quarante hadiths*, n° 32). Précision de Shihadeh : le premier verset parle de la création, non du commandement divin ; il sert donc d'indice, non de preuve directe.",
+          t: "Les preuves sont scripturaires et rationnelles. Un verset sur la création : « هُوَ ٱلَّذِى خَلَقَ لَكُم مَّا فِى ٱلْأَرْضِ جَمِيعًا » — « C'est Lui qui a créé pour vous tout ce qui est sur la terre » (Coran, 2:29, début). Un verset sur les bonnes choses : « يَسْـَٔلُونَكَ مَاذَآ أُحِلَّ لَهُمْ قُلْ أُحِلَّ لَكُمُ ٱلطَّيِّبَٰتُ » — « Ils t'interrogent sur ce qui leur est permis. Dis : Les bonnes choses vous sont permises » (Coran, 5:4, début). Un hadith sur le dommage, *lā ḍarar wa-lā ḍirār* : « Pas de préjudice subi ni infligé » (Ibn Māja, n° 2340 ; repris par al-Nawawī dans ses *Quarante hadiths*, n° 32). Précision de Shihadeh : le premier verset parle de la création, non du commandement divin ; il sert donc d'indice, non de preuve directe.",
         },
         {
           b: "ex",

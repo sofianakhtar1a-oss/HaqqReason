@@ -646,7 +646,7 @@ export const sensReferenceVerite: Chapitre = {
           titre: "Carnap, 1932 : le dépassement de la métaphysique",
           t: [
             "Rudolf Carnap publie en 1932, dans la revue *Erkenntnis* (2), « Überwindung der Metaphysik durch logische Analyse der Sprache » ; la traduction française est parue en 1934 sous le titre « La science et la métaphysique devant l'analyse logique du langage ».",
-            "Il distingue les pseudo-énoncés qui contiennent un mot sans signification (un mot inventé de toutes pièces, comme « babu », ou un mot de métaphysique dont personne ne donne le critère d'application) et ceux dont la syntaxe est fautive. Son exemple célèbre est « le Néant néantit » (Heidegger, « Qu'est-ce que la métaphysique ? »), qu'il tient pour une suite de mots mal construite.",
+            "Il distingue les pseudo-énoncés qui contiennent un mot sans signification (un mot inventé de toutes pièces, comme « babig », rendu par « teavy » dans la traduction anglaise, ou un mot de métaphysique dont personne ne donne le critère d'application) et ceux dont la syntaxe est fautive. Son exemple célèbre est « le Néant néantit » (Heidegger, « Qu'est-ce que la métaphysique ? »), qu'il tient pour une suite de mots mal construite.",
           ],
         },
         {

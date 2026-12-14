@@ -602,7 +602,7 @@ export const lieux: Chapitre = {
         },
         {
           b: "p",
-          t: "Une confusion verbale guette. Un « lieu de la définition » peut être un lieu **tiré de** la relation défini-définition (un lieu commun, exprimé par les prépositions grecques *ek*, *para* ou un génitif), ou un lieu **en vue de** conclure une définition (un lieu propre, exprimé par *pros*, *peri*…). Le français ne distingue pas ces deux emplois : il faut préciser ce qu'on veut dire.",
+          t: "Une confusion verbale guette. Un « lieu de la définition » peut être un lieu **tiré de** la relation défini-définition (un lieu commun, exprimé par les prépositions grecques *ek* (ou *ex*), *apo* ou un génitif), ou un lieu **en vue de** conclure une définition (un lieu propre, exprimé par *pros*, *peri*…). Le français ne distingue pas ces deux emplois : il faut préciser ce qu'on veut dire.",
         },
         {
           b: "ex",

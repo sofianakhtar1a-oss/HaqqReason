@@ -588,7 +588,7 @@ export const acceptabiliteRationnelle: Chapitre = {
         {
           b: "ex",
           titre: "combien d'objets dans un monde de trois individus ?",
-          t: "Putnam propose un monde où il y a trois individus *x₁*, *x₂*, *x₃*. Un logicien à la manière de Carnap dira qu'il y a trois objets. Un logicien qui admet les **sommes mérologiques** (la somme de *x₁* et de *x₂* est elle-même un objet) comptera sept objets. Les deux comptes sont corrects dans leur cadre, et il est vain de demander lequel décrit « le vrai nombre » des objets du monde. L'exemple n'est pas de Panis, mais il illustre bien le cas qu'il reconnaît comme exception.",
+          t: "Putnam propose un monde où il y a trois individus *x₁*, *x₂*, *x₃*. Un logicien à la manière de Carnap dira qu'il y a trois objets. Un logicien qui admet les **sommes méréologiques** (la somme de *x₁* et de *x₂* est elle-même un objet) comptera sept objets. Les deux comptes sont corrects dans leur cadre, et il est vain de demander lequel décrit « le vrai nombre » des objets du monde. L'exemple n'est pas de Panis, mais il illustre bien le cas qu'il reconnaît comme exception.",
         },
         { b: "h", t: "L'incommensurabilité" },
         {
@@ -830,7 +830,7 @@ export const acceptabiliteRationnelle: Chapitre = {
       o("Les probabilités ne s'appliquent qu'aux jeux de hasard.", "Ce n'est pas l'objection évoquée, et la probabilité épistémique dépasse le hasard."),
       o("La probabilité est un autre nom du vrai.", "Le probable est une valeur intermédiaire entre le vrai et le faux."),
     ]),
-    nb("e22", 3, ["concurrence"], "Dans l'exemple de Putnam (un monde de trois individus), combien d'objets compte le logicien qui admet toutes les sommes mérologiques non vides ?", 7, "Il y a 2³ − 1 = 7 sommes non vides : les 3 individus, les 3 sommes de deux et la somme des trois. Le logicien à la manière de Carnap n'en compte que 3 : deux comptes corrects dans leur cadre."),
+    nb("e22", 3, ["concurrence"], "Dans l'exemple de Putnam (un monde de trois individus), combien d'objets compte le logicien qui admet toutes les sommes méréologiques non vides ?", 7, "Il y a 2³ − 1 = 7 sommes non vides : les 3 individus, les 3 sommes de deux et la somme des trois. Le logicien à la manière de Carnap n'en compte que 3 : deux comptes corrects dans leur cadre."),
     nb("e23", 3, ["comparatif"], "Combien de valeurs le code final de Panis (meilleur / non meilleur) retient-il, malgré les quatre issues possibles d'une comparaison (meilleure, plus mauvaise, équivalente, vraie) ?", 2, "« Plus mauvaise » et « équivalente » se rangent sous « non meilleure », « vraie » sous « meilleure » : le code reste bivalent, donc deux valeurs."),
     vf("e24", 3, ["action"], "La méthode du programme fort de la sociologie des sciences (expliquer de la même manière croyances vraies et fausses) se heurte à l'argument d'autoréfutation de Panis.", false, "L'autoréfutation vise la thèse générale « toute position est acceptée uniquement pour des raisons non rationnelles », non la méthode, qui n'affirme pas l'absence de raisons."),
     // ───────── niveau 4

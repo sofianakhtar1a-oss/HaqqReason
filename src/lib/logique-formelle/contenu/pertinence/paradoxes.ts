@@ -156,7 +156,7 @@ export const paradoxes: Chapitre = {
         {
           b: "rem",
           titre: "pertinence et logiques connexives",
-          t: "Ne confonds pas la pertinence avec les **logiques connexives** (Aristote, Boèce, McCall 1966), qui refusent des thèses comme $¬(p → ¬p)$ ou $(p → q) → ¬(p → ¬q)$ parce que, intuitivement, un énoncé ne peut pas impliquer sa propre négation. Les deux familles partagent le souci du lien, mais traitent des thèses différentes : par exemple $(p → ¬p) → ¬p$ est un théorème de R.",
+          t: "Ne confonds pas la pertinence avec les **logiques connexives** (Aristote, Boèce, McCall 1966), qui adoptent au contraire comme théorèmes des thèses absentes de la logique classique, comme $¬(p → ¬p)$ (thèse d'Aristote) ou $(p → q) → ¬(p → ¬q)$ (thèse de Boèce), parce que, intuitivement, un énoncé ne peut pas impliquer sa propre négation. Les deux familles partagent le souci du lien, mais traitent des thèses différentes : par exemple $(p → ¬p) → ¬p$ est un théorème de R.",
         },
       ],
     },

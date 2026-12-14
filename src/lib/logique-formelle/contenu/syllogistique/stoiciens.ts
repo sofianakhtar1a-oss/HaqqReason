@@ -322,7 +322,7 @@ export const stoiciens: Chapitre = {
         },
         {
           b: "p",
-          t: "On voit ici pourquoi le critère de vérité du conditionnel compte : selon qu'on adopte Philon, Diodore ou la connexion, la notion d'argument concluant change. Avec Philon, c'est exactement la validité de la logique classique ; avec la connexion, on exige en plus un lien entre prémisses et conclusion, ce qui rapproche cette définition des logiques de la pertinence.",
+          t: "On voit ici pourquoi le critère de vérité du conditionnel compte : selon qu'on adopte Philon, Diodore ou la connexion, la notion d'argument concluant change. Avec Philon, le test serait trop faible : son conditionnel n'est vrai qu'ici et maintenant, si bien qu'un argument à prémisse fausse ou à conclusion vraie passerait ; pour retrouver la validité de la logique classique, il faut que ce conditionnel soit vrai dans tous les cas. Avec la connexion, on exige en plus un lien entre prémisses et conclusion, ce qui rapproche cette définition des logiques de la pertinence.",
         },
       ],
     },
