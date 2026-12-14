@@ -6,21 +6,28 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 
 ## Totaux
 
-50 fiches ; éléments : PRÉSENT 3427, PARTIEL 617, ABSENT 462, AILLEURS 631, illisibles 28.
+57 fiches ; éléments : PRÉSENT 3563, PARTIEL 659, ABSENT 477, AILLEURS 985, illisibles 30.
 
 ## Par fiche
 
 - A-epistemiologie-espace-1 : PRÉSENT 51, PARTIEL 2, ABSENT 2, AILLEURS 7
 - A-epistemiologie-espace-2 : PRÉSENT 4, PARTIEL 3, ABSENT 2, AILLEURS 12
+- A-epistemologie-science-philos-1 : PRÉSENT 20, PARTIEL 12, ABSENT 1, AILLEURS 73
+- A-esprit-1 : PRÉSENT 42, PARTIEL 4, ABSENT 0, AILLEURS 102
+- A-esprit-2 : PRÉSENT 8, PARTIEL 16, ABSENT 8, AILLEURS 27
 - A-islam-1 : PRÉSENT 22, PARTIEL 24, ABSENT 27, AILLEURS 5
 - A-islam-2 : PRÉSENT 3, PARTIEL 5, ABSENT 6, AILLEURS 2
+- A-lepistemologie-des-sciences-1 : PRÉSENT 2, PARTIEL 2, ABSENT 0, AILLEURS 37
 - A-meta-1 : PRÉSENT 6, PARTIEL 25, ABSENT 55, AILLEURS 6
 - A-meta-2 : PRÉSENT 10, PARTIEL 30, ABSENT 75, AILLEURS 12
 - A-meta-3 : PRÉSENT 7, PARTIEL 37, ABSENT 35, AILLEURS 8
 - A-metaphysique-voc-1 : PRÉSENT 105, PARTIEL 16, ABSENT 8, AILLEURS 3
 - A-metaphysique-voc-2 : PRÉSENT 105, PARTIEL 16, ABSENT 1, AILLEURS 3
+- A-morale-1 : PRÉSENT 54, PARTIEL 3, ABSENT 3, AILLEURS 5
 - A-philosophie-du-language-comp-1 : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 33
 - A-philosophie-du-language-comp-2 : PRÉSENT 14, PARTIEL 9, ABSENT 4, AILLEURS 4
+- A-sciences-1 : PRÉSENT 8, PARTIEL 2, ABSENT 2, AILLEURS 36
+- A-sciences-2 : PRÉSENT 2, PARTIEL 3, ABSENT 1, AILLEURS 74
 - A-structure-de-la-realite-real-1 : PRÉSENT 4, PARTIEL 26, ABSENT 44, AILLEURS 1
 - A-structure-de-la-realite-real-2 : PRÉSENT 2, PARTIEL 21, ABSENT 46, AILLEURS 4
 - L-argu-1 : PRÉSENT 117, PARTIEL 7, ABSENT 0, AILLEURS 0
@@ -63,36 +70,55 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 
 ## Par module
 
-- propositionnelle : PRÉSENT 880, PARTIEL 105, ABSENT 40, AILLEURS 31
-- predicats : PRÉSENT 696, PARTIEL 94, ABSENT 29, AILLEURS 23
-- metatheorie : PRÉSENT 282, PARTIEL 21, ABSENT 8, AILLEURS 8
+- propositionnelle : PRÉSENT 880, PARTIEL 107, ABSENT 40, AILLEURS 31
+- predicats : PRÉSENT 698, PARTIEL 94, ABSENT 29, AILLEURS 23
+- metatheorie : PRÉSENT 286, PARTIEL 23, ABSENT 8, AILLEURS 12
 - second-ordre : PRÉSENT 40, PARTIEL 3, ABSENT 2, AILLEURS 1
 - modale : PRÉSENT 168, PARTIEL 25, ABSENT 1, AILLEURS 15
 - epistemique : PRÉSENT 21, PARTIEL 6, ABSENT 0, AILLEURS 16
 - mereologie : PRÉSENT 125, PARTIEL 14, ABSENT 11, AILLEURS 1
 - verifacteurs : PRÉSENT 0, PARTIEL 1, ABSENT 0, AILLEURS 0
-- argumentation : PRÉSENT 812, PARTIEL 140, ABSENT 49, AILLEURS 294
-- analytique : PRÉSENT 88, PARTIEL 136, ABSENT 262, AILLEURS 160
+- argumentation : PRÉSENT 814, PARTIEL 142, ABSENT 49, AILLEURS 296
+- analytique : PRÉSENT 213, PARTIEL 163, ABSENT 276, AILLEURS 358
 - autres : AILLEURS : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
+- autres : analytique (argumentation : faux dilemme : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (cercle-vienne) : PRÉSENT 1, PARTIEL 1, ABSENT 0, AILLEURS 0
+- autres : analytique (cercle-vienne, quine) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (cercle-vienne, renvoi Popper : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : analytique (fondateurs, langage ordinair : PRÉSENT 0, PARTIEL 1, ABSENT 0, AILLEURS 0
+- autres : analytique (histoire) : PRÉSENT 1, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : analytique (langage ordinaire / forme lo : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
-- autres : analytique (méthodes : analyse conceptue : PRÉSENT 0, PARTIEL 0, ABSENT 1, AILLEURS 0
+- autres : analytique (methodes : Ryle) : PRÉSENT 0, PARTIEL 1, ABSENT 0, AILLEURS 0
+- autres : analytique (methodes) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (méthodes : analyse conceptue : PRÉSENT 0, PARTIEL 0, ABSENT 1, AILLEURS 1
 - autres : analytique (méthodes : définition) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
-- autres : analytique (méthodes) : PRÉSENT 3, PARTIEL 1, ABSENT 0, AILLEURS 1
+- autres : analytique (méthodes) : PRÉSENT 3, PARTIEL 1, ABSENT 0, AILLEURS 2
+- autres : analytique (partiel) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
+- autres : analytique (renvoi : Nagel, Hempel) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (renvoi : métaphysique) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (renvoi : méthodes formelles, : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (renvoi : méthodes) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : analytique (renvoi) : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
 - autres : analytique non (didactique) : PRÉSENT 0, PARTIEL 0, ABSENT 1, AILLEURS 1
 - autres : arts : PRÉSENT 4, PARTIEL 0, ABSENT 1, AILLEURS 0
 - autres : conditionnelle : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : connaissance : PRÉSENT 30, PARTIEL 7, ABSENT 2, AILLEURS 4
 - autres : dynamique : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : déontique : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 6
-- autres : esprit : PRÉSENT 12, PARTIEL 4, ABSENT 2, AILLEURS 0
+- autres : esprit : PRÉSENT 12, PARTIEL 6, ABSENT 2, AILLEURS 46
 - autres : hors : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 27
 - autres : hors module : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
-- autres : hors périmètre : PRÉSENT 1, PARTIEL 0, ABSENT 5, AILLEURS 5
+- autres : hors périmètre : PRÉSENT 2, PARTIEL 5, ABSENT 6, AILLEURS 87
 - autres : hors périmètre (didactique) : PRÉSENT 0, PARTIEL 0, ABSENT 1, AILLEURS 0
+- autres : hors périmètre (renvoi analytique : Winc : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : hors périmètre (renvoi analytique/branch : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 2
+- autres : hors périmètre (renvoi analytique/method : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
+- autres : hors périmètre (théorie de la connaissan : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : hors-périmètre : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 3
 - autres : langage : PRÉSENT 26, PARTIEL 1, ABSENT 1, AILLEURS 0
+- autres : logique (argumentation : question comple : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : logique (induction) : PRÉSENT 1, PARTIEL 0, ABSENT 0, AILLEURS 0
+- autres : logique (propositionnelle / metatheorie  : PRÉSENT 0, PARTIEL 0, ABSENT 0, AILLEURS 1
 - autres : metaphysique : PRÉSENT 104, PARTIEL 19, ABSENT 10, AILLEURS 1
 - autres : morale : PRÉSENT 16, PARTIEL 2, ABSENT 1, AILLEURS 0
 - autres : métaphysique : PRÉSENT 4, PARTIEL 14, ABSENT 25, AILLEURS 3
@@ -107,8 +133,10 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 
 ## Manques relevés dans les sources (insuffisant ou absent)
 
-### propositionnelle (145)
+### propositionnelle (147)
 
+- [A-esprit-2 p. 21 (note 29) / p. 30 (tableau 1, note 37)] PARTIEL — Principe de bivalence (toute proposition est vraie ou fausse), non-contradiction, tiers exclu ; la source affirme que la physique quantique invalide la bivalence et l'illustre par l'oxymore ⇒ PARTIEL contenu/propositionnelle/raisonner.ts (mention de la « logique quantique » non distributive de Birkhoff et von Neumann) et philosophie/esprit/neurosciences-cognitives.ts rem. « Bivalence et oxymore » (Kochen-Specker ; l'oxymore n'est pas une violation de la non-contradiction) : manque, dans le module de logique, la distinction bivalence (principe sémantique) / tiers exclu (principe syntaxique) / non-contradiction, que la note 37 mélange → à placer en `multivaluees` (chapitre d'introduction sur la bivalence) avec un renvoi à esprit
+- [A-sciences-1 p. 6-7] PARTIEL — Sachot dit que le tiers exclu est « implicitement compris » dans l'identité et la non-contradiction, et le formule comme « de deux propositions contradictoires, l'une est vraie et l'autre fausse » ⇒ PARTIEL contenu/propositionnelle/tautologies.ts et contenu/intuitionniste/ (tiers exclu, non-contradiction, double négation) : le site distingue bien les deux (la non-contradiction donne seulement ¬¬p ; passer à p exige le tiers exclu, que l'intuitionnisme refuse, contenu/argumentation/refuter.ts) ; manque une remarque explicite, au chapitre phi/sciences/epistemologie-courants.ts § « Règles et théories », que l'implication de Sachot est fausse en logique (le tiers exclu n'est pas déductible de l'identité et de la non-contradiction) et que sa formulation mêle tiers exclu et bivalence (phi/langage/validite-predication.ts)
 - [L-logique-complet-740-pages-1 p. 39-40] PARTIEL — La bivalence est controversée : logiques à valeurs intermédiaires, et logiques où une phrase peut être à la fois vraie et fausse (surcharges/gluts) ; non traitées dans le livre ⇒ PARTIEL propositionnelle/raisonner.ts section « Proposition et bivalence » : mentionne les logiques multivaluées et floue, mais pas l'idée qu'une phrase puisse être vraie ET fausse ; ajouter une phrase de renvoi vers le module `paraconsistante`
 - [L-logique-complet-740-pages-1 p. 130-132] PARTIEL — Métavariables A, B, C (lettres cursives) pour des phrases quelconques ; problème des guillemets pour « ¬A » ; lecture officielle : « le résultat de la concaténation de ¬ et de A » ⇒ PARTIEL propositionnelle/langage.ts déf. « métavariable et schéma » + metatheorie/metalangage.ts : métavariables expliquées, mais pas la lecture par concaténation ni le pourquoi des guillemets autour de ¬A ; ajouter une remarque dans « Schémas et métavariables »
 - [L-logique-complet-740-pages-1 p. 181-183] PARTIEL — Limites 3 : « Il est faux que, si Dieu existe, Elle exauce les prières malveillantes » ↦ ¬(G → M) entraîne G (absurde pour un athée) ; la reformulation G → ¬M est vraie si G est faux, mais alors G → M aussi : paradoxes du conditionnel matériel ⇒ PARTIEL propositionnelle/connecteurs.ts piège « nier un “si… alors” : les fausses négations » + § « Les “paradoxes” de l'implication matérielle » : le mécanisme (¬(p→q) ⊨ p, les deux conditionnels opposés vrais ensemble) est traité, mais l'exemple de l'athée n'y figure pas ; pas bloquant
@@ -381,11 +409,13 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [L-prop-3 p. 43] PARTIEL — Occurrence : apparition d'une variable hors des quantificateurs eux-mêmes ; ∀x,y,z (x=y)∨(x=z) a deux occurrences de x, une de y, une de z ⇒ PARTIEL predicats/libres-liees.ts : à vérifier la convention « on ne compte pas la variable du quantificateur » (autre convention possible)
 - [L-so-1 p. 5] PARTIEL — Règles du premier ordre : ax, →i, →e, ∀i (y non libre dans Γ, A), ∀e, ⊥e (élimination de l'absurde) ; loi de Peirce ((A→B)→A)→A. Hiérarchie : minimal (∀,→) < intuitionniste (+⊥e) < classique (+Peirce) ⇒ PARTIEL so/langage renvoie sans répéter aux règles du chap. « La déduction naturelle du premier ordre » (predicats/deduction.ts) ; la loi de Peirce comme axiome du calcul classique et la présentation en trois étages (minimal / intuitionniste / classique par ⊥e puis Peirce) n'apparaissent nulle part (la loi de Peirce n'est citée que dans pertinence et paraconsistante, comme tautologie) → predicats/deduction.ts ou intuitionniste/constructivisme (rem sur la logique minimale)
 
-### metatheorie (29)
+### metatheorie (31)
 
+- [A-esprit-1 p. 18-20] PARTIEL — Version Vignaux du fonctionnement : une seule case en jeu à chaque temps ; trois « adresses » standard (droite D, gauche G, même case N) ; bloc logique à positions q₁…q_m ; commandements Dq, Gq, Nq ; alphabet intérieur {G, D, N, q₁…q_m} ; fonction du bloc logique : paire (s_i, q_n) ↦ triplet (s_j, P, q_l) ; mémoire extérieure (ruban) et mémoire intérieure (Q-case, P-case) ; bloc de conduite qui déplace le ruban d'au plus une case ; deux machines de même schème fonctionnel sont identiques ; procédé automatique après insertion de l'information initiale ⇒ PARTIEL contenu/metatheorie/decidabilite.ts § « Machines de Turing » : la définition standard (états, alphabet, règles δ, ruban, tête) y est ; manque la présentation « bloc logique / bloc de conduite / Q-case / P-case » et l'alphabet intérieur (formalisme d'école soviétique, facultatif) ; à rédiger au plus comme remarque dans le même chapitre
 - [A-metaphysique-voc-1 p. 42] PARTIEL — Axiomatique : recueil d'axiomes (vérités évidentes et indémontrables), chaque terme défini et chaque proposition construite par règles préfixées ; formalisme complet (nécessaire et suffisant) ou consistant (cohérent, incontradictoire). Exemples d'axiomes : « le tout contient plus que la partie » ; « quelque chose ne peut provenir de rien » (axiome, selon l'auteur, qui mène à une plénitude in extenso). ⇒ PARTIEL metatheorie/ (cohérence, complétude formelles) : la définition « complet = nécessaire et suffisant » est inexacte (complet = tout énoncé ou sa négation est prouvable), voir Erreurs ; les axiomes d'exemple ne sont pas traités ; [ANA non, relève du module metatheorie]
 - [A-metaphysique-voc-1 p. 97] PARTIEL — Holisme : holicité = unité du tout contre totalité du multiple ; plérôme = holicité réalisée ; in extenso = ensemblement holistique visant à dépasser le fini ; transfini en interface avec l'infini invariant ; deux axiomes de l'auteur : « il existe 0 tel que x ± 0 = x » (invariance) et « il existe un unique élément in extenso ∞ tel que ± x = ∞ » (toute quantité bornable ajoutée ou retirée à l'in extenso n'en change pas le terme). ⇒ PARTIEL metaphysique/substance-accident.ts et nature/lexique-continu-infini.ts (bornable, in extenso) : les deux « axiomes » ne sont pas confrontés à l'arithmétique des cardinaux, voir Erreurs ; contenu/metatheorie/ (arithmétique transfinie) ; [ANA non]
 - [A-metaphysique-voc-2 p. 161] PARTIEL — Topologique : espace de relation, d'ordre, de position entre éléments, par propriétés de voisinage, saisi par éloignement dans des intervalles qualitatifs, sans subordination à l'espace physique (« distance qualitative »). ⇒ PARTIEL contenu/intuitionniste/constructivisme.ts, kripke.ts (topologie de l'intuitionnisme, sémantique de Kripke) : la notion de voisinage et d'espace topologique n'est expliquée ni pour débutant ni dans l'usage qualitatif de l'auteur ; [ANA non]
+- [A-sciences-2 p. 43] PARTIEL — Paul Cohen aurait été conduit à sa méthode du forcing par son intérêt pour la théorie des modèles ; exemple de percée due à un souci logique et fondationnel ⇒ PARTIEL contenu/metatheorie/ensembles.ts § « Cardinaux, alephs et hypothèse du continu » (forcing exposé comme technique) : manque la remarque historique sur la motivation de Cohen ; la citation « Cohen » de philosophie/sciences/philosophie-formation.ts § « Éducation conservatrice ou libératrice » est Jonathan Cohen (croyance et acceptation), pas Paul Cohen
 - [L-dialectique-hall-open-scienc-3 p. 150 (note 273)] PARTIEL — Citation de Yourgrau (Einstein/Gödel) : la vérité mathématique n'est pas réductible à une démonstration formelle ou mécanique, « la syntaxe ne peut supplanter la sémantique » ⇒ PARTIEL metatheorie/incompletude.ts : la thèse (G vrai et indémontrable) y est, mais pas la formule de Yourgrau ni son usage comme lecture philosophique ; à ajouter dans la section sur les philosophies des mathématiques (l. 607)
 - [L-logique-complet-max-1 p. 102-103] PARTIEL — Dialectique syntaxe/sémantique : un regard syntaxique dit si une proposition est bien formée (« ∀x ∃y > x » ne l'est pas, mais est tolérée pour « pour tout réel il en existe un strictement supérieur ») et dégage la structure : « si p premier divise ab alors p divise a ou p divise b » a la forme ∀p∀a∀b((A[p] ET B[p,a,b]) ⇒ (C[p,a] OU C[p,b])) ; la conjonction peut être masquée (« si p premier divise ab ») ; les règles de transformation (négation de ∀) ont un fondement sémantique, mais deviennent ensuite des manipulations syntaxiques. ⇒ PARTIEL predicats/langage.ts § « Formules bien formées et mal formées » et metatheorie/metalangage.ts (l. 579) : PRÉSENT pour la négation de ∀ ; les deux exemples (« ∀x ∃y > x » toléré mais mal formé ; lemme d'Euclide formalisé avec conjonction masquée) sont ABSENTS : à ajouter à predicats/langage.ts, section « Formules bien formées et mal formées », en exemple de lecture de structure.
 - [L-logique-complet-max-2 p. 185] ABSENT — Bourbaki : fascicule de résultats 1939 (Théorie des ensembles), 1954 (Description de la mathématique formelle, Théorie des ensembles) ; mathématiciens non logiciens, mais leur symbolisme logique (⇒, ⇔, ∀, ∃) s'impose ; mathématiques modernes d'inspiration bourbakiste ; structuralisme (Saussure 1916, Lévi-Strauss) ⇒ ABSENT → chapitre neuf ; à rapprocher de predicats/theories.ts (axiomatique)
@@ -491,11 +521,13 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 
 - [L-epist-1 p. 25-27] PARTIEL — Nafs al-amr : la chose telle qu'elle est en elle-même, indépendamment de toute considération ou supposition (Jurjānī, Tashkoprīzāda) ; ce dont l'existence ne repose pas sur une supposition fictionnelle (Tahānawī). Étendue : plus général que l'externe (tout l'externe y est) et seulement en partie plus général que le mental (rapport « de général et de particulier relatif », ʿumūm wa-khuṣūṣ min wajh) ; il couvre savoir divin, savoir humain, objets ; « correspondre au nafs al-amr » ne se dit que du savoir humain. Trois niveaux du mental : mental essentiel (« quatre est pair ») ≠ supposition mentale (« cinq est pair ») ; l'essentiel est dans le nafs al-amr, la supposition fictive n'y est pas ⇒ PARTIEL verifacteurs/tradition.ts § « Le réel : wāqiʿ et nafs al-amr » (définition, étendue par rapport à l'externe et au mental : présentes) ; manque le critère de la supposition fictive (farḍ ikhtirāʿī) comme frontière du nafs al-amr et la distinction mental essentiel/supposition (paire « quatre/cinq est pair »). L'ensemble est déjà dans paradoxes/connaissance.ts § « nafs al-amr » et « le nafs al-amr n'est pas plus large que le mental »
 
-### argumentation (189)
+### argumentation (191)
 
+- [A-esprit-1 p. 31] PARTIEL — Systèmes de maintien de la cohérence : Truth Maintenance System de Doyle, réseaux sémantiques à propagation de Fahlman, circonscription de McCarthy ; au cas par cas ; recours à des logiques d'ordre supérieur pour planification et robotique ⇒ PARTIEL contenu/argumentation/calculer.ts (logiques non monotones) et philosophie/esprit/cognitivisme-calcul.ts (circonscription de McCarthy) : le Truth Maintenance System de Doyle et les réseaux à propagation de Fahlman n'ont aucune occurrence sur le site ; à ajouter comme une phrase dans argumentation/calculer (§ « Raisonnement non monotone ») ou au-dela-de-dung
 - [A-metaphysique-voc-1 p. 15] PARTIEL — « a contrario » (solution contraire ou non envisagée ; conclure l'opposé dans les conséquences à partir d'une contradiction hypothético-déductive), « a fortiori ». ⇒ PARTIEL argumentation/schemas.ts (schémas a fortiori et a contrario présents sous leur nom d'argument) : manque la définition de l'a contrario comme conclusion par l'absurde ; [ANA non]
 - [A-metaphysique-voc-1 p. 69] PARTIEL — Dichotomie : discrimination des contradictoires ; argument de Zénon (vide impossible, donc individuations séparées par une indéfinité potentielle) ; classification dichotomique (aucun résidu extérieur). ⇒ PARTIEL contenu/syllogistique/ (division platonicienne) : l'usage de « dichotomie » de Zénon par l'auteur diffère de la dichotomie du mouvement, voir Erreurs ; [ANA non]
 - [A-metaphysique-voc-2 p. 148] PARTIEL — Syllogique : déduction médiate où du rapport de deux prémisses vraies on tire une conséquence, à condition que rien ne soit sous-entendu ni exprimé inutilement pour tromper. ⇒ PARTIEL contenu/syllogistique/ (syllogisme, enthymème : la déduction médiate, la règle d'« absence d'inutile » sont dans enthymème et règles) ; le mot « syllogique » n'apparaît pas ; [ANA non]
+- [A-morale-1 p. 42] PARTIEL — Limites de l'éthique de la discussion : on ne discute pas contre qui nie les principes (maxime attribuée ici à *L'art d'avoir toujours raison* de Schopenhauer) ; la morale disparaît-elle quand la discussion est impossible ? ; existence/justification des normes ; Apel : on ne peut pas démontrer la « volonté bonne » ; ne répond pas au « pourquoi être moral ? » existentiel ⇒ PARTIEL philosophie/morale/justice-droits-appliquee.ts § « Éthique de la discussion… » (objections, décisionnisme, « pourquoi être moral ? ») : manque la maxime « contra negantem principia non est disputandum » ; à ajouter dans contenu/argumentation/debattre.ts (limites de la discussion rationnelle)
 - [A-philosophie-du-language-comp-2 p. 297-298] PARTIEL — Méthode des résidus : si ABC → A'B'C' et qu'on sait A → A', B → B' par les lois, on conclut C → C' ; exemple Compendium → Compiègne (donc -endium → -iègne, car comp- + voyelle → camp-) ; réserve de Gaston Paris (une analogie vers *Compendia* a pu intervenir) : la méthode n'est qu'un pis-aller, qui donne des hypothèses ⇒ PARTIEL sciences/histoire-methodes-terre-linguistique.ts, § « La méthode des résidus » : définition générique (résidu = écart à la loi) et Neptune/Vulcain, mais ni le schéma ABC/A'B'C', ni l'exemple Compiègne, ni la réserve de G. Paris. À ajouter à ce § (exemple chiffré pour débutant).
 - [L-argu-1 p. 2] PARTIEL — Trois tâches du formateur : faire revenir l'étudiant sur sa notion spontanée, lui montrer qu'il existe plusieurs définitions savantes, lui faire voir l'intérêt des débats théoriques ⇒ PARTIEL structure.ts : la règle de Doury est là, mais pas les trois tâches pédagogiques ; sans intérêt pour un lecteur autonome, à ne reprendre que comme une phrase d'ouverture au besoin
 - [L-argu-1 p. 9] PARTIEL — Approche pragmatique : l'argumentation est définie par son but (téléologique) ; Angenot : la rhétorique vise « une efficacité, un résultat recherché » ; Aristote, Rhét. I, 2, 1355b : rhétorique = faculté de considérer pour chaque question ce qui est propre à persuader ⇒ PARTIEL structure.ts rem « une définition par le but : téléologique » (Angenot présent) ; manque seulement la formule d'Aristote en I, 2 (1355b), à citer dans cette rem ou dans rhetorique.ts § genres/preuves
@@ -683,7 +715,7 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [L-theorie-de-l-argumentation-l-2 p. 155-156] PARTIEL — Dans l'arbre de la fig. 6.6, Ψ₁ = {a,b} attaque l'argument pour ¬b∧a, mais a et b sont eux-mêmes attaqués par Ψ₂ et Ψ₃ ; deux pistes : génération automatique des arguments et arbres, sélection des arguments préférés ⇒ PARTIEL conflits.ts, carte « Pour CL » (deux pistes mentionnées) ; la lecture de la fig. 6.6 comme analyse « attaque de l'attaque » n'est pas faite (voir ex. 83 ci-dessus)
 - [L-theorie-de-l-argumentation-l-2 p. 157] ABSENT — Note : la mesure d'incohérence de Jabbour et Raddaoui a été nominée au prix du meilleur papier étudiant, ECSQARU 2013 ⇒ ABSENT → deductive.ts, § « Mesurer l'incohérence ; formules libres » (détail anecdotique, optionnel)
 
-### analytique (398)
+### analytique (439)
 
 - [A-epistemiologie-espace-1 p. 14] ABSENT — Typologie de trois « modes de vérité » : (1) vrai = inaltérable (par l'essence ; l'espace comme forme, Kant ; les faits « robustes » de Popper) ; (2-1) vrai = vérifiable, « logique-épistémologie analytique dérivée de Wittgenstein » ; (2-2) vrai = démontré, expérimental, pragmatisme, induction « un peu selon Carnap » ; (3) vrai = construit par rapport de force (Kuhn, Latour, Foucault). Cette phrase est la seule attache du cours à la tradition analytique, et elle est imprécise (voir « Erreurs »). Servira : renvoi léger (piège : ne pas confondre vérificationnisme, pragmatisme et logique inductive de Carnap) ⇒ ABSENT → analytique/cercle-vienne (section « vérificationnisme et critère de signification ») ; la typologie générale est ailleurs : PRÉSENT phi/sciences/epistemologie-courants.ts
 - [A-epistemiologie-espace-1 p. 27] PARTIEL — Limite de Popper : si la science progresse pas à pas vers un réel extérieur, à l'instant T elle ne parle que du réel qu'elle connaît (un objet réel non découvert n'a aucun intérêt scientifique ; l'invention de l'ordinateur ne change rien à la vérité d'Einstein ou de Marx). Le cours en conclut que « réel extérieur » et « réel connu » se confondent, ce qui est discutable (voir « Erreurs »). Servira : renvoi ⇒ PARTIEL phi/sciences/paradigmes-choix.ts (ligne ~177 : « la science ne traite que d'une réalité qu'elle construit » est examinée) ; manque : l'objection précise au réalisme de Popper et sa réponse (réalisme = indépendance, non connaissance préalable)
@@ -692,6 +724,36 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [A-epistemiologie-espace-2 p. 125] PARTIEL — Nietzsche (La Volonté de puissance) : « qu'il doive y avoir quelque chose qui pense, c'est une habitude grammaticale qui à un agir fait correspondre un agent » ; Finch (1995) : « Thinking takes place, therefore I am not ». Le cours en fait l'ancêtre de la critique wittgensteinienne du cogito. Servira : renvoi (`langage-ordinaire`) ⇒ PARTIEL phi/esprit/inconscient-soi-personne.ts ~l. 505 : Nietzsche (« une pensée vient quand elle veut ») y est, mais pas la formule de la Volonté de puissance sur l'habitude grammaticale ni la phrase de Finch ; à ajouter dans le même fichier ou au chapitre `langage-ordinaire`
 - [A-epistemiologie-espace-2 p. 206-207] PARTIEL — Russell, d'après le cours : l'espace est d'abord une relation entre trois choses (l'objet regardé, le lieu d'où l'on regarde, l'emplacement du percept en mémoire), une « perspective » ; il y a ensuite l'espace physique à trois dimensions cartésiennes ; seules trois de ces six dimensions sont scientifiques, les trois autres subjectives ; il est insuffisant de penser l'espace en 3D seulement ; Lacan s'en sert (« l'espace ne sait compter que jusqu'à six »). Le cours date la thèse de 1959 (voir « Erreurs »). Servira : oui (Russell : espace perceptuel privé et espace physique public, accointance, données des sens : `fondateurs`) ⇒ PARTIEL phi/nature/philosophies-espace-differance.ts § « Le nœud borroméen, l'espace continu et le “six” » (piège « Prudence sur Russell et sur le “six” » : cite l'*Analyse de la matière* de 1927, *Human Knowledge* de 1948, *Notre connaissance du monde extérieur* de 1914, mais n'expose pas la thèse) ; l'accointance et les données des sens sont dans phi/langage/sens-reference-verite.ts ~l. 257 ; l'exposé de l'espace perceptuel et de l'espace physique chez Russell : ABSENT → analytique/fondateurs
 - [A-epistemiologie-espace-2 p. 226-227] PARTIEL — Distinction entre la science constituée (corpus stabilisé, vérifié par des pairs) et la pratique scientifique actuelle du chercheur (choix de champ, d'outils, intuition, calculs, critères logiques, esthétiques, sociaux) ; le mot « espace » force à penser avec plusieurs logiques ; la production scientifique n'est pas cohérente ni neutre par nature. Le rapprochement avec la distinction entre contexte de la découverte et contexte de la justification (Reichenbach) n'est pas fait par le cours. Servira : renvoi (`cercle-vienne` : Reichenbach, Popper) ⇒ PARTIEL phi/sciences/espace-geographie.ts § « Un concept sans définition : un concept-postulat » (la thèse du cours y est) ; la distinction découverte/justification est dans phi/connaissance/introduction.ts (notion « Validité et solidité, contexte de découverte et de justification ») et phi/esprit/introduction.ts ~l. 808 ; manque le lien explicite entre les deux, à poser dans analytique/cercle-vienne
+- [A-epistemologie-science-philos-1 p. 15-16] PARTIEL — Chez Poincaré l'exemple est la preuve, mais chez les philosophes anglais du langage ordinaire (Austin, Ryle) il joue une fonction plus complexe : l'« ordinaire » est l'équivalent d'un transcendantal, les exemples désignent les limites de ce qui est « réduit » plus qu'ils ne prouvent une thèse ⇒ PARTIEL analytique/langage-ordinaire.ts : Austin, Ryle et « Plaidoyer pour les excuses » présents ; manque l'explication de la méthode de l'exemple comme exploration des limites d'une notion (le contraste preuve/limite est dans philo/sciences/modeles-ingenierie-objectivite.ts § « L'exemple, l'analyse… » et philo/langage/metaphore-exemple-deconstruction.ts § « L'exemple en philosophie ») → renvoi, ou paragraphe à ajouter dans analytique/langage-ordinaire (section sur la méthode) [analytique : oui]
+- [A-epistemologie-science-philos-1 p. 30] PARTIEL — Les propositions démontrées sont dites « supposées vraies dans tous les mondes possibles », donc universelles et non seulement générales ; une répétition de constats ne suffit pas à faire une loi (Russell, *L'Esprit scientifique et la science dans le monde moderne*, 1931 : les ballons et les papillons contre « les corps privés de support tombent ») ; la loi doit être compatible avec les hypothèses les plus générales de la théorie ⇒ PARTIEL philo/sciences/epistemologie-philosophie.ts § « Les ballons et les papillons (Russell) » : l'exemple y est ; manque l'opposition universel/général appliquée à la démonstration et l'idée de « démonstration = déduction qui a éliminé les hypothèses » (à placer dans philo/sciences/epistemologie-philosophie.ts § « Le concept classique de science », avec la correction signalée plus bas) [analytique : non]
+- [A-epistemologie-science-philos-1 p. 31] PARTIEL — « Théorème de Herbrand » dit théorème de la déduction : si de S et A on déduit B, alors de S on déduit A → B ⇒ PARTIEL logique/propositionnelle/axiomatique.ts § « Le théorème de la déduction » le démontre mais sans le nom de Herbrand ; philo/sciences/epistemologie-philosophie.ts ne le nomme pas ; logique/metatheorie/completude.ts et systemes.ts citent un autre « théorème de Herbrand » (formes de Herbrand, pas la déduction) ; analytique/analytique-continentale.ts fiche « Herbrand » : mention. À ajouter : une phrase d'attribution (Herbrand 1930, Tarski 1921-1930, indépendamment) dans logique/propositionnelle/axiomatique.ts et un renvoi depuis philo/sciences/epistemologie-philosophie.ts § « premier critère… » [analytique : renvoi]
+- [A-epistemologie-science-philos-1 p. 57-58] PARTIEL — Russell sépare éthique et philosophie : la philosophie traite des questions de la plus haute généralité, non du bien et du mal ; une philosophie qui ne cherche pas à imposer au monde ses conceptions du bien et du mal a plus de chances d'atteindre la vérité et est « à un niveau moral plus élevé » (*Mysticisme et logique*, 1918, p. 50) ; la connaissance posée comme valeur authentique ; « Une pensée vraie est meilleure que la meilleure éthique » (*Hermès* 7, 1990) ⇒ PARTIEL philo/connaissance/epistemologie-philosophie.ts § « Une philosophie qui se vide de ses objets » ; philo/morale/metaethique-valeurs.ts cite *Mysticism and Logic* ; manque : la thèse « éthique hors de la philosophie » pour l'article de Russell (« De l'éthique », *Mysticism and Logic*) dans analytique/branches.ts (section éthique et métaéthique) → ABSENT pour le côté analytique : à ajouter dans analytique/branches.ts [analytique : oui]
+- [A-epistemologie-science-philos-1 p. 60] PARTIEL — Éthique de Russell : proche de l'attitude scientifique (respect de la diversité des faits) ; l'imagination élabore des principes de vie ; la seule chose possible en éthique est de soutenir les positions qui ne réduisent pas la variété ; d'où le caractère de vulgarisation de ses écrits éthiques ⇒ PARTIEL philo/sciences/modeles-ingenierie-objectivite.ts § « La division de l'œuvre de Russell » ; analytique/branches.ts (éthique : Russell, émotivisme) à vérifier pour Russell lui-même [analytique : oui]
+- [A-epistemologie-science-philos-1 p. 67] PARTIEL — Certains classent les philosophies analytiques comme des épistémologies (Malherbe) ou des empirismes logiques (Jacob, *L'empirisme logique*, 1980) ; l'exemple y est une preuve en épistémologie (comme les données des sens) et un outil de recherche des limites des notions en philosophie du langage ordinaire (Ryle, Austin, Searle : sens exact, confusions, modalités illocutoires) ⇒ PARTIEL analytique/definitions-histoire.ts § « Frontières » (analytique et épistémologie) ; la méthode des exemples chez Austin/Ryle/Searle : voir élément p. 15-16 ; Jacob et Malherbe : philo/sciences/modeles-ingenierie-objectivite.ts § « Repères » [analytique : oui]
+- [A-epistemologie-science-philos-1 p. 69] PARTIEL — Application de la thèse de Duhem-Quine à l'épistémologie elle-même : on ne peut choisir une tendance (vérification contre réfutabilité ; continuité contre ruptures) contre une autre ; chacune montre des traits du phénomène (Granger : « réhabiliter d'une certaine manière le thème positiviste en philosophie des sciences, tout en écartant les présentations caricaturales ») ⇒ PARTIEL philo/sciences/modeles-ingenierie-objectivite.ts § « Distinction des ordres… » (Duhem-Quine appliqué aux thèses épistémologiques) ; analytique/quine.ts (holisme) ; la citation de Granger sur la réhabilitation du positivisme : absente [analytique : renvoi]
+- [A-esprit-2 p. 10] PARTIEL — Critique 3 : le postulat représentationnel vient de Descartes (esprit = théâtre intérieur de représentations) ; lien avec l'optique de Kepler et Descartes (image rétinienne inversée, homme-spectateur muni d'un œil) ; l'esprit se définit aussi par ce qu'on fait dans l'environnement ; critiques de Ryle, Heidegger, Edelman ⇒ PARTIEL esprit/ame-dualisme.ts § « Critiques du dualisme et de la représentation » (Théâtre cartésien, Dennett ; Heidegger, Gibson, Clark ; Dioptrique pour le sens) : manque le lien historique avec la géométrisation de la vision (Képler, Descartes, image inversée) → ajouter dans la section « Le théâtre cartésien » (aucune occurrence de Képler dans esprit/)
+- [A-esprit-2 p. 30 (tableau 1)] PARTIEL — Tableau comparatif mécanique classique / quantique (variables conjuguées, indéterminisme, vecteur d'état, rôle de la mesure, observations contextuelles, objets sans propriétés antérieures, bivalence, probabilité) d'après Klein, Chevalley, Bitbol ⇒ PARTIEL philosophie/esprit/neurosciences-cognitives.ts et esprit/ame-dualisme.ts (arguments cités, pas le tableau comparatif) ; philosophie/nature/introduction-nature.ts (Heisenberg, décohérence) ; hors périmètre analytique
+- [A-esprit-2 p. 25-26] PARTIEL — « Revendication phénoménologique » (Roy 2004) : exigence d'un niveau de description en première personne des propriétés cognitives ; naturalisation de la phénoménologie (Petitot, Varela, Pachoud, Roy) ; neurophénoménologie et énaction (Varela, Thompson) ; rapport avec Merleau-Ponty, Heidegger contre Descartes ⇒ PARTIEL philosophie/esprit/neurosciences-cognitives.ts (naturalisation de la phénoménologie) et esprit/conscience-phenomenologie.ts § « Neurophénoménologie et énaction » : le nom « revendication phénoménologique » (Roy) n'apparaît nulle part dans esprit/ ; à ajouter en rem. dans conscience-phenomenologie § Neurophénoménologie ; pour l'analytique : lien analytique/analytique-continentale (Dreyfus, Heidegger) déjà posé
+- [A-esprit-2 p. 4] PARTIEL — Point de départ de la théorie : les corrélations psychocérébrales (corrélations entre phénomènes mentaux et phénomènes cérébraux) ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Théorie de l'identité… » : le mot « corrélation » n'y apparaît que dans rem. « Une thèse métaphysique » ; manque la présentation de la théorie comme explication des corrélations (voir ci-dessous) → à ajouter en tête de la section « Les raisons de l'identité »
+- [A-esprit-2 p. 5] PARTIEL — Cas de Leborgne (« Tan »), Broca 1861 : il comprend mais ne parle pas, autopsie : lésion du lobe frontal gauche (aire de Broca), aphasie de Broca ⇒ PARTIEL philosophie/esprit/neurosciences-cognitives.ts § « Un vieux débat » (cartes « Broca, Wernicke : le retour du local », qui donne 1861 sans le nom du patient ni le son « Tan », ni la compréhension préservée) ; le nom Leborgne est absent du site
+- [A-esprit-2 p. 6] PARTIEL — Wernicke : patient qui parle sans difficulté mais dont le discours est vide de sens, et qui ne comprend ni l'oral ni l'écrit ; lésion ailleurs (aire de Wernicke) ; la diapositive donne 1876 ⇒ PARTIEL philosophie/esprit/neurosciences-cognitives.ts (même carte, avec la date 1874 : la monographie de Wernicke date de 1874 ; la date de la diapositive est à vérifier) ; manque le contraste aphasie fluente / non fluente comme paire de corrélations psychocérébrales
+- [A-esprit-2 p. 7-8] ABSENT — Cartes fonctionnelles du cortex moteur et somesthésique par stimulation électrique (Penfield et Jasper, 1940-50), « homonculus » ⇒ ABSENT → philosophie/esprit/neurosciences-cognitives.ts § « Un vieux débat : Gall, Flourens, Broca, Lashley, Goldstein » (une carte « Penfield : l'homoncule cortical ») ; aucune occurrence de Penfield sur le site
+- [A-esprit-2 p. 9] ABSENT — Extrapolation optimiste des corrélations (Kim 1998) : pour tout type d'état mental M et tout organisme o, il existe un type d'état cérébral C tel que (o est dans M ssi o est dans C). Remarque logique : l'ordre des quantificateurs rend C dépendant de l'organisme o (∀M ∀o ∃C) ; l'identité de types exige ∃C avant ∀o (∀M ∃C ∀o) ⇒ ABSENT → philosophie/esprit/theories-esprit.ts § « Théorie de l'identité… » (formule des corrélations) ; PARTIEL analytique/branches.ts § « l'ex. réalisabilité multiple » (donne ∀x(Dx ↔ Cx) pour les types, mais pas la version relative à l'organisme) ; AILLEURS contenu/predicats/quantificateurs.ts (alternance ∀∃ / ∃∀) pour l'exercice de logique
+- [A-esprit-2 p. 10-11] ABSENT — Quatre façons d'expliquer une corrélation A-B : (i) causalité (la chute sous 0 °C, le lac gèle) ; (ii) cause commune (deux horloges synchronisées par l'horloger) ; (iii) deux aspects d'un même processus (température et pression d'un gaz, agitation moléculaire) ; (iv) identité (éclair = décharge électrique) ; la théorie de l'identité choisit la quatrième ⇒ ABSENT → philosophie/esprit/theories-esprit.ts, section « Théorie de l'identité et argument de Kripke » (avant « Les raisons de l'identité ») ; mention de l'éclair seulement dans la déf. identité (types)
+- [A-esprit-2 p. 12] PARTIEL — Identités a priori (« 2 est le plus petit nombre premier ») et identités a posteriori, découvertes empiriquement (eau = H₂O, température d'un gaz = énergie cinétique moyenne de ses molécules) ; pour la plupart des identistes, les identités psychocérébrales sont du second genre ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Théorie de l'identité… » (déf. : « n'est pas conceptuelle… empirique, découverte par la science ») ; manque le couple a priori / a posteriori et l'exemple arithmétique ; à relier à philosophie/identite/necessite-reference.ts (a posteriori nécessaire, Kripke) → AILLEURS pour la partie modale
+- [A-esprit-2 p. 13] PARTIEL — La théorie de l'identité ne dit pas que « M » et « C » ont la même signification, mais la même référence (cf. D. Lewis 1966) ⇒ PARTIEL philosophie/esprit/theories-esprit.ts (déf. : « le mot "douleur" ne veut pas dire "activation des fibres C" » ; Lewis 1966 cité dans l'histoire) : manque la formulation sens/référence ; AILLEURS philosophie/langage/sens-reference-verite.ts (Frege : sens et dénotation) pour la distinction
+- [A-esprit-2 p. 14] PARTIEL — Types et exemplaires : « CHIEN CHIEN CHIEN » = trois exemplaires du même type ; le type est une entité abstraite et générale, l'exemplaire un particulier concret ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Types et occurrences » (déf. identité de types, identité d'occurrences) : définition présente, sans l'exemple des mots sur une ligne ; AILLEURS philosophie/identite/types-oeuvres-textes.ts (type et occurrence)
+- [A-esprit-2 p. 16] ABSENT — Fodor 1974 : le physicalisme exemplaire dit que tous les événements dont parlent les sciences sont physiques ; il est plus faible que le physicalisme typique (toute propriété mentionnée dans les lois d'une science est physique) ; une identité contingente d'événements ne garantit pas l'identité des propriétés qu'ils exemplifient ⇒ ABSENT → philosophie/esprit/theories-esprit.ts § « Fonctionnalisme et réalisabilité multiple » (rem. sur Fodor et les sciences particulières) ; Fodor 1974 est seulement cité dans les références du site, jamais présenté
+- [A-esprit-2 p. 17] PARTIEL — Faiblesse du physicalisme des occurrences (Kim 2006/2008) : il ne dit rien des rapports entre propriétés mentales et physiques, resterait vrai sans aucun lien systématique mental-physique ; analogie : « tout objet qui a une couleur a une forme » n'implique pas « les objets de même couleur ont la même forme » ; il n'implique pas non plus que des événements physiquement semblables soient mentalement semblables ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Survenance et exclusion causale (Kim) » (survenance : la condition manquante) : le lien n'est pas fait avec la faiblesse de l'identité d'occurrences ; l'analogie de la couleur et de la forme est ABSENT
+- [A-esprit-2 p. 18-19] PARTIEL — Théorie de l'identité et réductionnisme (« physicalisme réductionniste ») : réduction = relation entre théories (les lois de T1 dérivées de celles de T2), exemple thermodynamique → théorie cinétique des gaz ; lois-ponts reliant les concepts de deux vocabulaires (température = énergie cinétique moyenne) ; la théorie de l'identité = existence de lois-ponts (les identités) entre psychologie et neurosciences ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Réductionnisme et naturalisation » (carte « Réduction théorique » : lois de passage de Nagel, thermodynamique → mécanique statistique) : manque l'idée que les identités psychophysiques jouent le rôle de lois-ponts ; la remarque « mécanique statistique » est juste (la source dit « théorie cinétique des gaz », cas particulier)
+- [A-esprit-2 p. 21] ABSENT — Argument 1 : la théorie de l'identité explique les corrélations psychocérébrales ; question : pourquoi invoquer l'identité plutôt que la causalité ou la cause commune ? ⇒ ABSENT → philosophie/esprit/theories-esprit.ts § « Théorie de l'identité… » (liste « Les raisons de l'identité ») ; les raisons actuelles sont l'économie, la clôture causale (« lois qui pendillent ») et l'analogie
+- [A-esprit-2 p. 21-22] PARTIEL — Argument 2 : simplicité et économie (Smart 1959 : si rien n'impose le dualisme et si les deux théories s'accordent aux faits, parcimonie et simplicité tranchent) ; simplicité ontologique (une seule sorte de chose) ; simplicité nomologique (pas de vaste ensemble de lois de corrélation psychocérébrales) ; objection : l'identité exige un vaste ensemble de lois d'identification ; réponse : elles coûtent bien moins cher que des lois de corrélation sui generis ⇒ PARTIEL philosophie/esprit/theories-esprit.ts (raison « L'économie » et « lois qui pendillent » de Feigl et Smart) : manque la distinction ontologique / nomologique, l'objection et la réponse
+- [A-esprit-2 p. 23-24] ABSENT — Argument 3 (Block et Stalnaker 1999) : les identités ont un pouvoir explicatif que n'ont pas les corrélations. Pourquoi chauffer l'eau cause son ébullition ? Par corrélations : chauffer est corrélé à une énergie cinétique, qui cause un mouvement moléculaire, corrélé à l'ébullition, donc chauffer est corrélé à quelque chose qui cause quelque chose corrélé à l'ébullition : ce n'est pas l'explication voulue ; par identités (chaleur = énergie cinétique moléculaire ; ébullition = certain mouvement moléculaire) on obtient « chauffer l'eau cause son ébullition » ; de même pour la douleur qui cause l'affliction ; acceptation par inférence à la meilleure explication ; objection de Kim : ce sont les lois neurophysiologiques qui expliquent, non les identités ⇒ ABSENT → philosophie/esprit/theories-esprit.ts § « Théorie de l'identité… » (nouveau bloc argument dans « Les raisons de l'identité ») ; Block et Stalnaker n'y figurent pas (seulement dans esprit/conscience-phenomenologie.ts, comme physicalistes de type B) ; la forme logique (substitution de termes identiques dans un contexte causal) est AILLEURS contenu/predicats/identite.ts (loi de Leibniz)
+- [A-esprit-2 p. 25] PARTIEL — Argument 4 : si on accepte la théorie de l'identité, le problème de la causalité mentale, très difficile pour le dualiste, semble réglé ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Survenance et exclusion causale (Kim) » (§ « La causalité mentale ») : le problème est traité, mais l'avantage de l'identité sur le dualisme n'est pas dit comme tel ; à ajouter en 4e raison dans « Les raisons de l'identité »
+- [A-esprit-2 p. 30] ABSENT — Objection v2 : la croyance que P est vraie ou fausse, mais que signifie la vérité ou la fausseté de l'activation d'une zone du cortex ? réponse : c'est le contenu qui est vrai ou faux, non l'état ; pourquoi un état cérébral n'aurait-il pas aussi un contenu ? ⇒ ABSENT → philosophie/esprit/theories-esprit.ts (rem. « Une objection tirée de la loi de Leibniz ») ou esprit/intentionnalite-croyance.ts (§ « La croyance », « Représentation mentale ») : objection sémantique v2 et sa réponse
+- [A-esprit-2 p. 31] PARTIEL — Objection v3 : une douleur peut être aiguë, un état cérébral ne l'est pas ; réponse : « aigu » n'exprime pas une propriété d'un état mental ; une douleur aiguë est un type d'état mental, identique à un type d'état cérébral ⇒ PARTIEL philosophie/esprit/theories-esprit.ts (rem. « Une objection tirée de la loi de Leibniz » mentionne « ma douleur est vive, un processus neuronal ne l'est pas » sans la réponse par les types)
+- [A-esprit-2 p. 35] PARTIEL — Identités restreintes (Braddon-Mitchell et Jackson) : douleur chez l'homme = fibres C, chez le cobra = fibres D, chez le dauphin = fibres E, etc. ; réductions locales des propriétés mentales aux physiques ⇒ PARTIEL philosophie/esprit/theories-esprit.ts § « Fonctionnalisme et réalisabilité multiple » (paragraphe sur « relativiser l'identité à l'espèce », Lewis, Kim ; type disjonctif, Fodor, Kim 1992) : la thèse y est, mais le nom « identités restreintes », Braddon-Mitchell et Jackson, la notation par espèce et la correspondance « réductions locales » sont absents
+- [A-esprit-2 p. 37] ABSENT — Cinq questions de révision : qu'est-ce que le physicalisme, la théorie de l'identité, quel genre d'identité sert d'analogie (eau = H₂O, éclair), différence type/exemplaire, fonctionnement des objections par le principe des indiscernables ⇒ ABSENT (aucun QCM de ce type) → philosophie/esprit/theories-esprit.ts (exercices de fin de chapitre : ajouter 2 ou 3 questions sur type/exemplaire et sur les trois objections v1-v3)
 - [A-islam-1 p. 4] ABSENT — Annonce du dessein : résumer les « ismes » de la philosophie des sciences des XIXe-XXe siècles, puis les critiquer depuis l'école taymiyyenne ; l'auteur présente Ibn Taymiyya comme l'un des rares savants salafis à avoir étudié philosophie et kalām et écrit sur métaphysique, épistémologie et ontologie ; les arguments sont pris soit chez lui, soit déduits de ses principes (l'auteur le dit lui-même) ⇒ ABSENT → analytique/pensee-islamique (à présenter comme exemple d'une lecture contemporaine qui relit Ibn Taymiyya par la philosophie des sciences analytique, avec la réserve : certains arguments sont « déduits », non cités)
 - [A-islam-1 p. 6-7, 10-11] PARTIEL — Critique de l'eurocentrisme : science expérimentale et philosophie existaient en Orient bien avant l'Europe ; Platon croyait « sophia » non grec ; Pythagore et Thalès auraient étudié en Égypte ; la philosophie a reçu des Phéniciens, Babyloniens, Perses, Indiens ; l'auteur dit que cela « demanderait un énorme volume » et ne l'établit pas (assertion, pas preuve) ⇒ PARTIEL sciences/philosophie-formation.ts § « Des apports non européens » (algèbre d'al-Khwārizmī, optique d'Ibn al-Haytham) : le site ne couvre ni l'Égypte ni les origines non grecques de la philosophie ; à traiter dans analytique/pensee-islamique (« histoire analytique de la philosophie en terre d'islam ») comme thèse à discuter, pas comme acquis
 - [A-islam-1 p. 9] ABSENT — Carl Hempel présenté comme figure centrale du Cercle de Vienne (inexact : Hempel appartenait au Groupe de Berlin autour de Reichenbach, et fut proche du Cercle ; voir Erreurs) ⇒ ABSENT → analytique/cercle-vienne
@@ -939,6 +1001,17 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [A-metaphysique-voc-1 p. 10] ABSENT — Anecdote de Yen-Steu (493 av. J.-C.) : la saveur du poisson n'appartient à aucun ingrédient ; image d'une synergie qui ne retranche rien aux éléments. ⇒ ABSENT → hors périmètre analytique (illustration de l'émergence) ; [ANA non]
 - [A-metaphysique-voc-1 p. 42] PARTIEL — Note 5 : la proposition démontrée n'est vraie que relativement à ses indémontrés ; vérité relative commune à l'axiome et au théorème (régression des prémisses). ⇒ PARTIEL metatheorie/ (arrêt de la régression, indépendance des axiomes) et connaissance/justification-fondation.ts (trilemme d'Agrippa/Münchhausen) ; [ANA oui → methodes, renvoi sur la fondation de la connaissance]
 - [A-metaphysique-voc-2 p. 175] ABSENT — Épigraphe de Boris Cyrulnik (enfance stable : pensée analytique ; enfance bousculée : pensée synthétique ; les orphelins « inventeurs de mondes ») : usage non technique du mot « analytique » (opposé à « synthétique » en psychologie). ⇒ ABSENT, sans portée ; [ANA non]
+- [A-morale-1 p. 47] PARTIEL — Trois internalismes : cognitif (Platon : la raison donne les raisons d'agir), normatif (un jugement moral oblige à penser et à agir selon sa vérité présumée), conatif (Hume : le jugement est désir ou émotion qui incite à agir) ⇒ PARTIEL philosophie/morale/metaethique-valeurs.ts § « Moore, Hume, internalisme… » : l'axe internalisme/externalisme y est, mais la tripartition cognitif/normatif/conatif de ce cours n'est pas nommée ; à ajouter comme « trois façons de lier jugement et action » dans le même paragraphe
+- [A-morale-1 p. 48] ABSENT — Sartre : on ne peut tirer des impératifs d'indicatifs ; Einstein : la connaissance de ce qui est ne dit pas directement ce qui doit être, les énoncés scientifiques ne produisent pas de règles morales ⇒ ABSENT → ces deux citations d'appui n'apparaissent nulle part (pas Einstein, pas la formule de Sartre) ; à ajouter, si l'on veut, dans philosophie/morale/metaethique-valeurs.ts § « Moore, Hume, internalisme… », fiche loi de Hume (seule la « piege » sur Sartre/Dostoïevski, à p. 781, existe, sur un autre sujet)
+- [A-morale-1 p. 41] ABSENT — Savidan : la diversité ethnoculturelle est un fait de base des sociétés humaines ; Mehl : croire à un bien en soi, c'est être « un âne de la vertu » (reprise de Nietzsche) ⇒ ABSENT → hors module ; si on veut le recueillir : philosophie/morale/metaethique-valeurs.ts § « Réalisme, rationalisme, relativisme » (relativisme culturel)
+- [A-morale-1 p. 34] ABSENT — Annotation illisible du diaporama : « argument des pentes glissantes (ex. avortement) = sorite … thérapeutique selon Williams » : l'extraction coupe le texte ; sorite appliqué à l'éthique (la limite de l'avortement) ⇒ ABSENT → peut s'ajouter à analytique/methodes.ts section « expériences de pensée et intuitions » ou au module `propositionnelle`/sorite, mais le contenu exact est trop incertain pour être repris sans la source de Williams
+- [A-morale-1 p. 51] PARTIEL — Utilitarisme : maximiser le bonheur collectif ; l'exigence démesurée d'oublier ses propres intérêts ; assouplissement par le postulat de « l'onde sur l'étang » (Smart, selon le cours) ; spectateur impartial (Smith, Mill) ; Nagel : un saint terrifiant, la vraie question est de savoir jusqu'où être impartial ; risque d'insensibilité aux besoins singuliers (care) ⇒ PARTIEL philosophie/morale/deontologie-consequentialisme.ts § « Utilitarisme et conséquentialisme : exigence et objections » : spectateur impartial, Nagel (« Un saint terrifiant ? »), exigence et surérogation y sont ; manque le « postulat de l'onde sur l'étang » de Smart (Smart n'y est cité que pour l'utilitarisme de l'acte, 1956), à ajouter à § « Les variantes de l'utilitarisme » après vérification de la source
+- [A-sciences-1 p. 3] ABSENT — Aurel David (La cybernétique et l'humain, 1965, p. 22) : la science « est parvenue à se fermer chez elle », elle ne s'aide pas de la pensée métascientifique la plus récente ⇒ ABSENT → phi/sciences/science-philosophie-querelle.ts § « Autonomisation des sciences et réactions des philosophes » (illustration facultative ; citation de seconde main)
+- [A-sciences-1 p. 6] ABSENT — L'analyse destructrice d'information : l'observateur doit échantillonner le système ; la théorie de l'information mesurerait la perte (technique de la théorie du chaos) ⇒ ABSENT (affirmation marquée « source insuffisante » par le document ; ne pas la reprendre)
+- [A-sciences-1 p. 48] PARTIEL — Quels énoncés sont falsifiables : (1) « on peut avoir de la chance au loto », (2) « tous les corbeaux sont noirs », (3) « dans un cercle euclidien tous les points sont équidistants du centre », (4) « les animaux ont été conçus pour remplir au mieux leur fonction », (5) les planètes décrivent des ellipses dont le Soleil occupe un foyer ⇒ PARTIEL phi/sciences/refutabilite-demarcation.ts : le principe (universel / existentiel, « une loi dit ce qui ne se produit pas ») est enseigné, mais ce jeu de cinq énoncés manque ; à ajouter comme exercice (réponses : 2 et 5 falsifiables ; 1 existentiel, non falsifiable ; 3 analytique, vrai par définition ; 4 téléologique, difficile à falsifier)
+- [A-sciences-2 p. 28-33] PARTIEL — « Test des fausses croyances » attribué à Dennett (Beliefs about beliefs, 1978) comme apport philosophique à la psychologie du développement ⇒ PARTIEL sciences/science-philosophie-querelle.ts § « Cas de biologie… » (Dennett cité) : manque la précision que Dennett suggère le test en 1978 et que Wimmer et Perner en donnent la forme expérimentale en 1983 (tâche de Maxi) ; à ajouter, si on la détaille, dans analytique/branches.ts § « L'esprit (depuis 1970) »
+- [A-sciences-2 p. 66] ABSENT — La bibliographie cite D. Lewis, « The Paradoxes of Time Travel » (1976) et H. Price, Time's Arrow and Archimedes' Point (1996), sans les exposer ; le texte (p. 28-33) ne dit que l'analyse du temps et de l'irréversibilité, avec les courbes temporelles fermées ⇒ ABSENT pour Lewis 1976 → analytique/metaphysique-analytique.ts (section sur Lewis et la modalité) ou philosophie/nature/espace-temps-modernes.ts ; le document ne donne aucun contenu sur ce texte ; le versant « temps et irréversibilité » est AILLEURS sciences/science-philosophie-querelle.ts § « Cas de biologie et d'autres sciences (tableaux T1-T3) » (Loschmidt, Gödel 1949)
+- [A-sciences-2 p. 2] PARTIEL — Pour maîtriser un terme, fréquenter ses contextes d'emploi et poser chaque fois la question : à quels termes le mot s'oppose-t-il ici ? Un terme a autant d'acceptions que d'oppositions à des antonymes possibles ⇒ PARTIEL philosophie/langage/vocabulaire-semantique.ts § « Les sortes d'opposition : Aristote, antonymes, oppositions privatives » (antonymie exposée comme relation lexicale) : manque la méthode de repérer le sens d'un mot par ses oppositions contextuelles ; à ajouter dans analytique/methodes.ts § « L'analyse conceptuelle » (technique du contraste, à relier à la méthode de l'usage du langage ordinaire, analytique/langage-ordinaire.ts)
 - [A-structure-de-la-realite-real-1 p. 8] PARTIEL — Point de départ commun de Quine et de Lowe : la question « Qu'y a-t-il ? » (What is there ?), à laquelle on répond trivialement « tout » (On what there is, 1948/1961). La métaphysique = répondre à cette question ; « everything » est rapproché de « univers » (double inclusion : l'univers contient tout et fait partie de ce qui est). Prop. 1 : la métaphysique veut savoir ce qu'est l'univers ⇒ PARTIEL metaphysique/introduction-histoire.ts (définition de la métaphysique l. 43 ; critère de Quine l. 147-152) : manque la question inaugurale « What is there ? » et la réponse triviale « everything » comme porte d'entrée de la métaphysique analytique → analytique/metaphysique-analytique (section d'ouverture)
 - [A-structure-de-la-realite-real-1 p. 9-10] ABSENT — Question « is everything every thing ? » (Lowe 2006a, p. 47) : la réalité fondamentale est-elle faite d'une classe homogène de « choses » ? Elle introduit la notion de catégorie ; Prop. 2 : la métaphysique étudie les catégories ultimes de la réalité (= ontologie, analyse des types de réalités) ⇒ ABSENT → analytique/metaphysique-analytique (Lowe, ontologie catégoriale)
 - [A-structure-de-la-realite-real-1 p. 10] ABSENT — Plan du mémoire sous forme de cinq questions (catégories possibles ? plusieurs de droit ? de fait ? peut-on se passer des relations ? les relations sont-elles complexes ?) formant un « argument ontologique » ; conclusion annoncée : seule la catégorie des relations particulières existe, donc seules des structures particulières existent ; « exister, pour une structure, c'est manifester une identité propre en reliant des éléments dans une certaine dynamique » ⇒ ABSENT → analytique/metaphysique-analytique (réalisme structural) ; ne pas reprendre comme thèse du site, la présenter comme thèse de l'auteur
@@ -1084,9 +1157,17 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [L-logique-premier-ordre-1 p. 16] ABSENT — Certains philosophes ont vu dans la logique formelle élémentaire une notation canonique : tout ce qui est dicible intelligiblement du monde y est exprimable, le reste (poésie, fiction) n'étant pas littéralement vrai ou faux mais paraphrasable prosaïquement (idée de langage canonique) ⇒ ABSENT → analytique/quine (notation canonique) ; renvoi propositionnelle/raisonner.ts § « Modéliser, et choisir une logique »
 - [L-logique-premier-ordre-1 p. 52] PARTIEL — Traductibilité : Davidson (« L'idée même d'un schéma conceptuel ») soutient que les langues sont intertraduisibles (quelle preuve avoir qu'une proférence est une phrase si elle n'est pas traduisible ?) ⇒ PARTIEL propositionnelle/formalisation.ts § « Davidson : les langues sont-elles intertraduisibles ? » ; thèse à développer dans analytique/davidson-kripke-putnam
 
+### autres : analytique (cercle-vienne) (1)
+
+- [A-lepistemologie-des-sciences-1 p. 21 (rev. 614)] PARTIEL — « Positivisme » : à l'origine interdit de la transcendance ; aujourd'hui souvent péjoratif, = identité des méthodes des sciences de la nature et des sciences sociales ; l'antipositiviste souligne la discontinuité humain/nature ⇒ PARTIEL analytique/cercle-vienne § « Un cercle à Vienne » (distinction « Cercle de Vienne / positivisme logique / empirisme logique » et ligne « Empirisme et positivisme ») : le sens péjoratif contemporain « méthode unique pour sciences naturelles et sociales » et son usage polémique par les antipositivistes n'y sont pas ; à ajouter en une phrase avec renvoi à sciences/explication-holisme-valeurs § « Valeurs, neutralité et engagement » (querelle du positivisme)
+
 ### autres : analytique (fondateurs, langage ordinair (1)
 
 - [A-philosophie-du-language-comp-2 p. 336-337] PARTIEL — Meillet (leçon d'ouverture au Collège de France) : l'ancienne grammaire générale est tombée en discrédit parce qu'elle appliquait maladroitement la logique formelle à la linguistique, où les catégories logiques n'ont rien à faire ; la nouvelle linguistique générale, fondée sur toutes les langues à toutes les périodes, mesures anatomiques et physiologiques, psychologie objective, ajoute une doctrine d'ensemble, un système ⇒ PARTIEL langage/ling-grammaire-logique-norme.ts, § « Une caricature de Port-Royal » et « Ce que la linguistique a corrigé depuis 1912 » (critique de la grammaire générale présente) ; la citation de Meillet n'a pas été retrouvée par recherche de mots-clés (« logique formelle », « maladroite »). À contrôler ; si absente, l'ajouter dans « Bilan de 1912 » (ling-histoire).
+
+### autres : analytique (methodes : Ryle) (1)
+
+- [A-lepistemologie-des-sciences-1 p. 17-18 (rev. 610-611)] PARTIEL — Savoir tacite (Polanyi, Fingerspitzengefühl) : deux arguments cités par Gellner : (a) régression infinie de la formalisation (Ryle, « Knowing how and knowing that », 1945-46 ; Lewis Carroll, Achille et la tortue : expliciter le savoir-comment appelle un nouveau savoir-comment) ; (b) il n'y a pas de logique de la découverte, seulement du contrôle ; Gellner : même s'il y a flair, la masse de la recherche ressemble aux scolastiques, avec la différence qu'elle « marche » ; sociétés talmudiques vite à la science ⇒ PARTIEL connaissance/introduction § « Désespoir cognitif et savoir tacite » : Polanyi, Ryle (savoir-que / savoir-faire), flair, thèse de la continuité y sont ; manque l'argument de la régression appliqué à la formalisation du savoir-comment (la régression de Carroll est enseignée ailleurs : philosophie/langage/definition-usage § sur Carroll, et analytique/quine § « Analytique et synthétique : de Kant à Carnap ») et l'argument « pas de logique de la découverte » (rappelé seulement par un renvoi dans sciences/scientificite, rem. « Découverte et justification ») ; scolastique talmudique : AILLEURS sciences/scientificite § « Trois phases… » ; renvoi utile depuis analytique/methodes (formalisation) et analytique/branches (Ryle, knowing how)
 
 ### autres : analytique (méthodes : analyse conceptue (1)
 
@@ -1116,8 +1197,10 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [A-metaphysique-voc-2 p. 137] PARTIEL — Prospective (scénarios projectifs, conséquence historique d'imaginer les cohérences du développement à venir) contre prévision (prédictive, déterminisme physique) ; le prospectiviste n'est pas neutre. ⇒ PARTIEL sciences/epistemologie-courants.ts (prévision, prédiction) ; prospective ABSENTE ; [ANA non]
 - [A-metaphysique-voc-2 p. 170] PARTIEL — Véricité (problématique de la véridiction : la vraisemblance comme relativité) : c'est le rapport aux référents d'ordre qui est soumis au critère de vérité, non le contenu examiné (fictif ou réel) ; véridiction propriative (authentification, nature déterminée), qualificative (véracité, modalités déterminatrices), vertuelle (vérité entre agents promouvant les déterminants depuis le potentialisé, note 29) ; vérité = coïncidence, voire simultanéité, entre l'acte de voir une vérité en esprit, l'établir par le travail mental, la réaliser comme pouvoir de faire être et avoir ; nécessité, possibilité, impossibilité, contingence ne devraient désigner que l'aléthique, non l'opinion ; toute opinion n'est vraie ou fausse que par rapport à des considérations particulières. ⇒ PARTIEL connaissance/introduction.ts et sciences/experience-reductionnisme.ts (véridiction : authenticité, véracité) ; « véricité » n'est pas un mot du site ; la distinction d'auteur entre trois véridictions n'est pas reprise ; [ANA oui → fondateurs / quine / davidson-kripke-putnam : renvoi sur les théories de la vérité (Tarski : définition sémantique ; Davidson ; Putnam) et sur le rapport vérité / vraisemblance]
 
-### autres : esprit (6)
+### autres : esprit (8)
 
+- [A-esprit-1 p. 2] PARTIEL — Lettre à De Volder (30 juin 1704) : rien d'autre dans les choses que des substances simples, avec perception et appétit ; perception = représentation d'un état du monde, appétition = tendance à passer d'une perception à une autre ; la matière ne subsiste pas sans unités immatérielles (NE IV, iii, §6) ; d'où panpsychisme ; statut des corps débattu (Hartz, Garber) ⇒ PARTIEL philosophie/esprit/leibniz.ts § « Introduction… » (monade, panpsychisme, idéalisme, Hartz et Garber) : la thèse y est, mais la citation de la lettre à De Volder (30 juin 1704) et la référence NE IV, iii, §6 ne sont pas reproduites
+- [A-esprit-1 p. 13] PARTIEL — Inférence à la meilleure explication : « mille marques » d'une infinité de perceptions sans aperception ; phénomènes cognitifs (accoutumance au moulin à eau, réveil, changement d'attention), motivationnels (indifférence apparente, inclinations insensibles, « inquiétude » : NE II, xxi, §36), autres phénomènes que mentionne Simmons : vision aveugle, effet cocktail, cessation d'un bruit non remarqué ⇒ PARTIEL philosophie/esprit/leibniz.ts § petites perceptions (accoutumance, inquiétude, vision aveugle, effet cocktail) : manque seulement la caractérisation méthodologique « procédure hypothético-déductive / inférence à la meilleure explication » (le chapitre dit « inférées »)
 - [A-islam-1 p. 36-37] PARTIEL — Naturalisme ontologique : toute entité est physique (ou composée d'entités physiques) ; motivation : expliquer comment des événements mentaux affectent causalement le corps (argument de la clôture causale du physique) ; l'auteur objecte : pourquoi seuls des identiques pourraient-ils agir l'un sur l'autre ? aucun fondement ; Newton admettait qu'une entité quelconque agisse sur le physique ; mécanistes (dualistes) pensaient que seul le matériel agit ⇒ PARTIEL philosophie/esprit/theories-esprit.ts (naturalisme ontologique nie l'âme immatérielle) et esprit/ame-dualisme.ts § interaction ; l'objection « le principe de causalité par similarité (seul le même agit sur le même) n'est pas fondé » à ajouter → analytique/pensee-islamique ou esprit/ame-dualisme.ts (problème de l'interaction du dualisme)
 - [A-islam-1 p. 37] PARTIEL — Matérialisme (surtout dialectique) : est matériel ce que perçoivent les sens, quelle que soit la composition ; physicalisme : tout est physique, condition de plus ; distinction conceptuelle mineure ; l'auteur renvoie à son livre *Ibn Taymiyyah's Theory of Time and Space* ⇒ PARTIEL philosophie/esprit/ame-dualisme.ts (monisme, physicalisme) et neurosciences-cognitives.ts (physicalisme = matériel ou physique) : la définition du matérialisme dialectique comme « ce qui est perçu par les sens » est propre à l'auteur (non standard) et absente
 - [A-islam-1 p. 37-38] ABSENT — Esprits et idées influent sur l'action ; les âmes sont associées au cerveau ; l'âme est-elle non physique ? incertain ; mais matérielle « au sens dialectique » (visible et existant indépendamment), comme dit un hadith authentique (non cité) ; conclusion : le naturalisme ontologique est faux car « l'absence de connaissance n'est pas connaissance de l'absence » ⇒ ABSENT → analytique/pensee-islamique (usage taymiyyen du principe « absence de connaissance ≠ connaissance de l'absence » contre le naturalisme) ; hadith non référencé : à ne pas citer sans source
@@ -1125,8 +1208,14 @@ Statuts : **présent** (PRÉSENT ou AILLEURS avec renvoi), **insuffisant** (PART
 - [A-structure-de-la-realite-real-2 p. 155-157] ABSENT — Rapprochement avec la multi-réalisabilité (Putnam, Fodor ; Kistler 2009 p. 6 : une même propriété psychologique dans des personnes physiquement différentes ; exemples : température réalisable par molécules ou corpuscules, circuits en métal ou en fibre neuronale ; Bickle 2009) : le suffixe « -able » marque l'universalité négative ; argument physicalisme non réductif : une propriété multi-réalisable n'est pas réductible à sa base de survenance (simple contingence). L'auteur la nomme « nature répétable » (Prop. 12.3 : les entités particulières comportent une dimension multi-réalisable) ⇒ ABSENT (aucune occurrence de « multi-réalisabilité » dans src/lib/logique-formelle/) → analytique/branches (esprit : réalisation multiple, Putnam, Fodor) ; philosophie/esprit/ame-dualisme.ts (émergence : section « Émergence : faible et forte ») est la seule ancre voisine ; à ajouter dans esprit ou à signaler. Voir « Erreurs »
 - [A-structure-de-la-realite-real-2 p. 175] PARTIEL — Ontologie structuraliste et débat réduction/émergence : l'auteur concède au réductionniste que l'esprit n'est qu'une configuration de neurones (« l'âme est la structure du corps ») mais refuse « n'être qu'une configuration = n'être rien » (reliquat d'atomisme) ; émergence admise mais « triviale » car sans propriétés multi-réalisables ni natures universelles : ce qui émerge, ce sont les relations particulières ; les niveaux de réalité deviennent une modélisation de l'hétérogénéité ; l'auteur renonce à la vision étagée qui l'avait motivé ⇒ PARTIEL philosophie/esprit/ame-dualisme.ts (§ « Émergence : faible et forte, émergentisme » ; hylémorphisme : « l'âme est la forme du corps ») : le débat est présent ; la réponse structuraliste (émergence triviale, rejet des niveaux) est ABSENTE → analytique/metaphysique-analytique (émergence) ; chapitre `branches` (esprit)
 
-### autres : hors périmètre (5)
+### autres : hors périmètre (11)
 
+- [A-epistemologie-science-philos-1 p. 145-146] PARTIEL — Pays en développement : Nurkse et Hirschman (investissements dans les secteurs stratégiques), économies externes (Marshall, Meade, Scitovsky 1954, Balassa 1962) ⇒ PARTIEL philo/sciences/espace-geographie.ts : Nurkse et Hirschman présents ; Scitovsky et la notion d'économies externes absents [analytique : non]
+- [A-epistemologie-science-philos-1 p. 155-156] PARTIEL — Lombard : le terme « anthropologie » l'emporte sur « ethnologie » (abandon anglo-saxon lié à l'évolutionnisme ; Kroeber : n'aime plus l'« histoire des peuples archaïques » ; Lévi-Strauss : étude générale de l'homme ; Völkerkunde/Volkskunde en Allemagne) ⇒ PARTIEL philo/sciences/institutions-sciences-sociales.ts : Völkerkunde et la tension terminologique présents ; la phrase de Kroeber est absente [analytique : non]
+- [A-epistemologie-science-philos-1 p. 162-163] PARTIEL — Difficulté de l'étudiant : bourré de concepts et de grilles, il peine à percevoir « le donné concret dans sa réalité banale, diversifiée, disparate » ; excès de théorie détaché du terrain (Valjavec, Doutreloux) ; recul de l'ethnographie descriptive puis retour avec l'ethnologie locale ⇒ PARTIEL philo/sciences/institutions-sciences-sociales.ts : l'excès de théorie y est ; la citation « donné concret » est à vérifier si on veut l'illustrer [analytique : non]
+- [A-epistemologie-science-philos-1 p. 3-5] PARTIEL — Parcours : thèse *Une philosophie de savant. Henri Poincaré et la logique mathématique* (Maspero, 1978 ; Neuchâtel, Grize, expert Desanti) ; mémoire sur Foucault (1972) ; édition de la correspondance Russell-Couturat (1897-1913) ; comparaison des anglo-saxons (Russell, Ryle, Austin) et des Français (Deleuze, Derrida) ; sources rhétoriques : Perelman, Souriau, Barthes, Genette, Galay ⇒ PARTIEL philo/sciences/epistemologie-philosophie.ts § « Qui parle ? Quelques repères » : Perelman, Galay, Poincaré, Foucault présents ; Souriau (*L'Instauration philosophique*, 1939) et Dumarsais absents [analytique : renvoi pour Russell-Couturat et la comparaison anglo-saxons/Français]
+- [A-epistemologie-science-philos-1 p. 10] PARTIEL — Analogie entre philosophie et pratique scientifique de Poincaré : théorie des groupes (idée de groupe « innée »), groupes de Lie en relation avec les géométries non euclidiennes (donc en nombre infini), modèle hyperbolique (« hyperboloïde à une nappe »), mécanique algébrique, théorie des marées ; Poincaré ne fait pas de théorie unique, contrairement à Einstein (et Leibniz contre Spinoza) ⇒ PARTIEL philo/sciences/epistemologie-philosophie.ts § « Les mathématiques ne sont pas pures : le continu et le groupe » : groupe et modèle hyperbolique présents (avec correction) ; « mécanique algébrique », théorie des marées et le contraste Poincaré/Einstein (praticien des analogies contre bâtisseur d'une théorie) absents [analytique : non]
+- [A-epistemologie-science-philos-1 p. 48-49] ABSENT — Une éthique propre à l'ère technologique ? Dans une pensée par réseaux, un « problème » naît quand un produit met en rapport deux branches du réseau sans moyen de les articuler (génétique : embryon, personne au sens philosophique, religieux, juridique, politique de santé) ; l'éthique accompagnant les produits a la même forme que le travail d'ingénierie (articuler des fragments hétérogènes) ; elle est symptôme ou métaphore du silence sur les sciences de l'ingénieur ; risque de faire de l'homme un être « prothétique » ; chercher une source d'éthique « non technologique » (Jonas, *Le Principe Responsabilité*, 1979) ; nouveaux départs : droits de l'homme, torture, biotechnologies ⇒ ABSENT → philo/sciences/modeles-ingenierie-objectivite.ts (section neuve « Une éthique propre à l'ère technologique ? » dans le chapitre existant) ; seules la ligne « Éthique » de la carte des ordres (§ « Les ordres et les mixtes ») et la référence « Comment l'éthique devient technologie » (§ « Lectures ») en parlent ; l'éthique comme « région d'application » est dans philo/connaissance/epistemologie-philosophie.ts [analytique : non (mais renvoi possible depuis analytique/branches, section éthique appliquée)]
 - [L-logique-complet-max-5 p. 519] ABSENT — Vocabulaire ensembliste (réunion, intersection, complémentaire, inclusion, appartenance) et flèches de déduction ou d'équivalence introduits peu à peu ; double danger du verbalisme et du formalisme ⇒ ABSENT → même place
 - [L-logique-complet-max-5 p. 522-523] ABSENT — Programme de Première L 2004 : la logique et l'algorithmique sont transversales ; l'arithmétique est le terrain privilégié (problèmes « Trouver des entiers tels que… », conjectures, contre-exemples), domaine de validité, condition nécessaire/suffisante, quantification explicite ⇒ ABSENT → pas de place prévue (didactique)
 - [L-logique-complet-max-5 p. 524-529] ABSENT — Sommaires des chapitres de logique des manuels de 1969 (Queysanne-Revuz : assertions, prédicat, lois de Morgan, distributivité, contraposition ; Aleph 0 : article « un » = tout ou au moins un, proverbe « un sot trouve toujours un plus sot » ; Lespinard) ⇒ ABSENT → pas de place prévue (liste de manuels)
@@ -1539,5 +1628,296 @@ Pour chaque module, chaque notion attendue d'un cours complet : nombre d'occurre
 - classements (ranking) : présent (22)
 - obligationes : présent (20)
 - jadal / munāẓara : présent (52)
+
+## État final (après intégration)
+
+Chaque ligne PARTIEL ou ABSENT de la matrice, et chaque notion du plancher signalée, a été reprise par l'intégrateur du chapitre visé. Son rapport (`docs/logique-3-fiches/INT-<groupe>.md`) donne pour chaque ligne : ajouté (où), déjà présent (où), renvoi (où) ou écarté (pourquoi). Comptes tirés de ces rapports (« autre » : ligne au libellé libre, détaillée dans le rapport) :
+
+- **propositionnelle** : ajouté 64, déjà présent 65, renvoi 28, écarté 15, autre 7 (179 lignes).
+- **predicats** : ajouté 51, déjà présent 74, renvoi 55, écarté 24, autre 13 (217 lignes).
+- **metatheorie** : ajouté 19, déjà présent 24, renvoi 1, écarté 2, autre 11 (57 lignes).
+- **second-ordre** : ajouté 4, déjà présent 2, renvoi 4, autre 2 (12 lignes).
+- **modale** : ajouté 17, déjà présent 8, renvoi 8, écarté 2, autre 1 (36 lignes).
+- **epistemique** : ajouté 2, déjà présent 2, renvoi 4 (8 lignes).
+- **mereologie** : ajouté 14, déjà présent 2, renvoi 14, écarté 1 (31 lignes).
+- **verifacteurs** : ajouté 5, déjà présent 6, renvoi 2, autre 3 (16 lignes).
+- **argumentation** : ajouté 43, déjà présent 18, renvoi 17, écarté 6, autre 27 (111 lignes).
+
+Par rapport : INT-A1 (17) ; INT-A2 (30) ; INT-A3 (31) ; INT-A4 (33) ; INT-E1 (8) ; INT-M1 (19) ; INT-M2 (13) ; INT-M3 (25) ; INT-O1 (19) ; INT-O2 (9) ; INT-O3 (8) ; INT-P1 (69) ; INT-P2 (27) ; INT-P3 (34) ; INT-P4 (25) ; INT-P5 (24) ; INT-Q1 (55) ; INT-Q2 (53) ; INT-Q3 (22) ; INT-Q4 (23) ; INT-Q5 (19) ; INT-Q6 (45) ; INT-R1 (31) ; INT-S1 (12) ; INT-V1 (16).
+
+**Philosophie analytique** : les lignes « analytique » des fiches A-* ont été intégrées par les rédacteurs (RED-W1, RED-W2, RED-W3, RED-W4, RED-W5, RED-W6) puis contrôlées par le balayage final (BAL-1).
+
+**Hors périmètre** : les lignes qui visent d'autres logiques (syllogistique, manṭiq, pertinence…) ou d'autres domaines de philosophie (esprit, morale, sciences, langage…) restent consignées dans les fiches ; seules les erreurs avérées y ont été corrigées et les doublons réduits, conformément au périmètre du chantier.
+
+### Planchers après intégration
+
+## Planchers de l'état de l'art (contrôle par mots-clés, à confirmer par l'intégrateur)
+
+Pour chaque module, chaque notion attendue d'un cours complet : nombre d'occurrences dans le module ; 0 ou 1 = à vérifier en priorité (absent ou insuffisant), avec les modules où elle apparaît ailleurs.
+
+### Plancher : propositionnelle
+
+- lecture/nuances connecteurs : présent (112)
+- tables de vérité : présent (60)
+- FNC/FND : présent (12)
+- complétude fonctionnelle Post : présent (27)
+- Sheffer : présent (31)
+- Peirce (NOR) : présent (48)
+- algèbres de Boole : présent (29)
+- déduction naturelle : présent (51)
+- Hilbert : présent (22)
+- séquents : présent (354)
+- tableaux : présent (27)
+- résolution : présent (76)
+- DPLL : présent (32)
+- SAT/NP Cook : présent (46)
+- Craig interpolation : présent (33)
+- compacité : présent (12)
+- Tseitin : présent (22)
+- Horn : présent (72)
+- 2-SAT : présent (21)
+- substitution uniforme : présent (15)
+- théorème de la déduction : présent (28)
+- dualité : présent (22)
+- paradoxes de l'implication matérielle : présent (6)
+- implicatures (Grice) : présent (21)
+- notation polonaise : présent (53)
+- 16 connecteurs binaires : présent (9)
+- complexité des preuves (tiroirs) : présent (3)
+- coNP : présent (20)
+- Karnaugh / Quine-McCluskey : présent (9)
+
+### Plancher : predicats
+
+- variables libres/liées : présent (644)
+- substitution capture : présent (67)
+- structures : présent (621)
+- Tarski satisfaction : présent (25)
+- identité : présent (198)
+- fonctions : présent (54)
+- descriptions Russell : présent (18)
+- prénexe : présent (36)
+- skolémisation : présent (73)
+- Herbrand : présent (37)
+- unification : présent (48)
+- multisorte : présent (7)
+- monadique décidable : présent (10)
+- Bernays-Schönfinkel : présent (3)
+- deux variables : présent (19)
+- indécidabilité Church Turing : présent (18)
+- quantificateurs généralisés : présent (9)
+- domaine vide : présent (10)
+- fragment gardé : présent (3)
+- équivalence élémentaire : présent (15)
+- définissabilité : présent (25)
+- Prolog / clauses de Horn : présent (19)
+
+### Plancher : metatheorie
+
+- correction : présent (142)
+- complétude Gödel Henkin : présent (58)
+- compacité : présent (163)
+- Löwenheim-Skolem : présent (57)
+- ascendant/descendant : présent (36)
+- paradoxe de Skolem : présent (8)
+- Lindström : présent (13)
+- catégoricité : présent (40)
+- modèles non standard : présent (88)
+- ultraproduits Łoś : présent (30)
+- élimination coupures : présent (64)
+- fonctions récursives : présent (157)
+- arithmétisation : présent (51)
+- représentabilité : présent (45)
+- Q et PA : présent (68)
+- incomplétude : présent (79)
+- Löb : présent (81)
+- Tarski indéfinissabilité : présent (3)
+- Church théorème : insuffisant ? (1) ; ailleurs : modale, philo/langage, predicats
+- Beth : présent (16)
+- Craig : présent (23)
+- Ehrenfeucht-Fraïssé : présent (25)
+- élimination des quantificateurs : présent (12)
+- Presburger : présent (34)
+- corps réels clos (Tarski) : présent (9)
+- hiérarchie arithmétique : présent (5)
+- Rosser : présent (35)
+- Gentzen ε₀ : présent (39)
+- Goodstein / Paris-Harrington : présent (28)
+- axiome du choix : présent (58)
+- hypothèse du continu : présent (38)
+- forcing (Cohen) : présent (13)
+- ordinaux : présent (62)
+- récursives primitives : présent (37)
+- Ackermann : présent (17)
+- Turing : présent (77)
+- problème de l'arrêt : présent (20)
+- Rice : présent (9)
+- consistance de Robinson : présent (5)
+
+### Plancher : second-ordre
+
+- sémantique standard vs Henkin : présent (78)
+- perte complétude/compacité : présent (86)
+- catégoricité PA2 : présent (39)
+- réels second ordre : présent (31)
+- compréhension : présent (93)
+- paradoxe de Russell : présent (50)
+- types ramifiée : présent (30)
+- types simple Church : présent (69)
+- lambda-calcul : présent (82)
+- troisième ordre : présent (85)
+- ordre ω : présent (43)
+- Hintikka réduction : présent (13)
+- Boolos pluriel : présent (45)
+- loi V Frege : présent (22)
+- principe de Hume : présent (22)
+- néologicisme : présent (7)
+- Quine objection : présent (22)
+- monadique SO Büchi Rabin : présent (3)
+- Fagin : présent (2)
+- assistants de preuve (HOL, Coq, Lean) : présent (23)
+- Montague : présent (15)
+- Väänänen : présent (7)
+- Shapiro : présent (14)
+- théorème de Frege : présent (8)
+- Dedekind : présent (27)
+- Russell types : présent (19)
+
+### Plancher : modale
+
+- Kripke : présent (193)
+- cadres : présent (506)
+- K T D B 4 5 : présent (726)
+- Sahlqvist : présent (23)
+- modèles canoniques : présent (58)
+- filtration : présent (25)
+- modèles finis : présent (15)
+- bisimulation : présent (23)
+- van Benthem : présent (8)
+- voisinages : présent (16)
+- implication stricte : présent (35)
+- GL prouvabilité : présent (54)
+- Barcan : présent (28)
+- désignateurs rigides : présent (15)
+- contreparties : présent (32)
+- réalisme modal : présent (5)
+- actualisme : présent (9)
+- nécessaire a posteriori : présent (20)
+- Plantinga / ersatzisme : présent (20)
+- Stalnaker : présent (10)
+- sémantique bidimensionnelle : présent (5)
+- essentialisme : présent (17)
+- critique de Quine : présent (22)
+- Solovay : présent (4)
+- décidabilité, PSPACE : présent (19)
+- aléthique : présent (23)
+
+### Plancher : epistemique
+
+- Hintikka : présent (34)
+- S5 savoir : présent (131)
+- KD45 : présent (54)
+- omniscience logique : présent (42)
+- connaissance commune : présent (176)
+- distribuée : présent (67)
+- enfants sales : présent (6)
+- annonces publiques Plaza : présent (224)
+- DEL Baltag Moss Solecki : présent (9)
+- Moore paradoxe : présent (53)
+- Fitch : présent (21)
+- AGM : présent (8)
+- justification Artemov : présent (6)
+- awareness : présent (12)
+- doxastique : présent (12)
+- Aumann : présent (16)
+- voisinages : présent (5)
+- modèles d'action : présent (8)
+- révision : présent (27)
+- Gettier : présent (25)
+
+### Plancher : mereologie
+
+- partie propre : présent (104)
+- chevauchement : présent (178)
+- supplémentation faible : présent (13)
+- supplémentation forte : présent (22)
+- fusion : présent (187)
+- extensionnalité : présent (46)
+- Leśniewski : présent (37)
+- Leonard Goodman : présent (26)
+- gunk : présent (44)
+- méréotopologie : présent (9)
+- composition spéciale (van Inwagen) : présent (16)
+- nihilisme : présent (21)
+- universalisme : présent (22)
+- argument du vague : présent (10)
+- composition comme identité : présent (9)
+- Simons : présent (32)
+- Varzi / Casati : présent (17)
+- Lewis : présent (30)
+- Sider : présent (12)
+- Fine : présent (3)
+- kalām / Rāzī : présent (216)
+- statue et argile : présent (74)
+- problème des multiples : présent (16)
+
+### Plancher : verifacteurs
+
+- maximalisme : présent (111)
+- nécessitation : présent (109)
+- Armstrong : présent (95)
+- vérités négatives : présent (11)
+- faits de totalité : présent (66)
+- survenance : présent (76)
+- Bigelow : présent (16)
+- Mulligan Simons Smith : présent (8)
+- Fine exact : présent (324)
+- van Fraassen : présent (8)
+- Yablo aboutness : présent (9)
+- correspondance : présent (28)
+- déflationnisme : présent (21)
+- vérifacteur minimal : présent (29)
+- nafs al-amr : présent (60)
+- Rodriguez-Pereyra : présent (3)
+- Merricks : présent (22)
+- présentisme : présent (47)
+- contrefactuels et dispositions : présent (59)
+
+### Plancher : argumentation
+
+- Toulmin : présent (80)
+- pragma-dialectique : présent (14)
+- Walton schémas : présent (44)
+- questions critiques : présent (65)
+- Pollock : présent (60)
+- Dung : présent (157)
+- fondée : présent (113)
+- préférée : présent (104)
+- stable : présent (155)
+- semi-stable : présent (32)
+- idéale : présent (17)
+- Caminada : présent (11)
+- ASPIC : présent (32)
+- ABA : présent (5)
+- bipolaire : présent (21)
+- Bench-Capon valeurs : présent (19)
+- pondérés : présent (22)
+- graduelles : présent (30)
+- jeux de dialogue : présent (150)
+- Reiter défauts : présent (142)
+- circonscription : présent (17)
+- complexité : présent (20)
+- Perelman : présent (64)
+- Topiques : présent (76)
+- Hamblin : présent (13)
+- Lorenzen : présent (20)
+- Prakken : présent (17)
+- Modgil : présent (14)
+- Besnard et Hunter : présent (64)
+- étiquetages : présent (57)
+- argumentation structurée : présent (3)
+- classements (ranking) : présent (23)
+- obligationes : présent (20)
+- jadal / munāẓara : présent (54)
 
 
