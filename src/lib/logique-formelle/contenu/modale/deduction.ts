@@ -78,6 +78,26 @@ const s5Brouwer: LignePreuve[] = [
   ["p → □◇p", 0, "impI", { de: 1, a: 9 }],
 ];
 
+/** La forme duale de l'axiome 5, ◇□p → □p : la seule des huit implications des réductions de S5 qui manquait. */
+const s5Dual: LignePreuve[] = [
+  ["◇□p", 1, "hyp"],
+  ["¬□¬□p", 1, "posE", 1],
+  ["⊤", 2, "strict"],
+  ["¬□¬□p", 2, "necR", 2],
+  ["¬p", 3, "hyp"],
+  ["□p", 4, "hyp"],
+  ["p", 4, "necT", 6],
+  ["⊥", 4, "nonE", 7, 5],
+  ["¬□p", 3, "nonI", { de: 6, a: 8 }],
+  ["⊤", 4, "strict"],
+  ["¬□p", 4, "necR", 9],
+  ["□¬□p", 3, "necI", { de: 10, a: 11 }],
+  ["⊥", 3, "nonE", 12, 4],
+  ["p", 2, "raa", { de: 5, a: 13 }],
+  ["□p", 1, "necI", { de: 3, a: 14 }],
+  ["◇□p → □p", 0, "impI", { de: 1, a: 15 }],
+];
+
 export const deduction: Chapitre = {
   id: "deduction",
   titre: "La déduction naturelle modale",
@@ -98,6 +118,7 @@ export const deduction: Chapitre = {
     { id: "histoire-dn", nom: "Origines : Fitch, Prawitz, Garson" },
     { id: "noms-regles", nom: "Les noms des règles selon les cours : Def◇, MC, RT, R4, R5, boîte avec □" },
     { id: "s5-r5", nom: "S5 = T + R5 : R4 devient superflue" },
+    { id: "reductions-s5", nom: "Les quatre réductions de S5 ($◇◇p$, $□□p$, $◇□p$, $□◇p$) en déduction naturelle" },
   ],
   sections: [
     {
@@ -156,7 +177,7 @@ export const deduction: Chapitre = {
           t: [
             "**Frederic Fitch** présente dans *Symbolic Logic* (1952) une déduction naturelle dont les sous-preuves sont en retrait, et y introduit des sous-preuves « strictes » pour la logique modale : on n'y réitère que les nécessités, ce qui correspond à la logique S4 de Lewis. C'est de lui que vient la présentation par lignes et retraits que ce cours emploie pour toutes les logiques.",
             "**Dag Prawitz** donne en 1965 (*Natural Deduction: A Proof-Theoretical Study*) une déduction naturelle à la Gentzen pour S4 et S5, sans boîtes : □I y est restreinte par la forme des hypothèses restantes (pour S4, toutes doivent être de la forme $□ψ$).",
-            "**James Garson** (*Modal Logic for Philosophers*, 2006) systématise les boîtes pour K, T, D, B, S4, S5, avec une règle de réitération différente par système. Ce chapitre suit cette organisation, avec des boîtes ouvertes par $⊤$. Les méthodes à étiquettes (Simpson, 1994 ; Viganò, 2000) forment une troisième famille, où chaque formule porte son monde, comme dans les arbres du chapitre « Les arbres modaux ».",
+            "**James Garson** (*Modal Logic for Philosophers*, 2006 ; seconde édition, 2013) systématise les boîtes pour K, T, D, B, S4, S5, avec une règle de réitération différente par système. Ce chapitre suit cette organisation, avec des boîtes ouvertes par $⊤$. Les méthodes à étiquettes (Simpson, 1994 ; Viganò, 2000) forment une troisième famille, où chaque formule porte son monde, comme dans les arbres du chapitre « Les arbres modaux ».",
           ],
         },
       ],
@@ -498,6 +519,40 @@ export const deduction: Chapitre = {
           ],
           legende: "Dans S5 : $◇□p → p$. La ligne 9 réitère $¬□p$ dans la boîte, ce qui n'est permis qu'en S5.",
         },
+        {
+          b: "h",
+          t: "Les quatre réductions de S5",
+        },
+        {
+          b: "p",
+          t: "« Il est possible qu'il soit possible qu'il pleuve » ne dit rien de plus que « il est possible qu'il pleuve ». Dans S5, c'est une règle générale : une suite d'opérateurs modaux se réduit à son dernier. $◇◇p$, $□□p$, $◇□p$ et $□◇p$ équivalent respectivement à $◇p$, $□p$, $□p$ et $◇p$. Le théorème « réduction des modalités dans S5 » du chapitre « T, B, S4, S5 et les autres » les dérive des axiomes ; on les démontre ici en déduction naturelle. Chaque équivalence demande deux implications, soit huit preuves, presque toutes déjà faites dans ce chapitre ou dans ses exercices.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "$◇◇p ↔ ◇p$", t: "De gauche à droite : S4 (preuve plus haut, R□ pour $□¬p$). De droite à gauche : T suffit, c'est $p → ◇p$ appliquée à la formule $◇p$." },
+            { titre: "$□□p ↔ □p$", t: "De gauche à droite : T suffit (□E dans une boîte, puis □T). De droite à gauche : l'axiome 4, prouvé plus haut en S4 avec R□, ou en S5 avec □T et R□ pour $¬□φ$ seulement." },
+            { titre: "$◇□p ↔ □p$", t: "De gauche à droite : S5 est indispensable (preuve ci-dessous). De droite à gauche : T suffit, c'est $p → ◇p$ appliquée à la formule $□p$." },
+            { titre: "$□◇p ↔ ◇p$", t: "De gauche à droite : T suffit (□T sur la ligne $□◇p$). De droite à gauche : S5, R□ pour $◇p$ ; c'est l'axiome 5." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Reste $◇□p → □p$, la forme duale de l'axiome 5. Pour obtenir $□p$, on ouvre une boîte où l'on veut $p$, et l'on raisonne par l'absurde. Si $p$ était fausse dans ce monde, $□p$ y serait fausse ; R□ porte cette fausseté dans une boîte imbriquée, d'où $□¬□p$. Or $◇□p$, importée dans la boîte sous la forme $¬□¬□p$, dit le contraire.",
+        },
+        {
+          b: "preuve",
+          premisses: [],
+          conclusion: "◇□p → □p",
+          modal: "S5",
+          lignes: s5Dual,
+          legende: "Dans S5 : $◇□p → □p$. R□ sert deux fois : ligne 4, pour importer $¬□¬□p$ dans la boîte ; ligne 11, pour importer $¬□p$ dans une boîte imbriquée. Les lignes 6 à 9 tirent $¬□p$ de $¬p$ par □T.",
+        },
+        {
+          b: "piege",
+          titre: "n'efface pas un opérateur sans regarder le système",
+          t: "Dans S4, $◇◇p ↔ ◇p$ et $□□p ↔ □p$ tiennent encore, mais $◇□p → □p$ et $◇p → □◇p$ échouent : leurs preuves emploient R□ pour $¬□φ$ ou $◇φ$, propre à S5. C'est ce qui sépare les quatorze modalités distinctes de S4 des six de S5 (chapitre « T, B, S4, S5 et les autres »). Ces quatre réductions sont aussi les règles de réécriture de la traduction de S5 vers SAT (chapitre « Correction, complétude, décidabilité »).",
+        },
       ],
     },
     {
@@ -549,6 +604,7 @@ export const deduction: Chapitre = {
           t: [
             "Une preuve prouve ; elle ne réfute pas. Si tu ne trouves pas de preuve, construis l'arbre : il te dira si la formule est valide, et sinon te donnera un contre-modèle.",
             "Les systèmes sont emboîtés : toute preuve de K est une preuve de T, de S4 et de S5 ; toute preuve de T l'est de S4 et de S5 ; toute preuve de S4 l'est de S5.",
+            "Dans S5, $◇◇p$, $□□p$, $◇□p$ et $□◇p$ se réduisent à leur dernier opérateur. Des huit implications, seules $◇□p → □p$ et $◇p → □◇p$ demandent les réitérations propres à S5.",
             "Pour les systèmes qui manquent à ce moteur, l'axiomatique et les arbres restent disponibles.",
           ],
         },
@@ -738,5 +794,30 @@ export const deduction: Chapitre = {
       { t: "La règle □E.", pourquoi: "□E est la porte d'entrée des boîtes dans tous les systèmes, K compris." },
       { t: "La règle □I.", pourquoi: "□I produit les nécessités : aucun système normal ne s'en passe." },
     ] },
+    { id: "d60", niveau: 2, notions: ["reductions-s5", "regle-t"], type: "deduction", premisses: [], conclusion: "◇p → ◇◇p", modal: "T", solution: [
+      ["◇p", 1, "hyp"], ["□¬◇p", 2, "hyp"], ["¬◇p", 2, "necT", 2], ["⊥", 2, "nonE", 1, 3], ["¬□¬◇p", 1, "nonI", { de: 2, a: 4 }], ["◇◇p", 1, "posI", 5], ["◇p → ◇◇p", 0, "impI", { de: 1, a: 6 }],
+    ], explication: "C'est la preuve de $p → ◇p$, faite pour la formule $◇p$ au lieu de $p$ : on suppose $□¬◇p$, □T donne $¬◇p$, qui contredit l'hypothèse. T suffit ; c'est la moitié facile de $◇◇p ↔ ◇p$." },
+    { id: "d61", niveau: 2, notions: ["reductions-s5", "regle-t"], type: "deduction", premisses: [], conclusion: "□◇p → ◇p", modal: "T", solution: [
+      ["□◇p", 1, "hyp"], ["◇p", 1, "necT", 1], ["□◇p → ◇p", 0, "impI", { de: 1, a: 2 }],
+    ], explication: "□T retire le $□$ au même niveau : ce qui est nécessairement possible est possible. C'est la moitié de $□◇p ↔ ◇p$ qui ne demande que T ; l'autre moitié, $◇p → □◇p$, est l'axiome 5." },
+    { id: "d62", niveau: 3, notions: ["reductions-s5", "regle-t", "dualite-dn"], type: "deduction", premisses: [], conclusion: "□p → ◇□p", modal: "T", solution: [
+      ["□p", 1, "hyp"], ["□¬□p", 2, "hyp"], ["¬□p", 2, "necT", 2], ["⊥", 2, "nonE", 1, 3], ["¬□¬□p", 1, "nonI", { de: 2, a: 4 }], ["◇□p", 1, "posI", 5], ["□p → ◇□p", 0, "impI", { de: 1, a: 6 }],
+    ], explication: "Encore $p → ◇p$, appliquée cette fois à la formule $□p$ : supposer $□¬□p$ donne $¬□p$ par □T, contre l'hypothèse. La réciproque, $◇□p → □p$, est la partie difficile : elle demande S5." },
+    { id: "d63", niveau: 3, notions: ["reductions-s5", "regle-5"], type: "qcm", plusieurs: true, question: "Lesquelles de ces implications demandent S5 (elles ne sont pas démontrables dans S4) ?", options: [
+      { t: "$◇□p → □p$", juste: true, pourquoi: "C'est la forme duale de l'axiome 5 : sa preuve réitère $¬□¬□p$ et $¬□p$ dans des boîtes, ce que seul S5 permet. Un cadre réflexif et transitif non symétrique la réfute." },
+      { t: "$◇p → □◇p$", juste: true, pourquoi: "C'est l'axiome 5 lui-même : la preuve réitère $◇p$ dans une boîte, règle propre à S5." },
+      { t: "$◇◇p → ◇p$", pourquoi: "Elle se démontre dans S4 : R□ y réitère $□¬p$, ce qui suffit." },
+      { t: "$□p → □□p$", pourquoi: "C'est l'axiome 4, démontrable dans S4." },
+      { t: "$□◇p → ◇p$", pourquoi: "Elle ne demande que T : □T sur la ligne $□◇p$." },
+    ] },
+    { id: "d64", niveau: 3, notions: ["reductions-s5", "regle-5"], type: "valide-modal", formule: "◇□p → □p", systeme: "S4", consigne: "La forme duale de l'axiome 5 n'est pas démontrable dans S4, faute d'y être valide. Construis un contre-modèle réflexif et transitif.", indice: "Deux mondes : $w1$, où $p$ est fausse, voit $w2$, où $p$ est vraie ; $w2$ ne voit que lui-même.", explication: "En $w1$, $◇□p$ est vraie ($w2$ ne voit que des mondes où $p$ est vraie), mais $□p$ est fausse ($w1$ se voit lui-même et $p$ y est fausse). Il manque la symétrie : $w2$ ne voit pas $w1$." },
+    { id: "d65", niveau: 4, notions: ["reductions-s5", "regle-5"], type: "deduction", premisses: [], conclusion: "□◇p ↔ ◇p", modal: "S5", solution: [
+      ["□◇p", 1, "hyp"], ["◇p", 1, "necT", 1], ["◇p", 1, "hyp"], ["⊤", 2, "strict"], ["◇p", 2, "necR", 3], ["□◇p", 1, "necI", { de: 4, a: 5 }], ["□◇p ↔ ◇p", 0, "eqI", { de: 1, a: 2 }, { de: 3, a: 6 }],
+    ], explication: "Deux sous-preuves pour ↔I. De gauche à droite, □T suffit. De droite à gauche, R□ porte $◇p$ dans une boîte et □I donne $□◇p$ : c'est l'axiome 5, propre à S5." },
+    { id: "d66", niveau: 5, notions: ["reductions-s5", "regle-5", "regle-t"], type: "deduction", premisses: [], conclusion: "◇□p ↔ □p", modal: "S5", solution: [
+      ["◇□p", 1, "hyp"], ["¬□¬□p", 1, "posE", 1], ["⊤", 2, "strict"], ["¬□¬□p", 2, "necR", 2], ["¬p", 3, "hyp"], ["□p", 4, "hyp"], ["p", 4, "necT", 6], ["⊥", 4, "nonE", 7, 5], ["¬□p", 3, "nonI", { de: 6, a: 8 }], ["⊤", 4, "strict"], ["¬□p", 4, "necR", 9], ["□¬□p", 3, "necI", { de: 10, a: 11 }], ["⊥", 3, "nonE", 12, 4], ["p", 2, "raa", { de: 5, a: 13 }], ["□p", 1, "necI", { de: 3, a: 14 }],
+      ["□p", 1, "hyp"], ["□¬□p", 2, "hyp"], ["¬□p", 2, "necT", 17], ["⊥", 2, "nonE", 16, 18], ["¬□¬□p", 1, "nonI", { de: 17, a: 19 }], ["◇□p", 1, "posI", 20],
+      ["◇□p ↔ □p", 0, "eqI", { de: 1, a: 15 }, { de: 16, a: 21 }],
+    ], explication: "La première sous-preuve est celle du cours ($◇□p → □p$, S5) ; la seconde est $□p → ◇□p$, qui ne demande que T. Avec ↔I, on obtient la réduction $◇□p ↔ □p$." },
   ],
 };

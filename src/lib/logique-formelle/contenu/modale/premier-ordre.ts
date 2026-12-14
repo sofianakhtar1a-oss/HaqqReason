@@ -4,7 +4,7 @@ export const premierOrdre: Chapitre = {
   id: "premier-ordre",
   titre: "La logique modale du premier ordre",
   l: "modale-po",
-  resume: "Quantificateurs et modalités : domaines constants ou variables, la formule de Barcan et sa converse, la nécessité de l'identité, les désignateurs rigides, l'objection de Quine et les contreparties de Lewis.",
+  resume: "Quantificateurs et modalités : domaines constants ou variables, la formule de Barcan et sa converse, la nécessité de l'identité, les désignateurs rigides, le nécessaire a posteriori et les deux dimensions, l'objection de Quine, les contreparties de Lewis et la nature des mondes possibles.",
   notions: [
     { id: "langage-qm", nom: "Quantificateurs et modalités : le langage et la portée" },
     { id: "de-re-dicto", nom: "De re et de dicto au premier ordre" },
@@ -22,6 +22,10 @@ export const premierOrdre: Chapitre = {
     { id: "nom-description", nom: "Nom propre et description : deux manières de désigner" },
     { id: "nom-abrege", nom: "Le nom propre est-il une description abrégée ?" },
     { id: "barcan-libre", nom: "Barcan, domaines variables et logique libre" },
+    { id: "a-posteriori", nom: "Le nécessaire a posteriori : la forme de l'argument de Kripke" },
+    { id: "deux-dimensions", nom: "Deux dimensions : contexte et circonstance, l'opérateur « actuellement »" },
+    { id: "mondes-nature", nom: "Que sont les mondes possibles ? Réalisme modal, ersatzisme, Stalnaker" },
+    { id: "heracles", nom: "Le raisonnement d'Héraclès : où placer la nécessité" },
   ],
   sections: [
     {
@@ -118,6 +122,21 @@ export const premierOrdre: Chapitre = {
           t: "On définit l'existence en un monde par le quantificateur : *E!a* abrège $∃y(y = a)$. Elle est vraie en $w$ si l'objet désigné par $a$ appartient à $D(w)$. Un objet peut ainsi exister dans un monde et pas dans un autre : *E!a ∧ ◇¬E!a* (« $a$ existe, mais pourrait ne pas exister ») est consistante avec des domaines variables, et fausse avec des domaines constants.",
         },
         {
+          b: "ex",
+          titre: "un calcul pas à pas avec deux domaines",
+          t: [
+            "Deux mondes : $w1$, le monde réel, voit $w2$, un monde possible. *D(w1) = {Ali, Béa}* et *D(w2) = {Béa, Chloé}* : Ali n'existe pas en $w2$, Chloé n'existe pas en $w1$. Les constantes $a$, $b$ et $c$ désignent Ali, Béa et Chloé dans tous les mondes.",
+            "1. « Ali existe » : $∃y(y = a)$ est vraie en $w1$ (Ali est dans *D(w1)*) et fausse en $w2$. Donc $◇¬∃y(y = a)$ est vraie en $w1$ : Ali aurait pu ne pas exister.",
+            "2. « Chloé pourrait exister » : $∃y(y = c)$ est fausse en $w1$ et vraie en $w2$, donc $◇∃y(y = c)$ est vraie en $w1$. On a dit le possible sans qu'aucun quantificateur de $w1$ parcoure Chloé.",
+            "3. « Tout ce qui existe existe nécessairement » : $∀x□∃y(y = x)$. En $w1$, on examine chaque objet de *D(w1)*. Pour Béa, $□∃y(y = b)$ est vraie (elle existe en $w2$, le seul monde vu). Pour Ali, $□∃y(y = a)$ est fausse. La formule est fausse en $w1$ : Ali disparaît, les domaines ne sont pas croissants.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "un quantificateur ne voit que son monde",
+          t: "En $w2$, $∃x(x = a)$ est fausse, bien qu'Ali existe en $w1$ : un quantificateur ne parcourt que le domaine du monde où l'on évalue. Inversement, $◇∃y(y = c)$ est vraie en $w1$ alors que $∃x◇(x = c)$ y est fausse : aucun objet de $w1$ ne pourrait être Chloé. Ne confonds pas « il pourrait exister quelque chose qui est $F$ » ($◇∃xFx$) et « il existe quelque chose qui pourrait être $F$ » ($∃x◇Fx$).",
+        },
+        {
           b: "p",
           t: "Avec des domaines variables, la règle classique $∀xφ → φ(a)$ n'est plus sûre : la constante $a$ peut désigner un objet absent du monde. Une logique des quantificateurs adaptée, la **logique libre**, remplace l'instanciation par « si $a$ existe, alors $φ(a)$ » : *(∀xφ ∧ E!a) → φ(a)*. C'est le cadre naturel de la logique modale quantifiée à domaines variables.",
         },
@@ -135,6 +154,10 @@ export const premierOrdre: Chapitre = {
         {
           b: "histoire",
           t: "Ruth Barcan (plus tard Ruth Barcan Marcus) a introduit en 1946 la formule qui porte son nom, dans un calcul du premier ordre fondé sur l'implication stricte de C. I. Lewis. Elle a fait de la logique modale quantifiée un domaine à part entière, et l'on discute encore la question qu'elle soulève : *les mêmes choses existent-elles dans tous les mondes possibles ?*",
+        },
+        {
+          b: "p",
+          t: "L'idée, en deux phrases : la formule de Barcan demande si l'on peut échanger « pour tout » et « nécessairement ». On le peut quand les mêmes choses existent dans tous les mondes ; on ne le peut plus dès qu'un monde possible contient une chose qui n'existe pas ici. Un exemple de tous les jours : dans une boîte où n'existent que des jouets en bois, chaque jouet est nécessairement en bois (fait d'une autre matière, ce serait un autre jouet). Il ne s'ensuit pas que, nécessairement, tous les jouets soient en bois : il aurait pu exister un jouet de plus, en plastique.",
         },
         {
           b: "def",
@@ -156,6 +179,17 @@ export const premierOrdre: Chapitre = {
         {
           b: "p",
           t: "Dans un monde $w$, $∀x□Fx$ dit : pour chaque objet $x$ qui existe en $w$, dans tout monde accessible, $x$ est $F$. Et $□∀xFx$ dit : dans tout monde accessible $v$, tout ce qui existe en $v$ est $F$. Pour passer de la première à la seconde, il faudrait que **tout ce qui existe en $v$ existait déjà en $w$** : sinon, un nouvel objet de $v$ a pu échapper à la condition posée en $w$.",
+        },
+        {
+          b: "ex",
+          titre: "les jouets, pas à pas : BF échoue",
+          t: [
+            "Deux mondes : $w1$ voit $w2$. *D(w1) = {a}* (le jouet en bois) et *D(w2) = {a, b}* : en $w2$ existe en plus $b$, un jouet en plastique. $F$ (« être en bois ») est vraie de $a$ dans les deux mondes, fausse de $b$ en $w2$.",
+            "1. $∀x□Fx$ en $w1$ : le seul objet de *D(w1)* est $a$, et $□Fa$ est vraie en $w1$, puisque $Fa$ est vraie en $w2$, le seul monde vu. L'antécédent de BF est vrai.",
+            "2. $□∀xFx$ en $w1$ : il faudrait $∀xFx$ en $w2$, donc $F$ vraie de $a$ **et** de $b$. Elle est fausse de $b$ : $∀xFx$ est fausse en $w2$, et $□∀xFx$ fausse en $w1$.",
+            "3. Antécédent vrai, conséquent faux : BF est fausse en $w1$. Le quantificateur de l'étape 1 n'a vu que $a$ ; le jouet nouveau lui a échappé.",
+            "4. CBF, en revanche, est vraie en $w1$ : son antécédent $□∀xFx$ y est faux. Ce n'est pas un hasard : de $w1$ à $w2$, le domaine croît, rien ne disparaît.",
+          ],
         },
         {
           b: "thm",
@@ -182,6 +216,14 @@ export const premierOrdre: Chapitre = {
             { titre: "Domaines croissants (rien ne disparaît)", t: "CBF valide, BF non. Les objets apparaissent : « il pourrait y avoir plus »." },
             { titre: "Domaines décroissants (rien n'apparaît)", t: "BF valide, CBF non. Les objets disparaissent : « il pourrait y avoir moins »." },
             { titre: "Domaines variables dans les deux sens", t: "Ni BF, ni CBF en général : c'est le cas qui répond à l'intuition ordinaire (des choses naissent, des choses meurent)." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "BF ou CBF : ne pas les inverser",
+          t: [
+            "BF fait entrer le quantificateur sous le $□$ (de $∀x□Fx$ à $□∀xFx$) ; CBF l'en fait sortir. Moyen mnémotechnique : BF échoue quand un objet **apparaît**, CBF quand un objet **disparaît**.",
+            "Autre confusion : c'est CBF, et non BF, qui fait que tout existe nécessairement. Prends pour $Fx$ la formule $∃y(y = x)$ : CBF donne $□∀x∃y(y = x) → ∀x□∃y(y = x)$. L'antécédent est une thèse (en chaque monde, chaque objet du domaine existe), donc la nécessitation et le modus ponens donnent $∀x□∃y(y = x)$ : rien de ce qui existe n'aurait pu ne pas exister.",
           ],
         },
         {
@@ -260,11 +302,16 @@ export const premierOrdre: Chapitre = {
       titre: "Désignateurs rigides et descriptions",
       blocs: [
         {
+          b: "p",
+          t: "Une étiquette collée sur une chose la suit partout où elle va : c'est l'idée d'un désignateur rigide. Une description ressemble plutôt à un poste à pourvoir : « le capitaine de l'équipe » désigne celui qui occupe le poste, et un autre l'aurait occupé si les choses avaient tourné autrement.",
+        },
+        {
           b: "def",
           titre: "désignateur rigide",
           t: [
-            "Un terme est un **désignateur rigide** s'il désigne le même objet dans tous les mondes où cet objet existe (rigidité **faible**), ou, plus fort, dans tous les mondes (rigidité **forte**). Un terme qui change de dénotation d'un monde à l'autre est **non rigide**.",
+            "Un terme est un **désignateur rigide** s'il désigne le même objet dans tous les mondes où cet objet existe, et ne désigne jamais rien d'autre. Un terme qui change de dénotation d'un monde à l'autre est **non rigide**.",
             "Les noms propres (« Paris », « Socrate », « Hespérus »), les noms de nombres et les constantes du langage formel sont rigides. Les descriptions (« le président de la République », « l'inventeur de la dynamite ») ne le sont pas, en général.",
+            "Dans les mondes où l'objet n'existe pas, deux conventions : le terme n'y désigne rien (rigidité **persistante**), ou il y désigne encore l'objet (rigidité **obstinée**) ; ces deux mots sont de Nathan Salmon (*Reference and Essence*, 1981). Les constantes de ce chapitre sont obstinées : le modèle leur donne un objet une fois pour toutes, qu'elles désignent en tout monde (voir la définition du modèle, section « Les modèles : des domaines qui varient »). Kripke, lui, appelle **fortement** rigide le désignateur rigide d'un objet qui existe nécessairement.",
           ],
         },
         {
@@ -276,12 +323,52 @@ export const premierOrdre: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "la dernière carte, monde par monde",
+          t: [
+            "Deux mondes : en $w1$ (le monde réel), Aristote est le précepteur d'Alexandre ; en $w2$, que $w1$ voit, c'est Xénocrate. La constante $a$ nomme Aristote ; $P$ se lit « être précepteur d'Alexandre ».",
+            "1. Le nom : $a$ désigne Aristote en $w1$ comme en $w2$. Il est rigide.",
+            "2. La description « le précepteur d'Alexandre » désigne en chaque monde l'unique objet qui y est $P$ : Aristote en $w1$, Xénocrate en $w2$. Elle n'est pas rigide.",
+            "3. « Aristote est le précepteur d'Alexandre » s'écrit, à la Russell, $∃x(Px ∧ ∀y(Py → y = x) ∧ x = a)$ : vraie en $w1$, fausse en $w2$. Donc $◇¬∃x(Px ∧ ∀y(Py → y = x) ∧ x = a)$ est vraie en $w1$ : cette vérité est contingente.",
+            "4. En revanche, $□ a = a$ est vraie en $w1$ : le nom suit son objet dans tous les mondes, et l'identité de l'objet à lui-même ne dépend d'aucun monde.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "rigide ne veut dire ni essentiel ni éternel",
+          t: "La rigidité est une propriété d'un **mot**, non de la chose. « Aristote » désigne le même homme partout, mais cet homme n'a pas pour autant toutes ses propriétés nécessairement : il aurait pu ne jamais enseigner. Elle ne dit pas non plus que la chose existe partout : le nom rigide d'un être contingent ne désigne rien, ou désigne un absent, dans les mondes où cet être n'existe pas.",
+        },
+        {
           b: "histoire",
-          t: "L'idée est de Saul Kripke, dans trois conférences données à Princeton en 1970, publiées en 1972 dans un volume collectif, puis en livre en 1980 sous le titre *Naming and Necessity* (traduit en français : *La logique des noms propres*, Minuit, 1982). Kripke y défend que les noms propres sont rigides, que « Hespérus est Phosphorus » est une **vérité nécessaire et pourtant connue a posteriori**, et que le nécessaire ne coïncide pas avec ce qui est connaissable a priori. Il y a deux notions à ne pas confondre : la nécessité métaphysique (ce qui ne pourrait pas être autrement) et la connaissance a priori (ce qu'on peut savoir sans enquête).",
+          t: "L'idée est de Saul Kripke, dans trois conférences données à Princeton en 1970, publiées en 1972 dans un volume collectif, puis en livre en 1980 sous le titre *Naming and Necessity* (traduit en français : *La logique des noms propres*, Minuit, 1982). Kripke y défend que les noms propres sont rigides, que « Hespérus est Phosphorus » est une **vérité nécessaire et pourtant connue a posteriori**, et que le nécessaire ne coïncide pas avec ce qui est connaissable a priori (les trois couples nécessaire et contingent, a priori et a posteriori, analytique et synthétique sont distingués dans le piège « nécessaire, a priori, analytique : trois couples distincts » du chapitre « Nécessaire, possible, contingent »).",
         },
         {
           b: "p",
           t: "Cela dissout le paradoxe précédent. « Hespérus est Phosphorus » est nécessaire, car les deux noms désignent rigidement la même planète : il n'est pas possible que Vénus ne soit pas Vénus. Ce qui aurait pu être autrement, c'est **notre manière d'identifier** Vénus : nous aurions pu rester sans savoir que le même astre est visible le matin et le soir. Notre ignorance était possible ; l'identité elle-même est nécessaire.",
+        },
+        {
+          b: "h",
+          t: "Le nécessaire a posteriori : la forme de l'argument",
+        },
+        {
+          b: "p",
+          t: "Comment une vérité peut-elle être nécessaire et pourtant apprise par l'observation ? Kripke (« Identity and Necessity », 1971) répond par un simple modus ponens. La première prémisse est une instance de la nécessité de l'identité, thèse de la logique, donc connue a priori. La seconde est un fait d'astronomie, établi par l'observation.",
+        },
+        {
+          b: "argument",
+          premisses: ["a = b → □ a = b", "a = b"],
+          conclusion: "□ a = b",
+          l: "modale-po",
+          legende: "$a$ : Hespérus, $b$ : Phosphorus, deux noms rigides. Prémisse 1 : connue a priori. Prémisse 2 : connue a posteriori. La conclusion énonce une nécessité, mais on ne la connaît qu'en passant par la prémisse 2 : elle est connue a posteriori.",
+        },
+        {
+          b: "p",
+          t: "Le schéma vaut chaque fois qu'on sait a priori un conditionnel « si $φ$, alors nécessairement $φ$ » et qu'on apprend $φ$ par l'expérience. Kripke l'applique aux noms d'espèces naturelles (« eau », « or », « chaleur »), qu'il tient eux aussi pour rigides : si l'eau est H₂O, elle l'est nécessairement, et c'est la chimie qui a appris qu'elle l'est. Il l'applique aussi à l'origine des choses : si cette table est faite de ce bloc de bois, elle n'aurait pas pu être faite d'un autre, et c'est en la regardant qu'on apprend de quel bois elle est faite. La Terre jumelle de Putnam, l'« illusion de contingence » et le cas inverse du contingent a priori (le mètre étalon) sont développés dans le chapitre « Identité, nécessité et référence : de Frege à Kripke » du domaine « Philosophie de l'identité » (espace Philosophie).",
+        },
+        {
+          b: "piege",
+          titre: "la logique ne démontre pas que Hespérus est Phosphorus",
+          t: "La logique ne fournit que le conditionnel $a = b → □ a = b$ ; le contenu empirique entre par la seconde prémisse. Et le schéma ne vaut que pour des désignateurs rigides : avec deux descriptions (« l'astre qui paraît le soir », « l'astre qui paraît le matin »), le conditionnel n'est plus garanti, et l'identité reste contingente (voir ci-dessous « La portée des descriptions »).",
         },
         {
           b: "h",
@@ -326,6 +413,58 @@ export const premierOrdre: Chapitre = {
           b: "p",
           t: "La même opposition vaut pour une vraie description. « Le vainqueur de la course aurait pu ne pas être le vainqueur » est faux en de dicto, car aucun monde ne contient un vainqueur qui ne soit pas vainqueur : $◇∃x(Vx ∧ ∀y(Vy → y = x) ∧ ¬Vx)$ est contradictoire. La phrase est vraie en de re : $∃x(Vx ∧ ∀y(Vy → y = x) ∧ ◇¬Vx)$ dit que l'homme qui a gagné aurait pu perdre.",
         },
+        {
+          b: "h",
+          t: "Deux dimensions : le monde où l'on parle et le monde dont on parle",
+        },
+        {
+          b: "p",
+          t: "« Je suis ici maintenant. » Qui le dit dit vrai, où et quand qu'il le dise : on ne peut pas prononcer cette phrase faussement. Pourtant, ce qu'elle dit est contingent : tu aurais pu être ailleurs à ce moment. Pour démêler cela, on distingue deux rôles qu'un monde peut jouer : celui où la phrase est **dite** (le contexte, qui fixe ce que désignent « je », « ici », « maintenant ») et celui où l'on **évalue** ce qui a été dit (la circonstance).",
+        },
+        {
+          b: "def",
+          titre: "caractère et contenu (Kaplan)",
+          t: [
+            "Le **contenu** d'une phrase dite dans un contexte est ce qu'elle dit : il est vrai ou faux en chaque monde, pris comme circonstance.",
+            "Son **caractère** est la règle qui, à chaque contexte, associe un contenu. Le caractère de « je » est « le locuteur du contexte » ; son contenu, dans un contexte donné, est cette personne-là, dans toutes les circonstances : « je » est rigide. David Kaplan expose cette théorie dans « Demonstratives » (rédigé en 1977, publié en 1989).",
+          ],
+        },
+        {
+          b: "p",
+          t: "La logique dispose d'un opérateur pour cela, **« actuellement »**, au sens de « dans le monde réel » et non de « en ce moment », noté ici *@* (Crossley et Humberstone l'étudient en 1977). On évalue une formule en un couple de mondes *(u, w)* : $u$ est le monde pris pour actuel, $w$ celui où l'on évalue. Les formules atomiques regardent $w$ ; $□φ$ est vraie en *(u, w)* si $φ$ l'est en *(u, v)* pour tout monde $v$ ; *@φ* est vraie en *(u, w)* si $φ$ l'est en *(u, u)* : « actuellement » ramène toujours au monde pris pour actuel. Une phrase dite en $u$ est vraie si elle l'est en *(u, u)*, c'est-à-dire sur la **diagonale**.",
+        },
+        {
+          b: "ex",
+          titre: "vraie partout où on la dit, et pourtant contingente",
+          t: [
+            "Prends *@p → p*, où *p* est une variable propositionnelle : « si *p* est actuellement vraie, alors *p* ». Sur la diagonale, en *(u, u)*, *@p* et *p* regardent toutes deux le monde $u$ : la formule dit « si *p* en $u$, alors *p* en $u$ », ce qui est toujours vrai. Elle est vraie dans tout contexte.",
+            "Mais *□(@p → p)* est fausse dès que *p* est vraie en $u$ et fausse en un autre monde $v$ : en *(u, v)*, *@p* regarde encore $u$ (vrai), alors que *p* regarde $v$ (faux).",
+            "C'est le contingent a priori en miniature : on sait d'avance que la phrase est vraie là où on la dit, et pourtant ce qu'elle dit aurait pu être faux. Au passage, *@* rend rigide une description : « celui qui, dans le monde réel, est précepteur d'Alexandre » désigne Aristote dans tous les mondes.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "vrai dans tout contexte ne veut pas dire nécessaire",
+          t: "En logique modale ordinaire, ce qui est valide est nécessaire (règle de nécessitation). Dans la logique des démonstratifs de Kaplan, ou avec « actuellement », ce n'est plus le cas : « je suis ici maintenant » et *@p → p* sont vraies dans tout contexte, mais *□(@p → p)* ne l'est pas. Ne conclus pas de « je ne peux pas le dire faussement » à « cela ne pouvait pas être faux ».",
+        },
+        {
+          b: "rem",
+          titre: "pour aller plus loin",
+          t: [
+            "Davies et Humberstone (1980) ajoutent à *@* un opérateur « fixement », qui fait varier le monde pris pour actuel : « fixement actuellement $φ$ » demande que $φ$ soit vraie sur toute la diagonale. Cette exigence ne coïncide pas avec $□φ$ : *@p → p* la satisfait sans être nécessaire. Stalnaker (« Assertion », 1978), l'un des pères de cette sémantique (voir « Des mégariques à Kripke », section « Le renouveau après 1960 »), appelle **proposition diagonale** ce que dit une phrase quand on prend chaque monde pour le contexte.",
+            "La lecture des deux dimensions par Chalmers et Jackson, qui explique ainsi que « l'eau est H₂O » soit nécessaire et a posteriori, est présentée dans le piège « nécessaire, a priori, analytique : trois couples distincts » du chapitre « Nécessaire, possible, contingent » ; l'illusion de contingence, dans « Identité, nécessité et référence : de Frege à Kripke » ; l'usage que Chalmers en fait dans les débats sur la conscience, dans « Conscience, qualia et phénoménologie » (domaine « Philosophie de l'esprit »).",
+          ],
+        },
+        {
+          b: "retenir",
+          titre: "à retenir sur la désignation",
+          t: [
+            "Rigide : un nom désigne le même objet dans tous les mondes où cet objet existe. C'est une propriété du mot, non de la chose : l'objet garde des propriétés contingentes.",
+            "Nécessaire a posteriori : $a = b → □ a = b$ (connu a priori) et $a = b$ (appris par l'expérience) donnent $□ a = b$, connu a posteriori.",
+            "Deux dimensions : le monde où l'on parle fixe ce que désignent les mots ; le monde où l'on évalue fixe la vérité de ce qui est dit. *@p → p* est vraie dans tout contexte, sans être nécessaire.",
+            "Une description non rigide se rend rigide par « actuellement » (dans le monde réel) : « celui qui, dans le monde réel, est précepteur d'Alexandre ».",
+          ],
+        },
       ],
     },
     {
@@ -359,7 +498,7 @@ export const premierOrdre: Chapitre = {
     },
     {
       id: "contreparties",
-      titre: "Les contreparties de Lewis",
+      titre: "Les contreparties de Lewis, et ce que sont les mondes",
       blocs: [
         {
           b: "p",
@@ -381,8 +520,43 @@ export const premierOrdre: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Ce qu'elle résout", t: "L'objection de Quine : la relation de contrepartie dépend de **la façon de considérer** l'objet (sous l'angle du mathématicien ou du cycliste, on retient des ressemblances différentes). Lewis (1971) développe ce point : le même individu a plusieurs relations de contrepartie, donc des propriétés essentielles relatives à une façon de voir, sans essentialisme absolu. Elle permet aussi des identités contingentes : si un objet a deux contreparties distinctes dans un monde, la formule $x = y → □x = y$ n'y vaut pas sous sa traduction." },
-            { titre: "Ce qu'on lui reproche", t: "Kripke (1980) objecte que Humphrey (le candidat battu à l'élection) ne se soucie pas de ce que *quelqu'un d'autre*, qui lui ressemble, aurait gagné : ce que nous disons de lui, c'est ce qui **lui** aurait pu arriver. Chez Lewis, la théorie est de plus liée au **réalisme modal** (les autres mondes sont aussi concrets que le nôtre), que beaucoup refusent, mais la traduction elle-même peut être utilisée sans cette thèse." },
+            { titre: "Ce qu'on lui reproche", t: "Kripke (1980) objecte que Humphrey (le candidat battu à l'élection) ne se soucie pas de ce que *quelqu'un d'autre*, qui lui ressemble, aurait gagné : ce que nous disons de lui, c'est ce qui **lui** aurait pu arriver. Chez Lewis, la théorie est de plus liée au **réalisme modal** (voir ci-dessous « Que sont les mondes possibles ? »), que beaucoup refusent, mais la traduction elle-même peut être utilisée sans cette thèse." },
           ],
+        },
+        {
+          b: "h",
+          t: "Que sont les mondes possibles ?",
+        },
+        {
+          b: "p",
+          t: "Pour le logicien, un modèle n'a besoin que d'un ensemble de « mondes », n'importe lesquels : des points, des nombres, des lettres (voir les remarques de la section « Des mondes qui se voient » du chapitre « La sémantique de Kripke »). Mais quand on lit $◇∃xPx$ comme « il aurait pu y avoir un président », on parle de la réalité, et il faut dire ce que sont ces mondes et ce qui existe en eux. Quand tu dis « j'aurais pu rater mon train », le monde où tu le rates est-il un lieu réel, une histoire qu'on se raconte, ou une manière dont les choses auraient pu tourner ? Trois réponses dominent.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Le réalisme modal (Lewis)", t: "Les mondes possibles sont des univers **concrets**, aussi réels que le nôtre, sans lien d'espace ni de temps avec lui (*On the Plurality of Worlds*, 1986). « Actuel » est un mot **indexical**, comme « ici » : notre monde est actuel pour nous, comme chaque monde l'est pour ses habitants. La modalité se ramène à une quantification sur des mondes, sans notion modale primitive ; chaque objet n'habite qu'un monde, d'où les contreparties. Le prix est une ontologie immense : Lewis admet que sa thèse suscite d'abord un « regard incrédule »." },
+            { titre: "L'ersatzisme (Plantinga, Adams)", t: "Les mondes sont des entités **abstraites**, qui existent dans notre monde et **représentent** des manières d'être. Pour Plantinga (*The Nature of Necessity*, 1974), un monde est un état de choses possible **maximal** : pour tout état de choses, il l'inclut ou l'exclut ; le monde actuel est celui qui a lieu. Pour Robert Adams (« Theories of Actuality », 1974), c'est un « roman de monde » : un ensemble maximal et cohérent de propositions. C'est un **actualisme** : rien n'existe qui ne soit actuel. Lewis, qui a forgé le mot « ersatz », objecte que « possible » et « cohérent » restent alors des notions modales primitives : on ne réduit plus la modalité, on la suppose." },
+            { titre: "Stalnaker : des manières d'être", t: "Pour Robert Stalnaker (« Possible Worlds », 1976), un monde possible est une **manière dont les choses auraient pu être** : une propriété que le monde aurait pu avoir, dont une seule est exemplifiée. On admet ces manières sans admettre d'univers parallèles : c'est un réalisme modéré, actualiste lui aussi (sur sa place dans l'histoire de la discipline, voir « Des mégariques à Kripke », section « Le renouveau après 1960 »)." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "« Socrate aurait pu être charpentier », lu de quatre façons",
+          t: [
+            "Lewis : il existe un autre univers, aussi concret que le nôtre, où un charpentier ressemble assez à Socrate pour être sa contrepartie.",
+            "Plantinga : il existe, dans notre monde, un état de choses maximal et possible, qui comprend « Socrate est charpentier » ; il n'a pas lieu, mais il aurait pu avoir lieu.",
+            "Stalnaker : il y a une manière dont les choses auraient pu être, dans laquelle Socrate est charpentier ; le monde ne l'a pas exemplifiée.",
+            "Kripke : on considère une situation possible, posée à propos de Socrate lui-même, où il est charpentier. Dans les quatre cas, la logique est la même : $◇Ca$, avec $a$ pour Socrate et $C$ pour « être charpentier ». Ce qui change, c'est ce qu'on dit exister quand on l'affirme.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "un monde possible n'est pas une planète lointaine",
+          t: "Un monde possible n'est pas un endroit de notre univers qu'on pourrait atteindre ou observer au télescope. Même chez Lewis, les autres mondes n'ont aucun lien d'espace, de temps ou de cause avec le nôtre ; et les ersatzistes ne croient à aucun autre univers : leurs mondes sont des descriptions abstraites, qui existent ici. Ne les confonds pas non plus avec le « multivers » de certaines théories physiques : c'est une hypothèse sur ce qui existe réellement, non une analyse de ce qui aurait pu être.",
+        },
+        {
+          b: "p",
+          t: "Ces choix ont des effets sur la logique. Chez Lewis, les domaines de deux mondes ne se recoupent jamais, et la nécessité de l'identité peut tomber sous la traduction (voir plus haut). Chez les ersatzistes, un objet qui n'existe pas n'est rien : les mondes abstraits représentent des objets possibles sans que ces objets soient, ce qui conduit souvent à des domaines variables et à l'actualisme sérieux (un objet n'a de propriétés que dans les mondes où il existe, voir « Exister, c'est quoi ici ? »). Kripke, enfin, tient que les mondes sont **stipulés** (« supposons que Socrate ait été charpentier ») et non découverts au télescope : voir la section « L'identité à travers les mondes possibles » du chapitre « Identité, nécessité et référence : de Frege à Kripke ». Ce qui, dans le monde réel, rend vraies les vérités modales (la combinatoire d'Armstrong, les essences, les puissances, le fictionnalisme) est l'objet de la section « Les vérités modales » du chapitre « Les vérités difficiles », dans la logique « Vérifacteurs : ce qui rend vrai ».",
         },
         {
           b: "retenir",
@@ -393,6 +567,7 @@ export const premierOrdre: Chapitre = {
             "La nécessité de l'identité est une thèse ; elle ne vaut qu'entre désignateurs rigides, jamais entre descriptions non rigides.",
             "Une description qui prend portée large se comporte comme un terme rigide.",
             "Quantifier dans une modalité fait parler d'essences : c'est le point de l'objection de Quine. Kripke l'accepte ; Lewis la contourne par les contreparties.",
+            "Les mondes possibles sont des univers concrets (Lewis), des entités abstraites qui représentent (Plantinga, Adams), des manières d'être (Stalnaker), ou des situations stipulées (Kripke).",
           ],
         },
       ],
@@ -411,11 +586,57 @@ export const premierOrdre: Chapitre = {
         },
         {
           b: "p",
-          t: "Il suffit de rendre la prémisse **nécessaire** : $□∀x(Cx → Mx)$, $◇Ct ⊨ ◇Mt$ est valide en K. Si $w_2$ est accessible et que $Ct$ y est vrai, la prémisse nécessaire donne $Ct → Mt$ en $w_2$, donc $Mt$ y est vrai.",
+          t: "Il suffit de rendre la prémisse **nécessaire** : $□∀x(Cx → Mx)$, $◇Ct ⊨ ◇Mt$ est valide en K avec des domaines constants. Si $w_2$ est accessible et que $Ct$ y est vrai, la prémisse nécessaire donne $Ct → Mt$ en $w_2$, donc $Mt$ y est vrai. Avec des domaines variables et la convention adoptée plus haut (un objet peut avoir une propriété là où il n'existe pas), il faut en plus que Tom existe en $w_2$ : sinon le $∀$ de $w_2$ ne le concerne pas, et le raisonnement échoue de nouveau.",
         },
         {
           b: "p",
           t: "Même diagnostic pour *Barbara* avec prémisses nécessaires : de $□∀x(Ax → Mx)$ et $□∀x(Hx → Ax)$, on conclut $□∀x(Hx → Mx)$ (valide en K : dans chaque monde accessible, les deux prémisses donnent $Hx → Mx$). Si la deuxième prémisse n'est qu'un fait, $∀x(Hx → Ax)$, la conclusion n'est plus nécessaire : un monde accessible peut contenir un $H$ qui n'est pas $A$. La nécessité de la conclusion exige celle des **deux** prémisses.",
+        },
+        {
+          b: "h",
+          t: "Héraclès : où placer la nécessité ?",
+        },
+        {
+          b: "p",
+          t: "Un vieil exemple de cours pousse l'analyse plus loin : « Tous les hommes sont mortels ; il est possible qu'Héraclès soit un homme ; donc il est possible qu'Héraclès soit mortel. » Dans la légende, Héraclès est un demi-dieu : dans notre monde, il n'est pas un homme. La majeure peut se lire de quatre façons, et le sort de l'argument en dépend. On prend ici des domaines constants (Héraclès, noté $h$, est dans le domaine de chaque monde) ; la mineure est $◇Hh$, la conclusion $◇Mh$.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Un fait : $∀x(Hx → Mx)$", t: "Invalide, pour la raison vue avec Tom : la majeure ne parle que de notre monde." },
+            { titre: "De re, sur le conséquent : $∀x(Hx → □Mx)$", t: "« Tout homme est nécessairement mortel. » Invalide aussi, ce qui surprend : la majeure ne parle que de ceux qui sont des hommes **dans notre monde**, et Héraclès n'en est pas un." },
+            { titre: "De dicto : $□∀x(Hx → Mx)$", t: "« Nécessairement, tout homme est mortel. » Valide : dans un monde où Héraclès est un homme, la majeure vaut aussi, et il y est mortel." },
+            { titre: "De re, sur le conditionnel : $∀x□(Hx → Mx)$", t: "« Chaque chose est telle que, nécessairement, si c'est un homme, c'est un mortel. » Valide : appliquée à $h$, elle donne $□(Hh → Mh)$, et la forme possible de K ($□(Hh → Mh)$ et $◇Hh$ donnent $◇Mh$) conclut. Avec des domaines constants, elle équivaut à la lecture de dicto, par BF et CBF." },
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le contre-modèle de la lecture de re, pas à pas",
+          t: [
+            "Deux mondes : $w1$, le nôtre, voit $w2$. Le domaine est *{h}* dans les deux. En $w1$, Héraclès n'est pas un homme ; en $w2$, il en est un ; il n'est mortel dans aucun des deux.",
+            "1. Majeure $∀x(Hx → □Mx)$ en $w1$ : le seul objet est $h$, et $Hh$ est fausse en $w1$, donc l'implication est vraie. La majeure est vraie.",
+            "2. Mineure $◇Hh$ en $w1$ : $Hh$ est vraie en $w2$. La mineure est vraie.",
+            "3. Conclusion $◇Mh$ en $w1$ : le seul monde vu est $w2$, où $Mh$ est fausse. La conclusion est fausse.",
+            "4. Prémisses vraies, conclusion fausse : l'argument est invalide. La lecture de dicto, elle, exclut ce modèle : $□∀x(Hx → Mx)$ exigerait $Hh → Mh$ en $w2$, qui y est fausse.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "la nécessité doit porter sur le lien",
+          t: "« Tout homme est nécessairement mortel » paraît la lecture la plus forte ; elle ne suffit pas. Pour conclure d'une possibilité, il faut que la nécessité porte sur le **lien** entre être un homme et être mortel ($□(Hx → Mx)$, nécessité de la conséquence), non sur la mortalité des hommes actuels ($Hx → □Mx$, nécessité du conséquent). C'est la distinction médiévale présentée au chapitre « Nécessaire, possible, contingent » (section « De dicto et de re »), et celle qui défait le fatalisme (chapitre « Les arguments modaux »).",
+        },
+        {
+          b: "rem",
+          titre: "supposer, affirmer",
+          t: "Rappel : « supposons qu'Héraclès soit un homme » n'affirme rien, alors que « tout homme est mortel », dit comme une loi, affirme un lien nécessaire. Cette distinction, et les deux sens du mot « hypothétique », sont présentés au chapitre « Nécessaire, possible, contingent » (section « De dicto et de re », remarque « affirmer un conditionnel, poser une hypothèse »). Au premier ordre, la loi affirmée se lit $∀x□(Hx → Mx)$ ou $□∀x(Hx → Mx)$ : c'est exactement la majeure dont l'argument d'Héraclès a besoin. Et ce qu'on tire d'une supposition ne s'affirme, l'hypothèse déchargée, que sous la forme d'un conditionnel (règle →I).",
+        },
+        {
+          b: "retenir",
+          titre: "à retenir sur les syllogismes modaux",
+          t: [
+            "Pour tirer une possibilité d'une possibilité, la majeure doit être nécessaire, et la nécessité doit porter sur le lien : $□∀x(Hx → Mx)$ ou $∀x□(Hx → Mx)$, non $∀x(Hx → □Mx)$.",
+            "Ces validités supposent des domaines constants, ou que l'objet existe là où il a la propriété.",
+          ],
         },
         {
           b: "h",
@@ -636,7 +857,7 @@ export const premierOrdre: Chapitre = {
       type: "vraifaux",
       affirmation: "De « tous les chats sont des mammifères » (simple vérité de fait) et « il est possible que Tom soit un chat », on peut conclure « il est possible que Tom soit un mammifère ».",
       juste: false,
-      pourquoi: "Un monde accessible peut contenir Tom comme chat non mammifère, la première prémisse n'étant vraie que dans le monde réel. Avec $□∀x(Cx → Mx)$, la conclusion suivrait.",
+      pourquoi: "Un monde accessible peut contenir Tom comme chat non mammifère, la première prémisse n'étant vraie que dans le monde réel. Avec $□∀x(Cx → Mx)$ et des domaines constants, la conclusion suivrait.",
       l: "modale-po",
     },
     {
@@ -1066,6 +1287,243 @@ export const premierOrdre: Chapitre = {
         { t: "En niant que le cycliste existe.", pourquoi: "La théorie ne nie pas l'existence de l'individu." },
         { t: "En affirmant que toute propriété est essentielle.", pourquoi: "Ce serait un effondrement des modalités, non la position de Lewis." },
         { t: "En rendant l'identité nécessaire.", pourquoi: "Lewis la rend plutôt, dans certains cas, contingente." },
+      ],
+    },
+    // Les domaines, pas à pas.
+    {
+      id: "o51",
+      niveau: 2,
+      notions: ["domaines", "existence"],
+      type: "vraifaux",
+      affirmation: "En un monde $w$, $∃xFx$ peut être vraie grâce à un objet qui n'existe que dans un autre monde.",
+      juste: false,
+      pourquoi: "Le quantificateur ne parcourt que le domaine du monde où l'on évalue : il faut un objet de $D(w)$ qui soit $F$ en $w$. Un objet d'un autre monde ne compte pas, même si les constantes, elles, peuvent le nommer partout.",
+    },
+    {
+      id: "o50",
+      niveau: 3,
+      notions: ["domaines", "existence"],
+      type: "qcm",
+      question: "Reprends l'exemple d'Ali, Béa et Chloé : $w1$ voit $w2$, *D(w1) = {Ali, Béa}*, *D(w2) = {Béa, Chloé}*, et $a$, $b$, $c$ les désignent. Laquelle de ces formules est vraie en $w1$ ?",
+      options: [
+        { t: "$◇∃y(y = c)$", juste: true, pourquoi: "Chloé existe en $w2$, que $w1$ voit : il est possible qu'elle existe." },
+        { t: "$∃x◇(x = c)$", pourquoi: "Il faudrait un objet de *D(w1)* qui pourrait être Chloé. Ali et Béa ne sont Chloé dans aucun monde : la formule est fausse. C'est la différence entre « il pourrait exister » et « il existe quelque chose qui pourrait être »." },
+        { t: "$∀x□∃y(y = x)$", pourquoi: "Ali existe en $w1$ mais pas en $w2$ : $□∃y(y = a)$ est fausse, donc la formule aussi." },
+        { t: "$□∃y(y = a)$", pourquoi: "Ali n'existe pas en $w2$, le seul monde vu : cette nécessité est fausse." },
+      ],
+    },
+    // Barcan, pas à pas.
+    {
+      id: "o53",
+      niveau: 2,
+      notions: ["barcan", "domaines"],
+      type: "qcm",
+      question: "Dans l'exemple des jouets, qu'est-ce qui fait échouer la formule de Barcan ?",
+      options: [
+        { t: "Un jouet en plastique existe dans un monde possible, sans exister dans le nôtre.", juste: true, pourquoi: "Le quantificateur de $∀x□Fx$ n'a vu que les jouets d'ici ; le jouet nouveau échappe à la condition, et $□∀xFx$ est fausse." },
+        { t: "Le jouet en bois aurait pu être en plastique.", pourquoi: "Non : dans l'exemple, chaque jouet existant est nécessairement en bois. C'est ce qui rend l'antécédent vrai." },
+        { t: "Un jouet disparaît dans le monde possible.", pourquoi: "Une disparition fait échouer la converse, CBF ; ici, rien ne disparaît." },
+        { t: "La relation d'accessibilité n'est pas réflexive.", pourquoi: "La réflexivité ne joue aucun rôle ici : tout tient aux domaines." },
+      ],
+    },
+    {
+      id: "o52",
+      niveau: 4,
+      notions: ["barcan-conv", "existence"],
+      type: "vraifaux",
+      affirmation: "Avec les règles classiques des quantificateurs, CBF entraîne $∀x□∃y(y = x)$ : rien de ce qui existe n'aurait pu ne pas exister.",
+      juste: true,
+      pourquoi: "On applique CBF à la formule $∃y(y = x)$ : $□∀x∃y(y = x) → ∀x□∃y(y = x)$. L'antécédent est une thèse nécessitée ; le modus ponens donne la conclusion. C'est pourquoi qui refuse l'existence nécessaire de toute chose doit refuser CBF, et donc l'instanciation classique.",
+    },
+    // Désignateurs rigides, pas à pas.
+    {
+      id: "o54",
+      niveau: 2,
+      notions: ["rigides"],
+      type: "vraifaux",
+      affirmation: "Si « Aristote » est un désignateur rigide, alors Aristote a toutes ses propriétés nécessairement.",
+      juste: false,
+      pourquoi: "La rigidité concerne le nom, non la chose : le nom désigne le même homme dans tous les mondes, et cet homme a, selon les mondes, des propriétés différentes (il aurait pu ne pas être précepteur d'Alexandre).",
+    },
+    {
+      id: "o55",
+      niveau: 4,
+      notions: ["rigides"],
+      type: "qcm",
+      question: "Un terme désigne son objet dans tous les mondes, même ceux où l'objet n'existe pas. Comment Nathan Salmon nomme-t-il cette rigidité ?",
+      options: [
+        { t: "Obstinée.", juste: true, pourquoi: "C'est le cas des constantes de ce chapitre, qui désignent leur objet en tout monde." },
+        { t: "Persistante.", pourquoi: "Un terme persistant ne désigne rien là où l'objet n'existe pas." },
+        { t: "Forte, au sens de Kripke.", pourquoi: "Kripke dit « fortement rigide » le désignateur rigide d'un objet qui existe nécessairement : c'est une autre distinction." },
+        { t: "Non rigide.", pourquoi: "Le terme désigne toujours le même objet : il est rigide." },
+      ],
+    },
+    // Le nécessaire a posteriori.
+    {
+      id: "o56",
+      niveau: 2,
+      notions: ["a-posteriori"],
+      type: "vraifaux",
+      affirmation: "Une vérité nécessaire peut toujours être connue sans recourir à l'expérience.",
+      juste: false,
+      pourquoi: "« Hespérus est Phosphorus » est nécessaire, mais on l'a apprise par l'observation du ciel. Nécessaire et a priori sont deux notions distinctes : l'une dit comment une chose est vraie, l'autre comment on la sait.",
+    },
+    {
+      id: "o57",
+      niveau: 3,
+      notions: ["a-posteriori", "identite-necessaire"],
+      type: "qcm",
+      question: "Dans l'argument de Kripke ($a = b → □ a = b$ ; $a = b$ ; donc $□ a = b$, avec $a$ : Hespérus, $b$ : Phosphorus), quelle prémisse est connue a posteriori ?",
+      options: [
+        { t: "$a = b$", juste: true, pourquoi: "C'est un fait d'astronomie, établi par l'observation. Comme la conclusion n'est connue qu'à travers lui, elle est connue a posteriori." },
+        { t: "$a = b → □ a = b$", pourquoi: "C'est une instance de la nécessité de l'identité, thèse de la logique : elle est connue a priori." },
+        { t: "Aucune des deux.", pourquoi: "La seconde vient de l'observation : sans elle, rien ne dit que les deux noms désignent le même astre." },
+        { t: "Les deux.", pourquoi: "La première est une thèse de la logique, démontrable sans regarder le ciel." },
+      ],
+    },
+    {
+      id: "o58",
+      niveau: 4,
+      notions: ["a-posteriori", "descriptions", "rigides"],
+      type: "qcm",
+      question: "Pourquoi l'argument de Kripke ne montre-t-il pas que « l'astre qui paraît le soir est l'astre qui paraît le matin » est nécessaire ?",
+      options: [
+        { t: "Parce que ce sont des descriptions, non rigides : en lecture de dicto, le conditionnel « s'ils sont identiques, ils le sont nécessairement » n'est plus garanti.", juste: true, pourquoi: "Un autre astre aurait pu paraître le soir : l'identité entre les deux descriptions est contingente. Le schéma ne vaut que pour des désignateurs rigides." },
+        { t: "Parce que l'astronomie n'est pas certaine.", pourquoi: "La question n'est pas la certitude de l'observation, mais la forme logique des termes." },
+        { t: "Parce que l'identité n'est jamais nécessaire.", pourquoi: "Entre désignateurs rigides, elle l'est : c'est une thèse de la logique modale du premier ordre." },
+        { t: "Parce que la prémisse $a = b$ est fausse.", pourquoi: "Elle est vraie : Hespérus est bien Phosphorus. Le problème vient des descriptions." },
+      ],
+    },
+    // Deux dimensions.
+    {
+      id: "o59",
+      niveau: 3,
+      notions: ["deux-dimensions"],
+      type: "qcm",
+      question: "« Je suis ici maintenant » est :",
+      options: [
+        { t: "vraie dans tout contexte où on la dit, mais contingente.", juste: true, pourquoi: "Le contexte fixe « je », « ici », « maintenant » de façon qu'elle soit vraie ; mais ce qu'elle dit aurait pu être faux : j'aurais pu être ailleurs à ce moment." },
+        { t: "nécessaire.", pourquoi: "Ce qu'elle dit est contingent : la personne aurait pu se trouver ailleurs. Vraie dans tout contexte n'est pas nécessaire." },
+        { t: "parfois fausse quand on la dit.", pourquoi: "Impossible : dite par quelqu'un, à un endroit et un moment, elle désigne ce locuteur, ce lieu et ce moment." },
+        { t: "ni vraie ni fausse.", pourquoi: "Une fois le contexte donné, elle a un contenu, qui est vrai ou faux en chaque monde." },
+      ],
+    },
+    {
+      id: "o60",
+      niveau: 4,
+      notions: ["deux-dimensions"],
+      type: "qcm",
+      question: "Dans la sémantique à deux dimensions, quand *@p* est-elle vraie au couple *(u, w)* (monde pris pour actuel $u$, monde d'évaluation $w$) ?",
+      options: [
+        { t: "Quand *p* est vraie en $u$.", juste: true, pourquoi: "« Actuellement » ramène au monde pris pour actuel, quel que soit le monde où l'on évalue." },
+        { t: "Quand *p* est vraie en $w$.", pourquoi: "Ce serait la clause de *p* seule : *@* ne regarde pas le monde d'évaluation." },
+        { t: "Quand *p* est vraie dans tous les mondes.", pourquoi: "C'est la clause de *□p*, non de *@p*." },
+        { t: "Quand *p* est vraie dans un monde accessible depuis $w$.", pourquoi: "C'est la clause de *◇p* dans un modèle de Kripke." },
+      ],
+    },
+    {
+      id: "o61",
+      niveau: 5,
+      notions: ["deux-dimensions", "a-posteriori"],
+      type: "vraifaux",
+      affirmation: "Dans la logique des démonstratifs de Kaplan, comme en logique modale ordinaire, toute formule valide est nécessaire.",
+      juste: false,
+      pourquoi: "« Je suis ici maintenant » y est valide (vraie dans tout contexte) sans être nécessaire : la règle de nécessitation échoue. De même, *@p → p* est vraie sur toute la diagonale, alors que *□(@p → p)* ne l'est pas.",
+    },
+    // Que sont les mondes possibles ?
+    {
+      id: "o63",
+      niveau: 2,
+      notions: ["mondes-nature"],
+      type: "qcm",
+      question: "Pour David Lewis, que veut dire « actuel » ?",
+      options: [
+        { t: "C'est un mot indexical, comme « ici » : chaque monde est actuel pour ses propres habitants.", juste: true, pourquoi: "Notre monde n'a pas de privilège absolu : il est actuel pour nous, comme « ici » désigne le lieu de celui qui parle." },
+        { t: "C'est le seul monde qui existe vraiment.", pourquoi: "C'est la thèse des actualistes ; pour Lewis, tous les mondes existent au même titre." },
+        { t: "C'est l'ensemble des propositions vraies.", pourquoi: "Cela rappelle les « romans de monde » d'Adams, une théorie ersatz que Lewis rejette." },
+        { t: "C'est le monde qui a été créé.", pourquoi: "Lewis ne définit pas l'actualité ainsi : il en fait une affaire de point de vue." },
+      ],
+    },
+    {
+      id: "o64",
+      niveau: 3,
+      notions: ["mondes-nature"],
+      type: "qcm",
+      question: "Qu'est-ce qu'un monde possible pour Plantinga ?",
+      options: [
+        { t: "Un état de choses possible maximal : pour tout état de choses, il l'inclut ou l'exclut.", juste: true, pourquoi: "C'est une entité abstraite, qui existe dans notre monde ; le monde actuel est celui de ces états de choses qui a lieu." },
+        { t: "Un univers concret, aussi réel que le nôtre.", pourquoi: "C'est le réalisme modal de Lewis, que Plantinga rejette." },
+        { t: "Une recombinaison des éléments du monde actuel.", pourquoi: "C'est la théorie combinatoire d'Armstrong." },
+        { t: "L'ensemble des contreparties d'un objet.", pourquoi: "Les contreparties sont des objets de mondes différents, non des mondes." },
+      ],
+    },
+    {
+      id: "o65",
+      niveau: 3,
+      notions: ["mondes-nature"],
+      type: "vraifaux",
+      affirmation: "Selon Lewis, l'ersatzisme parvient à définir le possible sans aucune notion modale.",
+      juste: false,
+      pourquoi: "C'est son objection : pour dire quels ensembles de propositions (ou quels états de choses) forment des mondes, il faut parler d'ensembles « cohérents » ou d'états « possibles ». La modalité est supposée, non réduite. Le réalisme modal, lui, prétend la réduire à une quantification sur des mondes concrets.",
+    },
+    {
+      id: "o66",
+      niveau: 4,
+      notions: ["mondes-nature"],
+      type: "qcm",
+      question: "Qui tient qu'un monde possible est une manière dont les choses auraient pu être, une propriété que le monde aurait pu avoir, dont une seule est exemplifiée ?",
+      options: [
+        { t: "Robert Stalnaker.", juste: true, pourquoi: "C'est sa thèse de « Possible Worlds » (1976) : un réalisme modéré, qui admet ces manières d'être sans admettre des univers parallèles." },
+        { t: "David Lewis.", pourquoi: "Pour Lewis, les mondes sont des univers concrets, non des propriétés." },
+        { t: "David Armstrong.", pourquoi: "Armstrong fait des possibles des recombinaisons d'éléments actuels." },
+        { t: "W. V. O. Quine.", pourquoi: "Quine se méfie de la modalité de re et ne défend aucune théorie de ce genre." },
+      ],
+    },
+    // Héraclès.
+    {
+      id: "o68",
+      niveau: 3,
+      notions: ["heracles", "de-re-dicto"],
+      type: "vraifaux",
+      affirmation: "« Tout homme est nécessairement mortel », lu de re ($∀x(Hx → □Mx)$), suffit pour tirer de « il est possible qu'Héraclès soit un homme » qu'il est possible qu'il soit mortel.",
+      juste: false,
+      pourquoi: "La majeure ne parle que de ceux qui sont des hommes dans notre monde ; Héraclès n'en est pas un, et rien n'est dit de lui. Le contre-modèle : $w1$ voit $w2$, Héraclès homme en $w2$ seulement, mortel nulle part.",
+    },
+    {
+      id: "o67",
+      niveau: 4,
+      notions: ["heracles", "de-re-dicto", "barcan"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Avec des domaines constants, lesquelles de ces majeures rendent valide l'argument « majeure ; $◇Hh$ ; donc $◇Mh$ » ?",
+      options: [
+        { t: "$□∀x(Hx → Mx)$", juste: true, pourquoi: "De dicto : dans le monde où Héraclès est un homme, la majeure vaut aussi, et il y est mortel." },
+        { t: "$∀x□(Hx → Mx)$", juste: true, pourquoi: "Appliquée à $h$, elle donne $□(Hh → Mh)$ ; avec $◇Hh$, K donne $◇Mh$. Avec des domaines constants, elle équivaut à la lecture de dicto." },
+        { t: "$∀x(Hx → □Mx)$", pourquoi: "Elle ne parle que des hommes actuels ; Héraclès n'en est pas un, donc elle ne dit rien de lui." },
+        { t: "$∀x(Hx → Mx)$", pourquoi: "Une vérité de fait, valable dans notre monde seulement : un monde possible peut contenir un Héraclès homme et immortel." },
+      ],
+    },
+    {
+      id: "o69",
+      niveau: 5,
+      notions: ["heracles", "domaines", "existence"],
+      type: "vraifaux",
+      affirmation: "Avec des domaines variables et la convention de ce chapitre, même la majeure de dicto $□∀x(Hx → Mx)$ ne suffit plus, si Héraclès peut être un homme dans un monde où il n'existe pas.",
+      juste: true,
+      pourquoi: "Le $∀$ d'un monde ne parcourt que ceux qui y existent : si Héraclès est homme en $w2$ sans être dans *D(w2)*, la majeure ne le concerne pas en $w2$, et il peut y être immortel. Il faut des domaines constants, ou l'actualisme sérieux (pas de propriété là où l'on n'existe pas).",
+    },
+    // Héraclès, sous forme de preuve.
+    {
+      id: "o72",
+      niveau: 3,
+      notions: ["heracles"],
+      type: "qcm",
+      question: "Dans une preuve, on suppose « Héraclès est un homme » et l'on en tire « Héraclès est mortel ». Que peut-on affirmer une fois l'hypothèse déchargée ?",
+      options: [
+        { t: "Si Héraclès est un homme, alors il est mortel.", juste: true, pourquoi: "C'est la règle →I : ce qu'on a tiré d'une hypothèse s'affirme sous la forme d'un conditionnel." },
+        { t: "Héraclès est mortel.", pourquoi: "Ce n'était vrai que sous l'hypothèse ; l'hypothèse déchargée, il ne reste que le conditionnel." },
+        { t: "Héraclès est un homme.", pourquoi: "On l'avait seulement supposé : la décharge ne l'affirme pas." },
+        { t: "Nécessairement, Héraclès est mortel.", pourquoi: "Rien dans la preuve ne donne une nécessité : il faudrait, par exemple, que le raisonnement se fasse dans une boîte stricte." },
       ],
     },
   ],

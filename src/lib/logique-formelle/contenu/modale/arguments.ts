@@ -607,7 +607,7 @@ export const arguments_: Chapitre = {
       type: "vraifaux",
       affirmation: "Si le motif de l'agent nécessite l'acte, l'agent n'a aucun choix.",
       juste: false,
-      pourquoi: "La nécessité est conditionnelle (sachant le motif), non absolue : c'est la lecture d'al-Kirmānī, où le choix demeure. Formellement, $□(M → A)$ n'entraîne pas $M → □A$ : l'acte suit du motif dans chaque monde accessible, sans être nécessaire par lui-même.",
+      pourquoi: "La nécessité est conditionnelle (sachant le motif), non absolue : c'est la lecture d'al-Kirmānī, où le choix demeure (voir le chapitre « Al-Ījī : kasb, motif et responsabilité » du domaine « Philosophie de la nature », espace Philosophie). Formellement, $□(M → A)$ n'entraîne pas $M → □A$ : l'acte suit du motif dans chaque monde accessible, sans être nécessaire par lui-même.",
     },
     {
       id: "a27",

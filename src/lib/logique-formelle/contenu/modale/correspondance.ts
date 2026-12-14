@@ -29,6 +29,18 @@ const reflexifVal: ModeleSaisi = {
   relations: { "": [["w1", "w1"], ["w1", "w2"], ["w2", "w2"], ["w2", "w3"], ["w3", "w3"]] },
   valuation: { p: ["w1", "w2"] },
 };
+/** T en un monde : w1 et w3 se voient, w2 et w4 non (le cadre n'est pas réflexif). */
+const localT: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3", "w4"],
+  relations: { "": [["w1", "w1"], ["w1", "w2"], ["w2", "w3"], ["w3", "w3"], ["w3", "w1"], ["w4", "w2"]] },
+  valuation: { p: ["w1", "w3"] },
+};
+/** Pour l'exercice : seul w2 se voit. */
+const localTEx: ModeleSaisi = {
+  mondes: ["w1", "w2", "w3"],
+  relations: { "": [["w1", "w2"], ["w2", "w2"], ["w2", "w3"], ["w3", "w1"]] },
+  valuation: { p: ["w2"] },
+};
 
 export const correspondance: Chapitre = {
   id: "correspondance",
@@ -49,6 +61,7 @@ export const correspondance: Chapitre = {
     { id: "mckinsey", nom: "La formule de McKinsey : sans correspondant du premier ordre" },
     { id: "fonctionnelle", nom: "◇p ↔ □p et les relations fonctionnelles" },
     { id: "modele-cadre", nom: "Vraie dans un modèle, valide sur un cadre : le modèle à un monde non réflexif" },
+    { id: "corr-locale", nom: "T en un monde : la boucle suffit, sans réflexivité du cadre" },
   ],
   sections: [
     {
@@ -61,15 +74,12 @@ export const correspondance: Chapitre = {
         },
         {
           b: "p",
-          t: "La validité dont il est question ici est la validité **sur un cadre** (pour toute valuation), telle que « La sémantique de Kripke » l'a définie : un axiome parle du **cadre**, jamais d'un modèle isolé.",
+          t: "La validité dont il est question ici est la validité **sur un cadre** (pour toute valuation), telle que « La sémantique de Kripke » l'a définie : un axiome parle du **cadre**, jamais d'un modèle isolé. Dans tout le chapitre, un cadre *(W, R)* est un ensemble de mondes *W* muni d'une relation *R*, et *wRv* se lit « w voit v », ou « v est accessible depuis w ».",
         },
         {
-          b: "ex",
-          titre: "un modèle à un monde non réflexif où □p → p est vraie",
-          t: [
-            "Prends un cadre à un seul monde $w$, sans aucune flèche (il n'est donc pas réflexif), et un modèle où $p$ est vraie en $w$. Alors $□p$ est vraie en $w$ (par vacuité) et $□p → p$ l'est aussi : la formule T est vraie dans ce modèle, bien que le cadre ne soit pas réflexif.",
-            "Elle est pourtant fausse dans un autre modèle sur le même cadre, où $p$ est fausse en $w$ : $□p$ y est vraie par vacuité et $p$ fausse. C'est pourquoi T n'est pas valide sur ce cadre, et que la correspondance se lit « valide sur le cadre » et jamais « vraie dans un modèle ».",
-          ],
+          b: "rem",
+          titre: "rappel : vraie dans un modèle, valide sur un cadre",
+          t: "Une formule peut être vraie dans un modèle sans être valide sur son cadre (voir « La sémantique de Kripke », section « Validité : modèle, cadre, classe de cadres »). Avec un seul monde $w$ sans flèche, $□p → p$ est vraie si $p$ est vraie en $w$ ($□p$ l'est à vide), fausse si $p$ y est fausse : elle n'est pas valide sur ce cadre, qui n'est pas réflexif. La correspondance se lit donc toujours « valide sur le cadre », jamais « vraie dans un modèle ».",
         },
         {
           b: "def",
@@ -85,6 +95,28 @@ export const correspondance: Chapitre = {
         },
         {
           b: "h",
+          t: "Pourquoi chaque axiome demande sa propriété",
+        },
+        {
+          b: "p",
+          t: "L'idée avant les preuves. $□p$ dit : « $p$ est vraie dans tous les mondes que je vois », mes voisins. Chaque axiome demande de retrouver ailleurs ce que $□p$ garantit chez mes voisins ; la propriété de la relation dit justement où le retrouver.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "T, $□p → p$ : la réflexivité", t: "Pour passer de « $p$ chez tous mes voisins » à « $p$ ici », il faut que je sois l'un de mes voisins, que je me voie moi-même : comme un sondeur qui se compte parmi les personnes interrogées." },
+            { titre: "D, $□p → ◇p$ : la sérialité", t: "Pour passer de « $p$ chez tous mes voisins » à « $p$ chez au moins un voisin », il faut avoir au moins un voisin. Sans voisin, « tous mes voisins » ne désigne personne, et $□p$ est vraie à vide." },
+            { titre: "4, $□p → □□p$ : la transitivité", t: "$□□p$ parle des voisins de mes voisins. Pour que $□p$ les atteigne, il faut qu'ils soient aussi mes voisins, comme les ancêtres de mes ancêtres sont mes ancêtres." },
+            { titre: "B, $p → □◇p$ : la symétrie", t: "Si chacun de mes voisins me voit, comme dans « être voisin de » (si tu es mon voisin, je suis le tien), chacun voit un monde où $p$ est vraie : le mien." },
+            { titre: "5, $◇p → □◇p$ : l'euclidianité", t: "$◇p$ : l'un de mes voisins a $p$. Si mes voisins se voient tous entre eux, et chacun lui-même, comme les joueurs d'une équipe que je regarde depuis la tribune (ils se voient, sans forcément me voir), chacun voit celui qui a $p$." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Les preuves qui suivent disent la même chose avec précision, et dans les deux sens : la propriété suffit (c'est l'idée ci-dessus) ; si elle manque, on construit une valuation qui falsifie l'axiome.",
+        },
+        {
+          b: "h",
           t: "La valuation minimale",
         },
         {
@@ -95,13 +127,13 @@ export const correspondance: Chapitre = {
           b: "ex",
           titre: "la densité par la valuation minimale",
           t: [
-            "Soit la formule $□□p → □p$, qu'on suppose valide sur un cadre où *wRv*. Pour montrer qu'il existe un $u$ avec *wRu* et *uRv*, raisonne par l'absurde : suppose qu'il n'y en ait aucun, et donne à $p$ pour extension *W ∖ {v}*, tous les mondes sauf $v$.",
-            "Alors $□□p$ est vraie en $w$ : un successeur d'un successeur de $w$ ne peut pas être $v$. Mais $□p$ est fausse en $w$, car $v$ est un successeur de $w$ où $p$ est fausse. L'axiome est falsifié : l'hypothèse était absurde.",
+            "Soit la formule $□□p → □p$, qu'on suppose valide sur un cadre où *wRv*. Pour montrer qu'il existe un $u$ avec *wRu* et *uRv*, donne à $p$ la plus petite extension qui rend l'antécédent $□□p$ vrai en $w$ : l'ensemble des mondes atteints depuis $w$ en deux pas, *V(p) = {z : il existe u tel que wRu et uRz}*.",
+            "Alors $□□p$ est vraie en $w$, par construction. Comme la formule est valide, $□p$ l'est aussi : $p$ est vraie en $v$, qui est un successeur de $w$. Donc $v$ est atteint en deux pas : il existe $u$ tel que *wRu* et *uRv*. C'est la densité.",
           ],
         },
         {
           b: "p",
-          t: "Cette méthode évite de chercher un contre-modèle à la main : on instancie la variable une fois, et la propriété tombe. Les preuves de T, D, 4, B et 5 ci-dessous sont écrites sous forme de contraposée, mais disent la même chose ; celle de T donne ainsi à $p$ tous les mondes sauf $w$.",
+          t: "Cette méthode évite de chercher un contre-modèle à la main : on instancie la variable une fois, et la propriété tombe. Les preuves de T, D, 4, B et 5 ci-dessous sont écrites sous forme de contraposée : on suppose la propriété en défaut et l'on choisit une valuation qui isole le défaut (pour T, $p$ vraie partout sauf en $w$). Les deux méthodes mènent au même résultat.",
         },
       ],
     },
@@ -111,13 +143,13 @@ export const correspondance: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les propriétés des relations (réflexive, sérielle, symétrique, transitive, euclidienne, dense, convergente…), avec leur écriture du premier ordre, ont été présentées dans « La sémantique de Kripke » : elles sont toutes **du premier ordre**. Elles ne sont pas indépendantes, et certaines des correspondances qu'on va démontrer en cachent d'autres. Outre les liens déjà démontrés (réflexive et euclidienne : équivalence ; symétrique et transitive : euclidienne), en voici trois, qui serviront.",
+          t: "Les propriétés des relations (réflexive, sérielle, symétrique, transitive, euclidienne, dense, convergente…), avec leur écriture du premier ordre, ont été présentées dans « La sémantique de Kripke » : elles sont toutes **du premier ordre**. Elles ne sont pas indépendantes, et certaines des correspondances qu'on va démontrer en cachent d'autres. Outre les liens déjà démontrés (réflexive : sérielle ; réflexive et euclidienne : équivalence ; symétrique et transitive : euclidienne), en voici trois, qui serviront.",
         },
         {
           b: "thm",
           nom: "trois implications entre propriétés",
           t: [
-            "(1) Toute relation réflexive est sérielle et dense.",
+            "(1) Toute relation réflexive est dense.",
             "(2) Toute relation symétrique est convergente.",
             "(3) Toute relation symétrique et euclidienne est transitive.",
           ],
@@ -147,6 +179,23 @@ export const correspondance: Chapitre = {
           modele: { mondes: ["w1", "w2"], relations: { "": [["w1", "w2"], ["w2", "w2"]] }, valuation: { p: ["w2"] } },
           formules: ["□p", "p", "□p → p"],
           legende: "Le monde $w1$ ne se voit pas lui-même. La valuation « $p$ partout sauf en $w1$ » rend $□p$ vraie en $w1$ et $p$ fausse.",
+        },
+        {
+          b: "thm",
+          nom: "T en un monde : la boucle suffit",
+          t: "Soit un cadre et un monde $w$ de ce cadre. La formule $□p → p$ est vraie en $w$ pour toute valuation si et seulement si $w$ se voit lui-même. Les autres mondes n'y sont pour rien : le cadre peut ne pas être réflexif.",
+          preuve: "Si *wRw*, la vérité de $□p$ en $w$ donne celle de $p$ en $w$, quelle que soit la valuation. Si $w$ ne se voit pas, la valuation « $p$ partout sauf en $w$ » rend $□p$ vraie et $p$ fausse en $w$ : c'est la preuve précédente, restreinte à ce seul monde.",
+        },
+        {
+          b: "p",
+          t: "Dans un cadre qui n'est pas réflexif, T peut donc être vraie en certains mondes, et même dans tous les mondes d'un modèle : dans ceux qui se voient, quoi qu'il arrive ; dans les autres, selon la valuation. Ce qui assure la vérité de T en $w$, c'est la boucle *wRw*, non la réflexivité de tout le cadre. La réflexivité n'est exigée que pour la validité sur le cadre entier : il faut alors une boucle en **chaque** monde.",
+        },
+        {
+          b: "kripke",
+          modele: localT,
+          formules: ["□p", "p", "□p → p"],
+          titre: "T vraie dans trois mondes d'un cadre non réflexif",
+          legende: "$w1$ et $w3$ se voient : T y est vraie, quelle que soit la valuation. $w4$ ne se voit pas : T n'y est vraie que parce que $□p$ y est fausse ($w2$ rejette $p$). $w2$ ne se voit pas, et cette valuation y rend $□p$ vraie et $p$ fausse.",
         },
         {
           b: "p",
@@ -262,12 +311,29 @@ export const correspondance: Chapitre = {
           ],
         },
         {
+          b: "histoire",
+          titre: "d'où vient la théorie de la correspondance",
+          t: "Kripke (1963) associe déjà T, B, S4 et S5 à la réflexivité, à la symétrie et à la transitivité. Lemmon et Scott, dans des notes de 1966 publiées en 1977, donnent une formule générale à quatre paramètres, dont D, T, B, 4, 5 et .2 sont des cas particuliers, avec la propriété qui lui correspond. Segerberg (1971) systématise les résultats de complétude ; Sahlqvist (1975), puis van Benthem (1976), font de la correspondance une théorie générale.",
+        },
+        {
           b: "h",
           t: "Sahlqvist et les limites du premier ordre",
         },
         {
           b: "p",
-          t: "Ces correspondances ne tombent pas du ciel. Le **théorème de Sahlqvist** (1975) dit que toute formule d'une certaine forme syntaxique, dite **de Sahlqvist**, a un correspondant du premier ordre que l'on calcule mécaniquement par la valuation minimale, et que le système K plus ces formules est complet pour la classe de cadres correspondante. Une formule de Sahlqvist est une implication $φ → ψ$ où $ψ$ est **positive** (aucune variable n'est sous une négation) et où $φ$ est construite, à l'aide de $∧$, $∨$ et $◇$, à partir de $⊥$, $⊤$, d'atomes précédés d'un nombre quelconque de $□$ et de formules **négatives** (qui sont les négations de formules positives). T, D, B, 4, 5, la densité, la confluence, $p → □p$ et .3 en font partie.",
+          t: "Ces correspondances ne tombent pas du ciel. Le **théorème de Sahlqvist** (1975) dit que toute formule d'une certaine forme syntaxique, dite **de Sahlqvist**, a un correspondant du premier ordre que l'on calcule mécaniquement par la valuation minimale, et que le système K plus ces formules est complet, et même fortement complet, pour la classe de cadres correspondante : les formules de Sahlqvist sont **canoniques** (voir « Correction, complétude, décidabilité », section « Compléter les extensions : la canonicité »). Une formule de Sahlqvist est une implication $φ → ψ$ où $ψ$ est **positive** (aucune variable n'est sous une négation) et où $φ$ est construite, à l'aide de $∧$, $∨$ et $◇$, à partir de $⊥$, $⊤$, d'atomes précédés d'un nombre quelconque de $□$ et de formules **négatives** (qui sont les négations de formules positives). T, D, B, 4, 5, la densité, la confluence, $p → □p$ et .3 en font partie.",
+        },
+        {
+          b: "ex",
+          titre: "l'algorithme de Sahlqvist pas à pas : la confluence",
+          t: [
+            "Prends $◇□p → □◇p$, l'axiome .2. On cherche la condition sur $R$ qui la rend vraie en un monde $w$, pour toute valuation.",
+            "1. L'antécédent $◇□p$ est vrai en $w$ quand il existe un monde $v$, avec *wRv*, où $□p$ est vraie, c'est-à-dire où $p$ est vraie dans tous les successeurs de $v$.",
+            "2. La valuation minimale : la plus petite extension de $p$ qui rend cet antécédent vrai est l'ensemble des successeurs de $v$, *V(p) = {z : vRz}*.",
+            "3. Avec cette valuation, le conséquent $□◇p$ demande : pour tout $u$ tel que *wRu*, il existe $z$ tel que *uRz* et $p$ vraie en $z$, c'est-à-dire *vRz*.",
+            "4. On lit la condition : si *wRv* et *wRu*, il existe $z$ tel que *vRz* et *uRz*. C'est la confluence.",
+            "5. Pourquoi la valuation minimale suffit : le conséquent est positif, donc il reste vrai quand $p$ devient vraie dans plus de mondes. Toute valuation qui rend l'antécédent vrai contient la valuation minimale ; si la condition vaut pour celle-ci, elle vaut pour toutes. Sur un cadre confluent, la formule est donc valide ; sur un cadre qui ne l'est pas, la valuation minimale la falsifie.",
+          ],
         },
         {
           b: "p",
@@ -812,6 +878,86 @@ export const correspondance: Chapitre = {
         { t: "L'axiome 5, $◇p → □◇p$.", pourquoi: "C'est une formule de Sahlqvist : elle correspond à l'euclidianité." },
         { t: "L'axiome T, $□p → p$.", pourquoi: "Formule de Sahlqvist : réflexivité." },
         { t: "L'axiome .2, $◇□p → □◇p$.", pourquoi: "Formule de Sahlqvist : confluence." },
+      ],
+    },
+    {
+      id: "c69",
+      niveau: 2,
+      notions: ["corr-4", "preuve-corr"],
+      type: "qcm",
+      question: "Pourquoi l'axiome 4, $□p → □□p$, demande-t-il la transitivité ?",
+      options: [
+        { t: "Parce que $□□p$ parle des voisins de mes voisins, que $□p$ n'atteint que s'ils sont aussi mes voisins.", juste: true, pourquoi: "$□p$ garantit $p$ chez mes voisins seulement ; pour que les voisins de mes voisins l'aient aussi, il faut que tout trajet de deux pas soit raccourci en un pas : c'est la transitivité." },
+        { t: "Parce que $□p$ doit valoir dans le monde de départ lui-même.", pourquoi: "C'est l'idée de T, qui demande la réflexivité : le monde doit se compter parmi ses voisins." },
+        { t: "Parce qu'il faut avoir au moins un voisin.", pourquoi: "C'est la sérialité, qui correspond à D." },
+        { t: "Parce que mes voisins doivent me voir.", pourquoi: "C'est la symétrie, qui correspond à B." },
+      ],
+    },
+    {
+      id: "c70",
+      niveau: 2,
+      notions: ["corr-5", "preuve-corr"],
+      type: "qcm",
+      question: "Pourquoi l'axiome 5, $◇p → □◇p$, demande-t-il l'euclidianité ?",
+      options: [
+        { t: "Parce que le voisin qui a $p$ doit être vu de tous mes autres voisins.", juste: true, pourquoi: "$◇p$ fournit un voisin où $p$ est vraie ; $□◇p$ demande que chacun de mes voisins voie un tel monde. Si deux mondes vus d'un même monde se voient toujours, c'est gagné : c'est l'euclidianité." },
+        { t: "Parce que je dois me voir moi-même.", pourquoi: "C'est la réflexivité, qui correspond à T." },
+        { t: "Parce que les voisins de mes voisins doivent être mes voisins.", pourquoi: "C'est la transitivité, qui correspond à 4." },
+        { t: "Parce que mes voisins doivent me voir.", pourquoi: "C'est la symétrie, qui correspond à B : elle ramène à mon monde, utile quand $p$ y est vraie, pas quand $p$ est vraie chez un voisin." },
+      ],
+    },
+    {
+      id: "c71",
+      niveau: 2,
+      notions: ["corr-locale", "corr-t"],
+      type: "mondes",
+      modele: localTEx,
+      formule: "□p → p",
+      consigne: "Trois mondes : $w1$ voit $w2$ ; $w2$ se voit lui-même et voit $w3$ ; $w3$ voit $w1$. La formule $p$ n'est vraie qu'en $w2$. Touche les mondes où $□p → p$ est vraie.",
+      explication: "$w2$ se voit lui-même : T y est vraie quelle que soit la valuation. $w3$ ne se voit pas : T n'y est vraie que parce que $□p$ y est fausse ($w1$ rejette $p$). $w1$ ne se voit pas, et la valuation y rend $□p$ vraie ($w2$ a $p$) et $p$ fausse.",
+    },
+    {
+      id: "c72",
+      niveau: 2,
+      notions: ["corr-locale"],
+      type: "vraifaux",
+      affirmation: "Si un monde $w$ se voit lui-même, $□p → p$ est vraie en $w$ pour toute valuation, même si d'autres mondes du cadre ne se voient pas.",
+      juste: true,
+      pourquoi: "La vérité de T en $w$ ne regarde que les successeurs de $w$ ; la boucle *wRw* fait de $w$ l'un d'eux, donc $□p$ en $w$ donne $p$ en $w$. La réflexivité de tout le cadre n'est exigée que pour la validité sur le cadre entier.",
+    },
+    {
+      id: "c73",
+      niveau: 3,
+      notions: ["corr-locale", "modele-cadre"],
+      type: "qcm",
+      question: "Que peut-on dire de $□p → p$ sur un cadre qui n'est pas réflexif ?",
+      options: [
+        { t: "Elle peut être vraie en certains mondes, et même dans tous les mondes d'un modèle, sans être valide sur le cadre.", juste: true, pourquoi: "Elle est vraie, quoi qu'il arrive, dans les mondes qui se voient, et dans les autres selon la valuation ; mais un monde sans boucle permet toujours une valuation qui la falsifie." },
+        { t: "Elle est fausse en tout monde, quelle que soit la valuation.", pourquoi: "Faux : elle est vraie en tout monde qui se voit lui-même, et ailleurs dès que $□p$ est fausse." },
+        { t: "Elle est fausse en au moins un monde, quelle que soit la valuation.", pourquoi: "Faux : avec un seul monde sans flèche où $p$ est vraie, elle est vraie partout dans le modèle." },
+        { t: "Elle est valide sur le cadre dès qu'un monde se voit lui-même.", pourquoi: "Faux : la validité sur le cadre demande une boucle en chaque monde, c'est-à-dire la réflexivité." },
+      ],
+    },
+    {
+      id: "c68",
+      niveau: 3,
+      notions: ["sahlqvist"],
+      type: "vraifaux",
+      affirmation: "Les formules de Sahlqvist sont canoniques : K plus de telles formules est fortement complet pour la classe des cadres qui vérifient leurs correspondants du premier ordre.",
+      juste: true,
+      pourquoi: "C'est la seconde moitié du théorème de Sahlqvist : la relation du modèle canonique vérifie le correspondant (voir « Correction, complétude, décidabilité »). T, D, B, 4, 5 et .2 en profitent ; les formules de Löb et de McKinsey, qui ne sont pas de Sahlqvist, ne sont pas canoniques.",
+    },
+    {
+      id: "c67",
+      niveau: 4,
+      notions: ["sahlqvist", "valuation-min"],
+      type: "qcm",
+      question: "Pour calculer le correspondant de $◇□p → □◇p$ par la valuation minimale, quelle extension donne-t-on à $p$ ?",
+      options: [
+        { t: "L'ensemble des successeurs d'un monde $v$ que $w$ voit.", juste: true, pourquoi: "C'est la plus petite extension qui rend $□p$ vraie en $v$, donc $◇□p$ vraie en $w$. Le conséquent demande alors que tout successeur $u$ de $w$ voie un successeur de $v$ : c'est la confluence." },
+        { t: "Tous les mondes sauf $v$.", pourquoi: "Ce n'est pas la plus petite extension qui rend l'antécédent vrai ; elle ne le rend même pas vrai si $v$ se voit lui-même." },
+        { t: "Le seul monde $w$.", pourquoi: "L'antécédent dépend des successeurs de $v$, pas de $w$ : cette valuation ne le rend pas vrai en général." },
+        { t: "Tous les mondes.", pourquoi: "Avec $p$ vraie partout, le conséquent demande seulement que chaque successeur de $w$ voie un monde : on n'apprend rien de la confluence." },
       ],
     },
   ],

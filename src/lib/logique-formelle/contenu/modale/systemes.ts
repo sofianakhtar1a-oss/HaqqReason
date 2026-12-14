@@ -54,7 +54,7 @@ export const systemes: Chapitre = {
     { id: "extensions", nom: "Au-delà : S4.2, S4.3, Grz, GL" },
     { id: "meme-boite", nom: "Un même □ dans K, T, S4, S5 : ce qui change est la relation et les axiomes" },
     { id: "noms-systemes", nom: "D'où viennent les noms des systèmes, variantes de nom, système en indice (⊢_K, ⊢_T…)" },
-    { id: "s5-godel", nom: "Les axiomatisations de Gödel de S5" },
+    { id: "s5-godel", nom: "S5 comme S4 plus un seul axiome : ◇□φ → □φ ou □◇□φ → □φ" },
     { id: "degre-un", nom: "Les thèses de profondeur modale 0 ou 1 sont les mêmes de S0.5 à S5" },
   ],
   sections: [
@@ -65,6 +65,10 @@ export const systemes: Chapitre = {
         {
           b: "p",
           t: "Le chapitre « Axiomes et propriétés des cadres » a isolé cinq axiomes : T, D, B, 4, 5. Ajoutés à K, ils engendrent des **systèmes**. Chacun est la plus petite logique normale qui contient K et les axiomes choisis. Le nom d'un système s'écrit en juxtaposant K et les lettres de ses axiomes : **KD45** est K plus D, 4, 5 ; **K4** est K plus 4. Pour les plus célèbres, on garde des noms historiques : S4 et S5 viennent de C. I. Lewis (voir le chapitre « Des mégariques à Kripke »), B de Brouwer, T de Feys (1937) et M de von Wright (1951), qui désignent le même système. D vient de « déontique », et K de Kripke (c'est Lemmon qui lui a donné ce nom). Gödel (1932) axiomatise S4 avec $□$ pour seul primitif : en retirant son axiome 4 on obtient T, en retirant T et 4 on obtient K (voir « Des mégariques à Kripke »).",
+        },
+        {
+          b: "p",
+          t: "Pourquoi tant de systèmes ? Parce que $□$ se lit de bien des façons (nécessité logique, savoir, croyance, devoir, temps, démontrabilité), et que chaque lecture accepte certains axiomes et en refuse d'autres : on ne sait que le vrai, mais on peut croire le faux, et ce qui est obligatoire n'est pas toujours fait. Choisir un système, c'est décider ce que l'on entend par « nécessaire ».",
         },
         {
           b: "rem",
@@ -79,21 +83,21 @@ export const systemes: Chapitre = {
           b: "liste",
           num: true,
           items: [
-            "**K** : aucun axiome.",
-            "**KD** (aussi noté D) : D.",
-            "**KT** (aussi noté T, ou M) : T. Il contient D.",
+            "**K** : aucun axiome. Ce que toutes les lectures de $□$ ont en commun.",
+            "**KD** (aussi noté D) : D. La logique du devoir (logique déontique standard).",
+            "**KT** (aussi noté T, ou M) : T. Il contient D. La plus petite logique normale où ce qui est nécessaire est vrai.",
             "**KB** : B, sans T.",
-            "**K4** : 4.",
-            "**K5** : 5.",
+            "**K4** : 4. Le futur d'un temps transitif (« il sera toujours vrai que »), et la base de GL, la logique de la prouvabilité.",
+            "**K5** : 5. Peu employé seul : il sert surtout de pièce à KD45.",
             "**KDB** : D et B.",
             "**KD4** : D et 4.",
             "**KD5** : D et 5.",
             "**K45** : 4 et 5.",
-            "**KTB** (le système **B** de Brouwer) : T et B. Il contient D.",
-            "**S4** (KT4) : T et 4. Il contient D.",
+            "**KTB** (le système **B** de Brouwer) : T et B. Il contient D. Les relations de ressemblance (voir plus bas).",
+            "**S4** (KT4) : T et 4. Il contient D. Le savoir selon Hintikka (1962), l'intérieur topologique, l'intuitionnisme traduit (voir plus bas).",
             "**KB4**, qui est égal à **KB5** : B et 4, ou B et 5 (chacun des deux axiomes 4 et 5 se déduit de l'autre avec B).",
-            "**KD45** : D, 4 et 5.",
-            "**S5** : T et 5, ou encore T, B et 4 (KT5 = KTB4), ou même D, B et 4 (KDB4).",
+            "**KD45** : D, 4 et 5. La croyance.",
+            "**S5** : T et 5, ou encore T, B et 4 (KT5 = KTB4), ou même D, B et 4 (KDB4). La nécessité logique ou métaphysique, et le savoir idéalisé des informaticiens.",
           ],
         },
         {
@@ -118,7 +122,7 @@ export const systemes: Chapitre = {
         {
           b: "def",
           titre: "inclusion de systèmes",
-          t: "Un système $Σ$ est **inclus** dans $Σ'$ si toute thèse de $Σ$ est une thèse de $Σ'$. Plus on ajoute d'axiomes, plus il y a de thèses ; à l'inverse, **plus un système a de thèses, moins il a de cadres**, car il faut une condition de plus pour valider tous les axiomes. Ainsi $Σ ⊂ Σ'$ se lit sur les cadres : la classe de cadres de $Σ'$ est contenue dans celle de $Σ$ (c'est la complétude, démontrée dans le chapitre « Correction, complétude, décidabilité »).",
+          t: "Un système $Σ$ est **inclus** dans $Σ'$ si toute thèse de $Σ$ est une thèse de $Σ'$. Plus on ajoute d'axiomes, plus il y a de thèses ; à l'inverse, **plus un système a de thèses, moins il a de cadres**, car il faut une condition de plus pour valider tous les axiomes. C'est comme un club : plus le règlement compte d'exigences, moins il y a de candidats qui les remplissent toutes. Ainsi $Σ ⊂ Σ'$ se lit sur les cadres : la classe de cadres de $Σ'$ est contenue dans celle de $Σ$ (c'est la complétude, démontrée dans le chapitre « Correction, complétude, décidabilité »).",
         },
         {
           b: "p",
@@ -157,7 +161,7 @@ export const systemes: Chapitre = {
         },
         {
           b: "p",
-          t: "L'inclusion est un ordre partiel, non total. **B et S4 sont incomparables** : S4 prouve 4, que B ne prouve pas ; B prouve $p → □◇p$, que S4 ne prouve pas (voir le cadre ci-dessous). Leur plus petit majorant est S5, et leur plus grand minorant est T.",
+          t: "L'inclusion est un ordre partiel, non total. **B et S4 sont incomparables** : S4 prouve 4, que B ne prouve pas ; B prouve $p → □◇p$, que S4 ne prouve pas (voir le cadre ci-dessous). Dans le diagramme des quinze, leur plus petit majorant est S5 et leur plus grand minorant est T. Attention : parmi toutes les logiques normales, les thèses communes à B et à S4 forment une logique plus forte que T. Elle contient par exemple $(p → □◇p) ∨ (□q → □□q)$, thèse de B par son premier membre et de S4 par le second, que T ne démontre pas.",
         },
         {
           b: "kripke",
@@ -213,6 +217,14 @@ export const systemes: Chapitre = {
           t: "S4 est K plus T plus 4. C'est la logique d'une nécessité qui s'itère sans rien ajouter : être nécessaire, c'est l'être nécessairement. C'est aussi la logique de l'**intérieur topologique** : en lisant $□$ comme l'intérieur d'un ensemble et $◇$ comme son adhérence, S4 est la logique des espaces topologiques (McKinsey et Tarski, 1944). Par la traduction de Gödel (1933), précisée par McKinsey et Tarski, c'est aussi celle de l'intuitionnisme : la traduction place un $□$ devant chaque variable et chaque implication, avec « démontrable » pour $□$.",
         },
         {
+          b: "def",
+          titre: "modalité",
+          t: [
+            "Une **modalité** est une suite finie d'opérateurs $□$, $◇$ et $¬$ placée devant une formule, comme la suite □◇ dans $□◇p$ (« il est nécessaire qu'il soit possible que $p$ »). La suite vide, qui ne met rien devant $p$, est l'**identité**.",
+            "Deux modalités sont **identiques dans un système** quand il démontre l'équivalence des formules qu'elles forment devant $p$ : dans S4, les modalités □□ et □ sont identiques, puisque $□□p ↔ □p$ est une thèse. Grâce à la dualité ($¬□φ ↔ ◇¬φ$ et $¬◇φ ↔ □¬φ$), on fait sortir toutes les négations : toute modalité est une modalité **positive** (sans $¬$) ou la négation d'une modalité positive.",
+          ],
+        },
+        {
           b: "thm",
           nom: "réduction des suites de □ et de ◇ dans S4",
           t: "Dans S4, $□□p ↔ □p$ et $◇◇p ↔ ◇p$ sont des thèses.",
@@ -259,6 +271,11 @@ export const systemes: Chapitre = {
           b: "rem",
           t: "Dans K, D, T et K4, il y a des suites arbitrairement longues qui ne se réduisent pas (déjà $p$, $□p$, $□□p$, $□□□p$ … sont deux à deux non équivalentes dans K) : le nombre de modalités distinctes y est **infini**. Dans S4, S5 et KD45, il est fini.",
         },
+        {
+          b: "piege",
+          titre: "réduire n'efface pas les alternances",
+          t: "Dans S4, les répétitions tombent ($□□p$ se réduit à $□p$, $◇◇p$ à $◇p$), mais pas les alternances : $□◇p$ ne se réduit ni à $◇p$ ni à $□p$. Et $□◇p$ et $◇□p$ ne s'entraînent ni l'une ni l'autre : ajouter $◇□p → □◇p$ donne S4.2 (voir plus bas), ajouter $□◇p → ◇□p$ donne S4.1 (voir « Les arbres modaux »). Il faut aller jusqu'à S5 (ou passer à KD45, voir plus bas) pour tout ramener à la modalité la plus intérieure.",
+        },
       ],
     },
     {
@@ -289,9 +306,9 @@ export const systemes: Chapitre = {
         },
         {
           b: "rem",
-          titre: "les axiomatisations de Gödel",
+          titre: "S5 à partir des postulats de Gödel",
           t: [
-            "Gödel présente S5 comme S4 plus un seul axiome : $◇□φ → □φ$ (la forme duale de 5), ou, sous une forme qui rend les postulats indépendants, $□◇□φ → □φ$. L'équivalence de ces présentations (S4 plus B, T plus 5, S4 plus l'une de ces deux formules) est un résultat classique de dérivation. Sur un cadre réflexif et transitif, chacune de ces deux formules est valide exactement quand le cadre est symétrique, donc d'équivalence.",
+            "Aux postulats de Gödel pour S4 (voir « Des mégariques à Kripke »), il suffit d'ajouter un seul axiome pour obtenir S5 : $◇□φ → □φ$ (la forme duale de 5), ou bien $□◇□φ → □φ$. C'est la présentation de Jean Porte (1986). La seconde forme garde des postulats indépendants : avec la première, l'axiome 4 devient superflu, puisque T et 5 le donnent ; avec la seconde, non, car $□◇□φ → □φ$ est valide sur les cadres de B, où 4 ne l'est pas. L'équivalence de ces présentations (S4 plus B, T plus 5, S4 plus l'une de ces deux formules) est un résultat classique de dérivation. Sur un cadre réflexif et transitif, chacune de ces deux formules est valide exactement quand le cadre est symétrique, donc d'équivalence.",
             "Un piège : $□◇φ → ◇φ$, que l'on prend parfois pour cet axiome, n'est que T appliqué à la formule $◇φ$. Ajoutée à S4, elle ne change rien.",
           ],
         },
@@ -789,7 +806,7 @@ export const systemes: Chapitre = {
       type: "valide-modal",
       formule: "□◇□p → □p",
       systeme: "S4",
-      consigne: "Gödel donne une forme indépendante de l'axiome de S5 : $□◇□φ → □φ$. Cette formule est-elle une thèse de S4 ? Sinon, construis un contre-modèle.",
+      consigne: "Une forme de l'axiome de S5 qui garde des postulats indépendants : $□◇□φ → □φ$. Cette formule est-elle une thèse de S4 ? Sinon, construis un contre-modèle.",
     },
     {
       id: "s54",
@@ -985,6 +1002,38 @@ export const systemes: Chapitre = {
         { t: "Parce que GL est un système non normal.", pourquoi: "GL est normal : il contient K et la nécessitation." },
         { t: "Parce que les cadres de GL sont symétriques.", pourquoi: "Les cadres de GL sont transitifs, irréflexifs et sans chaîne ascendante infinie ; ils ne sont pas symétriques." },
         { t: "Parce que l'axiome de Löb est équivalent à T.", pourquoi: "Löb est faux sur les cadres réflexifs ; il n'a rien d'équivalent à T." },
+      ],
+    },
+    {
+      id: "s57",
+      niveau: 4,
+      notions: ["non-inclusion", "cube"],
+      type: "vraifaux",
+      affirmation: "Toute formule démontrable à la fois dans B et dans S4 est démontrable dans T.",
+      juste: false,
+      pourquoi: "Faux : $(p → □◇p) ∨ (□q → □□q)$ est démontrable dans B (par son premier membre) et dans S4 (par le second), mais pas dans T, car une chaîne réflexive de trois mondes la falsifie. Dans le diagramme des quinze, T est bien le plus grand système contenu dans B et dans S4 ; mais les thèses communes à B et à S4 forment une logique plus forte que T.",
+    },
+    {
+      id: "s58",
+      niveau: 5,
+      notions: ["non-inclusion"],
+      type: "valide-modal",
+      formule: "(p → □◇p) ∨ (□q → □□q)",
+      systeme: "T",
+      consigne: "Cette disjonction est une thèse de B et une thèse de S4. Est-elle une thèse de T ? Sinon, construis un contre-modèle réflexif.",
+      indice: "Une chaîne réflexive w1 → w2 → w3, sans flèche de w1 vers w3 : $p$ vraie en w1 seulement, $q$ vraie en w1 et en w2.",
+    },
+    {
+      id: "s59",
+      niveau: 2,
+      notions: ["modalites", "denombrer"],
+      type: "qcm",
+      question: "Qu'appelle-t-on une modalité positive ?",
+      options: [
+        { t: "Une suite de $□$ et de $◇$ sans négation, placée devant une formule, comme □◇ dans $□◇p$.", juste: true, pourquoi: "Grâce à la dualité, toute modalité est une modalité positive ou la négation d'une modalité positive ; c'est pourquoi on compte d'abord les positives (7 dans S4, 3 dans S5)." },
+        { t: "Une formule vraie dans tous les mondes.", pourquoi: "C'est une formule valide, pas une modalité : une modalité est une suite d'opérateurs." },
+        { t: "Une modalité qui ne contient que des $□$.", pourquoi: "Les $◇$ sont permis : □◇ et ◇□◇ sont des modalités positives. Seule la négation est exclue." },
+        { t: "Une modalité qui rend vraie la formule qu'elle précède.", pourquoi: "« Positive » parle de l'absence de négation, non de la vérité : $□p$ peut être fausse." },
       ],
     },
   ],

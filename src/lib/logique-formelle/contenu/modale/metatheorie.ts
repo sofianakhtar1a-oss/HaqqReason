@@ -29,6 +29,12 @@ const uneFeuille: ModeleSaisi = {
   relations: { "": [["w1", "w2"]] },
   valuation: { p: ["w2"] },
 };
+/** Réflexif et transitif, non symétrique : l'axiome 5 (forme ¬□p → □¬□p) y est faux en w1. */
+const sansSymetrie: ModeleSaisi = {
+  mondes: ["w1", "w2"],
+  relations: { "": [["w1", "w1"], ["w1", "w2"], ["w2", "w2"]] },
+  valuation: { p: ["w2"] },
+};
 /** Même forme que deuxFeuilles, mais p n'est vraie que dans l'une des deux feuilles : plus bisimilaire à uneFeuille. */
 const feuillesDistinctes: ModeleSaisi = {
   mondes: ["w1", "w2", "w3"],
@@ -131,6 +137,26 @@ export const metatheorie: Chapitre = {
           nom: "correction des extensions de K",
           t: "Si $Λ$ est K plus des axiomes qui sont valides sur une classe de cadres $C$, alors $Λ$ est correct par rapport à $C$.",
           preuve: "Même récurrence. Il reste à vérifier que les nouveaux axiomes sont valides sur $C$, ce qui est exactement ce que dit la correspondance. Un point demande de l'attention : on ajoute l'axiome comme **schéma** ($□φ → φ$ pour toute formule), non pour la seule variable $p$. Heureusement, la validité sur un **cadre** est stable par substitution : si $□p → p$ est valide sur un cadre, toute instance $□φ → φ$ l'est aussi (il suffit de donner à $p$ la valuation de $φ$). C'est faux pour la vérité dans un modèle fixé : encore une raison de distinguer cadre et modèle.",
+        },
+        {
+          b: "ex",
+          titre: "vérifier un axiome sur sa classe, pas à pas : 5 sur les relations d'équivalence",
+          t: [
+            "Pour la correction de S5, il faut notamment que l'axiome 5 soit valide sur tout cadre d'équivalence. Prends-le sous la forme $¬□p → □¬□p$ : « si $p$ n'est pas nécessaire, il est nécessaire qu'elle ne le soit pas ». On raisonne par l'absurde.",
+            "1. Supposons un modèle dont la relation est réflexive, symétrique et transitive, et un monde $w1$ où $¬□p$ est vraie mais $□¬□p$ fausse.",
+            "2. $□¬□p$ est fausse en $w1$ : il existe un monde $w2$, vu par $w1$, où $¬□p$ est fausse, c'est-à-dire où $□p$ est vraie.",
+            "3. $¬□p$ est vraie en $w1$ : il existe un monde $w3$, vu par $w1$, où $p$ est fausse.",
+            "4. Par symétrie, puisque $w1$ voit $w2$, $w2$ voit $w1$. Par transitivité, $w2$ voit $w1$ et $w1$ voit $w3$, donc $w2$ voit $w3$.",
+            "5. $□p$ est vraie en $w2$ et $w2$ voit $w3$ : $p$ est vraie en $w3$, ce qui contredit l'étape 3. Il n'y a donc pas de tel monde $w1$ : la formule est valide sur tout cadre d'équivalence.",
+            "L'étape 4 ne sert qu'à passer de « $w1$ voit $w2$ et $w3$ » à « $w2$ voit $w3$ » : c'est l'euclidianité, qui suffit donc à elle seule (théorème « 5 correspond à l'euclidianité » du chapitre « Axiomes et propriétés des cadres »). La réflexivité n'a pas servi : elle n'est utile qu'à l'axiome T.",
+          ],
+        },
+        {
+          b: "kripke",
+          modele: sansSymetrie,
+          formules: ["¬□p", "□¬□p", "¬□p → □¬□p"],
+          titre: "Sans symétrie, l'étape 4 tombe",
+          legende: "Un cadre réflexif et transitif, non symétrique : $w2$ ne voit pas $w1$. En $w1$, $¬□p$ est vraie ($w1$ se voit et $p$ y est fausse) ; mais $□p$ est vraie en $w2$, donc $□¬□p$ est fausse en $w1$. L'axiome 5 échoue : il n'est pas valide sur les cadres de S4, donc, par correction, il n'est pas une thèse de S4.",
         },
         {
           b: "p",
@@ -484,7 +510,7 @@ export const metatheorie: Chapitre = {
         {
           b: "rem",
           titre: "les mondes non normaux",
-          t: "Pour des logiques non normales comme S2 ou S3, on ajoute aux mondes ordinaires des mondes « non normaux » (en anglais *queer worlds*), où toute formule de la forme $□φ$ est fausse et toute formule $◇φ$ vraie, même $□(p → p)$ ; une formule est alors valide quand elle est vraie dans tous les mondes **normaux** (Kripke, 1965 ; Hughes et Cresswell). On ne sait pas caractériser ainsi tous les systèmes. Pour certains, comme le système ρν*S_a* de Porte (voir « Le système K »), il faut rétablir le « monde réel » privilégié, inutile pour les systèmes normaux.",
+          t: "Rappel : pour des logiques non normales comme S2 ou S3, Kripke (1965) ajoute des mondes **non normaux**, où toute formule $□φ$ est fausse et toute formule $◇φ$ vraie, et ne juge la validité qu'aux mondes normaux ; Jean Porte (1987) caractérise au contraire son système ρνSₐ **sans** mondes non normaux, en rétablissant un monde réel privilégié. Le tout est exposé dans le chapitre « Le système K », section « Plus bas que K : logiques non normales et système de Porte ».",
         },
         {
           b: "retenir",
@@ -528,6 +554,10 @@ export const metatheorie: Chapitre = {
         {
           b: "p",
           t: "On parcourt l'arbre de haut en bas, nœud par nœud : on essaie chaque règle de la liste, on remplace le membre gauche trouvé par le membre droit, puis on remonte revoir les nœuds touchés, car une règle peut en déclencher une autre (c'est ce qui pousse les $□$ vers les variables « en cascade »). Les règles propres à S5 sont $◇◇A → ◇A$, $□□A → □A$, $◇□A → □A$ et $□◇A → ◇A$ ; s'y ajoutent $□(A ∧ B) → □A ∧ □B$, $◇(A ∨ B) → ◇A ∨ ◇B$, la définition $◇A → ¬□¬A$, la double négation $¬¬A → A$ et De Morgan $¬(A ∧ B) → ¬A ∨ ¬B$.",
+        },
+        {
+          b: "p",
+          t: "Chaque règle remplace une formule par une formule **équivalente** : c'est ce qui rend la réécriture légitime. Les quatre premières sont les réductions de S5 : leur dérivation à partir des axiomes est le théorème « réduction des modalités dans S5 » (chapitre « T, B, S4, S5 et les autres ») ; leurs huit implications sont démontrées en déduction naturelle dans « La déduction naturelle modale » (section « Les systèmes T, S4 et S5 »). Les deux distributions sont déjà des thèses de K, et le reste relève de la logique propositionnelle. Comme on remplace une sous-formule par une équivalente, la formule entière garde sa valeur en tout monde (règle de remplacement des équivalents).",
         },
         {
           b: "rem",
@@ -584,6 +614,11 @@ export const metatheorie: Chapitre = {
           b: "rem",
           titre: "taille de la traduction, et ce qu'elle ne permet pas",
           t: "La traduction (réécriture, indexation, décomposition des $□$ en *N* copies, Tseitin) est de taille polynomiale. C'est ce qu'on attend, puisque la satisfiabilité de S5 est NP-complète : une réduction polynomiale vers SAT, que résout un solveur moderne. Pour K, T ou S4, qui sont PSPACE-complets, une telle traduction polynomiale vers SAT est impossible, sauf si PSPACE = NP ; d'où les travaux sur d'autres méthodes (arbres, QBF).",
+        },
+        {
+          b: "rem",
+          titre: "un programme : MLSAT",
+          t: "Cette chaîne a été programmée, par exemple dans MLSAT (« Modal Logic SAT »), écrit en C lors d'un stage de master à l'université d'Artois en 2012. Le programme vérifie qu'une formule de S5 est bien formée (la notation des symboles se règle), applique les réécritures de l'étape 1 (dont la liste se règle aussi), indexe, renomme, puis rend une forme normale conjonctive, prête pour un solveur SAT. L'organisation du code (ses fichiers, ses options) n'apprend rien de plus sur la logique : elle montre seulement que chaque étape est mécanique.",
         },
       ],
     },
@@ -716,6 +751,15 @@ export const metatheorie: Chapitre = {
         { t: "$∃y(Rxy → Py)$", pourquoi: "Un $∃$ avec $→$ serait vrai dès qu'un monde n'est pas vu par $x$ : ce n'est pas $◇p$." },
         { t: "$Px$", pourquoi: "Cela traduit $p$ seule, sans modalité." },
       ],
+    },
+    {
+      id: "m79",
+      niveau: 2,
+      notions: ["correction"],
+      type: "valide-modal",
+      formule: "¬□p → □¬□p",
+      systeme: "S5",
+      explication: "C'est l'axiome 5 sous la forme « si $p$ n'est pas nécessaire, il est nécessaire qu'elle ne le soit pas ». La section « La correction » en donne la preuve pas à pas sur les cadres d'équivalence : un monde $w2$ qui verrait $□p$ verrait aussi le monde $w3$ où $p$ est fausse.",
     },
     {
       id: "m70",
@@ -922,6 +966,19 @@ export const metatheorie: Chapitre = {
       ],
     },
     {
+      id: "m83",
+      niveau: 3,
+      notions: ["sat-s5"],
+      type: "qcm",
+      question: "Dans la traduction de S5 vers SAT, pourquoi a-t-on le droit de réécrire $◇□A$ en $□A$ ?",
+      options: [
+        { t: "Parce que $◇□A ↔ □A$ est une thèse de S5 : on remplace une sous-formule par une formule équivalente, et la formule entière garde sa valeur.", juste: true, pourquoi: "C'est l'une des quatre réductions de S5 ; la règle de remplacement des équivalents fait le reste." },
+        { t: "Parce que $◇□A → □A$ est une thèse de K.", pourquoi: "Faux : dans K, et même dans S4, cette formule n'est pas valide. Elle demande la symétrie, que S5 possède." },
+        { t: "Parce que c'est une tautologie de la logique propositionnelle.", pourquoi: "Ce n'est pas une tautologie : traitée comme formule propositionnelle (avec $◇□A$ et $□A$ comme atomes distincts), elle peut être fausse." },
+        { t: "Parce que la traduction ne cherche pas à préserver la satisfiabilité.", pourquoi: "Au contraire : la traduction doit être équisatisfiable, sinon le verdict du solveur ne dirait rien de la formule de départ." },
+      ],
+    },
+    {
       id: "m25",
       niveau: 4,
       notions: ["complexite", "fmp"],
@@ -1021,6 +1078,35 @@ export const metatheorie: Chapitre = {
       modele: transitifTrois,
       proprietes: ["reflexif", "symetrique", "transitif", "seriel"],
       explication: "Le cadre est transitif (chaque arc se prolonge), mais ni réflexif, ni symétrique, ni sériel ($w3$ ne voit rien). La plus petite filtration d'un tel cadre peut cesser d'être transitive : c'est pourquoi on utilise la filtration de Lemmon pour K4 et S4.",
+    },
+    {
+      id: "m80",
+      niveau: 4,
+      notions: ["correction"],
+      type: "valide-modal",
+      formule: "¬□p → □¬□p",
+      systeme: "B",
+      consigne: "La preuve pas à pas de la section « La correction » emploie la symétrie **et** la transitivité. La symétrie seule suffit-elle ? Si l'axiome 5 n'est pas valide dans B, construis un contre-modèle réflexif et symétrique.",
+      indice: "$w1$ voit $w2$ et $w3$ (et réciproquement), mais $w2$ ne voit pas $w3$ ; $p$ n'est fausse qu'en $w3$.",
+      explication: "Sans transitivité, $w2$ ne voit pas $w3$ : $□p$ peut être vraie en $w2$ (qui ne voit que $w1$ et lui-même), alors que $p$ est fausse en $w3$, vu par $w1$. L'étape 4 de la preuve échoue.",
+    },
+    {
+      id: "m81",
+      niveau: 4,
+      notions: ["correction", "canonicite"],
+      type: "valide-modal",
+      formule: "¬□p → □¬□p",
+      systeme: "K5",
+      explication: "Valide sur tous les cadres euclidiens, même non réflexifs et non symétriques : l'étape 4 de la preuve n'a besoin que de « si $w1$ voit $w2$ et $w3$, alors $w2$ voit $w3$ », c'est-à-dire de l'euclidianité.",
+    },
+    {
+      id: "m82",
+      niveau: 4,
+      notions: ["mondes-non-normaux"],
+      type: "vraifaux",
+      affirmation: "Pour caractériser son système ρνSₐ, Jean Porte (1987) ajoute des mondes non normaux, comme pour S2 et S3.",
+      juste: false,
+      pourquoi: "C'est l'inverse : la méthode des mondes non normaux ne vaut pas pour tous les systèmes, et Porte caractérise ρνSₐ **sans** mondes non normaux, en rétablissant un monde réel privilégié, dont les systèmes normaux se passent.",
     },
     {
       id: "m78",

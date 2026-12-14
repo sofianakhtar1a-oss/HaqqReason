@@ -90,6 +90,7 @@ export const arbres: Chapitre = {
     { id: "correction-arbre", nom: "Correction de la méthode des arbres" },
     { id: "completude-arbre", nom: "Complétude de la méthode des arbres" },
     { id: "histoire-arbres", nom: "Origines : Beth, Hintikka, Kripke, Fitting" },
+    { id: "lire-arbre", nom: "Lire un arbre : numéros, justifications, croix et ronds" },
   ],
   sections: [
     {
@@ -98,7 +99,7 @@ export const arbres: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La sémantique de Kripke dit ce que veut dire « valide » : vraie en tout monde de tout modèle. Mais elle ne dit pas comment s'en assurer, car il y a une infinité de modèles. Les **arbres** (on dit aussi **tableaux**) donnent une procédure mécanique. On suppose que la formule est **fausse** quelque part, et l'on essaie de construire, pas à pas, un modèle qui le réalise. Si la construction échoue de toutes les façons possibles, il n'y a aucun contre-modèle : la formule est valide. Si elle réussit, le modèle construit est précisément le contre-modèle cherché.",
+          t: "La sémantique de Kripke dit ce que veut dire « valide » : vraie en tout monde de tout modèle. Mais elle ne dit pas comment s'en assurer, car il y a une infinité de modèles. Les **arbres** (on dit aussi **tableaux**) donnent une procédure mécanique. On suppose que la formule est **fausse** quelque part, et l'on essaie de construire, pas à pas, un modèle qui le réalise. Si la construction échoue de toutes les façons possibles, il n'y a aucun contre-modèle : la formule est valide. Si elle réussit, le modèle construit est précisément le contre-modèle cherché. C'est ainsi qu'on vérifie qu'un emploi du temps est impossible : on essaie de le remplir ; si toutes les tentatives échouent, il est impossible, et si l'une réussit, on tient un exemple.",
         },
         {
           b: "p",
@@ -133,10 +134,22 @@ export const arbres: Chapitre = {
           legende: "L'arbre de la négation de l'axiome $K$ en K. Les deux branches se ferment : l'axiome $K$ est valide dans K, donc dans tous les systèmes qui le contiennent, c'est-à-dire tous.",
         },
         {
+          b: "ex",
+          titre: "lire cet arbre, ligne à ligne",
+          t: [
+            "Lignes 2 et 3 : la racine (ligne 1) dit que l'implication est fausse en w0 ; la règle « ¬→ » en tire son antécédent $□(p → q)$, vrai, et la négation de son conséquent, $¬(□p → □q)$.",
+            "Lignes 4 et 5 : la même règle, appliquée à la ligne 3, donne $□p$ et $¬□q$ en w0.",
+            "Lignes 6 et 7 : $¬□q$ se lit $◇¬q$. La règle ◇ crée un monde neuf, w1, écrit « w0 R w1 », et y place $¬q$.",
+            "Lignes 8 et 9 : la règle □ apporte en w1 ce que w0 déclare nécessaire : $p → q$ (justification « □ (2, 6) ») et $p$ (« □ (4, 6) »).",
+            "Lignes 10 et 11 : la règle « → », appliquée à la ligne 8, divise la branche. À gauche, $¬p$ contredit $p$ (ligne 9) ; à droite, $q$ contredit $¬q$ (ligne 7). Chaque fois, au même monde w1.",
+            "Au bout de chaque branche, une croix × marque la fermeture, avec les numéros des deux lignes qui se contredisent : « 9 / 10 » à gauche, « 7 / 11 » à droite. Une branche ouverte et achevée finit au contraire par un rond ○, et le contre-modèle qu'elle donne est dessiné sous l'arbre. Ici, tout se ferme : l'axiome K est valide.",
+          ],
+        },
+        {
           b: "histoire",
           titre: "d'où viennent ces arbres",
           t: [
-            "L'idée de chercher une situation qui falsifie la formule remonte aux **tableaux sémantiques** que Evert Beth présente en 1955 (« Semantic entailment and formal derivability ») et que Jaakko Hintikka a imaginés indépendamment la même année avec ses **ensembles modèles** (« Form and content in quantification theory », 1955). Raymond Smullyan en donne une présentation très claire en 1968, avec sa notation uniforme.",
+            "L'idée de chercher une situation qui falsifie la formule remonte aux **tableaux sémantiques** que Evert Beth présente en 1955 (« Semantic entailment and formal derivability ») et que Jaakko Hintikka a imaginés indépendamment la même année avec ses **ensembles modèles** (« Form and content in quantification theory », 1955). Raymond Smullyan en donne une présentation très claire en 1968, avec sa notation uniforme (voir aussi « La méthode des arbres » de la logique propositionnelle).",
             "Pour la logique modale, c'est **Saul Kripke** qui adapte la méthode dans son article de 1963, « Semantical analysis of modal logic I: normal modal propositional calculi » : les nœuds de l'arbre sont des ensembles de formules, qu'on relie par l'accessibilité. Hintikka (« The modes of modality », 1963) travaille dans la même direction avec ses ensembles modèles, qui sont l'ancêtre des branches ouvertes achevées de ce chapitre.",
             "**Melvin Fitting** en fait une technique de preuve complète : un article de 1972 (« Tableau methods of proof for modal logics »), puis surtout son livre de 1983, *Proof Methods for Modal and Intuitionistic Logics*, qui traite les systèmes modaux usuels. Il étiquette chaque formule par un **préfixe** (1, 1.1, 1.1.2…) qui code le chemin depuis la racine. La présentation de ce cours, avec des mondes nommés et des lignes « w R v » explicites, est la variante dite **étiquetée** que l'on trouve par exemple chez Graham Priest (*An Introduction to Non-Classical Logic*, 2001). Rajeev Goré a écrit la synthèse de référence sur ces méthodes (« Tableau methods for modal and temporal logics », dans le *Handbook of Tableau Methods*, 1999).",
           ],
@@ -985,6 +998,32 @@ export const arbres: Chapitre = {
       affirmation: "Pour la conséquence globale dans K, il suffit toujours d'ajouter aux prémisses leurs nécessitations jusqu'à la profondeur modale de la conclusion.",
       juste: false,
       pourquoi: "Le nombre de couches nécessaire dépend aussi des prémisses : avec $◇p$ et $p → □⊥$, la conclusion $⊥$ (profondeur 0) n'est conséquence globale qu'après ajout d'une couche de $□$.",
+    },
+    {
+      id: "a47", niveau: 1, notions: ["lire-arbre", "regle-boite"], type: "qcm",
+      question: "Dans un arbre modal, que signifie la justification « □ (2, 6) » à côté d'une ligne ?",
+      options: [
+        { t: "La ligne a été obtenue par la règle □, appliquée à la formule de la ligne 2 et à la ligne d'accessibilité 6.", juste: true, pourquoi: "Les nombres sont des numéros de lignes : la ligne 2 porte une formule $□φ$, la ligne 6 dit qu'un monde est accessible ; la règle □ y place $φ$." },
+        { t: "Les lignes 2 et 6 se contredisent.", pourquoi: "Une contradiction se lit sous une croix, au bout d'une branche fermée, et non dans une justification." },
+        { t: "Le monde w2 voit le monde w6.", pourquoi: "Les nombres désignent des lignes de l'arbre, pas des mondes ; une accessibilité s'écrit « w R v »." },
+        { t: "La règle □ a créé deux mondes neufs.", pourquoi: "La règle □ ne crée aucun monde : elle propage une formule vers un monde déjà accessible. C'est la règle ◇ qui crée." },
+      ],
+    },
+    {
+      id: "a48", niveau: 2, notions: ["lire-arbre", "regle-diamant"], type: "nombre",
+      question: "Dans l'arbre de la négation de l'axiome K, en K (début du chapitre), combien de mondes apparaissent, w0 compris ?",
+      reponse: 2,
+      pourquoi: "w0 et w1. Seule la formule $¬□q$, lue $◇¬q$, demande un monde neuf ; la règle □ apporte ensuite $p → q$ et $p$ dans ce même monde w1, sans en créer d'autre.",
+    },
+    {
+      id: "a49", niveau: 2, notions: ["lire-arbre", "fermeture"], type: "qcm",
+      question: "Au bout d'une branche, une croix × porte la mention « 9 / 10 ». Que veut-elle dire ?",
+      options: [
+        { t: "La branche est fermée : les lignes 9 et 10 se contredisent, au même monde.", juste: true, pourquoi: "La croix marque une branche fermée, et les deux numéros désignent la formule et sa négation qui la ferment." },
+        { t: "La branche est ouverte et achevée.", pourquoi: "Une branche ouverte et achevée finit par un rond ○, et son contre-modèle est dessiné sous l'arbre." },
+        { t: "Il reste à appliquer les règles des lignes 9 et 10.", pourquoi: "Une branche fermée est terminée : on ne la développe plus." },
+        { t: "Les mondes w9 et w10 sont inaccessibles.", pourquoi: "Les nombres désignent des lignes, pas des mondes." },
+      ],
     },
   ],
 };

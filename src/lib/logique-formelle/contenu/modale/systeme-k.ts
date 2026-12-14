@@ -33,8 +33,10 @@ export const systemeK: Chapitre = {
     { id: "derivable-admissible", nom: "Règle dérivable et règle admissible" },
     { id: "axiome-regle", nom: "Axiome et règle d'inférence" },
     { id: "non-normales", nom: "Les logiques non normales de Lewis et de Lemmon (S1, S2, S3, S0.5)" },
-    { id: "porte", nom: "Le système S_a de Porte, le renforcement ρ et la normalisation ν" },
+    { id: "porte", nom: "Le système Sₐ de Porte, le renforcement ρ et la normalisation ν" },
     { id: "tarski-lemmon", nom: "Normalité selon Tarski et selon Lemmon" },
+    { id: "mondes-non-normaux", nom: "Les mondes non normaux de Kripke : la sémantique de S2 et de S3" },
+    { id: "carte-porte", nom: "La carte des sept systèmes de Porte : postulats, notation moderne, forces relatives" },
   ],
   sections: [
     {
@@ -43,7 +45,7 @@ export const systemeK: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le chapitre sur la sémantique de Kripke t'a appris à dire quand une formule modale est vraie : en un monde, selon les mondes que ce monde voit. Ce chapitre-ci change de point de vue. Au lieu de regarder des modèles, on **calcule** : on part de formules acceptées d'avance, on applique des règles, et l'on obtient des **thèses**, c'est-à-dire des formules démontrées. Le système le plus pauvre qui mérite le nom de logique modale s'appelle **K**, en hommage à Saul Kripke.",
+          t: "Le chapitre sur la sémantique de Kripke t'a appris à dire quand une formule modale est vraie : en un monde, selon les mondes que ce monde voit. Ce chapitre-ci change de point de vue. Au lieu de regarder des modèles, on **calcule** : on part de formules acceptées d'avance, on applique des règles, et l'on obtient des **thèses**, c'est-à-dire des formules démontrées. C'est un jeu : les formules de départ sont la position initiale, les règles sont les coups permis, et les thèses sont toutes les positions qu'on peut atteindre. Le système le plus pauvre qui mérite le nom de logique modale s'appelle **K**, en hommage à Saul Kripke.",
         },
         {
           b: "p",
@@ -114,7 +116,7 @@ export const systemeK: Chapitre = {
           titre: "règle de nécessitation (Nec)",
           t: [
             "La **règle de nécessitation** dit : si $φ$ est une **thèse** du système (c'est-à-dire si $φ$ est démontrée sans aucune hypothèse), alors $□φ$ est aussi une thèse.",
-            "On l'écrit « de $⊢ φ$, tirer $⊢ □φ$ ».",
+            "On l'écrit « de $⊢ φ$, tirer $⊢ □φ$ ». Le signe $⊢$ se lit « est démontrable » : « $⊢ φ$ » se dit « $φ$ est démontrable », ou « $φ$ est une thèse ».",
           ],
         },
         {
@@ -136,7 +138,7 @@ export const systemeK: Chapitre = {
         },
         {
           b: "rem",
-          t: "Cette règle explique que K soit un système **normal** (la définition précise est donnée plus bas). Des systèmes plus faibles, sans nécessitation ou avec une forme affaiblie (les systèmes S1 à S3 de C. I. Lewis notamment), existent : le chapitre historique en parle. Ici, « logique modale » désigne toujours une logique normale.",
+          t: "Cette règle explique que K soit un système **normal** (la définition précise est donnée plus bas). Des systèmes plus faibles, sans nécessitation ou avec une forme affaiblie (les systèmes S1 à S3 de C. I. Lewis notamment), existent : la dernière section de ce chapitre, « Plus bas que K », les présente. Ailleurs, « logique modale » désigne toujours une logique normale.",
         },
         {
           b: "rem",
@@ -466,7 +468,7 @@ export const systemeK: Chapitre = {
         },
         {
           b: "p",
-          t: "L'axiome K se retrouve donc comme la réunion de deux faits : la monotonie (RM) et la distribution sur $∧$ (C). Les logiques non normales servent par exemple pour les conditionnels ou pour des agents qui ne sont pas logiquement omniscients ; on les rencontre ailleurs que dans ce cours.",
+          t: "L'axiome K se retrouve donc comme la réunion de deux faits : la monotonie (RM) et la distribution sur $∧$ (C). Les logiques classiques, monotones ou régulières qui ne sont pas normales servent par exemple pour les conditionnels ou pour des agents qui ne sont pas logiquement omniscients. La dernière section de ce chapitre présente d'autres logiques non normales, plus anciennes : celles de Lewis, de Lemmon et de Porte.",
         },
       ],
     },
@@ -521,9 +523,63 @@ export const systemeK: Chapitre = {
           t: "K est la plus petite logique **normale**, mais on peut descendre plus bas en renonçant à la nécessitation ou à l'axiome K. Cette section est destinée au lecteur avancé : elle montre pourquoi la normalité est une vraie condition.",
         },
         {
+          b: "p",
+          t: "L'idée, d'abord. Une logique est **non normale** quand on y démontre une formule sans pouvoir démontrer qu'elle est nécessaire : la nécessitation n'y est pas admissible. Dans K, une thèse entraîne sa nécessité, puis la nécessité de sa nécessité, et ainsi sans fin ; dans une logique non normale, cette chaîne s'arrête quelque part. Par exemple, $□(p → p)$ peut y être une thèse sans que $□□(p → p)$ en soit une.",
+        },
+        {
           b: "histoire",
           titre: "S1, S2, S3 et S0.5",
-          t: "Les systèmes S1, S2 et S3 de C. I. Lewis n'admettent pas la règle de nécessitation : ils sont **non normaux**. Dans l'ordre de force, S1 est contenu dans S2, S2 dans S3, S3 dans S4 ; S1 et S2 sont plus faibles que T. En 1957, Lemmon propose S0.5, plus faible encore que S1. On se demande alors s'il existe des systèmes plus faibles encore qui méritent le nom de logique modale : c'est le point de départ des recherches de Jean Porte (1958, 1980).",
+          t: "Les systèmes S1, S2 et S3 de C. I. Lewis n'admettent pas la règle de nécessitation : ils sont **non normaux**. Dans l'ordre de force, S1 est contenu dans S2, S2 dans S3, S3 dans S4 ; S1 et S2 sont plus faibles que T. S3, lui, n'est pas comparable à T : il démontre $□(p → q) → □(□p → □q)$, que T ne démontre pas, et T démontre $□□(p → p)$, que S3 ne démontre pas. En 1957, Lemmon propose S0.5, plus faible encore que S1. On se demande alors s'il existe des systèmes plus faibles encore qui méritent le nom de logique modale : c'est le point de départ des recherches de Jean Porte (1958, 1980).",
+        },
+        {
+          b: "h",
+          t: "Les mondes non normaux",
+        },
+        {
+          b: "p",
+          t: "Comment donner un sens à une logique où $□(p → p)$ est une thèse, mais pas $□□(p → p)$ ? Il faut un monde où $□(p → p)$ soit fausse, alors que $p → p$ est vraie partout. Kripke (1965) l'obtient en ajoutant aux mondes ordinaires des mondes d'un genre nouveau, où « tout est possible », même l'absurde : un peu comme dans un rêve, où l'on ne s'étonne de rien.",
+        },
+        {
+          b: "def",
+          titre: "modèle à mondes non normaux",
+          t: [
+            "Un **modèle à mondes non normaux** est un modèle de Kripke dont les mondes sont de deux sortes : les mondes **normaux** et les mondes **non normaux** (en anglais *non-normal worlds*).",
+            "En un monde normal, $□φ$ (« il est nécessaire que $φ$ ») et $◇φ$ (« il est possible que $φ$ ») gardent leur clause habituelle. En un monde non normal, toute formule $□φ$ est **fausse** et toute formule $◇φ$ est **vraie**, même $□⊤$ et même $◇⊥$ : rien n'y est nécessaire, tout y est possible. Les connecteurs $¬$, $∧$, $∨$, $→$ y gardent leurs tables.",
+            "Une formule est **valide** quand elle est vraie en tout monde **normal** de tout modèle de la classe choisie. Les mondes non normaux ne comptent pas pour la validité : ils servent seulement à être vus.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "la nécessitation en défaut, pas à pas",
+          t: [
+            "Prends deux mondes : w1, normal, qui se voit lui-même et voit w2 ; w2, non normal.",
+            "1. La tautologie $p → p$ est vraie en w1 et en w2 : les tables ne changent pas dans un monde non normal.",
+            "2. Donc $□(p → p)$ est vraie en w1 : tous les mondes que w1 voit vérifient $p → p$. Le même raisonnement vaut en tout monde normal de tout modèle : $□(p → p)$ est valide.",
+            "3. En w2, monde non normal, $□(p → p)$ est fausse, comme toute formule qui commence par $□$.",
+            "4. Donc $□□(p → p)$ est fausse en w1, qui voit w2 : elle n'est pas valide. La nécessitation, appliquée à la formule valide $□(p → p)$, donne une formule qui ne l'est pas. C'est le comportement de S2 et de S3.",
+          ],
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "S2 : chaque monde se voit lui-même", t: "Kripke (1965) caractérise S2 par les modèles à mondes non normaux dont la relation est réflexive. L'axiome T reste valide (un monde normal se voit lui-même), et l'axiome K aussi : en un monde normal, on raisonne comme d'habitude." },
+            { titre: "S3 : réflexive et transitive", t: "S3 correspond aux modèles réflexifs et transitifs. La transitivité valide $□(p → q) → □(□p → □q)$ : si $p → q$ vaut dans tous mes successeurs, un successeur normal ne voit que des mondes que je vois, donc $□p → □q$ y est vraie ; dans un successeur non normal, $□p$ est fausse, et $□p → □q$ vraie." },
+            { titre: "D'autres définitions", t: "La définition des mondes non normaux varie d'un système à l'autre. Celle-ci, la plus simple, convient à S2 et à S3 ; S0.5, plus faible que S2, en demande une autre." },
+          ],
+        },
+        {
+          b: "piege",
+          titre: "un monde non normal n'est pas un monde contradictoire",
+          t: "Dans un monde non normal, $p$ et $¬p$ ne sont pas vraies ensemble : les connecteurs y gardent leurs tables, et $p ∧ ¬p$ y est fausse. Seules les formules qui commencent par $□$ ou par $◇$ s'y comportent autrement. Autre piège : la validité ne se juge qu'aux mondes normaux. Si l'on exigeait la vérité partout, même $□(p → p)$ cesserait d'être valide.",
+        },
+        {
+          b: "rem",
+          titre: "quand les mondes non normaux ne suffisent pas",
+          t: "Cette méthode ne caractérise pas tous les systèmes. Pour le système ρνSₐ de Porte (voir la carte ci-dessous), Porte obtient une sémantique sans mondes non normaux, en rétablissant le « monde réel » privilégié de la présentation originale de Kripke (voir « La sémantique de Kripke »), qui ne sert à rien pour les systèmes normaux.",
+        },
+        {
+          b: "h",
+          t: "Le système Sₐ de Porte",
         },
         {
           b: "rem",
@@ -532,27 +588,88 @@ export const systemeK: Chapitre = {
         },
         {
           b: "def",
-          titre: "le système S_a de Porte",
+          titre: "le système Sₐ de Porte",
           t: [
             "Porte cherche la logique modale la plus faible possible, avec trois idées. (i) Les formules non modales obéissent aux lois du calcul propositionnel classique. (ii) Les formules nécessaires forment un ensemble parallèle à celui des thèses. (iii) Tout ce qui est nécessaire est **admis** (on dit « admis » plutôt que « vrai », mot réservé à la sémantique).",
-            "Postulats du système *S_a* : P (toute tautologie est une thèse) ; D, le **détachement**, c'est-à-dire le modus ponens ; νP ($□θ$ est une thèse pour toute tautologie $θ$) ; νD (de $□φ$ et de $□(φ → ψ)$, tirer $□ψ$) ; W, l'**affaiblissement** (de $□φ$, tirer $φ$). P se dérive de νP et de W (de $□θ$ on tire $θ$), donc on peut l'omettre. Le système privé de W se note *S_a°* (étudié par Kielkopf, 1982).",
+            "Postulats du système Sₐ : P (toute tautologie est une thèse) ; D, le **détachement**, c'est-à-dire le modus ponens ; νP ($□θ$ est une thèse pour toute tautologie $θ$) ; νD (de $□φ$ et de $□(φ → ψ)$, tirer $□ψ$) ; W, l'**affaiblissement** (de $□φ$, tirer $φ$). P se dérive de νP et de W (de $□θ$ on tire $θ$), donc on peut l'omettre. Le système privé de W se note Sₐ° (étudié par Kielkopf, 1982).",
           ],
         },
         {
           b: "def",
           titre: "renforcement ρ et normalisation ν",
           t: [
-            "Soit S un système. Son **renforcement** ρS remplace chaque règle (autre que le détachement D) par le schéma d'axiome correspondant, de sorte que le théorème de la déduction soit vrai : la règle W (de $□φ$, tirer $φ$) devient l'axiome ρW, $□φ → φ$, c'est-à-dire T.",
-            "Sa **normalisation** νS rend le système normal au sens de Tarski : la nécessitation y devient admissible, en plaçant $□$ devant chaque postulat.",
+            "Les lettres grecques ρ (« rhô ») et ν (« nu ») notent deux opérations sur les systèmes. Soit S un système.",
+            "Son **renforcement** ρS remplace chaque règle (autre que le détachement D) par le schéma d'axiome correspondant, de sorte que le théorème de la déduction soit vrai : la règle W (de $□φ$, tirer $φ$) devient l'axiome ρW, $□φ → φ$, c'est-à-dire T. La règle ne servait qu'à partir d'une thèse $□φ$ ; l'axiome sert aussi sous une simple hypothèse $□φ$.",
+            "Sa **normalisation** νS rend la nécessitation admissible : νS est normal au sens de Tarski. La carte ci-dessous montre ce qu'elle fait : elle ajoute la nécessité de chaque axiome (le même axiome précédé de $□$) et la règle d'itération I (de $□φ$, tirer $□□φ$).",
           ],
+        },
+        {
+          b: "h",
+          t: "La carte des postulats et des sept systèmes",
+        },
+        {
+          b: "p",
+          t: "En appliquant ρ et ν à Sₐ, dans tous les ordres possibles, Porte obtient sept systèmes. Voici d'abord leurs postulats, avec leur écriture moderne. Tous contiennent νP et D.",
         },
         {
           b: "cartes",
           items: [
-            { titre: "Quelques postulats", t: "ρνD est $□(φ → ψ) → (□φ → □ψ)$, c'est-à-dire K ; ρW est $□φ → φ$, c'est-à-dire T ; I est la règle d'itération (de $□φ$, tirer $□□φ$), et ρI est $□φ → □□φ$, c'est-à-dire 4." },
-            { titre: "Sept systèmes", t: "Appliquées à *S_a*, ces deux opérations donnent sept systèmes : *S_a*, ρ*S_a*, ν*S_a*, ρν*S_a*, νρ*S_a*, ρνρ*S_a* et νρν*S_a*. Leur force relative et la liste exacte de leurs postulats se trouvent chez Porte (1980)." },
-            { titre: "Correspondances remarquables", t: "ρ*S_a* est le système S0.5 de Lemmon ; νρ*S_a* est équivalent à T, et νρν*S_a* à S4. Équivalents, non identiques : dans ces versions, la nécessitation n'est qu'admissible." },
+            { titre: "νP et D, communs à tous", t: "νP : $□θ$ est une thèse pour toute tautologie $θ$ (la nécessitation, réservée aux tautologies). D : le modus ponens." },
+            { titre: "νD et W, les deux règles de Sₐ", t: "νD : de $□φ$ et de $□(φ → ψ)$, tirer $□ψ$ (l'axiome K sous forme de règle). W : de $□φ$, tirer $φ$ (l'axiome T sous forme de règle)." },
+            { titre: "I, la règle d'itération", t: "De $□φ$, tirer $□□φ$ : l'axiome 4 sous forme de règle." },
+            { titre: "ρνD, ρW, ρI : les axiomes K, T et 4", t: "ρνD est $□(φ → ψ) → (□φ → □ψ)$ ; ρW est $□φ → φ$ ; ρI est $□φ → □□φ$." },
+            { titre: "νρνD, νρW, νρI : les mêmes, sous □", t: "νρνD est $□(□(φ → ψ) → (□φ → □ψ))$, que l'on note □K ; νρW est $□(□φ → φ)$, noté □T ; νρI est $□(□φ → □□φ)$, noté □4." },
           ],
+        },
+        {
+          b: "p",
+          t: "Et voici les sept systèmes. Pour chacun : ses postulats propres (en plus de νP et D), puis ce qu'ils disent en notation moderne.",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "Sₐ", t: "νD, W. Les tautologies et leurs nécessités, le modus ponens et deux règles : K et T n'y sont que des règles, aucun axiome modal ne s'y ajoute. C'est le plus faible des sept." },
+            { titre: "ρSₐ, c'est-à-dire S0.5", t: "ρνD, ρW. Les axiomes K et T, avec la nécessitation réservée aux tautologies : c'est exactement le système S0.5 de Lemmon (1957)." },
+            { titre: "νSₐ", t: "νD, W, I. Sₐ plus la règle d'itération : il démontre $□□θ$ pour toute tautologie $θ$. Toujours sans axiome modal, il ne démontre ni K ni T, et toutes ses thèses sont des thèses de K." },
+            { titre: "ρνSₐ", t: "ρνD, ρW, ρI. Les axiomes K, T et 4 : c'est S0.5 plus l'axiome 4. Il démontre $□p → p$, mais pas $□(□p → p)$ : il n'est pas normal." },
+            { titre: "νρSₐ, équivalent à T", t: "νρνD, νρW, ρW, I. Les axiomes □K, □T et T, avec la règle d'itération. Il a exactement les thèses de T." },
+            { titre: "ρνρSₐ", t: "νρνD, νρW, ρW, ρI. Comme νρSₐ, avec l'axiome 4 à la place de la règle I. Plus fort que T, plus faible que S4 : il démontre $□p → □□p$, mais pas $□(□p → □□p)$." },
+            { titre: "νρνSₐ, équivalent à S4", t: "νρνD, νρW, ρW, νρI. Les axiomes □K, □T, T et □4. Il a exactement les thèses de S4." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Équivalents, non identiques : dans νρSₐ et dans νρνSₐ, la nécessitation n'est qu'admissible, elle n'est pas un postulat. Les forces relatives des sept systèmes forment un diagramme, dont voici les flèches (toutes ces inclusions sont strictes) :",
+        },
+        {
+          b: "liste",
+          items: [
+            "Sₐ ⊂ νSₐ et Sₐ ⊂ ρSₐ (= S0.5).",
+            "νSₐ ⊂ ρνSₐ et νSₐ ⊂ νρSₐ.",
+            "ρSₐ ⊂ ρνSₐ et ρSₐ ⊂ νρSₐ.",
+            "ρνSₐ ⊂ ρνρSₐ et νρSₐ ⊂ ρνρSₐ.",
+            "ρνρSₐ ⊂ νρνSₐ.",
+            "À côté : K ⊂ T ⊂ S4 ⊂ S5, avec νSₐ ⊂ K, νρSₐ ≡ T et νρνSₐ ≡ S4 (mêmes thèses).",
+          ],
+        },
+        {
+          b: "p",
+          t: "Chaque flèche se vérifie de la même façon : le système d'arrivée démontre tous les postulats du système de départ. Par exemple, ρSₐ ⊂ νρSₐ, parce que dans νρSₐ l'axiome K se tire de □K et de T par le modus ponens. En revanche ρνSₐ et νρSₐ sont incomparables : le premier démontre 4, que le second (comme T) ne démontre pas ; le second démontre $□(□p → p)$, que le premier ne démontre pas. Enfin Sₐ, νSₐ et K sont les seuls systèmes du diagramme qui ne démontrent pas $□p → p$ : ce sont eux que laisse de côté le théorème des thèses de profondeur 0 ou 1 (voir « T, B, S4, S5 et les autres »).",
+        },
+        {
+          b: "ex",
+          titre: "calculer un système pas à pas : ρνSₐ",
+          t: [
+            "Pars de Sₐ, dont les postulats propres sont les règles νD et W.",
+            "1. Applique ν. Sₐ n'a pas d'autre axiome que νP, dont la nécessité $□□θ$ découle de la règle d'itération : ν ajoute donc seulement I. On obtient νSₐ : νD, W, I.",
+            "2. Applique ρ. Chaque règle devient l'axiome correspondant : νD devient l'axiome K, W l'axiome T, I l'axiome 4. On obtient ρνSₐ : ρνD, ρW, ρI.",
+            "3. Vérifie qu'il n'est pas normal. Prends un monde w1 qui se voit lui-même et voit w2, monde sans successeur où $p$ est fausse. En w1, tous les postulats de ρνSₐ sont vrais : les formules $□θ$, puisqu'une tautologie est vraie partout ; K, vrai en tout monde ; T, parce que w1 se voit ; 4, parce que les successeurs de w1 ne voient aucun monde que w1 ne voie déjà. Le modus ponens conserve la vérité en w1 : toutes les thèses de ρνSₐ y sont vraies. Or $□(□p → p)$ y est fausse, puisqu'en w2 $□p$ est vraie à vide et $p$ fausse. La thèse $□p → p$ n'a donc pas sa nécessitation.",
+            "4. Applique ν encore : on obtient νρνSₐ, où la nécessitation est admissible, et qui a les thèses de S4.",
+          ],
+        },
+        {
+          b: "p",
+          t: "On n'obtient que ces sept systèmes : appliquer encore ρ ou ν à l'un d'eux redonne l'un des sept. Ainsi ρ ne change rien à un système dont la seule règle est D, comme ρSₐ ou ρνSₐ, et ν appliqué à ρνρSₐ redonne νρνSₐ.",
         },
         {
           b: "thm",
@@ -568,9 +685,21 @@ export const systemeK: Chapitre = {
           t: "Ce défaut des systèmes très faibles motive la condition de normalité : elle garantit la règle de remplacement des équivalents vue plus haut, qui vaut dans tout système normal.",
         },
         {
+          b: "retenir",
+          titre: "à retenir sur les logiques non normales",
+          t: [
+            "Non normale : la nécessitation n'y est pas admissible. S2 et S3 démontrent $□(p → p)$, mais pas $□□(p → p)$.",
+            "Mondes non normaux (Kripke, 1965) : $□φ$ y est toujours fausse, $◇φ$ toujours vraie ; la validité se juge aux mondes normaux. S2 : relation réflexive ; S3 : réflexive et transitive.",
+            "Porte : Sₐ et deux opérations, ρ (les règles deviennent des axiomes) et ν (la nécessitation devient admissible) ; sept systèmes, dont ρSₐ = S0.5, νρSₐ ≡ T et νρνSₐ ≡ S4.",
+          ],
+        },
+        {
           b: "histoire",
           titre: "pour aller plus loin",
-          t: "Jean Porte, *Recherches sur les logiques modales* (CNRS, 1958) ; « A research in modal logics » (*Logique et Analyse*, 1980) ; « Congruences in Lemmon's S0.5 » (*Notre Dame Journal of Formal Logic*, 1980) ; « The deducibilities of S5 » (*Journal of Philosophical Logic*, 1981) ; « The real world, completeness and incompleteness of a modal logic » (1987) ; C. F. Kielkopf, « A completeness proof for Porte's *S_a°* and *S_a* » (*Logique et Analyse*, 1982).",
+          t: [
+            "Jean Porte, *Recherches sur les logiques modales* (CNRS, 1958) ; « A research in modal logics » (*Logique et Analyse*, 1980) ; « Congruences in Lemmon's S0.5 » (*Notre Dame Journal of Formal Logic*, 1980) ; « The deducibilities of S5 » (*Journal of Philosophical Logic*, 1981) ; « The real world, completeness and incompleteness of a modal logic » (annoncé par Porte en 1986) ; C. F. Kielkopf, « A completeness proof for Porte's Sₐ° and Sₐ » (*Logique et Analyse*, 1982).",
+            "Sur les mondes non normaux : Saul Kripke, « Semantical analysis of modal logic II: non-normal modal propositional calculi » (1965) ; G. E. Hughes et M. J. Cresswell, *A New Introduction to Modal Logic* (1996), qui renouvelle leurs ouvrages de 1968 et de 1984 ; Graham Priest, *An Introduction to Non-Classical Logic* (2001), pour une présentation accessible.",
+          ],
         },
       ],
     },
@@ -856,7 +985,7 @@ export const systemeK: Chapitre = {
       type: "vraifaux",
       affirmation: "Selon Porte, deux logiques qui ont les mêmes thèses sont identiques.",
       juste: false,
-      pourquoi: "Faux : il faut aussi les mêmes règles dérivables. Deux systèmes de mêmes thèses, comme T et νρ*S_a*, peuvent différer par leur conséquence à partir d'hypothèses ; ils sont alors seulement équivalents.",
+      pourquoi: "Faux : il faut aussi les mêmes règles dérivables. Deux systèmes de mêmes thèses, comme T et νρSₐ, peuvent différer par leur conséquence à partir d'hypothèses ; ils sont alors seulement équivalents.",
     },
     {
       id: "k51",
@@ -982,6 +1111,130 @@ export const systemeK: Chapitre = {
       systeme: "K",
       tailleMax: 3,
       consigne: "Construis un modèle de K et un monde où $□p → □q$ est vraie et $□(p → q)$ fausse : la réciproque de l'axiome K est réfutée.",
+    },
+    {
+      id: "k52",
+      niveau: 1,
+      notions: ["mondes-non-normaux"],
+      type: "qcm",
+      question: "Dans un monde non normal, que vaut la formule $□(p → p)$ ?",
+      options: [
+        { t: "Elle est fausse.", juste: true, pourquoi: "En un monde non normal, toute formule qui commence par $□$ est fausse, même la nécessité d'une tautologie." },
+        { t: "Elle est vraie, puisque $p → p$ est une tautologie.", pourquoi: "C'est le cas en un monde normal. Un monde non normal ne déclare rien nécessaire : $□(p → p)$ y est fausse." },
+        { t: "Sa valeur dépend de celle de $p$ dans ce monde.", pourquoi: "Elle n'en dépend pas : en un monde non normal, toute formule $□φ$ est fausse, quelle que soit la valuation." },
+        { t: "Elle est vraie si le monde se voit lui-même.", pourquoi: "La relation n'intervient pas en un monde non normal : $□φ$ y est fausse dans tous les cas." },
+      ],
+    },
+    {
+      id: "k53",
+      niveau: 2,
+      notions: ["mondes-non-normaux"],
+      type: "nombre",
+      question: "Deux mondes : w1, normal, se voit lui-même et voit w2 ; w2 est non normal. En combien de ces deux mondes la formule $□(p → p)$ est-elle vraie ?",
+      reponse: 1,
+      pourquoi: "En w1 seulement : ses successeurs w1 et w2 vérifient la tautologie $p → p$. En w2, monde non normal, toute formule $□φ$ est fausse. C'est pourquoi $□□(p → p)$ est fausse en w1.",
+    },
+    {
+      id: "k54",
+      niveau: 3,
+      notions: ["mondes-non-normaux", "nec"],
+      type: "vraifaux",
+      affirmation: "Dans la sémantique des mondes non normaux, si une formule $φ$ est valide, alors $□φ$ l'est aussi.",
+      juste: false,
+      pourquoi: "Faux : $□(p → p)$ est valide (vraie en tout monde normal), mais $□□(p → p)$ ne l'est pas, car un monde normal qui voit un monde non normal la rend fausse. Ce défaut de la nécessitation fait de S2 et de S3 des logiques non normales.",
+    },
+    {
+      id: "k55",
+      niveau: 4,
+      notions: ["mondes-non-normaux", "non-normales"],
+      type: "qcm",
+      question: "Laquelle de ces formules est valide sur les modèles à mondes non normaux réflexifs et transitifs (S3), mais pas sur ceux qui sont seulement réflexifs (S2) ?",
+      options: [
+        { t: "$□(p → q) → □(□p → □q)$", juste: true, pourquoi: "Avec la transitivité, un successeur normal ne voit que des mondes où $p → q$ vaut, donc $□p → □q$ y est vraie ; un successeur non normal rend $□p$ fausse. Sans transitivité, un successeur peut voir plus loin que le monde de départ, où $p → q$ peut échouer." },
+        { t: "$□(p → q) → (□p → □q)$", pourquoi: "C'est l'axiome K : il est valide dès S2, car en un monde normal on raisonne comme d'habitude." },
+        { t: "$□p → p$", pourquoi: "C'est l'axiome T : la réflexivité suffit, il est valide dans S2." },
+        { t: "$□□(p → p)$", pourquoi: "Elle n'est valide ni dans S2 ni dans S3 : un monde normal peut voir un monde non normal, où $□(p → p)$ est fausse." },
+      ],
+    },
+    {
+      id: "k56",
+      niveau: 3,
+      notions: ["non-normales"],
+      type: "vraifaux",
+      affirmation: "S3 contient T : toute thèse de T est une thèse de S3.",
+      juste: false,
+      pourquoi: "Faux : T démontre $□□(p → p)$, que S3, non normal, ne démontre pas. Et S3 démontre $□(p → q) → □(□p → □q)$, que T ne démontre pas. Les deux systèmes sont incomparables ; tous deux sont contenus dans S4.",
+    },
+    {
+      id: "k57",
+      niveau: 1,
+      notions: ["carte-porte"],
+      type: "nombre",
+      question: "Combien de systèmes Porte obtient-il en appliquant ρ et ν à Sₐ, dans tous les ordres possibles, Sₐ compris ?",
+      reponse: 7,
+      pourquoi: "Sₐ, ρSₐ, νSₐ, ρνSₐ, νρSₐ, ρνρSₐ et νρνSₐ. Appliquer encore ρ ou ν à l'un d'eux redonne l'un des sept.",
+    },
+    {
+      id: "k58",
+      niveau: 2,
+      notions: ["carte-porte", "porte"],
+      type: "qcm",
+      question: "Que dit le postulat ρI de Porte, en notation moderne ?",
+      options: [
+        { t: "L'axiome 4 : $□φ → □□φ$.", juste: true, pourquoi: "I est la règle d'itération (de $□φ$, tirer $□□φ$) ; le renforcement ρ en fait l'axiome correspondant." },
+        { t: "La règle « de $□φ$, tirer $□□φ$ ».", pourquoi: "C'est I, la règle d'itération ; ρ la remplace justement par un axiome." },
+        { t: "L'axiome T : $□φ → φ$.", pourquoi: "C'est ρW, le renforcement de la règle d'affaiblissement W." },
+        { t: "La formule $□(□φ → □□φ)$.", pourquoi: "C'est νρI, la nécessité de l'axiome 4, notée □4." },
+      ],
+    },
+    {
+      id: "k59",
+      niveau: 3,
+      notions: ["carte-porte"],
+      type: "qcm",
+      question: "Lequel des sept systèmes de Porte a exactement les thèses de S4 ?",
+      options: [
+        { t: "νρνSₐ", juste: true, pourquoi: "Ses axiomes □K, □T, T et □4 donnent K, T et 4, et la nécessitation y est admissible : il a les thèses de S4, sans être identique à S4." },
+        { t: "ρνρSₐ", pourquoi: "Il démontre 4, mais pas $□(□p → □□p)$ : il est strictement plus faible que S4." },
+        { t: "ρνSₐ", pourquoi: "Il a les axiomes K, T et 4, mais pas la nécessitation : il ne démontre même pas $□(□p → p)$." },
+        { t: "νρSₐ", pourquoi: "Il a les thèses de T, qui ne démontre pas 4." },
+      ],
+    },
+    {
+      id: "k60",
+      niveau: 4,
+      notions: ["carte-porte"],
+      type: "qcm",
+      plusieurs: true,
+      question: "Lesquels de ces systèmes de Porte démontrent l'axiome T, $□p → p$ ?",
+      options: [
+        { t: "ρSₐ, c'est-à-dire S0.5", juste: true, pourquoi: "Son postulat ρW est l'axiome T." },
+        { t: "νρSₐ", juste: true, pourquoi: "Il contient ρW, et il a les thèses de T." },
+        { t: "Sₐ", pourquoi: "W n'y est qu'une règle : d'une thèse $□φ$, on tire $φ$, mais l'implication $□p → p$ n'est pas une thèse." },
+        { t: "νSₐ", pourquoi: "Ses seuls postulats modaux sont des règles ; toutes ses thèses sont des thèses de K, qui ne démontre pas T." },
+      ],
+    },
+    {
+      id: "k61",
+      niveau: 4,
+      notions: ["carte-porte"],
+      type: "vraifaux",
+      affirmation: "Dans le diagramme de Porte, ρνSₐ et νρSₐ sont comparables : l'un des deux contient l'autre.",
+      juste: false,
+      pourquoi: "Faux : ρνSₐ démontre l'axiome 4, que νρSₐ ne démontre pas (il a les thèses de T) ; νρSₐ démontre $□(□p → p)$, que ρνSₐ ne démontre pas. Les deux sont contenus dans ρνρSₐ.",
+    },
+    {
+      id: "k62",
+      niveau: 5,
+      notions: ["carte-porte", "porte"],
+      type: "qcm",
+      question: "Pourquoi ρνSₐ n'est-il pas un système normal ?",
+      options: [
+        { t: "Il démontre $□p → p$, mais pas $□(□p → p)$ : la nécessitation n'y est pas admissible.", juste: true, pourquoi: "Un monde qui se voit lui-même et voit un monde sans successeur où $p$ est fausse rend vraies toutes les thèses de ρνSₐ, mais fausse $□(□p → p)$." },
+        { t: "Il ne contient pas l'axiome K.", pourquoi: "Il le contient : c'est son postulat ρνD." },
+        { t: "Il ne démontre pas l'axiome 4.", pourquoi: "Il le démontre : c'est son postulat ρI." },
+        { t: "Le modus ponens n'y est pas une règle.", pourquoi: "D, le détachement, est commun aux sept systèmes." },
+      ],
     },
   ],
 };
