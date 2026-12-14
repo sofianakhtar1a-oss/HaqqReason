@@ -9,11 +9,14 @@ const troisEntiers: StructureSaisie = { domaine: ["1", "2", "3"] };
 /** Deux entiers de plus loin : la sous-structure {1, 3} de la précédente, qui n'en est pas une sous-structure élémentaire. */
 const deuxEntiers: StructureSaisie = { domaine: ["1", "3"] };
 
+/** Quatre éléments rangés par l'ordre usuel : l'adversaire de l'ordre à trois éléments dans les jeux d'Ehrenfeucht-Fraïssé. */
+const quatreEntiers: StructureSaisie = { domaine: ["1", "2", "3", "4"] };
+
 export const lowenheimSkolem: Chapitre = {
   id: "lowenheim-skolem",
   titre: "Löwenheim-Skolem",
   resume:
-    "Le premier ordre ne contrôle pas la taille de ses modèles infinis : tout ensemble de formules qui a un modèle en a un dénombrable, et, s'il en a un infini, il en a de toute taille. D'où le paradoxe de Skolem, la non-catégoricité, et le théorème de Lindström.",
+    "Le premier ordre ne contrôle pas la taille de ses modèles infinis : tout ensemble de formules qui a un modèle en a un dénombrable, et, s'il en a un infini, il en a de toute taille. D'où le paradoxe de Skolem, la non-catégoricité, les jeux d'Ehrenfeucht-Fraïssé pour comparer deux structures, et le théorème de Lindström.",
   notions: [
     { id: "enonce-desc", nom: "Löwenheim-Skolem descendant" },
     { id: "enonce-asc", nom: "Löwenheim-Skolem ascendant" },
@@ -27,6 +30,8 @@ export const lowenheimSkolem: Chapitre = {
     { id: "lindstrom", nom: "Le théorème de Lindström" },
     { id: "equiv-elem", nom: "Équivalence élémentaire" },
     { id: "chaines", nom: "Chaînes élémentaires et enveloppe de Skolem" },
+    { id: "rang", nom: "Rang de quantificateurs" },
+    { id: "jeux", nom: "Les jeux d'Ehrenfeucht-Fraïssé" },
   ],
   sections: [
     {
@@ -36,6 +41,11 @@ export const lowenheimSkolem: Chapitre = {
         {
           b: "p",
           t: "La compacité t'a appris que le premier ordre ne sait pas dire « fini ». Löwenheim-Skolem va plus loin : il ne sait pas non plus compter l'infini. Une théorie qui a un modèle infini en a de toutes les tailles infinies (vers le haut) et, si son langage est dénombrable, elle en a aussi un dénombrable (vers le bas). On parle donc *d'un* théorème avec deux moitiés.",
+        },
+        {
+          b: "ex",
+          titre: "un règlement qui ne dit pas combien de joueurs",
+          t: "Le règlement d'un tournoi dit : « chaque joueur affronte chacun des autres une fois », « aucun match ne finit sur un nul ». Il ne dit pas combien il y a de joueurs : dix, cent ou mille joueurs le respectent. Pour un nombre fini, on pourrait l'ajouter (« il y a exactement huit joueurs ») ; pour l'infini, Löwenheim-Skolem dit que c'est impossible : des phrases qui admettent une infinité d'éléments admettent aussi bien l'infini dénombrable que tous les infinis plus grands.",
         },
         {
           b: "def",
@@ -170,6 +180,11 @@ export const lowenheimSkolem: Chapitre = {
           t: "Voici l'énoncé qui a troublé les logiciens. La théorie des ensembles de Zermelo-Fraenkel (ZF) est écrite dans un langage dénombrable (un seul symbole $∈$). Elle démontre, par le théorème de Cantor, qu'il existe des ensembles non dénombrables, comme l'ensemble P(ω) des parties de $ω$. Pourtant, **si ZF a un modèle, elle en a un dénombrable**, par Löwenheim-Skolem descendant. Comment un modèle dénombrable peut-il satisfaire « il y a des ensembles non dénombrables » ?",
         },
         {
+          b: "ex",
+          titre: "« on ne peut pas y aller » : avec quels moyens ?",
+          t: "Sur une île sans pont ni bateau, « on ne peut pas aller d'ici au continent » est vrai pour qui ne dispose que des moyens de l'île ; un hélicoptère venu d'ailleurs fait pourtant le trajet. Le modèle dénombrable de ZF dit « il n'y a pas de bijection entre $ω$ et P(ω) » au même sens : aucune de *ses* fonctions ne fait l'affaire. La bijection existe, mais hors du modèle, comme l'hélicoptère.",
+        },
+        {
           b: "cartes",
           items: [
             { titre: "Dans le modèle", t: "Le modèle dénombrable $N$ satisfait la phrase « il n'existe pas de bijection entre $ω$ et P(ω) ». Il le fait en un sens précis : aucun élément de $N$ ne joue le rôle d'une telle bijection." },
@@ -284,6 +299,91 @@ export const lowenheimSkolem: Chapitre = {
       ],
     },
     {
+      id: "jeux",
+      titre: "Les jeux d'Ehrenfeucht-Fraïssé",
+      blocs: [
+        {
+          b: "p",
+          t: "Comment montrer que deux structures satisfont les mêmes phrases ? Les vérifier une à une est impossible : il y en a une infinité. Ehrenfeucht a ramené la question à un **jeu** à deux joueurs, où l'on ne compare jamais que quelques éléments à la fois. C'est la version finie de l'aller-retour de Cantor rencontré à la section précédente.",
+        },
+        {
+          b: "ex",
+          titre: "deux photos de foule",
+          t: "Deux photos de foule sont posées sur la table. Un sceptique désigne une personne sur l'une des photos ; un imitateur doit désigner, sur l'autre, une personne dans la même situation par rapport à celles déjà désignées (à gauche de telle personne, plus grande que telle autre…). Si l'imitateur tient bon pendant trois coups, aucune description qui ne parle que de trois personnes à la fois ne distingue les deux photos.",
+        },
+        {
+          b: "def",
+          titre: "le jeu à n tours",
+          t: [
+            "On joue sur deux structures *A* et *B* d'un même langage fini, sans symbole de fonction ni constante (pour simplifier). Deux joueurs s'affrontent : le **Contradicteur** (en anglais *Spoiler*), qui veut faire apparaître une différence, et l'**Imitateur** (*Duplicator*), qui veut la cacher.",
+            "À chaque tour, le Contradicteur choisit l'une des deux structures et y désigne un élément ; l'Imitateur répond par un élément de l'autre structure. Après $n$ tours, on a $n$ paires (a₁, b₁), …, (aₙ, bₙ), avec les aᵢ dans *A* et les bᵢ dans *B*.",
+            "L'Imitateur **gagne** si ces paires forment un **isomorphisme partiel** : aᵢ = aⱼ exactement quand bᵢ = bⱼ, et, pour chaque relation R du langage, R(aᵢ, aⱼ) est vraie dans *A* exactement quand R(bᵢ, bⱼ) l'est dans *B* (de même pour les relations à une place ou à plus de deux places). Sinon, le Contradicteur gagne. On dit que l'Imitateur a une **stratégie gagnante** s'il sait gagner quels que soient les coups du Contradicteur.",
+          ],
+        },
+        {
+          b: "def",
+          titre: "rang de quantificateurs",
+          t: "Le **rang de quantificateurs** d'une formule est le plus grand nombre de quantificateurs emboîtés les uns dans les autres. $∃x∀y R(x, y)$ est de rang 2. $∃x Fx ∧ ∃y Gy$ est de rang 1 : ses deux quantificateurs sont côte à côte, non emboîtés. $∃x(∃y y < x ∧ ∃y x < y)$ est de rang 2, bien qu'elle ait trois quantificateurs.",
+        },
+        {
+          b: "thm",
+          nom: "Théorème d'Ehrenfeucht et Fraïssé",
+          t: "Dans un langage fini sans symbole de fonction, l'Imitateur a une stratégie gagnante dans le jeu à $n$ tours sur *A* et *B* si et seulement si *A* et *B* satisfont les mêmes phrases de rang au plus $n$. Par suite, $A ≡ B$ (les mêmes phrases, de tout rang) si et seulement si l'Imitateur sait gagner le jeu à $n$ tours pour chaque $n$.",
+          preuve: [
+            "*Une phrase qui sépare donne une victoire au Contradicteur.* Si une phrase de rang au plus $n$ est vraie dans l'une et fausse dans l'autre, le Contradicteur suit ses quantificateurs de l'extérieur vers l'intérieur : il joue à chaque fois le témoin d'un $∃$ du côté où il est vrai, ou le contre-exemple d'un $∀$ du côté où il est faux. Quoi que réponde l'Imitateur, la formule qui reste est vraie d'un côté et fausse de l'autre pour les éléments choisis ; au bout du compte, une formule sans quantificateur les sépare, et les paires ne forment pas un isomorphisme partiel.",
+            "*La réciproque*, qui construit la stratégie de l'Imitateur à partir de l'égalité des phrases de rang au plus $n$, repose sur le fait que, dans un langage fini, il n'y a qu'un nombre fini de formules de rang au plus $n$ à équivalence près. On l'admet.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trois contre quatre, pas à pas",
+          t: [
+            "Joue sur deux ordres totaux : *A* a trois éléments, 1 < 2 < 3, et *B* en a quatre, 1 < 2 < 3 < 4.",
+            "**En deux tours, l'Imitateur gagne.** Au premier tour, il répond au plus petit élément par le plus petit, au plus grand par le plus grand, et à un élément du milieu par un élément du milieu. Si le Contradicteur joue 2 dans *B*, l'Imitateur répond 2 dans *A* : répondre 1 ou 3 serait une erreur, car le Contradicteur jouerait ensuite dans *B* un élément au-dessous de 2 (ou au-dessus), et rien ne lui correspondrait dans *A*. Au second tour, il suffit de respecter l'ordre avec l'élément déjà choisi, ce qui est toujours possible. *A* et *B* satisfont donc les mêmes phrases de rang 2 : par exemple, toutes deux ont un élément « du milieu », $∃x(∃y y < x ∧ ∃y x < y)$.",
+            "**En trois tours, le Contradicteur gagne.** Il joue 2 dans *B* ; l'Imitateur doit répondre 2 dans *A*. Il joue 3 dans *B*, au-dessus ; l'Imitateur doit répondre 3, le seul élément au-dessus de 2 dans *A*. Il joue 4 dans *B*, au-dessus de 3 : rien n'est au-dessus de 3 dans *A*. La phrase de rang 3 qui suit cette partie dit « deux éléments distincts ont chacun un élément au-dessous et un au-dessus » : $∃x∃y(x ≠ y ∧ ∃z z < x ∧ ∃z x < z ∧ ∃z z < y ∧ ∃z y < z)$. Elle est vraie dans *B* (avec 2 et 3) et fausse dans *A*.",
+          ],
+        },
+        {
+          b: "evaluateur-po",
+          structure: quatreEntiers,
+          formules: ["∃x(∃y y < x ∧ ∃y x < y)", "∃x∃y(x ≠ y ∧ ∃z z < x ∧ ∃z x < z ∧ ∃z z < y ∧ ∃z y < z)"],
+          legende: "L'ordre à quatre éléments (les signes < se lisent sur les nombres). Les deux phrases y sont vraies ; dans l'ordre à trois éléments, seule la première l'est.",
+        },
+        {
+          b: "thm",
+          nom: "Les ordres totaux finis",
+          t: "Pour tout $n ≥ 1$, deux ordres totaux finis de longueurs ℓ et ℓ' satisfont les mêmes phrases de rang au plus $n$ si et seulement si ℓ = ℓ', ou bien ℓ et ℓ' valent tous deux au moins 2ⁿ − 1 (résultat classique, admis ici). Pour n = 2, le seuil est 3 : d'où l'égalité en deux tours entre trois et quatre éléments. Pour n = 3, il est 7 : d'où leur séparation en trois tours.",
+        },
+        {
+          b: "rem",
+          t: [
+            "**La parité n'est pas exprimable**, même sur les ordres finis : une phrase de rang $n$ ne distingue pas l'ordre à 2ⁿ éléments de l'ordre à 2ⁿ + 1 éléments, l'un pair, l'autre impair. Aucune phrase du langage de l'ordre ne sépare donc les ordres finis de longueur paire de ceux de longueur impaire.",
+            "**Là où la compacité se tait.** Sur les structures finies seulement, la compacité est en défaut (chapitre « La compacité ») ; le jeu, lui, y fonctionne. C'est ainsi qu'on montre que la connexité d'un graphe fini n'est pas exprimable au premier ordre ; le jeu est l'outil de base de la théorie des modèles finis, qui étudie notamment ce que peuvent dire les requêtes d'une base de données.",
+            "**Le jeu sans fin.** Si l'Imitateur a une stratégie qui tient indéfiniment, tour après tour (c'est plus fort que de savoir gagner chaque jeu à $n$ tours), et si les deux structures sont dénombrables, on fait jouer au Contradicteur tous les éléments à tour de rôle : les réponses forment un isomorphisme. C'est l'aller-retour de Cantor pour les ordres denses.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "des tours, pas des éléments",
+          t: "Le nombre de tours compte les quantificateurs emboîtés, non les éléments des structures : avec deux tours, on ne distingue pas un ordre à trois éléments d'un ordre à mille. Et savoir gagner chaque jeu fini ne donne pas un isomorphisme : l'Imitateur gagne tous les jeux à $n$ tours entre (ℚ, <) et (ℝ, <), puisque ces ordres satisfont les mêmes phrases, et pourtant ils ne sont pas isomorphes, ℝ n'étant pas dénombrable.",
+        },
+        {
+          b: "histoire",
+          titre: "Fraïssé, Ehrenfeucht",
+          t: "Roland Fraïssé caractérise, au début des années 1950, l'équivalence élémentaire par des familles d'isomorphismes partiels ; Andrzej Ehrenfeucht en donne en 1961 la forme d'un jeu, qui l'a rendue populaire. La preuve du théorème de Lindström (section suivante) s'appuie sur cette caractérisation.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Jeu à $n$ tours : le Contradicteur désigne un élément d'un côté, l'Imitateur répond de l'autre ; l'Imitateur gagne si les paires forment un isomorphisme partiel.",
+            "L'Imitateur sait gagner en $n$ tours si et seulement si les deux structures satisfont les mêmes phrases de rang au plus $n$ (langage fini, sans fonction).",
+            "Un tour correspond à un quantificateur : le Contradicteur suit une phrase qui sépare les structures.",
+            "Le jeu marche aussi sur les structures finies : la parité et la connexité n'y sont pas exprimables.",
+          ],
+        },
+      ],
+    },
+    {
       id: "lindstrom",
       titre: "Le théorème de Lindström",
       blocs: [
@@ -303,7 +403,12 @@ export const lowenheimSkolem: Chapitre = {
         },
         {
           b: "rem",
-          t: "Il existe une seconde forme : une logique qui contient le premier ordre, vérifie Löwenheim-Skolem descendant et dont l'ensemble des phrases valides est récursivement énumérable (complétude, pour une syntaxe effective) est aussi équivalente au premier ordre. On résume : le premier ordre est la plus forte des logiques qui ont la compacité et Löwenheim-Skolem, ou la complétude et Löwenheim-Skolem. La preuve utilise des jeux d'Ehrenfeucht-Fraïssé ; on ne la donne pas.",
+          t: "Il existe une seconde forme : une logique qui contient le premier ordre, vérifie Löwenheim-Skolem descendant et dont l'ensemble des phrases valides est récursivement énumérable (complétude, pour une syntaxe effective) est aussi équivalente au premier ordre. On résume : le premier ordre est la plus forte des logiques qui ont la compacité et Löwenheim-Skolem, ou la complétude et Löwenheim-Skolem. La preuve s'appuie sur les jeux d'Ehrenfeucht-Fraïssé (section précédente) ; on ne la donne pas.",
+        },
+        {
+          b: "piege",
+          titre: "un portrait, pas un verdict",
+          t: "Le théorème de Lindström dit ce qui caractérise le premier ordre ; il ne dit pas qu'il faille s'en contenter. Le second ordre perd la compacité et Löwenheim-Skolem, mais il exprime la finitude et décrit ℕ à isomorphisme près. Faut-il exiger d'une logique ces propriétés, ou l'exactitude de ses descriptions ? C'est une question philosophique, que le théorème éclaire sans la trancher : voir le chapitre « Est-ce encore de la logique ? » de la logique du second ordre.",
         },
         {
           b: "cartes",
@@ -695,6 +800,104 @@ export const lowenheimSkolem: Chapitre = {
         { t: "Pour que le domaine devienne non dénombrable.", pourquoi: "Au contraire : chaque étape garde la taille au plus égale à celle de $A$, du langage ou de ℵ₀, et la réunion dénombrable aussi." },
         { t: "Pour se passer de l'axiome du choix.", pourquoi: "On y a recours pour choisir les fonctions de Skolem ; l'itération n'y change rien." },
       ],
+    },
+    {
+      id: "l38",
+      niveau: 1,
+      notions: ["jeux"],
+      type: "vraifaux",
+      affirmation: "Dans un jeu d'Ehrenfeucht-Fraïssé, l'Imitateur gagne si les éléments désignés dans les deux structures se correspondent comme dans un isomorphisme partiel.",
+      juste: true,
+      pourquoi: "C'est la règle : égalités et relations doivent être les mêmes de part et d'autre pour les paires choisies. Sinon, le Contradicteur a fait apparaître une différence.",
+    },
+    {
+      id: "l39",
+      niveau: 2,
+      notions: ["rang"],
+      type: "nombre",
+      question: "Quel est le rang de quantificateurs de la phrase $∃x(∃y y < x ∧ ∃y x < y)$ ?",
+      reponse: 2,
+      pourquoi: "Elle a trois quantificateurs, mais jamais plus de deux emboîtés : $∃x$, puis l'un ou l'autre des $∃y$, qui sont côte à côte.",
+    },
+    {
+      id: "l40",
+      niveau: 2,
+      notions: ["rang"],
+      type: "nombre",
+      question: "Quel est le rang de quantificateurs de la phrase $∃x Fx ∧ ∃y Gy ∧ ∃z Hz$ ?",
+      reponse: 1,
+      pourquoi: "Aucun quantificateur n'est dans la portée d'un autre : le rang compte l'emboîtement, non le nombre de quantificateurs.",
+    },
+    {
+      id: "l41",
+      niveau: 2,
+      notions: ["jeux", "rang"],
+      type: "modele",
+      structure: troisEntiers,
+      formule: "∃x∃y(x ≠ y ∧ ∃z z < x ∧ ∃z x < z ∧ ∃z z < y ∧ ∃z y < z)",
+      consigne: "C'est la phrase de rang 3 qui sépare l'ordre à trois éléments de l'ordre à quatre. Est-elle vraie dans l'ordre à trois éléments ?",
+      explication: "Dans 1 < 2 < 3, seul 2 a un élément au-dessous et un au-dessus : il n'y a pas deux tels éléments distincts. La phrase est fausse ici, vraie dans l'ordre à quatre éléments (2 et 3).",
+    },
+    {
+      id: "l42",
+      niveau: 3,
+      notions: ["jeux"],
+      type: "qcm",
+      question: "Jeu à deux tours entre l'ordre à trois éléments 1 < 2 < 3 et l'ordre à quatre éléments 1 < 2 < 3 < 4. Au premier tour, le Contradicteur désigne 2 dans l'ordre à quatre éléments. Que doit répondre l'Imitateur ?",
+      options: [
+        { t: "2, l'élément du milieu de l'ordre à trois éléments.", juste: true, pourquoi: "Il a un élément au-dessous et un au-dessus, comme le 2 de l'autre ordre : au second tour, l'Imitateur pourra toujours respecter l'ordre." },
+        { t: "1, le plus petit élément.", pourquoi: "Le Contradicteur jouerait alors 1, au-dessous de 2, dans l'ordre à quatre éléments, et rien n'est au-dessous de 1 de l'autre côté : l'Imitateur perdrait." },
+        { t: "3, le plus grand élément.", pourquoi: "Le Contradicteur jouerait un élément au-dessus de 2 dans l'ordre à quatre éléments, et rien n'est au-dessus de 3 de l'autre côté." },
+      ],
+    },
+    {
+      id: "l43",
+      niveau: 3,
+      notions: ["rang"],
+      type: "vraifaux",
+      affirmation: "Une phrase qui contient trois quantificateurs est toujours de rang 3.",
+      juste: false,
+      pourquoi: "Le rang compte les quantificateurs emboîtés : $∃x Fx ∧ ∃y Gy ∧ ∃z Hz$ en a trois et est de rang 1 ; $∃x(∃y y < x ∧ ∃y x < y)$ en a trois et est de rang 2.",
+    },
+    {
+      id: "l44",
+      niveau: 4,
+      notions: ["jeux"],
+      type: "nombre",
+      question: "D'après le théorème sur les ordres totaux finis, à partir de quelle longueur deux ordres finis (de longueurs différentes) satisfont-ils les mêmes phrases de rang au plus 3 ?",
+      reponse: 7,
+      pourquoi: "Le seuil est 2ⁿ − 1 avec n = 3, soit 7 : deux ordres de longueurs au moins 7 ne se distinguent pas en trois tours. En dessous, deux longueurs différentes se séparent.",
+    },
+    {
+      id: "l45",
+      niveau: 4,
+      notions: ["jeux"],
+      type: "vraifaux",
+      affirmation: "Une phrase du langage de l'ordre est vraie exactement dans les ordres totaux finis qui ont un nombre pair d'éléments.",
+      juste: false,
+      pourquoi: "Une telle phrase aurait un rang $n$ ; or l'ordre à 2ⁿ éléments (pair) et l'ordre à 2ⁿ + 1 éléments (impair) satisfont les mêmes phrases de rang au plus $n$, puisque tous deux dépassent 2ⁿ − 1. La phrase ne pourrait pas les séparer.",
+    },
+    {
+      id: "l46",
+      niveau: 5,
+      notions: ["jeux", "rang", "equiv-elem"],
+      type: "qcm",
+      question: "Le Contradicteur a une stratégie gagnante dans le jeu à 3 tours sur deux structures *A* et *B* (langage fini, sans fonction). Que peut-on en conclure ?",
+      options: [
+        { t: "Une phrase de rang au plus 3 est vraie dans l'une et fausse dans l'autre.", juste: true, pourquoi: "C'est le théorème d'Ehrenfeucht et Fraïssé : l'Imitateur ne sait pas gagner en 3 tours, donc les deux structures ne satisfont pas les mêmes phrases de rang au plus 3." },
+        { t: "Elles satisfont les mêmes phrases, mais ne sont pas isomorphes.", pourquoi: "Au contraire : la victoire du Contradicteur montre qu'une phrase les sépare." },
+        { t: "Elles n'ont pas le même nombre d'éléments.", pourquoi: "Pas forcément : deux structures de même taille peuvent se distinguer, par exemple un ordre à trois éléments et trois éléments sans aucune relation entre eux." },
+        { t: "L'Imitateur a mal joué.", pourquoi: "Une stratégie gagnante du Contradicteur gagne contre toutes les réponses de l'Imitateur : ce n'est pas une affaire de maladresse." },
+      ],
+    },
+    {
+      id: "l47",
+      niveau: 4,
+      notions: ["lindstrom"],
+      type: "vraifaux",
+      affirmation: "Le théorème de Lindström démontre que le second ordre n'est pas une vraie logique.",
+      juste: false,
+      pourquoi: "Il caractérise le premier ordre comme la plus forte des logiques qui ont la compacité et Löwenheim-Skolem ; il ne dit pas qu'une logique doive avoir ces propriétés. Le second ordre les perd, mais exprime la finitude et décrit ℕ à isomorphisme près : savoir si c'est encore de la logique est une question philosophique.",
     },
   ]),
 };

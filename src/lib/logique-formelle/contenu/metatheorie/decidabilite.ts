@@ -13,7 +13,7 @@ export const decidabilite: Chapitre = {
   id: "decidabilite",
   titre: "Décidabilité et calculabilité",
   resume:
-    "Existe-t-il un algorithme qui décide si une formule est valide ? Le problème de la décision de Hilbert, les machines de Turing, le problème de l'arrêt, l'indécidabilité du premier ordre (Church, Turing, 1936), et les fragments décidables.",
+    "Existe-t-il un algorithme qui décide si une formule est valide ? Le problème de la décision de Hilbert, les machines de Turing, le problème de l'arrêt, l'indécidabilité du premier ordre (Church, Turing, 1936), les fragments décidables, et les théories décidées par élimination des quantificateurs (Presburger, Tarski).",
   notions: [
     { id: "decision", nom: "Problème et procédure de décision (Entscheidungsproblem)" },
     { id: "decidable-sd", nom: "Ensembles décidables et semi-décidables" },
@@ -26,6 +26,7 @@ export const decidabilite: Chapitre = {
     { id: "monadique", nom: "Le fragment monadique" },
     { id: "ex-tout", nom: "Le fragment ∃*∀*" },
     { id: "presburger", nom: "L'arithmétique de Presburger et les théories décidables" },
+    { id: "elimination", nom: "L'élimination des quantificateurs : ordres denses, Presburger, corps réels clos (Tarski)" },
     { id: "sat-np", nom: "SAT et NP (rappel)" },
     { id: "reductions", nom: "Réductions et théorème de Rice" },
     { id: "mt-formelle", nom: "Machines de Turing formelles : configurations, non-déterminisme, décider un langage" },
@@ -48,6 +49,7 @@ export const decidabilite: Chapitre = {
           t: [
             "Dans les années 1920, Hilbert et son école rêvent d'une mathématique entièrement mécanisable. En 1928, Hilbert et Ackermann posent comme « problème principal de la logique mathématique » l'**Entscheidungsproblem** (problème de la décision) : trouver un procédé qui, pour toute formule du premier ordre, détermine en un nombre fini d'opérations si elle est universellement valide.",
             "Gödel démontre en 1929 que toute formule valide *a* une démonstration (la complétude), puis en 1931 que l'arithmétique est incomplète. En 1936, Church puis Turing donnent la réponse négative : il n'existe aucun tel procédé. Pour la donner, il a fallu préciser ce qu'est un « procédé », c'est-à-dire un algorithme : c'est la naissance de la théorie de la calculabilité.",
+            "Gödel avait préparé le terrain : son codage des formules par des nombres et ses fonctions récursives primitives (1931) annoncent l'informatique (chapitre « Codage de Gödel et diagonalisation », section « L'idée : l'arithmétique se regarde dans le miroir ») ; en 1934, sur une suggestion d'Herbrand, il élargit cette classe de fonctions, et l'on montrera que la notion obtenue équivaut à celles de Church et de Turing.",
           ],
         },
         {
@@ -65,6 +67,20 @@ export const decidabilite: Chapitre = {
             { titre: "Semi-décidable", t: "Si la réponse est oui, on finit par le savoir ; si elle est non, on peut attendre indéfiniment sans pouvoir conclure. Exemple : « cette formule du premier ordre est-elle valide ? »." },
             { titre: "Pas même semi-décidable", t: "On ne finit pas toujours par apprendre que la réponse est oui. Exemple : « cette formule du premier ordre est-elle satisfaisable ? » n'est pas semi-décidable (voir plus bas), et le complémentaire du problème de l'arrêt (« la machine ne s'arrête jamais ») non plus. Dans les deux cas, c'est la réponse « non » qu'on finit par reconnaître : le complémentaire est semi-décidable." },
           ],
+        },
+        {
+          b: "ex",
+          titre: "trois situations de la vie courante",
+          t: [
+            "**Décidable.** « Ce mot est-il dans le dictionnaire ? » On le cherche ; la liste est finie et rangée, et l'on finit toujours par répondre oui ou non.",
+            "**Semi-décidable.** « Existe-t-il un nombre pair, plus grand que 2, qui ne soit pas la somme de deux nombres premiers ? » On essaie 4, 6, 8, … dans l'ordre, et pour chacun on vérifie mécaniquement. Si un tel nombre existe, on finira par le trouver et répondre oui. S'il n'en existe pas, comme l'affirme la conjecture de Goldbach (1742), la recherche ne s'arrêtera jamais, et aucun moment ne permettra de conclure. Toutes les questions « existe-t-il un objet qui passe tel test mécanique ? » sont de ce type : un « oui » a un témoin qu'on finit par trouver, un « non » n'en a pas. C'est comme attendre un colis sans date de livraison : s'il arrive, on le sait ; tant qu'il n'est pas là, on ne sait rien.",
+            "**Indécidable.** « Ce programme va-t-il finir par s'arrêter, ou tourner sans fin ? » On peut le lancer et attendre, et la réponse « oui » finit par se voir ; mais aucun logiciel ne répond correctement, pour *tous* les programmes, en un temps fini (c'est le problème de l'arrêt, plus bas). Un correcteur automatique de devoirs de programmation ne peut donc pas repérer à coup sûr toutes les boucles infinies.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« indécidable » : deux sens",
+          t: "Le mot sert à deux choses. Un **problème** est indécidable quand aucun algorithme ne le résout : c'est le sens de ce chapitre. Une **phrase** est indécidable *dans une théorie* quand la théorie ne la démontre ni ne la réfute (chapitre « Les théorèmes d'incomplétude », section « Le vocabulaire : ce qu'on suppose, ce qu'on affirme »). Les deux sens sont liés, mais ne se confondent pas. La logique propositionnelle a des formules contingentes, que la logique seule ne démontre ni ne réfute, et sa validité est pourtant décidable, par les tables. Ce n'est donc pas l'existence de formules « ni valides ni contradictoires » qui rend la validité du premier ordre indécidable, mais l'absence de tout algorithme qui sache les trier (théorème de Church et Turing, plus bas).",
         },
         {
           b: "ex",
@@ -86,7 +102,7 @@ export const decidabilite: Chapitre = {
         {
           b: "thm",
           nom: "Complétude et décidabilité d'une théorie",
-          t: "Une théorie dont l'ensemble des axiomes est décidable et qui est complète (pour toute phrase $φ$, elle démontre $φ$ ou elle démontre $¬φ$) est décidable.",
+          t: "Une théorie dont l'ensemble des axiomes est décidable et qui est complète (pour toute phrase $φ$, elle démontre $φ$ ou elle démontre $¬φ$) est décidable. (Le théorème est annoncé au chapitre « Théories et modèles », section « Théories complètes et catégoriques ».)",
           preuve: "Les théorèmes d'une telle théorie sont énumérables : on énumère toutes les suites finies de formules, on vérifie mécaniquement lesquelles sont des démonstrations (c'est possible, les axiomes étant reconnaissables) et on note leurs conclusions. Pour une phrase $φ$, on attend d'y voir apparaître $φ$ (réponse oui) ou $¬φ$ (réponse non) ; par la complétude, l'une des deux finit par apparaître. La procédure s'arrête toujours.",
         },
         {
@@ -128,12 +144,17 @@ export const decidabilite: Chapitre = {
           items: [
             { titre: "En $q₀$, on lit 1", t: "On écrit 1 (on ne change rien), on avance d'une case vers la droite, on reste dans $q₀$ : la tête parcourt la suite de 1." },
             { titre: "En $q₀$, on lit □", t: "On écrit 1 (le nouveau 1), on ne bouge pas, on passe dans $q₁$ : la machine s'arrête." },
-            { titre: "Sur l'entrée 11", t: "Étape 1 : en $q₀$ sur le premier 1, on avance. Étape 2 : sur le second 1, on avance. Étape 3 : sur le blanc, on écrit 1 et on s'arrête. Le ruban porte 111 : 3 = 2 + 1. Le calcul dure $n + 1$ étapes pour l'entrée $n$." },
+            { titre: "Sur l'entrée 11", t: "On met entre crochets la case que lit la tête. Départ, état $q₀$ : □ [1] 1 □. Étape 1 : on lit 1, on le récrit, on avance : □ 1 [1] □. Étape 2 : de même : □ 1 1 [□]. Étape 3 : on lit □, on écrit 1, on passe en $q₁$ : □ 1 1 [1], et la machine s'arrête. Le ruban porte 111 : 3 = 2 + 1. Le calcul dure $n + 1$ étapes pour l'entrée $n$." },
           ],
         },
         {
           b: "rem",
           t: "En ajoutant une règle qui, en $q₀$ sur □, déplace la tête à droite sans changer d'état, on obtient une machine qui **ne s'arrête jamais** à partir d'un ruban vide : elle parcourt les cases vides indéfiniment. Le calcul d'une machine peut donc ne pas terminer : c'est ce qui rend le problème de l'arrêt intéressant.",
+        },
+        {
+          b: "rem",
+          titre: "d'autres mots pour la même machine",
+          t: "Des exposés de sciences cognitives (celui de Georges Vignaux, par exemple) décrivent la machine avec un autre vocabulaire : un **bloc logique**, qui prend l'une des positions q₁, …, qₘ (les états) et change la paire (signe lu, position) en un triplet (signe écrit, déplacement, nouvelle position) ; un **bloc de conduite**, qui déplace le ruban d'une case au plus ; trois « adresses » de déplacement, D (droite), G (gauche) et N (même case). Ce sont les ingrédients de la définition ci-dessus, sous d'autres noms.",
         },
         {
           b: "def",
@@ -237,6 +258,10 @@ export const decidabilite: Chapitre = {
       id: "premier-ordre",
       titre: "Le premier ordre : indécidable mais semi-décidable",
       blocs: [
+        {
+          b: "p",
+          t: "Le théorème a été annoncé au chapitre « Les arbres du premier ordre » (section « Branches infinies et indécidabilité »), à propos des arbres qui ne se ferment jamais ; en voici la preuve.",
+        },
         {
           b: "thm",
           nom: "Théorème de Church et Turing (1936)",
@@ -360,10 +385,51 @@ export const decidabilite: Chapitre = {
         {
           b: "cartes",
           items: [
-            { titre: "Classes décidables", t: "∃*∀∃* (Ackermann, 1928) ; ∃*∀∀∃* (Gödel, Kalmár, Schütte, 1932-1934) ; le fragment à **deux variables** FO² (Scott, 1962 ; Mortimer, 1975) ; les fragments **gardés**. Beaucoup de logiques de description et de langages de spécification sont construits sur ces fragments." },
-            { titre: "Classes indécidables", t: "La classe ∀∃∀ (Kahr, Moore et Wang, 1962) ; la logique à **trois** variables avec une relation binaire (donc FO³) ; une seule relation binaire suffit pour l'indécidabilité de l'ensemble du premier ordre." },
+            { titre: "Classes décidables", t: "Pour la **satisfiabilité** : ∃*∀∃* (Ackermann, 1928) ; ∃*∀∀∃* sans identité (Gödel, Kalmár, Schütte, 1932-1934). Pour la satisfiabilité comme pour la validité, puisqu'ils sont clos par négation : le fragment à **deux variables** FO² (Scott, 1962 ; Mortimer, 1975) et les fragments **gardés**. Beaucoup de logiques de description et de langages de spécification sont construits sur ces fragments." },
+            { titre: "Classes indécidables", t: "Pour la **satisfiabilité** : la classe ∀∃∀ (Kahr, Moore et Wang, 1962). Pour la validité, qui est l'insatisfiabilité de la négation, les préfixes s'échangent : c'est alors ∃∀∃ qui est indécidable, et la validité des phrases ∀∃∀ se décide (chapitre « Lois et équivalences du premier ordre », section « La forme prénexe »). Pour les deux problèmes : la logique à **trois** variables avec une relation binaire (donc FO³) ; une seule relation binaire suffit déjà pour l'indécidabilité de tout le premier ordre." },
             { titre: "Logiques modales", t: "La validité en logique modale propositionnelle de base (K, T, S4) est décidable, en espace polynomial (PSPACE-complète) ; en S5, NP-complète. La logique temporelle LTL (chapitre « LTL : le temps linéaire ») est décidable, PSPACE-complète aussi." },
           ],
+        },
+        {
+          b: "h",
+          t: "L'élimination des quantificateurs",
+        },
+        {
+          b: "p",
+          t: "Pour décider une théorie, une méthode revient sans cesse : faire disparaître les quantificateurs. Une phrase avec quantificateurs pose une question difficile (« existe-t-il un x tel que… ? », peut-être sur un domaine infini) ; une phrase sans quantificateur se vérifie par un simple calcul. **Éliminer les quantificateurs**, c'est remplacer chaque « il existe un x tel que… » par une condition équivalente qui ne parle plus de x.",
+        },
+        {
+          b: "ex",
+          titre: "tu en connais déjà un exemple",
+          t: "« L'équation x² + bx + c = 0 a une solution réelle » équivaut à « b² − 4c ≥ 0 » : le « il existe un réel x » a disparu, remplacé par une condition sur les coefficients, qu'un calcul tranche. Dans le langage des corps ordonnés, la formule $∃x(x × x + b × x + c = 0)$ équivaut, dans ℝ, à $4 × c < b × b ∨ 4 × c = b × b$ (lis : « 4c est plus petit que b², ou lui est égal »), qui n'a plus de quantificateur.",
+        },
+        {
+          b: "def",
+          titre: "élimination des quantificateurs",
+          t: [
+            "Une théorie $T$ **élimine les quantificateurs** quand toute formule φ(x₁, …, xₙ) est équivalente, dans tous les modèles de $T$, à une formule sans quantificateur ψ(x₁, …, xₙ) qui a les mêmes variables libres.",
+            "Si, de plus, l'élimination se fait par un algorithme et que $T$ tranche par un calcul chaque phrase sans quantificateur, $T$ est complète et décidable : pour juger une phrase, on élimine ses quantificateurs, puis on calcule.",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Il suffit d'un seul « il existe » devant une conjonction",
+          t: "Une théorie élimine les quantificateurs dès qu'elle sait le faire pour les formules de la forme ∃x(λ₁ ∧ … ∧ λₖ), où chaque λᵢ est une formule atomique ou la négation d'une formule atomique (un **littéral**).",
+          preuve: "On élimine les quantificateurs de l'intérieur vers l'extérieur, par récurrence sur la formule. Les connecteurs ne posent pas de problème, et $∀x φ$ s'écrit $¬∃x¬φ$. Reste une formule ∃x χ où χ est déjà sans quantificateur. On met χ sous forme normale disjonctive, une disjonction de conjonctions de littéraux ; comme $∃x(φ ∨ ψ)$ équivaut à $∃x φ ∨ ∃x ψ$, on se ramène à des formules ∃x(λ₁ ∧ … ∧ λₖ), que l'hypothèse sait traiter. ∎",
+        },
+        {
+          b: "ex",
+          titre: "dans les ordres denses, pas à pas",
+          t: [
+            "Dans la théorie DLO des ordres totaux denses sans extrémités, éliminons le quantificateur de $∃x(a < x ∧ x < b)$. (1) Si un tel x existe, alors a < x < b, donc $a < b$. (2) Réciproquement, si $a < b$, la densité fournit un élément entre les deux. La formule équivaut donc à $a < b$.",
+            "De même, $∃x(x < a)$ équivaut à une formule toujours vraie, $a = a$ (il n'y a pas de plus petit élément), et $∃x(a < x ∧ x < a)$ à une formule toujours fausse, $a ≠ a$.",
+            "En général, on réécrit d'abord chaque négation grâce à l'ordre total (¬(x < a) devient « a < x ou x = a »). Une conjonction de littéraux impose alors à x des bornes inférieures (a < x), des bornes supérieures (x < b), des égalités et des différences. Une égalité x = a permet de remplacer x par a. Sans égalité, les différences x ≠ c peuvent s'oublier, car entre deux bornes il y a une infinité de choix, et la formule équivaut à « chaque borne inférieure est strictement plus petite que chaque borne supérieure ».",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "l'élimination dépend de la théorie et du langage",
+          t: "L'équivalence de $∃x(a < x ∧ x < b)$ et de $a < b$ tient dans les ordres denses, pas ailleurs : dans les entiers, avec a = 1 et b = 2, la première est fausse et la seconde vraie. L'élimination des quantificateurs est une propriété d'une théorie, non de la logique seule. Le langage compte aussi : dans les entiers avec $0$, le successeur, l'addition et l'ordre, « x est pair », $∃y(x = y + y)$, n'équivaut à aucune formule sans quantificateur ; il faut ajouter au langage les congruences, et c'est ce que fait Presburger.",
         },
         {
           b: "h",
@@ -372,19 +438,37 @@ export const decidabilite: Chapitre = {
         {
           b: "thm",
           nom: "Théorème de Presburger (1929)",
-          t: "La théorie des entiers naturels avec l'addition seule, c'est-à-dire de la structure formée des entiers, de $0$, du successeur et de + (avec l'ordre), est complète et décidable.",
+          t: "La théorie des entiers naturels avec l'addition seule, c'est-à-dire de la structure formée des entiers, de $0$, du successeur et de + (avec l'ordre), est complète et décidable. (Ses axiomes, et ce qu'elle exprime, sont au chapitre « L'arithmétique formelle », section « L'arithmétique de Presburger ».)",
         },
         {
           b: "p",
-          t: "La démonstration passe par l'**élimination des quantificateurs** : toute phrase est équivalente à une phrase sans quantificateur dans un langage enrichi par les congruences « x ≡ r modulo n ». On sait alors décider de sa vérité. Le prix à payer est élevé : la procédure a une complexité au moins doublement exponentielle (Fischer et Rabin, 1974).",
+          t: "La démonstration élimine les quantificateurs dans le langage enrichi des congruences « x ≡ r modulo n » (lis : « x a pour reste r dans la division par n ») : ainsi $∃y(x = y + y)$ devient « x ≡ 0 modulo 2 ». Toute phrase équivaut alors à une phrase sans quantificateur, dont on calcule la vérité. Le prix à payer est élevé : aucune procédure de décision ne fait mieux, dans le pire des cas, qu'un temps doublement exponentiel en la longueur de la phrase (Fischer et Rabin, 1974).",
+        },
+        {
+          b: "h",
+          t: "Les réels : le théorème de Tarski",
+        },
+        {
+          b: "thm",
+          nom: "Théorème de Tarski (corps réels clos)",
+          t: "Un **corps réel clos** est un corps ordonné où tout élément positif est un carré et où tout polynôme de degré impair a une racine ; ℝ en est un, comme le corps des réels algébriques. La théorie des corps réels clos, dans le langage 0, 1, +, ×, <, élimine les quantificateurs ; elle est complète et décidable. La vérité d'une phrase du premier ordre sur (ℝ, +, ×, <) se décide donc mécaniquement.",
+        },
+        {
+          b: "p",
+          t: "L'exemple du discriminant en est un cas particulier ; la méthode traite n'importe quel système d'équations et d'inégalités polynomiales. Il en découle que la géométrie élémentaire, celle qui s'écrit avec des coordonnées réelles (points, droites, cercles, distances), est décidable. Le théorème ne contredit pas l'indécidabilité de l'arithmétique : ni ℕ ni ℤ ne sont définissables dans (ℝ, +, ×, <), qui ne permet donc pas de parler des entiers (les parties de ℝ qu'on y définit sont des réunions finies de points et d'intervalles : chapitre « Théories et modèles », section « Définir dans une structure »).",
+        },
+        {
+          b: "histoire",
+          titre: "de Langford à Collins",
+          t: "Langford élimine les quantificateurs des ordres denses en 1927, Presburger ceux de l'addition des entiers en 1929, Tarski ceux des réels vers 1930 (résultat publié en 1948). Seidenberg simplifie la preuve de Tarski en 1954 ; Collins invente en 1975 la décomposition cylindrique algébrique, l'algorithme qu'emploient les logiciels de calcul formel. Il est doublement exponentiel en le nombre de variables.",
         },
         {
           b: "cartes",
           items: [
             { titre: "Avec la multiplication, tout change", t: "La théorie complète Th(ℕ) des entiers avec + et × est indécidable, même la sous-théorie de Robinson Q (chapitre « Les théorèmes d'incomplétude »). La multiplication permet de coder les machines de Turing." },
-            { titre: "Les réels sans l'entier", t: "La théorie des corps réels clos, donc celle de (ℝ, +, ×, <), est décidable (Tarski, 1948), alors que celle de (ℚ, +, ×) ne l'est pas (J. Robinson, 1949) : on sait y définir les entiers." },
+            { titre: "Les rationnels, non les réels", t: "La théorie de (ℚ, +, ×) est indécidable (J. Robinson, 1949), car on y définit les entiers ; celle des réels est décidable (théorème de Tarski ci-dessus), car on ne les y définit pas." },
             { titre: "Groupes abéliens", t: "La théorie des groupes abéliens est décidable (Szmielew, 1955) ; celle des groupes ne l'est pas." },
-            { titre: "Une méthode : élimination des quantificateurs ou catégoricité", t: "Les théories complètes des ordres denses sans extrémités (Langford, 1927), des corps algébriquement clos de caractéristique donnée et des corps réels clos (Tarski) se décident par l'une ou l'autre : élimination des quantificateurs, ou théorème de complétude de cette section (axiomes énumérables et théorie complète)." },
+            { titre: "Deux voies vers la décision", t: "Les ordres denses sans extrémités, les corps algébriquement clos de caractéristique donnée et les corps réels clos se décident par élimination des quantificateurs, ou par le théorème du début du chapitre (théorie complète dont les axiomes sont décidables, donc théorie décidable)." },
           ],
         },
         {
@@ -435,7 +519,9 @@ export const decidabilite: Chapitre = {
             "Thèse de Church-Turing : les machines de Turing captent tous les procédés mécaniques ; ce n'est pas un théorème.",
             "Le problème de l'arrêt est semi-décidable et indécidable (diagonalisation) ; son complémentaire n'est pas semi-décidable.",
             "Validité du premier ordre : semi-décidable (par la complétude) et indécidable (Church, Turing, 1936) ; la satisfaisabilité n'est pas semi-décidable.",
-            "Fragments décidables : propositionnel, monadique (modèles de taille au plus 2^k), ∃*∀* (taille bornée par le nombre d'∃ et de constantes), deux variables, Presburger.",
+            "Fragments décidables : propositionnel, monadique (modèles de taille au plus 2^k), ∃*∀* (taille bornée par le nombre d'∃ et de constantes), deux variables.",
+            "Théories décidables, souvent par élimination des quantificateurs : ordres denses, Presburger (l'addition seule), corps réels clos (Tarski). L'élimination dépend de la théorie et du langage.",
+            "« Indécidable » a deux sens : un problème qu'aucun algorithme ne résout ; une phrase qu'une théorie ne démontre ni ne réfute.",
             "SAT est décidable mais NP-complet : la décidabilité n'est pas l'efficacité.",
           ],
         },
@@ -966,6 +1052,103 @@ export const decidabilite: Chapitre = {
       affirmation: "Un réseau fini d'automates finis peut calculer des fonctions qu'aucune machine de Turing ne calcule.",
       juste: false,
       pourquoi: "Faux. Un réseau fini d'automates finis est lui-même un automate fini (ses états sont les tuples des états de ses composants), donc il ne dépasse pas une machine de Turing, ni même un automate à pile.",
+    },
+    {
+      id: "d72",
+      niveau: 1,
+      notions: ["decidable-sd", "arret"],
+      type: "qcm",
+      question: "On lance un programme pour savoir s'il s'arrête. Au bout d'une heure, il tourne encore. Que peut-on conclure ?",
+      options: [
+        { t: "Rien : il peut s'arrêter plus tard, ou jamais.", juste: true, pourquoi: "C'est la situation d'un problème seulement semi-décidable : un « oui » finit par se voir, un « non » ne se voit jamais, quel que soit le temps d'attente." },
+        { t: "Qu'il ne s'arrêtera jamais.", pourquoi: "Rien ne le garantit : un programme peut tourner une heure, un an, puis s'arrêter. Aucune durée d'attente ne permet de conclure." },
+        { t: "Qu'il contient une erreur.", pourquoi: "Un calcul long n'est pas un calcul faux ; et un programme qui boucle peut le faire exprès." },
+      ],
+    },
+    {
+      id: "d73",
+      niveau: 2,
+      notions: ["decidable-sd"],
+      type: "vraifaux",
+      affirmation: "On essaie dans l'ordre 4, 6, 8, … à la recherche d'un nombre pair qui ne soit pas somme de deux nombres premiers. Si un tel nombre existe, cette recherche finira par s'arrêter.",
+      juste: true,
+      pourquoi: "Chaque essai est un calcul fini ; si un tel nombre existe, on l'atteint après un nombre fini d'essais. S'il n'en existe pas, comme l'affirme la conjecture de Goldbach, la recherche ne s'arrête jamais : elle confirme les « oui », jamais les « non ».",
+    },
+    {
+      id: "d74",
+      niveau: 2,
+      notions: ["decision", "decidable-sd"],
+      type: "qcm",
+      question: "La logique propositionnelle a des formules contingentes, que la logique seule ne démontre ni ne réfute. Sa validité est-elle pour autant indécidable ?",
+      options: [
+        { t: "Non : les tables de vérité la décident. « Ni démontrée ni réfutée » est un autre sens du mot « indécidable ».", juste: true, pourquoi: "Un problème est indécidable quand aucun algorithme ne le résout ; une phrase est indécidable dans une théorie quand celle-ci ne la tranche pas. Le premier sens ne découle pas du second." },
+        { t: "Oui : une formule contingente est indécidable, donc le problème l'est aussi.", pourquoi: "C'est la confusion des deux sens : on décide sans peine qu'une formule contingente n'est pas valide, par sa table de vérité." },
+        { t: "Oui, mais seulement au-delà de dix lettres.", pourquoi: "Le nombre de lettres allonge la table, il ne rend pas le problème indécidable : 2ⁿ lignes, c'est un nombre fini." },
+      ],
+    },
+    {
+      id: "d75",
+      niveau: 2,
+      notions: ["elimination"],
+      type: "qcm",
+      question: "Dans ℝ, la formule $∃x(x × x = a)$, « a est un carré », équivaut à quelle formule sans quantificateur ?",
+      options: [
+        { t: "$0 < a ∨ a = 0$", juste: true, pourquoi: "Un réel est un carré exactement quand il est positif ou nul : le quantificateur a disparu, remplacé par une condition sur $a$." },
+        { t: "$0 < a$", pourquoi: "Elle oublie $a = 0$, qui est un carré (0 × 0 = 0)." },
+        { t: "$a × a = a$", pourquoi: "Elle n'est vraie que pour 0 et 1 ; or 4, par exemple, est un carré." },
+      ],
+    },
+    {
+      id: "d76",
+      niveau: 3,
+      notions: ["elimination"],
+      type: "modele",
+      structure: { domaine: ["1", "2"], constantes: { a: "1", b: "2" } },
+      formule: "∃x(a < x ∧ x < b)",
+      consigne: "Dans l'ordre à deux éléments 1 < 2, $a$ vaut 1 et $b$ vaut 2 (les signes < se lisent sur les nombres). La formule est-elle vraie ? Compare avec $a < b$.",
+      explication: "Elle est fausse : rien n'est entre 1 et 2. Pourtant $a < b$ est vraie. L'équivalence de $∃x(a < x ∧ x < b)$ et de $a < b$ vaut dans les ordres denses, pas dans cet ordre fini : l'élimination des quantificateurs dépend de la théorie.",
+    },
+    {
+      id: "d77",
+      niveau: 3,
+      notions: ["elimination"],
+      type: "vraifaux",
+      affirmation: "Dans les ordres totaux denses sans extrémités, $∃x(a < x ∧ x < b)$ équivaut à $a < b$.",
+      juste: true,
+      pourquoi: "Si un x est entre a et b, alors $a < b$ ; réciproquement, si $a < b$, la densité fournit un élément entre les deux. C'est le cas de base de l'élimination des quantificateurs pour DLO.",
+    },
+    {
+      id: "d78",
+      niveau: 4,
+      notions: ["elimination", "presburger"],
+      type: "vraifaux",
+      affirmation: "Dans le langage formé de 0, du successeur, de l'addition et de l'ordre (sans congruences), la formule $∃y(x = y + y)$ équivaut, dans ℕ, à une formule sans quantificateur.",
+      juste: false,
+      pourquoi: "Une formule sans quantificateur en x combine des égalités et des inégalités entre termes de la forme « k fois x plus m » ; chacune est vraie pour un nombre fini de valeurs de x, ou pour toutes sauf un nombre fini. Elle définit donc un ensemble fini, ou dont le complémentaire est fini : jamais l'ensemble des pairs. D'où les congruences de Presburger.",
+    },
+    {
+      id: "d79",
+      niveau: 4,
+      notions: ["elimination"],
+      type: "qcm",
+      question: "Pourquoi suffit-il, pour éliminer tous les quantificateurs, de savoir traiter les formules ∃x(λ₁ ∧ … ∧ λₖ), où les λᵢ sont des littéraux ?",
+      options: [
+        { t: "On élimine de l'intérieur vers l'extérieur ; $∀x φ$ s'écrit $¬∃x¬φ$, la forme normale disjonctive ramène la formule sous ∃x à une disjonction de conjonctions de littéraux, et ∃x se distribue sur la disjonction.", juste: true, pourquoi: "C'est la preuve du cours : chaque étape ne laisse qu'un ∃x devant une conjonction de littéraux." },
+        { t: "Parce que toute formule est déjà une conjonction de littéraux.", pourquoi: "Faux : il faut d'abord la mettre sous forme normale disjonctive, et traiter les quantificateurs un à un." },
+        { t: "Parce que ∃x se distribue sur la conjonction.", pourquoi: "Faux : $∃x(Fx ∧ Gx)$ n'équivaut pas à $∃x Fx ∧ ∃x Gx$. C'est sur la disjonction que ∃x se distribue." },
+      ],
+    },
+    {
+      id: "d80",
+      niveau: 5,
+      notions: ["elimination", "presburger", "indecidabilite-fo"],
+      type: "qcm",
+      question: "La théorie de (ℝ, +, ×, <) est décidable (Tarski), celle de (ℕ, +, ×) ne l'est pas. Pourquoi n'y a-t-il pas de contradiction, alors que ℕ est contenu dans ℝ ?",
+      options: [
+        { t: "Parce que ℕ n'est pas définissable dans (ℝ, +, ×, <) : les phrases sur ℝ ne peuvent pas parler des entiers.", juste: true, pourquoi: "Les parties de ℝ définissables y sont des réunions finies de points et d'intervalles ; ℕ n'en est pas une. On ne peut donc pas traduire l'arithmétique dans la théorie des réels." },
+        { t: "Parce que Tarski a raisonné au second ordre.", pourquoi: "Faux : le théorème porte sur les phrases du premier ordre." },
+        { t: "Parce que ℝ est non dénombrable.", pourquoi: "La taille n'y est pour rien : le corps des réels algébriques, dénombrable, a la même théorie que ℝ." },
+      ],
     },
   ]),
 };

@@ -11,7 +11,7 @@ export const completude: Chapitre = {
     { id: "lindenbaum", nom: "Le lemme de Lindenbaum" },
     { id: "mcs", nom: "Ensembles maximalement cohérents et leurs propriétés" },
     { id: "verite-prop", nom: "Le lemme de vérité propositionnel" },
-    { id: "temoins", nom: "Les témoins de Henkin" },
+    { id: "temoins", nom: "Les témoins de Henkin (propriété des témoins, dite ω-complétude)" },
     { id: "extension-maximale", nom: "L'extension maximale au premier ordre" },
     { id: "modele-termes", nom: "Le modèle des termes" },
     { id: "lemme-verite", nom: "Le lemme de vérité au premier ordre" },
@@ -19,7 +19,7 @@ export const completude: Chapitre = {
     { id: "arbres-completude", nom: "Complétude des arbres : la branche ouverte achevée" },
     { id: "pas-algorithme", nom: "La complétude ne donne pas d'algorithme de décision" },
     { id: "theorie-complete", nom: "Complétude d'un système et complétude d'une théorie" },
-    { id: "vocabulaire-completude", nom: "Vocabulaire : cohérent, satisfiable, adéquat ; deux sens du théorème" },
+    { id: "vocabulaire-completude", nom: "Vocabulaire : cohérent (d-consistant), satisfiable, adéquat ; deux sens du théorème" },
     { id: "prouvabilite-connecteurs", nom: "Prouvabilité des connecteurs à partir des littéraux" },
     { id: "variante-variables", nom: "Lindenbaum en énumérant les variables" },
     { id: "choix-propositionnel", nom: "Réunions filtrantes, axiome du choix et complétude propositionnelle" },
@@ -39,9 +39,14 @@ export const completude: Chapitre = {
           b: "def",
           titre: "complétude",
           t: [
-            "Un système de preuve est **complet** si $Γ ⊨ φ$ entraîne $Γ ⊢ φ$, pour tout ensemble $Γ$ et toute formule $φ$. C'est la **complétude forte**.",
+            "Un système de preuve est **complet** si $Γ ⊨ φ$ entraîne $Γ ⊢ φ$, pour tout ensemble $Γ$ et toute formule $φ$ ; lis : « si $φ$ est vraie dans tous les modèles de $Γ$, alors $φ$ se démontre à partir de $Γ$ ». C'est la **complétude forte**.",
             "Le cas $Γ = ∅$ est la **complétude faible** : toute formule valide est un théorème, si $⊨ φ$ alors $⊢ φ$.",
           ],
+        },
+        {
+          b: "rem",
+          titre: "le détecteur de fumée, côté complétude",
+          t: "Reprends l'image du chapitre « Langage et métalangage » (section « Les théorèmes sur un système ») : le système « sonne » quand il démontre $φ$ à partir de $Γ$, et il y a « vraiment le feu » quand $Γ ⊨ φ$. La correction interdit les fausses alertes ; la complétude interdit les feux manqués. Or les feux possibles sont en nombre infini : on ne peut pas les essayer un à un. La preuve procède donc à l'envers : quand le détecteur reste muet ($Γ ⊬ φ$), elle construit un modèle de $Γ$ où $φ$ est fausse, ce qui montre qu'il n'y avait pas de feu.",
         },
         {
           b: "p",
@@ -59,9 +64,9 @@ export const completude: Chapitre = {
         },
         {
           b: "def",
-          titre: "cohérent, satisfiable, adéquat",
+          titre: "système adéquat",
           t: [
-            "Un ensemble de phrases est **cohérent** (certains manuels disent *d-cohérent*, cohérent par la dérivabilité) quand on n'en dérive pas $⊥$ ; il est **satisfiable** quand il a un modèle. La correction donne : satisfiable ⇒ cohérent ; la complétude donne : cohérent ⇒ satisfiable. Elle s'énonce aussi : $Γ ⊢ φ$ si et seulement si $Γ ∪ {¬φ}$ est incohérent.",
+            "Rappel (chapitre « Langage et métalangage », section « Les deux conséquences : ⊢ et ⊨ ») : un ensemble de phrases est cohérent quand on n'en dérive pas $⊥$ (notion syntaxique), satisfiable quand il a un modèle (notion sémantique). Le vocabulaire varie d'un manuel à l'autre : Heil, par exemple, dit **d-consistant** (consistant pour la dérivabilité) là où l'on dit cohérent, et réserve **consistant** au sens sémantique (n'entraîner aucune contradiction, c'est-à-dire avoir un modèle). Le cœur de la complétude s'énonce alors : tout ensemble d-consistant est consistant.",
             "Un système de preuve est **adéquat** pour une sémantique quand il est à la fois correct et complet, c'est-à-dire quand $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$. Le mot « complétude » désigne, selon les auteurs, le seul sens « $Γ ⊨ φ$ entraîne $Γ ⊢ φ$ » (c'est l'usage adopté ici, le sens inverse s'appelant correction) ou l'équivalence entière. Il ne faut pas le confondre avec la complétude d'une *théorie* (voir la dernière section).",
           ],
         },
@@ -99,6 +104,7 @@ export const completude: Chapitre = {
             "**Au premier ordre**, Kurt Gödel démontre le théorème dans sa thèse de 1929 (publiée en 1930), à la suite de Hilbert et Ackermann (1928), qui avaient posé la question. Sa preuve passe par la forme prénexe, la forme normale de Skolem et une analyse de type Herbrand-König de l'arbre des instances.",
             "En 1947, dans sa thèse sous la direction d'Alonzo Church, **Leon Henkin** invente la preuve qui porte son nom (publiée en 1949) : elle construit un modèle à partir des termes du langage enrichi de nouvelles constantes, qui servent de témoins. C'est la preuve de manuel, qu'on a généralisée aux logiques modale, intuitionniste et à bien d'autres.",
             "Deux ans après sa thèse, en 1931, Gödel démontre un résultat de nature très différente, qu'on appelle aussi « incomplétude » : voir plus bas pour distinguer les deux.",
+            "Pour lire ces preuves en détail dans un manuel de premier cycle : Benson Mates, *Elementary Logic* (2ᵉ éd., 1972), auquel renvoie l'introduction de Heil ; Geoffrey Hunter, *Metalogic* (1971), tout entier consacré à la métathéorie du premier ordre ; Stephen Kleene, *Mathematical Logic* (1967) ; Paul Teller, *A Modern Formal Logic Primer* (1989), dont le second volume porte sur la logique des prédicats et la métathéorie.",
           ],
         },
       ],
@@ -244,6 +250,15 @@ export const completude: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "la construction à la main",
+          t: [
+            "Les lettres de proposition sont ici $P$, $Q$, $R$. Pars de $Γ = {P → Q}$ et suis les quatre premières formules de l'énumération : $P$, $¬Q$, $Q ∨ R$, $¬R$.",
+            "(1) $P$ : l'ensemble ${P → Q, P}$ est cohérent ; on ajoute $P$. (2) $¬Q$ : avec $P$ et $P → Q$, on dérive $Q$ ; ajouter $¬Q$ rendrait l'ensemble incohérent, on ajoute donc sa négation $¬¬Q$. (3) $Q ∨ R$ : rien ne s'y oppose, on l'ajoute. (4) $¬R$ : rien ne s'y oppose non plus, on l'ajoute.",
+            "Sur l'ensemble final, on lira (lemme de vérité, plus bas) la valuation qui rend $P$ et $Q$ vraies, $R$ fausse. Le choix de $P$ et celui de $¬R$ n'étaient pas imposés par $Γ$ : ils viennent de l'ordre de l'énumération. Avec une énumération qui commence par $¬P$, on aurait obtenu $P$ fausse. La construction tranche tout ce que $Γ$ laisse ouvert, au gré de l'ordre choisi.",
+          ],
+        },
+        {
           b: "rem",
           t: "Pour un langage non dénombrable, on remplace l'énumération par le **lemme de Zorn** : les ensembles cohérents contenant $Γ$, ordonnés par inclusion, forment une famille dont toute chaîne a une borne supérieure (la réunion, cohérente par la finitude des preuves) ; un élément maximal existe, et c'est un ensemble maximalement cohérent. La construction n'est pas effective : même quand $Γ$ est décidable, $Δ$ ne l'est en général pas.",
         },
@@ -310,6 +325,11 @@ export const completude: Chapitre = {
           t: "Le premier ordre pose un obstacle que le propositionnel ignore : une formule existentielle $∃x φ$ affirme qu'il existe *quelque chose*, mais l'ensemble maximalement cohérent ne nomme pas ce quelque chose. Il faudrait le trouver pour faire de la structure un modèle. La preuve de Henkin le fait en **ajoutant des noms** : pour chaque affirmation d'existence, une constante neuve qui joue le rôle de témoin. On prouve ensuite que les termes eux-mêmes forment un modèle.",
         },
         {
+          b: "ex",
+          titre: "l'inconnu qu'on baptise",
+          t: "Un témoin déclare : « quelqu'un est entré par la fenêtre ». L'enquêteur ne sait pas qui ; il écrit dans son carnet « appelons-le X : X est entré par la fenêtre », puis il raisonne sur X comme sur une personne. Les constantes de Henkin sont ces X : un nom neuf pour chaque « il existe ». Le nom doit être **neuf**. Si l'enquêteur appelait l'inconnu « le jardinier », il affirmerait au passage que le jardinier est entré, ce que le témoin n'a jamais dit ; et si l'on sait par ailleurs que le jardinier n'est pas entré, le carnet devient contradictoire.",
+        },
+        {
           b: "rem",
           titre: "même méthode que la compacité propositionnelle",
           t: "Cette preuve prolonge celle de Lindenbaum : on y construit, comme pour la compacité propositionnelle, un ensemble maximal de formules en les ajoutant une à une tant que la propriété visée (ici la cohérence) est préservée. La difficulté supplémentaire du premier ordre est d'y fabriquer des **témoins** pour les phrases existentielles (les constantes de Henkin) et un domaine fait de termes.",
@@ -325,6 +345,11 @@ export const completude: Chapitre = {
         {
           b: "p",
           t: "On construit des langages L₀ = L ⊆ L₁ ⊆ L₂ ⊆ … : Lₙ₊₁ est obtenu à partir de Lₙ en ajoutant, pour **chaque** phrase existentielle $∃x φ$ de Lₙ, une constante neuve, notée *c*(∃x φ). Soit Lω = ⋃ Lₙ. On note $Θ$ l'ensemble des **axiomes de Henkin** : toutes les phrases « $∃x φ → φ(c)$ », où *c* est la constante neuve associée à $∃x φ$ (« si quelque chose est $φ$, alors le témoin *c* l'est »).",
+        },
+        {
+          b: "rem",
+          titre: "pourquoi une suite de langages ?",
+          t: "Une seule vague de noms ne suffit pas, parce que chaque nom neuf crée des phrases neuves. Si *c* est le témoin de $∃x Fx$, la phrase $∃x R(c, x)$ n'existait pas dans L₀ : elle appartient à L₁ et réclame à son tour un témoin, qu'on ajoute dans L₂. Un nouveau langage à chaque étape, donc de nouvelles phrases existentielles à chaque étape. Dans la réunion Lω, toute phrase existentielle a son témoin : elle n'emploie qu'un nombre fini de symboles, elle est donc déjà dans un certain Lₙ, et son témoin est dans Lₙ₊₁.",
         },
         {
           b: "thm",
@@ -350,6 +375,11 @@ export const completude: Chapitre = {
         {
           b: "p",
           t: "Dans Lω, qui est dénombrable, le lemme de Lindenbaum donne un ensemble maximalement cohérent Δ ⊇ Γ ∪ Θ de phrases de Lω. Deux propriétés de $Δ$ servent pour la suite : il est **clos par conséquence** (propriété (a)), et il a la **propriété des témoins** : si $∃x φ ∈ Δ$, alors $φ(c) ∈ Δ$ pour la constante *c* associée à $∃x φ$ (modus ponens avec l'axiome de Henkin $∃x φ → φ(c) ∈ Θ ⊆ Δ$).",
+        },
+        {
+          b: "rem",
+          titre: "vocabulaire : « ω-complet »",
+          t: "Certains manuels (Heil, par exemple) appellent **ω-complet** un ensemble qui a la propriété des témoins : chaque fois qu'il contient $∃x φ$, il contient aussi une instance $φ(c)$, pour une certaine constante $c$. Pour un ensemble $Δ$ maximalement cohérent et ω-complet, on a alors : $∃x φ ∈ Δ$ si et seulement si $φ(c) ∈ Δ$ pour *une* constante $c$, et $∀x φ ∈ Δ$ si et seulement si $φ(c) ∈ Δ$ pour *toute* constante $c$. C'est exactement ce qu'exploite le lemme de vérité (étape 4). Ne confonds pas avec l'ω-complétude d'une théorie de l'arithmétique, au sens de Tarski (si la théorie démontre φ(n̄) pour chaque chiffre n̄, elle démontre $∀x φ$), ni avec l'ω-cohérence (chapitre « Les théorèmes d'incomplétude », section « Le vocabulaire : ce qu'on suppose, ce qu'on affirme ») : ces deux notions parlent des chiffres $0$, $s(0)$, $s(s(0))$, …, et non de constantes neuves.",
         },
         {
           b: "h",
@@ -398,10 +428,27 @@ export const completude: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "les cinq étapes sur un petit exemple",
+          t: [
+            "Soit $Γ = {Fa, ∃x ¬Fx}$ : « $a$ est $F$, et quelque chose n'est pas $F$ ». Le seul nom du langage est $a$. Une structure faite de noms n'aurait que l'élément $a$, qui est $F$ : la phrase $∃x ¬Fx$ y serait fausse. Il manque un nom pour « ce quelque chose ».",
+            "**Étape 1.** On ajoute un nom neuf $c$ pour $∃x ¬Fx$, avec l'axiome $∃x ¬Fx → ¬Fc$, et un nom neuf $d$ pour $∃x Fx$, avec l'axiome $∃x Fx → Fd$ ; de même pour chaque phrase existentielle, y compris celles qui parlent des nouveaux noms.",
+            "**Étape 2.** On complète l'ensemble par la méthode de Lindenbaum. Certaines décisions sont forcées : $∃x ¬Fx$ et son axiome donnent $¬Fc$ ; $Fa$ donne $∃x Fx$, donc $Fd$. Ce que rien n'impose est tranché par l'énumération.",
+            "**Étape 3.** Le domaine est formé des noms : $a$, $c$, $d$ et les autres témoins. $F$ est vrai d'un nom exactement quand la phrase qui le dit est dans l'ensemble : de $a$ et de $d$, pas de $c$.",
+            "**Étape 4.** On vérifie le lemme de vérité sur les phrases de $Γ$ : $Fa$ est vraie ; $∃x ¬Fx$ aussi, puisque l'élément $c$ n'est pas $F$.",
+            "**Étape 5.** On oublie que $c$ et $d$ étaient des noms ; il reste une structure du langage de départ, où les deux phrases de $Γ$ sont vraies.",
+          ],
+        },
+        {
           b: "structure",
           structure: { domaine: ["a", "c"], constantes: { a: "a", c: "c" }, predicats: { F: ["a"] } },
           titre: "un modèle de termes, en miniature",
-          legende: "Pour $Γ = {Fa, ∃x ¬Fx}$ : le témoin de $∃x ¬Fx$ est une constante neuve $c$, avec $¬Fc$ dans $Δ$. Le modèle des termes contient $a$ et $c$ : $F$ est vrai de $a$ et non de $c$. La construction complète compte aussi tous les autres termes clos (une constante par phrase existentielle) ; on ne dessine ici que la partie utile.",
+          legende: "La partie utile du modèle de l'exemple : $F$ est vrai de $a$ et non de $c$. Le témoin $d$ et les autres termes clos, omis ici, complètent le domaine.",
+        },
+        {
+          b: "piege",
+          titre: "un modèle, pas le modèle voulu",
+          t: "La preuve de Henkin montre qu'un modèle *existe* ; ce n'est pas forcément celui qu'on avait en tête. Ses éléments sont des noms, et il dépend de l'énumération choisie à l'étape 2. Pour les axiomes de l'arithmétique de Peano, rien ne garantit qu'il ressemble à ℕ : si l'ensemble maximal contient une phrase compatible avec les axiomes mais fausse dans ℕ (la négation d'une phrase de Gödel, par exemple), le modèle des termes la rend vraie, et il n'est donc pas isomorphe à ℕ.",
         },
         {
           b: "thm",
@@ -431,7 +478,7 @@ export const completude: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Les arbres de réfutation ont leur propre preuve de complétude, plus directe : on n'y ajoute pas de constantes à la main, la méthode en produit d'elle-même. Elle repose sur une idée simple : si l'arbre ne se ferme pas, la **branche ouverte achevée** est elle-même un modèle en puissance. On a vu sur les branches ouvertes qu'on y lit un contre-modèle ; il s'agit maintenant de démontrer que cela marche toujours.",
+          t: "Les arbres de réfutation ont leur propre preuve de complétude, plus directe : on n'y ajoute pas de constantes à la main, la méthode en produit d'elle-même. Elle repose sur une idée simple : si l'arbre ne se ferme pas, la **branche ouverte achevée** est elle-même un modèle en puissance. On a vu qu'on y lit un contre-modèle (chapitre « Les arbres du premier ordre », section « Branches achevées et contre-modèles ») ; il s'agit maintenant de démontrer que cela marche toujours.",
         },
         {
           b: "def",
@@ -546,7 +593,7 @@ export const completude: Chapitre = {
           t: [
             "Complétude : $Γ ⊨ φ$ entraîne $Γ ⊢ φ$ ; équivalente à « tout ensemble cohérent de phrases a un modèle ».",
             "Propositionnel : Kalmár construit une démonstration à partir de la table ; Lindenbaum construit un ensemble maximalement cohérent, dont on lit une valuation.",
-            "Premier ordre (Henkin) : témoins, extension maximale, modèle des termes, lemme de vérité, restriction au langage de départ.",
+            "Premier ordre (Henkin) : un nom neuf (témoin) pour chaque « il existe », extension maximale, modèle des termes, lemme de vérité, restriction au langage de départ. Le modèle obtenu existe, mais ce n'est pas forcément le modèle voulu.",
             "Arbres : une branche ouverte achevée est un modèle (lemme de Hintikka).",
             "Ne pas confondre : complétude du système ≠ complétude d'une théorie ; semi-décision ≠ décision.",
           ],
@@ -605,6 +652,18 @@ export const completude: Chapitre = {
       affirmation: "Un système de preuve est dit adéquat pour une sémantique quand il est à la fois correct et complet.",
       juste: true,
       pourquoi: "L'adéquation est la conjonction de la correction ($Γ ⊢ φ$ entraîne $Γ ⊨ φ$) et de la complétude ($Γ ⊨ φ$ entraîne $Γ ⊢ φ$) : $Γ ⊢ φ$ si et seulement si $Γ ⊨ φ$.",
+    },
+    {
+      id: "cp59",
+      niveau: 1,
+      notions: ["enonce-formes"],
+      type: "qcm",
+      question: "Avec l'image du détecteur de fumée (il « sonne » quand $Γ ⊢ φ$, il y a le feu quand $Γ ⊨ φ$), que garantit la complétude ?",
+      options: [
+        { t: "Qu'aucun feu n'échappe : si $Γ ⊨ φ$, alors $Γ ⊢ φ$.", juste: true, pourquoi: "C'est le sens qui va du vrai au démontrable : pas de feu manqué." },
+        { t: "Qu'il n'y a jamais de fausse alerte : si $Γ ⊢ φ$, alors $Γ ⊨ φ$.", pourquoi: "C'est la correction, le sens inverse : du démontrable au vrai." },
+        { t: "Que le détecteur sonne tout le temps.", pourquoi: "Une sirène qui hurle sans arrêt ne manque aucun feu, mais elle donne de fausses alertes : elle serait complète et incorrecte. La complétude ne dit pas que le système démontre tout ; elle dit qu'il démontre tout ce qui est conséquence." },
+      ],
     },
     {
       id: "cp5",
@@ -704,10 +763,10 @@ export const completude: Chapitre = {
       niveau: 2,
       notions: ["vocabulaire-completude", "equivalence-formes"],
       type: "qcm",
-      question: "Selon la complétude, $Γ ⊢ φ$ équivaut à quelle propriété de $Γ ∪ {¬φ}$ ?",
+      question: "Dans un système classique, $Γ ⊢ φ$ équivaut à quelle propriété de $Γ ∪ {¬φ}$ ? (C'est le pont qu'emprunte la preuve de la complétude.)",
       options: [
-        { t: "Il est incohérent.", juste: true, pourquoi: "Si $Γ ∪ {¬φ}$ est incohérent, la réduction à l'absurde donne $Γ ⊢ φ$ ; réciproquement, avec $Γ ⊢ φ$, l'ensemble démontre $φ$ et $¬φ$." },
-        { t: "Il est cohérent.", pourquoi: "Ce serait le contraire : s'il est cohérent, il a un modèle (complétude), qui satisfait $Γ$ sans satisfaire $φ$, donc $Γ ⊬ φ$." },
+        { t: "Il est incohérent.", juste: true, pourquoi: "Si $Γ ∪ {¬φ}$ est incohérent, la réduction à l'absurde donne $Γ ⊢ φ$ ; réciproquement, avec $Γ ⊢ φ$, l'ensemble démontre $φ$ et $¬φ$. Cette équivalence est purement syntaxique : elle ne demande pas la complétude." },
+        { t: "Il est cohérent.", pourquoi: "C'est le contraire : si $Γ ∪ {¬φ}$ est cohérent, on ne peut pas avoir $Γ ⊢ φ$, sinon l'ensemble démontrerait $φ$ et $¬φ$. C'est ce cas que la complétude exploite : l'ensemble a alors un modèle, qui satisfait $Γ$ sans satisfaire $φ$." },
         { t: "Il est complet au sens des théories.", pourquoi: "La complétude d'une théorie (décider toute phrase) n'a rien à voir avec la démontrabilité de $φ$." },
       ],
     },
@@ -728,6 +787,27 @@ export const completude: Chapitre = {
       affirmation: "Pour passer des phrases aux formules à variables libres, on peut remplacer toutes les variables libres par une seule constante neuve.",
       juste: false,
       pourquoi: "Il faut une constante distincte par variable. Avec une seule constante $c$, la formule $x = y$, qui n'est pas valide, deviendrait $c = c$, qui l'est : on perdrait la possibilité que $x$ et $y$ désignent deux éléments différents.",
+    },
+    {
+      id: "cp55",
+      niveau: 2,
+      notions: ["vocabulaire-completude"],
+      type: "vraifaux",
+      affirmation: "Dans le vocabulaire de Heil, un ensemble « d-consistant » est un ensemble dont on ne peut pas dériver de contradiction.",
+      juste: true,
+      pourquoi: "Le « d » vaut pour « dérivabilité » : c'est la cohérence syntaxique de ce cours. Heil réserve « consistant » au sens sémantique (avoir un modèle). Le théorème de complétude dit alors que tout ensemble d-consistant est consistant.",
+    },
+    {
+      id: "cp60",
+      niveau: 2,
+      notions: ["temoins"],
+      type: "qcm",
+      question: "Avec $Γ = {Fa, ∃x ¬Fx}$, pourquoi le témoin de $∃x ¬Fx$ doit-il être une constante neuve ?",
+      options: [
+        { t: "Avec le nom $a$, déjà employé, l'axiome $∃x ¬Fx → ¬Fa$ et les phrases de $Γ$ donneraient $¬Fa$ et $Fa$ : l'ensemble deviendrait incohérent.", juste: true, pourquoi: "Un nom neuf ne dit rien de plus que « quelque chose est ainsi » ; un nom déjà employé attribue la propriété à un individu précis, ce que $Γ$ ne disait pas (ici, c'est même contradictoire avec $Fa$)." },
+        { t: "Pour que le langage reste dénombrable.", pourquoi: "Le langage reste dénombrable de toute façon : on ajoute une constante par phrase existentielle, et elles sont en nombre dénombrable. Ce n'est pas la raison." },
+        { t: "Parce qu'une constante ne peut pas désigner deux éléments à la fois.", pourquoi: "C'est vrai de toute constante, mais sans rapport : le problème est ce que l'axiome de Henkin affirme du nom choisi." },
+      ],
     },
     {
       id: "cp12",
@@ -1000,6 +1080,30 @@ export const completude: Chapitre = {
       ],
     },
     {
+      id: "cp56",
+      niveau: 3,
+      notions: ["temoins", "extension-maximale"],
+      type: "qcm",
+      question: "Au sens de Heil, un ensemble de phrases $Δ$ est ω-complet quand…",
+      options: [
+        { t: "chaque fois qu'il contient $∃x φ$, il contient aussi $φ(c)$ pour une certaine constante $c$.", juste: true, pourquoi: "C'est la propriété des témoins de Henkin, sous un autre nom ; jointe à la maximalité, elle donne les cas $∃$ et $∀$ du lemme de vérité." },
+        { t: "chaque fois qu'il démontre φ(n̄) pour chaque chiffre n̄, il démontre $∀x φ$.", pourquoi: "C'est l'ω-complétude d'une théorie de l'arithmétique, au sens de Tarski : elle parle des chiffres, non de constantes neuves. Le même mot désigne deux notions différentes." },
+        { t: "il contient $φ$ ou $¬φ$ pour toute phrase $φ$.", pourquoi: "C'est la maximalité, une autre propriété, qu'on obtient à l'étape 2 par la construction de Lindenbaum." },
+      ],
+    },
+    {
+      id: "cp57",
+      niveau: 3,
+      notions: ["lindenbaum"],
+      type: "qcm",
+      question: "Les lettres de proposition sont $P$, $Q$, $R$. On part de $Γ = {P → Q}$ et l'on énumère $¬Q$, $P$, $R → P$, $¬R$ (on ajoute la formule si l'ensemble reste cohérent, sinon sa négation). Quelle valuation lit-on sur l'ensemble obtenu ?",
+      options: [
+        { t: "$P$, $Q$ et $R$ sont fausses.", juste: true, pourquoi: "$¬Q$ s'ajoute en premier ; $P$ contredirait alors $P → Q$ et $¬Q$, d'où $¬P$ ; $R → P$ s'ajoute et, avec $P$ fausse, force $R$ fausse ; $¬R$ s'ajoute sans peine." },
+        { t: "$P$ et $Q$ sont vraies, $R$ fausse.", pourquoi: "C'est le résultat de l'exemple du cours, dont l'énumération commence par $P$. Ici $¬Q$ vient d'abord : l'ordre change le résultat." },
+        { t: "$P$ et $Q$ sont fausses, $R$ vraie.", pourquoi: "$R → P$ est dans l'ensemble avec $¬P$ : elle force $R$ fausse." },
+      ],
+    },
+    {
       id: "cp23",
       niveau: 4,
       notions: ["lemme-verite", "modele-termes"],
@@ -1147,6 +1251,15 @@ export const completude: Chapitre = {
         { t: "Rien de plus : l'énumération des formules reste possible.", pourquoi: "Une infinité non dénombrable de formules ne s'énumère pas par ℕ." },
         { t: "La complétude devient fausse.", pourquoi: "Elle reste vraie ; seule la méthode de preuve change." },
       ],
+    },
+    {
+      id: "cp58",
+      niveau: 4,
+      notions: ["modele-termes", "extension-maximale"],
+      type: "vraifaux",
+      affirmation: "Le modèle des termes que construit la preuve de Henkin à partir des axiomes de Peano est toujours isomorphe à ℕ.",
+      juste: false,
+      pourquoi: "Il dépend de l'ensemble maximal choisi à l'étape 2. Si cet ensemble contient une phrase compatible avec les axiomes mais fausse dans ℕ (la négation d'une phrase de Gödel, par exemple), le modèle des termes la rend vraie ; deux structures isomorphes satisfaisant les mêmes phrases, il n'est pas isomorphe à ℕ. La complétude garantit un modèle, pas le modèle voulu.",
     },
     {
       id: "cp30",

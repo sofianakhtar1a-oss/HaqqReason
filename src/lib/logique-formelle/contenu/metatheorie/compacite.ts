@@ -19,7 +19,7 @@ export const compacite: Chapitre = {
   id: "compacite",
   titre: "La compacité",
   resume:
-    "Un ensemble de formules a un modèle dès que chacune de ses parties finies en a un : énoncé, preuves, et conséquences spectaculaires (la finitude, la connexité, l'archimédicité sont inexprimables, il existe des modèles non standard de l'arithmétique) ; axiomatisation finie.",
+    "Un ensemble de formules a un modèle dès que chacune de ses parties finies en a un : énoncé, preuves, et conséquences spectaculaires (la finitude, la connexité, l'archimédicité sont inexprimables, il existe des modèles non standard de l'arithmétique) ; axiomatisation finie ; interpolation de Craig, consistance jointe de Robinson et définissabilité de Beth.",
   notions: [
     { id: "enonce", nom: "L'énoncé du théorème de compacité et les parties finies" },
     { id: "forme-consequence", nom: "La forme avec ⊨ : une conséquence l'est de finiment nombreuses prémisses" },
@@ -38,6 +38,9 @@ export const compacite: Chapitre = {
     { id: "preuve-maximal", nom: "Preuve par un ensemble maximal finiment satisfaisable" },
     { id: "preuve-topologique", nom: "Preuve topologique : Tychonoff, ouverts-fermés de l'espace des valuations" },
     { id: "preuve-arbres", nom: "Preuve par l'arbre sémantique et le lemme de König" },
+    { id: "craig", nom: "L'interpolation de Craig au premier ordre" },
+    { id: "robinson-jointe", nom: "La consistance jointe de Robinson" },
+    { id: "beth", nom: "La définissabilité de Beth : définition implicite et explicite" },
   ],
   sections: [
     {
@@ -49,11 +52,16 @@ export const compacite: Chapitre = {
           t: "Voici l'un des deux ou trois théorèmes qui font la personnalité du premier ordre. Il dit, en gros, que **la contradiction ne peut pas se cacher à l'infini** : si un ensemble de formules n'a pas de modèle, c'est qu'on peut déjà s'en apercevoir sur un nombre fini d'entre elles. Le chapitre sur la complétude t'a donné la clé (une démonstration est un objet fini) ; ici, on en tire les conséquences. Les formules considérées sont des phrases (formules closes) d'un langage du premier ordre.",
         },
         {
+          b: "ex",
+          titre: "une infinité de témoignages",
+          t: "Un enquêteur reçoit une infinité de témoignages. Il ne peut pas les lire tous à la fois ; il les confronte par paquets finis, et chaque paquet, il le constate, peut être vrai en entier : il imagine à chaque fois une version des faits qui rend vrais tous les témoignages du paquet (pas forcément la même d'un paquet à l'autre). La compacité lui garantit qu'une *seule* version des faits les rend tous vrais à la fois. Dit à l'envers : si les témoignages étaient incompatibles, un dossier fini suffirait à le montrer.",
+        },
+        {
           b: "def",
           titre: "ensemble finiment satisfaisable",
           t: [
             "Soit $Γ$ un ensemble de formules closes d'un même langage. On dit que $Γ$ est **satisfaisable** (ou qu'il *a un modèle*) quand une même structure rend vraies toutes ses formules.",
-            "On dit que $Γ$ est **finiment satisfaisable** quand chacune de ses parties finies $Γ₀ ⊆ Γ$ est satisfaisable. Les structures qui conviennent peuvent varier d'une partie finie à l'autre.",
+            "On dit que $Γ$ est **finiment satisfaisable** quand chacune de ses parties finies $Γ₀ ⊆ Γ$ (lis : « Γ₀ est une partie de Γ ») est satisfaisable. Les structures qui conviennent peuvent varier d'une partie finie à l'autre.",
           ],
         },
         {
@@ -241,6 +249,10 @@ export const compacite: Chapitre = {
           t: "Par les arbres sémantiques",
         },
         {
+          b: "p",
+          t: "L'arbre sémantique est l'« arbre des valuations » du chapitre « La méthode des arbres » de la logique propositionnelle (section « L'arbre des valuations »), qui en tire déjà la compacité sur des exemples ; voici la preuve, rangée avec les autres.",
+        },
+        {
           b: "thm",
           nom: "Compacité propositionnelle, preuve par l'arbre sémantique",
           t: "Si $Γ$ est un ensemble insatisfaisable de formules sur les lettres $P₀$, $P₁$, …, une partie finie de $Γ$ est déjà insatisfaisable.",
@@ -298,7 +310,7 @@ export const compacite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Voici la première grande conséquence de la compacité au premier ordre : aucun ensemble de formules ne dit « le domaine est fini ». On introduit pour cela, pour chaque entier $n ≥ 2$, la phrase « il y a au moins $n$ éléments ». Elle s'écrit sans autre symbole que l'identité.",
+          t: "Voici la première grande conséquence de la compacité au premier ordre : aucun ensemble de formules ne dit « le domaine est fini ». C'est le cas type de la formule rencontrée au chapitre « Au-delà des propositions » (remarque « le local et le global ») : le premier ordre décrit bien le local, mal le global ; la compacité en donne ici la preuve. On introduit pour cela, pour chaque entier $n ≥ 2$, la phrase « il y a au moins $n$ éléments ». Elle s'écrit sans autre symbole que l'identité.",
         },
         {
           b: "formule",
@@ -334,6 +346,7 @@ export const compacite: Chapitre = {
             { titre: "Les groupes de torsion", t: "Un groupe est de torsion si tout élément est d'ordre fini. Aucun ensemble de phrases ne caractérise ces groupes. Soit $Σ$ un ensemble de phrases vraies dans tous les groupes de torsion ; ajoute une constante $c$ et les phrases « $c$ élevé à la puissance $n$ n'est pas l'élément neutre $e$ » pour tout $n ≥ 1$. Chaque partie finie est satisfaite dans un groupe cyclique d'ordre premier assez grand, avec $c$ pour générateur ; la compacité donne un modèle de $Σ$ où $c$ est d'ordre infini, donc qui n'est pas un groupe de torsion." },
             { titre: "Les corps finis", t: "Les corps (et leur caractéristique) s'axiomatisent sans peine, mais « le corps est fini » n'a aucune axiomatisation : il existe des corps finis de cardinal arbitrairement grand, donc, par ce qui précède, tout ensemble de phrases vérifié par tous les corps finis a aussi un modèle infini (un corps infini, dit « pseudo-fini » quand il vérifie toutes les phrases des corps finis)." },
             { titre: "Les ordres bien fondés", t: "« Il n'y a pas de suite infinie strictement décroissante » n'est pas non plus exprimable : ajoute des constantes $c₀, c₁, …$ avec c₀ > c₁ > c₂ > … et la compacité fait le reste, comme pour la connexité plus loin." },
+            { titre: "La dimension d'un espace vectoriel", t: "Dans un langage à deux sortes, les scalaires et les vecteurs, on écrit pour chaque entier $n$ fixé « il y a $n$ vecteurs linéairement indépendants » : une seule phrase, qui quantifie sur les coefficients des combinaisons. « Dimension exactement 3 » s'écrit donc aussi. Mais « de dimension finie » ne s'écrit pas. Soit $Σ$ un ensemble de phrases vraies dans tous les espaces de dimension finie ; ajoute des vecteurs-constantes $e₁$, $e₂$, … et, pour chaque $n$, la phrase « $e₁$, …, $eₙ$ sont indépendants ». Une partie finie est satisfaite dans un espace de dimension assez grande ; la compacité donne un modèle de $Σ$ qui a une infinité de vecteurs indépendants, donc une dimension infinie. On sait dire « dimension 3 », pas « dimension finie », c'est-à-dire « dimension n pour un certain entier n » : c'est en ce sens que la dimension n'est pas définissable au premier ordre. Dans le langage usuel à une sorte, où chaque scalaire d'un corps infini *K* devient un symbole de fonction, c'est pire encore : la droite *K* et le plan K² satisfont exactement les mêmes phrases. Au second ordre, au contraire, « dimension finie » s'exprime (chapitre « Ce qu'on peut exprimer », section « Fini, infini, dénombrable »)." },
           ],
         },
         {
@@ -353,7 +366,7 @@ export const compacite: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "Le langage de l'arithmétique a la constante $0$, le successeur $s$, l'addition, la multiplication et l'ordre (voir le chapitre « L'arithmétique formelle »). Le chiffre n̄ de l'entier $n$ est le terme formé de $n$ fois $s$ devant $0$ (même chapitre) : 2̄ est $s(s(0))$.",
+          t: "Le langage de l'arithmétique a la constante $0$, le successeur $s$, l'addition, la multiplication et l'ordre (voir le chapitre « L'arithmétique formelle »). Le chiffre n̄ de l'entier $n$ est le terme formé de $n$ fois $s$ devant $0$ (même chapitre) : 2̄ est $s(s(0))$. Le chapitre « Théories et modèles » (section « Les modèles non standard ») a construit, par la même méthode, un modèle non standard des axiomes de Peano ; voici une version plus forte : un modèle qui satisfait *toutes* les phrases vraies dans ℕ.",
         },
         {
           b: "thm",
@@ -390,6 +403,7 @@ export const compacite: Chapitre = {
           t: [
             "Un modèle non standard n'est pas un modèle d'une théorie fautive : $N$ satisfait **exactement** les phrases vraies de ℕ. Ce que $N$ a de différent n'est pas exprimable par une phrase du langage. La limite n'est pas dans $N$, elle est dans le langage : il ne sait pas distinguer ℕ de $N$.",
             "On ne peut pas non plus « désigner » l'élément infini : l'élément c^N est la valeur d'une constante nouvelle, mais aucun terme du langage de départ (sans $c$) n'en est le nom.",
+            "Ce qui manque au langage, c'est l'axiome « tout nombre s'obtient à partir de $0$ en appliquant $s$ un nombre fini de fois ». Il faudrait la disjonction sans fin « x = 0, ou x = s(0), ou x = s(s(0)), ou … », qui n'est pas une formule : le mot « fini », encore lui, échappe au premier ordre (section « La finitude n'est pas exprimable »).",
           ],
         },
         {
@@ -428,7 +442,7 @@ export const compacite: Chapitre = {
         },
         {
           b: "rem",
-          t: "La preuve fabrique un graphe à deux composantes connexes dont les sous-graphes finis « ressemblent » à des graphes connexes. Même sur les graphes *finis*, la connexité n'est pas définissable au premier ordre, mais cela ne se démontre pas par la compacité (qui y est en défaut) : on emploie les jeux d'Ehrenfeucht-Fraïssé, ou la localité des formules de Gaifman.",
+          t: "La preuve fabrique un graphe à deux composantes connexes dont les sous-graphes finis « ressemblent » à des graphes connexes. Même sur les graphes *finis*, la connexité n'est pas définissable au premier ordre, mais cela ne se démontre pas par la compacité (qui y est en défaut) : on emploie les jeux d'Ehrenfeucht-Fraïssé (chapitre « Löwenheim-Skolem », section « Les jeux d'Ehrenfeucht-Fraïssé »), ou la localité des formules de Gaifman.",
         },
         {
           b: "ex",
@@ -487,6 +501,139 @@ export const compacite: Chapitre = {
         {
           b: "p",
           t: "Les corps ainsi obtenus contiennent des éléments infiniment grands, dont les inverses sont des infinitésimaux : c'est le point de départ de l'analyse non standard. L'archimédicité, comme la finitude, est une propriété qui parle de *tous les entiers à la fois* : elle échappe au premier ordre.",
+        },
+      ],
+    },
+    {
+      id: "interpolation",
+      titre: "Interpolation et définissabilité : Craig, Robinson, Beth",
+      blocs: [
+        {
+          b: "p",
+          t: "Trois théorèmes des années 1950 prolongent la compacité et la complétude. Ils répondent à une même question : que peut-on dire avec le **vocabulaire commun** de deux descriptions ? Le **vocabulaire** d'une phrase est l'ensemble de ses symboles non logiques : prédicats, symboles de fonction, constantes. L'identité et les quantificateurs, symboles logiques, appartiennent à tous les vocabulaires. Craig : ce qui passe d'une phrase à une autre peut se dire dans leur vocabulaire commun. Robinson : deux théories qui ne se contredisent pas sur leur vocabulaire commun peuvent être vraies ensemble. Beth : un symbole que les axiomes fixent sans ambiguïté a une définition.",
+        },
+        {
+          b: "h",
+          t: "L'interpolation de Craig",
+        },
+        {
+          b: "p",
+          t: "Le cas propositionnel est au chapitre « Conséquence et équivalence » (section « Les propriétés de ⊨ ») : si $φ ⊨ ψ$, une formule écrite avec les seules lettres communes à $φ$ et à $ψ$, un **interpolant**, fait le lien entre elles. Au premier ordre, l'énoncé est le même, avec le vocabulaire à la place des lettres.",
+        },
+        {
+          b: "ex",
+          titre: "ce qui passe d'une phrase à l'autre",
+          t: "« Tous les chats de la maison dorment, et Félix est un chat de la maison » entraîne « Félix dort ou Félix ronronne ». La première phrase parle de chats et de maison, la seconde de ronronnement ; elles ne partagent que Félix et « dormir ». Ce que la première transmet à la seconde se dit avec ce vocabulaire commun : « Félix dort ». C'est l'interpolant.",
+        },
+        {
+          b: "thm",
+          nom: "Théorème d'interpolation de Craig (1957)",
+          t: [
+            "Si $φ ⊨ ψ$, où $φ$ et $ψ$ sont des phrases du premier ordre, il existe une phrase $θ$ dont tous les symboles non logiques figurent à la fois dans $φ$ et dans $ψ$, telle que $φ ⊨ θ$ et $θ ⊨ ψ$ (lis : « θ est conséquence de φ, et ψ est conséquence de θ »).",
+            "Si $φ$ et $ψ$ n'ont aucun symbole non logique en commun, $θ$ n'emploie que l'identité ; dans un langage sans identité, il équivaut alors à $⊤$ ou à $⊥$.",
+          ],
+          preuve: [
+            "*Par les démonstrations.* Une démonstration sans coupure de $φ ⊢ ψ$ dans le calcul des séquents ne contient que des sous-formules de $φ$ et de $ψ$ (au premier ordre, des instances de sous-formules). On y lit un interpolant en la parcourant règle par règle, des axiomes vers la conclusion : c'est la méthode de Maehara (1960), exposée pour le propositionnel au chapitre « Le calcul des séquents » (section « La coupure et son élimination »). Au premier ordre, les règles des quantificateurs demandent un soin de plus : un nom qui n'appartient qu'à l'un des deux côtés est remplacé, dans l'interpolant, par une variable qu'on quantifie (on le voit sur l'exemple ci-dessous).",
+            "*Par les modèles.* Si aucun interpolant n'existait, l'ensemble des conséquences de $φ$ écrites dans le vocabulaire commun, joint à $¬ψ$, serait finiment satisfaisable : sinon, la conjonction d'une partie finie de ces conséquences serait un interpolant. La compacité lui donne un modèle ; une seconde application de la compacité fournit un modèle de $φ$ qui satisfait exactement les mêmes phrases du vocabulaire commun. Le théorème de Robinson, plus bas, fournit alors une seule structure qui rend $φ$ vraie et $ψ$ fausse : cela contredit $φ ⊨ ψ$.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "un interpolant au premier ordre, pas à pas",
+          t: [
+            "Prends pour $φ$ la phrase $∀x(Fx → Gx) ∧ Fa$ et pour $ψ$ la phrase $∃x(Gx ∨ Hx)$.",
+            "(1) *La conséquence.* $φ ⊨ ψ$ : $a$ est $F$, donc $G$, donc $G$ ou $H$.",
+            "(2) *Le vocabulaire commun.* $φ$ emploie $F$, $G$ et $a$ ; $ψ$ emploie $G$ et $H$. Seul $G$ est commun.",
+            "(3) *Le candidat.* Ce que $φ$ apprend sur $G$, c'est $Ga$. Mais $a$ n'est pas dans $ψ$ : on remplace le nom par une variable qu'on quantifie, et l'on prend pour $θ$ la phrase $∃x Gx$.",
+            "(4) *Les deux vérifications.* $φ ⊨ ∃x Gx$, avec $a$ pour témoin ; et $∃x Gx ⊨ ∃x(Gx ∨ Hx)$, avec le même témoin.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "les constantes font partie du vocabulaire",
+          t: "Dans l'exemple, $Ga$ n'est pas un interpolant, bien que $φ ⊨ Ga$ et $Ga ⊨ ψ$ : la constante $a$ n'apparaît pas dans $ψ$. Les noms comptent dans le vocabulaire comme les prédicats ; c'est le quantificateur qui permet de dire « quelque chose est $G$ » sans nommer $a$. À l'inverse, l'identité est toujours permise : $∃x Fx ∧ ∃x ¬Fx$ entraîne $∀x Gx → ∃x∃y(x ≠ y ∧ Gx ∧ Gy)$ sans partager avec elle aucun symbole non logique, et l'interpolant est $∃x∃y x ≠ y$, « il y a au moins deux éléments ».",
+        },
+        {
+          b: "h",
+          t: "La consistance jointe de Robinson",
+        },
+        {
+          b: "ex",
+          titre: "deux experts, un immeuble",
+          t: "Une plombière décrit les canalisations d'un immeuble, un électricien son câblage. Leurs vocabulaires diffèrent, mais tous deux parlent des pièces : cuisine, salle de bains, étages. Si, sur tout ce qui se dit avec ce vocabulaire commun, l'un n'affirme jamais ce que l'autre nie, leurs deux descriptions peuvent être vraies d'un même immeuble.",
+        },
+        {
+          b: "thm",
+          nom: "Théorème de consistance de Robinson (1956)",
+          t: [
+            "Soient $T₁$ une théorie cohérente d'un langage L₁ et $T₂$ une théorie cohérente d'un langage L₂, et soit L₀ leur vocabulaire commun. Si aucune phrase de L₀ n'est démontrée par l'une et réfutée par l'autre, alors $T₁ ∪ T₂$ est cohérente : elle a un modèle, qui interprète à la fois les symboles de L₁ et ceux de L₂.",
+            "La forme classique suppose que $T₁$ et $T₂$ contiennent une même théorie complète de L₀. C'est un cas particulier : une théorie complète de L₀ tranche chaque phrase de L₀, et deux théories cohérentes qui la contiennent tranchent comme elle.",
+          ],
+          preuve: [
+            "*Par Craig.* Supposons $T₁ ∪ T₂$ incohérente. Une démonstration de $⊥$ n'emploie qu'un nombre fini d'axiomes : il y a une conjonction φ₁ d'axiomes de $T₁$ et une conjonction φ₂ d'axiomes de $T₂$ avec $φ₁ ⊨ ¬φ₂$. Craig fournit une phrase $θ$ de L₀ avec $φ₁ ⊨ θ$ et $θ ⊨ ¬φ₂$. Alors $T₁$ démontre $θ$ et $T₂$, qui démontre φ₂, démontre $¬θ$ (par la complétude) : c'est ce que l'hypothèse exclut. ∎",
+            "On peut aussi démontrer le théorème directement, en construisant le modèle commun par une chaîne de structures qui alternent entre les deux langages (avec la compacité et le théorème des chaînes élémentaires du chapitre « Löwenheim-Skolem ») ; Craig s'en déduit alors par l'argument des modèles donné plus haut. Les deux théorèmes sont deux faces d'un même fait : il suffit d'en démontrer un.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "cohérentes chacune, incohérentes ensemble",
+          t: "Soit $T₁$ formée de $∀x Fx$ et de $∀x∀y x = y$ (« tout est $F$, et il n'y a qu'un élément »), et $T₂$ formée de $∃x Gx ∧ ∃x ¬Gx$ (« quelque chose est $G$, quelque chose ne l'est pas »). Chacune a un modèle, et leurs symboles non logiques, $F$ d'un côté, $G$ de l'autre, sont distincts. Pourtant $T₁ ∪ T₂$ n'a aucun modèle : $T₂$ exige deux éléments, $T₁$ l'interdit. La phrase $∀x∀y x = y$, écrite avec la seule identité, appartient au vocabulaire commun : $T₁$ la démontre et $T₂$ la réfute. L'hypothèse du théorème échoue, et sa conclusion aussi. Le vocabulaire commun n'est jamais vide : il contient l'identité, qui sait compter.",
+        },
+        {
+          b: "h",
+          t: "La définissabilité de Beth",
+        },
+        {
+          b: "p",
+          t: "En algèbre, une condition qui n'a qu'une solution, comme « 2x + 3 = 11 », définit le nombre x **implicitement** : elle le caractérise sans le nommer. La résoudre, c'est en donner une définition **explicite** : x = 4. Le théorème de Beth dit qu'au premier ordre on peut toujours « résoudre » ainsi un symbole que les axiomes déterminent.",
+        },
+        {
+          b: "def",
+          titre: "définition implicite, définition explicite",
+          t: [
+            "Soit $T$ une théorie dont le langage contient un prédicat $P$ (on écrit le cas d'une place ; le cas général est le même) et d'autres symboles.",
+            "$T$ définit $P$ **implicitement** quand deux modèles de $T$ qui interprètent de la même façon tous les autres symboles (même domaine, mêmes constantes, mêmes fonctions, mêmes relations) interprètent aussi $P$ de la même façon : une fois les autres symboles fixés, $T$ ne laisse aucun choix pour $P$.",
+            "$T$ définit $P$ **explicitement** quand une formule $θ(x)$ qui n'emploie pas $P$ vérifie $T ⊨ ∀x(P(x) ↔ θ(x))$ ; lis : « dans tout modèle de $T$, un élément est $P$ exactement quand il vérifie $θ$ ».",
+          ],
+        },
+        {
+          b: "thm",
+          nom: "Théorème de définissabilité de Beth (1953)",
+          t: "Si $T$ définit $P$ implicitement, $T$ le définit explicitement. La réciproque est immédiate : une définition explicite fixe $P$ dès que les autres symboles sont fixés.",
+          preuve: [
+            "*Écrire la définition implicite comme une conséquence.* Soit $P'$ un prédicat neuf et *T'* la théorie $T$ où l'on a remplacé partout $P$ par $P'$. Un modèle de $T ∪ T'$ fournit deux modèles de $T$ qui ne diffèrent que par $P$ et $P'$ ; que $T$ définisse $P$ implicitement, c'est dire que, dans un tel modèle, $P$ et $P'$ coïncident : $T ∪ T' ⊨ ∀x(P(x) ↔ P'(x))$.",
+            "*Appliquer Craig.* Ajoute une constante neuve $c$ : $P(c) → P'(c)$ est vraie dans tout modèle de $T ∪ T'$. Par la compacité, un nombre fini d'axiomes suffit ; soit $φ$ leur conjonction, et *φ'* sa copie où $P'$ remplace $P$. Alors $φ ∧ P(c) ⊨ φ' → P'(c)$. Le côté gauche emploie $P$, le côté droit $P'$ ; leur vocabulaire commun ne contient que les autres symboles et $c$. Craig fournit une phrase $θ(c)$, sans $P$ ni $P'$, avec $φ ∧ P(c) ⊨ θ(c)$ et $θ(c) ⊨ φ' → P'(c)$ ; en renommant $P'$ en $P$ dans la seconde, $θ(c) ⊨ φ → P(c)$.",
+            "*Conclure.* Tout modèle de $T$ satisfait $φ$, donc $P(c) → θ(c)$ et $θ(c) → P(c)$. Comme $c$ ne figure pas dans $T$, cela vaut pour tout élément : $T ⊨ ∀x(P(x) ↔ θ(x))$. La formule $θ(x)$ est la définition cherchée. ∎",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "l'inverse dans un groupe",
+          t: [
+            "Écris la théorie des groupes avec le produit $m(x, y)$ et le neutre $e$, et ajoute un prédicat $I(x, y)$, lu « y est un inverse de x », avec deux axiomes : $∀x∃y I(x, y)$ (tout élément a un inverse) et $∀x∀y(I(x, y) → m(x, y) = e)$ (un inverse donne le neutre).",
+            "(1) *Définition implicite.* Dans un groupe, l'équation $m(x, y) = e$ n'a qu'une solution $y$ pour chaque $x$ (on simplifie à gauche par $x$). Les axiomes donnent à $x$ un $y$ tel que $I(x, y)$, et ce $y$ vérifie $m(x, y) = e$ : c'est l'unique solution. Une fois le produit fixé, $I$ n'a plus le choix.",
+            "(2) *Définition explicite.* Beth promet une formule sans $I$ ; on la voit ici directement : $∀x∀y(I(x, y) ↔ m(x, y) = e)$.",
+            "(3) *Ce qui la rend possible.* Sans les axiomes de groupe, la simplification tombe : deux $y$ peuvent donner $m(x, y) = e$, et les axiomes de $I$ ne disent plus lequel est l'inverse. Il n'y a plus alors ni définition implicite, ni définition explicite (voir les exercices).",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« déterminé dans ℕ » n'est pas « défini par la théorie »",
+          t: "La théorie formée de $Pair(0)$ et de $∀x(Pair(s(x)) ↔ ¬Pair(x))$ fixe la parité de chaque entier de ℕ, de proche en proche. Elle ne définit pourtant pas $Pair$ implicitement à partir de $0$ et de $s$ : un de ses modèles peut contenir, à côté de la suite 0, s(0), s(s(0)), …, une chaîne d'éléments sans premier terme, rangée comme ℤ, où l'on peut déclarer « pairs » les éléments de rang pair ou bien ceux de rang impair, sans toucher à $0$ ni à $s$. Deux modèles qui ne diffèrent que par $Pair$ : c'est la méthode de Padoa (chapitre « Théories et modèles », section « Définir dans une structure »). Aucune définition explicite ne vaut donc dans tous les modèles de cette théorie ; et, de fait, même dans ℕ seul, aucune formule écrite avec $0$, $s$ et l'identité ne définit les nombres pairs (il y faut l'addition : $∃y(x = y + y)$).",
+        },
+        {
+          b: "histoire",
+          titre: "trois théorèmes, une même décennie",
+          t: "Evert Willem Beth démontre son théorème en 1953, en étudiant la méthode de Padoa. Abraham Robinson publie la consistance jointe en 1956 et en tire, lui aussi, le théorème de Beth. William Craig démontre l'interpolation en 1957, par une analyse des démonstrations (le théorème de Herbrand et Gentzen), et en déduit à son tour Beth. En informatique, les interpolants servent depuis les travaux de McMillan (2003) à vérifier des circuits et des programmes : calculé à partir d'une réfutation, l'interpolant résume ce qu'une partie du système transmet à l'autre, dans leur vocabulaire commun.",
+        },
+        {
+          b: "retenir",
+          t: [
+            "Craig : si $φ ⊨ ψ$, une phrase écrite dans leur vocabulaire commun, identité permise, fait le lien ; les constantes propres à un seul côté y sont remplacées par des quantificateurs.",
+            "Robinson : deux théories cohérentes qui ne se contredisent sur aucune phrase de leur vocabulaire commun ont un modèle commun ; l'identité appartient toujours à ce vocabulaire.",
+            "Beth : un symbole que la théorie fixe sans ambiguïté (définition implicite) a une définition explicite. Il garantit que la méthode de Padoa ne manque jamais : si $P$ n'est pas définissable, deux modèles qui ne diffèrent que par $P$ le montrent.",
+            "Craig et Robinson se déduisent l'un de l'autre avec la compacité ; Beth se déduit de l'un comme de l'autre.",
+          ],
         },
       ],
     },
@@ -1051,6 +1198,164 @@ export const compacite: Chapitre = {
         { t: "On ajoute une constante nouvelle plus grande que tous les « entiers » du langage, et la compacité fournit un modèle où elle existe.", juste: true, pourquoi: "Chaque partie finie est satisfaite en prenant pour $c$ un entier assez grand dans ℕ (ou dans ℝ) ; le modèle obtenu contient un élément infiniment grand." },
         { t: "On passe au second ordre, où l'axiome de récurrence porte sur toutes les parties.", pourquoi: "Au second ordre, la structure est déterminée à isomorphisme près : il n'y a plus de modèle non standard. C'est le contraire de l'idée à l'œuvre ici." },
         { t: "On réduit chaque structure à un nombre fini d'éléments.", pourquoi: "On cherche au contraire des modèles infinis, avec des éléments au-delà de tous les entiers." },
+      ],
+    },
+    {
+      id: "c52",
+      niveau: 1,
+      notions: ["enonce"],
+      type: "qcm",
+      question: "Un enquêteur a reçu une infinité de témoignages. Chaque paquet fini de témoignages peut être vrai en entier (pour chaque paquet, il imagine une version des faits qui les rend tous vrais). Que garantit la compacité ?",
+      options: [
+        { t: "Une même version des faits rend vrais tous les témoignages à la fois.", juste: true, pourquoi: "C'est l'énoncé : chaque partie finie a un modèle, donc l'ensemble entier en a un. Les versions imaginées pour les paquets peuvent différer ; la compacité en fournit une seule pour tout." },
+        { t: "L'un des témoignages au moins est faux.", pourquoi: "C'est le contraire : rien n'oblige un témoignage à être faux, puisque tous peuvent être vrais ensemble." },
+        { t: "Rien, tant qu'on n'a pas lu tous les témoignages ensemble.", pourquoi: "C'est justement ce que la compacité évite : examiner les paquets finis suffit." },
+      ],
+    },
+    {
+      id: "c53",
+      niveau: 1,
+      notions: ["craig"],
+      type: "vraifaux",
+      affirmation: "Si $φ ⊨ ψ$, il existe une phrase $θ$, écrite avec les seuls symboles non logiques communs à $φ$ et à $ψ$, telle que $φ ⊨ θ$ et $θ ⊨ ψ$.",
+      juste: true,
+      pourquoi: "C'est le théorème d'interpolation de Craig (1957). L'identité et les quantificateurs, symboles logiques, restent permis dans $θ$.",
+    },
+    {
+      id: "c54",
+      niveau: 2,
+      notions: ["craig"],
+      type: "qcm",
+      question: "« Tout étudiant de ce cours a un ordinateur portable, et Léa suit ce cours », $∀x(Ex → Ox) ∧ Ea$, entraîne « Léa a un ordinateur portable ou une tablette », $Oa ∨ Ta$. Quel est un interpolant ?",
+      options: [
+        { t: "$Oa$", juste: true, pourquoi: "Ses symboles, $O$ et $a$, figurent dans les deux phrases ; la prémisse l'entraîne (Léa est étudiante), et il entraîne la conclusion (premier membre de la disjonction)." },
+        { t: "$Ea$", pourquoi: "$E$ ne figure pas dans la conclusion, et « Léa suit ce cours » n'entraîne pas à lui seul la conclusion." },
+        { t: "$∀x(Ex → Ox)$", pourquoi: "$E$ n'est pas dans la conclusion ; et sans $Ea$, la règle générale ne dit rien de Léa." },
+        { t: "$Oa ∨ Ta$", pourquoi: "C'est la conclusion elle-même ; elle emploie $T$, qui ne figure pas dans la prémisse." },
+      ],
+    },
+    {
+      id: "c55",
+      niveau: 3,
+      notions: ["craig"],
+      type: "qcm",
+      question: "On a $∀x(Fx → ¬Gx) ∧ Fb ⊨ ¬∀x(Gx ∧ Hx)$. Lequel est un interpolant ?",
+      options: [
+        { t: "$∃x ¬Gx$", juste: true, pourquoi: "Seul $G$ est commun aux deux phrases. La prémisse donne $¬Gb$, donc $∃x ¬Gx$ ; et si quelque chose n'est pas $G$, tout n'est pas à la fois $G$ et $H$." },
+        { t: "$¬Gb$", pourquoi: "Elle fait bien le lien, mais la constante $b$ n'apparaît pas dans la conclusion : ce n'est pas un interpolant. Le quantificateur permet de l'effacer." },
+        { t: "$∀x ¬Gx$", pourquoi: "Elle n'est pas conséquence de la prémisse : celle-ci ne dit rien des éléments qui ne sont pas $F$, qui peuvent être $G$." },
+        { t: "$¬∀x Hx$", pourquoi: "$H$ n'est pas dans la prémisse, qui n'entraîne d'ailleurs pas cette phrase." },
+      ],
+    },
+    {
+      id: "c56",
+      niveau: 3,
+      notions: ["craig"],
+      type: "validite",
+      premisses: ["∃x ¬Gx"],
+      conclusion: "¬∀x(Gx ∧ Hx)",
+      consigne: "Seconde moitié de l'interpolation de l'exercice précédent : l'interpolant entraîne-t-il la conclusion ?",
+      explication: "Oui : un élément qui n'est pas $G$ empêche que tout soit à la fois $G$ et $H$. Avec la première moitié (la prémisse entraîne $∃x ¬Gx$), on a bien un interpolant.",
+    },
+    {
+      id: "c57",
+      niveau: 4,
+      notions: ["craig"],
+      type: "qcm",
+      question: "La phrase $∃x Fx ∧ ∃x ¬Fx$ entraîne $∀x(Gx → ∃y y ≠ x)$, et elles n'ont aucun symbole non logique commun. Quel est un interpolant ?",
+      options: [
+        { t: "$∃x∃y x ≠ y$", juste: true, pourquoi: "La prémisse force deux éléments (l'un $F$, l'autre non) ; avec deux éléments, chacun a un autre élément que lui. L'interpolant n'emploie que l'identité, toujours permise." },
+        { t: "$⊤$", pourquoi: "$⊤$ n'entraîne pas la conclusion : dans une structure à un seul élément qui est $G$, la conclusion est fausse." },
+        { t: "$∃x Fx$", pourquoi: "$F$ n'est pas dans la conclusion ; et un seul élément $F$ ne suffit pas à l'entraîner." },
+        { t: "$∀x Gx$", pourquoi: "$G$ n'est pas dans la prémisse, qui ne l'entraîne pas." },
+      ],
+    },
+    {
+      id: "c58",
+      niveau: 2,
+      notions: ["robinson-jointe"],
+      type: "vraifaux",
+      affirmation: "Deux théories cohérentes, écrites avec des symboles non logiques différents, ont toujours une réunion cohérente.",
+      juste: false,
+      pourquoi: "L'identité leur reste commune. Avec $∀x∀y x = y$ d'un côté (un seul élément) et $∃x Gx ∧ ∃x ¬Gx$ de l'autre (au moins deux), chaque théorie a un modèle, mais leur réunion n'en a pas. Le théorème de Robinson demande qu'aucune phrase du vocabulaire commun ne soit démontrée par l'une et réfutée par l'autre.",
+    },
+    {
+      id: "c59",
+      niveau: 3,
+      notions: ["robinson-jointe"],
+      type: "qcm",
+      question: "$T₁$ dit « il y a exactement deux éléments, et l'un d'eux est $F$ » ; $T₂$ dit « il y a au moins trois éléments, et tous sont $G$ ». Chacune est cohérente. Pourquoi le théorème de Robinson ne permet-il pas de conclure que $T₁ ∪ T₂$ l'est ?",
+      options: [
+        { t: "La phrase « il y a exactement deux éléments », écrite avec la seule identité, est dans le vocabulaire commun : $T₁$ la démontre, $T₂$ la réfute.", juste: true, pourquoi: "L'hypothèse du théorème échoue, et de fait la réunion n'a pas de modèle." },
+        { t: "Les deux théories n'ont aucun symbole commun : le théorème ne s'applique pas.", pourquoi: "Le théorème s'applique à tout vocabulaire commun, même réduit à l'identité ; c'est son hypothèse qui échoue ici." },
+        { t: "$T₂$ n'a pas de modèle.", pourquoi: "Elle en a : trois éléments, tous $G$." },
+      ],
+    },
+    {
+      id: "c60",
+      niveau: 5,
+      notions: ["robinson-jointe", "craig"],
+      type: "qcm",
+      question: "Dans la preuve du théorème de Robinson par Craig, d'où vient la phrase $θ$ du vocabulaire commun que l'une des théories démontre et que l'autre réfute ?",
+      options: [
+        { t: "C'est un interpolant entre une conjonction finie d'axiomes de $T₁$ et la négation d'une conjonction finie d'axiomes de $T₂$.", juste: true, pourquoi: "Si la réunion est incohérente, des parties finies suffisent : $φ₁ ⊨ ¬φ₂$. L'interpolant $θ$ est entraîné par φ₁, donc démontré par $T₁$, et il entraîne ¬φ₂, donc $T₂$ démontre $¬θ$." },
+        { t: "C'est un axiome de $T₁$.", pourquoi: "Rien ne garantit qu'un axiome de $T₁$ soit écrit dans le vocabulaire commun ; l'interpolant, lui, l'est par construction." },
+        { t: "On la choisit au hasard parmi les phrases du vocabulaire commun.", pourquoi: "Une phrase quelconque n'a aucune raison d'être démontrée par l'une et réfutée par l'autre ; c'est Craig qui la fournit." },
+      ],
+    },
+    {
+      id: "c61",
+      niveau: 1,
+      notions: ["beth"],
+      type: "vraifaux",
+      affirmation: "Selon le théorème de Beth, si les axiomes d'une théorie fixent l'interprétation d'un prédicat dès que celle des autres symboles est fixée, ce prédicat a une définition explicite à partir des autres.",
+      juste: true,
+      pourquoi: "Définition implicite entraîne définition explicite : une formule sans ce prédicat lui équivaut dans tous les modèles de la théorie. La réciproque est immédiate.",
+    },
+    {
+      id: "c62",
+      niveau: 3,
+      notions: ["beth"],
+      type: "qcm",
+      question: "La théorie formée de $Pair(0)$ et de $∀x(Pair(s(x)) ↔ ¬Pair(x))$ définit-elle $Pair$ implicitement à partir de $0$ et de $s$ ?",
+      options: [
+        { t: "Non : un modèle peut ajouter une chaîne d'éléments sans premier terme, rangée comme ℤ, où l'on choisit librement lesquels sont pairs, sans toucher à $0$ ni à $s$.", juste: true, pourquoi: "Deux modèles qui ne diffèrent que par $Pair$ : la méthode de Padoa montre qu'il n'y a pas de définition implicite, donc pas de définition explicite." },
+        { t: "Oui : dans ℕ, la parité de chaque entier est fixée de proche en proche.", pourquoi: "C'est vrai dans ℕ, mais la définition implicite porte sur tous les modèles de la théorie, et certains contiennent d'autres éléments que les entiers." },
+        { t: "Oui, par la formule $∃y(x = y + y)$.", pourquoi: "Le symbole + n'est pas dans le langage, qui n'a que $0$, $s$ et l'identité." },
+      ],
+    },
+    {
+      id: "c63",
+      niveau: 4,
+      notions: ["beth"],
+      type: "validite",
+      premisses: ["∀x∃y I(x, y)", "∀x∀y(I(x, y) → m(x, y) = e)"],
+      conclusion: "∀x∀y(m(x, y) = e → I(x, y))",
+      consigne: "Sans les axiomes de groupe, ces deux axiomes sur $I$ (« y est un inverse de x ») entraînent-ils la définition explicite de l'exemple du cours ?",
+      explication: "Non. Il suffit d'une structure où, pour un même $x$, deux éléments $y$ donnent $m(x, y) = e$ et où $I$ n'en retient qu'un. Sans la simplification des groupes, $I$ n'est plus fixé par le produit : ni définition implicite, ni définition explicite.",
+    },
+    {
+      id: "c64",
+      niveau: 5,
+      notions: ["beth", "craig"],
+      type: "qcm",
+      question: "Dans la preuve du théorème de Beth, pourquoi double-t-on le prédicat, $P$ d'un côté et une copie neuve $P'$ de l'autre ?",
+      options: [
+        { t: "Pour écrire « la théorie ne laisse aucun choix pour $P$ » comme une conséquence, $T ∪ T' ⊨ ∀x(P(x) ↔ P'(x))$, puis appliquer Craig à deux phrases dont l'une emploie $P$ et l'autre $P'$ : l'interpolant ne contient ni l'un ni l'autre.", juste: true, pourquoi: "L'interpolant $θ(c)$, sans $P$ ni $P'$, devient la définition explicite cherchée." },
+        { t: "Pour rendre la théorie incohérente et conclure par l'absurde.", pourquoi: "La théorie doublée reste cohérente si $T$ l'est (on interprète $P'$ comme $P$) ; la preuve n'est pas par l'absurde." },
+        { t: "Parce que $P$ n'a pas de modèle.", pourquoi: "Un prédicat n'a pas de modèle ; c'est une théorie qui en a. La copie sert à comparer deux interprétations possibles de $P$." },
+      ],
+    },
+    {
+      id: "c65",
+      niveau: 3,
+      notions: ["finitude"],
+      type: "qcm",
+      question: "Dans un langage à deux sortes (les scalaires et les vecteurs), que peut-on exprimer au premier ordre ?",
+      options: [
+        { t: "« L'espace est de dimension 3 », mais pas « l'espace est de dimension finie ».", juste: true, pourquoi: "Pour chaque $n$ fixé, une phrase dit « il y a $n$ vecteurs indépendants » ; mais « dimension finie », c'est-à-dire « dimension $n$ pour un certain $n$ », n'est exprimable par aucun ensemble de phrases : la compacité fournirait un modèle de dimension infinie." },
+        { t: "« L'espace est de dimension finie », par une seule phrase.", pourquoi: "Impossible : comme « le domaine est fini », c'est une propriété globale qui échappe au premier ordre." },
+        { t: "Ni l'un ni l'autre : la dimension n'a aucun rapport avec la logique.", pourquoi: "« Dimension 3 » s'écrit bel et bien : il y a trois vecteurs indépendants, et tout vecteur est combinaison de ces trois-là." },
       ],
     },
   ]),
