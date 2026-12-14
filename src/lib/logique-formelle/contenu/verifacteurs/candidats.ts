@@ -12,6 +12,7 @@ export const candidats: Chapitre = {
     { id: "criteres", nom: "Ce qu'on demande à un candidat : nécessiter, être pertinent, ne pas être fabriqué sur mesure" },
     { id: "objets", nom: "Les objets ordinaires (vérités d'existence)" },
     { id: "limite-objets", nom: "Pourquoi un objet ne suffit pas aux vérités contingentes de prédication" },
+    { id: "universaux", nom: "Particulier, universel, instancier : le vocabulaire des propriétés" },
     { id: "tropes", nom: "Moments et tropes (Mulligan, Simons, Smith)" },
     { id: "objections-tropes", nom: "Objections aux tropes : ressemblance, relations, dépendance" },
     { id: "etats", nom: "États de choses et faits" },
@@ -98,17 +99,36 @@ export const candidats: Chapitre = {
       titre: "Moments et tropes",
       blocs: [
         {
+          b: "p",
+          t: "Deux tee-shirts sortent de la même teinture : ils ont « la même » couleur. Pourtant, si le tien sèche au soleil et pâlit, le mien ne pâlit pas. Ce qui a pâli, c'est la couleur **de ton** tee-shirt, une couleur qui n'appartient qu'à lui. Pour parler de ces couleurs, la philosophie dispose de trois mots, qu'il faut fixer avant d'aller plus loin.",
+        },
+        {
+          b: "def",
+          titre: "particulier, universel, instancier",
+          t: [
+            "Un **particulier** est une chose singulière, qui ne se répète pas : ce tee-shirt, cette rose, Socrate. Il ne peut pas se trouver tout entier en deux endroits à la fois.",
+            "Un **universel** est une propriété (ou une relation) qui peut se trouver tout entière en plusieurs choses à la fois : « le » rouge, commun à toutes les choses rouges, si un tel rouge existe. Le **réalisme** admet des universaux ; le **nominalisme** les refuse.",
+            "Une chose **instancie** (on dit aussi **exemplifie**) une propriété quand elle la possède : la rose instancie le rouge. La querelle des universaux elle-même est exposée dans le chapitre « Identité, individuation, universaux, parties et touts » du domaine « Métaphysique » de l'espace Philosophie (section « Universaux et leur querelle »).",
+          ],
+        },
+        {
           b: "def",
           titre: "trope, moment",
           t: [
-            "Un **trope** est une propriété particulière : la rougeur *de cette rose-ci*, qui n'est pas celle de la rose voisine. Le terme vient de Donald Williams (« On the Elements of Being », 1953) et a été développé par Keith Campbell (*Abstract Particulars*, 1990).",
+            "Un **trope** est une propriété particulière : la rougeur *de cette rose-ci*, qui n'est pas celle de la rose voisine. C'est une propriété, comme l'universel ; mais elle est particulière, comme la rose. Le terme vient de Donald Williams (« On the Elements of Being », 1953), qui l'a emprunté à Santayana en lui donnant un sens nouveau, et la théorie a été développée par Keith Campbell (*Abstract Particulars*, 1990). La tradition appelait souvent la même chose un **accident individuel** ou un **mode** ; son lien avec son porteur est ce qu'elle nommait l'inhérence (voir le même chapitre de la Métaphysique, section « Inhérence »).",
             "Un **moment** est, chez Husserl (troisième *Recherche logique*), une partie dépendante : elle ne peut exister sans le tout dont elle est le moment, comme la couleur d'une chose ne peut exister sans la chose colorée. Mulligan, Simons et Smith (1984) en font le vérifacteur des vérités de prédication contingentes.",
           ],
         },
         {
           b: "ex",
-          titre: "La rougeur de cette rose",
-          t: "Le trope de rougeur de la rose rend vraie « Cette rose est rouge » : il ne peut exister que dans cette rose, et par sa nature il est rouge. Il rend aussi vraie « Cette rose existe », puisqu'il en dépend essentiellement.",
+          titre: "La rougeur de cette rose, pas à pas",
+          t: [
+            "Soit $t$ le trope de rougeur de cette rose, et la phrase « Cette rose est rouge ». On applique le test de la nécessitation (chapitre « Ce qui rend vrai ») : peut-on imaginer que $t$ existe et que la phrase soit fausse ?",
+            "1. $t$ ne peut exister que dans cette rose : un trope dépend essentiellement de son porteur. Partout où $t$ existe, cette rose existe.",
+            "2. $t$ est par nature une rougeur : ce qu'il colore est rouge.",
+            "3. Donc, partout où $t$ existe, cette rose existe et elle est rouge : $t$ nécessite la phrase, il la rend vraie.",
+            "4. Le même raisonnement montre que $t$ rend vraie « Cette rose existe ». En revanche, $t$ ne rend pas vraie « Cette rose est parfumée » : il pourrait exister dans une rose sans parfum.",
+          ],
         },
         {
           b: "cartes",
@@ -117,11 +137,20 @@ export const candidats: Chapitre = {
             { titre: "Précision", t: "On peut dire que la dépendance essentielle du trope à son porteur remplace la liaison que d'autres devront postuler : l'unité est en quelque sorte *dans* le moment." },
           ],
         },
+        {
+          b: "piege",
+          titre: "trois confusions à éviter",
+          t: [
+            "Le trope n'est pas la figure de style. En rhétorique, un trope est un mot pris dans un sens figuré (la métaphore, la métonymie). Le sens philosophique n'a rien à voir.",
+            "Le trope n'est pas l'universel. Deux roses rouges ont deux tropes de rougeur, peut-être exactement semblables, mais distincts : si l'une se fane, la rougeur de l'autre reste intacte. L'universel, lui, serait un seul et même rouge présent dans les deux.",
+            "Le trope n'est pas l'état de choses. E. J. Lowe (*The Possibility of Metaphysics*, 1998) demande de distinguer, devant une pierre lourde, trois choses de catégories différentes : la pesanteur particulière de la pierre (un trope, qu'il préfère appeler un « mode »), l'état de la pierre d'être lourde à tel degré, et le fait que la pierre est lourde à ce degré (un fait, ou état de choses). Le premier est une propriété particulière ; le dernier est le candidat de la section suivante.",
+          ],
+        },
         { b: "h", t: "Les objections" },
         {
           b: "cartes",
           items: [
-            { titre: "La ressemblance", t: "Qu'est-ce qui fait que deux tropes de rougeur sont tous deux des rougeurs ? Si c'est leur ressemblance, il faut des ressemblances entre ressemblances : on ouvre une régression, que Russell a opposée aux nominalistes (*Les problèmes de la philosophie*, 1912)." },
+            { titre: "La ressemblance", t: "Qu'est-ce qui fait que deux tropes de rougeur sont tous deux des rougeurs ? Si c'est leur ressemblance, il faut des ressemblances entre ressemblances : on ouvre une régression, que Russell a opposée aux nominalistes (*Les problèmes de la philosophie*, 1912). Le tropiste répond souvent que la ressemblance est une relation **interne** : les deux tropes suffisent à la rendre vraie, sans relation de plus (voir « Les vérités difficiles », section « Mathématiques, logique et relations internes ») ; la régression serait alors inoffensive (voir plus bas, « toute régression infinie n'est pas vicieuse »)." },
             { titre: "Les relations", t: "« Pierre aime Marie » : le trope d'amour est-il un trope de Pierre, de Marie, des deux ? Les tropes relationnels doivent dépendre de deux porteurs et poser à nouveau la question de l'ordre (Pierre aime Marie ou Marie aime Pierre)." },
             { titre: "L'identité du porteur", t: "Pour que le trope nécessite « *Cette rose* est rouge », il faut qu'il soit essentiellement le trope de cette rose. Mais ce qui l'individue est-il la rose, ou la place, ou rien ? La dépendance essentielle est postulée plus qu'expliquée." },
             { titre: "Les vérités qui restent", t: "Les tropes ne disent rien des vérités négatives ou générales. Il faut leur adjoindre un autre vérifacteur (voir « Les vérités difficiles »)." },
@@ -142,7 +171,8 @@ export const candidats: Chapitre = {
           titre: "état de choses (Armstrong)",
           t: [
             "Un **état de choses** (*state of affairs*) est, pour Armstrong (*A World of States of Affairs*, 1997), la chose composée d'un *particulier* et d'un *universel* (la propriété que le particulier instancie), ou de plusieurs particuliers et d'une relation.",
-            "L'état de choses « Socrate est sage » n'est pas la simple fusion de Socrate et de la sagesse : cette fusion existerait aussi si Socrate n'était pas sage. L'état de choses *est* la sagesse de Socrate : il existe quand et seulement quand Socrate est sage. La composition qui le produit est dite **non mérologique**, parce qu'elle n'est pas la somme de ses constituants.",
+            "L'état de choses « Socrate est sage » n'est pas la simple fusion de Socrate et de la sagesse : cette fusion existerait aussi si Socrate n'était pas sage. L'état de choses *est* la sagesse de Socrate : il existe quand et seulement quand Socrate est sage. La composition qui le produit est dite **non méréologique**, parce qu'elle n'est pas la somme de ses constituants.",
+            "Bien qu'il contienne un universel, l'état de choses est lui-même un **particulier** : il ne se répète pas. Armstrong parle à ce propos d'une « victoire de la particularité ».",
           ],
         },
         {
@@ -159,13 +189,24 @@ export const candidats: Chapitre = {
           b: "cartes",
           items: [
             { titre: "Particuliers « minces » et « épais »", t: "Le particulier *mince* est un particulier pris sans ses propriétés (le « ceci »). Le particulier *épais* est ce même particulier avec toutes ses propriétés : un état de choses de particuliers minces avec leurs propriétés. La distinction règle le statut des objets ordinaires : un objet ordinaire est un état de choses." },
-            { titre: "Universaux immanents", t: "Les propriétés n'existent que dans les choses qui les instancient (réalisme immanent) : pas d'universel inexemplifié. Le vérifacteur d'une phrase de prédication est l'état de choses, non l'universel seul." },
+            { titre: "Universaux immanents", t: "Les propriétés n'existent que dans les choses qui les instancient (réalisme immanent) : pas d'universel inexemplifié. C'est la conception dite **aristotélicienne** des universaux ; la conception **platonicienne** admet au contraire des propriétés que rien ne possède. Le vérifacteur d'une phrase de prédication est l'état de choses, non l'universel seul." },
             { titre: "Totalité", t: "Pour les vérités négatives et générales, Armstrong ajoute un état de choses de **totalité** : « ces états de choses de premier ordre sont *tous* les états de choses de premier ordre ». Il rend vraie « Il n'y a pas de licornes » : l'état de totalité nécessite qu'il n'y ait rien d'autre. Voir « Les vérités difficiles »." },
           ],
         },
         {
           b: "p",
           t: "Les relations posent le problème du *sens* : « Pierre aime Marie » et « Marie aime Pierre » ont mêmes constituants mais ne sont pas le même état de choses. Armstrong attribue l'ordre à l'instanciation de la relation, et non à un simple assemblage.",
+        },
+        {
+          b: "ex",
+          titre: "pourquoi la composition n'est pas méréologique, pas à pas",
+          t: [
+            "1. En méréologie classique, il n'y a pas deux touts distincts faits des mêmes morceaux : c'est l'extensionnalité (voir le chapitre « Les systèmes méréologiques » de la logique « Méréologie », section « L'extensionnalité »). (prémisse)",
+            "2. Les états de choses « Pierre aime Marie » et « Marie aime Pierre » ont exactement les mêmes constituants : Pierre, Marie et la relation d'aimer. (prémisse)",
+            "3. Pourtant ils sont distincts : quand l'amour n'est pas partagé, l'un existe sans l'autre. (prémisse)",
+            "4. Donc un état de choses n'est pas la somme de ses constituants : sa composition est **non méréologique**. (de 1, 2 et 3)",
+            "L'argument ne réfute pas la méréologie : il montre seulement que, si l'on admet des états de choses, ils ne sont pas des sommes.",
+          ],
         },
         {
           b: "histoire",
@@ -189,14 +230,19 @@ export const candidats: Chapitre = {
         },
         {
           b: "p",
-          t: "**Conclusion** (de Bradley, *Apparence et réalité*, 1893, chapitre 3) : si la liaison est un constituant de plus, l'unité du fait n'est jamais obtenue. Pour un théoricien des états de choses, c'est une objection sérieuse : la nécessitation de « Socrate est sage » par son état de choses repose sur son unité.",
+          t: "**Conclusion** (de Bradley, *Apparence et réalité*, 1893, chapitre 3) : si la liaison est un constituant de plus, l'unité du fait n'est jamais obtenue. Pour un théoricien des états de choses, c'est une objection sérieuse : la nécessitation de « Socrate est sage » par son état de choses repose sur son unité. La même régression, dirigée contre la réalité des relations en général, et les réponses des péripatéticiens et de Rāzī sont exposées dans le chapitre « Substance, accident, matière et forme » du domaine « Métaphysique » de l'espace Philosophie (section « Relation »).",
+        },
+        {
+          b: "piege",
+          titre: "toute régression infinie n'est pas vicieuse",
+          t: "Une suite sans fin n'est pas toujours un défaut. Si $p$ est vraie, « $p$ est vraie » l'est aussi, puis « « $p$ est vraie » est vraie », et ainsi de suite : la suite est infinie, mais inoffensive, car chaque pas **découle** du précédent sans être requis pour lui. La régression de Bradley est **vicieuse** pour une autre raison : chaque nouvelle relation est une **condition** de l'unité qu'on cherchait, si bien que l'unité ne serait atteinte qu'au bout d'une suite qui n'a pas de bout. Devant une régression, la bonne question est donc : chaque pas est-il une conséquence du précédent, ou une condition pour lui ?",
         },
         {
           b: "cartes",
           items: [
             { titre: "La réponse d'Armstrong", t: "L'instanciation n'est pas un constituant de plus, ni une relation comme les autres : c'est la « liaison non relationnelle » qui fait l'état de choses lui-même. L'unité n'est pas obtenue en ajoutant une pièce ; elle est la nature de l'état de choses." },
             { titre: "Le tropiste", t: "Le trope est dépendant de son porteur : aucun constituant à lier. La régression ne se pose pas, ou plus bas (la dépendance essentielle)." },
-            { titre: "L'objection restante", t: "La composition non mérologique est qualifiée de mystérieuse : on dit que l'unité est primitive, ce qu'on avait d'abord présenté comme un problème." },
+            { titre: "L'objection restante", t: "La composition non méréologique est qualifiée de mystérieuse : on dit que l'unité est primitive, ce qu'on avait d'abord présenté comme un problème." },
           ],
         },
         {
@@ -246,7 +292,7 @@ export const candidats: Chapitre = {
           b: "def",
           titre: "chose en tant que",
           t: [
-            "Dans la théorie lewisienne des **contreparties** (voir le chapitre « La sémantique de Kripke » pour l'idée de monde possible), une chose existe dans un autre monde par ses contreparties, et la relation de contrepartie dépend de ce qu'on retient comme important dans la chose.",
+            "Dans la théorie lewisienne des **contreparties** (exposée dans le chapitre « La logique modale du premier ordre » de la logique modale, section « Les contreparties de Lewis » ; pour l'idée de monde possible, voir « La sémantique de Kripke »), une chose existe dans un autre monde par ses contreparties, et la relation de contrepartie dépend de ce qu'on retient comme important dans la chose.",
             "Choisissons la relation de contrepartie qui ne retient que les contreparties assises : **Socrate en tant qu'assis** a pour contreparties les seuls Socrates assis. D'après la lecture usuelle, ce n'est pas une chose de plus : c'est Socrate lui-même, considéré sous ce profil modal.",
           ],
         },
@@ -316,8 +362,10 @@ export const candidats: Chapitre = {
           t: [
             "Un candidat doit nécessiter, être pertinent, être économique, ne pas être fabriqué sur mesure et couvrir beaucoup.",
             "Objets : parfaits pour l'existence, insuffisants pour la prédication contingente (Socrate peut être debout).",
+            "Un particulier ne se répète pas ; un universel peut être tout entier en plusieurs choses ; un trope est une propriété particulière (ni universel, ni état de choses : distinction de Lowe).",
             "Tropes : une chose, nécessitante par dépendance essentielle ; objections de ressemblance et de relations.",
-            "États de choses (Armstrong) : particulier, universel, totalité ; objection de Bradley (l'unité) et de Strawson (les faits comme ombres des phrases).",
+            "États de choses (Armstrong) : particulier, universel, totalité ; composition non méréologique (« Pierre aime Marie » ≠ « Marie aime Pierre ») ; objection de Bradley (l'unité) et de Strawson (les faits comme ombres des phrases).",
+            "Une régression infinie n'est vicieuse que si chaque pas est une condition du précédent : c'est le cas chez Bradley.",
             "Événements : bons pour le changement ; il faut l'essentialité et un critère d'identité.",
             "Choses en tant que (Lewis) : pas d'entité nouvelle, mais risque de vérifacteur sur mesure.",
             "Le monde (Schaffer) : tout rend vrai, rien n'est discriminé.",
@@ -439,7 +487,7 @@ export const candidats: Chapitre = {
       type: "vraifaux",
       affirmation: "Selon Armstrong, l'état de choses « Socrate est sage » est la simple fusion de Socrate et de la sagesse.",
       juste: false,
-      pourquoi: "La fusion existerait aussi si Socrate n'était pas sage. L'état de choses est la possession de la sagesse par Socrate : sa composition est non mérologique.",
+      pourquoi: "La fusion existerait aussi si Socrate n'était pas sage. L'état de choses est la possession de la sagesse par Socrate : sa composition est non méréologique.",
     },
     {
       id: "c11",
@@ -750,6 +798,111 @@ export const candidats: Chapitre = {
         o("Le trope d'aboiement", "Il ajoute des tropes."),
         o("Un événement d'aboiement", "Il ajoute des événements."),
       ],
+    },
+    {
+      id: "c37",
+      niveau: 1,
+      notions: ["universaux"],
+      type: "qcm",
+      question: "Qu'appelle-t-on un universel ?",
+      options: [
+        o("Une propriété ou une relation qui peut se trouver tout entière en plusieurs choses à la fois", "C'est la définition : « le » rouge, commun à toutes les choses rouges, si l'on admet qu'il existe.", true),
+        o("Une chose singulière, comme cette rose", "C'est un particulier : il ne se répète pas."),
+        o("Une vérité valable dans tous les mondes", "C'est une vérité nécessaire : le mot « universel » ne désigne pas ici une vérité, mais une propriété."),
+        o("La rougeur de cette rose-ci", "C'est un trope : une propriété, mais particulière."),
+      ],
+    },
+    {
+      id: "c38",
+      niveau: 1,
+      notions: ["tropes"],
+      type: "vraifaux",
+      affirmation: "Dans ce chapitre, le mot « trope » a le même sens qu'en rhétorique, où il désigne une figure de style.",
+      juste: false,
+      pourquoi: "En rhétorique, un trope est un mot pris dans un sens figuré (métaphore, métonymie). En métaphysique, c'est une propriété particulière, comme la rougeur de cette rose-ci : les deux sens n'ont rien à voir.",
+    },
+    {
+      id: "c39",
+      niveau: 2,
+      notions: ["universaux", "tropes"],
+      type: "qcm",
+      question: "Deux roses sont exactement du même rouge. Que dit le tenant des tropes ?",
+      options: [
+        o("Chaque rose a son propre trope de rougeur ; les deux tropes se ressemblent exactement sans être identiques", "C'est la thèse : si l'une se fane, la rougeur de l'autre reste intacte.", true),
+        o("Les deux roses instancient un seul et même universel, le rouge", "C'est la réponse du réaliste des universaux, que le tenant des tropes veut éviter."),
+        o("Les deux roses partagent un seul trope", "Un trope n'est jamais partagé : il appartient à un seul porteur."),
+        o("Les roses n'ont pas de couleur, seuls les mots en ont", "Ce n'est la thèse d'aucune des positions du chapitre."),
+      ],
+    },
+    {
+      id: "c40",
+      niveau: 2,
+      notions: ["universaux", "etats"],
+      type: "vraifaux",
+      affirmation: "Pour Armstrong, un état de choses est un particulier, bien qu'il contienne un universel.",
+      juste: true,
+      pourquoi: "L'état de choses « Socrate est sage » ne se répète pas, même si la sagesse peut se trouver en d'autres : Armstrong parle d'une « victoire de la particularité ».",
+    },
+    {
+      id: "c41",
+      niveau: 3,
+      notions: ["tropes", "etats"],
+      type: "qcm",
+      question: "Devant une pierre lourde, Lowe (1998) distingue trois choses. Laquelle est un trope (un « mode », dans son vocabulaire) ?",
+      options: [
+        o("La pesanteur particulière de cette pierre", "C'est une propriété particulière, qui n'appartient qu'à cette pierre : un trope.", true),
+        o("Le fait que la pierre est lourde à tel degré", "C'est un fait, ou état de choses : Lowe le range dans une autre catégorie."),
+        o("L'état de la pierre d'être lourde à tel degré", "Lowe distingue aussi cet état du trope."),
+        o("La pesanteur en général, commune à toutes les pierres lourdes", "Ce serait un universel, non un trope."),
+      ],
+    },
+    {
+      id: "c42",
+      niveau: 3,
+      notions: ["etats", "armstrong"],
+      type: "qcm",
+      question: "« Pierre aime Marie » et « Marie aime Pierre » ont les mêmes constituants (Pierre, Marie, la relation d'aimer). Que montre ce cas pour Armstrong ?",
+      options: [
+        o("Qu'un état de choses n'est pas la somme de ses constituants : sa composition est non méréologique", "Deux sommes des mêmes morceaux seraient identiques ; or ces deux états de choses sont distincts, puisque l'amour peut ne pas être partagé.", true),
+        o("Que les deux phrases sont équivalentes", "Elles ne le sont pas : l'une peut être vraie sans l'autre."),
+        o("Que la méréologie classique est fausse", "L'argument ne touche pas la méréologie : il montre que les états de choses ne sont pas des sommes."),
+        o("Que les relations n'existent pas", "Armstrong admet les relations ; il explique l'ordre par l'instanciation."),
+      ],
+    },
+    {
+      id: "c43",
+      niveau: 4,
+      notions: ["bradley"],
+      type: "qcm",
+      question: "Pourquoi la régression de Bradley est-elle vicieuse, alors que la suite « $p$ est vraie », « « $p$ est vraie » est vraie »… ne l'est pas ?",
+      options: [
+        o("Chaque nouvelle relation de Bradley est une condition de l'unité cherchée, alors que chaque nouvelle vérité découle de la précédente sans être requise pour elle", "Une régression de conditions n'aboutit jamais ; une régression de conséquences est inoffensive.", true),
+        o("La suite de Bradley est plus longue", "Les deux suites sont infinies : la longueur ne les distingue pas."),
+        o("Toute régression infinie est vicieuse", "La suite des vérités est infinie et pourtant inoffensive."),
+        o("Les vérités sur les vérités n'existent pas", "Elles existent : si $p$ est vraie, « $p$ est vraie » l'est aussi."),
+      ],
+    },
+    {
+      id: "c44",
+      niveau: 5,
+      notions: ["objections-tropes", "bradley"],
+      type: "qcm",
+      question: "Pour désamorcer la régression des ressemblances entre tropes, que répond souvent le tropiste ?",
+      options: [
+        o("Que la ressemblance est une relation interne : les deux tropes suffisent à la rendre vraie, sans entité de plus", "Si la ressemblance ne s'ajoute pas à l'être, la suite des ressemblances entre ressemblances n'est pas une suite de conditions : elle devient inoffensive.", true),
+        o("Que la ressemblance est un universel", "Ce serait céder à Russell, qui en tirait un argument contre le nominalisme."),
+        o("Que les tropes ne se ressemblent jamais", "Deux rougeurs se ressemblent : c'est le point de départ de l'objection."),
+        o("Que les tropes sont des événements", "Ce n'est pas la réponse en cause."),
+      ],
+    },
+    {
+      id: "c45",
+      niveau: 3,
+      notions: ["armstrong", "universaux"],
+      type: "vraifaux",
+      affirmation: "Pour Armstrong, il peut exister un universel que rien ne possède.",
+      juste: false,
+      pourquoi: "Ses universaux sont immanents : ils n'existent que dans les choses qui les instancient (conception dite aristotélicienne). C'est la conception platonicienne qui admet des propriétés que rien ne possède.",
     },
   ],
 };

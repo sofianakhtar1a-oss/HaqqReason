@@ -108,7 +108,7 @@ export const debats: Chapitre = {
         },
         {
           b: "p",
-          t: "Les défenseurs répondent de trois manières : ils acceptent la conséquence (elle ne les gêne pas, car pour eux le principe n'a de force que pour les contingentes) ; ils ajoutent une condition de pertinence (le vérifacteur doit être ce dont la phrase **parle**, ou il doit en être une partie minimale) ; ils changent de sémantique et passent à une sémantique exacte, où le vérifacteur est un état qui correspond *exactement* à la phrase, ni plus ni moins (chapitre « La sémantique exacte des vérifacteurs »).",
+          t: "Rappel : les défenseurs acceptent la conséquence, restreignent le principe aux vérités contingentes, ou raffinent la relation par une condition de **pertinence** (le vérifacteur doit être ce dont la phrase **parle**, ou une partie minimale de ce qui la rend vraie), que la sémantique exacte rend précise. Ces réponses sont présentées dans « Les principes des vérifacteurs », section « Le nécessitarisme et les vérités nécessaires ».",
         },
         {
           b: "h",
@@ -181,13 +181,27 @@ export const debats: Chapitre = {
           b: "def",
           titre: "fondement (ground)",
           t: [
-            "Le **fondement** est une relation entre ce qui fonde et ce qui est fondé, qu'on tient en général pour **asymétrique** (si $A$ fonde $B$, $B$ ne fonde pas $A$), **irréflexive** et **transitive**.",
+            "Le **fondement** est une relation entre ce qui fonde et ce qui est fondé, qu'on tient en général pour **asymétrique** (si $A$ fonde $B$, $B$ ne fonde pas $A$), **irréflexive** (rien ne se fonde soi-même) et **transitive** (si $A$ fonde $B$ et que $B$ fonde $C$, alors $A$ fonde $C$).",
             "Kit Fine (« Guide to Ground », in Correia et Schnieder (dir.), *Metaphysical Grounding*, 2012) le traite comme un connecteur de phrases (« $A$ parce que $B$ ») ; Jonathan Schaffer (« On What Grounds What », 2009) comme une relation entre des faits ou entités, qu'il tient pour la relation fondamentale de la métaphysique.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "des fondements ordinaires",
+          t: [
+            "Le fait que le ballon est rouge **et** rond est fondé dans deux faits : qu'il est rouge, et qu'il est rond. Le fondement va des conjoints vers la conjonction, non l'inverse.",
+            "Le fait que le ballon est rouge **ou** bleu est fondé dans le fait qu'il est rouge : un disjoint vrai suffit à fonder la disjonction.",
+            "Le fait qu'il y a un ballon dans la pièce est fondé dans le fait que ce ballon-ci y est.",
+            "Dans chaque cas, ce qui fonde et ce qui est fondé sont là en même temps : comme rendre vrai, fonder n'est pas causer (voir « Ce qui rend vrai », section « Rendre vrai : de quelle relation parle-t-on ? »).",
           ],
         },
         {
           b: "p",
           t: "Le lien avec les vérifacteurs est naturel : « $φ$ est vraie *parce que* $t$ existe » est un énoncé de fondement. Schaffer (2008, 2009) voit dans « rendre vrai » une espèce de fondement : la vérité est fondée dans l'être. José Rodriguez-Pereyra, de son côté, a défendu le principe lui-même (« Truthmaker maximalism defended », *Analysis*, 2006 ; « Why truthmakers », 2005) en appuyant l'idée de dépendance de la vérité à l'égard de l'être.",
+        },
+        {
+          b: "rem",
+          t: "La théorie générale du fondement (sa logique, son lien avec l'essence chez Fine, son rôle dans la métaphysique contemporaine) relève du chapitre « La métaphysique analytique » du domaine « Philosophie analytique » de l'espace Philosophie. On n'en retient ici que ce qui touche les vérifacteurs.",
         },
         {
           b: "h",
@@ -232,7 +246,7 @@ export const debats: Chapitre = {
         {
           b: "histoire",
           titre: "Quine, 1948",
-          t: "Dans « On What There Is » (*Review of Metaphysics*, 1948), W. V. O. Quine propose son critère d'**engagement ontologique** : « être, c'est être la valeur d'une variable liée ». Une théorie est engagée envers les entités sur lesquelles ses variables liées doivent pouvoir porter pour que ses affirmations soient vraies. Pour savoir ce qu'une théorie dit exister, on la met en forme canonique (la logique du premier ordre) et on regarde ses quantificateurs.",
+          t: "Dans « On What There Is » (*Review of Metaphysics*, 1948), W. V. O. Quine propose son critère d'**engagement ontologique** : « être, c'est être la valeur d'une variable liée ». Une théorie est engagée envers les entités sur lesquelles ses variables liées doivent pouvoir porter pour que ses affirmations soient vraies. Pour savoir ce qu'une théorie dit exister, on la met en forme canonique (la logique du premier ordre) et on regarde ses quantificateurs. Le contexte de cette thèse (Pégase, et le dialogue de McX et de Wyman) est raconté dans le chapitre « Les présupposés d'existence » de la logique libre.",
         },
         {
           b: "formule",
@@ -797,6 +811,32 @@ export const debats: Chapitre = {
       affirmation: "Dire que la vérité n'a pas de nature profonde (déflationnisme) revient à dire que « vrai » dépend des opinions.",
       juste: false,
       pourquoi: "Pour le déflationniste, « la neige est blanche » est vraie exactement quand la neige est blanche, quoi que chacun pense. Le débat porte sur l'explication de la vérité, non sur son objectivité.",
+    },
+    {
+      id: "db30",
+      niveau: 2,
+      notions: ["fondement"],
+      type: "qcm",
+      question: "Le fait que le ballon est rouge et rond est fondé dans le fait qu'il est rouge et dans le fait qu'il est rond. Lequel de ces énoncés est correct ?",
+      options: [
+        { t: "Le fondement va des deux conjoints vers la conjonction, et non l'inverse.", juste: true, pourquoi: "C'est l'asymétrie : la conjonction tient en vertu de ses conjoints, pas l'inverse." },
+        { t: "Le fait que le ballon est rouge cause, plus tard, le fait qu'il est rouge et rond.", pourquoi: "Fonder n'est pas causer : les deux faits sont là en même temps." },
+        { t: "La conjonction se fonde elle-même.", pourquoi: "Le fondement est irréflexif : rien ne se fonde soi-même." },
+        { t: "La conjonction fonde chacun de ses conjoints.", pourquoi: "Ce serait renverser le sens de la dépendance, que l'asymétrie interdit." },
+      ],
+    },
+    {
+      id: "db31",
+      niveau: 3,
+      notions: ["fondement", "survenance"],
+      type: "qcm",
+      question: "Le fait $A$ fonde le fait $B$, et $B$ fonde le fait $C$. Que permet de conclure la transitivité du fondement ?",
+      options: [
+        { t: "Que $A$ fonde $C$.", juste: true, pourquoi: "C'est la définition de la transitivité : la dépendance se transmet le long de la chaîne." },
+        { t: "Que $C$ fonde $A$.", pourquoi: "L'asymétrie l'interdit : la chaîne ne se retourne pas." },
+        { t: "Que $B$ se fonde lui-même.", pourquoi: "L'irréflexivité l'interdit." },
+        { t: "Seulement que $C$ survient sur $A$, sans plus.", pourquoi: "La transitivité donne bien un fondement, explicatif, et non une simple covariation." },
+      ],
     },
   ],
 };

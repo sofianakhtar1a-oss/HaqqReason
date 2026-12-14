@@ -69,7 +69,7 @@ export const rendreVrai: Chapitre = {
         },
         {
           b: "p",
-          t: "**Conclusion** : la vérité d'une phrase contingente dépend, en plus de son sens, de la manière dont le monde est. La théorie des vérifacteurs cherche à dire *quelle partie ou quel aspect* du monde porte cette dépendance. L'argument ne montre pas qu'il existe, pour chaque phrase, une chose précise qui joue ce rôle : il établit seulement la dépendance. Passer de la dépendance à des entités est un pas de plus, et il est discutable (voir « Débats et critiques »).",
+          t: "**Conclusion** : la vérité d'une phrase **contingente** (une phrase qui pourrait être vraie et pourrait être fausse, selon la manière dont le monde est, comme « Socrate est assis ») dépend, en plus de son sens, de la manière dont le monde est. La théorie des vérifacteurs cherche à dire *quelle partie ou quel aspect* du monde porte cette dépendance. L'argument ne montre pas qu'il existe, pour chaque phrase, une chose précise qui joue ce rôle : il établit seulement la dépendance. Passer de la dépendance à des entités est un pas de plus, et il est discutable (voir « Débats et critiques »).",
         },
         {
           b: "rem",
@@ -168,12 +168,13 @@ export const rendreVrai: Chapitre = {
         {
           b: "def",
           titre: "nécessitation",
-          t: "Une chose $t$ **nécessite** un porteur $φ$ quand, nécessairement, si $t$ existe, alors $φ$ est vraie. C'est une implication stricte, au sens de la logique modale (voir les chapitres « Nécessaire, possible, contingent » et « Le langage modal » de la logique modale).",
+          t: "Une chose $t$ **nécessite** un porteur $φ$ quand, nécessairement, si $t$ existe, alors $φ$ est vraie. « Nécessairement » veut dire ici : dans toute situation possible, et pas seulement dans la situation réelle. C'est une implication stricte, au sens de la logique modale (voir les chapitres « Nécessaire, possible, contingent » et « Le langage modal » de la logique modale).",
         },
         {
           b: "ex",
           titre: "Qui nécessite quoi",
           t: [
+            "La méthode, pas à pas. (1) Imagine une situation possible où $t$ existe et où $φ$ est fausse. (2) Si tu en trouves une, $t$ ne nécessite pas $φ$. (3) Si c'est impossible, quelle que soit la situation, $t$ nécessite $φ$.",
             "Socrate (la personne) ne nécessite pas « Socrate est assis » : il peut exister debout.",
             "Socrate nécessite « Socrate existe » : il ne peut exister sans exister.",
             "Le fait *que Socrate soit assis* (si de tels faits existent) nécessite « Socrate est assis » : on ne peut avoir ce fait sans que Socrate soit assis.",
@@ -248,7 +249,7 @@ export const rendreVrai: Chapitre = {
           items: [
             { titre: "Ce que la théorie des vérifacteurs garde de la correspondance", t: "L'idée que la vérité dépend du monde, et que cette dépendance se dit par une relation entre un porteur et quelque chose d'extérieur à lui." },
             { titre: "Ce qu'elle abandonne", t: "L'isomorphisme : le vérifacteur n'a pas à copier la structure de la phrase. L'unicité : pas un fait par vérité, mais une relation plusieurs-plusieurs. La restriction aux faits : les candidats sont variés (voir « Qui sont les vérifacteurs ? »)." },
-            { titre: "Ce qu'elle ne dit pas", t: "Que la vérité *soit* cette relation. On peut tenir une définition déflationniste de « vrai » et croire que la vérité survient sur l'être." },
+            { titre: "Ce qu'elle ne dit pas", t: "Que la vérité *soit* cette relation. On peut tenir une définition **déflationniste** de « vrai » (pour laquelle dire « il est vrai que la neige est blanche » revient à dire que la neige est blanche : voir « Débats et critiques ») et croire pourtant que la vérité **survient** sur l'être, c'est-à-dire qu'il n'y a pas de différence de vérité sans différence dans ce qui existe (voir « Les principes des vérifacteurs »)." },
           ],
         },
         {
@@ -759,6 +760,41 @@ export const rendreVrai: Chapitre = {
         o("« Est compatible avec » : $t$ n'exclut pas $φ$", "Trop faible : cela ne donne aucune dépendance."),
         o("« Est écrit dans la même langue que »", "Hors sujet."),
       ],
+    },
+    {
+      id: "e36",
+      niveau: 1,
+      notions: ["intuition"],
+      type: "qcm",
+      question: "Laquelle de ces phrases est contingente, c'est-à-dire pourrait être vraie et pourrait être fausse selon la manière dont le monde est ?",
+      options: [
+        o("« Il pleut à Laval. »", "Selon le temps qu'il fait, elle est vraie ou fausse : c'est le monde qui décide.", true),
+        o("« 2 + 2 = 4. »", "Elle ne pourrait pas être fausse : c'est une vérité nécessaire."),
+        o("« Un triangle a trois côtés. »", "Elle est vraie par ce qu'est un triangle, dans toute situation : elle est nécessaire."),
+        o("« Il pleut et il ne pleut pas. »", "Elle ne pourrait pas être vraie : c'est une contradiction."),
+      ],
+    },
+    {
+      id: "e37",
+      niveau: 2,
+      notions: ["relation"],
+      type: "qcm",
+      question: "Pour savoir si une chose $t$ nécessite une phrase $φ$, que cherche-t-on ?",
+      options: [
+        o("Une situation possible où $t$ existe et où $φ$ est fausse : s'il n'y en a aucune, $t$ nécessite $φ$", "C'est le test de la nécessitation : l'existence de $t$ doit suffire, dans toute situation, à la vérité de $φ$.", true),
+        o("Une preuve de $φ$", "Prouver relève de la connaissance ; nécessiter relève de l'être."),
+        o("Une situation où $t$ n'existe pas", "Le test porte sur les situations où $t$ existe : ce qui arrive sans $t$ ne dit rien de ce que $t$ nécessite."),
+        o("Une personne qui croit $φ$", "La croyance de quelqu'un n'entre pas dans le test."),
+      ],
+    },
+    {
+      id: "e38",
+      niveau: 2,
+      notions: ["relation", "traits"],
+      type: "vraifaux",
+      affirmation: "La Lune nécessite « Il y a un chat ».",
+      juste: false,
+      pourquoi: "On imagine sans peine une situation où la Lune existe et où il n'y a aucun chat : l'existence de la Lune ne suffit pas à la vérité de la phrase. Exister en même temps qu'une vérité ne suffit pas pour la rendre vraie.",
     },
   ],
 };

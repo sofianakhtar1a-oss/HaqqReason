@@ -52,7 +52,7 @@ export const logique: Chapitre = {
       blocs: [
         {
           b: "p",
-          t: "La logique FDE (la conséquence de premier degré, avec les quatre valeurs de Belnap et Dunn) est présentée, avec son critère des littéraux partagés, dans le chapitre « Les quatre valeurs de Belnap et Dunn » de la logique « Logiques paraconsistantes ». Ce qu'on ajoute ici est une **lecture ontologique** : les quatre valeurs sont les quatre façons dont un **état** peut se rapporter à une phrase.",
+          t: "La logique FDE (la conséquence de premier degré, avec les quatre valeurs de Belnap et Dunn) est présentée, avec son critère des littéraux partagés (un **littéral** est une lettre de phrase ou sa négation : $p$, $¬p$), dans le chapitre « Les quatre valeurs de Belnap et Dunn » de la logique « Logiques paraconsistantes ». Ce qu'on ajoute ici est une **lecture ontologique** : les quatre valeurs sont les quatre façons dont un **état** peut se rapporter à une phrase.",
         },
         {
           b: "def",

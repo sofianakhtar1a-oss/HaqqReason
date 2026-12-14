@@ -1,6 +1,6 @@
 import type { Chapitre, ModeleSaisi } from "../types";
 
-/** Quatre mondes, vus les uns des autres : p « il y a une licorne », q « il y a des chevaux ». */
+/** Trois mondes, vus les uns des autres : p « il y a une licorne », q « il y a des chevaux ». */
 const licorne: ModeleSaisi = {
   mondes: ["w1", "w2", "w3"],
   relations: {
@@ -95,7 +95,7 @@ export const veritesDifficiles: Chapitre = {
           b: "def",
           titre: "existentielle négative et prédication négative",
           t: [
-            "Une **existentielle négative** dit que rien n'est de telle sorte : « il n'y a pas de licorne ». Sa forme est $¬∃x Licorne(x)$.",
+            "Une **existentielle négative** dit que rien n'est de telle sorte : « il n'y a pas de licorne ». Sa forme est $¬∃x Licorne(x)$, qui se lit « il n'existe aucun $x$ tel que $x$ est une licorne ».",
             "Une **prédication négative** dit qu'une chose précise n'a pas telle propriété : « cette rose n'est pas bleue ». Sa forme est $¬Bleue(a)$, où $a$ nomme cette rose.",
           ],
         },
@@ -418,7 +418,11 @@ export const veritesDifficiles: Chapitre = {
         {
           b: "ex",
           titre: "Socrate et son singleton",
-          t: "Fine (« Essence and Modality », 1994) en tire une leçon sur l'essence : nécessairement, si Socrate existe, il appartient à l'ensemble {Socrate} ; pourtant ce n'est pas dans sa nature d'appartenir à cet ensemble (sur le même exemple, voir « Ce qui rend vrai »). L'essence est donc plus fine que la nécessité, et si les nécessités tiennent aux essences, c'est la seconde qui doit être le vérifacteur, non la première.",
+          t: "Fine (« Essence and Modality », 1994) en tire une leçon sur l'essence : nécessairement, si Socrate existe, il appartient à l'ensemble {Socrate} ; pourtant ce n'est pas dans sa nature d'appartenir à cet ensemble (sur le même exemple, voir « Ce qui rend vrai »). L'essence est donc plus fine que la nécessité ; si les nécessités tiennent aux essences, c'est l'essence, et non la simple nécessité, qui doit fournir le vérifacteur.",
+        },
+        {
+          b: "rem",
+          t: "Ce qu'est une propriété essentielle en logique modale (« tout ce qui est $F$ l'est nécessairement »), et l'objection de Quine contre l'essentialisme, sont exposés dans le chapitre « La logique modale du premier ordre » de la logique modale (section « L'objection de Quine et l'essentialisme »). La théorie de l'essence de Fine pour elle-même, et la dépendance ontologique qu'il en tire, relèvent du chapitre « La métaphysique analytique » du domaine « Philosophie analytique ».",
         },
         {
           b: "retenir",
@@ -461,6 +465,10 @@ export const veritesDifficiles: Chapitre = {
         {
           b: "rem",
           t: "Armstrong, qui accepte le principe des vérifacteurs, en tire un argument pour l'éternalisme : les événements passés existent (à leur date), donc ils peuvent rendre vraies les vérités qui les concernent. C'est un bon exemple de ce que fait le principe : il transforme une question sur le temps en une question sur l'ontologie.",
+        },
+        {
+          b: "rem",
+          t: "L'éternaliste doit encore dire ce qui rend vraies les phrases au temps grammatical, comme « la bataille est passée ». D. H. Mellor (*Real Time II*, 1998) répond : des faits sans temps grammatical. Dite au moment *t*, cette phrase est rendue vraie par le fait que la bataille précède *t* ; « passé », « présent » et « futur » sont dans nos phrases, non dans leurs vérifacteurs. C'est la version par les vérifacteurs de la théorie dite « B » du temps (pour les séries A et B de McTaggart, voir le chapitre « Le temps en logique » de la logique temporelle, section « McTaggart : le temps existe-t-il ? »).",
         },
         {
           b: "cartes",
@@ -577,13 +585,39 @@ export const veritesDifficiles: Chapitre = {
           t: "Les relations internes",
         },
         {
+          b: "p",
+          t: "Pose sur une balance une pomme de 200 g et une pomme de 150 g. Pour que la première soit plus lourde que la seconde, tu n'as rien à ajouter : il suffit que les deux pommes soient là, avec leurs masses. Pose maintenant un livre sur une table. Le même livre et la même table pourraient exister à deux mètres l'un de l'autre, sans rien changer en eux ; pour que le livre soit **sur** la table, il faut quelque chose de plus que le livre et la table. La première relation est dite interne, la seconde externe.",
+        },
+        {
           b: "def",
-          titre: "relation interne",
-          t: "Une relation est **interne** quand sa tenue découle de la nature de ses termes : « le rouge est plus proche de l'orange que du bleu », « 2 < 3 ». Elle ne demande rien en plus des termes. Pour Armstrong, une relation interne est un **repas gratuit** (*ontological free lunch*) : elle ne s'ajoute pas à l'être, car elle survient sur les termes.",
+          titre: "relation interne, relation externe",
+          t: [
+            "Une relation est **interne** quand sa tenue découle de la nature de ses termes : « le rouge est plus proche de l'orange que du bleu », « 2 < 3 ». Autrement dit, une fois données les choses reliées, telles qu'elles sont en elles-mêmes, la relation ne peut pas manquer : leur existence la nécessite. Elle ne demande rien en plus des termes. Pour Armstrong, une relation interne est un **repas gratuit** (*ontological free lunch*) : elle ne s'ajoute pas à l'être, car elle survient sur les termes.",
+            "Une relation est **externe** quand elle peut manquer entre les mêmes termes, restés exactement ce qu'ils sont : être sur, être à deux mètres de, frapper, tuer. Il faut alors, pour la rendre vraie, quelque chose de plus que les termes.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "le test, pas à pas",
+          t: [
+            "Pour savoir si une relation entre deux choses est interne, on se demande : peut-on garder ces deux choses exactement telles qu'elles sont en elles-mêmes, et pourtant ôter la relation ?",
+            "« 2 < 3 » : garder 2 et 3 tels qu'ils sont, c'est garder 2 plus petit que 3. On ne peut pas ôter la relation : elle est interne.",
+            "« Cette pomme de 200 g est plus lourde que celle de 150 g » : garder les deux masses, c'est garder la différence de masse. Interne.",
+            "« Le livre est sur la table » : on peut garder le livre et la table identiques et les éloigner. Externe.",
+            "« Ali est distinct de Zoé » : il suffit qu'Ali et Zoé existent pour qu'ils soient deux. Interne : Ali et Zoé, pris ensemble, rendent la phrase vraie, sans qu'il faille une relation de différence en plus.",
+          ],
         },
         {
           b: "p",
           t: "Les termes suffisent donc à rendre vrai l'énoncé relationnel : le vérifacteur de « 2 < 3 » n'est pas une relation supplémentaire, c'est la paire (2, 3). La notion fait gagner beaucoup de place : de nombreuses vérités difficiles (ressemblance entre propriétés, comparaisons de grandeurs, rapports entre nombres) deviennent faciles si les relations qu'elles énoncent sont internes. Elle laisse entière la question de savoir **quelles** relations le sont.",
+        },
+        {
+          b: "piege",
+          titre: "deux contresens sur « interne »",
+          t: [
+            "« Interne » ne veut pas dire « à l'intérieur d'une chose ». Deux roses qui poussent dans deux pays différents se ressemblent par une relation interne ; ta main gauche est à trente centimètres de ta main droite par une relation externe, bien que les deux soient des parties de ton corps. Ce qui compte n'est pas le lieu des termes, mais ce que leur nature suffit à fixer.",
+            "Admettre **des** relations internes n'est pas soutenir que **toutes** le sont. La doctrine dite « des relations internes », que Russell attribuait aux idéalistes et à Bradley, voulait que toute relation tienne à la nature de ses termes, si bien que tout serait lié à tout ; Moore et Russell lui ont opposé les relations externes (voir le chapitre « Épistémologie et philosophie : Russell, Poincaré, Kant et la multiplicité des philosophies » du domaine « Théorie de la connaissance », définition « principe des relations externes »). Armstrong admet les deux sortes.",
+          ],
         },
         {
           b: "retenir",
@@ -591,7 +625,7 @@ export const veritesDifficiles: Chapitre = {
             "Les vérités mathématiques posent le dilemme de Benacerraf : une sémantique uniforme, une épistémologie causale.",
             "Quatre réponses : platonisme, naturalisme (Armstrong, Bigelow), fictionalisme (Field), structuralisme.",
             "Sous la nécessitation pure, tout rend vraie toute vérité nécessaire (voir « Les principes des vérifacteurs ») : pour le mathématique et le logique, on restreint le principe au contingent (Wittgenstein) ou l'on exige un lien de pertinence (l'essence).",
-            "Les relations internes survivent sur leurs termes : ils sont leurs vérifacteurs (repas gratuit d'Armstrong).",
+            "Une relation interne est fixée par la nature de ses termes, qui suffisent à la rendre vraie (repas gratuit d'Armstrong) ; une relation externe peut manquer entre les mêmes termes. Le test : peut-on garder les termes tels quels et ôter la relation ?",
           ],
         },
       ],
@@ -655,7 +689,7 @@ export const veritesDifficiles: Chapitre = {
           b: "retenir",
           t: [
             "Une contrefactuelle a un antécédent faux : son vérifacteur ne peut pas être l'événement dont elle parle. Réponses : lois et conditions, mondes proches, puissances.",
-            "Les contre-impossibles posent le problème sous une forme extrême : le vacuisme les vrai toutes, ce qui n'est pas satisfaisant.",
+            "Les contre-impossibles posent le problème sous une forme extrême : le vacuisme les tient toutes pour vraies, ce qui n'est pas satisfaisant.",
             "Le molinisme et le présentisme partagent une forme d'objection : une famille de vérités sans fondement dans l'être actuel.",
             "Les dispositions : base catégorique, puissance, analyse conditionnelle (avec ses contrariants), ou billet d'inférence.",
           ],
@@ -884,7 +918,7 @@ export const veritesDifficiles: Chapitre = {
     {
       id: "vd12b",
       niveau: 2,
-      notions: ["maths", "internes"],
+      notions: ["maths"],
       type: "vraifaux",
       affirmation: "Les vérités mathématiques posent problème parce que leurs objets, s'ils sont abstraits, n'ont aucun effet sur nous.",
       juste: true,
@@ -893,7 +927,7 @@ export const veritesDifficiles: Chapitre = {
     {
       id: "vd12c",
       niveau: 2,
-      notions: ["lois", "dispositions"],
+      notions: ["lois", "generales"],
       type: "vraifaux",
       affirmation: "« Tout métal se dilate à la chaleur » et « toutes les pièces de ma poche sont en euros » sont deux généralisations de même statut.",
       juste: false,
@@ -1181,6 +1215,63 @@ export const veritesDifficiles: Chapitre = {
         { t: "Parce qu'il défend les faits moraux non naturels.", pourquoi: "C'est la position de Moore, que Mackie rejette." },
         { t: "Parce qu'il traite les phrases morales comme des normes.", pourquoi: "Il les traite comme des affirmations fausses, non comme des normes." },
         { t: "Parce qu'il rejette tout vérifacteur.", pourquoi: "Il les exige, au contraire, pour qu'un énoncé moral soit vrai." },
+      ],
+    },
+    {
+      id: "vd35",
+      niveau: 1,
+      notions: ["internes"],
+      type: "qcm",
+      question: "Laquelle de ces relations est externe ?",
+      options: [
+        { t: "« Le livre est sur la table. »", juste: true, pourquoi: "Le même livre et la même table, restés identiques, pourraient être éloignés : la relation peut manquer entre les mêmes termes." },
+        { t: "« 2 < 3. »", pourquoi: "Garder 2 et 3 tels qu'ils sont, c'est garder 2 plus petit que 3 : la relation est interne." },
+        { t: "« Cette pomme de 200 g est plus lourde que celle de 150 g. »", pourquoi: "Les deux masses suffisent à fixer la différence : la relation est interne." },
+        { t: "« Ce rouge ressemble plus à l'orange qu'au bleu. »", pourquoi: "La ressemblance entre couleurs tient à leur nature : c'est l'exemple type de relation interne." },
+      ],
+    },
+    {
+      id: "vd36",
+      niveau: 2,
+      notions: ["internes"],
+      type: "vraifaux",
+      affirmation: "Une relation interne relie toujours deux parties d'une même chose.",
+      juste: false,
+      pourquoi: "« Interne » ne parle pas du lieu des termes : deux roses dans deux pays se ressemblent par une relation interne, et tes deux mains sont à trente centimètres l'une de l'autre par une relation externe. Une relation est interne quand la nature de ses termes suffit à la fixer.",
+    },
+    {
+      id: "vd37",
+      niveau: 3,
+      notions: ["internes", "logiques"],
+      type: "qcm",
+      question: "Pour Armstrong, qu'est-ce qui rend vraie « Ali est distinct de Zoé » ?",
+      options: [
+        { t: "Ali et Zoé eux-mêmes : la différence est interne, leur existence suffit.", juste: true, pourquoi: "S'ils existent tous deux, ils sont deux : aucune relation de différence ne s'ajoute à l'être (repas gratuit)." },
+        { t: "Une relation de différence, entité de plus entre Ali et Zoé.", pourquoi: "C'est justement ce que la notion de relation interne évite d'ajouter." },
+        { t: "Rien : les vérités de non-identité n'ont jamais de vérifacteur.", pourquoi: "Ce n'est pas la position d'Armstrong : les termes sont ici les vérifacteurs." },
+        { t: "Le fait de totalité.", pourquoi: "Il sert aux négatives et aux générales ; ici, deux existants suffisent." },
+      ],
+    },
+    {
+      id: "vd38",
+      niveau: 4,
+      notions: ["internes"],
+      type: "vraifaux",
+      affirmation: "Admettre que certaines relations sont internes, c'est soutenir que toutes les relations tiennent à la nature de leurs termes.",
+      juste: false,
+      pourquoi: "C'est la doctrine que Russell prêtait aux idéalistes, et que Moore et Russell ont combattue. Armstrong admet des relations internes (2 < 3, la ressemblance) et des relations externes (être sur, être à deux mètres de).",
+    },
+    {
+      id: "vd39",
+      niveau: 4,
+      notions: ["passe"],
+      type: "qcm",
+      question: "Selon Mellor (*Real Time II*, 1998), qu'est-ce qui rend vraie « la bataille est passée », dite au moment *t* ?",
+      options: [
+        { t: "Le fait, sans temps grammatical, que la bataille précède *t*.", juste: true, pourquoi: "Pour Mellor, « passé » est dans la phrase, non dans le vérifacteur : celui-ci est une relation d'avant et d'après entre la bataille et le moment où l'on parle." },
+        { t: "Un fait qui possède la propriété d'être passé.", pourquoi: "C'est précisément ce que Mellor refuse : il n'y a pas, dans les vérifacteurs, de propriété « passé »." },
+        { t: "Une trace présente de la bataille.", pourquoi: "C'est la réponse par les traces, que proposent des présentistes ; Mellor est éternaliste." },
+        { t: "La propriété du monde présent d'avoir contenu une bataille.", pourquoi: "C'est le lucrétianisme de Bigelow, une réponse présentiste." },
       ],
     },
   ],

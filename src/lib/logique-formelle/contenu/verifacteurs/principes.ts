@@ -19,7 +19,7 @@ export const principes: Chapitre = {
     { id: "disjonction", nom: "La thèse de la disjonction" },
     { id: "restall", nom: "L'argument de Restall (1996)" },
     { id: "minimaux", nom: "Les vérifacteurs minimaux et la monotonie" },
-    { id: "survenance", nom: "La survenance de la vérité sur l'être (Bigelow, Lewis)" },
+    { id: "survenance", nom: "La survenance en général, et celle de la vérité sur l'être (Bigelow, Lewis)" },
     { id: "relations", nom: "Les liens logiques entre les principes" },
   ],
   sections: [
@@ -109,7 +109,7 @@ export const principes: Chapitre = {
           titre: "nécessitarisme",
           t: [
             "Le **nécessitarisme** (*truthmaker necessitarianism*) est la thèse : si $t ⊩ φ$, alors, nécessairement, si $t$ existe, $φ$ est vraie.",
-            "Autrement dit, l'existence d'un vérifacteur implique strictement la vérité de la phrase. C'est la lecture de $⊩$ par la nécessitation du chapitre précédent, élevée en principe sur la relation. Armstrong et Fox le soutiennent ; on parle aussi d'*internalisme* (la relation de rendre vrai est interne : elle ne tient qu'à la nature de ses deux termes).",
+            "Autrement dit, l'existence d'un vérifacteur implique strictement la vérité de la phrase. « Nécessairement » se lit ici « dans tout monde possible » : dans toute manière complète dont les choses auraient pu être (voir le chapitre « La sémantique de Kripke » de la logique modale). C'est la lecture de $⊩$ par la nécessitation du chapitre précédent, élevée en principe sur la relation. Armstrong et Fox le soutiennent ; on parle aussi d'*internalisme* (la relation de rendre vrai est interne : elle ne tient qu'à la nature de ses deux termes ; sur les relations internes, voir « Les vérités difficiles », section « Mathématiques, logique et relations internes »).",
             "Cette thèse n'est qu'une condition *nécessaire*. Quand on lui ajoute la réciproque (si, nécessairement, $t$ existe seulement si $φ$ est vraie, alors $t ⊩ φ$), on obtient la **nécessitation pure** : $t ⊩ φ$ si et seulement si, nécessairement, si $t$ existe, $φ$ est vraie. Les conséquences qui demandent la réciproque (clôture par conséquence, agglomération, tout rend vraie une nécessité) valent sous la nécessitation pure, non sous la seule thèse ; le texte le dit chaque fois.",
           ],
         },
@@ -155,7 +155,7 @@ export const principes: Chapitre = {
           b: "def",
           titre: "principe d'implication",
           t: [
-            "Le **principe d'implication** (*entailment principle*) est : si $t ⊩ φ$ et $φ ⊨ ψ$, alors $t ⊩ ψ$. Le vérifacteur d'une phrase est vérifacteur de ses conséquences.",
+            "Le **principe d'implication** (*entailment principle*) est : si $t ⊩ φ$ et $φ ⊨ ψ$, alors $t ⊩ ψ$. Le signe $⊨$ relie deux phrases : $φ ⊨ ψ$ se lit « $φ$ entraîne $ψ$ », c'est-à-dire que $ψ$ est vraie dans tous les cas où $φ$ l'est. Le principe dit donc : le vérifacteur d'une phrase est vérifacteur de ses conséquences.",
             "Selon le sens qu'on donne à $⊨$, il y a plusieurs principes : la conséquence classique (voir le chapitre « Conséquence et équivalence » de la logique propositionnelle), l'implication stricte, la conséquence pertinente (voir « Les paradoxes de l'implication » de la logique de la pertinence).",
           ],
         },
@@ -178,7 +178,7 @@ export const principes: Chapitre = {
           t: [
             "**Élimination** : si $t ⊩ φ ∧ ψ$, alors $t ⊩ φ$ et $t ⊩ ψ$.",
             "**Agglomération** : si $t ⊩ φ$ et $t ⊩ ψ$, alors $t ⊩ φ ∧ ψ$ (le *même* vérifacteur).",
-            "**Fusion** : si $t ⊩ φ$ et $s ⊩ ψ$, alors la fusion de $t$ et de $s$ rend vraie $φ ∧ ψ$ (voir le chapitre « Sommes et fusions » de la méréologie).",
+            "**Fusion** : si $t ⊩ φ$ et $s ⊩ ψ$, alors la fusion de $t$ et de $s$ rend vraie $φ ∧ ψ$. La **fusion** de deux choses est le tout qu'elles forment prises ensemble, comme une paire de chaussures est formée de ses deux chaussures (voir le chapitre « Sommes et fusions » de la méréologie).",
           ],
         },
         {
@@ -297,10 +297,19 @@ export const principes: Chapitre = {
       titre: "La vérité survient sur l'être",
       blocs: [
         {
+          b: "p",
+          t: "Commence par une image. Sur un écran, l'image dépend des pixels : deux écrans dont tous les pixels sont identiques montrent forcément la même image, et pour changer l'image il faut changer au moins un pixel. On dit que l'image **survient** sur les pixels. Le mot a ici un sens technique : il ne veut pas dire « arriver à l'improviste », comme dans « un incident est survenu ».",
+        },
+        {
+          b: "def",
+          titre: "survenance (en général)",
+          t: "Une famille de propriétés *A* **survient** sur une famille *B* quand il ne peut pas y avoir de différence en *A* sans différence en *B* : deux choses (ou deux mondes) identiques du point de vue de *B* le sont aussi du point de vue de *A*. La notion sert d'abord en philosophie de l'esprit et en morale (le mental sur le physique, le moral sur le naturel) ; ses variétés (faible, forte, globale) sont présentées dans le chapitre « Identité, fonctionnalisme et causalité mentale » du domaine « Philosophie de l'esprit » de l'espace Philosophie (section « Survenance et exclusion causale (Kim) »).",
+        },
+        {
           b: "def",
           titre: "survenance de la vérité sur l'être",
           t: [
-            "La **survenance de la vérité sur l'être** (Bigelow, 1988 ; Lewis, 1992) est la thèse : il n'y a pas de différence de vérité sans différence d'être. Si deux mondes possibles sont semblables par ce qu'il y a et par la manière dont les choses y sont, ils rendent vraies les mêmes phrases.",
+            "La **survenance de la vérité sur l'être** (Bigelow, 1988 ; Lewis, 1992) est le cas particulier où ce qui survient est la vérité des phrases, et ce sur quoi elle survient, l'être : il n'y a pas de différence de vérité sans différence d'être. Si deux mondes possibles sont semblables par ce qu'il y a et par la manière dont les choses y sont, ils rendent vraies les mêmes phrases.",
             "Forme contraposée : si une phrase est vraie dans un monde et fausse dans un autre, ces deux mondes diffèrent par ce qui existe ou par la manière dont les choses sont.",
           ],
         },
@@ -332,6 +341,11 @@ export const principes: Chapitre = {
           titre: "Le faire-la-différence de Lewis",
           t: "Lewis (2001) préfère la survenance au maximalisme pour cette raison : une vérité négative est vraie parce qu'aucune chose du genre n'existe, et ce qui compte est que son ajout ferait une différence. Il n'y a pas à chercher d'entité négative. La survenance perd, en contrepartie, une partie du mordant ontologique de la théorie.",
         },
+        {
+          b: "piege",
+          titre: "survenir n'est pas dépendre",
+          t: "La survenance dit qu'une chose varie **avec** une autre ; elle ne dit pas laquelle explique l'autre. Être un triangle et être une figure à trois côtés surviennent l'une sur l'autre (on ne peut changer l'une sans changer l'autre), et aucune n'est la raison de l'autre. La survenance de la vérité sur l'être ne donne donc pas, à elle seule, la direction de la dépendance qu'Aristote voyait entre la chose et la phrase vraie (voir « Ce qui rend vrai », section « Rendre vrai : de quelle relation parle-t-on ? », et « Débats et critiques », « Trois relations à ne pas confondre »).",
+        },
       ],
     },
     {
@@ -362,7 +376,7 @@ export const principes: Chapitre = {
             "Nécessitarisme : $t ⊩ φ$ entraîne nécessairement ($t$ existe → $φ$ vraie) ; avec la réciproque (nécessitation pure), tout est un vérifacteur des vérités nécessaires.",
             "Implication : clôture par conséquence ; avec la thèse de la disjonction et la logique classique, elle trivialise (Restall).",
             "Minimalité : seul un vérifacteur sans partie propre qui suffise ; sous la nécessitation pure, les atomes sont les minimaux des nécessaires.",
-            "Survenance : plus faible que maximalisme avec nécessitarisme ; elle n'exige pas d'entités négatives (mini-modèle).",
+            "Survenance : pas de différence en *A* sans différence en *B* ; celle de la vérité sur l'être est plus faible que maximalisme avec nécessitarisme et n'exige pas d'entités négatives (mini-modèle). Comme toute survenance, elle dit une covariation, non la direction d'une dépendance.",
           ],
         },
       ],
@@ -781,6 +795,28 @@ export const principes: Chapitre = {
         o("Le maximalisme synthétique", "Il n'écarte pas toutes les nécessités (certaines sont synthétiques)."),
         o("Le maximalisme universel", "Ce n'est pas une restriction."),
       ],
+    },
+    {
+      id: "p39",
+      niveau: 1,
+      notions: ["survenance"],
+      type: "qcm",
+      question: "On dit que l'image d'un écran survient sur ses pixels. Que veut dire cette phrase ?",
+      options: [
+        o("On ne peut pas changer l'image sans changer au moins un pixel", "C'est la survenance : pas de différence d'image sans différence de pixels.", true),
+        o("L'image apparaît soudain, après les pixels", "C'est le sens courant de « survenir » (arriver à l'improviste), non le sens technique, qui ne parle pas de temps."),
+        o("On peut changer l'image sans toucher aux pixels", "C'est exactement ce que la survenance exclut."),
+        o("Les pixels sont causés par l'image", "La survenance ne parle pas de cause, et l'image ne produit pas les pixels."),
+      ],
+    },
+    {
+      id: "p40",
+      niveau: 3,
+      notions: ["survenance", "relations"],
+      type: "vraifaux",
+      affirmation: "Si une famille de propriétés *A* survient sur une famille *B*, alors *A* dépend de *B*, et *B* ne dépend pas de *A*.",
+      juste: false,
+      pourquoi: "La survenance est une covariation, qui peut aller dans les deux sens : être un triangle et être une figure à trois côtés surviennent l'une sur l'autre, sans qu'aucune explique l'autre. Elle ne donne donc pas la direction de la dépendance.",
     },
   ],
 };

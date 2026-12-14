@@ -275,6 +275,16 @@ export const semantiqueExacte: Chapitre = {
           t: "La vérification exacte est très exigeante : tout l'état doit servir. On peut vouloir des notions plus larges, notamment pour retrouver la notion ordinaire de « vrai dans un monde ». Elles se définissent à partir de la vérification exacte et de la relation de partie.",
         },
         {
+          b: "ex",
+          titre: "trois façons de compter pour la vérité, dans la vie courante",
+          t: [
+            "Prends la phrase « Il y a du sucre et du lait dans ce café ».",
+            "L'état où ce café contient du sucre et du lait la vérifie **exactement** : tout y sert, rien n'est de trop.",
+            "L'état où ce café contient du sucre, du lait **et** une cuillère la vérifie **inexactement** : il contient un vérifacteur exact, plus la cuillère, qui n'y est pour rien.",
+            "L'état où ce café contient du sucre la vérifie **lâchement** : il est une partie d'un vérifacteur exact ; il contribue à la vérité de la phrase sans y suffire, puisque le lait manque.",
+          ],
+        },
+        {
           b: "def",
           titre: "vérification inexacte",
           t: "Un état *s* **vérifie inexactement** $φ$ quand *s* **contient** un vérifacteur exact de $φ$, c'est-à-dire quand *t ⊑ s* pour un état *t* tel que $t ⊩ φ$. De même, *s* **falsifie inexactement** $φ$ quand il contient un falsifacteur exact de $φ$. L'ensemble des états qui vérifient inexactement $φ$ est la **clôture vers le haut** de *V(φ)*.",
@@ -493,6 +503,18 @@ export const semantiqueExacte: Chapitre = {
     ] },
     { id: "x12", niveau: 2, notions: ["inexact"], type: "nombre", consigne: "Dans l'espace des 15 parties non vides de {a, b, c, d}, V(p) = {a}.", question: "Combien d'états vérifient inexactement p ?", reponse: 8, pourquoi: "Ce sont les états qui contiennent a : on choisit librement parmi b, c, d (2³ = 8 parties)." },
     { id: "x13", niveau: 2, notions: ["cons-exacte"], type: "vraifaux", affirmation: "L'addition $p ⊨ p ∨ q$ est valide pour la conséquence exacte.", juste: true, pourquoi: "V(p) ⊆ V(p) ∪ V(q) = V(p ∨ q) dans tout modèle." },
+    { id: "x37", niveau: 2, notions: ["inexact", "lache"], type: "qcm", question: "Phrase : « Il y a du sucre et du lait dans ce café ». Comment l'état où ce café contient du sucre, du lait et une cuillère la vérifie-t-il ?", options: [
+      { t: "Inexactement : il contient un vérifacteur exact, plus la cuillère", juste: true, pourquoi: "Il contient l'état « sucre et lait », qui vérifie exactement la phrase ; la cuillère est en trop." },
+      { t: "Exactement", pourquoi: "Un vérifacteur exact ne contient rien d'inutile : la cuillère n'a rien à voir avec la phrase." },
+      { t: "Lâchement", pourquoi: "Vérifier lâchement, c'est être une partie d'un vérifacteur exact ; or cet état est plus gros qu'un vérifacteur exact (il contient en plus la cuillère) : il n'en est pas une partie." },
+      { t: "Pas du tout", pourquoi: "Il contient de quoi rendre la phrase vraie." },
+    ] },
+    { id: "x38", niveau: 2, notions: ["lache", "inexact"], type: "qcm", question: "Même phrase : « Il y a du sucre et du lait dans ce café ». Comment l'état où ce café contient seulement du sucre la vérifie-t-il ?", options: [
+      { t: "Lâchement : il est une partie d'un vérifacteur exact, sans suffire", juste: true, pourquoi: "Le sucre contribue à la vérité de la phrase ; le lait manque pour la garantir." },
+      { t: "Exactement", pourquoi: "Il ne suffit pas à rendre la phrase vraie : sans lait, elle est fausse." },
+      { t: "Inexactement", pourquoi: "Vérifier inexactement, c'est contenir un vérifacteur exact ; cet état n'en contient aucun." },
+      { t: "Il la falsifie", pourquoi: "Rien en lui ne rend la phrase fausse : il ne dit rien du lait." },
+    ] },
     { id: "x14", niveau: 2, notions: ["pertes", "cons-exacte"], type: "vraifaux", affirmation: "L'élimination $p ∧ q ⊨ p$ est valide pour la conséquence exacte.", juste: false, pourquoi: "Un vérifacteur de p ∧ q est une fusion t ⊔ u qui contient en plus u, étranger à p : dans W, ab vérifie p ∧ q mais pas p." },
     { id: "x15", niveau: 3, notions: ["absorption", "calcul", "non-incl"], type: "nombre", consigne: "Modèle W : V(p) = {a}, V(q) = {b}.", question: "Combien de vérifacteurs exacts a p ∨ (p ∧ q) dans W, alors que p en a un ?", reponse: 2, pourquoi: "V(p ∨ (p ∧ q)) = {a} ∪ ({a} ⊔ {b}) = {a, ab}." },
     { id: "x16", niveau: 3, notions: ["absorption", "hyper"], type: "qcm", question: "Pourquoi p ∨ (p ∧ q) et p n'ont-elles pas les mêmes vérifacteurs exacts ?", options: [

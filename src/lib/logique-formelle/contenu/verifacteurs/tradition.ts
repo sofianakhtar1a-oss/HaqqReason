@@ -10,6 +10,7 @@ export const tradition: Chapitre = {
     { id: "haqq-sidq", nom: "Ḥaqq et ṣidq : deux regards sur le même accord" },
     { id: "mutabaqa", nom: "Les deux emplois de muṭābaqa (mot et sens, énoncé et réel)" },
     { id: "nafs-al-amr", nom: "Le réel (wāqiʿ) et la chose en soi (nafs al-amr)" },
+    { id: "supposition", nom: "Mental essentiel et supposition fictive : « quatre est pair », « cinq est pair »" },
     { id: "waqi-actuel", nom: "Wāqiʿī n'est pas « actuel » : mathématiques et impossibles" },
     { id: "impossible", nom: "Les propositions sur l'impossible : « le co-associé de Dieu est impossible »" },
     { id: "mental", nom: "Existence primaire et existence d'ombre ; l'objection « Untel pense »" },
@@ -92,7 +93,7 @@ export const tradition: Chapitre = {
           titre: "nafs al-amr",
           t: [
             "Le **nafs al-amr** est la chose telle qu'elle est **en elle-même**, indépendamment de ce que quelqu'un considère, suppose ou pense à son sujet. Exister en nafs al-amr, c'est exister en soi, sans dépendre de la considération ou de l'hypothèse (farḍ) de qui que ce soit.",
-            "Il est **plus large** que l'existence extérieure (khārij) : tout ce qui est au-dehors y est, et plus encore (les vérités mathématiques, les vérités sur l'impossible). Avec l'existence mentale (dhihn), il n'a qu'une partie en commun (ʿumūm wa-khuṣūṣ min wajh) : une pensée vraie lui correspond, mais une pensée fausse ou une simple supposition, qui existent bien dans l'esprit, n'y entrent pas ; et il contient des vérités que nul esprit ne pense. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas. Pour le *nafs al-amr* chez Jurjānī, voir le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
+            "Il est **plus large** que l'existence extérieure (khārij) : tout ce qui est au-dehors y est, et plus encore (les vérités mathématiques, les vérités sur l'impossible). Avec l'existence mentale (dhihn), il n'a qu'une partie en commun (ʿumūm wa-khuṣūṣ min wajh) : une pensée vraie lui correspond, mais une pensée fausse ou une supposition purement fictive, qui existent bien dans l'esprit, n'y entrent pas (voir plus bas) ; et il contient des vérités que nul esprit ne pense. Une relation « réelle » (nisba wāqiʿiyya) est donc une relation qu'on peut dire vraie ou fausse sans dépendre de la pensée de quiconque, autrement dit une relation que la tentative de la décrire ne produit pas. Pour le *nafs al-amr* chez Jurjānī, voir le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité ».",
           ],
         },
         {
@@ -100,7 +101,7 @@ export const tradition: Chapitre = {
           items: [
             { titre: "L'existence extérieure (khārij)", t: "Ce qui existe dans le monde, hors de l'esprit : cette table, ce cheval. C'est le cas le plus simple de réel." },
             { titre: "L'existence mentale (dhihn)", t: "Ce qui existe comme concept dans l'esprit : le concept de « nombre pair »." },
-            { titre: "Le nafs al-amr", t: "Ce qui est ainsi en soi. Il contient tout l'extérieur et ce que l'esprit ne produit pas (les vérités mathématiques, les vérités sur l'impossible) ; du mental, il ne contient que ce qui est vrai : il exclut le faux et ce qui n'est que supposé." },
+            { titre: "Le nafs al-amr", t: "Ce qui est ainsi en soi. Il contient tout l'extérieur et ce que l'esprit ne produit pas (les vérités mathématiques, les vérités sur l'impossible) ; du mental, il ne contient que ce qui est vrai : il exclut le faux et ce qui n'est que supposé par fiction." },
           ],
         },
         {
@@ -110,6 +111,40 @@ export const tradition: Chapitre = {
         {
           b: "p",
           t: "Pour dire comment une chose peut être réelle sans être dans le monde extérieur, les auteurs distinguent l'existence **primaire** (aṣlī : l'existence hors de l'esprit) et l'existence **d'ombre** (ẓillī : l'existence mentale, qui est comme l'ombre de la première). Le concept de « nombre pair » existe en ombre dans l'esprit ; la vérité « quatre est pair » est vraie en nafs al-amr bien qu'aucun « quatre » ne soit une chose du monde.",
+        },
+        {
+          b: "h",
+          t: "« Quatre est pair », « cinq est pair » : la frontière du nafs al-amr",
+        },
+        {
+          b: "p",
+          t: "Tout ce qui est dans l'esprit n'est pas pour autant dans le nafs al-amr. Pense à deux élèves. Le premier découvre que quatre est pair : il ne l'a pas décidé, il le trouve, et il le trouverait même si personne ne le lui avait appris. Le second écrit au tableau « supposons que cinq soit pair » : la phrase est bien dans son esprit, mais c'est lui qui la pose, et rien dans le nombre cinq n'y répond. Les deux pensées existent dans l'esprit ; seule la première dit une chose qui est ainsi en soi.",
+        },
+        {
+          b: "def",
+          titre: "mental essentiel et supposition fictive",
+          t: [
+            "D'après l'étude de Harun Kuşlu sur le paradoxe de l'« inconnu absolu » (2020), Ṭāshköprüzāde (mort en 1561) partage l'existence mentale en deux. Est **mental essentiel** ce que l'esprit pense et qui est ainsi en soi : « quatre est pair ». Est **supposition mentale** ce que l'esprit pose par sa seule supposition : « cinq est pair ». Le premier est dans le nafs al-amr ; la seconde n'y est pas. Les deux sont mentaux : ce qui les sépare n'est pas le lieu où ils existent, mais ce qui les fait exister.",
+            "Le critère vient du *Kashshāf* de Tahānawī : est dans le nafs al-amr tout ce dont l'existence **ne repose pas sur une supposition fictive** (farḍ ikhtirāʿī), c'est-à-dire sur une supposition qui prête à la chose ce qu'elle n'a jamais eu. La supposition par abstraction (farḍ intizāʿī), qui ne fait que dégager ce que la chose contient déjà, ne fait pas sortir du nafs al-amr. Ces deux sortes de suppositions sont définies dans le chapitre « Paradoxes de la connaissance » de la logique « Paradoxes et vérité » (section « Les solutions de la tradition ») ; on y trouve aussi ce que le nafs al-amr couvre selon Ṭāshköprüzāde : la science divine, la science humaine et leurs objets.",
+          ],
+        },
+        {
+          b: "ex",
+          titre: "trois énoncés passés au crible",
+          t: [
+            "Pour situer un énoncé, on pose deux questions, dans cet ordre. (1) Ce qu'il dit tient-il hors de l'esprit ? Si oui, il est dans le nafs al-amr, qui contient tout l'extérieur. (2) Sinon, l'esprit le trouve-t-il ou le fabrique-t-il ? S'il le trouve, l'énoncé est dans le nafs al-amr ; s'il le fabrique par fiction, il n'y est pas.",
+            "« Cette table est en bois », dit d'une table de bois : question (1), oui. Il est dans le nafs al-amr.",
+            "« Quatre est pair » : question (1), non, car aucun « quatre » n'est une chose du monde ; question (2), l'esprit le trouve, car la parité suit de ce qu'est quatre. C'est du mental essentiel : il est dans le nafs al-amr.",
+            "« Cinq est pair » : question (1), non ; question (2), l'esprit le fabrique, contre ce qu'est cinq. C'est une supposition fictive : elle reste hors du nafs al-amr.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "« mental » ne veut pas dire « hors du réel »",
+          t: [
+            "On croit volontiers que le nafs al-amr est le monde extérieur, et que tout ce qui n'est que pensé lui échappe. C'est faux dans les deux sens. « Quatre est pair » n'est que dans l'esprit, et pourtant dans le nafs al-amr ; « cinq est pair » est dans l'esprit (on peut la penser, la supposer), et pourtant hors du nafs al-amr. La frontière ne passe pas entre l'esprit et le monde : elle passe entre ce qui est ainsi en soi et ce que la supposition fabrique.",
+            "Supposer n'est pas pour autant interdit. Dans un raisonnement par l'absurde, on suppose « cinq est pair » pour en tirer une contradiction. L'acte de supposer existe bien dans l'esprit ; son contenu n'entre pas pour autant dans le nafs al-amr, et la contradiction obtenue le fait justement voir.",
+          ],
         },
         {
           b: "piege",
@@ -145,6 +180,7 @@ export const tradition: Chapitre = {
           b: "retenir",
           t: [
             "Nafs al-amr : la chose telle qu'elle est en soi, indépendante de la considération ; plus large que l'extérieur ; avec le mental, il n'a qu'une partie en commun.",
+            "Le mental essentiel (« quatre est pair ») est dans le nafs al-amr ; la supposition fictive (« cinq est pair ») n'y est pas : le critère est que l'existence ne repose pas sur une supposition fictive (farḍ ikhtirāʿī).",
             "Wāqiʿ et nafs al-amr : deux noms du même réel pour les logiciens ; ne pas traduire par « actuel ».",
             "Les propositions sur l'impossible et sur les mathématiques sont vraies en nafs al-amr sans sujet extérieur existant.",
             "Une relation réelle est une relation que la description ne produit pas ; « Untel pense » est réelle en ce sens.",
@@ -258,8 +294,8 @@ export const tradition: Chapitre = {
           b: "ex",
           titre: "Le verset des hypocrites",
           t: [
-            "إِذَا جَآءَكَ ٱلْمُنَٰفِقُونَ قَالُوا۟ نَشْهَدُ إِنَّكَ لَرَسُولُ ٱللَّهِ وَٱللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُۥ وَٱللَّهُ يَشْهَدُ إِنَّ ٱلْمُنَٰفِقِينَ لَكَٰذِبُونَ (sourate al-Munāfiqūn, 63:1)",
-            "Traduction : « Lorsque les hypocrites viennent à toi, ils disent : ‹ Nous témoignons que tu es certes le messager de Dieu. › Dieu sait que tu es certes Son messager, et Dieu témoigne que les hypocrites sont certes des menteurs. »",
+            "إِذَا جَآءَكَ ٱلْمُنَٰفِقُونَ قَالُوا۟ نَشْهَدُ إِنَّكَ لَرَسُولُ ٱللَّهِ وَٱللَّهُ يَعْلَمُ إِنَّكَ لَرَسُولُهُۥ وَٱللَّهُ يَشْهَدُ إِنَّ ٱلْمُنَٰفِقِينَ لَكَٰذِبُونَ",
+            "Traduction : « Lorsque les hypocrites viennent à toi, ils disent : ‹ Nous témoignons que tu es certes le messager de Dieu. › Dieu sait que tu es certes Son messager, et Dieu témoigne que les hypocrites sont certes des menteurs. » (sourate al-Munāfiqūn, 63:1)",
             "Naẓẓām remarque que ce qu'ils disent est conforme au réel (il est le messager), et que Dieu les traite pourtant de menteurs : c'est donc qu'ils parlent contre leur croyance, et que le mensonge est le désaccord avec la croyance.",
           ],
         },
@@ -275,8 +311,8 @@ export const tradition: Chapitre = {
           b: "ex",
           titre: "« A-t-il forgé un mensonge, ou y a-t-il en lui une folie ? »",
           t: [
-            "أَفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَم بِهِۦ جِنَّةٌۢ بَلِ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْءَاخِرَةِ فِى ٱلْعَذَابِ وَٱلضَّلَٰلِ ٱلْبَعِيدِ (sourate Saba', 34:8)",
-            "Traduction : « A-t-il forgé un mensonge contre Dieu, ou y a-t-il en lui une folie ? Mais ceux qui ne croient pas à l'au-delà sont dans le châtiment et l'égarement lointain. »",
+            "أَفْتَرَىٰ عَلَى ٱللَّهِ كَذِبًا أَم بِهِۦ جِنَّةٌۢ بَلِ ٱلَّذِينَ لَا يُؤْمِنُونَ بِٱلْءَاخِرَةِ فِى ٱلْعَذَابِ وَٱلضَّلَٰلِ ٱلْبَعِيدِ",
+            "Traduction : « A-t-il forgé un mensonge contre Dieu, ou y a-t-il en lui une folie ? Mais ceux qui ne croient pas à l'au-delà sont dans le châtiment et l'égarement lointain. » (sourate Saba', 34:8)",
             "Les manuels rapportent que, pour Jāḥiẓ, ceux qui parlent ainsi opposent la folie au mensonge, et qu'ils ne tiennent pas non plus pour vrai ce que dit celui qu'ils jugent fou : il y aurait donc un énoncé ni vrai ni mensonger, celui qui n'est pas dit avec la croyance qu'il correspond.",
           ],
         },
@@ -712,6 +748,55 @@ export const tradition: Chapitre = {
       premisses: ["∀x(Sx → Px)", "∀x(Px → Qx)"],
       conclusion: "∀x(Sx → Qx)",
       consigne: "Le raisonnement en chaîne vaut-il en lecture essentielle, sans qu'on suppose l'existence du sujet ? (comparer avec le syllogisme Barbara du chapitre « Le syllogisme » du manṭiq)",
+    },
+    {
+      id: "tr31",
+      niveau: 2,
+      notions: ["supposition", "nafs-al-amr"],
+      type: "qcm",
+      question: "Lequel de ces énoncés n'est dans l'esprit que par une supposition fictive, et reste donc hors du nafs al-amr ?",
+      options: [
+        { t: "« Cinq est pair. »", juste: true, pourquoi: "L'esprit peut le poser, mais il le fabrique contre ce qu'est cinq : rien en soi n'y répond. C'est l'exemple de supposition mentale que donne Ṭāshköprüzāde." },
+        { t: "« Quatre est pair. »", pourquoi: "Il n'est que dans l'esprit (aucun « quatre » n'est une chose du monde), mais l'esprit le trouve au lieu de le fabriquer : c'est du mental essentiel, qui est dans le nafs al-amr." },
+        { t: "« Cette table est en bois », dit d'une table de bois.", pourquoi: "Ce qu'il dit tient hors de l'esprit : le nafs al-amr contient tout l'extérieur." },
+        { t: "« Le co-associé de Dieu est impossible. »", pourquoi: "Son sujet n'existe pas au-dehors, mais l'impossibilité qu'il affirme tient en soi : il est vrai en nafs al-amr." },
+      ],
+    },
+    {
+      id: "tr32",
+      niveau: 3,
+      notions: ["supposition", "mental"],
+      type: "vraifaux",
+      affirmation: "Puisque « quatre est pair » n'existe que dans l'esprit, elle n'est pas dans le nafs al-amr.",
+      juste: false,
+      pourquoi: "Être seulement dans l'esprit ne fait pas sortir du nafs al-amr. « Quatre est pair » est du mental essentiel : l'esprit la trouve, et elle est ainsi en soi. Ce qui en sort, c'est ce qui ne repose que sur une supposition fictive, comme « cinq est pair ».",
+    },
+    {
+      id: "tr33",
+      niveau: 4,
+      notions: ["supposition", "nafs-al-amr"],
+      type: "qcm",
+      plusieurs: true,
+      question: "D'après le critère de Tahānawī (n'est hors du nafs al-amr que ce dont l'existence repose sur une supposition fictive), lesquels de ces éléments sont dans le nafs al-amr ?",
+      options: [
+        { t: "Une montagne que personne n'a jamais vue.", juste: true, pourquoi: "Elle existe hors de l'esprit : le nafs al-amr contient tout l'extérieur, pensé ou non." },
+        { t: "« Quatre est pair. »", juste: true, pourquoi: "Mental essentiel : l'esprit la trouve, elle ne repose sur aucune fiction." },
+        { t: "Les deux points immobiles d'une sphère qui tourne sur son axe, que l'on suppose pour l'étudier.", juste: true, pourquoi: "C'est une supposition par abstraction (farḍ intizāʿī) : elle dégage ce que la sphère contient déjà. Seule la supposition par fiction fait sortir du nafs al-amr." },
+        { t: "« Cinq est pair. »", pourquoi: "Supposition fictive : l'esprit prête au nombre cinq ce qu'il n'a jamais eu." },
+      ],
+    },
+    {
+      id: "tr34",
+      niveau: 5,
+      notions: ["supposition", "mental"],
+      type: "qcm",
+      question: "Dans un raisonnement par l'absurde, on suppose « cinq est pair » pour en tirer une contradiction. Comment le dire avec les notions de ce chapitre ?",
+      options: [
+        { t: "L'acte de supposer existe dans l'esprit, mais son contenu n'entre pas dans le nafs al-amr ; la contradiction obtenue le fait voir.", juste: true, pourquoi: "On distingue l'existence mentale de la supposition (bien réelle comme acte) et ce qu'elle pose, qui ne tient pas en soi." },
+        { t: "Le temps du raisonnement, « cinq est pair » entre dans le nafs al-amr.", pourquoi: "Supposer ne fait pas être en soi : c'est justement le critère de la supposition fictive." },
+        { t: "La supposition est interdite, puisqu'on ne doit raisonner que sur ce qui est dans le nafs al-amr.", pourquoi: "Rien n'interdit de supposer ; on se garde seulement de prendre le supposé pour ce qui est ainsi en soi." },
+        { t: "La supposition rend « cinq est pair » vraie dans l'esprit.", pourquoi: "L'esprit la pense, il ne la rend pas vraie : être pensé n'est pas être vrai." },
+      ],
     },
   ],
 };
