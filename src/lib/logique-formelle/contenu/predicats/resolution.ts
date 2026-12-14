@@ -28,6 +28,22 @@ export const resolution: Chapitre = {
           t: "Le chapitre « Résolution et SAT » de la logique propositionnelle t'a appris une machine à une seule règle : elle travaille sur des **clauses** et cherche la clause vide. Pour la faire tourner au premier ordre, il faut deux choses. D'abord ramener toute formule à des clauses, ce qui suppose de **se débarrasser des quantificateurs** ; ensuite généraliser la règle, parce que les littéraux $P(x)$ et $¬P(f(a))$ ne sont pas opposés mais peuvent le devenir si l'on remplace x par f(a). La première étape fait l'objet de cette section, la seconde des suivantes.",
         },
         {
+          b: "p",
+          t: "L'idée, en deux phrases. Pour montrer qu'une conclusion suit de prémisses, on ajoute aux prémisses la **négation** de la conclusion et l'on cherche une contradiction, comme un enquêteur qui, pour confondre un suspect, suppose son alibi exact et en tire une absurdité. La machine ne connaît qu'un seul geste de raisonnement ; tout le travail du premier ordre consiste à lui préparer le terrain, en trois temps :",
+        },
+        {
+          b: "cartes",
+          items: [
+            { titre: "1. Mettre en clauses", t: "Tout réécrire sous forme de règles sans « il existe ». Chaque témoin reçoit un nom : « tout le monde a une mère » devient « pour tout $x$, $m(x)$ est la mère de $x$ », où $m(x)$ se lit « la mère de $x$ ». C'est la **skolémisation**." },
+            { titre: "2. Unifier", t: "Deux clauses parlent-elles du même cas ? On cherche les valeurs des variables qui rendent deux atomes identiques : $A(m(x), x)$ et $A(w, c)$ le deviennent quand $x$ vaut $c$ et $w$ vaut $m(c)$. C'est l'**unification**." },
+            { titre: "3. Résoudre", t: "Comme en logique propositionnelle : d'une clause qui contient un atome et d'une autre qui contient sa négation, on tire la clause faite du reste, après avoir appliqué les valeurs trouvées. On recommence jusqu'à la **clause vide** □, qui signale la contradiction." },
+          ],
+        },
+        {
+          b: "p",
+          t: "Les sections suivantes détaillent chacun de ces gestes ; la section « La règle de résolution et la factorisation » les enchaîne sur un exemple complet, de la phrase française jusqu'à □.",
+        },
+        {
           b: "def",
           titre: "clause du premier ordre",
           t: [
@@ -41,7 +57,7 @@ export const resolution: Chapitre = {
         },
         {
           b: "p",
-          t: "Une clause n'a que des quantificateurs universels : il faut donc éliminer les $∃$. Le chapitre « Lois et équivalences du premier ordre » a présenté la **forme de Skolem** (un témoin devient une constante neuve ou une fonction neuve des $∀$ qui le précèdent) et montré qu'elle conserve la **satisfiabilité**, non le sens : c'est ce qui suffit à la réfutation. On la suppose connue et on s'en sert comme huitième étape ci-dessous.",
+          t: "Une clause n'a que des quantificateurs universels : il faut donc éliminer les $∃$. Le chapitre « Lois et équivalences du premier ordre » a présenté la **forme de Skolem** (un témoin devient une constante neuve ou une fonction neuve des $∀$ qui le précèdent) et montré qu'elle conserve la **satisfiabilité**, non le sens : c'est ce qui suffit à la réfutation. On la suppose connue et on s'en sert comme sixième étape ci-dessous. Pour lire une fonction de Skolem, dis « le témoin choisi pour… » : dans « tout le monde a une mère », $∀x ∃y M(y, x)$, le témoin $y$ dépend de $x$ et devient $m(x)$, « la mère de $x$ » ; la forme de Skolem $∀x M(m(x), x)$ se lit « pour tout $x$, $m(x)$ est la mère de $x$ ». Un témoin qui ne dépend d'aucun $∀$ devient une constante, comme le « quelqu'un » de « quelqu'un a gagné ».",
         },
         {
           b: "h",
@@ -87,7 +103,7 @@ export const resolution: Chapitre = {
           b: "def",
           titre: "substitution",
           t: [
-            "Une **substitution** σ est un ensemble fini {x₁ ↦ t₁, …, xₙ ↦ tₙ} où les xᵢ sont des variables **distinctes** et les tᵢ des termes différents de xᵢ. On l'applique à une expression E (un terme, un littéral, une clause) en remplaçant **simultanément** chaque occurrence de xᵢ par tᵢ ; le résultat se note Eσ. La substitution vide, qui ne change rien, est notée ε.",
+            "Une **substitution** σ est un ensemble fini {x₁ ↦ t₁, …, xₙ ↦ tₙ} où les xᵢ sont des variables **distinctes** et les tᵢ des termes différents de xᵢ. On l'applique à une expression E (un terme, un littéral, une clause) en remplaçant **simultanément** chaque occurrence de xᵢ par tᵢ ; le résultat se note Eσ. La substitution vide, qui ne change rien, est notée ε. À voix haute, x ↦ t se lit « x devient t », et Eσ « E sous σ ».",
             "Elle est **close** si les tᵢ sont sans variables, et c'est un **renommage** si les tᵢ sont des variables deux à deux distinctes (par exemple {x ↦ y, y ↦ x}).",
           ],
         },
@@ -134,6 +150,10 @@ export const resolution: Chapitre = {
       id: "unification",
       titre: "Unifier : l'algorithme de Robinson",
       blocs: [
+        {
+          b: "p",
+          t: "**Unifier**, c'est remplir les trous de deux phrases pour qu'elles deviennent la même phrase. Les fiches « ___ habite à Lyon » et « Paul habite à ___ » deviennent la même phrase, « Paul habite à Lyon », si l'on met Paul dans le premier trou et Lyon dans le second : $Habite(x, lyon)$ et $Habite(paul, y)$ s'unifient par {x ↦ paul, y ↦ lyon}. Les variables sont les trous, et il peut y en avoir des deux côtés. Les noms déjà écrits, eux, ne changent jamais : « Paul habite à ___ » et « Marie habite à ___ » ne s'unifient pas, quoi qu'on mette dans les trous.",
+        },
         {
           b: "def",
           titre: "unificateur",
@@ -301,13 +321,35 @@ export const resolution: Chapitre = {
           ],
         },
         {
+          b: "ex",
+          titre: "pas à pas : « tout le monde a une mère »",
+          t: [
+            "Énoncé : « Tout le monde a une mère. Toute mère aime ses enfants. Donc tout le monde est aimé de quelqu'un. » Dictionnaire : $M(y, x)$ : « $y$ est la mère de $x$ » ; $A(y, x)$ : « $y$ aime $x$ ».",
+            "**1. Traduire.** Prémisses : $∀x ∃y M(y, x)$ et $∀x ∀y(M(y, x) → A(y, x))$. Conclusion : $∀x ∃y A(y, x)$.",
+            "**2. Nier la conclusion.** On va montrer que les prémisses et la négation de la conclusion ne peuvent pas être vraies ensemble. La négation $¬∀x ∃y A(y, x)$ équivaut à $∃x ∀y ¬A(y, x)$ : « il y a quelqu'un que personne n'aime ».",
+            "**3. Skolémiser.** Dans la première prémisse, le témoin $y$ dépend de $x$ (chacun a sa propre mère) : on l'appelle $m(x)$, « la mère de $x$ », d'où $∀x M(m(x), x)$. Dans la conclusion niée, le témoin ne dépend de rien : c'est une constante, $c$, « le mal-aimé », d'où $∀y ¬A(y, c)$.",
+            "**4. Écrire les clauses**, chacune avec ses propres variables : (1) ${M(m(x), x)}$ ; (2) ${¬M(y, z), A(y, z)}$ ; (3) ${¬A(w, c)}$.",
+            "**5. Résoudre (1) et (2).** On unifie $M(m(x), x)$ et $M(y, z)$ : le premier désaccord, {m(x), y}, donne y ↦ m(x) ; le second, {x, z}, donne z ↦ x. On retire les deux littéraux opposés et l'on applique le mgu à ce qui reste : (4) ${A(m(x), x)}$, « chacun est aimé de sa mère ».",
+            "**6. Résoudre (4) et (3).** On unifie $A(m(x), x)$ et $A(w, c)$ : {m(x), w} donne w ↦ m(x), puis {x, c} donne x ↦ c, et w devient m(c) par composition. Le mgu est {w ↦ m(c), x ↦ c} ; il ne reste aucun littéral : □.",
+            "**7. Lire le résultat.** La substitution dit d'où vient la contradiction : le mal-aimé $c$ est aimé de sa mère $m(c)$, alors que personne ne l'aime. La conclusion suit donc des prémisses.",
+          ],
+        },
+        {
+          b: "piege",
+          titre: "une constante de Skolem à la place d'une fonction",
+          t: [
+            "À l'étape 3, il serait faux de nommer par une constante le témoin d'un $∃$ placé sous un $∀$. Remplacer $∀x ∃y R(x, y)$ par la clause ${R(x, c)}$, c'est dire qu'un même $c$ convient pour tous les $x$, c'est-à-dire $∃y ∀x R(x, y)$, un énoncé plus fort ; la réfutation deviendrait fausse. Ajoute la clause ${¬R(z, z)}$ (« rien n'est en relation avec soi-même ») : l'ensemble de départ est satisfiable (domaine {1, 2}, $R$ = {(1, 2), (2, 1)}), et pourtant ${R(x, c)}$ et ${¬R(z, z)}$ s'unifient par x ↦ c, z ↦ c et donnent □.",
+            "Avec la bonne fonction, ${R(x, f(x))}$, l'unification avec $R(z, z)$ échoue : après z ↦ x, il faudrait x ↦ f(x), que le test d'occurrence refuse. Pas de □, comme il se doit. L'arité des fonctions de Skolem et le test d'occurrence travaillent ensemble : ils empêchent de confondre un témoin qui dépend de $x$ avec $x$ lui-même.",
+          ],
+        },
+        {
           b: "rem",
           t: "Toutes les **stratégies** du chapitre propositionnel (résolution unitaire, d'entrée, linéaire, avec ensemble de support, ordonnée, hyper-résolution) se transposent presque telles quelles, en remplaçant « littéraux opposés » par « littéraux unifiables ». Pour l'**identité**, deux voies : ajouter les axiomes de l'égalité (réflexivité, symétrie, transitivité et substitutivité pour chaque symbole), ou, ce que font les démonstrateurs modernes, utiliser une règle dédiée, la **paramodulation** (Robinson et Wos, 1969), raffinée en **superposition** (Bachmair et Ganzinger, années 1990). Les prouveurs actuels (Vampire, E, SPASS) reposent sur ces idées.",
         },
         {
           b: "rem",
           titre: "élaguer l'espace de recherche",
-          t: "Le nombre de clauses dérivables explose vite. Deux simplifications préservent la complétude et sont systématiques : on supprime les **tautologies** (une clause qui contient un littéral et son opposé, comme ${P(x), ¬P(x), Q}$, est toujours vraie et ne sert à rien), et les clauses **subsumées** (C subsume D s'il existe une substitution θ telle que Cθ soit contenue dans D : ${P(x)}$ subsume ${P(a), Q(b)}$, qui n'apporte rien de plus).",
+          t: "Le nombre de clauses dérivables explose vite. Comme en logique propositionnelle (chapitre « Résolution et SAT », section « Stratégies de résolution »), on supprime sans perdre la complétude les **tautologies**, comme ${P(x), ¬P(x), Q}$, et les clauses **subsumées**. Au premier ordre, la subsomption passe par une substitution : C subsume D s'il existe θ telle que Cθ soit contenue dans D. Ainsi ${P(x)}$ subsume ${P(a), Q(b)}$, qui n'apporte rien de plus.",
         },
       ],
     },
@@ -510,6 +552,7 @@ export const resolution: Chapitre = {
             "Une clause est un ensemble de littéraux dont les variables sont toutes universelles ; la skolémisation, qui conserve la satisfiabilité, y ramène toute formule.",
             "L'unificateur le plus général s'obtient par l'algorithme de Robinson ; il échoue sur un conflit de symboles ou sur le test d'occurrence.",
             "La règle de résolution = résolvante binaire (avec renommage) + factorisation. Elle est correcte et réfutationnellement complète (Robinson, 1965), mais seulement semi-décidable.",
+            "La marche à suivre : nier la conclusion, skolémiser (une fonction pour un témoin qui dépend d'un $∀$, une constante sinon), écrire les clauses avec des variables séparées, puis unifier et résoudre jusqu'à □ ; les substitutions trouvées disent d'où vient la contradiction.",
             "Le théorème de Herbrand ramène l'insatisfiabilité à celle d'un ensemble fini d'instances closes.",
             "Prolog est la résolution SLD sur des clauses de Horn, avec quelques écarts de la logique pure : ordre, négation par l'échec, pas de test d'occurrence.",
           ],
@@ -564,6 +607,15 @@ export const resolution: Chapitre = {
       question: "Un ensemble de clauses n'a, pour symboles, que les constantes a et b, un prédicat unaire $P$ et un prédicat binaire $Q$. Combien d'atomes la base de Herbrand compte-t-elle ?",
       reponse: 6,
       pourquoi: "L'univers est {a, b}. Il y a 2 atomes pour $P$ et 2 × 2 = 4 pour $Q$, soit 6.",
+    },
+    {
+      id: "u48",
+      niveau: 1,
+      notions: ["unificateur"],
+      type: "unifier",
+      a: "Habite(x, lyon)",
+      b: "Habite(paul, y)",
+      explication: "Chaque atome a un trou : on met paul dans celui de gauche et lyon dans celui de droite. Les variables des deux côtés reçoivent une valeur.",
     },
     {
       id: "u6",
@@ -777,6 +829,23 @@ export const resolution: Chapitre = {
       consigne: "Le premier existentiel n'est précédé d'aucun universel (une constante) ; le second l'est de ∀y (une fonction de y).",
     },
     {
+      id: "u49",
+      niveau: 3,
+      notions: ["skolem", "refutation"],
+      type: "skolem",
+      formule: "¬∀x ∃y A(y, x)",
+      consigne: "C'est la négation d'une conclusion, celle qu'on skolémise dans une réfutation : fais d'abord entrer la négation, puis nomme le témoin qui reste.",
+    },
+    {
+      id: "u50",
+      niveau: 3,
+      notions: ["unificateur", "robinson"],
+      type: "unifier",
+      a: "A(m(x), x)",
+      b: "A(w, c)",
+      indice: "Lis de gauche à droite : le premier désaccord fixe w, le second fixe x ; n'oublie pas de mettre à jour la valeur de w.",
+    },
+    {
       id: "u24",
       niveau: 4,
       notions: ["robinson", "unificateur"],
@@ -867,6 +936,18 @@ export const resolution: Chapitre = {
       consigne: "Mets d'abord en prénexe, puis skolémise.",
     },
     {
+      id: "u52",
+      niveau: 4,
+      notions: ["skolem", "corr-compl"],
+      type: "qcm",
+      question: "On skolémise par erreur $∀x ∃y R(x, y)$ en ${R(x, c)}$, avec une constante, au lieu de ${R(x, f(x))}$. Qu'arrive-t-il si l'on ajoute la clause ${¬R(z, z)}$ ?",
+      options: [
+        { t: "On dérive □, alors que l'ensemble de départ est satisfiable : la « réfutation » est fausse.", juste: true, pourquoi: "${R(x, c)}$ et ${¬R(z, z)}$ s'unifient par x ↦ c, z ↦ c. Or $∀x ∃y R(x, y)$ et $∀z ¬R(z, z)$ ont un modèle (domaine {1, 2}, $R$ = {(1, 2), (2, 1)}). La constante dit trop : elle impose un même témoin pour tous." },
+        { t: "Rien ne change : une constante et une fonction de Skolem donnent les mêmes résolvantes.", pourquoi: "Avec ${R(x, f(x))}$, l'unification avec $R(z, z)$ échoue au test d'occurrence ; avec la constante, elle réussit. Les résolvantes diffèrent, et seule la fonction respecte le sens de la formule." },
+        { t: "On ne peut plus rien résoudre : une constante ne s'unifie avec aucune variable.", pourquoi: "Une constante s'unifie très bien avec une variable (z ↦ c) : c'est justement ce qui produit la fausse réfutation." },
+      ],
+    },
+    {
       id: "u33",
       niveau: 5,
       notions: ["robinson", "unificateur"],
@@ -945,6 +1026,15 @@ export const resolution: Chapitre = {
       affirmation: "Si une formule close prénexe est insatisfiable, sa forme de Skolem l'est aussi, et alors un ensemble fini d'instances closes de cette forme de Skolem est propositionnellement insatisfiable.",
       juste: true,
       pourquoi: "La skolémisation conserve la satisfiabilité dans les deux sens : formule et forme de Skolem sont insatisfiables ensemble. Le théorème de Herbrand s'applique ensuite à la forme de Skolem, qui est universelle, et fournit l'ensemble fini d'instances closes.",
+    },
+    {
+      id: "u51",
+      niveau: 5,
+      notions: ["refutation", "corr-compl", "robinson"],
+      type: "validite",
+      premisses: ["∀x ∃y M(y, x)", "∀x ∀y(M(y, x) → A(y, x))"],
+      conclusion: "∃y ∀x A(y, x)",
+      explication: "Chacun est aimé de sa mère, mais rien n'oblige une même personne à aimer tout le monde : l'argument est invalide (c'est le passage interdit de ∀∃ à ∃∀). Contre-modèle : domaine {1, 2}, $M$ = $A$ = {(1, 2), (2, 1)}. Côté résolution, la conclusion niée donne ${¬A(w, g(w))}$ ; avec ${A(m(x), x)}$, l'unification demande w ↦ m(x) puis x ↦ g(m(x)), que le test d'occurrence refuse. Par correction, aucune suite de pas ne mène à □.",
     },
   ],
 };
