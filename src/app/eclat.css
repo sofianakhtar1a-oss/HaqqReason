@@ -1,0 +1,362 @@
+/* =====================================================================
+   L'Éclat : la présentation premium de la page d'accueil.
+   Uniquement de la présentation : aucune donnée, aucun lien, aucun texte
+   du créateur n'est touché. Tout est limité à `.accueil`, les autres
+   pages restent telles quelles.
+   ===================================================================== */
+
+@property --brille {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 0%;
+}
+
+.accueil {
+  --or-profond: #a8772a;
+  --or-clair: #fff3d1;
+  --or-feuille: linear-gradient(100deg, #b8862f 0%, #e9be6a 22%, #fff3d1 34%, #e9be6a 46%, #c99540 70%, #f5d590 86%, #b8862f 100%);
+  --ivoire: linear-gradient(180deg, #fffaf0 0%, #f4efe1 45%, #cfc6ae 100%);
+  --lisere: linear-gradient(135deg, color-mix(in srgb, var(--or) 85%, transparent), color-mix(in srgb, var(--or) 8%, transparent) 38%, color-mix(in srgb, var(--or) 8%, transparent) 62%, color-mix(in srgb, var(--or) 70%, transparent));
+}
+[data-theme="light"] .accueil {
+  --or-profond: #6b4703;
+  --or-clair: #d9a441;
+  --or-feuille: linear-gradient(100deg, #6b4703 0%, #8a5e06 22%, #c99540 34%, #8a5e06 46%, #6b4703 70%, #a8772a 86%, #6b4703 100%);
+  --ivoire: linear-gradient(180deg, #1a2560 0%, #0d1640 55%, #0d1640 100%);
+}
+
+/* ---------- La lumière : un projecteur d'or derrière le titre, un voile sur les bords ---------- */
+.accueil::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 50%;
+  left: max(-10rem, calc(50% - 46rem));
+  width: 58rem;
+  height: 44rem;
+  translate: 0 -50%;
+  background:
+    radial-gradient(closest-side, color-mix(in srgb, var(--or) 16%, transparent), transparent 70%),
+    radial-gradient(closest-side at 40% 55%, color-mix(in srgb, var(--amethyste) 10%, transparent), transparent 80%);
+  filter: blur(10px);
+  pointer-events: none;
+  animation: respire 9s ease-in-out infinite alternate;
+}
+@keyframes respire {
+  from {
+    opacity: 0.65;
+    scale: 0.96;
+  }
+  to {
+    opacity: 1;
+    scale: 1.04;
+  }
+}
+/* Un cadre d'or, fin comme un filet de reliure, tout autour de la scène. */
+.accueil::after {
+  content: "";
+  position: absolute;
+  inset: 0.85rem;
+  z-index: 0;
+  border-radius: 1.6rem;
+  padding: 1px;
+  background: var(--lisere);
+  opacity: 0.55;
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: apparait-doux 2.2s ease 0.4s backwards;
+}
+@media (max-width: 767px) {
+  .accueil::after {
+    inset: 0.5rem;
+    border-radius: 1.2rem;
+    opacity: 0.4;
+  }
+}
+
+/* ---------- La devise au-dessus du titre ---------- */
+.accueil .devise {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--or) 88%, var(--encre));
+}
+.accueil .devise::before,
+.accueil .devise::after {
+  content: "";
+  width: 2.4rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--or));
+}
+.accueil .devise::after {
+  background: linear-gradient(90deg, var(--or), transparent);
+}
+.accueil .devise-losange {
+  width: 0.4rem;
+  height: 0.4rem;
+  rotate: 45deg;
+  background: var(--or);
+  box-shadow: 0 0 10px 1px color-mix(in srgb, var(--or) 70%, transparent);
+}
+
+/* ---------- Le titre : ivoire et feuille d'or vivante ---------- */
+.accueil .titre-lettres {
+  position: relative;
+  z-index: 1;
+  font-size: clamp(3.4rem, 14vw, 8.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  font-variation-settings: "wdth" 88, "opsz" 96;
+  filter: drop-shadow(0 0.08em 0.35em rgba(0, 0, 0, 0.35));
+}
+.accueil .titre-lettres > .lettre {
+  background: var(--ivoire);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.06em;
+}
+.accueil .mot-or {
+  filter: drop-shadow(0 0 0.28em color-mix(in srgb, var(--or) 38%, transparent));
+  animation: brille 7s cubic-bezier(0.45, 0, 0.2, 1) 1.6s infinite;
+}
+.accueil .mot-or > .lettre {
+  background: var(--or-feuille);
+  background-size: 600% 100%;
+  background-position-x: calc((var(--i, 4) - 4) * 20% + var(--brille));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.06em;
+}
+@keyframes brille {
+  0% {
+    --brille: 0%;
+  }
+  55%,
+  100% {
+    --brille: 120%;
+  }
+}
+
+/* ---------- Le sous-titre et le texte ---------- */
+.accueil h1 ~ p {
+  position: relative;
+  z-index: 1;
+}
+.accueil h1 ~ p.font-display {
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: color-mix(in srgb, var(--encre) 88%, transparent);
+}
+.accueil .faits-accueil {
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+.accueil .trait-or {
+  width: 9rem;
+  background: linear-gradient(90deg, var(--or-clair), var(--or) 30%, transparent);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--or) 50%, transparent);
+}
+
+/* ---------- La carte d'entrée : un écrin de verre serti d'or ---------- */
+.accueil nav[aria-label="Entrer"] {
+  position: relative;
+  z-index: 1;
+}
+.accueil nav[aria-label="Entrer"] .verre {
+  border-color: transparent;
+  border-radius: 1.75rem;
+  padding: 1.75rem 1.9rem;
+  background:
+    linear-gradient(160deg, color-mix(in srgb, var(--encre) 9%, transparent), color-mix(in srgb, var(--encre) 2%, transparent) 55%),
+    color-mix(in srgb, var(--fond) 55%, transparent);
+  backdrop-filter: blur(26px) saturate(160%);
+  -webkit-backdrop-filter: blur(26px) saturate(160%);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--encre) 14%, transparent),
+    0 30px 60px -28px rgba(0, 0, 0, 0.75),
+    0 0 0 1px color-mix(in srgb, var(--or) 6%, transparent);
+}
+[data-theme="light"] .accueil nav[aria-label="Entrer"] .verre {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.7));
+  box-shadow:
+    inset 0 1px 0 #fff,
+    0 30px 60px -30px rgba(13, 22, 64, 0.35);
+}
+/* Le serti : un filet d'or en dégradé, toujours présent. */
+.accueil nav[aria-label="Entrer"] .verre::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 1px;
+  background: var(--lisere);
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+/* Un reflet de lumière traverse la carte au survol. */
+.accueil nav[aria-label="Entrer"] .verre .carte-reflet {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border-radius: inherit;
+  overflow: hidden;
+  pointer-events: none;
+}
+.accueil nav[aria-label="Entrer"] .verre .carte-reflet::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -60%;
+  width: 40%;
+  height: 200%;
+  rotate: 20deg;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--or-clair) 22%, transparent), transparent);
+  translate: 0 0;
+  transition: translate 1.1s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.accueil nav[aria-label="Entrer"] .verre:hover .carte-reflet::before,
+.accueil nav[aria-label="Entrer"] .verre:focus-visible .carte-reflet::before {
+  translate: 420% 0;
+}
+.accueil nav[aria-label="Entrer"] .verre:hover {
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--encre) 18%, transparent),
+    0 40px 80px -30px rgba(0, 0, 0, 0.85),
+    0 0 50px -10px color-mix(in srgb, var(--or) 35%, transparent);
+}
+.accueil nav[aria-label="Entrer"] .carte-icone {
+  display: grid;
+  box-sizing: content-box;
+  padding: 0.7rem;
+  border-radius: 1rem;
+  background: radial-gradient(circle at 30% 25%, color-mix(in srgb, var(--or) 30%, transparent), color-mix(in srgb, var(--or) 8%, transparent));
+  box-shadow:
+    inset 0 0 0 1px color-mix(in srgb, var(--or) 40%, transparent),
+    0 8px 24px -8px color-mix(in srgb, var(--or) 55%, transparent);
+}
+.accueil nav[aria-label="Entrer"] .verre .font-display {
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+.accueil .carte-entrer {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-top: 1.25rem;
+  padding: 0.6rem 1.15rem 0.6rem 1.25rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sur-or);
+  background: var(--or-feuille);
+  background-size: 250% 100%;
+  background-position: 0% 0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 10px 28px -10px color-mix(in srgb, var(--or) 75%, transparent);
+  transition:
+    background-position 0.9s ease,
+    box-shadow 0.4s ease;
+}
+[data-theme="light"] .accueil .carte-entrer {
+  color: #fff;
+}
+.accueil .carte-entrer svg {
+  transition: translate 0.45s var(--courbe-ressort, ease);
+}
+.accueil .verre:hover .carte-entrer,
+.accueil .verre:focus-visible .carte-entrer {
+  background-position: 100% 0;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 14px 36px -10px color-mix(in srgb, var(--or) 95%, transparent);
+}
+.accueil .verre:hover .carte-entrer svg,
+.accueil .verre:focus-visible .carte-entrer svg {
+  translate: 4px 0;
+}
+
+/* ---------- Les puces : des pastilles de verre au filet d'or ---------- */
+.accueil nav[aria-label="Outils"] {
+  position: relative;
+  z-index: 1;
+  gap: 0.6rem;
+}
+.accueil nav[aria-label="Outils"] .puce-filtre {
+  padding: 0 1.1rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
+  border-color: color-mix(in srgb, var(--or) 18%, var(--trait));
+  background: color-mix(in srgb, var(--fond) 45%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--encre) 8%, transparent);
+}
+.accueil nav[aria-label="Outils"] .puce-filtre svg {
+  color: var(--or);
+  transition: scale 0.35s var(--courbe-ressort, ease);
+}
+.accueil nav[aria-label="Outils"] .puce-filtre:hover,
+.accueil nav[aria-label="Outils"] .puce-filtre:focus-visible {
+  color: var(--encre);
+  border-color: color-mix(in srgb, var(--or) 65%, transparent);
+  background: color-mix(in srgb, var(--or) 10%, color-mix(in srgb, var(--fond) 45%, transparent));
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--encre) 12%, transparent),
+    0 8px 24px -10px color-mix(in srgb, var(--or) 60%, transparent);
+}
+.accueil nav[aria-label="Outils"] .puce-filtre:hover svg {
+  scale: 1.15;
+}
+
+/* ---------- La barre du haut : des boutons sertis ---------- */
+.accueil > .absolute.right-5 > * {
+  border-color: color-mix(in srgb, var(--or) 22%, var(--trait)) !important;
+  background-color: color-mix(in srgb, var(--fond) 50%, transparent) !important;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+/* ---------- L'astrolabe : un halo plus profond ---------- */
+.accueil .astrolabe-scene {
+  filter: drop-shadow(0 0 30px color-mix(in srgb, var(--or) 22%, transparent));
+}
+
+/* ---------- Le pied de page : petites capitales espacées ---------- */
+.accueil .pied-accueil {
+  z-index: 1;
+  padding-bottom: 1.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+/* ---------- Respect du choix « réduire les animations » ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .accueil::before,
+  .accueil .mot-or {
+    animation: none;
+  }
+  .accueil nav[aria-label="Entrer"] .verre .carte-reflet::before {
+    transition: none;
+  }
+}

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { BookOpen, Heart, Lightbulb, MessagesSquare, Network, PenLine, Scale, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Heart, Lightbulb, MessagesSquare, Network, PenLine, Scale, Sparkles } from "lucide-react";
 import { BoutonTheme } from "@/components/BoutonTheme";
 import { BoutonCompte } from "@/components/compte/BoutonCompte";
 import { BoutonRecherche } from "@/components/PaletteRecherche";
@@ -71,6 +71,10 @@ export default async function Accueil({ searchParams }: Props) {
 
       <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-end px-5 pb-10 pt-[46vw] sm:px-8 md:justify-center md:py-16">
         <div className="max-w-xl">
+          <span className="devise apparait" style={delai(0.05)} aria-hidden="true">
+            <span className="devise-losange" />
+            Al-Haqq · La vérité
+          </span>
           <h1 className="titre-lettres text-[clamp(3.25rem,13vw,6.5rem)] font-extrabold">
             <span className="sr-only">HaqqReason</span>
             <Lettres texte="Haqq" />
@@ -94,12 +98,17 @@ export default async function Accueil({ searchParams }: Props) {
               data-portail-sur="Les espaces"
             >
               <span className="carte-lueur" aria-hidden="true" />
+              <span className="carte-reflet" aria-hidden="true" />
               <BookOpen className="carte-icone size-7 text-or" strokeWidth={1.5} aria-hidden="true" />
               <span className="mt-4 block font-display text-xl font-bold">Mode utilisateur</span>
               <span className="mt-1 block text-encre-douce">
                 {googleConfigure()
                   ? "Écrire, apprendre, convertir ses fichiers, lire la bibliothèque. Avec ton compte Google : ton travail te suit partout."
                   : "Écrire, apprendre, convertir ses fichiers, ou lire la bibliothèque. Aucun mot de passe."}
+              </span>
+              <span className="carte-entrer" aria-hidden="true">
+                Entrer
+                <ArrowRight className="size-4" strokeWidth={2.25} />
               </span>
             </Link>
           </nav>
