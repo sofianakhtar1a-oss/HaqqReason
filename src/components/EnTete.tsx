@@ -24,7 +24,7 @@ export function EnTete({
   compte?: boolean;
 }) {
   return (
-    <header className="sans-impression mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-5 sm:px-8">
+    <header className="entete-site sans-impression mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-5 sm:px-8">
       <Logo />
       {/* Sur un téléphone, si les boutons ne tiennent pas à côté du logo (espace créateur), ils passent dessous. */}
       <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
