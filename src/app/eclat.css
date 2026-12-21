@@ -349,6 +349,11 @@
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
+/* Le bouton de pause suit les liens voisins (un bouton n'hérite pas des capitales). */
+.accueil .pied-accueil .pause-scene {
+  font-size: inherit;
+  text-transform: uppercase;
+}
 
 /* =====================================================================
    Le site entier : les mêmes matières, sur les éléments communs.
