@@ -2461,6 +2461,177 @@ a.carte-lien:hover .carte-lien-lecture {
   color: var(--encre);
   user-select: none;
 }
+/* Matrice de comparaison : du vrai texte, en tableau large ou en cartes sur un écran étroit */
+.schema-bloc[data-genre="matrice"] .schema-titre {
+  padding-right: 6rem;
+}
+.schema-image-seule {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.matrice {
+  container: matrice / inline-size;
+  margin-top: 0.9rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.matrice-ligne {
+  display: grid;
+  grid-template-columns: minmax(8.5rem, 1.1fr) repeat(var(--colonnes), minmax(0, 1fr));
+  gap: 0.3rem;
+  margin-top: 0.3rem;
+}
+.matrice-corps[data-colonnes="1"] .matrice-ligne {
+  grid-template-columns: minmax(8.5rem, 1fr) minmax(0, 1.5fr);
+}
+.matrice-ligne > span {
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.7rem;
+}
+.matrice-tete {
+  margin-top: 0;
+  font-weight: 700;
+}
+.matrice-tete[data-seule] {
+  display: none;
+}
+.matrice-tete > span:not(:first-child),
+.matrice-critere {
+  background: color-mix(in srgb, var(--encre) 6%, transparent);
+}
+.matrice-critere {
+  font-weight: 600;
+}
+.matrice-cellule {
+  background: color-mix(in srgb, var(--encre) 3%, transparent);
+}
+.matrice-cellule[data-valeur="oui"] {
+  background: color-mix(in srgb, #2fb48a 13%, transparent);
+}
+.matrice-cellule[data-valeur="non"] {
+  background: color-mix(in srgb, #e05d5d 13%, transparent);
+}
+.matrice-cellule[data-valeur="partiel"] {
+  background: color-mix(in srgb, #e8893a 13%, transparent);
+}
+.matrice-position {
+  display: none;
+}
+.matrice-reponse {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+.matrice-signe {
+  flex-shrink: 0;
+  font-weight: 700;
+}
+.matrice-mot {
+  margin-left: 0.45rem;
+}
+.matrice-cellule[data-valeur="oui"] .matrice-signe {
+  color: color-mix(in srgb, #2fb48a 72%, var(--encre));
+}
+.matrice-cellule[data-valeur="non"] .matrice-signe {
+  color: color-mix(in srgb, #e05d5d 72%, var(--encre));
+}
+.matrice-cellule[data-valeur="partiel"] .matrice-signe {
+  color: color-mix(in srgb, #e8893a 72%, var(--encre));
+}
+@container matrice (max-width: 46rem) {
+  .matrice-corps[data-colonnes="4"] .matrice-tete {
+    display: none;
+  }
+  .matrice-corps[data-colonnes="4"] .matrice-ligne:not(.matrice-tete) {
+    display: block;
+    margin-top: 0.9rem;
+    border-radius: 0.95rem;
+    overflow: hidden;
+    border: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="4"] .matrice-ligne > span {
+    display: block;
+    border-radius: 0;
+  }
+  .matrice-corps[data-colonnes="4"] .matrice-cellule {
+    border-top: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="4"] .matrice-position {
+    display: block;
+    margin-bottom: 0.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--encre-douce);
+  }
+}
+@container matrice (max-width: 40rem) {
+  .matrice-corps[data-colonnes="3"] .matrice-tete {
+    display: none;
+  }
+  .matrice-corps[data-colonnes="3"] .matrice-ligne:not(.matrice-tete) {
+    display: block;
+    margin-top: 0.9rem;
+    border-radius: 0.95rem;
+    overflow: hidden;
+    border: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="3"] .matrice-ligne > span {
+    display: block;
+    border-radius: 0;
+  }
+  .matrice-corps[data-colonnes="3"] .matrice-cellule {
+    border-top: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="3"] .matrice-position {
+    display: block;
+    margin-bottom: 0.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--encre-douce);
+  }
+}
+@container matrice (max-width: 31rem) {
+  .matrice-corps[data-colonnes="2"] .matrice-tete {
+    display: none;
+  }
+  .matrice-corps[data-colonnes="2"] .matrice-ligne:not(.matrice-tete) {
+    display: block;
+    margin-top: 0.9rem;
+    border-radius: 0.95rem;
+    overflow: hidden;
+    border: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="2"] .matrice-ligne > span {
+    display: block;
+    border-radius: 0;
+  }
+  .matrice-corps[data-colonnes="2"] .matrice-cellule {
+    border-top: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="2"] .matrice-position {
+    display: block;
+    margin-bottom: 0.15rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--encre-douce);
+  }
+}
+@container matrice (max-width: 26rem) {
+  .matrice-corps[data-colonnes="1"] .matrice-ligne:not(.matrice-tete) {
+    display: block;
+    margin-top: 0.7rem;
+    border-radius: 0.95rem;
+    overflow: hidden;
+    border: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="1"] .matrice-ligne > span {
+    display: block;
+    border-radius: 0;
+  }
+}
 .schema-etiquette-fond {
   fill: var(--surface);
   stroke: var(--trait);

@@ -453,43 +453,56 @@ const SYMBOLES_MATRICE: Record<string, { s: string; c: string; t: string }> = {
   inconnu: { s: "?", c: "#8a8fa8", t: "Incertain" },
 };
 
+/** Mesures d'une matrice : chaque ligne est assez haute pour que son texte tienne en entier. */
+function mesuresMatrice(d: DonneesSchema) {
+  const critere = 230;
+  const position = Math.max(130, Math.min(380, 620 / Math.max(1, d.positions.length)));
+  const parLigne = Math.max(14, Math.floor((position - 20) / 6.3));
+  const tetes = d.positions.map((p) => couperTexte(p, Math.max(12, Math.floor((position - 16) / 7.6)), 4));
+  const tete = Math.max(56, Math.max(1, ...tetes.map((l) => l.length)) * 18 + 24);
+  let y = tete;
+  const lignes = d.criteres.map((c, i) => {
+    const texte = couperTexte(c, 29, 6);
+    const cellules = d.positions.map((_, j) => {
+      const cellule = d.cellules[i]?.[j];
+      return { signe: cellule ? SYMBOLES_MATRICE[cellule.valeur] : undefined, note: cellule?.note ? couperTexte(cellule.note, parLigne, 9) : [] };
+    });
+    const h = Math.max(46, texte.length * 17 + 20, ...cellules.map((x) => (x.signe ? 24 : 0) + x.note.length * 15.5 + 18));
+    const ligne = { y, h, texte, cellules };
+    y += h;
+    return ligne;
+  });
+  return { critere, position, tetes, tete, lignes, largeur: critere + position * d.positions.length, hauteur: y };
+}
+
 function Matrice({ d }: { d: DonneesSchema }) {
-  const lc = 220;
-  const lp = Math.max(110, Math.min(170, 560 / Math.max(1, d.positions.length)));
-  const ht = 56;
-  const hl = 46;
+  const m = mesuresMatrice(d);
   return (
     <g fontSize={13} fill="currentColor">
-      {d.positions.map((p, j) => (
+      {m.tetes.map((lignes, j) => (
         <g key={j}>
-          <rect x={lc + j * lp} y={0} width={lp} height={ht} fill="currentColor" fillOpacity={0.06} stroke="currentColor" strokeOpacity={0.15} />
-          {texteMultiligne(couperTexte(p, 16, 2), lc + j * lp + lp / 2, ht / 2, 13, true)}
+          <rect x={m.critere + j * m.position} y={0} width={m.position} height={m.tete} fill="currentColor" fillOpacity={0.06} stroke="currentColor" strokeOpacity={0.15} />
+          {texteMultiligne(lignes, m.critere + j * m.position + m.position / 2, m.tete / 2, 13, true)}
         </g>
       ))}
-      {d.criteres.map((c, i) => (
+      {m.lignes.map((ligne, i) => (
         <g key={i}>
-          <rect x={0} y={ht + i * hl} width={lc} height={hl} fill="currentColor" fillOpacity={i % 2 ? 0.03 : 0.06} stroke="currentColor" strokeOpacity={0.15} />
-          {texteMultiligne(couperTexte(c, 28, 2), 12, ht + i * hl + hl / 2, 13, false, "start")}
-          {d.positions.map((_, j) => {
-            const cel = d.cellules[i]?.[j];
-            const sym = cel ? SYMBOLES_MATRICE[cel.valeur] : undefined;
-            const x = lc + j * lp + lp / 2;
-            const y = ht + i * hl + hl / 2;
+          <rect x={0} y={ligne.y} width={m.critere} height={ligne.h} fill="currentColor" fillOpacity={i % 2 ? 0.03 : 0.06} stroke="currentColor" strokeOpacity={0.15} />
+          {texteMultiligne(ligne.texte, 12, ligne.y + ligne.h / 2, 13, false, "start")}
+          {ligne.cellules.map((c, j) => {
+            const x = m.critere + j * m.position + m.position / 2;
+            const milieu = ligne.y + ligne.h / 2;
+            const hautNote = c.note.length * 15.5;
             return (
               <g key={j}>
-                <rect x={lc + j * lp} y={ht + i * hl} width={lp} height={hl} fill={sym ? sym.c : "transparent"} fillOpacity={sym ? 0.1 : 0} stroke="currentColor" strokeOpacity={0.15} />
-                {sym && (
-                  <text x={x} y={cel?.note ? y - 8 : y} textAnchor="middle" dominantBaseline="central" fontSize={18} fontWeight={700} fill={sym.c}>
-                    {sym.s}
-                    <title>{sym.t}</title>
+                <rect x={m.critere + j * m.position} y={ligne.y} width={m.position} height={ligne.h} fill={c.signe ? c.signe.c : "transparent"} fillOpacity={c.signe ? 0.1 : 0} stroke="currentColor" strokeOpacity={0.15} />
+                {c.signe && (
+                  <text x={x} y={c.note.length ? milieu - hautNote / 2 : milieu} textAnchor="middle" dominantBaseline="central" fontSize={18} fontWeight={700} fill={c.signe.c}>
+                    {c.signe.s}
+                    <title>{c.signe.t}</title>
                   </text>
                 )}
-                {cel?.note && (
-                  <text x={x} y={sym ? y + 12 : y} textAnchor="middle" dominantBaseline="central" fontSize={11} fillOpacity={0.8}>
-                    {cel.note.length > 22 ? `${cel.note.slice(0, 21)}…` : cel.note}
-                    <title>{cel.note}</title>
-                  </text>
-                )}
+                {c.note.length > 0 && texteMultiligne(c.note, x, c.signe ? milieu + 12 : milieu, 12)}
               </g>
             );
           })}
@@ -506,7 +519,10 @@ export function cadreDe(d: DonneesSchema, plan?: Plan): { x: number; y: number; 
     return { x: p.minX - MARGE, y: p.minY - MARGE - 14, l: p.maxX - p.minX + 2 * MARGE, h: p.maxY - p.minY + 2 * MARGE + 14 };
   }
   if (d.genre === "venn") return d.ensembles.length >= 3 ? { x: -270, y: -250, l: 540, h: 520 } : { x: -270, y: -200, l: 540, h: 400 };
-  if (d.genre === "matrice") return { x: -10, y: -10, l: 220 + Math.max(110, Math.min(170, 560 / Math.max(1, d.positions.length))) * d.positions.length + 20, h: 56 + 46 * d.criteres.length + 20 };
+  if (d.genre === "matrice") {
+    const m = mesuresMatrice(d);
+    return { x: -10, y: -10, l: m.largeur + 20, h: m.hauteur + 20 };
+  }
   return { x: 0, y: 0, l: L, h: H };
 }
 

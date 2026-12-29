@@ -25,6 +25,8 @@ type Contexte = {
   cites: { ouvrage: string; pages: Set<string> }[];
   notes: string[];
   sources: Record<string, string>[];
+  /** Sources placées à la toute fin du texte : elles ne sont affichées que dans la liste « Sources ». */
+  sourcesFinales: Set<NoeudJSON>;
   titres: number;
   /** Titres de l'article, pour les blocs « table des matières ». */
   sommaire: EntreeSommaire[];
@@ -297,6 +299,7 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
       };
       if (!champs.auteur && !champs.ouvrage) return null;
       ctx.sources.push(champs);
+      if (ctx.sourcesFinales.has(n)) return null;
       const numero = ctx.sources.length;
       return (
         <p key={cle} className="source-bloc" id={`source-${numero}`}>
@@ -515,10 +518,20 @@ function Reference({ auteur, ouvrage, edition, page, lien }: Record<string, stri
   );
 }
 
+/** Sources qui terminent le document (les paragraphes vides ne comptent pas) : inutile de les montrer deux fois. */
+function sourcesDeFin(blocs: NoeudJSON[]): Set<NoeudJSON> {
+  const finales = new Set<NoeudJSON>();
+  for (let i = blocs.length - 1; i >= 0; i--) {
+    if (blocs[i].type === "source") finales.add(blocs[i]);
+    else if (blocs[i].type !== "paragraph" || (blocs[i].content ?? []).length > 0) break;
+  }
+  return finales;
+}
+
 /** Affiche le document, puis les notes et la bibliographie générées automatiquement. */
 export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES }: { document: unknown; liens?: LiensResolus; sources?: DonneesSources }) {
   const racine = document && typeof document === "object" ? (document as NoeudJSON) : { type: "doc" };
-  const ctx: Contexte = { liens, bibliotheque: sources, cites: [], notes: [], sources: [], titres: 0, sommaire: sommaireDuDocument(racine) };
+  const ctx: Contexte = { liens, bibliotheque: sources, cites: [], notes: [], sources: [], sourcesFinales: sourcesDeFin(racine.content ?? []), titres: 0, sommaire: sommaireDuDocument(racine) };
   const corps = (racine.content ?? []).map((n, i) => rendre(n, ctx, 1, `r-${i}`));
 
   return (

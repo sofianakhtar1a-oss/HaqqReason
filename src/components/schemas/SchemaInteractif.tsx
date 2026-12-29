@@ -5,6 +5,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { exporterPdf, exporterPng, exporterSvg } from "@/lib/client/export-schema";
 import { disposer } from "@/lib/schemas/disposition";
 import type { DonneesSchema } from "@/lib/schemas/modele";
+import { MatriceLecture } from "./MatriceLecture";
 import { cadreDe, SvgSchema } from "./SvgSchema";
 
 /** Schéma dans un article, côté lecteur : zoom, déplacement, branches repliables, plein écran, export. */
@@ -19,6 +20,7 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
   const plan = useMemo(() => (donnees.genre === "graphe" ? disposer(donnees, replies) : undefined), [donnees, replies]);
   const cadre = useMemo(() => cadreDe(donnees, plan), [donnees, plan]);
   const interactif = donnees.genre === "graphe";
+  const matrice = donnees.genre === "matrice";
 
   useEffect(() => {
     const el = cadreRef.current;
@@ -49,9 +51,11 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
   return (
     <figure className={`schema-bloc${plein ? " schema-plein-ecran" : ""}`} data-genre={donnees.genre}>
       {donnees.titre && <figcaption className="schema-titre">{donnees.titre}</figcaption>}
+      {matrice && <MatriceLecture d={donnees} />}
       <div
         ref={cadreRef}
-        className={`schema-cadre${interactif ? " schema-deplacable" : ""}`}
+        className={`schema-cadre${interactif ? " schema-deplacable" : ""}${matrice ? " schema-image-seule" : ""}`}
+        aria-hidden={matrice || undefined}
         onPointerDown={(e) => {
           if (!interactif || (e.target as Element).closest("a, .schema-basculer")) return;
           (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
