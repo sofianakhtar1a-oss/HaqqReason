@@ -28,7 +28,10 @@ export type ArticleFonds = {
   contenu: unknown;
 };
 
-export type Fonds = { format: typeof FORMAT_FONDS; version: 1; source: string; titre: string; categories: CategorieFonds[]; articles: ArticleFonds[] };
+/** Deux articles du fonds n'en font plus qu'un : « de » repasse en brouillon, et son adresse mène à « vers ». */
+export type FusionFonds = { de: string; vers: string };
+
+export type Fonds = { format: typeof FORMAT_FONDS; version: 1; source: string; titre: string; categories: CategorieFonds[]; articles: ArticleFonds[]; fusions: FusionFonds[] };
 
 export type BilanFonds = { crees: number; modifies: number; inchanges: number; laisses: string[]; erreurs: string[] };
 export type RetourFonds = { ok: true; bilan: BilanFonds } | { ok: false; message: string };
@@ -45,7 +48,20 @@ export function lireFonds(texte: string): { ok: true; fonds: Fonds } | { ok: fal
   if (!f || f.format !== FORMAT_FONDS || f.version !== 1 || !Array.isArray(f.categories) || !Array.isArray(f.articles) || typeof f.source !== "string") {
     return { ok: false, message: "Ce fichier n'est pas un fonds préparé pour HaqqReason." };
   }
-  return { ok: true, fonds: { format: FORMAT_FONDS, version: 1, source: f.source, titre: typeof f.titre === "string" ? f.titre : f.source, categories: ordonner(f.categories), articles: f.articles } };
+  return {
+    ok: true,
+    fonds: { format: FORMAT_FONDS, version: 1, source: f.source, titre: typeof f.titre === "string" ? f.titre : f.source, categories: ordonner(f.categories), articles: f.articles, fusions: lireFusions(f.fusions) },
+  };
+}
+
+/** Ne garde que les fusions bien formées, et une seule par article réuni. */
+export function lireFusions(brut: unknown): FusionFonds[] {
+  if (!Array.isArray(brut)) return [];
+  const sortie = new Map<string, FusionFonds>();
+  for (const x of brut as Partial<FusionFonds>[]) {
+    if (typeof x?.de === "string" && typeof x.vers === "string" && x.de && x.vers && x.de !== x.vers) sortie.set(x.de, { de: x.de, vers: x.vers });
+  }
+  return [...sortie.values()];
 }
 
 /** Parents avant enfants. */

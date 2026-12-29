@@ -6,7 +6,7 @@ import { journaliser } from "@/lib/audit";
 import { nettoyerDocument } from "@/lib/document-schema";
 import { champsRecherche, creerVersion, enregistrerEtiquettes, majLiens, majSens } from "@/lib/ecriture-articles";
 import { validerDocument } from "@/lib/editeur/validation-serveur";
-import type { ArticleFonds, BilanFonds, CategorieFonds, RetourFonds } from "@/lib/fonds";
+import { lireFusions, type ArticleFonds, type BilanFonds, type CategorieFonds, type FusionFonds, type RetourFonds } from "@/lib/fonds";
 import { estIcone } from "@/lib/icones";
 import { sessionCreateur } from "@/lib/session";
 import { dbAdmin } from "@/lib/supabase";
@@ -16,16 +16,19 @@ import { cleEtiquette, estUuid, LIMITES, ligne, slugifier } from "@/lib/validati
  * Import d'un « fonds » : un fichier privé, préparé hors du site, qui contient des catégories et des
  * articles déjà mis en page avec les blocs de HaqqReason.
  *
- * Trois règles :
+ * Quatre règles :
  *  - rien de ce que le créateur a écrit n'est touché : un article qui porte déjà ce titre à cet endroit
  *    est laissé tel quel, et un article importé puis corrigé à la main n'est plus jamais remplacé ;
  *  - importer deux fois le même fichier ne crée aucun doublon : un registre garde le lien entre la clé
  *    de chaque élément du fichier et son identifiant dans la base ;
+ *  - deux articles du fonds réunis en un seul : l'ancien repasse en brouillon (il n'est jamais effacé) et son
+ *    adresse conduit au nouveau ;
  *  - tout est revérifié ici, comme pour un article venu de l'éditeur.
  */
 
 type Entree = { id: string; e: string };
-type Registre = { categories: Record<string, Entree>; articles: Record<string, Entree> };
+/** « fusions » : identifiant de l'article réuni vers identifiant de celui qui le contient désormais. */
+type Registre = { categories: Record<string, Entree>; articles: Record<string, Entree>; fusions: Record<string, string> };
 
 const RE_SOURCE = /^[a-z][a-z0-9_]{1,30}$/;
 const RE_CLE = /^[a-z0-9][a-z0-9/_-]{0,119}$/;
@@ -57,7 +60,7 @@ async function lireRegistre(source: string): Promise<Registre> {
   const { data, error } = await dbAdmin().from("reglages").select("valeur").eq("cle", cleRegistre(source)).maybeSingle();
   if (error) throw new Error("Lecture du registre impossible.");
   const v = (data?.valeur ?? {}) as Partial<Registre>;
-  return { categories: { ...(v.categories ?? {}) }, articles: { ...(v.articles ?? {}) } };
+  return { categories: { ...(v.categories ?? {}) }, articles: { ...(v.articles ?? {}) }, fusions: { ...(v.fusions ?? {}) } };
 }
 
 async function ecrireRegistre(source: string, registre: Registre): Promise<void> {
@@ -245,6 +248,67 @@ export async function importerArticlesFonds(donnees: { source: string; articles:
     majSens(id, titre, resume, recherche.contenu_texte);
   }
   await base.rpc("nettoyer_etiquettes");
+  try {
+    await ecrireRegistre(source, registre);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+  return { ok: true, bilan };
+}
+
+/**
+ * Réunit des articles : celui qui est devenu inutile repasse en brouillon, et son adresse mène à celui qui le contient.
+ * Rien n'est effacé, et un article corrigé à la main n'est pas touché.
+ */
+export async function fusionnerArticlesFonds(donnees: { source: string; fusions: FusionFonds[] }): Promise<RetourFonds> {
+  if (!(await sessionCreateur())) return EXPIRE;
+  const source = String(donnees.source ?? "");
+  const fusions = lireFusions(donnees.fusions);
+  if (!RE_SOURCE.test(source) || fusions.length > 500) return { ok: false, message: "Liste non reconnue." };
+  const base = dbAdmin();
+  const bilan = nouveauBilan();
+  let registre: Registre;
+  try {
+    registre = await lireRegistre(source);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+
+  for (const { de, vers } of fusions) {
+    const ancien = registre.articles[de];
+    const nouveau = registre.articles[vers];
+    // Jamais importé : il n'y a rien à ranger.
+    if (!ancien) continue;
+    if (!nouveau) {
+      bilan.erreurs.push(`« ${de} » : l'article qui doit le contenir n'est pas encore importé.`);
+      continue;
+    }
+    const [{ data: a }, { data: b }] = await Promise.all([
+      base.from("articles").select("id, titre, resume, contenu, statut, supprime_le").eq("id", ancien.id).maybeSingle(),
+      base.from("articles").select("id, statut, supprime_le").eq("id", nouveau.id).maybeSingle(),
+    ]);
+    if (!a || a.supprime_le) continue;
+    if (!b || b.supprime_le || b.statut !== "publie") {
+      bilan.laisses.push(`« ${a.titre} » : l'article qui doit le contenir n'est pas publié.`);
+      continue;
+    }
+    if (empreinteArticle(a.titre as string, a.resume as string, a.contenu) !== ancien.e) {
+      bilan.laisses.push(`« ${a.titre} » : corrigé à la main, laissé tel quel.`);
+      continue;
+    }
+    if (a.statut === "brouillon" && registre.fusions[ancien.id] === nouveau.id) {
+      bilan.inchanges++;
+      continue;
+    }
+    const { error } = await base.from("articles").update({ statut: "brouillon" }).eq("id", ancien.id);
+    if (error) {
+      bilan.erreurs.push(`« ${a.titre} » : réunion impossible.`);
+      continue;
+    }
+    registre.fusions[ancien.id] = nouveau.id;
+    bilan.modifies++;
+    await journaliser("article_reuni", { id: ancien.id, titre: a.titre, vers: nouveau.id });
+  }
   try {
     await ecrireRegistre(source, registre);
   } catch (e) {

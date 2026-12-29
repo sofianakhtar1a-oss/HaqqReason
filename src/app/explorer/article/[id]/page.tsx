@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ArticleLecture } from "@/components/ArticleLecture";
 import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
 import { ancetres, lireArticle, lireBloc } from "@/lib/content";
+import { articleReuni } from "@/lib/fonds-donnees";
 import { porteJetonCreateur } from "@/lib/session";
 import { DocumentsJoints } from "@/components/DocumentsJoints";
 import { ApportsLecteurs } from "@/components/ApportsLecteurs";
@@ -53,7 +54,12 @@ export default async function PageArticle({
   if (!estUuid(id)) notFound();
   // Un brouillon, un article dans la corbeille ou rangé dans une catégorie cachée est introuvable pour un lecteur.
   const article = await lireArticle(id);
-  if (!article) notFound();
+  if (!article) {
+    // Deux articles réunis en un seul : l'ancienne adresse conduit au nouvel article.
+    const suite = await articleReuni(id);
+    if (suite) redirect(`/explorer/article/${suite}`);
+    notFound();
+  }
 
   const [bloc, chemin, createur, fichiers, liens, retroliens, apports] =
     await Promise.all([

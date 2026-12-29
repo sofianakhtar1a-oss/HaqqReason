@@ -4,7 +4,7 @@ import Link from "next/link";
 import { LibraryBig } from "lucide-react";
 import { useState } from "react";
 import { decouperEnLots, lireFonds, type BilanFonds, type Fonds } from "@/lib/fonds";
-import { importerArticlesFonds, importerCategoriesFonds, terminerFonds } from "./fonds-actions";
+import { fusionnerArticlesFonds, importerArticlesFonds, importerCategoriesFonds, terminerFonds } from "./fonds-actions";
 
 type Phase = "attente" | "pret" | "import" | "fini";
 const VIDE: BilanFonds = { crees: 0, modifies: 0, inchanges: 0, laisses: [], erreurs: [] };
@@ -27,6 +27,7 @@ export function ImporteurFonds() {
   const [fait, setFait] = useState(0);
   const [bilan, setBilan] = useState<BilanFonds>(VIDE);
   const [categories, setCategories] = useState<BilanFonds>(VIDE);
+  const [reunis, setReunis] = useState<BilanFonds>(VIDE);
   const [adresses, setAdresses] = useState<Record<string, string>>({});
 
   async function lire(fichier: File | undefined) {
@@ -41,6 +42,7 @@ export function ImporteurFonds() {
     setMessage("");
     setBilan(VIDE);
     setCategories(VIDE);
+    setReunis(VIDE);
     setAdresses({});
     setPhase("pret");
   }
@@ -70,6 +72,15 @@ export function ImporteurFonds() {
         setBilan(total);
         setFait((x) => x + lot.length);
       }
+      if (fonds.fusions.length > 0) {
+        const f = await fusionnerArticlesFonds({ source: fonds.source, fusions: fonds.fusions });
+        if (!f.ok) {
+          setMessage(f.message);
+          setPhase("pret");
+          return;
+        }
+        setReunis(f.bilan);
+      }
       const fin = await terminerFonds({ source: fonds.source, crees: total.crees, modifies: total.modifies, cles: fonds.articles.map((a) => a.cle) });
       if (fin.ok) setAdresses(fin.adresses);
       setPhase("fini");
@@ -80,8 +91,8 @@ export function ImporteurFonds() {
   }
 
   const nombre = fonds?.articles.length ?? 0;
-  const laisses = [...categories.laisses, ...bilan.laisses];
-  const erreurs = [...categories.erreurs, ...bilan.erreurs];
+  const laisses = [...categories.laisses, ...bilan.laisses, ...reunis.laisses];
+  const erreurs = [...categories.erreurs, ...bilan.erreurs, ...reunis.erreurs];
   return (
     <section className="verre panneau space-y-5" aria-labelledby="titre-fonds">
       <div className="flex items-start gap-4">
@@ -130,6 +141,7 @@ export function ImporteurFonds() {
       {phase === "fini" && (
         <p className="message message-succes" id="bilan-fonds">
           Articles : {bilan.crees} créés, {bilan.modifies} mis à jour, {bilan.inchanges} inchangés. Catégories : {categories.crees} créées, {categories.modifies} mises à jour.
+          {reunis.modifies > 0 && ` Réunis dans un autre article : ${reunis.modifies} (gardés en brouillon).`}
         </p>
       )}
       {laisses.length > 0 && (
