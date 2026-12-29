@@ -2,13 +2,9 @@ import { ArcheBloc } from "@/components/ArcheBloc";
 import { BaseIndisponible } from "@/components/BaseIndisponible";
 import { EnTete } from "@/components/EnTete";
 import { EtoileVide } from "@/components/EtoileVide";
-import { compterCategoriesParBloc, listerBlocs } from "@/lib/content";
+import { contenuDuBloc } from "@/lib/compteurs";
+import { compterArticlesParBloc, compterCategoriesParBloc, listerBlocs } from "@/lib/content";
 import type { Espace } from "@/lib/espaces";
-
-function pied(nombre: number): string {
-  if (nombre === 0) return "Bientôt disponible";
-  return nombre === 1 ? "1 catégorie" : `${nombre} catégories`;
-}
 
 type Props = {
   espace: Espace;
@@ -22,7 +18,8 @@ type Props = {
 
 /** Page d'entrée d'un espace : ses blocs, présentés comme des portes. */
 export async function PorteEspace({ espace, titre, intro, avant, apres }: Props) {
-  const [blocs, compte] = await Promise.all([listerBlocs(espace), compterCategoriesParBloc()]);
+  const [blocs, categories] = await Promise.all([listerBlocs(espace), compterCategoriesParBloc()]);
+  const articles: Record<string, number> = blocs.ok ? await compterArticlesParBloc(blocs.donnees.map((b) => b.id)) : {};
 
   return (
     <>
@@ -42,7 +39,7 @@ export async function PorteEspace({ espace, titre, intro, avant, apres }: Props)
                     titre={bloc.titre}
                     description={bloc.description}
                     accent={bloc.accent}
-                    pied={pied(compte[bloc.id] ?? 0)}
+                    pied={contenuDuBloc(categories[bloc.id] ?? 0, articles[bloc.id] ?? 0)}
                     espace={espace}
                   />
                 </li>

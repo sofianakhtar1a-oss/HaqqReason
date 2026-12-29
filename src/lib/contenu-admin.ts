@@ -1,4 +1,5 @@
 import "server-only";
+import { avecDescendantes, cumulerContenus, type Compteur } from "./compteurs";
 import type { Espace } from "./espaces";
 import { dbAdmin } from "./supabase";
 
@@ -42,7 +43,7 @@ export type ArticleAdmin = ArticleResume & {
   etiquettes: string[];
 };
 
-export type Compteur = { sous_categories: number; articles: number };
+export type { Compteur } from "./compteurs";
 
 export const ARTICLES_PAR_PAGE = 50;
 
@@ -77,17 +78,22 @@ export async function listerCategoriesAdmin(blocId: string, parentId: string | n
   return verifier(await requete.order("ordre").order("created_at"), "Lecture des catégories");
 }
 
+/** Ce que contient chaque catégorie, en comptant aussi les articles de ses sous-catégories (hors corbeille). */
 export async function compterContenusAdmin(ids: string[]): Promise<Map<string, Compteur>> {
-  const resultat = new Map<string, Compteur>();
-  if (ids.length === 0) return resultat;
+  if (ids.length === 0) return new Map();
+  const arbre = verifier(
+    await dbAdmin().from("categories").select("id, parent_id").not("parent_id", "is", null).is("supprime_le", null),
+    "Lecture de l'arborescence",
+  ) as { id: string; parent_id: string | null }[];
   const lignes = verifier(
-    await dbAdmin().rpc("compter_contenus", { p_categories: ids }),
+    await dbAdmin().rpc("compter_contenus", { p_categories: avecDescendantes(ids, arbre) }),
     "Comptage des contenus",
   ) as { categorie_id: string; sous_categories: number; articles: number }[];
+  const directs = new Map<string, Compteur>();
   for (const l of lignes) {
-    resultat.set(l.categorie_id, { sous_categories: Number(l.sous_categories), articles: Number(l.articles) });
+    directs.set(l.categorie_id, { sous_categories: Number(l.sous_categories), articles: Number(l.articles) });
   }
-  return resultat;
+  return cumulerContenus(ids, arbre, directs);
 }
 
 export async function listerArticlesAdmin(categorieId: string, page: number): Promise<{ articles: ArticleResume[]; total: number }> {

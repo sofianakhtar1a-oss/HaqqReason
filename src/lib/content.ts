@@ -1,4 +1,5 @@
 import "server-only";
+import { avecDescendantes, cumulerContenus, type Compteur } from "./compteurs";
 import type { Espace } from "./espaces";
 import { dbPublic } from "./supabase";
 
@@ -78,14 +79,28 @@ export async function listerCategories(blocId: string, parentId: string | null):
   return (data ?? []) as Categorie[];
 }
 
-export async function compterContenus(ids: string[]): Promise<Map<string, { sous_categories: number; articles: number }>> {
-  const resultat = new Map<string, { sous_categories: number; articles: number }>();
-  if (ids.length === 0) return resultat;
-  const { data } = await dbPublic().rpc("compter_contenus", { p_categories: ids });
+/** Ce que contient chaque catégorie, en comptant aussi les articles de ses sous-catégories publiées. */
+export async function compterContenus(ids: string[]): Promise<Map<string, Compteur>> {
+  if (ids.length === 0) return new Map();
+  const { data: branches } = await dbPublic().from("categories").select("id, parent_id").not("parent_id", "is", null);
+  const arbre = (branches ?? []) as { id: string; parent_id: string | null }[];
+  const { data } = await dbPublic().rpc("compter_contenus", { p_categories: avecDescendantes(ids, arbre) });
+  const directs = new Map<string, Compteur>();
   for (const l of (data ?? []) as { categorie_id: string; sous_categories: number; articles: number }[]) {
-    resultat.set(l.categorie_id, { sous_categories: Number(l.sous_categories), articles: Number(l.articles) });
+    directs.set(l.categorie_id, { sous_categories: Number(l.sous_categories), articles: Number(l.articles) });
   }
-  return resultat;
+  return cumulerContenus(ids, arbre, directs);
+}
+
+/** Nombre d'articles publiés, par bloc. */
+export async function compterArticlesParBloc(blocIds: string[]): Promise<Record<string, number>> {
+  const comptes = await Promise.all(
+    blocIds.map(async (id) => {
+      const { count } = await dbPublic().from("articles").select("id", { count: "exact", head: true }).eq("bloc_id", id);
+      return [id, count ?? 0] as const;
+    }),
+  );
+  return Object.fromEntries(comptes);
 }
 
 export async function ancetres(categorieId: string): Promise<{ id: string; titre: string }[]> {
