@@ -7,6 +7,7 @@ import { minutesDeLecture } from "@/lib/document";
 import type { LiensResolus } from "@/lib/liens";
 import { sommaireDuDocument } from "@/lib/sommaire";
 import { BarreLecture } from "./lecture/BarreLecture";
+import { ChercherDansArticle } from "./lecture/ChercherDansArticle";
 import { Sommaire } from "./lecture/Sommaire";
 import { RenduDocument } from "./RenduDocument";
 
@@ -67,6 +68,7 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
           </p>
           {!apercu && <BarreLecture id={id} titre={titre} resume={resume} lienPdf={`/explorer/article/${id}/imprimer`} />}
           {!apercu && <NoterVisite id={id} titre={titre} />}
+          {!apercu && <ChercherDansArticle />}
           {aussiDans.length > 0 && (
             <p className="mt-3 text-sm text-encre-douce">
               Aussi classé dans :{" "}

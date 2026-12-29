@@ -10,8 +10,18 @@ function pied(nombre: number): string {
   return nombre === 1 ? "1 catégorie" : `${nombre} catégories`;
 }
 
+type Props = {
+  espace: Espace;
+  titre: string;
+  intro: string;
+  /** Entre l'introduction et les portes : le champ de recherche. */
+  avant?: React.ReactNode;
+  /** Après les portes : questions pour commencer, index. */
+  apres?: React.ReactNode;
+};
+
 /** Page d'entrée d'un espace : ses blocs, présentés comme des portes. */
-export async function PorteEspace({ espace, titre, intro }: { espace: Espace; titre: string; intro: string }) {
+export async function PorteEspace({ espace, titre, intro, avant, apres }: Props) {
   const [blocs, compte] = await Promise.all([listerBlocs(espace), compterCategoriesParBloc()]);
 
   return (
@@ -20,6 +30,7 @@ export async function PorteEspace({ espace, titre, intro }: { espace: Espace; ti
       <main className="mx-auto w-full max-w-6xl flex-1 px-5 pb-16 pt-6 sm:px-8">
         <h1 className="text-4xl font-extrabold md:text-5xl">{titre}</h1>
         <p className="mt-3 max-w-[56ch] text-lg text-encre-douce">{intro}</p>
+        {avant}
 
         {blocs.ok ? (
           blocs.donnees.length > 0 ? (
@@ -46,6 +57,7 @@ export async function PorteEspace({ espace, titre, intro }: { espace: Espace; ti
         ) : (
           <BaseIndisponible />
         )}
+        {blocs.ok && apres}
       </main>
     </>
   );

@@ -6,6 +6,8 @@ import { BaseIndisponible } from "@/components/BaseIndisponible";
 import { Dossier } from "@/components/Dossier";
 import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
+import { ChampRecherche } from "@/components/recherche/ChampRecherche";
+import { questionsDuBloc } from "@/lib/entrees-donnees";
 import { compterContenus, lireBloc, listerCategories } from "@/lib/content";
 import { porteJetonCreateur } from "@/lib/session";
 import { racineEspace } from "@/lib/espaces";
@@ -35,7 +37,7 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
   if (bloc.donnees.espace === "islam") redirect("/islam");
 
   const [categories, createur] = await Promise.all([listerCategories(bloc.donnees.id, null), porteJetonCreateur()]);
-  const compteurs = await compterContenus(categories.map((c) => c.id));
+  const [compteurs, questions] = await Promise.all([compterContenus(categories.map((c) => c.id)), questionsDuBloc(bloc.donnees.id)]);
 
   return (
     <div data-accent={bloc.donnees.accent} className="flex flex-1 flex-col">
@@ -55,6 +57,7 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
         />
         <h1 className="mt-6 text-4xl font-extrabold text-accent md:text-6xl">{bloc.donnees.titre}</h1>
         <p className="mt-4 max-w-[58ch] text-lg text-encre-douce">{bloc.donnees.description}</p>
+        {categories.length > 0 && <ChampRecherche bloc={{ id: bloc.donnees.id, titre: bloc.donnees.titre }} />}
 
         {categories.length === 0 ? (
           <div className="verre panneau mt-10 max-w-2xl">
@@ -80,6 +83,23 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
               );
             })}
           </ul>
+        )}
+
+        {questions.length > 0 && (
+          <section className="mt-14" aria-labelledby="titre-questions">
+            <h2 id="titre-questions" className="text-2xl font-bold">
+              Commence par une question
+            </h2>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+              {questions.map((q) => (
+                <li key={q.id}>
+                  <Link href={`/explorer/article/${q.id}`} className="carte-article h-full font-semibold">
+                    {q.titre}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
         )}
       </main>
     </div>

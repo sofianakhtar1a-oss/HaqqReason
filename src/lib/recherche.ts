@@ -1,4 +1,6 @@
 import "server-only";
+import { rechercherOccurrences, type BilanOccurrences } from "./occurrences";
+import type { Passage } from "./occurrences-texte";
 import { sessionCreateurVisible } from "./session";
 import { dbAdmin, dbPublic } from "./supabase";
 import { estUuid } from "./validation";
@@ -9,7 +11,8 @@ import { estUuid } from "./validation";
  */
 
 export const TYPES_RECHERCHE = ["article", "document", "dossier", "verset", "hadith", "objection"] as const;
-export const TRIS = ["pertinence", "date", "titre"] as const;
+/** « occurrences » (par défaut) : les articles où les mots cherchés reviennent le plus souvent d'abord. */
+export const TRIS = ["occurrences", "pertinence", "date", "titre"] as const;
 
 export type Criteres = {
   q: string;
@@ -36,7 +39,13 @@ export type Resultat = {
   statut: "publie" | "brouillon";
   date: string;
   approchant: boolean;
+  /** Classement par occurrences : nombre total, nombre par mot cherché, premiers passages. */
+  occurrences?: number;
+  parMot?: { libelle: string; nombre: number }[];
+  passages?: Passage[];
 };
+
+export type ReponseRecherche = { resultats: Resultat[]; total: number; createur: boolean; erreur: boolean; bilan?: BilanOccurrences };
 
 export const PAR_PAGE = 20;
 
@@ -61,15 +70,24 @@ export function lireCriteres(p: URLSearchParams): Criteres {
     depuis: DATE.test(p.get("depuis") ?? "") ? p.get("depuis") : null,
     jusqua: DATE.test(p.get("jusqua") ?? "") ? p.get("jusqua") : null,
     statut: statut === "publie" || statut === "brouillon" ? statut : "tous",
-    tri: (TRIS as readonly string[]).includes(tri ?? "") ? (tri as Criteres["tri"]) : "pertinence",
+    tri: (TRIS as readonly string[]).includes(tri ?? "") ? (tri as Criteres["tri"]) : "occurrences",
     page: Number.isFinite(page) && page >= 1 && page <= 500 ? page : 1,
   };
 }
 
-export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<{ resultats: Resultat[]; total: number; createur: boolean; erreur: boolean }> {
+export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<ReponseRecherche> {
   const createur = (await sessionCreateurVisible()) !== null;
   const vide = !c.q.trim() && c.blocs.length + c.categories.length + c.etiquettes.length === 0 && !c.depuis && !c.jusqua && c.types.length === 0;
   if (vide) return { resultats: [], total: 0, createur, erreur: false };
+
+  if (c.tri === "occurrences" && c.q.trim()) {
+    try {
+      const reponse = await parOccurrences(c, limite, createur);
+      if (reponse) return reponse;
+    } catch {
+      // Lecture des textes impossible : la recherche classique prend le relais.
+    }
+  }
 
   const base = createur ? dbAdmin() : dbPublic();
   const { data, error } = await base.rpc("rechercher", {
@@ -81,7 +99,7 @@ export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<{ resu
     p_depuis: c.depuis,
     p_jusqua: c.jusqua,
     p_brouillons: createur && c.statut !== "publie",
-    p_tri: c.tri,
+    p_tri: c.tri === "occurrences" ? "pertinence" : c.tri,
     p_limite: limite,
     p_decalage: (c.page - 1) * limite,
   });
@@ -90,7 +108,8 @@ export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<{ resu
   let lignes = (data ?? []) as (Omit<Resultat, "chemin"> & { total: number })[];
 
   // Statistique anonyme : les sujets cherchés sans résultat exact indiquent quels articles écrire ensuite.
-  if (!createur && c.page === 1 && c.q.trim().length >= 3 && (lignes.length === 0 || lignes.every((l) => l.approchant))) {
+  const chercheDesArticles = c.types.length === 0 || c.types.includes("article");
+  if (!createur && chercheDesArticles && c.page === 1 && c.q.trim().length >= 3 && (lignes.length === 0 || lignes.every((l) => l.approchant))) {
     const { after } = await import("next/server");
     after(async () => {
       await dbAdmin().rpc("noter_recherche_vide", { p_terme: c.q });
@@ -115,6 +134,34 @@ export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<{ resu
     createur,
     erreur: false,
   };
+}
+
+/**
+ * Articles classés par nombre d'occurrences, suivis des dossiers et des documents qui parlent du sujet.
+ * Rend null quand il n'y a rien à compter (aucun article ne contient le mot) : la recherche classique,
+ * qui tolère les fautes et connaît les synonymes, prend alors le relais.
+ */
+async function parOccurrences(c: Criteres, limite: number, createur: boolean): Promise<ReponseRecherche | null> {
+  const sansArticles = c.types.length > 0 && c.types.every((t) => t === "document" || t === "dossier");
+  if (sansArticles) return null;
+  const trouve = await rechercherOccurrences(c, createur);
+  // Rien ici mais des articles dans un autre bloc : on le dit, au lieu de répondre « aucun résultat ».
+  if (!trouve || (trouve.articles.length === 0 && trouve.bilan.repartition.length === 0)) return null;
+  const { bilan, articles, preparer } = trouve;
+
+  const autresTypes = c.types.length === 0 ? ["dossier", "document"] : c.types.filter((t) => t === "document" || t === "dossier");
+  const debut = (c.page - 1) * limite;
+  const resultats: Resultat[] = preparer(articles.slice(debut, debut + limite));
+  let autres = 0;
+  if (autresTypes.length > 0) {
+    // Les dossiers et les documents viennent après le dernier article.
+    const voulus = limite - resultats.length;
+    const decalage = Math.max(0, debut - articles.length);
+    const suite = await rechercher({ ...c, q: bilan.correction?.apres ?? c.q, tri: "pertinence", types: autresTypes, page: 1 }, Math.min(100, decalage + Math.max(1, voulus)));
+    autres = suite.total;
+    if (voulus > 0) resultats.push(...suite.resultats.slice(decalage, decalage + voulus));
+  }
+  return { resultats, total: articles.length + autres, createur, erreur: false, bilan };
 }
 
 export type ArbreFiltres = {

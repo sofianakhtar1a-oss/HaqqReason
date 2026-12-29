@@ -3,6 +3,7 @@
 import { Check, Focus, Heart, Printer, Share2, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { basculerFavori, EVENEMENT_FAVORIS, lireFavoris } from "@/lib/client/favoris";
+import { BoutonChercherDansArticle } from "./ChercherDansArticle";
 
 type Props = { id: string; titre: string; resume: string; lienPdf: string };
 
@@ -96,6 +97,7 @@ export function BarreLecture({ id, titre, resume, lienPdf }: Props) {
             <Heart className="size-4" aria-hidden="true" fill={favori ? "currentColor" : "none"} />
             {favori ? "Dans mes favoris" : "Ajouter aux favoris"}
           </button>
+          <BoutonChercherDansArticle />
           <button type="button" className="bouton bouton-discret" onClick={() => void partager()}>
             {copie ? <Check className="size-4" aria-hidden="true" /> : <Share2 className="size-4" aria-hidden="true" />}
             {copie ? "Lien copié" : "Partager"}

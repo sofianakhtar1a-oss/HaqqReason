@@ -11,6 +11,7 @@ import "./modules.css";
 import "./finitions.css";
 import "./premium.css";
 import "./eclat.css";
+import "./recherche.css";
 import { BarreVueUtilisateur } from "@/components/compte/BarreVueUtilisateur";
 import { Synchronisation } from "@/components/compte/Synchronisation";
 import { InstallationRequise } from "@/components/InstallationRequise";

@@ -1,0 +1,295 @@
+/* =====================================================================
+   Recherche par occurrences et entrées du module :
+   grand champ d'accueil, cartes de résultats, répartition dans les blocs,
+   barre « chercher dans l'article », questions pour commencer, index A à Z.
+   ===================================================================== */
+
+/* ---------- Le grand champ, à l'entrée du module et des blocs ---------- */
+.champ-accueil {
+  position: relative;
+  max-width: 46rem;
+  margin-top: 2rem;
+}
+.champ-accueil label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.champ-accueil-ligne {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.5rem 0.5rem 1.25rem;
+  border-radius: 1.25rem;
+  border: 1.5px solid color-mix(in srgb, var(--or) 55%, var(--trait));
+  background: var(--surface-forte);
+  box-shadow: 0 1.25rem 3rem -1.75rem color-mix(in srgb, var(--or) 80%, transparent);
+}
+.champ-accueil-ligne:focus-within {
+  border-color: var(--or);
+  outline: 3px solid color-mix(in srgb, var(--or) 35%, transparent);
+}
+.champ-accueil-ligne input {
+  flex: 1;
+  min-width: 0;
+  min-height: 3.25rem;
+  background: transparent;
+  font-size: 1.1875rem;
+  outline: none;
+}
+.champ-accueil-ligne input::placeholder {
+  color: var(--encre-douce);
+}
+.champ-accueil-ligne .bouton {
+  flex-shrink: 0;
+}
+.champ-accueil-liste {
+  position: absolute;
+  z-index: 40;
+  inset-inline: 0;
+  margin-top: 0.5rem;
+  padding: 0.5rem;
+  max-height: min(26rem, 60vh);
+  overflow-y: auto;
+  border-radius: 1.25rem;
+  border: 1px solid var(--trait);
+  background: color-mix(in srgb, var(--fond) 96%, var(--encre) 4%);
+  box-shadow: 0 1.5rem 3rem -1rem rgba(0, 0, 0, 0.45);
+}
+.champ-accueil-liste li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 0.85rem;
+  cursor: pointer;
+}
+.champ-accueil-liste li[data-actif="true"] {
+  background: color-mix(in srgb, var(--or) 16%, transparent);
+}
+
+/* ---------- Une carte de résultat, avec son nombre ---------- */
+.carte-occurrences {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+}
+@media (min-width: 640px) {
+  .carte-occurrences {
+    grid-template-columns: 5.5rem minmax(0, 1fr);
+  }
+}
+.compte-occurrences {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 0.4rem;
+  color: var(--accent);
+  align-content: start;
+}
+.compte-occurrences strong {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.compte-jauge,
+.repartition-jauge {
+  display: block;
+  height: 0.375rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  overflow: hidden;
+}
+.compte-jauge {
+  flex-basis: 100%;
+  margin-top: 0.5rem;
+}
+.compte-jauge > span,
+.repartition-jauge > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+.passage {
+  display: block;
+  padding: 0.35rem 0.75rem;
+  margin-inline: -0.75rem;
+  border-radius: 0.6rem;
+  line-height: 1.6;
+  color: var(--encre-douce);
+}
+.passage:hover,
+.passage:focus-visible {
+  color: var(--encre);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+}
+.passage mark {
+  color: var(--encre);
+  font-weight: 600;
+}
+
+/* ---------- Où sont les occurrences ---------- */
+.repartition {
+  display: grid;
+  gap: 0.75rem;
+}
+@media (min-width: 720px) {
+  .repartition {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.repartition button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  border-radius: 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--trait));
+  background: var(--surface);
+}
+.repartition button:hover,
+.repartition button:focus-visible {
+  border-color: var(--accent);
+}
+.repartition button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
+.repartition-tete {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.repartition-tete strong {
+  color: var(--accent);
+  font-size: 1.125rem;
+}
+.repartition-detail {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--encre-douce);
+}
+
+/* ---------- Chercher dans l'article ---------- */
+.chercher-article {
+  position: fixed;
+  z-index: 55;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  width: min(34rem, calc(100vw - 1.5rem));
+  padding: 0.4rem 0.5rem 0.4rem 1rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--or) 55%, var(--trait));
+  background: color-mix(in srgb, var(--fond) 94%, var(--encre) 6%);
+  box-shadow: 0 1rem 2.5rem -0.75rem rgba(0, 0, 0, 0.55);
+}
+.chercher-article input {
+  flex: 1;
+  min-width: 0;
+  min-height: 2.75rem;
+  background: transparent;
+  outline: none;
+}
+.chercher-article:focus-within {
+  border-color: var(--or);
+}
+.chercher-article-compte {
+  flex-shrink: 0;
+  padding-inline: 0.35rem;
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--encre-douce);
+}
+
+/* ---------- Questions pour commencer ---------- */
+.questions-bloc {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.25rem 1.25rem 1rem;
+  border-radius: 1.5rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 34%, var(--trait));
+  background: var(--surface);
+}
+.questions-bloc h3 {
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+.questions-bloc li a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  margin-inline: -0.75rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.questions-bloc li a:hover,
+.questions-bloc li a:focus-visible {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+/* ---------- Index de A à Z ---------- */
+.alphabet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.alphabet a,
+.alphabet span {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  border: 1px solid var(--trait);
+  background: var(--surface);
+}
+.alphabet a:hover,
+.alphabet a:focus-visible {
+  border-color: var(--or);
+  color: var(--or);
+}
+.alphabet span {
+  opacity: 0.35;
+}
+.index-lettre {
+  break-inside: avoid;
+  scroll-margin-top: 1.5rem;
+  padding-top: 1.5rem;
+}
+.index-lettre h2 {
+  font-size: 1.75rem;
+  color: var(--or);
+}
+.index-lettre li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--trait);
+}
+.index-lettre li a {
+  min-width: 0;
+  text-underline-offset: 4px;
+}
+.index-lettre li a:hover {
+  text-decoration: underline;
+}
+.index-colonnes {
+  columns: 18rem auto;
+  column-gap: 3rem;
+}

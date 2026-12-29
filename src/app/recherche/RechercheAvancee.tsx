@@ -2,6 +2,7 @@
 
 import { Bookmark, Check, ChevronDown, ChevronRight, LoaderCircle, Minus, RotateCcw, Search, Trash2 } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { BilanRecherche, phraseBilan } from "@/components/recherche/BilanRecherche";
 import { ParLeSens, PasTrouve } from "@/components/recherche/ParLeSens";
 import { CarteResultat } from "@/components/ResultatRecherche";
 import {
@@ -12,7 +13,7 @@ import {
   supprimerRechercheSauvegardee,
   type RechercheSauvegardee,
 } from "@/lib/client/recherches-locales";
-import type { ArbreFiltres, Criteres, Resultat } from "@/lib/recherche";
+import type { ArbreFiltres, Criteres, ReponseRecherche } from "@/lib/recherche";
 import { motsDeRequete } from "@/lib/recherche-texte";
 
 /*
@@ -22,7 +23,7 @@ import { motsDeRequete } from "@/lib/recherche-texte";
 
 type Props = {
   criteres: Criteres;
-  premiers: { resultats: Resultat[]; total: number; createur: boolean; erreur: boolean };
+  premiers: ReponseRecherche;
   filtres: ArbreFiltres;
 };
 
@@ -102,6 +103,7 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
   const [tri, setTri] = useState(criteres.tri);
   const [resultats, setResultats] = useState(premiers.resultats);
   const [total, setTotal] = useState(premiers.total);
+  const [bilan, setBilan] = useState(premiers.bilan);
   const [page, setPage] = useState(1);
   const [chargement, setChargement] = useState(false);
   const [erreur, setErreur] = useState(premiers.erreur);
@@ -161,7 +163,7 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
     if (depuis) p.set("depuis", depuis);
     if (jusqua) p.set("jusqua", jusqua);
     if (createur && statut !== "tous") p.set("statut", statut);
-    if (tri !== "pertinence") p.set("tri", tri);
+    if (tri !== "occurrences") p.set("tri", tri);
     return p;
   }, [q, filtres.blocs, etat, descendants, selection, types, etiquettes, depuis, jusqua, createur, statut, tri]);
 
@@ -175,11 +177,12 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
         const p = new URLSearchParams(chaine);
         p.set("page", String(pageVoulue));
         const reponse = await fetch(`/api/recherche?${p.toString()}`);
-        const donnees = (await reponse.json()) as { resultats: Resultat[]; total: number; erreur: boolean };
+        const donnees = (await reponse.json()) as ReponseRecherche;
         if (n !== numero.current) return;
         setErreur(donnees.erreur);
         setResultats((r) => (ajouter ? [...r, ...donnees.resultats] : donnees.resultats));
         setTotal(donnees.total);
+        setBilan(donnees.bilan);
         setPage(pageVoulue);
       } catch {
         if (n === numero.current) setErreur(true);
@@ -219,7 +222,7 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
     const st = p.get("statut");
     setStatut(st === "publie" || st === "brouillon" ? st : "tous");
     const t = p.get("tri");
-    setTri(t === "date" || t === "titre" ? t : "pertinence");
+    setTri(t === "date" || t === "titre" || t === "pertinence" ? t : "occurrences");
   }
 
   function reinitialiser() {
@@ -229,7 +232,13 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
     setDepuis("");
     setJusqua("");
     setStatut("tous");
-    setTri("pertinence");
+    setTri("occurrences");
+  }
+
+  /** Clic sur un bloc de la répartition : ne garder que lui, ou revenir à partout. */
+  function choisirBloc(id: string) {
+    const cle = `bloc:${id}`;
+    setSelection(etat(cle) === "coche" ? new Set() : new Set([cle, ...descendants(cle)]));
   }
 
   const filtresActifs = selection.size + types.length + etiquettes.length + (depuis ? 1 : 0) + (jusqua ? 1 : 0) + (statut !== "tous" ? 1 : 0);
@@ -296,8 +305,8 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
         />
       </form>
       <p className="mt-2 text-sm text-encre-douce">
-        Sans accents ni voyelles arabes si tu veux. Guillemets pour une phrase exacte, un tiret pour exclure un mot (-paul), « OU » pour accepter l&apos;un ou
-        l&apos;autre.
+        Les articles où tes mots reviennent le plus sont en tête. Majuscules, accents et pluriels ne changent rien. Guillemets pour une expression exacte, un
+        tiret pour exclure un mot (-paul), « OU » pour accepter l&apos;un ou l&apos;autre.
       </p>
 
       <div className="mt-8 grid items-start gap-8 lg:grid-cols-[18.5rem_minmax(0,1fr)]">
@@ -501,27 +510,33 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
                 ? "La recherche n'a pas pu aboutir"
                 : !chaine
                   ? "Tape un mot ou choisis un filtre"
-                  : total === 0
-                    ? "Aucun résultat"
-                    : approchants
-                      ? `Aucun résultat exact : ${total} résultat${total > 1 ? "s" : ""} approchant${total > 1 ? "s" : ""}`
-                      : `${total} résultat${total > 1 ? "s" : ""}`}
+                  : bilan
+                    ? phraseBilan(bilan)
+                    : total === 0
+                      ? "Aucun résultat"
+                      : approchants
+                        ? `Aucun résultat exact : ${total} résultat${total > 1 ? "s" : ""} approchant${total > 1 ? "s" : ""}`
+                        : `${total} résultat${total > 1 ? "s" : ""}`}
             </h2>
             <label className="flex items-center gap-2 text-sm">
               Trier par
               <select className="champ !min-h-9 !w-auto !py-1" value={tri} onChange={(e) => setTri(e.target.value as Criteres["tri"])}>
+                <option value="occurrences">Nombre d&apos;occurrences</option>
                 <option value="pertinence">Pertinence</option>
                 <option value="date">Date</option>
                 <option value="titre">Titre</option>
               </select>
             </label>
           </div>
+          {bilan && !erreur && (
+            <BilanRecherche q={bilan.correction?.apres ?? q} bilan={bilan} blocs={filtres.blocs.filter((b) => etat(`bloc:${b.id}`) === "coche").map((b) => b.id)} surMot={setQ} surBloc={choisirBloc} />
+          )}
           {erreur && <p className="message message-erreur mt-4">Vérifie que le fichier 005_recherche.sql a bien été exécuté dans Supabase, puis réessaie.</p>}
-          {chaine && total === 0 && !erreur && !chargement && (
+          {chaine && total === 0 && !bilan && !erreur && !chargement && (
             <p className="mt-3 text-encre-douce">Essaie un mot plus court, retire un filtre, ou vérifie l&apos;orthographe.</p>
           )}
           {/* Quand les mots ne suffisent pas, on cherche par le sens : même sujet, autres mots. */}
-          {q.trim().length >= 3 && !erreur && !chargement && (total === 0 || approchants) && (
+          {q.trim().length >= 3 && !erreur && !chargement && !bilan && (total === 0 || approchants) && (
             <>
               <ParLeSens question={q} actif />
               <PasTrouve question={q} />
@@ -529,7 +544,7 @@ export function RechercheAvancee({ criteres, premiers, filtres }: Props) {
           )}
           <ul className="mt-5 grid gap-3">
             {resultats.map((r) => (
-              <CarteResultat key={`${r.type}-${r.id}-${r.page ?? ""}`} r={r} q={q} mots={mots} createur={createur} />
+              <CarteResultat key={`${r.type}-${r.id}-${r.page ?? ""}`} r={r} q={bilan?.correction?.apres ?? q} mots={mots} createur={createur} maximum={resultats[0]?.occurrences ?? 1} />
             ))}
           </ul>
           {resultats.length < total && (
