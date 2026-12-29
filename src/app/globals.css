@@ -1770,10 +1770,10 @@ kbd {
 }
 .sommaire-flottant {
   position: fixed;
-  top: 7rem;
+  top: 10rem;
   right: calc((100vw - min(72rem, 100vw)) / 2 + 2rem);
   width: 15rem;
-  max-height: calc(100dvh - 9rem);
+  max-height: calc(100dvh - 12rem);
   overflow-y: auto;
 }
 .sommaire-mobile {

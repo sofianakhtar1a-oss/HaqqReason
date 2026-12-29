@@ -10,12 +10,19 @@ export function Sommaire({ entrees }: { entrees: EntreeSommaire[] }) {
   useEffect(() => {
     const titres = entrees.map((e) => document.getElementById(e.id)).filter((x): x is HTMLElement => x !== null);
     if (titres.length === 0) return;
+    // Un titre compte dès qu'il a franchi le premier tiers de l'écran, même s'il est déjà loin au-dessus :
+    // la section en cours est le dernier titre franchi, y compris après un saut ou un défilement rapide.
+    const franchis = new Set<string>();
     const observateur = new IntersectionObserver(
       (vus) => {
-        const visibles = vus.filter((v) => v.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visibles[0]) setActif(visibles[0].target.id);
+        for (const v of vus) {
+          if (v.isIntersecting) franchis.add(v.target.id);
+          else franchis.delete(v.target.id);
+        }
+        const dernier = titres.filter((x) => franchis.has(x.id)).at(-1);
+        setActif((dernier ?? titres[0]).id);
       },
-      { rootMargin: "0px 0px -70% 0px" },
+      { rootMargin: "1000000px 0px -70% 0px" },
     );
     titres.forEach((t) => observateur.observe(t));
     return () => observateur.disconnect();

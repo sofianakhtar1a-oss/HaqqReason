@@ -101,7 +101,8 @@ export default async function PageArticle({
         </EnTete>
       </div>
       <main className="mx-auto w-full max-w-6xl flex-1 px-5 pb-20 pt-4 sm:px-8">
-        <div className="masque-immersif">
+        {/* Le fil d'Ariane garde la largeur du texte : un long titre passe à la ligne au lieu de glisser sous le sommaire. */}
+        <div className="masque-immersif xl:max-w-[48rem]">
           <FilAriane
             etapes={[
               ...etapesBloc(bloc.donnees, "public"),
