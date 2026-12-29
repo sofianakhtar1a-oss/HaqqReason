@@ -35,6 +35,7 @@ const LIBELLES: Record<string, string> = {
   sauvegarde_restauree: "Bibliothèque restaurée depuis une sauvegarde",
   sauvegarde_automatique: "Sauvegarde automatique",
   import_en_masse: "Import de contenus",
+  fonds_importe: "Import d'un fonds préparé",
   mot_de_passe_modules_change: "Mot de passe des modules réservés changé",
   acces_modules_retire: "Accès aux modules réservés retiré à tous les visiteurs",
   modules_fermes: "Modules réservés fermés",

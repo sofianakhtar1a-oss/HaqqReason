@@ -1,23 +1,20 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { after } from "next/server";
 import { redirect } from "next/navigation";
 import { journaliser } from "@/lib/audit";
 import { lireArticleAdmin, lireCategorieAdmin, type Statut } from "@/lib/contenu-admin";
 import { documentVersTexteBrut, documentVide } from "@/lib/document";
-import { textesParType } from "@/lib/document-schema";
+import { champsRecherche, creerVersion, enregistrerEtiquettes, majLiens, majSens } from "@/lib/ecriture-articles";
 import { supprimerObjets } from "@/lib/stockage";
 import { validerDocument } from "@/lib/editeur/validation-serveur";
 import { MODELES_INTEGRES } from "@/lib/modeles-integres";
 import type { EtatFormulaire } from "@/lib/form-state";
 import { estIcone } from "@/lib/icones";
-import { extraireLiens } from "@/lib/liens";
-import { indexerArticle, oublierArticle } from "@/lib/sens/indexation";
-import { enregistrerReferences } from "@/lib/sources-donnees";
+import { oublierArticle } from "@/lib/sens/indexation";
 import { sessionCreateur } from "@/lib/session";
 import { dbAdmin } from "@/lib/supabase";
-import { cleEtiquette, estUuid, LIMITES, ligne, lireEtiquettes, slugifier } from "@/lib/validation";
+import { estUuid, LIMITES, ligne, lireEtiquettes, slugifier } from "@/lib/validation";
 
 /*
  * Toutes les modifications du contenu passent par ce fichier.
@@ -42,38 +39,6 @@ function lireChemins(donnees: unknown): string[] {
   return donnees
     .map((x) => (typeof x === "string" ? x : x && typeof x === "object" ? String(Object.values(x)[0] ?? "") : ""))
     .filter(Boolean);
-}
-
-/** Colonnes utilisées par la recherche, recalculées à chaque enregistrement d'un article. */
-function champsRecherche(contenu: unknown, etiquettes?: string[]) {
-  const types = textesParType(contenu);
-  return {
-    contenu_texte: documentVersTexteBrut(contenu),
-    texte_versets: types.versets,
-    texte_hadiths: types.hadiths,
-    texte_objections: types.objections,
-    ...(etiquettes ? { etiquettes_texte: etiquettes.join(" ") } : {}),
-  };
-}
-
-/** Met à jour la liste des liens [[…]] d'un article (pour les rétroliens et le graphe). */
-async function majLiens(articleId: string, contenu: unknown): Promise<void> {
-  await dbAdmin().rpc("enregistrer_liens", { p_source: articleId, p_cibles: extraireLiens(documentVersTexteBrut(contenu)) });
-  await enregistrerReferences(articleId, contenu);
-}
-
-/**
- * Met à jour la recherche par le sens, APRÈS la réponse : l'enregistrement de l'article
- * ne doit jamais attendre un service extérieur, ni échouer à cause de lui.
- */
-function majSens(articleId: string, titre: string, resume: string, texte: string): void {
-  after(async () => {
-    try {
-      await indexerArticle(articleId, titre, resume, texte);
-    } catch {
-      // Rattrapé au prochain enregistrement ou depuis la page Outils.
-    }
-  });
 }
 
 /** Rafraîchit toutes les pages après une modification (les pages sont rendues à la demande). */
@@ -306,36 +271,12 @@ export async function creerArticle(_: EtatFormulaire, formData: FormData): Promi
   redirect(`/createur/article/${data.id}${champ(formData, "video") === "1" ? "?video=1" : ""}`);
 }
 
-async function enregistrerEtiquettes(articleId: string, noms: string[]): Promise<void> {
-  const base = dbAdmin();
-  await base.from("articles_etiquettes").delete().eq("article_id", articleId);
-  if (noms.length > 0) {
-    const lignes = noms.map((nom) => ({ nom, cle: cleEtiquette(nom) }));
-    await base.from("etiquettes").upsert(lignes, { onConflict: "cle", ignoreDuplicates: true });
-    const { data } = await base.from("etiquettes").select("id").in("cle", lignes.map((l) => l.cle));
-    if (data && data.length > 0) {
-      await base.from("articles_etiquettes").insert(data.map((e) => ({ article_id: articleId, etiquette_id: e.id })));
-    }
-  }
-  await base.rpc("nettoyer_etiquettes");
-}
-
 export type ResultatSauvegarde =
   | { ok: true; misAJour: string; heure: string }
   | { ok: false; message: string; conflit?: boolean; session?: boolean };
 
 /** Intervalle minimal entre deux versions créées automatiquement. */
 const INTERVALLE_VERSION_AUTO_MS = 10 * 60 * 1000;
-/** Nombre de versions conservées par article. */
-const VERSIONS_GARDEES = 200;
-
-async function creerVersion(articleId: string, motif: "automatique" | "enregistrement" | "publication" | "avant-restauration" | "creation") {
-  const { data: article } = await dbAdmin().from("articles").select("titre, resume, contenu, contenu_texte").eq("id", articleId).single();
-  if (!article) return;
-  await dbAdmin().from("versions_articles").insert({ article_id: articleId, motif, ...article });
-  await dbAdmin().rpc("elaguer_versions", { p_article: articleId, p_garder: VERSIONS_GARDEES });
-}
-
 function heureDe(iso: string): string {
   return new Date(iso).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Paris" });
 }

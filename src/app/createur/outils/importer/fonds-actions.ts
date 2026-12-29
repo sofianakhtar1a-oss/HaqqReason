@@ -1,0 +1,277 @@
+"use server";
+
+import { createHash } from "node:crypto";
+import { revalidatePath } from "next/cache";
+import { journaliser } from "@/lib/audit";
+import { nettoyerDocument } from "@/lib/document-schema";
+import { champsRecherche, creerVersion, enregistrerEtiquettes, majLiens, majSens } from "@/lib/ecriture-articles";
+import { validerDocument } from "@/lib/editeur/validation-serveur";
+import type { ArticleFonds, BilanFonds, CategorieFonds, RetourFonds } from "@/lib/fonds";
+import { estIcone } from "@/lib/icones";
+import { sessionCreateur } from "@/lib/session";
+import { dbAdmin } from "@/lib/supabase";
+import { cleEtiquette, estUuid, LIMITES, ligne, slugifier } from "@/lib/validation";
+
+/*
+ * Import d'un « fonds » : un fichier privé, préparé hors du site, qui contient des catégories et des
+ * articles déjà mis en page avec les blocs de HaqqReason.
+ *
+ * Trois règles :
+ *  - rien de ce que le créateur a écrit n'est touché : un article qui porte déjà ce titre à cet endroit
+ *    est laissé tel quel, et un article importé puis corrigé à la main n'est plus jamais remplacé ;
+ *  - importer deux fois le même fichier ne crée aucun doublon : un registre garde le lien entre la clé
+ *    de chaque élément du fichier et son identifiant dans la base ;
+ *  - tout est revérifié ici, comme pour un article venu de l'éditeur.
+ */
+
+type Entree = { id: string; e: string };
+type Registre = { categories: Record<string, Entree>; articles: Record<string, Entree> };
+
+const RE_SOURCE = /^[a-z][a-z0-9_]{1,30}$/;
+const RE_CLE = /^[a-z0-9][a-z0-9/_-]{0,119}$/;
+const EXPIRE = { ok: false as const, message: "Ta session a expiré. Reconnecte-toi, puis relance l'import : ce qui est déjà importé ne sera pas refait." };
+
+const cleRegistre = (source: string) => `module_fonds_${source}`.slice(0, 48);
+
+function empreinte(...morceaux: unknown[]): string {
+  return createHash("sha256").update(JSON.stringify(morceaux)).digest("hex").slice(0, 24);
+}
+
+/** Forme stable d'un contenu (l'ordre des clés d'un JSON relu en base peut changer). */
+function stable(v: unknown): unknown {
+  if (Array.isArray(v)) return v.map(stable);
+  if (v && typeof v === "object") {
+    const o = v as Record<string, unknown>;
+    return Object.fromEntries(
+      Object.keys(o)
+        .sort()
+        .map((k) => [k, stable(o[k])]),
+    );
+  }
+  return v;
+}
+const empreinteArticle = (titre: string, resume: string, contenu: unknown) => empreinte(titre, resume, stable(nettoyerDocument(contenu)));
+const empreinteCategorie = (titre: string, description: string, icone: string) => empreinte(titre, description, icone);
+
+async function lireRegistre(source: string): Promise<Registre> {
+  const { data, error } = await dbAdmin().from("reglages").select("valeur").eq("cle", cleRegistre(source)).maybeSingle();
+  if (error) throw new Error("Lecture du registre impossible.");
+  const v = (data?.valeur ?? {}) as Partial<Registre>;
+  return { categories: { ...(v.categories ?? {}) }, articles: { ...(v.articles ?? {}) } };
+}
+
+async function ecrireRegistre(source: string, registre: Registre): Promise<void> {
+  const { error } = await dbAdmin().from("reglages").upsert({ cle: cleRegistre(source), valeur: registre as never }, { onConflict: "cle" });
+  if (error) throw new Error("Écriture du registre impossible.");
+}
+
+const texte = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
+const entier = (v: unknown) => (typeof v === "number" && Number.isInteger(v) && v >= 0 && v <= 2_000_000_000 ? v : 0);
+const nouveauBilan = (): BilanFonds => ({ crees: 0, modifies: 0, inchanges: 0, laisses: [], erreurs: [] });
+
+/** Crée ou complète les catégories du fonds, parents d'abord. */
+export async function importerCategoriesFonds(donnees: { source: string; categories: CategorieFonds[] }): Promise<RetourFonds> {
+  if (!(await sessionCreateur())) return EXPIRE;
+  const source = String(donnees.source ?? "");
+  if (!RE_SOURCE.test(source) || !Array.isArray(donnees.categories) || donnees.categories.length > 1000) return { ok: false, message: "Fichier non reconnu." };
+  const base = dbAdmin();
+  const { data: blocs } = await base.from("blocs").select("id, slug");
+  const parSlug = new Map((blocs ?? []).map((b) => [b.slug as string, b.id as string]));
+  const bilan = nouveauBilan();
+  let registre: Registre;
+  try {
+    registre = await lireRegistre(source);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+
+  for (const c of donnees.categories) {
+    const cle = String(c?.cle ?? "");
+    const titre = ligne(texte(c?.titre, LIMITES.titreCategorie));
+    const description = texte(c?.description, LIMITES.descriptionCategorie);
+    const icone = estIcone(String(c?.icone ?? "")) ? String(c.icone) : "dossier";
+    const blocId = parSlug.get(String(c?.bloc ?? ""));
+    const parent = c?.parent ? registre.categories[c.parent]?.id : null;
+    if (!RE_CLE.test(cle) || !titre || !blocId || parent === undefined) {
+      bilan.erreurs.push(`Catégorie « ${titre || cle} » : emplacement ou titre invalide.`);
+      continue;
+    }
+    const e = empreinteCategorie(titre, description, icone);
+    const connue = registre.categories[cle];
+    if (connue) {
+      const { data: actuelle } = await base.from("categories").select("id, titre, description, icone, supprime_le").eq("id", connue.id).maybeSingle();
+      if (actuelle?.supprime_le) {
+        bilan.laisses.push(`Catégorie « ${titre} » : dans la corbeille, elle y reste.`);
+        continue;
+      }
+      if (actuelle) {
+        const enBase = empreinteCategorie(actuelle.titre as string, actuelle.description as string, actuelle.icone as string);
+        if (enBase === e || connue.e === "existante") bilan.inchanges++;
+        else if (enBase !== connue.e) bilan.laisses.push(`Catégorie « ${actuelle.titre} » : modifiée à la main.`);
+        else {
+          const { error } = await base.from("categories").update({ titre, slug: slugifier(titre), description, icone, ordre: entier(c.ordre) }).eq("id", connue.id);
+          if (error) bilan.erreurs.push(`Catégorie « ${titre} » : mise à jour impossible.`);
+          else {
+            bilan.modifies++;
+            registre.categories[cle] = { id: connue.id, e };
+          }
+        }
+        continue;
+      }
+    }
+    // Une catégorie du même nom au même endroit existe déjà : on s'y range, sans la modifier.
+    let recherche = base.from("categories").select("id").eq("bloc_id", blocId).eq("titre", titre).is("supprime_le", null);
+    recherche = parent ? recherche.eq("parent_id", parent) : recherche.is("parent_id", null);
+    const { data: jumelles } = await recherche.limit(1);
+    if (jumelles?.[0]) {
+      registre.categories[cle] = { id: jumelles[0].id as string, e: "existante" };
+      bilan.inchanges++;
+      continue;
+    }
+    const { data: creee, error } = await base
+      .from("categories")
+      .insert({ bloc_id: blocId, parent_id: parent, titre, slug: slugifier(titre), description, icone, ordre: entier(c.ordre), statut: "publie" })
+      .select("id")
+      .single();
+    if (error || !creee) bilan.erreurs.push(`Catégorie « ${titre} » : création impossible.`);
+    else {
+      registre.categories[cle] = { id: creee.id as string, e };
+      bilan.crees++;
+    }
+  }
+  try {
+    await ecrireRegistre(source, registre);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+  return { ok: true, bilan };
+}
+
+/** Importe un lot d'articles (les catégories doivent déjà l'être). */
+export async function importerArticlesFonds(donnees: { source: string; articles: ArticleFonds[]; publier: boolean }): Promise<RetourFonds> {
+  if (!(await sessionCreateur())) return EXPIRE;
+  const source = String(donnees.source ?? "");
+  if (!RE_SOURCE.test(source) || !Array.isArray(donnees.articles) || donnees.articles.length > 50) return { ok: false, message: "Lot non reconnu." };
+  const base = dbAdmin();
+  const statut = donnees.publier === true ? "publie" : "brouillon";
+  const bilan = nouveauBilan();
+  let registre: Registre;
+  try {
+    registre = await lireRegistre(source);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+
+  for (const a of donnees.articles) {
+    const cle = String(a?.cle ?? "");
+    const titre = ligne(texte(a?.titre, LIMITES.titreArticle));
+    const resume = texte(a?.resume, LIMITES.resume);
+    const categorieId = registre.categories[String(a?.categorie ?? "")]?.id;
+    if (!RE_CLE.test(cle) || !titre || !estUuid(categorieId)) {
+      bilan.erreurs.push(`« ${titre || cle} » : clé, titre ou catégorie invalide.`);
+      continue;
+    }
+    const valide = validerDocument(a.contenu);
+    if (!valide.ok) {
+      bilan.erreurs.push(`« ${titre} » : mise en page non reconnue.`);
+      continue;
+    }
+    const vues = new Set<string>();
+    const etiquettes: string[] = [];
+    for (const brut of Array.isArray(a.etiquettes) ? a.etiquettes : []) {
+      const nom = ligne(texte(brut, LIMITES.etiquette));
+      if (!nom || vues.has(cleEtiquette(nom)) || etiquettes.length >= LIMITES.etiquettesParArticle) continue;
+      vues.add(cleEtiquette(nom));
+      etiquettes.push(nom);
+    }
+    const recherche = champsRecherche(valide.document, etiquettes);
+    if (recherche.contenu_texte.length > LIMITES.texte) {
+      bilan.erreurs.push(`« ${titre} » : article trop long.`);
+      continue;
+    }
+    const e = empreinteArticle(titre, resume, valide.document);
+    const { data: categorie } = await base.from("categories").select("bloc_id, supprime_le").eq("id", categorieId).maybeSingle();
+    if (!categorie || categorie.supprime_le) {
+      bilan.erreurs.push(`« ${titre} » : sa catégorie n'existe plus.`);
+      continue;
+    }
+    const champs = { bloc_id: categorie.bloc_id as string, categorie_id: categorieId, titre, slug: slugifier(titre), resume, contenu: valide.document, ordre: entier(a.ordre), ...recherche };
+
+    const connu = registre.articles[cle];
+    let id = "";
+    if (connu) {
+      const { data: actuel } = await base.from("articles").select("id, titre, resume, contenu, categorie_id, supprime_le").eq("id", connu.id).maybeSingle();
+      if (actuel?.supprime_le) {
+        bilan.laisses.push(`« ${titre} » : dans la corbeille, il y reste.`);
+        continue;
+      }
+      if (actuel) {
+        const enBase = empreinteArticle(actuel.titre as string, actuel.resume as string, actuel.contenu);
+        if (enBase !== connu.e && enBase !== e) {
+          bilan.laisses.push(`« ${actuel.titre} » : corrigé à la main, laissé tel quel.`);
+          continue;
+        }
+        const { error } = await base.from("articles").update(champs).eq("id", connu.id);
+        if (error) {
+          bilan.erreurs.push(`« ${titre} » : mise à jour impossible.`);
+          continue;
+        }
+        id = connu.id;
+        if (enBase === e) bilan.inchanges++;
+        else {
+          await creerVersion(id, "enregistrement");
+          bilan.modifies++;
+        }
+      }
+    }
+    if (!id) {
+      // Le créateur a déjà un article de ce titre à cet endroit : on n'y touche pas et on n'en crée pas un second.
+      const { data: jumeau } = await base.from("articles").select("id").eq("categorie_id", categorieId).eq("titre", titre).is("supprime_le", null).limit(1);
+      if (jumeau?.[0]) {
+        bilan.laisses.push(`« ${titre} » : un article porte déjà ce titre dans cette catégorie.`);
+        continue;
+      }
+      const { data: cree, error } = await base.from("articles").insert({ ...champs, statut }).select("id").single();
+      if (error || !cree) {
+        bilan.erreurs.push(`« ${titre} » : création impossible.`);
+        continue;
+      }
+      id = cree.id as string;
+      bilan.crees++;
+    }
+    registre.articles[cle] = { id, e };
+    await enregistrerEtiquettes(id, etiquettes, false);
+    await majLiens(id, valide.document);
+    majSens(id, titre, resume, recherche.contenu_texte);
+  }
+  await base.rpc("nettoyer_etiquettes");
+  try {
+    await ecrireRegistre(source, registre);
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+  return { ok: true, bilan };
+}
+
+/** Fin d'import : le site entier est rafraîchi. Rend l'adresse de chaque article, pour contrôle. */
+export async function terminerFonds(donnees: { source: string; crees: number; modifies: number; cles: string[] }): Promise<{ ok: true; adresses: Record<string, string> } | { ok: false; message: string }> {
+  if (!(await sessionCreateur())) return EXPIRE;
+  const source = String(donnees.source ?? "");
+  if (!RE_SOURCE.test(source)) return { ok: false, message: "Fichier non reconnu." };
+  await journaliser("fonds_importe", { source, crees: Number(donnees.crees) || 0, modifies: Number(donnees.modifies) || 0 });
+  revalidatePath("/", "layout");
+  try {
+    const registre = await lireRegistre(source);
+    const cles = new Set((Array.isArray(donnees.cles) ? donnees.cles : []).map(String));
+    return {
+      ok: true,
+      adresses: Object.fromEntries(
+        Object.entries(registre.articles)
+          .filter(([k]) => cles.has(k))
+          .map(([k, v]) => [k, v.id]),
+      ),
+    };
+  } catch (e) {
+    return { ok: false, message: (e as Error).message };
+  }
+}

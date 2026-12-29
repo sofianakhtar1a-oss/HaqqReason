@@ -4,6 +4,7 @@ import { arbreCategories, listerBlocsAdmin } from "@/lib/contenu-admin";
 import { exigerCreateur } from "@/lib/session";
 import { EnTeteCreateur } from "../../_composants/EnTeteCreateur";
 import { Importeur } from "./Importeur";
+import { ImporteurFonds } from "./ImporteurFonds";
 
 export const metadata: Metadata = { title: "Importer des contenus", robots: { index: false } };
 
@@ -34,6 +35,9 @@ export default async function Importer() {
         ) : (
           <Importeur categories={options} />
         )}
+        <div className="mt-6">
+          <ImporteurFonds />
+        </div>
       </main>
     </>
   );

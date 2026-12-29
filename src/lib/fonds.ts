@@ -1,0 +1,85 @@
+/**
+ * Un « fonds » : fichier privé de catégories et d'articles déjà mis en page, importé depuis l'espace créateur
+ * (Outils › Importer). Partagé entre la page (lecture du fichier) et le serveur (enregistrement).
+ */
+export const FORMAT_FONDS = "haqqreason-fonds";
+
+export type CategorieFonds = {
+  /** Identifiant stable dans le fichier : il évite les doublons d'un import à l'autre. */
+  cle: string;
+  /** Adresse du bloc : veracite-de-l-islam, defense-de-l-islam, refutation-des-autres-croyances… */
+  bloc: string;
+  /** Clé de la catégorie parente, ou null à la racine du bloc. */
+  parent: string | null;
+  titre: string;
+  description: string;
+  icone: string;
+  ordre: number;
+};
+
+export type ArticleFonds = {
+  cle: string;
+  categorie: string;
+  titre: string;
+  resume: string;
+  etiquettes: string[];
+  ordre: number;
+  /** Document au format de l'éditeur (voir document-schema.ts). */
+  contenu: unknown;
+};
+
+export type Fonds = { format: typeof FORMAT_FONDS; version: 1; source: string; titre: string; categories: CategorieFonds[]; articles: ArticleFonds[] };
+
+export type BilanFonds = { crees: number; modifies: number; inchanges: number; laisses: string[]; erreurs: string[] };
+export type RetourFonds = { ok: true; bilan: BilanFonds } | { ok: false; message: string };
+
+/** Lit le fichier choisi ; rend un message clair s'il ne convient pas. */
+export function lireFonds(texte: string): { ok: true; fonds: Fonds } | { ok: false; message: string } {
+  let brut: unknown;
+  try {
+    brut = JSON.parse(texte.replace(/^\ufeff/, ""));
+  } catch {
+    return { ok: false, message: "Ce fichier est abîmé : il ne se lit pas." };
+  }
+  const f = brut as Partial<Fonds> | null;
+  if (!f || f.format !== FORMAT_FONDS || f.version !== 1 || !Array.isArray(f.categories) || !Array.isArray(f.articles) || typeof f.source !== "string") {
+    return { ok: false, message: "Ce fichier n'est pas un fonds préparé pour HaqqReason." };
+  }
+  return { ok: true, fonds: { format: FORMAT_FONDS, version: 1, source: f.source, titre: typeof f.titre === "string" ? f.titre : f.source, categories: ordonner(f.categories), articles: f.articles } };
+}
+
+/** Parents avant enfants. */
+export function ordonner(categories: CategorieFonds[]): CategorieFonds[] {
+  const parCle = new Map(categories.map((c) => [c.cle, c]));
+  const vues = new Set<string>();
+  const sortie: CategorieFonds[] = [];
+  const visiter = (c: CategorieFonds, profondeur: number) => {
+    if (vues.has(c.cle) || profondeur > 50) return;
+    const parent = c.parent ? parCle.get(c.parent) : undefined;
+    if (parent) visiter(parent, profondeur + 1);
+    if (vues.has(c.cle)) return;
+    vues.add(c.cle);
+    sortie.push(c);
+  };
+  for (const c of categories) visiter(c, 0);
+  return sortie;
+}
+
+/** Lots d'articles envoyés l'un après l'autre : assez petits pour la limite du serveur (4 Mo). */
+export function decouperEnLots(articles: ArticleFonds[], maxOctets = 1_500_000, maxArticles = 6): ArticleFonds[][] {
+  const lots: ArticleFonds[][] = [];
+  let lot: ArticleFonds[] = [];
+  let poids = 0;
+  for (const a of articles) {
+    const p = JSON.stringify(a).length * 1.2;
+    if (lot.length > 0 && (poids + p > maxOctets || lot.length >= maxArticles)) {
+      lots.push(lot);
+      lot = [];
+      poids = 0;
+    }
+    lot.push(a);
+    poids += p;
+  }
+  if (lot.length > 0) lots.push(lot);
+  return lots;
+}
