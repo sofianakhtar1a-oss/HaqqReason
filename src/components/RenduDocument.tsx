@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from "react";
-import { partiesLien, RE_LIEN_INTERNE, type LiensResolus } from "@/lib/liens";
+import { partiesLien, poserLiens, RE_LIEN_INTERNE, type LiensResolus } from "@/lib/liens";
 import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, libelleDe, lienSur, LIMITES_DOCUMENT, MARQUES, NOEUDS, rencontresDuDocument, sourcesDeFin, type NoeudJSON } from "@/lib/document-schema";
 import type { DonneesLogique } from "@/lib/logique/bloc";
 import { numeroterSources, poserNumeros, type Numeros } from "@/lib/renvois";
@@ -399,7 +399,7 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
       return (
         <SchemaInteractif
           key={cle}
-          donnees={transformerTextes(NOEUDS.schema.donnees(a.donnees) as DonneesSchema, (t) => poserNumeros(t, ctx.numeros.parCle, (numero) => appeler(ctx, numero)))}
+          donnees={transformerTextes(NOEUDS.schema.donnees(a.donnees) as DonneesSchema, (t) => poserLiens(poserNumeros(t, ctx.numeros.parCle, (numero) => appeler(ctx, numero)), ctx.liens))}
           ancre={ctx.ancre}
         />
       );

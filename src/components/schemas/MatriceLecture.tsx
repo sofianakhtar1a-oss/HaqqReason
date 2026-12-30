@@ -1,4 +1,5 @@
 import { TexteRenvois } from "@/components/RenvoiSource";
+import { sansLiens } from "@/lib/liens";
 import { sansRenvois } from "@/lib/renvois";
 import type { DonneesSchema } from "@/lib/schemas/modele";
 
@@ -18,7 +19,7 @@ export function MatriceLecture({ d, ancre }: { d: DonneesSchema; ancre?: string 
   const seule = d.positions.length === 1;
   return (
     <div className="matrice">
-      <div className="matrice-corps" role="table" aria-label={sansRenvois(d.titre) || "Comparaison"} data-colonnes={Math.min(4, d.positions.length)} style={{ "--colonnes": d.positions.length } as React.CSSProperties}>
+      <div className="matrice-corps" role="table" aria-label={sansLiens(sansRenvois(d.titre)) || "Comparaison"} data-colonnes={Math.min(4, d.positions.length)} style={{ "--colonnes": d.positions.length } as React.CSSProperties}>
         <div className="matrice-ligne matrice-tete" role="row" data-seule={seule || undefined}>
           <span role="columnheader">
             <span className="sr-only">Critère</span>
@@ -41,7 +42,7 @@ export function MatriceLecture({ d, ancre }: { d: DonneesSchema; ancre?: string 
                 <span key={j} className="matrice-cellule" role="cell" data-valeur={cellule?.valeur || undefined} data-vide={signe || cellule?.note ? undefined : ""}>
                   {!seule && (
                     <span className="matrice-position" aria-hidden="true">
-                      {sansRenvois(p)}
+                      {sansLiens(sansRenvois(p))}
                     </span>
                   )}
                   <span className="matrice-reponse">

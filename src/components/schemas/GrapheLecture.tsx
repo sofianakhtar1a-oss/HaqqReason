@@ -1,6 +1,7 @@
 import { Maximize2 } from "lucide-react";
 import type { CSSProperties } from "react";
 import { TexteRenvois } from "@/components/RenvoiSource";
+import { sansLiens } from "@/lib/liens";
 import { sansRenvois } from "@/lib/renvois";
 import { ordreDeLecture, type Etape } from "@/lib/schemas/lecture";
 import { hexTeinte, ROLES, type DonneesSchema } from "@/lib/schemas/modele";
@@ -30,10 +31,10 @@ function Carte({ e, fleche, ancre }: { e: Etape; fleche: boolean; ancre?: string
           {e.renvoi && "Retour à : "}
           {cible && !e.renvoi ? (
             <a href={cible} target={n.lien && !n.article ? "_blank" : undefined} rel={n.lien && !n.article ? "noopener noreferrer" : undefined}>
-              {sansRenvois(n.texte)}
+              {sansLiens(sansRenvois(n.texte))}
             </a>
           ) : e.renvoi ? (
-            sansRenvois(n.texte)
+            sansLiens(sansRenvois(n.texte))
           ) : (
             <TexteRenvois texte={n.texte} ancre={ancre} />
           )}

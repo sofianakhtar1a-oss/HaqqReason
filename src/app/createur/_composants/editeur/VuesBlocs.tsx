@@ -8,6 +8,7 @@ import { CarteLien } from "@/components/CarteLien";
 import { LecteurVideo } from "@/components/LecteurVideo";
 import { RenduLogique } from "@/components/logique/RenduLogique";
 import { SvgSchema } from "@/components/schemas/SvgSchema";
+import { sansLiens } from "@/lib/liens";
 import { nettoyerLogique, type DonneesLogique } from "@/lib/logique/bloc";
 import { poserNumeros, renvoisEnExposant } from "@/lib/renvois";
 import { nettoyerSchema, transformerTextes, type DonneesSchema } from "@/lib/schemas/modele";
@@ -42,9 +43,9 @@ export function VueSchema({ node, editor, updateAttributes, selected }: NodeView
   const uid = useId().replace(/:/g, "");
   const [ouvert, setOuvert] = useOuvertureAuto();
   const donnees = nettoyerSchema(enJson(node.attrs.donnees));
-  // Les renvois aux sources ([^cle]) se montrent en petits chiffres, avec le numéro qu'ils auront à la lecture.
+  // Les renvois aux sources ([^cle]) se montrent en petits chiffres, avec le numéro qu'ils auront à la lecture ; les liens [[Titre]], par leur texte.
   const numeros = new Map(sourcesDeLEditeur(editor.state.doc).flatMap((s) => (s.cle ? [[s.cle, s.numero] as const] : [])));
-  const dessin = transformerTextes(donnees, (t) => renvoisEnExposant(poserNumeros(t, numeros, () => 1)));
+  const dessin = transformerTextes(donnees, (t) => sansLiens(renvoisEnExposant(poserNumeros(t, numeros, () => 1))));
   return (
     <NodeViewWrapper className="bloc-atelier" data-selectionne={selected || undefined} data-drag-handle="">
       <div className="bloc-atelier-entete" contentEditable={false}>

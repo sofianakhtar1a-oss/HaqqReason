@@ -1,6 +1,7 @@
 // Vérifie le nettoyage des documents (protection contre l'injection) et le contrôle qualité.
 // Lancer : npm run test:document
 import { controlerDocument, nettoyerDocument, rencontresDuDocument, texteDuDocument } from "../src/lib/document-schema.ts";
+import { morceauxAvecLiens, poserLiens, sansLiens } from "../src/lib/liens";
 import { morceauxAvecRenvois, nouvelleCle, numeroterSources, poserNumeros, renvoisEnExposant } from "../src/lib/renvois.ts";
 
 let echecs = 0;
@@ -106,6 +107,11 @@ const pose = poserNumeros("vu[^gamma], et lu[^absente].", numeros.parCle, (n) =>
 ok("texte nu : la clé devient un numéro, la clé inconnue disparaît", pose === "vu[^3-1], et lu.", pose);
 ok("texte nu : découpé en texte et en numéros", json(morceauxAvecRenvois(pose)) === json(["vu", { numero: 3, rang: 1 }, ", et lu."]));
 ok("dessin : le numéro devient un petit chiffre", renvoisEnExposant("vu[^12-1][^3-2] ici[^cle]") === "vu¹²\u202f³ ici", renvoisEnExposant("vu[^12-1][^3-2] ici[^cle]"));
+const ID = "0f8fad5b-d9cb-469f-a165-70867728950e";
+const lies = poserLiens("Voir [[Sébéos : un témoin]], puis [[Le Coran|ce dossier]] et [[Pas encore écrit]].", { "Sébéos : un témoin": { id: ID, titre: "Sébéos : un témoin" }, "Le Coran": { id: ID, titre: "Le Coran" } });
+ok("texte nu : un lien porte l'article trouvé, un titre sans article ne garde que son texte", lies === `Voir [[@${ID}|Sébéos : un témoin]], puis [[@${ID}|ce dossier]] et Pas encore écrit.`, lies);
+ok("texte nu : découpé en texte et en liens", json(morceauxAvecLiens(lies)) === json(["Voir ", { id: ID, texte: "Sébéos : un témoin" }, ", puis ", { id: ID, texte: "ce dossier" }, " et Pas encore écrit."]));
+ok("dessin : un lien, posé ou non, se réduit à son texte", sansLiens(lies) === "Voir Sébéos : un témoin, puis ce dossier et Pas encore écrit." && sansLiens("[[Le Coran|ce dossier]]") === "ce dossier", sansLiens(lies));
 ok("clé lisible et libre pour une nouvelle source", nouvelleCle("Ibn Kathīr", new Set(["ibn-kathir"])) === "ibn-kathir-2" && nouvelleCle("ʿUmar", new Set()) === "umar");
 
 console.log(echecs === 0 ? "\nTous les tests du format des documents passent." : `\n${echecs} test(s) en échec.`);

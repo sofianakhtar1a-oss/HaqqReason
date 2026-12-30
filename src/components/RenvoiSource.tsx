@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+import { morceauxAvecLiens } from "@/lib/liens";
 import { morceauxAvecRenvois } from "@/lib/renvois";
 
 /*
@@ -14,8 +16,24 @@ export function RenvoiSource({ numero, rang, ancre = "" }: { numero: number; ran
   );
 }
 
-/** Texte nu d'un tableau ou d'un schéma, dont les renvois sont déjà numérotés. */
+/** Texte nu d'un tableau ou d'un schéma, dont les renvois sont déjà numérotés et les liens déjà posés. */
 export function TexteRenvois({ texte, ancre = "" }: { texte: string; ancre?: string }) {
-  if (!texte.includes("[^")) return texte;
-  return morceauxAvecRenvois(texte).map((m, i) => (typeof m === "string" ? m : <RenvoiSource key={i} numero={m.numero} rang={m.rang} ancre={ancre} />));
+  if (!texte.includes("[^") && !texte.includes("[[")) return texte;
+  return morceauxAvecRenvois(texte).map((m, i) =>
+    typeof m === "string" ? (
+      <Fragment key={i}>
+        {morceauxAvecLiens(m).map((l, j) =>
+          typeof l === "string" ? (
+            l
+          ) : (
+            <a key={j} href={`/explorer/article/${l.id}`} className="lien-interne">
+              {l.texte}
+            </a>
+          ),
+        )}
+      </Fragment>
+    ) : (
+      <RenvoiSource key={i} numero={m.numero} rang={m.rang} ancre={ancre} />
+    ),
+  );
 }

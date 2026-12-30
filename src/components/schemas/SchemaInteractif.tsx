@@ -4,6 +4,7 @@ import { Download, Maximize2, Minimize2, Minus, Plus, RotateCcw } from "lucide-r
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { TexteRenvois } from "@/components/RenvoiSource";
 import { exporterPdf, exporterPng, exporterSvg } from "@/lib/client/export-schema";
+import { sansLiens } from "@/lib/liens";
 import { renvoisEnExposant, sansRenvois } from "@/lib/renvois";
 import { disposer } from "@/lib/schemas/disposition";
 import { modeDeLecture } from "@/lib/schemas/lecture";
@@ -21,15 +22,15 @@ export function SchemaInteractif({ donnees, ancre }: { donnees: DonneesSchema; a
   const [menu, setMenu] = useState(false);
   const cadreRef = useRef<HTMLDivElement>(null);
   const pointeurs = useRef(new Map<number, { x: number; y: number }>());
-  // Dans le dessin, rien ne se touche : les renvois aux sources y sont de petits chiffres. Ils s'ouvrent dans la version en texte.
-  const dessin = useMemo(() => transformerTextes(donnees, renvoisEnExposant), [donnees]);
+  // Dans le dessin, rien ne se touche : les renvois aux sources y sont de petits chiffres, et les liens de simples mots. Ils s'ouvrent dans la version en texte.
+  const dessin = useMemo(() => transformerTextes(donnees, (t) => sansLiens(renvoisEnExposant(t))), [donnees]);
   const plan = useMemo(() => (dessin.genre === "graphe" ? disposer(dessin, replies) : undefined), [dessin, replies]);
   const cadre = useMemo(() => cadreDe(dessin, plan), [dessin, plan]);
   const interactif = donnees.genre === "graphe";
   const matrice = donnees.genre === "matrice";
   /* Un grand dessin serait illisible à cette taille : il se lit alors en texte, et s'ouvre en plein écran. */
   const lecture = useMemo(() => modeDeLecture(dessin, cadreDe(dessin).l), [dessin]);
-  const titre = sansRenvois(donnees.titre);
+  const titre = sansLiens(sansRenvois(donnees.titre));
 
   useEffect(() => {
     const el = cadreRef.current;
