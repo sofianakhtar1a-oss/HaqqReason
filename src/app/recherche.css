@@ -294,6 +294,97 @@
   column-gap: 3rem;
 }
 
+.alphabet a[aria-current="page"] {
+  border-color: var(--or);
+  background: var(--or);
+  color: var(--sur-or);
+}
+
+/* ---------- Sources de A à Z : les livres par auteur, les pages en images ---------- */
+.source-auteur {
+  padding-top: 1.5rem;
+}
+.source-auteur h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+.source-ouvrage {
+  border-bottom: 1px solid var(--trait);
+}
+.source-ouvrage summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+.source-ouvrage summary::-webkit-details-marker {
+  display: none;
+}
+.source-ouvrage summary:hover cite {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.source-ouvrage summary:focus-visible {
+  outline: 2px solid var(--or);
+  outline-offset: 3px;
+  border-radius: 0.5rem;
+}
+.source-compte {
+  flex: none;
+  padding: 0.1rem 0.65rem;
+  border: 1px solid var(--trait);
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.source-ouvrage[open] .source-compte {
+  border-color: var(--or);
+}
+.source-ouvrage > ul {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.1rem 0 1rem 1rem;
+  border-left: 2px solid var(--or);
+  margin-bottom: 0.9rem;
+}
+.source-ouvrage > ul a {
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+.source-ouvrage > ul a:hover {
+  text-decoration: underline;
+}
+.images-sources {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  align-items: start;
+  gap: 2rem 1.25rem;
+  margin-top: 1.25rem;
+}
+.images-sources-legende {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+.images-sources li > a:last-child {
+  display: inline-block;
+  margin-top: 0.3rem;
+  color: var(--encre-douce);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-color: var(--trait);
+  text-underline-offset: 4px;
+}
+.images-sources li > a:last-child:hover {
+  color: var(--encre);
+  text-decoration-color: var(--or);
+}
+
 /* ---------- La place des résultats, pendant que l'on compte ---------- */
 .attente-resultat {
   display: block;

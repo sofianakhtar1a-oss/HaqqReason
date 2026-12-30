@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { EnTete } from "@/components/EnTete";
 import { donneesFiltres, lireCriteres, rechercher, type Criteres } from "@/lib/recherche";
@@ -23,6 +24,12 @@ export default async function PageRecherche({ searchParams }: PageProps<"/recher
       <EnTete />
       <main className="mx-auto w-full max-w-7xl flex-1 px-5 pb-16 pt-4 sm:px-8">
         <h1 className="text-4xl font-extrabold md:text-5xl">Recherche</h1>
+        <p className="mt-2 text-encre-douce">
+          Un livre, un auteur, une page en image ?{" "}
+          <Link href="/explorer/sources" className="font-semibold text-encre underline underline-offset-4">
+            Sources académiques de A à Z
+          </Link>
+        </p>
         <Suspense fallback={<RechercheEnCours q={criteres.q} />}>
           <Resultats criteres={criteres} />
         </Suspense>

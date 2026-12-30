@@ -37,9 +37,13 @@ export async function PourCommencer({ espace }: { espace: Espace }) {
           </ul>
         </section>
       )}
-      <p className="mt-10">
+      <p className="mt-10 flex flex-wrap gap-3">
         <Link href="/explorer/sujets" className="bouton bouton-discret">
           Tous les sujets de A à Z
+          <ArrowRight className="size-4" aria-hidden="true" />
+        </Link>
+        <Link href="/explorer/sources" className="bouton bouton-discret">
+          Sources académiques de A à Z
           <ArrowRight className="size-4" aria-hidden="true" />
         </Link>
       </p>

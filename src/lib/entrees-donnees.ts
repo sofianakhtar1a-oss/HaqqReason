@@ -32,7 +32,7 @@ async function lireTout<T>(lire: (debut: number, fin: number) => PromiseLike<{ d
   }
 }
 
-const blocsEtArticles = garder("blocs-et-articles", async (espace: Espace): Promise<{ blocs: LigneBloc[]; articles: LigneArticle[] }> => {
+export const blocsEtArticles = garder("blocs-et-articles", async (espace: Espace): Promise<{ blocs: LigneBloc[]; articles: LigneArticle[] }> => {
   const { data, error } = await dbPublic().from("blocs").select("id, slug, titre, accent").eq("espace", espace).order("ordre");
   if (error) throw new Error("Lecture des blocs impossible.");
   const blocs = (data ?? []) as LigneBloc[];

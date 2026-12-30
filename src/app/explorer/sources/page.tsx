@@ -1,0 +1,253 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Suspense } from "react";
+import { BookOpen, Images, Search } from "lucide-react";
+import { EnTete } from "@/components/EnTete";
+import { FilAriane } from "@/components/FilAriane";
+import { ImagesSources } from "@/components/recherche/ImagesSources";
+import { filtreMots, indexSources, type ImageCitee, type OuvrageCite } from "@/lib/index-sources";
+import { normaliserVite } from "@/lib/occurrences-texte";
+import { insecables } from "@/lib/typographie";
+
+export const metadata: Metadata = { title: "Sources académiques de A à Z" };
+
+type Vue = "livres" | "images";
+type Demande = { vue: Vue; q: string; lettre: string; page: number };
+
+const LETTRES = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ", "#"];
+const LIVRES_AU_PLUS = 150;
+const IMAGES_PAR_PAGE = 48;
+
+function lire(sp: Record<string, string | string[] | undefined>): Demande {
+  const un = (cle: string) => (typeof sp[cle] === "string" ? (sp[cle] as string) : "").trim();
+  const lettre = un("lettre").toUpperCase();
+  return {
+    vue: un("vue") === "images" ? "images" : "livres",
+    q: un("q").slice(0, 80),
+    lettre: LETTRES.includes(lettre) ? lettre : "",
+    page: Math.min(500, Math.max(1, Math.trunc(Number(un("page"))) || 1)),
+  };
+}
+
+function adresse(d: Partial<Demande>): string {
+  const p = new URLSearchParams();
+  if (d.vue === "images") p.set("vue", "images");
+  if (d.q) p.set("q", d.q);
+  if (d.lettre) p.set("lettre", d.lettre);
+  if (d.page && d.page > 1) p.set("page", String(d.page));
+  const s = p.toString();
+  return `/explorer/sources${s ? `?${s}` : ""}`;
+}
+
+const pluriel = (n: number, mot: string) => `${n.toLocaleString("fr-FR")} ${mot}${n > 1 ? "s" : ""}`;
+
+/*
+ * Tout ce que la bibliothèque cite : les livres et les études, classés par auteur, puis les pages montrées en
+ * image. On cherche un nom, un titre ou un mot de la légende ; chaque réponse mène à l'article.
+ */
+export default async function PageSources({ searchParams }: PageProps<"/explorer/sources">) {
+  const d = lire(await searchParams);
+  return (
+    <>
+      <EnTete />
+      <main className="mx-auto w-full max-w-6xl flex-1 px-5 pb-16 pt-4 sm:px-8">
+        <FilAriane
+          etapes={[
+            { href: "/explorer", libelle: "La bibliothèque" },
+            { href: "/explorer/sources", libelle: "Sources académiques" },
+          ]}
+        />
+        <h1 className="mt-6 text-4xl font-extrabold md:text-5xl">Sources académiques de A à Z</h1>
+        <p className="mt-3 max-w-[62ch] text-lg text-encre-douce">
+          Chaque livre, étude ou manuscrit cité dans la bibliothèque, et chaque page montrée en image. Cherche un auteur, un titre ou un sujet : tu arrives à l&apos;article qui s&apos;en sert.
+        </p>
+
+        <form action="/explorer/sources" role="search" className="mt-7 flex flex-wrap gap-3">
+          {d.vue === "images" && <input type="hidden" name="vue" value="images" />}
+          <label className="min-w-0 flex-1 basis-64">
+            <span className="sr-only">Chercher dans les sources</span>
+            <input key={d.q} type="search" name="q" defaultValue={d.q} maxLength={80} className="champ" placeholder={d.vue === "images" ? "Kaldellis, Harran, Jérôme, niqab" : "Hoyland, Ibn Taymiyya, Anatolian Studies"} />
+          </label>
+          <button type="submit" className="bouton bouton-principal">
+            <Search className="size-4" aria-hidden="true" />
+            Chercher
+          </button>
+        </form>
+
+        <Suspense key={adresse(d)} fallback={<Attente />}>
+          <Resultats demande={d} />
+        </Suspense>
+      </main>
+    </>
+  );
+}
+
+function Attente() {
+  return (
+    <div className="mt-8" aria-busy="true">
+      <p role="status" className="text-lg">
+        Je rassemble les sources de tous les articles…
+      </p>
+      <div className="mt-6 grid gap-4" aria-hidden="true">
+        <span className="attente-resultat" />
+        <span className="attente-resultat" />
+        <span className="attente-resultat" />
+      </div>
+    </div>
+  );
+}
+
+async function Resultats({ demande: d }: { demande: Demande }) {
+  const { ouvrages, images } = await indexSources("preuves");
+  const convient = filtreMots(d.q);
+  const livres = d.q ? ouvrages.filter((o) => convient(`${o.auteur} ${o.ouvrage} ${o.edition}`)) : ouvrages;
+  const vues = d.q ? images.filter((i) => convient(`${i.legende} ${i.titre}`)) : images;
+  return (
+    <>
+      <nav className="mt-6 flex flex-wrap gap-2" aria-label="Que chercher">
+        <Link href={adresse({ vue: "livres", q: d.q })} prefetch={false} className={`bouton ${d.vue === "livres" ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "livres" ? "page" : undefined}>
+          <BookOpen className="size-4" aria-hidden="true" />
+          Livres et études ({livres.length.toLocaleString("fr-FR")})
+        </Link>
+        <Link href={adresse({ vue: "images", q: d.q })} prefetch={false} className={`bouton ${d.vue === "images" ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "images" ? "page" : undefined}>
+          <Images className="size-4" aria-hidden="true" />
+          Pages en images ({vues.length.toLocaleString("fr-FR")})
+        </Link>
+      </nav>
+
+      {d.vue === "livres" ? <Livres tous={ouvrages} trouves={livres} demande={d} /> : <Pages vues={vues} demande={d} />}
+
+      {d.q && (
+        <p className="mt-10">
+          <Link href={`/recherche?q=${encodeURIComponent(d.q)}`} className="bouton bouton-discret">
+            <Search className="size-4" aria-hidden="true" />
+            Chercher « {d.q} » dans le texte des articles
+          </Link>
+        </p>
+      )}
+    </>
+  );
+}
+
+function Livres({ tous, trouves, demande: d }: { tous: OuvrageCite[]; trouves: OuvrageCite[]; demande: Demande }) {
+  const presentes = new Set(tous.map((o) => o.lettre));
+  const accueil = !d.q && !d.lettre;
+  const choisis = accueil ? [...tous].sort((a, b) => b.citations.length - a.citations.length).slice(0, 30) : d.q ? trouves : tous.filter((o) => o.lettre === d.lettre);
+  const montres = choisis.slice(0, d.q ? LIVRES_AU_PLUS : choisis.length);
+  // Un même auteur peut être écrit « al-Bukhārī » ou « Al-Bukhārī » : une seule rubrique. Les livres sans auteur ferment la marche.
+  const auteurs = new Map<string, { nom: string; siens: OuvrageCite[] }>();
+  if (!accueil) {
+    for (const o of [...montres.filter((x) => x.auteur), ...montres.filter((x) => !x.auteur)]) {
+      const cle = normaliserVite(o.auteur);
+      const groupe = auteurs.get(cle) ?? { nom: o.auteur || "Sans nom d'auteur", siens: [] };
+      groupe.siens.push(o);
+      auteurs.set(cle, groupe);
+    }
+  }
+  return (
+    <>
+      {!d.q && (
+        <nav className="alphabet mt-6" aria-label="Première lettre du nom de l'auteur">
+          {LETTRES.filter((l) => l !== "#" || presentes.has("#")).map((l) =>
+            presentes.has(l) ? (
+              <Link key={l} href={adresse({ lettre: l })} prefetch={false} aria-current={l === d.lettre ? "page" : undefined}>
+                {l}
+              </Link>
+            ) : (
+              <span key={l} aria-hidden="true">
+                {l}
+              </span>
+            ),
+          )}
+        </nav>
+      )}
+      <p className="mt-6 text-encre-douce" role="status">
+        {accueil
+          ? "Les plus cités. Choisis une lettre, ou cherche un nom."
+          : choisis.length === 0
+            ? "Aucune source ne correspond. Essaie un seul mot, ou le nom de l'auteur sans le prénom."
+            : `${pluriel(choisis.length, "source")}${choisis.length > montres.length ? `, les ${LIVRES_AU_PLUS} premières ici : ajoute un mot pour préciser` : ""}`}
+      </p>
+      {accueil ? (
+        <ul className="mt-3">
+          {montres.map((o) => (
+            <Ouvrage key={o.cle} o={o} avecAuteur />
+          ))}
+        </ul>
+      ) : (
+        <div className="mt-3">
+          {[...auteurs].map(([cle, { nom, siens }]) => (
+            <section key={cle} className="source-auteur">
+              <h2>{insecables(nom)}</h2>
+              <ul>
+                {siens.map((o) => (
+                  <Ouvrage key={o.cle} o={o} />
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      )}
+    </>
+  );
+}
+
+function Ouvrage({ o, avecAuteur = false }: { o: OuvrageCite; avecAuteur?: boolean }) {
+  const articles = new Map<string, { titre: string; pages: string[] }>();
+  for (const c of o.citations) {
+    const a = articles.get(c.id) ?? { titre: c.titre, pages: [] };
+    if (c.page && !a.pages.includes(c.page)) a.pages.push(c.page);
+    articles.set(c.id, a);
+  }
+  return (
+    <li>
+      <details className="source-ouvrage">
+        <summary>
+          <span className="min-w-0">
+            {avecAuteur && o.auteur && <span className="font-bold">{insecables(o.auteur)}, </span>}
+            <cite>{insecables(o.ouvrage || "Sans titre")}</cite>
+            {o.edition && <span className="text-encre-douce"> ({insecables(o.edition)})</span>}
+          </span>
+          <span className="source-compte">{pluriel(articles.size, "article")}</span>
+        </summary>
+        <ul>
+          {[...articles].map(([id, a]) => (
+            <li key={id}>
+              <Link href={`/explorer/article/${id}`}>{insecables(a.titre)}</Link>
+              {a.pages.length > 0 && <span className="text-encre-douce"> : {/^\d/.test(a.pages[0]) ? `p. ${a.pages.join(" ; ")}` : a.pages.join(" ; ")}</span>}
+            </li>
+          ))}
+        </ul>
+      </details>
+    </li>
+  );
+}
+
+function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
+  const pages = Math.max(1, Math.ceil(vues.length / IMAGES_PAR_PAGE));
+  const page = Math.min(d.page, pages);
+  return (
+    <>
+      <p className="mt-6 text-encre-douce" role="status">
+        {vues.length === 0 ? "Aucune image ne correspond. Essaie un seul mot." : `${pluriel(vues.length, "image")}${pages > 1 ? `, page ${page} sur ${pages}` : ""}`}
+      </p>
+      <ImagesSources images={vues.slice((page - 1) * IMAGES_PAR_PAGE, page * IMAGES_PAR_PAGE)} />
+      {pages > 1 && (
+        <nav className="mt-8 flex flex-wrap justify-between gap-3" aria-label="Pages d'images">
+          {page > 1 ? (
+            <Link href={adresse({ vue: "images", q: d.q, page: page - 1 })} prefetch={false} className="bouton bouton-discret">
+              Images précédentes
+            </Link>
+          ) : (
+            <span />
+          )}
+          {page < pages && (
+            <Link href={adresse({ vue: "images", q: d.q, page: page + 1 })} prefetch={false} className="bouton bouton-discret">
+              Images suivantes
+            </Link>
+          )}
+        </nav>
+      )}
+    </>
+  );
+}
