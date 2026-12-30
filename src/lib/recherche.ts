@@ -144,12 +144,15 @@ export async function rechercher(c: Criteres, limite = PAR_PAGE): Promise<Repons
 async function parOccurrences(c: Criteres, limite: number, createur: boolean): Promise<ReponseRecherche | null> {
   const sansArticles = c.types.length > 0 && c.types.every((t) => t === "document" || t === "dossier");
   if (sansArticles) return null;
+  const autresTypes = c.types.length === 0 ? ["dossier", "document"] : c.types.filter((t) => t === "document" || t === "dossier");
+  // Les dossiers et les documents se cherchent pendant que l'on compte dans les articles : les deux attentes ne s'ajoutent pas.
+  const enAvance = autresTypes.length > 0 && c.page === 1 ? rechercher({ ...c, tri: "pertinence", types: autresTypes, page: 1 }, limite) : null;
+  enAvance?.catch(() => {});
   const trouve = await rechercherOccurrences(c, createur);
   // Rien ici mais des articles dans un autre bloc : on le dit, au lieu de répondre « aucun résultat ».
   if (!trouve || (trouve.articles.length === 0 && trouve.bilan.repartition.length === 0)) return null;
   const { bilan, articles, preparer } = trouve;
 
-  const autresTypes = c.types.length === 0 ? ["dossier", "document"] : c.types.filter((t) => t === "document" || t === "dossier");
   const debut = (c.page - 1) * limite;
   const resultats: Resultat[] = preparer(articles.slice(debut, debut + limite));
   let autres = 0;
@@ -157,7 +160,10 @@ async function parOccurrences(c: Criteres, limite: number, createur: boolean): P
     // Les dossiers et les documents viennent après le dernier article.
     const voulus = limite - resultats.length;
     const decalage = Math.max(0, debut - articles.length);
-    const suite = await rechercher({ ...c, q: bilan.correction?.apres ?? c.q, tri: "pertinence", types: autresTypes, page: 1 }, Math.min(100, decalage + Math.max(1, voulus)));
+    const suite =
+      enAvance && !bilan.correction
+        ? await enAvance
+        : await rechercher({ ...c, q: bilan.correction?.apres ?? c.q, tri: "pertinence", types: autresTypes, page: 1 }, Math.min(100, decalage + Math.max(1, voulus)));
     autres = suite.total;
     if (voulus > 0) resultats.push(...suite.resultats.slice(decalage, decalage + voulus));
   }

@@ -64,30 +64,45 @@ async function garderRessources(html) {
   );
 }
 
-async function pageDepuisReseau(requete) {
-  const controle = new AbortController();
-  const delai = setTimeout(() => controle.abort(), 6000);
-  try {
-    const reponse = await fetch(requete, { signal: controle.signal });
-    clearTimeout(delai);
+/* Au bout de ce délai, une page déjà gardée est montrée si le serveur n'a toujours pas répondu. Sans copie, on attend :
+   une page lente n'est pas une page hors connexion, et « Pas de connexion » ne s'affiche que si le réseau échoue vraiment. */
+const PATIENCE = 12000;
+
+async function copieGardee(url) {
+  return (
+    (await caches.match(url, { cacheName: GARDE })) ||
+    (await caches.match(url, { cacheName: PAGES, ignoreSearch: false })) ||
+    (new URL(url).pathname === "/monde" ? await caches.match("/monde", { cacheName: PORTULAN }) : undefined)
+  );
+}
+
+async function garderPage(url, reponse) {
+  const texte = reponse.clone().text();
+  const cache = await caches.open(PAGES);
+  await cache.put(url, reponse);
+  await garderRessources(await texte);
+  await limiter(PAGES, MAX_PAGES);
+}
+
+function pageDepuisReseau(e) {
+  const requete = e.request;
+  const url = requete.url.split("#")[0];
+  const reseau = fetch(requete).then((reponse) => {
+    // La page est rendue tout de suite, au fil de son arrivée ; sa copie se range derrière.
     if (reponse.ok && reponse.type === "basic" && !reponse.redirected) {
-      const copie = reponse.clone();
-      const cache = await caches.open(PAGES);
-      await cache.put(requete.url.split("#")[0], copie.clone());
-      copie.text().then(garderRessources).catch(() => {});
-      limiter(PAGES, MAX_PAGES);
+      const rangement = garderPage(url, reponse.clone()).catch(() => {});
+      try {
+        e.waitUntil(rangement);
+      } catch {
+        // La copie gardée avait déjà été montrée : le rangement se termine quand même.
+      }
     }
     return reponse;
-  } catch {
-    clearTimeout(delai);
-    const url = requete.url.split("#")[0];
-    const garde =
-      (await caches.match(url, { cacheName: GARDE })) ||
-      (await caches.match(url, { cacheName: PAGES, ignoreSearch: false })) ||
-      (new URL(url).pathname === "/monde" ? await caches.match("/monde", { cacheName: PORTULAN }) : undefined);
-    if (garde) return garde;
-    return (await caches.match("/hors-ligne")) || Response.error();
-  }
+  });
+  const secours = new Promise((fin) => setTimeout(() => copieGardee(url).then(fin, () => fin(undefined)), PATIENCE));
+  return Promise.race([reseau, secours])
+    .then((premiere) => premiere || reseau)
+    .catch(async () => (await copieGardee(url)) || (await caches.match("/hors-ligne")) || Response.error());
 }
 
 self.addEventListener("fetch", (e) => {
@@ -142,7 +157,7 @@ self.addEventListener("fetch", (e) => {
   }
 
   if (requete.mode === "navigate" && PUBLIC.test(url.pathname) && !url.searchParams.has("_rsc")) {
-    e.respondWith(pageDepuisReseau(requete));
+    e.respondWith(pageDepuisReseau(e));
   }
 });
 

@@ -52,12 +52,16 @@ type Memoire = {
 };
 
 const nouvelle = (): Memoire => ({ fiches: new Map(), liste: null, enCours: null, vocabulaire: null });
-const memoires = { public: nouvelle(), createur: nouvelle() };
+/* La page de recherche et les routes /api/recherche sont des paquets de code séparés : sans cet objet commun, chacun relirait tous les textes. */
+const commun = globalThis as unknown as { __memoiresOccurrences?: { public: Memoire; createur: Memoire } };
+const memoires = (commun.__memoiresOccurrences ??= { public: nouvelle(), createur: nouvelle() });
 /** Durée pendant laquelle la liste des articles n'est pas relue (une frappe au clavier ne relit pas la base). */
 const FRAICHEUR_MS = { public: 20_000, createur: 3_000 };
 
 const PAQUET = 1000;
 const LOT_TEXTES = 40;
+/** Paquets de textes lus en même temps. */
+const LECTURES = 16;
 
 async function lireTout<T>(lire: (debut: number, fin: number) => PromiseLike<{ data: unknown; error: { message: string } | null }>): Promise<T[]> {
   const lignes: T[] = [];
@@ -101,9 +105,9 @@ async function actualiser(createur: boolean): Promise<void> {
   const manquantes = visibles.filter((l) => memoire.fiches.get(l.id)?.updated_at !== l.updated_at);
   const lots: Legere[][] = [];
   for (let i = 0; i < manquantes.length; i += LOT_TEXTES) lots.push(manquantes.slice(i, i + LOT_TEXTES));
-  for (let i = 0; i < lots.length; i += 6) {
+  for (let i = 0; i < lots.length; i += LECTURES) {
     await Promise.all(
-      lots.slice(i, i + 6).map(async (lot) => {
+      lots.slice(i, i + LECTURES).map(async (lot) => {
         const { data, error } = await base
           .from("articles")
           .select("id, titre, resume, contenu_texte, texte_versets, texte_hadiths, texte_objections")
@@ -250,9 +254,9 @@ export async function rechercherOccurrences(
 
   let comptes = evaluer(requete);
   let correction: BilanOccurrences["correction"] = null;
-  const vocabulaire = vocabulaireDe(memoire);
   // Un mot introuvable est peut-être mal tapé : on essaie le mot existant le plus proche.
   if (comptes.length === 0) {
+    const vocabulaire = vocabulaireDe(memoire);
     let corrigee = c.q;
     for (const t of termesDe(requete)) {
       if (t.mots.length !== 1) continue;
@@ -314,7 +318,7 @@ export async function rechercherOccurrences(
     partiel,
     correction,
     direct,
-    famille: termes.length === 1 ? famille(vocabulaire, termes[0]) : [],
+    famille: termes.length === 1 ? famille(vocabulaireDe(memoire), termes[0]) : [],
     repartition: [...repartition.values()].sort((a, b) => b.occurrences - a.occurrences),
   };
 
