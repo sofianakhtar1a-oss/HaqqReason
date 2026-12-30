@@ -46,6 +46,8 @@ const types = lireTexteTraduit("[latin]\n\n# Titre\n\nTexte\n\n> citation\n\n- u
 verifier("blocs", types.join(" ") === "titre paragraphe citation puces numeros separation tableau note", types);
 const tableau = lireTexteTraduit("| ==vert|a== | b |").blocs[0];
 verifier("couleur dans un tableau", tableau.t === "tableau" && tableau.rangees[0].length === 2, tableau);
+const souligne = lireTexteTraduit("| a | __rouge|b__ | [[bleu|c]] |").blocs[0];
+verifier("souligné et cadre de couleur dans un tableau", souligne.t === "tableau" && souligne.rangees[0].length === 3, souligne);
 const numeros = lireTexteTraduit("12. douze\n13. treize").blocs[0];
 verifier("la liste garde son premier numéro", numeros.t === "numeros" && numeros.debut === 12);
 verifier("texte vide", lireTexteTraduit("").blocs.length === 0 && traductionEnClair("[grec]") === "");

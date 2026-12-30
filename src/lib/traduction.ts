@@ -106,7 +106,7 @@ export function lireTexteTraduit(texte: string): TexteTraduit {
     if (bloc.length === 0) continue;
     const toutes = (re: RegExp) => bloc.every((l) => re.test(l));
     if (bloc.length === 1 && /^-{3,}$/.test(bloc[0])) blocs.push({ t: "separation" });
-    else if (toutes(/^\|.*\|$/)) blocs.push({ t: "tableau", rangees: bloc.map((l) => l.slice(1, -1).split(/(?<!\b(?:jaune|vert|bleu|rose|orange|violet|rouge|turquoise|gris|encre))\|/).map((c) => lire(c.trim()))) });
+    else if (toutes(/^\|.*\|$/)) blocs.push({ t: "tableau", rangees: bloc.map((l) => l.slice(1, -1).split(/(?<!(?:==|__|\[\[)(?:jaune|vert|bleu|rose|orange|violet|rouge|turquoise|gris|encre))\|/).map((c) => lire(c.trim()))) });
     else if (toutes(/^- /)) blocs.push({ t: "puces", debut: 1, lignes: bloc.map((l) => lire(l.slice(2))) });
     else if (toutes(/^\d{1,4}\. /)) blocs.push({ t: "numeros", debut: Number.parseInt(bloc[0], 10), lignes: bloc.map((l) => lire(l.replace(/^\d{1,4}\. /, ""))) });
     else if (toutes(/^> ?/)) blocs.push({ t: "citation", lignes: bloc.map((l) => lire(l.replace(/^> ?/, ""))) });
