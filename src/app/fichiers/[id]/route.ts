@@ -30,7 +30,10 @@ export async function GET(requete: NextRequest, { params }: RouteContext<"/fichi
     return NextResponse.json({ url: lien }, { headers: { "Cache-Control": "private, no-store" } });
   }
   const reponse = NextResponse.redirect(lien, 307);
-  reponse.headers.set("Cache-Control", "private, no-store");
+  // Une image revue dans les minutes qui suivent (galerie, retour en arrière) ne redemande pas de lien :
+  // celui-ci vaut encore. Tout le reste est demandé à chaque fois.
+  const image = String(fichier.type_mime ?? "").startsWith("image/") && !telecharger;
+  reponse.headers.set("Cache-Control", image ? "private, max-age=300" : "private, no-store");
   reponse.headers.set("Referrer-Policy", "no-referrer");
   return reponse;
 }

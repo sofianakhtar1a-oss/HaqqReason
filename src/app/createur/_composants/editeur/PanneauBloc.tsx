@@ -5,7 +5,7 @@ import { NodeSelection } from "@tiptap/pm/state";
 import { useEditorState } from "@tiptap/react";
 import { Plus } from "lucide-react";
 import { useState } from "react";
-import { DEGRES_HADITH, ENCADRES, LARGEURS_IMAGE, lienSur } from "@/lib/document-schema";
+import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, LARGEURS_IMAGE, lienSur } from "@/lib/document-schema";
 import { FAMILLES_SOPHISMES, SOPHISMES, sophismeParCle } from "@/lib/sophismes";
 import { BLOCS } from "./commandes";
 
@@ -27,6 +27,7 @@ const NOMS: Record<string, string> = {
   source: "Source",
   note: "Note de bas de page",
   image: "Image",
+  galerie: "Galerie d'images",
   documentPdf: "Document PDF",
   video: "Vidéo",
   lienCarte: "Carte de lien",
@@ -56,7 +57,7 @@ type Bloc = { type: string; pos: number; attrs: Record<string, unknown> } | null
 
 function blocCourant(editor: Editor): Bloc {
   const { selection } = editor.state;
-  if (selection instanceof NodeSelection && ["source", "note", "image", "documentPdf", "video", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
+  if (selection instanceof NodeSelection && ["source", "note", "image", "galerie", "documentPdf", "video", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
     return { type: selection.node.type.name, pos: selection.from, attrs: { ...selection.node.attrs } };
   }
   const { $from } = selection;
@@ -261,6 +262,38 @@ export function PanneauBloc({ editor }: { editor: Editor }) {
               ))}
             </select>
           </div>
+        </>
+      )}
+
+      {bloc.type === "galerie" && (
+        <>
+          <Champ id="galerie-titre" libelle="Titre de la galerie" valeur={a("titre")} onChange={(v) => modifier({ titre: v.slice(0, 200) })} />
+          <ol className="space-y-4">
+            {imagesDeGalerie(bloc.attrs).map((image, i, toutes) => {
+              const remplacer = (images: typeof toutes) => modifier({ images });
+              return (
+                <li key={image.fichier} className="flex gap-3">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`/fichiers/${image.fichier}`} alt="" loading="lazy" className="h-16 w-20 shrink-0 rounded-lg border border-trait bg-white object-cover object-top" />
+                  <div className="min-w-0 flex-1 space-y-2">
+                    <Champ id={`galerie-legende-${i}`} libelle={`Légende de l'image ${i + 1}`} valeur={image.legende} onChange={(v) => remplacer(toutes.map((x, k) => (k === i ? { ...x, legende: v.slice(0, 300) } : x)))} />
+                    <div className="flex flex-wrap gap-2">
+                      {i > 0 && (
+                        <button type="button" className="bouton bouton-discret !min-h-9 !px-3 !py-1 text-sm" onClick={() => remplacer([...toutes.slice(0, i - 1), image, toutes[i - 1], ...toutes.slice(i + 1)])}>
+                          Avancer
+                        </button>
+                      )}
+                      {toutes.length > 1 && (
+                        <button type="button" className="bouton bouton-discret !min-h-9 !px-3 !py-1 text-sm" onClick={() => remplacer(toutes.filter((_, k) => k !== i))}>
+                          Retirer
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                </li>
+              );
+            })}
+          </ol>
         </>
       )}
 

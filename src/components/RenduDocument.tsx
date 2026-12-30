@@ -1,12 +1,13 @@
 import { Fragment, type ReactNode } from "react";
 import { partiesLien, RE_LIEN_INTERNE, type LiensResolus } from "@/lib/liens";
-import { DEGRES_HADITH, ENCADRES, libelleDe, lienSur, LIMITES_DOCUMENT, MARQUES, NOEUDS, type NoeudJSON } from "@/lib/document-schema";
+import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, libelleDe, lienSur, LIMITES_DOCUMENT, MARQUES, NOEUDS, type NoeudJSON } from "@/lib/document-schema";
 import type { DonneesLogique } from "@/lib/logique/bloc";
 import type { DonneesSchema } from "@/lib/schemas/modele";
 import { sommaireDuDocument, type EntreeSommaire } from "@/lib/sommaire";
 import { sophismeParCle } from "@/lib/sophismes";
 import { localisation, partiesReference, SOURCES_VIDES, statutSource, type DonneesSources, type OuvrageAffiche } from "@/lib/sources";
 import { CarteLien } from "./CarteLien";
+import { Galerie } from "./Galerie";
 import { LecteurVideo } from "./LecteurVideo";
 import { RenduLogique } from "./logique/RenduLogique";
 import { SchemaInteractif } from "./schemas/SchemaInteractif";
@@ -335,6 +336,11 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
           {legende && <figcaption>{legende}</figcaption>}
         </figure>
       );
+    }
+    case "galerie": {
+      const images = imagesDeGalerie(a);
+      if (images.length === 0) return null;
+      return <Galerie key={cle} titre={chaine(NOEUDS.galerie.titre(a.titre))} images={images} />;
     }
     case "video": {
       const fichier = chaine(NOEUDS.video.fichier(a.fichier));

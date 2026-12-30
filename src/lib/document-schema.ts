@@ -119,6 +119,29 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 /** Identifiant d'un fichier ; une valeur invalide devient une chaîne vide (le bloc n'est alors pas affiché). */
 const idFichier: Validateur = (v) => (typeof v === "string" && UUID.test(v) ? v.toLowerCase() : "");
 
+/** Une image d'une galerie : le fichier, sa légende, sa description et ses dimensions (la page réserve sa place). */
+export type ImageGalerie = { fichier: string; legende: string; alt: string; l: number; h: number };
+export const IMAGES_PAR_GALERIE = 400;
+
+const imagesGalerie: Validateur = (v) => {
+  const brut = typeof v === "string" ? lireJson(v) : v;
+  if (!Array.isArray(brut)) return [];
+  const vues = new Set<string>();
+  const propres: ImageGalerie[] = [];
+  for (const x of brut as Record<string, unknown>[]) {
+    const fichier = idFichier(x?.fichier) as string;
+    if (!fichier || vues.has(fichier) || propres.length >= IMAGES_PAR_GALERIE) continue;
+    vues.add(fichier);
+    propres.push({ fichier, legende: texte(300)(x.legende) as string, alt: texte(300)(x.alt) as string, l: entier(0, 20000, 0)(x.l) as number, h: entier(0, 20000, 0)(x.h) as number });
+  }
+  return propres;
+};
+
+/** Les images d'un bloc « galerie », vérifiées. */
+export function imagesDeGalerie(attrs: Record<string, unknown> | undefined): ImageGalerie[] {
+  return imagesGalerie(attrs?.images) as ImageGalerie[];
+}
+
 export const LARGEURS_IMAGE = [
   { cle: "normale", libelle: "Normale" },
   { cle: "large", libelle: "Large" },
@@ -174,6 +197,8 @@ export const NOEUDS: Record<string, Record<string, Validateur>> = {
   source: { auteur: texte(300), ouvrage: texte(400), edition: texte(300), page: texte(60), lien: (v) => lienSur(v) },
   note: { texte: texte(2000) },
   image: { fichier: idFichier, legende: texte(300), alt: texte(300), largeur: enumere(LARGEURS_IMAGE.map((l) => l.cle), "normale") },
+  /** Plusieurs images rangées ensemble (captures, scans) : des vignettes que l'on ouvre en grand. */
+  galerie: { titre: texte(200), images: imagesGalerie },
   documentPdf: { fichier: idFichier, nom: texte(200), page: entier(1, 100000, 1) },
   /** Vidéo envoyée depuis la galerie du téléphone (affiche : image montrée avant la lecture). */
   video: {
@@ -371,6 +396,14 @@ export function texteDuDocument(document: unknown, aere = false): string {
       vider();
       courante = String(n.attrs?.legende ?? n.attrs?.nom ?? "");
       vider();
+      return;
+    }
+    if (n.type === "galerie") {
+      vider();
+      for (const ligne of [n.attrs?.titre, ...imagesDeGalerie(n.attrs).map((i) => i.legende)]) {
+        courante = typeof ligne === "string" ? ligne : "";
+        vider();
+      }
       return;
     }
     if (n.type === "verset" && n.attrs?.reference) {

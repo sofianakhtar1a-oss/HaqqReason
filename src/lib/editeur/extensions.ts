@@ -292,6 +292,45 @@ const Image = Node.create({
   },
 });
 
+/** Galerie : plusieurs images rangées ensemble (captures, scans d'ouvrages). Le lecteur voit des vignettes et les ouvre en grand. */
+const Galerie = Node.create({
+  name: "galerie",
+  group: "block",
+  atom: true,
+  selectable: true,
+  draggable: true,
+  addAttributes() {
+    return {
+      titre: attributData("titre"),
+      images: {
+        default: [],
+        parseHTML: (el: HTMLElement) => {
+          try {
+            const v: unknown = JSON.parse(el.getAttribute("data-images") ?? "[]");
+            return Array.isArray(v) ? v : [];
+          } catch {
+            return [];
+          }
+        },
+        renderHTML: (attrs: Record<string, unknown>) => ({ "data-images": JSON.stringify(attrs.images ?? []) }),
+      },
+    };
+  },
+  parseHTML() {
+    return [{ tag: "div.galerie-bloc" }];
+  },
+  renderHTML({ HTMLAttributes, node }) {
+    const images = (Array.isArray(node.attrs.images) ? (node.attrs.images as Record<string, string>[]) : []).filter((i) => UUID.test(i?.fichier));
+    const titre = String(node.attrs.titre || "Galerie");
+    return [
+      "div",
+      mergeAttributes(HTMLAttributes, { class: "galerie-bloc" }),
+      ["span", { class: "source-libelle" }, `${titre} : ${images.length} image${images.length > 1 ? "s" : ""}`],
+      ["span", { class: "galerie-bloc-vues" }, ...images.slice(0, 12).map((i) => ["img", { src: `/fichiers/${i.fichier}`, alt: i.alt || i.legende || "", loading: "lazy" }])],
+    ];
+  },
+});
+
 /** Saut de page : l'auteur décide lui-même où le papier se termine. */
 const SautPage = Node.create({
   name: "sautPage",
@@ -528,6 +567,7 @@ export function extensionsDocument(): AnyExtension[] {
     Source,
     Note,
     Image,
+    Galerie,
     DocumentPdf,
     Video,
     SautPage,

@@ -10,6 +10,7 @@
  * Module pur : le navigateur prépare les images et les listes, ce module ne fait que réécrire.
  */
 
+import { imagesDeGalerie } from "../document-schema";
 import type { Morceau } from "./bibliotheque";
 
 export type Noeud = { type?: string; text?: string; content?: Noeud[]; attrs?: Record<string, unknown>; marks?: { type: string; attrs?: Record<string, unknown> }[] };
@@ -122,6 +123,8 @@ export function versNeutre(contenu: unknown, d: DonneesNeutre = {}): Noeud {
       return [{ type: "image", attrs: { fichier: image.fichier, alt: image.alt || libelleDessin(n), legende: image.legende ?? (n.type === "carteGeo" ? String(a.titre ?? "") : ""), largeur: "pleine" } }];
     }
     switch (n.type) {
+      case "galerie":
+        return imagesDeGalerie(a).map((i) => ({ type: "image", attrs: { fichier: i.fichier, alt: i.alt || i.legende, legende: i.legende, largeur: "normale" } }));
       case "heading": {
         const niveau = Math.min(4, Math.max(2, Number(a.level) || 2));
         const i = niveau - 2;

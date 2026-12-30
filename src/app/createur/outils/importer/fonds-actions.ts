@@ -3,7 +3,7 @@
 import { createHash } from "node:crypto";
 import { revalidatePath } from "next/cache";
 import { journaliser } from "@/lib/audit";
-import { nettoyerDocument } from "@/lib/document-schema";
+import { imagesDeGalerie, nettoyerDocument, type ImageGalerie, type NoeudJSON } from "@/lib/document-schema";
 import { champsRecherche, creerVersion, enregistrerEtiquettes, majLiens, majSens } from "@/lib/ecriture-articles";
 import { validerDocument } from "@/lib/editeur/validation-serveur";
 import { lireFusions, type ArticleFonds, type BilanFonds, type CategorieFonds, type FusionFonds, type RetourFonds } from "@/lib/fonds";
@@ -66,6 +66,47 @@ async function lireRegistre(source: string): Promise<Registre> {
 async function ecrireRegistre(source: string, registre: Registre): Promise<void> {
   const { error } = await dbAdmin().from("reglages").upsert({ cle: cleRegistre(source), valeur: registre as never }, { onConflict: "cle" });
   if (error) throw new Error("Écriture du registre impossible.");
+}
+
+/** Toutes les images rangées dans les galeries d'un document. */
+function imagesDuDocument(document: NoeudJSON): ImageGalerie[] {
+  const sortie = new Map<string, ImageGalerie>();
+  const parcourir = (n: NoeudJSON) => {
+    if (n.type === "galerie") for (const i of imagesDeGalerie(n.attrs)) sortie.set(i.fichier, i);
+    for (const e of n.content ?? []) parcourir(e);
+  };
+  parcourir(document);
+  return [...sortie.values()];
+}
+
+/**
+ * Inscrit d'avance les images de l'article (état « envoi ») : elles seront envoyées ensuite, dans « Images des
+ * articles importés ». Une image déjà arrivée n'est pas touchée ; une image inscrite que l'article ne montre plus
+ * et qui n'a jamais été envoyée est oubliée.
+ */
+async function inscrireImages(articleId: string, document: NoeudJSON): Promise<void> {
+  const images = imagesDuDocument(document);
+  const base = dbAdmin();
+  const { data } = await base.from("fichiers").select("id").eq("article_id", articleId).eq("etat", "envoi").eq("taille", 0).eq("dans_liste", false);
+  const voulues = new Set(images.map((i) => i.fichier));
+  const oubliees = (data ?? []).map((x) => x.id as string).filter((id) => !voulues.has(id));
+  if (oubliees.length > 0) await base.from("fichiers").delete().in("id", oubliees.slice(0, 500));
+  for (let k = 0; k < images.length; k += 200) {
+    await base.from("fichiers").upsert(
+      images.slice(k, k + 200).map((i) => ({
+        id: i.fichier,
+        article_id: articleId,
+        nom: (i.legende || i.alt || "Image").slice(0, 200),
+        chemin: `article/${articleId}/${i.fichier}.webp`,
+        type_mime: "image/webp",
+        taille: 0,
+        etat: "envoi",
+        dans_liste: false,
+        statut_texte: "non_applicable",
+      })),
+      { onConflict: "id", ignoreDuplicates: true },
+    );
+  }
 }
 
 const texte = (v: unknown, max: number) => (typeof v === "string" ? v.trim().slice(0, max) : "");
@@ -244,6 +285,7 @@ export async function importerArticlesFonds(donnees: { source: string; articles:
     }
     registre.articles[cle] = { id, e };
     await enregistrerEtiquettes(id, etiquettes, false);
+    await inscrireImages(id, valide.document);
     await majLiens(id, valide.document);
     majSens(id, titre, resume, recherche.contenu_texte);
   }

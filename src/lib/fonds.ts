@@ -81,6 +81,17 @@ export function ordonner(categories: CategorieFonds[]): CategorieFonds[] {
   return sortie;
 }
 
+/** Images envoyées ensemble (un lien d'envoi par image). */
+export const LOT_IMAGES = 12;
+
+/*
+ * L'identifiant d'une image de fonds est calculé d'avance : ses 16 premiers caractères sont l'empreinte que
+ * porte le nom de son fichier (« image0-437a4c989e8ca6cf.jpg »), les 16 autres viennent de l'article. Le
+ * navigateur retrouve donc chaque image dans un dossier sans qu'on lui donne de liste.
+ */
+export const cleImageFonds = (id: string): string => id.replaceAll("-", "").slice(0, 16).toLowerCase();
+export const cleNomImage = (nom: string): string => /-([0-9a-f]{16})(?:\.\w+)?$/i.exec(nom)?.[1].toLowerCase() ?? "";
+
 /** Lots d'articles envoyés l'un après l'autre : assez petits pour la limite du serveur (4 Mo). */
 export function decouperEnLots(articles: ArticleFonds[], maxOctets = 1_500_000, maxArticles = 6): ArticleFonds[][] {
   const lots: ArticleFonds[][] = [];
