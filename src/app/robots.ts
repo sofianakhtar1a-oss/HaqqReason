@@ -5,7 +5,7 @@ import { adresseDuSite } from "@/lib/site";
 export default function robots(): MetadataRoute.Robots {
   const site = adresseDuSite();
   return {
-    rules: [{ userAgent: "*", allow: "/", disallow: ["/createur", "/api/", "/fichiers/", "/acces", "/explorer", "/islam", "/graphe", "/recherche", "/debat", "/nouveautes", "/sources"] }],
+    rules: [{ userAgent: "*", allow: "/", disallow: ["/createur", "/api/", "/fichiers/", "/acces", "/explorer", "/islam", "/recherche", "/nouveautes", "/sources"] }],
     sitemap: new URL("/sitemap.xml", site).toString(),
     host: site.origin,
   };

@@ -92,7 +92,7 @@ export const MODELES_INTEGRES: ModeleIntegre[] = [
   },
   {
     cle: "fiche-debat",
-    nom: "Fiche de débat express",
+    nom: "Fiche de réponse rapide",
     description: "Une fiche courte à consulter en quelques secondes pendant une discussion.",
     contenu: {
       type: "doc",

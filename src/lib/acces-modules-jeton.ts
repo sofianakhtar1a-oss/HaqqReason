@@ -37,22 +37,19 @@ export const CONTACT = {
 } as const;
 
 /**
- * Tout ce qui montre le contenu des deux modules réservés, y compris le graphe de connaissances,
- * la recherche, le débat express, les nouveautés, les sources et les fichiers joints aux articles.
+ * Tout ce qui montre le contenu des deux modules réservés, y compris la recherche,
+ * les nouveautés, les sources et les fichiers joints aux articles.
  * (Les catégories et articles de « L'Islam authentique » vivent aussi sous /explorer.)
  */
 export const CHEMINS_RESERVES = [
   "/explorer",
   "/islam",
-  "/graphe",
   "/recherche",
-  "/debat",
   "/nouveautes",
   "/sources",
   "/fichiers",
   "/api/recherche",
   "/api/sens",
-  "/api/apercu-noeud",
   "/api/articles-publies",
 ] as const;
 

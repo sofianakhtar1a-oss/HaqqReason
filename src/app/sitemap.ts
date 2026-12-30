@@ -8,7 +8,7 @@ export const revalidate = 3600;
 
 /**
  * Plan du site pour Google, Bing… : uniquement les pages ouvertes à tous.
- * Les deux modules réservés (preuves de la véracité de l'islam, Islam authentique), le graphe,
+ * Les deux modules réservés (preuves de la véracité de l'islam, Islam authentique),
  * la recherche et leurs articles demandent un mot de passe : ils n'y figurent donc pas.
  */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

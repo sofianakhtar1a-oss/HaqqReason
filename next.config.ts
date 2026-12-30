@@ -39,6 +39,14 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // « Débat express » et « Graphe » ont été retirés : leurs anciennes adresses (favoris, raccourcis du
+  // téléphone) mènent à la recherche et à l'index des sujets.
+  async redirects() {
+    return [
+      { source: "/debat", destination: "/recherche", permanent: false },
+      { source: "/graphe", destination: "/explorer/sujets", permanent: false },
+    ];
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

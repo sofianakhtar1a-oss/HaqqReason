@@ -16,7 +16,6 @@ import { usePathname } from "next/navigation";
 /** Dans les modules, ces éléments apparaissent d'eux-mêmes au défilement (sans toucher à leur code). */
 const A_REVELER = [
   ".carte-article",
-  ".fiche-debat",
   ".sophisme-carte",
   ".alambic-piece",
   ".lg-element",

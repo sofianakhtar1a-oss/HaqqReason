@@ -2,7 +2,7 @@
    HaqqReason — la vie des modules
    Chaque espace reçoit ses propres gestes : la bibliothèque monumentale,
    le laboratoire de l'Alambic, l'atelier calme du Calame, le Truchement
-   joueur, le graphe comme une carte du ciel. Partout, un retour visuel
+   joueur. Partout, un retour visuel
    à chaque geste. Seuls transform et opacity bougent en continu ; tout
    s'arrête avec « réduire les animations » (fin du fichier).
    ===================================================================== */
@@ -334,95 +334,6 @@ input[type="radio"]:checked {
 }
 
 /* =====================================================================
-   Le graphe : une carte du ciel qui se construit sous nos yeux
-   ===================================================================== */
-.graphe-cadre {
-  isolation: isolate;
-}
-.graphe-cadre::before,
-.graphe-cadre::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    radial-gradient(1px 1px at 12% 18%, var(--encre) 50%, transparent 51%),
-    radial-gradient(1px 1px at 37% 72%, var(--encre) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 63% 28%, var(--or) 50%, transparent 51%),
-    radial-gradient(1px 1px at 82% 61%, var(--encre) 50%, transparent 51%),
-    radial-gradient(1px 1px at 91% 12%, var(--encre) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 24% 88%, var(--azur) 50%, transparent 51%),
-    radial-gradient(1px 1px at 52% 47%, var(--encre) 50%, transparent 51%);
-  background-size: 260px 260px;
-  opacity: 0.35;
-  animation: ciel-graphe 6s ease-in-out infinite alternate;
-}
-.graphe-cadre::after {
-  background-size: 380px 380px;
-  background-position: 130px 90px;
-  animation-delay: -3s;
-}
-@keyframes ciel-graphe {
-  to {
-    opacity: 0.08;
-  }
-}
-/* À l'ouverture, les points naissent par vagues et les liens se dessinent. */
-.sommet circle {
-  animation: sommet-nait 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) backwards;
-}
-g.sommet:nth-of-type(5n + 1) circle {
-  animation-delay: 0.1s;
-}
-g.sommet:nth-of-type(5n + 2) circle {
-  animation-delay: 0.3s;
-}
-g.sommet:nth-of-type(5n + 3) circle {
-  animation-delay: 0.5s;
-}
-g.sommet:nth-of-type(5n + 4) circle {
-  animation-delay: 0.7s;
-}
-g.sommet:nth-of-type(5n) circle {
-  animation-delay: 0.9s;
-}
-@keyframes sommet-nait {
-  from {
-    transform: scale(0);
-  }
-}
-.sommet text {
-  animation: titre-nait 0.5s ease 0.3s backwards;
-}
-@keyframes titre-nait {
-  from {
-    opacity: 0;
-  }
-}
-.arete {
-  animation: arete-nait 1.4s ease 0.4s backwards;
-}
-/* Le survol garde l'animation de naissance en tête de liste : elle ne se rejoue pas ensuite. */
-.sommet[data-choisi] circle,
-.sommet:hover circle,
-.sommet:focus-visible circle {
-  animation:
-    sommet-nait 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) backwards,
-    pouls 1.7s ease-in-out infinite;
-}
-.graphe:has(.sommet:hover, .sommet:focus-visible, .sommet[data-choisi]) .arete[data-allume="true"] {
-  animation:
-    arete-nait 1.4s ease 0.4s backwards,
-    flux 0.9s linear infinite;
-}
-@keyframes arete-nait {
-  from {
-    opacity: 0;
-  }
-}
-
-/* =====================================================================
    L'Alambic : un laboratoire d'alchimiste, précis et vivant
    ===================================================================== */
 /* Chaque outil a son geste : l'icône s'anime au survol et quand l'outil est choisi. */
@@ -680,23 +591,8 @@ g.sommet:nth-of-type(5n) circle {
 }
 
 /* =====================================================================
-   Débat express et sophismes
+   Sophismes
    ===================================================================== */
-.fiche-debat {
-  transition:
-    box-shadow 0.4s ease,
-    border-color 0.4s ease,
-    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.fiche-debat[data-ouverte="true"] .fiche-reponse {
-  animation: reponse-deplie 0.5s cubic-bezier(0.16, 1, 0.3, 1) backwards;
-}
-@keyframes reponse-deplie {
-  from {
-    opacity: 0;
-    transform: translate3d(0, -6px, 0);
-  }
-}
 .sophisme-carte {
   transition:
     transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
@@ -717,8 +613,6 @@ g.sommet:nth-of-type(5n) circle {
   }
   .arche-univers::before,
   .arche-univers::after,
-  .graphe-cadre::before,
-  .graphe-cadre::after,
   .lg-mot-du-jour::before,
   .alambic-convertir[data-glisse]::before,
   .alambic-progression span::after,

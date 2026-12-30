@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BookOpen, Heart, Lightbulb, MessagesSquare, Network, PenLine, Scale, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, Heart, Lightbulb, PenLine, Scale, Sparkles } from "lucide-react";
 import { BoutonTheme } from "@/components/BoutonTheme";
 import { BoutonCompte } from "@/components/compte/BoutonCompte";
 import { BoutonRecherche } from "@/components/PaletteRecherche";
@@ -113,27 +113,19 @@ export default async function Accueil({ searchParams }: Props) {
             </Link>
           </nav>
           <nav aria-label="Outils" className="mt-6 flex flex-wrap gap-2">
-            <Link href="/debat" className="puce-filtre apparait" style={delai(1.00)} data-cible>
-              <MessagesSquare className="size-4" aria-hidden="true" />
-              Débat express
-            </Link>
-            <Link href="/graphe" className="puce-filtre apparait" style={delai(1.05)} data-cible>
-              <Network className="size-4" aria-hidden="true" />
-              Graphe de connaissances
-            </Link>
-            <Link href="/favoris" className="puce-filtre apparait" style={delai(1.10)} data-cible>
+            <Link href="/favoris" className="puce-filtre apparait" style={delai(1.00)} data-cible>
               <Heart className="size-4" aria-hidden="true" />
               Mes favoris
             </Link>
-            <Link href="/sophismes" className="puce-filtre apparait" style={delai(1.15)} data-cible>
+            <Link href="/sophismes" className="puce-filtre apparait" style={delai(1.05)} data-cible>
               <Scale className="size-4" aria-hidden="true" />
               Sophismes
             </Link>
-            <Link href="/contribuer" className="puce-filtre apparait" style={delai(1.20)} data-cible>
+            <Link href="/contribuer" className="puce-filtre apparait" style={delai(1.10)} data-cible>
               <Lightbulb className="size-4" aria-hidden="true" />
               Contribuer
             </Link>
-            <Link href="/nouveautes" className="puce-filtre apparait" style={delai(1.25)} data-cible>
+            <Link href="/nouveautes" className="puce-filtre apparait" style={delai(1.15)} data-cible>
               <Sparkles className="size-4" aria-hidden="true" />
               Nouveautés
             </Link>

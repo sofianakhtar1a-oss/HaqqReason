@@ -13,7 +13,7 @@ const SECTIONS: SectionTexte[] = [
   {
     titre: "Lire sans compte",
     paragraphes: [
-      "La bibliothèque (« Les preuves », « L'Islam authentique », la recherche, le débat express, le graphe) se lit sans compte. Le site ne te demande alors rien et ne garde rien sur toi.",
+      "La bibliothèque (« Les preuves », « L'Islam authentique », la recherche) se lit sans compte. Le site ne te demande alors rien et ne garde rien sur toi.",
       "Ton thème clair ou sombre et tes réglages d'affichage restent sur ton appareil, dans ton navigateur.",
     ],
   },

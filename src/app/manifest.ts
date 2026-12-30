@@ -36,7 +36,6 @@ export default function manifest(): MetadataRoute.Manifest {
     },
     shortcuts: [
       { name: "Rechercher", url: "/recherche", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
-      { name: "Débat express", url: "/debat", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
       { name: "Mes favoris", url: "/favoris", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
       { name: "Écrire (le Calame)", url: "/ecrire", icons: [{ src: "/icones/icone-192.png", sizes: "192x192" }] },
     ],

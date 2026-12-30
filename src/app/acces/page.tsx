@@ -31,8 +31,8 @@ export default async function PageAcces({ searchParams }: Props) {
       </span>
       <h1 className="mt-5 text-3xl font-extrabold">Module réservé</h1>
       <p className="mt-3 text-encre-douce">
-        «&nbsp;{NOMS[espace]}&nbsp;» s&apos;ouvre avec un mot de passe. Il donne aussi accès à «&nbsp;{NOMS[espace === "islam" ? "preuves" : "islam"]}&nbsp;»,
-        au graphe de connaissances et à la recherche dans la bibliothèque.
+        «&nbsp;{NOMS[espace]}&nbsp;» s&apos;ouvre avec un mot de passe. Il donne aussi accès à «&nbsp;{NOMS[espace === "islam" ? "preuves" : "islam"]}&nbsp;»
+        et à la recherche dans la bibliothèque.
       </p>
 
       <div className="mt-6">

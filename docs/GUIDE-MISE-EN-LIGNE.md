@@ -141,7 +141,7 @@ L'accueil HaqqReason s'affiche : tout est bien relié. Arrête avec Ctrl+C.
 1. Sur le téléphone, ouvre **Chrome** et va à l'adresse de ton site.
 2. Touche le menu **⋮** en haut à droite, puis **Ajouter à l'écran d'accueil**, puis **Installer**. Selon la version d'Android, Chrome peut aussi proposer de lui-même une bannière « Installer l'application ».
 3. L'icône HaqqReason (l'étoile dorée) apparaît sur l'écran d'accueil. Elle s'ouvre en plein écran, sans la barre de Chrome.
-4. Un appui long sur l'icône donne trois raccourcis : Rechercher, Débat express, Mes favoris.
+4. Un appui long sur l'icône donne deux raccourcis : Rechercher, Mes favoris.
 
 **Lecture sans connexion.** Les articles ouverts au moins une fois et tous tes favoris restent lisibles sans réseau. Pour préparer un trajet sans réseau, ajoute à tes favoris les articles dont tu auras besoin.
 

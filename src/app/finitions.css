@@ -32,10 +32,6 @@
 html {
   scrollbar-color: color-mix(in srgb, var(--or) 42%, var(--fond)) color-mix(in srgb, var(--fond-haut) 40%, var(--fond));
 }
-/* Ces panneaux dessinent déjà leur propre barre (voir globals.css) : on la leur laisse. */
-.graphe-apercu-texte {
-  scrollbar-color: auto;
-}
 @media (min-width: 64rem) {
   .colonne-reglages {
     scrollbar-color: auto;

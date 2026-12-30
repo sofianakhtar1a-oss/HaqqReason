@@ -1,4 +1,4 @@
-import { Heart, Lightbulb, MessagesSquare, Network } from "lucide-react";
+import { Heart, Lightbulb } from "lucide-react";
 import { BoutonTheme } from "./BoutonTheme";
 import { BoutonCompte } from "./compte/BoutonCompte";
 import { LienOutil } from "./LienOutil";
@@ -7,8 +7,6 @@ import { BoutonRecherche } from "./PaletteRecherche";
 import { SortieEspaces } from "./SortieEspaces";
 
 const OUTILS = [
-  { href: "/debat", libelle: "Débat express", Icone: MessagesSquare, cache: "lien-outil-etroit" },
-  { href: "/graphe", libelle: "Graphe", Icone: Network, cache: "lien-outil-secondaire" },
   { href: "/contribuer", libelle: "Contribuer", Icone: Lightbulb, cache: "lien-outil-secondaire" },
   { href: "/favoris", libelle: "Favoris", Icone: Heart },
 ];

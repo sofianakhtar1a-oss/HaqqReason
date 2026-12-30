@@ -661,31 +661,6 @@ html[data-portail-arret] body > :not(.portail, .atmosphere, .ouverture) * {
   animation-play-state: paused !important;
 }
 
-/* ---------- Le graphe : le point choisi bat, ses liens s'animent ---------- */
-.sommet circle {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-.sommet[data-choisi] circle,
-.sommet:hover circle,
-.sommet:focus-visible circle {
-  animation: pouls 1.7s ease-in-out infinite;
-}
-@keyframes pouls {
-  50% {
-    transform: scale(1.22);
-  }
-}
-.graphe:has(.sommet:hover, .sommet:focus-visible, .sommet[data-choisi]) .arete[data-allume="true"] {
-  stroke-dasharray: 5 5;
-  animation: flux 0.9s linear infinite;
-}
-@keyframes flux {
-  to {
-    stroke-dashoffset: -10;
-  }
-}
-
 /* ---------- La page introuvable : l'astrolabe a perdu le nord ---------- */
 .perdu {
   position: relative;

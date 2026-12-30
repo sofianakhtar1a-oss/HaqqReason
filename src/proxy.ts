@@ -20,7 +20,7 @@ const PAGES_OUVERTES = ["/createur/connexion", "/createur/configuration", "/crea
  * 3. prolonge la session du créateur tant qu'il est actif ;
  * 4. demande un compte (connexion Google) à l'entrée des espaces personnels ;
  * 5. ferme les deux modules réservés (preuves de la véracité de l'islam, Islam authentique)
- *    à qui n'a pas donné leur mot de passe : pages, graphe, recherche, fichiers, et même
+ *    à qui n'a pas donné leur mot de passe : pages, recherche, fichiers, et même
  *    les préchargements de liens (voir le second « matcher » en bas du fichier) ;
  * 6. signale à la page que le créateur regarde le site « comme un utilisateur ».
  * La vérification qui fait foi reste celle de chaque page et de chaque action (lib/session.ts).
@@ -195,6 +195,6 @@ export const config = {
     },
     // Modules réservés : même les préchargements de liens passent par le contrôle du mot de passe,
     // sinon une page réservée pourrait arriver dans le navigateur par un simple survol de lien.
-    { source: "/((?:explorer|islam|graphe|recherche|debat|nouveautes|sources|fichiers|api/recherche|api/sens|api/apercu-noeud|api/articles-publies)(?:/.*)?)" },
+    { source: "/((?:explorer|islam|recherche|nouveautes|sources|fichiers|api/recherche|api/sens|api/articles-publies)(?:/.*)?)" },
   ],
 };

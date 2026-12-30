@@ -13,11 +13,10 @@ const ok = (n: string, c: boolean) => {
 
 ok("les preuves sont réservées", cheminReserve("/explorer") && cheminReserve("/explorer/veracite-de-l-islam") && cheminReserve("/explorer/article/abc"));
 ok("l'Islam authentique est réservé", cheminReserve("/islam") && cheminReserve("/islam/x"));
-ok("le graphe et ses aperçus sont réservés", cheminReserve("/graphe") && cheminReserve("/api/apercu-noeud"));
 ok("la recherche est réservée", cheminReserve("/recherche") && cheminReserve("/api/recherche") && cheminReserve("/api/recherche/signaler") && cheminReserve("/api/sens"));
-ok("fichiers, débat, nouveautés et sources sont réservés", ["/fichiers/1", "/debat", "/nouveautes", "/sources/auteur/1"].every(cheminReserve));
+ok("fichiers, nouveautés et sources sont réservés", ["/fichiers/1", "/nouveautes", "/sources/auteur/1"].every(cheminReserve));
 ok("le reste du site reste ouvert", !["/", "/langues", "/alambic", "/ecrire", "/utilisateur", "/acces", "/sophismes", "/contribuer", "/islamique", "/explorers", "/createur/bibliotheque"].some(cheminReserve));
-ok("module nommé selon l'adresse", moduleDuChemin("/islam") === "islam" && moduleDuChemin("/graphe") === "preuves");
+ok("module nommé selon l'adresse", moduleDuChemin("/islam") === "islam" && moduleDuChemin("/recherche") === "preuves");
 ok("retour accepté sur une page réservée", retourSur("/explorer/article/12?q=a") === "/explorer/article/12?q=a");
 ok("retour refusé ailleurs", ["//evil.com", "https://evil.com", "/\\evil", "/createur", "/api/recherche", "/langues", 42].every((r) => retourSur(r) === "/explorer"));
 
