@@ -111,9 +111,9 @@ export async function signerAccesModules(version: number, compteId = ""): Promis
  * Vrai si le jeton est authentique, non expiré, donné pour le mot de passe actuel,
  * et avec le même compte Google que celui de maintenant (ou sans compte, des deux côtés).
  */
-export async function verifierAccesModules(jeton: string | undefined, versionActuelle: number | null, compteId = ""): Promise<boolean> {
+export async function verifierAccesModules(jeton: string | undefined, versionActuelle: number | null | undefined, compteId = ""): Promise<boolean> {
   const secret = cle();
-  if (!secret || !jeton || versionActuelle === null) return false;
+  if (!secret || !jeton || versionActuelle === null || versionActuelle === undefined) return false;
   try {
     const { payload } = await jwtVerify(jeton, secret, { algorithms: ["HS256"], subject: "modules" });
     return payload.v === versionActuelle && (typeof payload.c === "string" ? payload.c : "") === compteId;
@@ -132,36 +132,53 @@ export function lireReglageAcces(brut: unknown): ReglageAcces | null {
   return { empreinte, version };
 }
 
-let cache: { version: number | null; expire: number } | null = null;
+/** Dernière version lue dans la base (« null » : aucun mot de passe choisi, modules fermés). */
+let cache: { version: number | null; lueLe: number } | null = null;
+let enCours: Promise<number | null | undefined> | null = null;
 const DUREE_CACHE_MS = 15_000;
+/** Si la base ne répond pas, la dernière version connue reste valable ce temps-là : une panne d'une seconde ne met personne dehors. */
+const DUREE_SECOURS_MS = 10 * 60_000;
 
-/**
- * Version actuelle du mot de passe (null : aucun mot de passe, ou base injoignable → modules fermés).
- * Lue directement par l'API REST de la base, avec un court cache : le proxy s'en sert à chaque page réservée.
- */
-export async function versionAccesModules(): Promise<number | null> {
-  if (cache && cache.expire > Date.now()) return cache.version;
-  let version: number | null = null;
+/** Lit la version dans la base. « undefined » : la base n'a pas répondu, on ne sait pas. */
+async function lireVersion(patienceMs: number): Promise<number | null | undefined> {
   const url = process.env.SUPABASE_URL?.trim();
   const secret = process.env.SUPABASE_SECRET_KEY?.trim();
-  if (url && secret) {
-    try {
-      const reponse = await fetch(`${url.replace(/\/$/, "")}/rest/v1/reglages?cle=eq.${CLE_REGLAGE}&select=valeur`, {
-        headers: { apikey: secret, Authorization: `Bearer ${secret}`, Accept: "application/json" },
-        cache: "no-store",
-        signal: AbortSignal.timeout(4000),
-      });
-      if (reponse.ok) {
-        const lignes = (await reponse.json()) as { valeur: unknown }[];
-        const reglage = lireReglageAcces(lignes[0]?.valeur);
-        version = reglage && reglage.empreinte ? reglage.version : null;
-      }
-    } catch {
-      version = null;
-    }
+  if (!url || !secret) return null;
+  try {
+    const reponse = await fetch(`${url.replace(/\/$/, "")}/rest/v1/reglages?cle=eq.${CLE_REGLAGE}&select=valeur`, {
+      headers: { apikey: secret, Authorization: `Bearer ${secret}`, Accept: "application/json" },
+      cache: "no-store",
+      signal: AbortSignal.timeout(patienceMs),
+    });
+    if (!reponse.ok) return undefined;
+    const lignes = (await reponse.json()) as { valeur: unknown }[];
+    const reglage = lireReglageAcces(lignes[0]?.valeur);
+    return reglage && reglage.empreinte ? reglage.version : null;
+  } catch {
+    return undefined;
   }
-  cache = { version, expire: Date.now() + DUREE_CACHE_MS };
-  return version;
+}
+
+/**
+ * Version actuelle du mot de passe. « null » : aucun mot de passe, modules fermés. « undefined » : base injoignable, et
+ * rien de récent en mémoire ; les modules restent fermés, mais l'accès du visiteur ne lui est pas retiré.
+ * Lue directement par l'API REST de la base, avec un court cache : le proxy s'en sert à chaque page réservée.
+ */
+export async function versionAccesModules(): Promise<number | null | undefined> {
+  if (cache && Date.now() - cache.lueLe < DUREE_CACHE_MS) return cache.version;
+  // Plusieurs pages demandées en même temps partagent la même lecture.
+  enCours ??= (async () => {
+    const version = await lireVersion(2500);
+    return version === undefined ? lireVersion(4000) : version;
+  })().finally(() => {
+    enCours = null;
+  });
+  const version = await enCours;
+  if (version !== undefined) {
+    cache = { version, lueLe: Date.now() };
+    return version;
+  }
+  return cache && Date.now() - cache.lueLe < DUREE_SECOURS_MS ? cache.version : undefined;
 }
 
 /** À appeler après un changement : le serveur qui l'a fait n'attend pas la fin du cache. */

@@ -4,7 +4,7 @@ import { FolderOpen } from "lucide-react";
 import { BaseIndisponible } from "@/components/BaseIndisponible";
 import { Dossier } from "@/components/Dossier";
 import { EnTete } from "@/components/EnTete";
-import { compterContenus, listerBlocs, listerCategories } from "@/lib/content";
+import { dossiersDe, listerBlocs } from "@/lib/content";
 import { porteJetonCreateur } from "@/lib/session";
 
 export const metadata: Metadata = {
@@ -16,8 +16,7 @@ export const metadata: Metadata = {
 export default async function IslamAuthentique() {
   const [blocs, createur] = await Promise.all([listerBlocs("islam"), porteJetonCreateur()]);
   const bloc = blocs.ok ? blocs.donnees[0] : undefined;
-  const categories = bloc ? await listerCategories(bloc.id, null) : [];
-  const compteurs = await compterContenus(categories.map((c) => c.id));
+  const categories = bloc ? await dossiersDe(bloc.id, "").catch(() => null) : [];
 
   return (
     <div data-accent={bloc?.accent ?? "or"} className="flex flex-1 flex-col">
@@ -34,7 +33,7 @@ export default async function IslamAuthentique() {
           Des vidéos qui expliquent chaque aspect de l&apos;islam selon le Coran, la Sunna et la compréhension des pieux prédécesseurs.
         </p>
 
-        {!blocs.ok ? (
+        {!blocs.ok || !categories ? (
           <BaseIndisponible />
         ) : categories.length === 0 ? (
           <div className="verre panneau mt-10 max-w-2xl">
@@ -44,21 +43,11 @@ export default async function IslamAuthentique() {
           </div>
         ) : (
           <ul className="mt-10 grid gap-x-5 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((c) => {
-              const compte = compteurs.get(c.id) ?? { sous_categories: 0, articles: 0 };
-              return (
-                <li key={c.id}>
-                  <Dossier
-                    href={`/explorer/categorie/${c.id}`}
-                    titre={c.titre}
-                    description={c.description}
-                    icone={c.icone}
-                    sousCategories={compte.sous_categories}
-                    articles={compte.articles}
-                  />
-                </li>
-              );
-            })}
+            {categories.map((c) => (
+              <li key={c.id}>
+                <Dossier href={`/explorer/categorie/${c.id}`} titre={c.titre} description={c.description} icone={c.icone} sousCategories={c.sous_categories} articles={c.articles} />
+              </li>
+            ))}
           </ul>
         )}
       </main>

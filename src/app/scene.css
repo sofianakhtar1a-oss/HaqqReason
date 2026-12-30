@@ -603,6 +603,14 @@ main:has(.carte-choix[data-accent="azur"]:hover, .carte-choix[data-accent="azur"
   opacity: 0;
   animation: portail-texte 0.8s var(--courbe-sortie) 0.4s forwards;
 }
+/* La page tarde : la porte le dit, et reste ouverte. */
+.portail-patience {
+  margin-top: 0.9rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  opacity: 0;
+  animation: portail-texte 0.6s var(--courbe-sortie) forwards;
+}
 @keyframes portail-texte {
   from {
     opacity: 0;

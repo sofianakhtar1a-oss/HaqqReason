@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, useTransition } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import { Rosace } from "@/components/Rosace";
 import { PORTAIL_DUREE_DE_BASE_MS, REGLAGES_PAR_DEFAUT } from "@/lib/reglages";
@@ -18,6 +18,9 @@ import { PORTAIL_DUREE_DE_BASE_MS, REGLAGES_PAR_DEFAUT } from "@/lib/reglages";
  * Sa durée se règle dans l'espace créateur (Paramètres → Animations) : dureeMs. Toute l'animation
  * s'y ajuste d'un même facteur (les temps ci-dessous et, côté CSS, la variable --portail-f).
  * À 0, la porte est éteinte : les liens naviguent normalement (et le fil d'or prend le relais).
+ *
+ * La porte attend la page aussi longtemps qu'il le faut. Se refermer avant elle ramènerait le lecteur sur la page
+ * qu'il vient de quitter, comme si son clic n'avait servi à rien. Échap l'annule à tout moment.
  */
 
 type Passage = {
@@ -42,8 +45,12 @@ const LANCEMENT = 240;
 const PRESENCE = 960;
 /** Durée de l'effacement (voir .portail[data-phase="ferme"]). */
 const FERMETURE = 580;
-/** Si la page n'arrive pas, la porte se referme d'elle-même. */
-const SECOURS = 7000;
+/** La page tarde : on le dit, au lieu de laisser croire que rien ne se passe. */
+const PATIENCE = 2600;
+/** La navigation est finie, mais l'adresse n'a pas changé (page refusée, renvoi vers la même page) : la porte s'efface. */
+const SANS_SUITE = 600;
+/** Ultime recours, si le navigateur ne dit jamais que la navigation est finie. */
+const SECOURS = 45_000;
 
 export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { dureeMs?: number }) {
   const eteint = dureeMs <= 0;
@@ -52,8 +59,11 @@ export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { du
   const lancement = LANCEMENT * f;
   const presence = PRESENCE * f;
   const fermeture = FERMETURE * f;
-  const secours = Math.max(SECOURS, presence + 6000);
   const router = useRouter();
+  // Vrai tant que la page demandée n'est pas là : c'est le routeur lui-même qui le dit.
+  const [enRoute, partir] = useTransition();
+  const [lente, setLente] = useState(false);
+  const parti = useRef(false);
   const chemin = usePathname();
   const [passage, setPassage] = useState<Passage | null>(null);
   const ouverture = useRef(0);
@@ -86,6 +96,8 @@ export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { du
       const y = auClavier ? boite.top + boite.height / 2 : e.clientY;
       const loin = Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y));
       ouverture.current = performance.now();
+      parti.current = false;
+      setLente(false);
       setPassage({
         cle: ouverture.current,
         depart: window.location.pathname,
@@ -98,7 +110,10 @@ export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { du
         phase: "ouvre",
       });
       const destination = url.pathname + url.search + url.hash;
-      window.setTimeout(() => router.push(destination), lancement);
+      window.setTimeout(() => {
+        parti.current = true;
+        partir(() => router.push(destination));
+      }, lancement);
     }
     document.addEventListener("click", surClic, true);
     return () => document.removeEventListener("click", surClic, true);
@@ -113,20 +128,29 @@ export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { du
     return () => window.clearTimeout(minuteur);
   }, [chemin, passage, presence, f]);
 
-  // Filet de sécurité : la porte ne reste jamais fermée sur l'écran (navigation annulée, échec…).
+  // Le routeur a fini, et l'on est toujours sur la même page : la navigation n'a pas abouti, la porte s'efface.
+  useEffect(() => {
+    if (!passage || passage.phase !== "ouvre" || enRoute || !parti.current || chemin !== passage.depart) return;
+    const minuteur = window.setTimeout(() => setPassage((p) => (p ? { ...p, phase: "ferme" } : p)), SANS_SUITE);
+    return () => window.clearTimeout(minuteur);
+  }, [enRoute, passage, chemin]);
+
+  // Une page qui tarde : la porte reste, et le dit. Filet de sécurité : elle ne reste jamais fermée sur l'écran.
   useEffect(() => {
     if (!passage || passage.phase !== "ouvre") return;
     const fermer = () => setPassage((p) => (p ? { ...p, phase: "ferme" } : p));
-    const minuteur = window.setTimeout(fermer, secours);
+    const prevenir = window.setTimeout(() => setLente(true), presence + PATIENCE);
+    const minuteur = window.setTimeout(fermer, SECOURS);
     const surTouche = (e: KeyboardEvent) => {
       if (e.key === "Escape") fermer();
     };
     window.addEventListener("keydown", surTouche);
     return () => {
+      window.clearTimeout(prevenir);
       window.clearTimeout(minuteur);
       window.removeEventListener("keydown", surTouche);
     };
-  }, [passage, secours]);
+  }, [passage, presence]);
 
   useEffect(() => {
     if (passage?.phase !== "ferme") return;
@@ -154,6 +178,7 @@ export function Portail({ dureeMs = REGLAGES_PAR_DEFAUT.portail_duree_ms }: { du
       <div className="portail-textes">
         {passage.sur && <p className="portail-sur">{passage.sur}</p>}
         <p className="portail-titre">{passage.titre}</p>
+        {lente && passage.phase === "ouvre" && <p className="portail-patience">La page arrive…</p>}
       </div>
     </div>
   );

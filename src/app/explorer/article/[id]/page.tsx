@@ -61,7 +61,8 @@ export default async function PageArticle({
     notFound();
   }
 
-  const [bloc, chemin, createur, fichiers, liens, retroliens, apports] =
+  // Tout part en même temps : le lecteur attend la plus lente de ces lectures, pas leur somme.
+  const [bloc, chemin, createur, fichiers, liens, retroliens, apports, sources, prerequis, suites, lies, aussi] =
     await Promise.all([
       lireBloc({ id: article.bloc_id }),
       ancetres(article.categorie_id),
@@ -70,14 +71,12 @@ export default async function PageArticle({
       lireLiens(id, "public"),
       lireRetroliens(id, "public"),
       listerPourArticle(id),
+      sourcesDuDocument(article.contenu, "public"),
+      lirePrerequis(id, "public"),
+      lireSuites(id, "public"),
+      articlesLies(id, "public"),
+      categoriesSecondaires(id, "public"),
     ]);
-  const [sources, prerequis, suites, lies, aussi] = await Promise.all([
-    sourcesDuDocument(article.contenu, "public"),
-    lirePrerequis(id, "public"),
-    lireSuites(id, "public"),
-    articlesLies(id, "public"),
-    categoriesSecondaires(id, "public"),
-  ]);
   if (!bloc.ok || !bloc.donnees) notFound();
   // Statistique anonyme : un compteur par article et par jour, sans rien sur le lecteur. Le créateur n'est pas compté.
   if (!createur) {

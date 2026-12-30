@@ -6,7 +6,7 @@ import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
 import { IconeCategorie } from "@/components/IconeCategorie";
 import { Pagination, lirePage } from "@/components/Pagination";
-import { ARTICLES_PAR_PAGE, ancetres, compterContenus, lireBloc, lireCategorie, listerArticles, listerCategories } from "@/lib/content";
+import { ARTICLES_PAR_PAGE, ancetres, dossiersDe, lireBloc, lireCategorie, listerArticles } from "@/lib/content";
 import { porteJetonCreateur } from "@/lib/session";
 import { DocumentsJoints } from "@/components/DocumentsJoints";
 import { articlesAussiClasses } from "@/lib/navigation-donnees";
@@ -37,17 +37,16 @@ export default async function PageCategorie({ params, searchParams }: PageProps<
   if (!categorie) notFound();
 
   const page = lirePage((await searchParams).page);
-  const aussi = await articlesAussiClasses(id, "public");
-  const [bloc, chemin, sousCategories, { articles, total }, createur, fichiers] = await Promise.all([
+  const [bloc, chemin, sousCategories, { articles, total }, createur, fichiers, aussi] = await Promise.all([
     lireBloc({ id: categorie.bloc_id }),
     ancetres(id),
-    listerCategories(categorie.bloc_id, id),
+    dossiersDe(categorie.bloc_id, id),
     listerArticles(id, page),
     porteJetonCreateur(),
     listerFichiers({ type: "categorie", id }, "public"),
+    articlesAussiClasses(id, "public"),
   ]);
   if (!bloc.ok || !bloc.donnees) notFound();
-  const compteurs = await compterContenus(sousCategories.map((c) => c.id));
   const pages = Math.max(1, Math.ceil(total / ARTICLES_PAR_PAGE));
 
   return (
@@ -89,21 +88,11 @@ export default async function PageCategorie({ params, searchParams }: PageProps<
               Sous-catégories
             </h2>
             <ul className="mt-6 grid gap-x-5 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-              {sousCategories.map((c) => {
-                const compte = compteurs.get(c.id) ?? { sous_categories: 0, articles: 0 };
-                return (
-                  <li key={c.id}>
-                    <Dossier
-                      href={`/explorer/categorie/${c.id}`}
-                      titre={c.titre}
-                      description={c.description}
-                      icone={c.icone}
-                      sousCategories={compte.sous_categories}
-                      articles={compte.articles}
-                    />
-                  </li>
-                );
-              })}
+              {sousCategories.map((c) => (
+                <li key={c.id}>
+                  <Dossier href={`/explorer/categorie/${c.id}`} titre={c.titre} description={c.description} icone={c.icone} sousCategories={c.sous_categories} articles={c.articles} />
+                </li>
+              ))}
             </ul>
           </section>
         )}

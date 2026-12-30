@@ -8,7 +8,7 @@ import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
 import { ChampRecherche } from "@/components/recherche/ChampRecherche";
 import { questionsDuBloc } from "@/lib/entrees-donnees";
-import { compterContenus, lireBloc, listerCategories } from "@/lib/content";
+import { dossiersDe, lireBloc } from "@/lib/content";
 import { porteJetonCreateur } from "@/lib/session";
 import { racineEspace } from "@/lib/espaces";
 
@@ -36,8 +36,7 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
   // « L'Islam authentique » n'a qu'un bloc : sa page est celle du module.
   if (bloc.donnees.espace === "islam") redirect("/islam");
 
-  const [categories, createur] = await Promise.all([listerCategories(bloc.donnees.id, null), porteJetonCreateur()]);
-  const [compteurs, questions] = await Promise.all([compterContenus(categories.map((c) => c.id)), questionsDuBloc(bloc.donnees.id)]);
+  const [categories, createur, questions] = await Promise.all([dossiersDe(bloc.donnees.id, ""), porteJetonCreateur(), questionsDuBloc(bloc.donnees.id).catch(() => [])]);
 
   return (
     <div data-accent={bloc.donnees.accent} className="flex flex-1 flex-col">
@@ -67,21 +66,11 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
           </div>
         ) : (
           <ul className="mt-10 grid gap-x-5 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((c) => {
-              const compte = compteurs.get(c.id) ?? { sous_categories: 0, articles: 0 };
-              return (
-                <li key={c.id}>
-                  <Dossier
-                    href={`/explorer/categorie/${c.id}`}
-                    titre={c.titre}
-                    description={c.description}
-                    icone={c.icone}
-                    sousCategories={compte.sous_categories}
-                    articles={compte.articles}
-                  />
-                </li>
-              );
-            })}
+            {categories.map((c) => (
+              <li key={c.id}>
+                <Dossier href={`/explorer/categorie/${c.id}`} titre={c.titre} description={c.description} icone={c.icone} sousCategories={c.sous_categories} articles={c.articles} />
+              </li>
+            ))}
           </ul>
         )}
 

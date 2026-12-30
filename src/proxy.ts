@@ -4,6 +4,12 @@ import { espacePersonnel, googleConfigure, NOM_COOKIE_COMPTE, NOM_COOKIE_VUE, op
 import { NOM_COOKIE, NOM_COOKIE_APPAREIL, optionsCookie, signerSession, verifierSession } from "@/lib/session-token";
 import { cheminReserve, moduleDuChemin, NOM_COOKIE_MODULES, optionsCookieModules, verifierAccesModules, versionAccesModules } from "@/lib/acces-modules-jeton";
 
+/**
+ * La base n'a pas répondu, et le visiteur a déjà un accès : on ne lui redemande pas son mot de passe. La page se
+ * recharge d'elle-même deux secondes plus tard.
+ */
+const PAGE_PATIENCE = `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="2"><title>Un instant · HaqqReason</title><style>html{background:#0b1233;color:#f4efe1;font:1.125rem/1.6 system-ui,sans-serif}body{min-height:100vh;margin:0;display:grid;place-content:center;padding:1.5rem;text-align:center}h1{font-size:1.75rem;margin:0 0 .5rem}p{margin:0;color:#b9bbd3}</style></head><body><h1>Un instant</h1><p>La bibliothèque met un peu de temps à répondre. La page s'ouvre toute seule.</p></body></html>`;
+
 /** Pages du mode créateur accessibles sans être connecté. */
 const PAGES_OUVERTES = ["/createur/connexion", "/createur/configuration", "/createur/recuperation"];
 
@@ -105,13 +111,16 @@ export async function proxy(request: NextRequest) {
   const outilCreateur = createurChezLui && (chemin.startsWith("/api/") || chemin.startsWith("/fichiers/"));
   if (cheminReserve(chemin) && !outilCreateur) {
     const jeton = request.cookies.get(NOM_COOKIE_MODULES)?.value;
-    if (!(await verifierAccesModules(jeton, await versionAccesModules(), compte?.id ?? ""))) {
+    const version = await versionAccesModules();
+    if (!(await verifierAccesModules(jeton, version, compte?.id ?? ""))) {
       let refus: NextResponse;
       if (chemin === "/api/recherche" && request.method === "GET") {
         // La palette Ctrl+K reste utilisable : aucun résultat, et une invitation à entrer.
         refus = NextResponse.json({ resultats: [], total: 0, createur: false, erreur: false, verrouille: true });
       } else if (chemin.startsWith("/api/") || chemin.startsWith("/fichiers/") || request.method !== "GET") {
         refus = NextResponse.json({ erreur: "verrouille", verrouille: true }, { status: 403 });
+      } else if (jeton && version === undefined) {
+        refus = new NextResponse(PAGE_PATIENCE, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8", "Retry-After": "2" } });
       } else {
         const acces = new URL("/acces", request.url);
         acces.searchParams.set("module", moduleDuChemin(chemin));
@@ -120,8 +129,8 @@ export async function proxy(request: NextRequest) {
       }
       refus.headers.set("Content-Security-Policy", csp);
       refus.headers.set("Cache-Control", "no-store");
-      // Un cookie périmé (mot de passe changé, accès retiré) est effacé tout de suite.
-      if (jeton) refus.cookies.set(NOM_COOKIE_MODULES, "", optionsCookieModules(0));
+      // Un cookie périmé (mot de passe changé, accès retiré) est effacé tout de suite. Pas si la base n'a simplement pas répondu.
+      if (jeton && version !== undefined) refus.cookies.set(NOM_COOKIE_MODULES, "", optionsCookieModules(0));
       return refus;
     }
   }
