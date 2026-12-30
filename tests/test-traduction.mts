@@ -32,6 +32,11 @@ verifier("souligné dans un surligné", imbrique.t === "fluo" && imbrique.e.some
 const rangs = lireTexteTraduit("==a== puis ==b==\n\n__c__");
 verifier("le feutre suit l'ordre de lecture", rangs.marques === 3);
 verifier("gras dans un italique", traductionEnClair("*un **deux** trois*") === "un deux trois");
+const double = lignes("***Fatḥ al-Mubdī*** suite")[0];
+verifier("gras et italique ensemble", double[0].t === "gras" && double[0].e[0].t === "italique" && traductionEnClair("***Fatḥ al-Mubdī*** suite") === "Fatḥ al-Mubdī suite", double);
+verifier("deux appels de note ne font pas un italique", traductionEnClair("le plus sacré.* Il fut réparé.* Puis *vrai* mot") === "le plus sacré.* Il fut réparé.* Puis vrai mot", traductionEnClair("le plus sacré.* Il fut réparé.* Puis *vrai* mot"));
+verifier("appel de note dans un surligné", traductionEnClair("==les Arabes ».*== ==orange|Ces mots==") === "les Arabes ».* Ces mots", traductionEnClair("==les Arabes ».*== ==orange|Ces mots=="));
+verifier("italique après une apostrophe", lignes("l'*oikoumenē* habitée")[0].some((x) => x.t === "italique"));
 verifier("signe jamais refermé", traductionEnClair("2 * 3 = 6 et a == b") === "2 * 3 = 6 et a == b", traductionEnClair("2 * 3 = 6 et a == b"));
 verifier("crochets simples gardés", traductionEnClair("Il dit [à Pierre] : va") === "Il dit [à Pierre] : va");
 verifier("encadré", lignes("[[bleu|mot]]")[0][0].t === "cadre");

@@ -41,8 +41,18 @@ const SIGNES: { ouvre: string; ferme: string; t: "fluo" | "trait" | "cadre" | "g
 const RE_COULEUR = new RegExp(`^(${COULEURS_MARQUE.join("|")})\\|`);
 const DEFAUT: Record<"fluo" | "trait" | "cadre", CouleurMarque> = { fluo: "jaune", trait: "encre", cadre: "encre" };
 
+/** « sacré.* » : l'astérisque d'un appel de note, collé à la fin d'un mot, n'ouvre pas un passage en italique. */
+const APPEL_DE_NOTE = /[\p{L}\p{N}.,;:!?»)\]]/u;
+const ouvreItalique = (texte: string, i: number): boolean => i + 1 < texte.length && !/\s/.test(texte[i + 1]) && !(i > 0 && APPEL_DE_NOTE.test(texte[i - 1]));
+
 /** Où se referme un signe ouvert ; -1 s'il ne se referme pas dans la ligne. */
 function fermeture(texte: string, depuis: number, signe: (typeof SIGNES)[number]): number {
+  if (signe.t === "gras") {
+    let fin = texte.indexOf("**", depuis);
+    // « ***gras et italique*** » : le premier astérisque de la fin appartient à l'italique, à l'intérieur.
+    if (fin >= 0) while (texte[fin + 2] === "*") fin++;
+    return fin;
+  }
   if (signe.t !== "italique") return texte.indexOf(signe.ferme, depuis);
   // « * » : ne pas confondre avec le « ** » d'un passage en gras placé à l'intérieur.
   for (let i = depuis; i < texte.length; i++) {
@@ -61,7 +71,7 @@ function lireLigne(texte: string, compte: { n: number }): Morceau[] {
     simple = "";
   };
   for (let i = 0; i < texte.length; ) {
-    const signe = SIGNES.find((s) => texte.startsWith(s.ouvre, i));
+    const signe = SIGNES.find((s) => texte.startsWith(s.ouvre, i) && (s.t !== "italique" || ouvreItalique(texte, i)));
     const fin = signe ? fermeture(texte, i + signe.ouvre.length, signe) : -1;
     if (!signe || fin <= i + signe.ouvre.length) {
       simple += texte[i++];
