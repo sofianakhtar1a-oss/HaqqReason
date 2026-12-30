@@ -2,11 +2,12 @@
 
 import { Images } from "lucide-react";
 import { useRef, useState } from "react";
+import { extraireTextePdf } from "@/lib/client/envoi";
 import { cleImageFonds, cleNomImage, LOT_IMAGES } from "@/lib/fonds";
 import { confirmerImages, imagesAttendues, preparerImages, terminerImages } from "./images-actions";
 
 type Phase = "attente" | "lecture" | "envoi" | "fini";
-type Tache = { id: string; fichier: File };
+type Tache = { id: string; fichier: File; document: boolean };
 
 /** Lots envoyés en même temps. */
 const FILES = 3;
@@ -38,10 +39,10 @@ async function alleger(fichier: File): Promise<Blob> {
   return sortie;
 }
 
-async function envoyer(lien: string, contenu: Blob): Promise<boolean> {
+async function envoyer(lien: string, contenu: Blob, type: string): Promise<boolean> {
   for (let essai = 0; essai < 3; essai++) {
     try {
-      const r = await fetch(lien, { method: "PUT", headers: { "content-type": "image/webp", "cache-control": "max-age=31536000", "x-upsert": "true" }, body: contenu });
+      const r = await fetch(lien, { method: "PUT", headers: { "content-type": type, "cache-control": "max-age=31536000", "x-upsert": "true" }, body: contenu });
       if (r.ok) return true;
       if (r.status === 413 || r.status === 402) return false;
     } catch {
@@ -52,7 +53,7 @@ async function envoyer(lien: string, contenu: Blob): Promise<boolean> {
   return false;
 }
 
-/** Envoie les images des articles d'un fonds : on choisit le dossier où elles se trouvent, la page fait le reste. */
+/** Envoie les images et les documents PDF des articles d'un fonds : on choisit le dossier où elles se trouvent, la page fait le reste. */
 export function ImporteurImages() {
   const [phase, setPhase] = useState<Phase>("attente");
   const [total, setTotal] = useState(0);
@@ -83,14 +84,16 @@ export function ImporteurImages() {
       setPhase("attente");
       return;
     }
-    const taches: Tache[] = r.ids.flatMap((id) => {
+    // Les documents d'abord : ils sont peu nombreux, et un lien les attend déjà dans les articles.
+    const attendus = [...r.documents.map((id) => ({ id, document: true })), ...r.ids.map((id) => ({ id, document: false }))];
+    const taches: Tache[] = attendus.flatMap(({ id, document }) => {
       const fichier = parCle.get(cleImageFonds(id));
-      return fichier ? [{ id, fichier }] : [];
+      return fichier ? [{ id, fichier, document }] : [];
     });
-    setAbsentes(r.ids.length - taches.length);
+    setAbsentes(attendus.length - taches.length);
     setTotal(taches.length);
     if (taches.length === 0) {
-      setMessage(r.ids.length === 0 ? "Toutes les images des articles importés sont déjà en ligne." : `Ce dossier ne contient aucune des images attendues (${r.ids.length.toLocaleString("fr-FR")}). Vérifie que tu as choisi le bon.`);
+      setMessage(attendus.length === 0 ? "Toutes les images des articles importés sont déjà en ligne." : `Ce dossier ne contient aucune des images attendues (${attendus.length.toLocaleString("fr-FR")}). Vérifie que tu as choisi le bon.`);
       setPhase("attente");
       return;
     }
@@ -100,6 +103,7 @@ export function ImporteurImages() {
     let ratees = 0;
     let position = 0;
     let arretServeur = "";
+    const documentsRecus: string[] = [];
     const suivante = () => {
       const lot = taches.slice(position, position + LOT_IMAGES);
       position += lot.length;
@@ -119,8 +123,8 @@ export function ImporteurImages() {
               const lien = p.liens[t.id];
               if (!lien) return null;
               try {
-                const contenu = await alleger(t.fichier);
-                return (await envoyer(lien, contenu)) ? { id: t.id, taille: contenu.size } : null;
+                const contenu = t.document ? t.fichier : await alleger(t.fichier);
+                return (await envoyer(lien, contenu, t.document ? "application/pdf" : "image/webp")) ? { id: t.id, taille: contenu.size } : null;
               } catch {
                 return null;
               }
@@ -132,6 +136,7 @@ export function ImporteurImages() {
             return;
           }
           pretes = c.pretes.length;
+          documentsRecus.push(...lot.filter((t) => t.document && c.pretes.includes(t.id)).map((t) => t.id));
         } catch {
           // Lot perdu (coupure) : il sera proposé de nouveau à la prochaine relance.
         }
@@ -144,6 +149,11 @@ export function ImporteurImages() {
       }
     };
     await Promise.all(Array.from({ length: FILES }, travailler));
+    // Le texte des documents, page par page, pour que la recherche les trouve aussi.
+    for (const id of documentsRecus) {
+      if (arret.current) break;
+      await extraireTextePdf(id, (etape) => setReste(etape.toLowerCase())).catch(() => undefined);
+    }
     await terminerImages({ envoyees }).catch(() => undefined);
     setMessage(arretServeur);
     setPhase("fini");
@@ -156,10 +166,10 @@ export function ImporteurImages() {
         <Images className="mt-1 size-7 shrink-0 text-or" strokeWidth={1.5} aria-hidden="true" />
         <div>
           <h2 id="titre-images" className="text-2xl font-bold">
-            Images des articles importés
+            Images et documents des articles importés
           </h2>
           <p className="mt-1 text-encre-douce">
-            Choisis le dossier où se trouvent les images. La page reconnaît celles qui manquent, les allège et les range dans leurs articles. Tu peux arrêter et reprendre : rien n&apos;est envoyé deux fois.
+            Choisis le dossier où se trouvent les images et les PDF. La page reconnaît ceux qui manquent, allège les images et range tout dans les articles. Tu peux arrêter et reprendre : rien n&apos;est envoyé deux fois.
           </p>
         </div>
       </div>
@@ -172,7 +182,7 @@ export function ImporteurImages() {
         <summary className="cursor-pointer font-semibold">Ou choisir quelques images</summary>
         <label className="mt-3 block">
           <span className="etiquette">Images</span>
-          <input id="fichiers-images" type="file" multiple accept="image/*" className="champ" disabled={occupe} onChange={(e) => void lancer(e.target.files)} />
+          <input id="fichiers-images" type="file" multiple accept="image/*,application/pdf" className="champ" disabled={occupe} onChange={(e) => void lancer(e.target.files)} />
         </label>
       </details>
       {phase === "lecture" && <p role="status">Recherche des images qui manquent…</p>}
