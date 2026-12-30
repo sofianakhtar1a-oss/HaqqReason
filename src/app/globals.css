@@ -1519,11 +1519,10 @@ a.dossier:focus-visible {
   outline-offset: 3px;
   border-radius: 0.8rem;
 }
+/* La légende se lit en entier : c'est là que se trouvent l'auteur, la page, et la correction quand une page est fautive. */
 .capture-legende {
-  display: -webkit-box;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  display: block;
+  overflow-wrap: anywhere;
   margin-top: 0.4rem;
   font-size: 0.82rem;
   color: var(--encre-douce);
@@ -1584,6 +1583,8 @@ a.dossier:focus-visible {
 }
 .visionneuse-scene {
   display: grid;
+  /* Une ligne à la hauteur de l'écran : sans elle, une page haute déborde au lieu de se montrer entière. */
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   overflow: auto;
   overscroll-behavior: contain;
@@ -1598,10 +1599,11 @@ a.dossier:focus-visible {
   user-select: none;
 }
 .visionneuse-scene[data-zoom] {
+  grid-template: none;
   place-items: start center;
 }
 .visionneuse-scene[data-zoom] img {
-  width: max(100%, 62rem);
+  width: clamp(62rem, 100%, 73rem);
   max-width: none;
   max-height: none;
 }

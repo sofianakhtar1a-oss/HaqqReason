@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { BookOpen, Images, Search } from "lucide-react";
+import { BookOpen, Images, Layers, Search } from "lucide-react";
 import { EnTete } from "@/components/EnTete";
 import { FilAriane } from "@/components/FilAriane";
 import { ImagesSources } from "@/components/recherche/ImagesSources";
@@ -17,6 +17,8 @@ type Demande = { vue: Vue; q: string; lettre: string; page: number };
 const LETTRES = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ", "#"];
 const LIVRES_AU_PLUS = 150;
 const IMAGES_PAR_PAGE = 48;
+/** Les carrousels du compte SB9 : leurs groupes d'images portent ce nom dans les articles. */
+const SB9 = "SB9";
 
 function lire(sp: Record<string, string | string[] | undefined>): Demande {
   const un = (cle: string) => (typeof sp[cle] === "string" ? (sp[cle] as string) : "").trim();
@@ -101,18 +103,26 @@ async function Resultats({ demande: d }: { demande: Demande }) {
   const { ouvrages, images } = await indexSources("preuves");
   const convient = filtreMots(d.q);
   const livres = d.q ? ouvrages.filter((o) => convient(`${o.auteur} ${o.ouvrage} ${o.edition}`)) : ouvrages;
-  const vues = d.q ? images.filter((i) => convient(`${i.legende} ${i.titre}`)) : images;
+  const vues = d.q ? images.filter((i) => convient(`${i.legende} ${i.titre} ${i.galerie}`)) : images;
+  const carrousels = images.filter((i) => i.galerie.includes(SB9)).length;
+  const surSb9 = d.vue === "images" && normaliserVite(d.q) === normaliserVite(SB9);
   return (
     <>
       <nav className="mt-6 flex flex-wrap gap-2" aria-label="Que chercher">
-        <Link href={adresse({ vue: "livres", q: d.q })} prefetch={false} className={`bouton ${d.vue === "livres" ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "livres" ? "page" : undefined}>
+        <Link href={adresse({ vue: "livres", q: surSb9 ? "" : d.q })} prefetch={false} className={`bouton ${d.vue === "livres" ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "livres" ? "page" : undefined}>
           <BookOpen className="size-4" aria-hidden="true" />
-          Livres et études ({livres.length.toLocaleString("fr-FR")})
+          Livres et études ({(surSb9 ? ouvrages : livres).length.toLocaleString("fr-FR")})
         </Link>
-        <Link href={adresse({ vue: "images", q: d.q })} prefetch={false} className={`bouton ${d.vue === "images" ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "images" ? "page" : undefined}>
+        <Link href={adresse({ vue: "images", q: surSb9 ? "" : d.q })} prefetch={false} className={`bouton ${d.vue === "images" && !surSb9 ? "bouton-principal" : "bouton-discret"}`} aria-current={d.vue === "images" && !surSb9 ? "page" : undefined}>
           <Images className="size-4" aria-hidden="true" />
-          Pages en images ({vues.length.toLocaleString("fr-FR")})
+          Pages en images ({(surSb9 ? images : vues).length.toLocaleString("fr-FR")})
         </Link>
+        {carrousels > 0 && (
+          <Link href={adresse({ vue: "images", q: SB9 })} prefetch={false} className={`bouton ${surSb9 ? "bouton-principal" : "bouton-discret"}`} aria-current={surSb9 ? "page" : undefined}>
+            <Layers className="size-4" aria-hidden="true" />
+            Carrousels SB9 ({carrousels.toLocaleString("fr-FR")})
+          </Link>
+        )}
       </nav>
 
       {d.vue === "livres" ? <Livres tous={ouvrages} trouves={livres} demande={d} /> : <Pages vues={vues} demande={d} />}
@@ -226,11 +236,29 @@ function Ouvrage({ o, avecAuteur = false }: { o: OuvrageCite; avecAuteur?: boole
 function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
   const pages = Math.max(1, Math.ceil(vues.length / IMAGES_PAR_PAGE));
   const page = Math.min(d.page, pages);
+  const articles = new Map<string, { titre: string; nombre: number }>();
+  for (const i of vues) articles.set(i.id, { titre: i.titre, nombre: (articles.get(i.id)?.nombre ?? 0) + 1 });
   return (
     <>
       <p className="mt-6 text-encre-douce" role="status">
         {vues.length === 0 ? "Aucune image ne correspond. Essaie un seul mot." : `${pluriel(vues.length, "image")}${pages > 1 ? `, page ${page} sur ${pages}` : ""}`}
       </p>
+      {d.q && articles.size > 1 && (
+        <details className="source-ouvrage mt-3">
+          <summary>
+            <span className="min-w-0">Voir la liste des articles qui montrent ces images</span>
+            <span className="source-compte">{pluriel(articles.size, "article")}</span>
+          </summary>
+          <ul>
+            {[...articles].sort((a, b) => a[1].titre.localeCompare(b[1].titre, "fr")).map(([id, a]) => (
+              <li key={id}>
+                <Link href={`/explorer/article/${id}`}>{insecables(a.titre)}</Link>
+                <span className="text-encre-douce"> : {pluriel(a.nombre, "image")}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       <ImagesSources images={vues.slice((page - 1) * IMAGES_PAR_PAGE, page * IMAGES_PAR_PAGE)} />
       {pages > 1 && (
         <nav className="mt-8 flex flex-wrap justify-between gap-3" aria-label="Pages d'images">

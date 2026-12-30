@@ -16,7 +16,8 @@ import { dbPublic } from "./supabase";
 
 export type Citation = { id: string; titre: string; page: string };
 export type OuvrageCite = { cle: string; auteur: string; ouvrage: string; edition: string; lettre: string; rang: string; citations: Citation[] };
-export type ImageCitee = { fichier: string; legende: string; l: number; h: number; id: string; titre: string };
+/** `galerie` : le titre donné au groupe d'images dans l'article (« Carrousel SB9 »), vide le plus souvent. */
+export type ImageCitee = { fichier: string; legende: string; l: number; h: number; id: string; titre: string; galerie: string };
 export type IndexSources = { ouvrages: OuvrageCite[]; images: ImageCitee[] };
 
 type Noeud = { type?: string; attrs?: Record<string, unknown>; content?: Noeud[] };
@@ -66,7 +67,7 @@ async function lireContenus(ids: string[]): Promise<{ id: string; contenu: Noeud
 
 /** Gardé compressé : la liste entière tient ainsi loin sous la taille permise par le cache. */
 const relever = garder(
-  "index-sources",
+  "index-sources-2",
   async (espace: Espace): Promise<string> => {
     const { articles } = await blocsEtArticles(espace);
     const titres = new Map(articles.map((a) => [a.id, a.titre]));
@@ -92,11 +93,12 @@ const relever = garder(
         o.citations.push({ id, titre, page: texte(n.attrs?.page) });
       }
       if (n.type === "galerie") {
+        const galerie = texte(n.attrs?.titre);
         for (const i of imagesDeGalerie(n.attrs)) {
           const repere = `${i.fichier} ${id}`;
           if (!i.legende || vues.has(repere)) continue;
           vues.add(repere);
-          images.push({ fichier: i.fichier, legende: i.legende, l: i.l, h: i.h, id, titre });
+          images.push({ fichier: i.fichier, legende: i.legende, l: i.l, h: i.h, id, titre, galerie });
         }
       }
       for (const enfant of n.content ?? []) parcourir(enfant, id, titre);
