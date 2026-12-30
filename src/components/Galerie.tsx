@@ -5,7 +5,8 @@ import { useCallback, useEffect, useRef, useState, type KeyboardEvent, type Mous
 import type { ImageGalerie } from "@/lib/document-schema";
 
 /*
- * Galerie d'un article : les captures et les scans qui appuient un passage, en vignettes sous ce passage.
+ * Galerie d'un article : les captures et les scans qui appuient un passage, sous ce passage. Chaque image
+ * est montrée entière et telle quelle ; sa légende se lit dessous, jamais par-dessus.
  * On touche une vignette, l'image s'ouvre en grand : on passe de l'une à l'autre (flèches, glissement du
  * doigt), et l'on agrandit pour lire une page de livre. Sans JavaScript, la vignette est un simple lien.
  *
@@ -14,7 +15,7 @@ import type { ImageGalerie } from "@/lib/document-schema";
  */
 
 /** Vignettes montrées d'emblée ; les suivantes attendent un geste. */
-const DEBUT = 8;
+const DEBUT = 12;
 
 export function Galerie({ titre, images }: { titre: string; images: ImageGalerie[] }) {
   const [absentes, setAbsentes] = useState<ReadonlySet<string>>(new Set());
