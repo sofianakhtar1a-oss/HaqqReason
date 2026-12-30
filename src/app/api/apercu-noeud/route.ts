@@ -1,4 +1,5 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { sansLiens } from "@/lib/liens";
 import { porteJetonCreateur } from "@/lib/session";
 import { dbAdmin, dbPublic } from "@/lib/supabase";
 
@@ -42,7 +43,7 @@ export async function GET(requete: NextRequest) {
       const { data } = await db.from("articles").select("titre, resume, contenu_texte, categories!articles_categorie_id_fkey(titre)").eq("id", id).maybeSingle();
       if (!data) return NextResponse.json({ erreur: "Introuvable." }, { status: 404 });
       const a = data as unknown as { titre: string; resume: string; contenu_texte: string | null; categories: { titre: string } | null };
-      const texte = (a.contenu_texte ?? "").replace(/\s+/g, " ").trim();
+      const texte = sansLiens(a.contenu_texte ?? "").replace(/\s+/g, " ").trim();
       const reponse: ApercuNoeud = {
         type: "article",
         titre: a.titre,

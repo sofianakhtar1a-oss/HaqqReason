@@ -1,4 +1,5 @@
 import "server-only";
+import { sansLiens } from "./liens";
 import {
   analyserRequete,
   compter,
@@ -117,16 +118,17 @@ async function actualiser(createur: boolean): Promise<void> {
         for (const a of (data ?? []) as { id: string; titre: string; resume: string; contenu_texte: string; texte_versets: string; texte_hadiths: string; texte_objections: string }[]) {
           const l = legere.get(a.id);
           if (!l) continue;
-          const texte = [a.resume.trim(), a.contenu_texte].filter(Boolean).join("\n");
+          // Un lien [[Titre]] se lit, se compte et s'affiche par son texte, comme dans l'article.
+          const texte = sansLiens([a.resume.trim(), a.contenu_texte].filter(Boolean).join("\n"));
           memoire.fiches.set(a.id, {
             ...l,
             titre: a.titre,
             titreNorme: normaliserVite(a.titre),
             texte,
             norme: normaliserVite(texte),
-            versets: a.texte_versets,
-            hadiths: a.texte_hadiths,
-            objections: a.texte_objections,
+            versets: sansLiens(a.texte_versets),
+            hadiths: sansLiens(a.texte_hadiths),
+            objections: sansLiens(a.texte_objections),
           });
         }
       }),

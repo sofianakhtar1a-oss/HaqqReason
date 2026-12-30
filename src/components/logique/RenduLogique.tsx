@@ -71,8 +71,8 @@ export function RenduLogique({ donnees: d }: { donnees: DonneesLogique }) {
             texte={
               r.erreur ||
               (r.valide
-                ? `Mode ${r.mode}${r.figure ? `, ${r.figure}ᵉ figure` : ""}. Si les deux prémisses sont vraies, la conclusion l'est nécessairement.`
-                : `Mode ${r.mode}${r.figure ? `, ${r.figure}ᵉ figure` : ""}. Les prémisses peuvent être vraies sans que la conclusion le soit.`)
+                ? `Mode ${r.mode}${r.figure ? `, ${r.figure === 1 ? "1re" : `${r.figure}e`} figure` : ""}. Si les deux prémisses sont vraies, la conclusion l'est nécessairement.`
+                : `Mode ${r.mode}${r.figure ? `, ${r.figure === 1 ? "1re" : `${r.figure}e`} figure` : ""}. Les prémisses peuvent être vraies sans que la conclusion le soit.`)
             }
           />
         </>

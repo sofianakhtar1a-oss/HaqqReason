@@ -1,6 +1,7 @@
 // Vérifie le nettoyage des documents (protection contre l'injection) et le contrôle qualité.
 // Lancer : npm run test:document
 import { controlerDocument, nettoyerDocument, rencontresDuDocument, texteDuDocument } from "../src/lib/document-schema.ts";
+import { ordreDeLecture } from "../src/lib/schemas/lecture";
 import { morceauxAvecLiens, poserLiens, sansLiens } from "../src/lib/liens";
 import { morceauxAvecRenvois, nouvelleCle, numeroterSources, poserNumeros, renvoisEnExposant } from "../src/lib/renvois.ts";
 
@@ -112,6 +113,10 @@ const lies = poserLiens("Voir [[Sébéos : un témoin]], puis [[Le Coran|ce doss
 ok("texte nu : un lien porte l'article trouvé, un titre sans article ne garde que son texte", lies === `Voir [[@${ID}|Sébéos : un témoin]], puis [[@${ID}|ce dossier]] et Pas encore écrit.`, lies);
 ok("texte nu : découpé en texte et en liens", json(morceauxAvecLiens(lies)) === json(["Voir ", { id: ID, texte: "Sébéos : un témoin" }, ", puis ", { id: ID, texte: "ce dossier" }, " et Pas encore écrit."]));
 ok("dessin : un lien, posé ou non, se réduit à son texte", sansLiens(lies) === "Voir Sébéos : un témoin, puis ce dossier et Pas encore écrit." && sansLiens("[[Le Coran|ce dossier]]") === "ce dossier", sansLiens(lies));
+const noeud = (id: string, forme: string) => ({ id, texte: id, x: 0, y: 0, forme, teinte: "or", role: "", article: "", lien: "", commentaire: "", replie: false });
+const fleche = (de: string, vers: string, texte: string) => ({ id: `${de}${vers}`, de, vers, texte, nature: "", trait: "plein", fleche: true });
+const lus = ordreDeLecture({ noeuds: [noeud("a", "losange"), noeud("b", "losange"), noeud("fin", "rectangle")], liens: [fleche("a", "fin", "non"), fleche("a", "b", "oui"), fleche("b", "fin", "oui")] } as unknown as Parameters<typeof ordreDeLecture>[0]);
+ok("schéma lu : une conclusion se lit au bout de chaque question, avec sa réponse", json(lus.departs[0][0].branches.map((x) => x.map((e) => [e.noeud.id, e.lien]))) === json([[["fin", "non"]], [["b", "oui"]]]) && json(lus.departs[0][0].branches[1][0].branches.map((x) => [x[0].noeud.id, x[0].lien, x[0].renvoi])) === json([["fin", "oui", false]]), json(lus.departs));
 ok("clé lisible et libre pour une nouvelle source", nouvelleCle("Ibn Kathīr", new Set(["ibn-kathir"])) === "ibn-kathir-2" && nouvelleCle("ʿUmar", new Set()) === "umar");
 
 console.log(echecs === 0 ? "\nTous les tests du format des documents passent." : `\n${echecs} test(s) en échec.`);

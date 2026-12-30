@@ -30,7 +30,11 @@ export function ordreDeLecture(d: Pick<DonneesSchema, "noeuds" | "liens">): Lect
   const lus = new Set<string>();
   const parcourus = new Set<LienSchema>();
   const pret = (id: string) => !lus.has(id) && (entrants.get(id) ?? []).every((l) => parcourus.has(l));
-  const etape = (id: string, l?: LienSchema, renvoi = false): Etape => ({ noeud: noeuds.get(id)!, lien: l?.texte ?? "", nature: l?.nature ?? "", renvoi, branches: [] });
+  const textes = (id: string) => [...new Set((entrants.get(id) ?? []).map((l) => l.texte).filter(Boolean))];
+  /** Une conclusion où mènent plusieurs questions, par des réponses différentes (« non », « oui »), se lit au bout de chacune. */
+  const conclusion = (id: string) => !sortants.has(id) && textes(id).length > 1 && entrants.get(id)!.some((l) => noeuds.get(l.de)!.forme === "losange");
+  /** Quand plusieurs chemins se rejoignent, la flèche porte tout ce qui est écrit sur eux. */
+  const etape = (id: string, l?: LienSchema, renvoi = false): Etape => ({ noeud: noeuds.get(id)!, lien: l ? (renvoi || conclusion(id) ? l.texte : textes(id).join(", ")) : "", nature: l?.nature ?? "", renvoi, branches: [] });
 
   /**
    * Lit une suite à partir d'un élément. Un élément où plusieurs chemins se rejoignent n'est pas lu dans l'un d'eux :
@@ -50,7 +54,10 @@ export function ordreDeLecture(d: Pick<DonneesSchema, "noeuds" | "liens">): Lect
       const suivants = sortants.get(ici) ?? [];
       suivants.forEach((s) => parcourus.add(s));
       for (const s of suivants) {
-        if (lus.has(s.vers)) e.branches.push([etape(s.vers, s, true)]);
+        if (conclusion(s.vers)) {
+          lus.add(s.vers);
+          e.branches.push([etape(s.vers, s)]);
+        } else if (lus.has(s.vers)) e.branches.push([etape(s.vers, s, true)]);
         else if (!pret(s.vers)) rejoints.push(s);
         else if (entrants.get(s.vers)!.every((x) => x.de === ici)) {
           if (!directs.some((x) => x.vers === s.vers)) directs.push(s);
