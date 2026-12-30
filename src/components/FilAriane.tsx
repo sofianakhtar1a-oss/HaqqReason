@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { insecables } from "@/lib/typographie";
 
 export type Etape = { href: string; libelle: string };
 
@@ -14,7 +15,7 @@ export function FilAriane({ etapes }: { etapes: Etape[] }) {
       {parent && (
         <Link href={parent.href} className="inline-flex max-w-full items-center gap-1 font-semibold text-encre-douce hover:text-encre sm:hidden">
           <ChevronLeft className="size-4 shrink-0" aria-hidden="true" />
-          <span className="truncate">{parent.libelle}</span>
+          <span className="truncate">{insecables(parent.libelle)}</span>
         </Link>
       )}
       <ol className="hidden flex-wrap items-center gap-x-1.5 gap-y-1 text-[0.9375rem] text-encre-douce sm:flex">
@@ -25,11 +26,11 @@ export function FilAriane({ etapes }: { etapes: Etape[] }) {
               {i > 0 && <ChevronRight className="size-4 shrink-0 opacity-60" aria-hidden="true" />}
               {derniere ? (
                 <span aria-current="page" className="font-semibold text-encre">
-                  {etape.libelle}
+                  {insecables(etape.libelle)}
                 </span>
               ) : (
                 <Link href={etape.href} className="hover:text-encre hover:underline hover:underline-offset-4">
-                  {etape.libelle}
+                  {insecables(etape.libelle)}
                 </Link>
               )}
             </li>

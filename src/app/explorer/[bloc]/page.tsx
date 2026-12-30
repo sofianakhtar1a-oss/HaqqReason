@@ -11,6 +11,7 @@ import { questionsDuBloc } from "@/lib/entrees-donnees";
 import { dossiersDe, lireBloc } from "@/lib/content";
 import { porteJetonCreateur } from "@/lib/session";
 import { racineEspace } from "@/lib/espaces";
+import { insecables } from "@/lib/typographie";
 
 export async function generateMetadata({ params }: PageProps<"/explorer/[bloc]">): Promise<Metadata> {
   const { bloc: slug } = await params;
@@ -83,7 +84,7 @@ export default async function PageBloc({ params }: PageProps<"/explorer/[bloc]">
               {questions.map((q) => (
                 <li key={q.id}>
                   <Link href={`/explorer/article/${q.id}`} className="carte-article h-full font-semibold">
-                    {q.titre}
+                    {insecables(q.titre)}
                   </Link>
                 </li>
               ))}

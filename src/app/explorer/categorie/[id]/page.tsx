@@ -15,6 +15,7 @@ import { estUuid } from "@/lib/validation";
 import { Printer } from "lucide-react";
 import { BoutonPartage } from "@/components/lecture/BoutonPartage";
 import { etapesBloc } from "@/lib/espaces";
+import { insecables } from "@/lib/typographie";
 
 export async function generateMetadata({ params }: PageProps<"/explorer/categorie/[id]">): Promise<Metadata> {
   const { id } = await params;
@@ -70,7 +71,7 @@ export default async function PageCategorie({ params, searchParams }: PageProps<
             <IconeCategorie icone={categorie.icone} className="size-10" />
           </span>
           <div>
-            <h1 className="text-4xl font-extrabold md:text-5xl">{categorie.titre}</h1>
+            <h1 className="text-4xl font-extrabold md:text-5xl">{insecables(categorie.titre)}</h1>
             {categorie.description && <p className="mt-4 max-w-[60ch] text-lg text-encre-douce">{categorie.description}</p>}
             <div className="mt-5 flex flex-wrap gap-2">
               <a href={`/explorer/categorie/${categorie.id}/imprimer`} target="_blank" rel="noopener" className="bouton bouton-discret !min-h-10 text-sm">
@@ -106,8 +107,8 @@ export default async function PageCategorie({ params, searchParams }: PageProps<
               {articles.map((a) => (
                 <li key={a.id}>
                   <Link href={`/explorer/article/${a.id}`} className="carte-article" data-revele>
-                    <h3 className="text-lg font-bold">{a.titre}</h3>
-                    {a.resume && <p className="mt-1.5 line-clamp-2 text-encre-douce">{a.resume}</p>}
+                    <h3 className="text-lg font-bold">{insecables(a.titre)}</h3>
+                    {a.resume && <p className="mt-1.5 line-clamp-2 text-encre-douce">{insecables(a.resume)}</p>}
                   </Link>
                 </li>
               ))}
@@ -125,8 +126,8 @@ export default async function PageCategorie({ params, searchParams }: PageProps<
               {aussi.map((a) => (
                 <li key={a.id}>
                   <Link href={`/explorer/article/${a.id}`} className="carte-article" data-revele>
-                    <h3 className="text-lg font-bold">{a.titre}</h3>
-                    {a.resume && <p className="mt-1.5 line-clamp-2 text-encre-douce">{a.resume}</p>}
+                    <h3 className="text-lg font-bold">{insecables(a.titre)}</h3>
+                    {a.resume && <p className="mt-1.5 line-clamp-2 text-encre-douce">{insecables(a.resume)}</p>}
                   </Link>
                 </li>
               ))}

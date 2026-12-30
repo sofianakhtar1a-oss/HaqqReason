@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Compass, Sparkles } from "lucide-react";
+import { insecables } from "@/lib/typographie";
 
 type Resultat = { id: string; titre: string; resume: string; score: number; extrait: string };
 
@@ -57,8 +58,8 @@ export function ParLeSens({ question, actif }: { question: string; actif: boolea
             {resultats.map((r) => (
               <li key={r.id}>
                 <Link href={`/explorer/article/${r.id}`}>
-                  <span className="par-le-sens-article">{r.titre}</span>
-                  {r.resume && <span className="par-le-sens-resume">{r.resume}</span>}
+                  <span className="par-le-sens-article">{insecables(r.titre)}</span>
+                  {r.resume && <span className="par-le-sens-resume">{insecables(r.resume)}</span>}
                 </Link>
               </li>
             ))}

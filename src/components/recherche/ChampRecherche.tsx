@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
 import { memoriserRecherche } from "@/lib/client/recherches-locales";
 import type { Suggestions } from "@/lib/occurrences";
+import { insecables } from "@/lib/typographie";
 
 /*
  * Le grand champ de recherche, à l'entrée du module et de chaque bloc.
@@ -167,7 +168,7 @@ export function ChampRecherche({ bloc, exemples = [] }: Props) {
               <li key={a.id} id={`${id}-${i}`} role="option" aria-selected={actif === i} data-actif={actif === i} onPointerEnter={() => setActif(i)} onClick={() => aller(lignes[i])}>
                 <FileText className="size-4 shrink-0 text-or" aria-hidden="true" />
                 <span className="min-w-0 flex-1">
-                  <span className="block font-semibold">{a.titre}</span>
+                  <span className="block font-semibold">{insecables(a.titre)}</span>
                   <span className="block truncate text-sm text-encre-douce">{a.chemin}</span>
                 </span>
               </li>

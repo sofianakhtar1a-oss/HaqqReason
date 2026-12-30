@@ -6,6 +6,7 @@ import { NoterVisite } from "./lecture/NoterVisite";
 import { minutesDeLecture } from "@/lib/document";
 import type { LiensResolus } from "@/lib/liens";
 import { sommaireDuDocument } from "@/lib/sommaire";
+import { insecables } from "@/lib/typographie";
 import { BarreLecture } from "./lecture/BarreLecture";
 import { ChercherDansArticle } from "./lecture/ChercherDansArticle";
 import { Sommaire } from "./lecture/Sommaire";
@@ -43,8 +44,8 @@ function ListeArticles({ titre, icone: Icone, articles, id }: { titre: string; i
         {articles.map((r) => (
           <li key={r.id}>
             <Link href={`/explorer/article/${r.id}`} className="verre block rounded-2xl p-4 hover:border-accent">
-              <span className="font-semibold">{r.titre}</span>
-              {r.resume && <span className="mt-1 line-clamp-2 block text-sm text-encre-douce">{r.resume}</span>}
+              <span className="font-semibold">{insecables(r.titre)}</span>
+              {r.resume && <span className="mt-1 line-clamp-2 block text-sm text-encre-douce">{insecables(r.resume)}</span>}
             </Link>
           </li>
         ))}
@@ -62,7 +63,7 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
     <div className="lecture-grille">
       <div className="min-w-0">
         <article className="lecture">
-          <h1 className="text-[clamp(2.25rem,6vw,3.75rem)] font-extrabold">{titre}</h1>
+          <h1 className="text-[clamp(2.25rem,6vw,3.75rem)] font-extrabold">{insecables(titre)}</h1>
           <p className="mt-4 text-encre-douce">
             {minutes === 1 ? "1 minute" : `${minutes} minutes`} de lecture, mis à jour le {date}
           </p>
@@ -76,13 +77,13 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
                 <span key={c.id}>
                   {i > 0 && ", "}
                   <Link href={`/explorer/categorie/${c.id}`} className="underline underline-offset-4 hover:text-encre">
-                    {c.titre}
+                    {insecables(c.titre)}
                   </Link>
                 </span>
               ))}
             </p>
           )}
-          {resume && <p className="mt-8 border-l-2 border-accent pl-5 text-xl leading-relaxed text-encre-douce">{resume}</p>}
+          {resume && <p className="mt-8 border-l-2 border-accent pl-5 text-xl leading-relaxed text-encre-douce">{insecables(resume)}</p>}
           {prerequis.length > 0 && (
             <nav className="prerequis-encart masque-immersif" aria-label="À lire avant">
               <p className="flex items-center gap-2 font-semibold">
@@ -92,7 +93,7 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
               <ol>
                 {prerequis.map((p) => (
                   <li key={p.id}>
-                    <Link href={`/explorer/article/${p.id}`}>{p.titre}</Link>
+                    <Link href={`/explorer/article/${p.id}`}>{insecables(p.titre)}</Link>
                   </li>
                 ))}
               </ol>
@@ -125,8 +126,8 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
               {retroliens.map((r) => (
                 <li key={r.id}>
                   <Link href={`/explorer/article/${r.id}`} className="verre block rounded-2xl p-4 hover:border-accent">
-                    <span className="font-semibold">{r.titre}</span>
-                    {r.resume && <span className="mt-1 line-clamp-2 block text-sm text-encre-douce">{r.resume}</span>}
+                    <span className="font-semibold">{insecables(r.titre)}</span>
+                    {r.resume && <span className="mt-1 line-clamp-2 block text-sm text-encre-douce">{insecables(r.resume)}</span>}
                   </Link>
                 </li>
               ))}

@@ -6,6 +6,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { memoriserRecherche, recherchesRecentes } from "@/lib/client/recherches-locales";
 import type { Resultat } from "@/lib/recherche";
 import { motsDeRequete } from "@/lib/recherche-texte";
+import { insecables } from "@/lib/typographie";
 import { Extrait, IconeResultat, lienResultat } from "./ResultatRecherche";
 
 /*
@@ -177,7 +178,7 @@ export function PaletteRecherche() {
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block font-semibold">
-                  {e.titre}
+                  {insecables(e.titre)}
                   {e.resultat?.type === "page" && <span className="ml-2 text-sm text-encre-douce">page {e.resultat.page}</span>}
                 </span>
                 {e.sousTitre && <span className="block truncate text-sm text-encre-douce">{e.sousTitre}</span>}

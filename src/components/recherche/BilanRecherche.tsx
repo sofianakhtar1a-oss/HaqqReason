@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { BilanOccurrences } from "@/lib/occurrences";
+import { insecables } from "@/lib/typographie";
 
 type Props = {
   q: string;
@@ -53,7 +54,7 @@ export function BilanRecherche({ q, bilan, blocs, surMot, surBloc }: Props) {
             <span key={d.id}>
               {i > 0 && " ; "}
               <Link href={d.statut === "brouillon" ? `/createur/article/${d.id}` : `/explorer/article/${d.id}?mots=${encodeURIComponent(q)}`} className="text-accent underline underline-offset-4">
-                {d.titre}
+                {insecables(d.titre)}
               </Link>
             </span>
           ))}

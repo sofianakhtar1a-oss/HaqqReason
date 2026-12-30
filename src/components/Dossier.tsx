@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { IconeCategorie } from "./IconeCategorie";
+import { insecables } from "@/lib/typographie";
 
 type Props = {
   href: string;
@@ -29,7 +30,7 @@ export function Dossier({ href, titre, description, icone, sousCategories, artic
         </span>
         {badge}
       </div>
-      <h3 className="mt-4 text-xl font-bold">{titre}</h3>
+      <h3 className="mt-4 text-xl font-bold">{insecables(titre)}</h3>
       {description && <p className="mt-2 line-clamp-3 text-encre-douce">{description}</p>}
       <p className="mt-auto pt-5 text-sm font-semibold text-accent">{contenu(sousCategories, articles)}</p>
     </Link>

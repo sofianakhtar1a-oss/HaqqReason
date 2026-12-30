@@ -3,6 +3,7 @@ import { ArrowRight, BookOpenText, FileText, FolderOpen, MessagesSquare, ScrollT
 import type { Passage } from "@/lib/occurrences-texte";
 import type { Resultat } from "@/lib/recherche";
 import { extraitSurligne } from "@/lib/recherche-texte";
+import { insecables } from "@/lib/typographie";
 
 const LIBELLES: Record<Resultat["type"], string> = {
   article: "Article",
@@ -79,7 +80,7 @@ function CarteOccurrences({ r, q, createur, maximum }: { r: Resultat; q: string;
         <div className="min-w-0">
           <h3 className="flex flex-wrap items-baseline gap-x-3 gap-y-1 text-lg font-bold">
             <Link href={lien()} className="underline-offset-4 hover:underline">
-              {r.titre}
+              {insecables(r.titre)}
             </Link>
             {createur && brouillon && <span className="badge badge-brouillon">Brouillon</span>}
           </h3>
@@ -125,7 +126,7 @@ export function CarteResultat({ r, q, mots, createur, maximum = 1 }: { r: Result
         </span>
         <span className="min-w-0 flex-1">
           <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span className="text-lg font-bold">{r.titre}</span>
+            <span className="text-lg font-bold">{insecables(r.titre)}</span>
             {r.type === "page" && <span className="badge badge-publie">Page {r.page}</span>}
             {createur && r.statut === "brouillon" && <span className="badge badge-brouillon">Brouillon</span>}
             {r.approchant && <span className="badge badge-brouillon">Approchant</span>}

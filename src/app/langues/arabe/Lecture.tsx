@@ -8,6 +8,7 @@ import { eclat, pluieDeLettres } from "@/lib/langues/feux";
 import { envoyerReponse } from "@/lib/langues/points-client";
 import { parler, taire, voixDisponible } from "@/lib/langues/voix";
 import { enregistrerSerie, useSuivi } from "@/lib/regles/suivi";
+import { insecables } from "@/lib/typographie";
 import { Classement } from "../Classement";
 import { useToutesLesEntrees } from "../Vocabulaire";
 import { SansVoixArabe, useVoixArabe } from "./outils";
@@ -35,7 +36,6 @@ const etoiles = (r?: { meilleur: number; total: number }) => {
 };
 
 /** La typographie française : une espace insécable avant « : ; ? ! » et dans les guillemets (rien ne se coupe en fin de ligne). */
-const insecables = (t: string) => t.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
 
 /** Un petit générateur de hasard, rejouable (le même tirage pour une même séance). */
 function hasardDe(graine: number) {

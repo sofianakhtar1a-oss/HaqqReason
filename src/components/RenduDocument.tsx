@@ -7,6 +7,7 @@ import { transformerTextes, type DonneesSchema } from "@/lib/schemas/modele";
 import { sommaireDuDocument, type EntreeSommaire } from "@/lib/sommaire";
 import { sophismeParCle } from "@/lib/sophismes";
 import { localisation, partiesReference, SOURCES_VIDES, statutSource, type DonneesSources, type OuvrageAffiche } from "@/lib/sources";
+import { insecables } from "@/lib/typographie";
 import { BulleSource } from "./BulleSource";
 import { CarteLien } from "./CarteLien";
 import { Galerie } from "./Galerie";
@@ -71,11 +72,11 @@ function avecLiensInternes(texte: string, ctx: Contexte, cle: string): ReactNode
     morceaux.push(
       article ? (
         <a key={`${cle}-l${i++}`} href={`/explorer/article/${article.id}`} className="lien-interne" title={article.titre}>
-          {affiche}
+          {insecables(affiche)}
         </a>
       ) : (
         <span key={`${cle}-l${i++}`} className="lien-interne-absent" title="Article pas encore écrit">
-          {affiche}
+          {insecables(affiche)}
         </span>
       ),
     );

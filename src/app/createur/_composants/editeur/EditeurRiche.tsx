@@ -11,6 +11,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { BadgeStatut } from "@/components/BadgeStatut";
 import { compterMots, controlerDocument, texteDuDocument, type Alerte } from "@/lib/document-schema";
+import { empreinteTexte } from "@/lib/editeur/empreinte";
 import { extensionsDocument } from "@/lib/editeur/extensions";
 import { LIMITES } from "@/lib/validation";
 import { changerStatutArticle, enregistrerCommeModele, sauvegarderArticle, type ResultatSauvegarde } from "../../contenu-actions";
@@ -129,6 +130,8 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
   const etatRef = useRef<EtatSauvegarde>("propre");
   const enCours = useRef(false);
   const encore = useRef(false);
+  // Dernier texte connu du serveur : ouvrir un article et cliquer dedans ne doit rien enregistrer.
+  const texteEnregistre = useRef<string | null>(null);
   const minuteur = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const minuteurAnalyse = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
@@ -174,6 +177,9 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
       // Une adresse collée seule sur une ligne vide devient une carte (comme dans Notion).
       handlePaste: (_vue: unknown, evenement: ClipboardEvent) => collerRef.current(evenement),
     },
+    onCreate: ({ editor: ed }: { editor: Editor }) => {
+      texteEnregistre.current = empreinteTexte(ed.getJSON());
+    },
     onUpdate: ({ editor: ed }: { editor: Editor }) => surModificationRef.current(ed.getJSON()),
   }));
   const editor = useEditor(options);
@@ -188,6 +194,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
       }
       enCours.current = true;
       changerEtat("enregistrement");
+      const contenu = enJson(editor.getJSON());
       let resultat: ResultatSauvegarde;
       try {
         resultat = await sauvegarderArticle({
@@ -196,7 +203,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
           titre: champs.current.titre,
           resume: champs.current.resume,
           etiquettes: champs.current.etiquettes,
-          contenu: enJson(editor.getJSON()),
+          contenu,
           manuel,
         });
       } catch {
@@ -206,6 +213,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
 
       if (resultat.ok) {
         base.current = resultat.misAJour;
+        texteEnregistre.current = empreinteTexte(contenu);
         setHeure(resultat.heure);
         setMessage("");
         if (encore.current) {
@@ -231,6 +239,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
 
   useEffect(() => {
     surModificationRef.current = (json) => {
+      if (etatRef.current === "propre" && empreinteTexte(json) === texteEnregistre.current) return;
       signalerModification();
       clearTimeout(minuteurAnalyse.current);
       minuteurAnalyse.current = setTimeout(() => {
@@ -435,6 +444,11 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
 
   async function basculerStatut() {
     setChangementStatut(true);
+    // Un enregistrement automatique est peut-être déjà parti : on l'attend. Lancés ensemble, les deux
+    // se contrediraient, et l'article serait annoncé à tort comme « modifié ailleurs ».
+    clearTimeout(minuteur.current);
+    while (enCours.current) await new Promise((suite) => setTimeout(suite, 120));
+    clearTimeout(minuteur.current);
     if (etatRef.current !== "propre") {
       const ok = await enregistrer(true);
       if (!ok) {
@@ -443,7 +457,15 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
       }
     }
     const suivant = statut === "publie" ? "brouillon" : "publie";
-    const resultat = await changerStatutArticle({ id: article.id, statut: suivant });
+    // Ce que l'on tape pendant ce temps sera enregistré juste après.
+    enCours.current = true;
+    let resultat: ResultatSauvegarde;
+    try {
+      resultat = await changerStatutArticle({ id: article.id, statut: suivant });
+    } catch {
+      resultat = { ok: false, message: "Connexion perdue. Réessaie dans un instant." };
+    }
+    enCours.current = false;
     if (resultat.ok) {
       base.current = resultat.misAJour;
       setStatut(suivant);
@@ -451,6 +473,11 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
     } else {
       setMessage(resultat.message);
       changerEtat("erreur");
+    }
+    if (encore.current) {
+      encore.current = false;
+      changerEtat("modifie");
+      minuteur.current = setTimeout(() => void enregistrerRef.current(), 300);
     }
     setChangementStatut(false);
   }

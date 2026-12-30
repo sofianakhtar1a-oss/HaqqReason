@@ -1,5 +1,6 @@
 import { RenduDocument } from "@/components/RenduDocument";
 import type { ArticleExport, SectionExport } from "@/lib/export";
+import { insecables } from "@/lib/typographie";
 import { ImprimerAuto } from "./ImprimerAuto";
 
 /*
@@ -16,9 +17,9 @@ function ArticleLivre({ a, niveau }: { a: ArticleExport; niveau: "h1" | "h2" }) 
   const Titre = niveau;
   return (
     <section className="livre-article" id={`article-${a.id}`}>
-      <Titre className="livre-titre-article">{a.titre}</Titre>
+      <Titre className="livre-titre-article">{insecables(a.titre)}</Titre>
       <p className="livre-meta">Mis à jour le {dateLongue(a.updated_at)}</p>
-      {a.resume && <p className="livre-resume">{a.resume}</p>}
+      {a.resume && <p className="livre-resume">{insecables(a.resume)}</p>}
       <div className="lecture-corps livre-corps">
         <RenduDocument document={a.contenu} liens={a.liens} sources={a.sources} ancre={`a${a.id.slice(0, 8)}-`} />
       </div>
@@ -48,7 +49,7 @@ export function Livre({ accent, bloc, titre, sousTitre, sections, tronque, url }
         <header className="livre-couverture">
           <p className="livre-marque">HaqqReason</p>
           <p className="livre-bloc">{bloc}</p>
-          <h1 className="livre-titre">{titre}</h1>
+          <h1 className="livre-titre">{insecables(titre)}</h1>
           {sousTitre && <p className="livre-sous-titre">{sousTitre}</p>}
           <p className="livre-pied-couverture">
             {unSeul ? "Article" : `${articles.length} article${articles.length > 1 ? "s" : ""}`}, exporté le {aujourdhui}
@@ -66,7 +67,7 @@ export function Livre({ accent, bloc, titre, sousTitre, sections, tronque, url }
                 <ol>
                   {s.articles.map((a) => (
                     <li key={a.id}>
-                      <a href={`#article-${a.id}`}>{a.titre}</a>
+                      <a href={`#article-${a.id}`}>{insecables(a.titre)}</a>
                     </li>
                   ))}
                 </ol>

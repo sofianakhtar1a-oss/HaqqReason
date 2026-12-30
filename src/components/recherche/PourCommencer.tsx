@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { entreesModule } from "@/lib/entrees-donnees";
 import type { Espace } from "@/lib/espaces";
+import { insecables } from "@/lib/typographie";
 
 /** Pour une première visite : des questions concrètes dans chaque bloc, puis l'index complet. */
 export async function PourCommencer({ espace }: { espace: Espace }) {
@@ -23,7 +24,7 @@ export async function PourCommencer({ espace }: { espace: Espace }) {
                 <ul>
                   {b.questions.map((q) => (
                     <li key={q.id}>
-                      <Link href={`/explorer/article/${q.id}`}>{q.titre}</Link>
+                      <Link href={`/explorer/article/${q.id}`}>{insecables(q.titre)}</Link>
                     </li>
                   ))}
                 </ul>
