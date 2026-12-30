@@ -4,7 +4,9 @@ import { Download, Maximize2, Minimize2, Minus, Plus, RotateCcw } from "lucide-r
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { exporterPdf, exporterPng, exporterSvg } from "@/lib/client/export-schema";
 import { disposer } from "@/lib/schemas/disposition";
+import { modeDeLecture } from "@/lib/schemas/lecture";
 import type { DonneesSchema } from "@/lib/schemas/modele";
+import { GrapheLecture } from "./GrapheLecture";
 import { MatriceLecture } from "./MatriceLecture";
 import { cadreDe, SvgSchema } from "./SvgSchema";
 
@@ -21,6 +23,8 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
   const cadre = useMemo(() => cadreDe(donnees, plan), [donnees, plan]);
   const interactif = donnees.genre === "graphe";
   const matrice = donnees.genre === "matrice";
+  /* Un grand dessin serait illisible à cette taille : il se lit alors en texte, et s'ouvre en plein écran. */
+  const lecture = useMemo(() => modeDeLecture(donnees, cadreDe(donnees).l), [donnees]);
 
   useEffect(() => {
     const el = cadreRef.current;
@@ -49,9 +53,10 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
   const transformation = `translate(${vue.x} ${vue.y}) translate(${cadre.x + cadre.l / 2} ${cadre.y + cadre.h / 2}) scale(${vue.k}) translate(${-(cadre.x + cadre.l / 2)} ${-(cadre.y + cadre.h / 2)})`;
 
   return (
-    <figure className={`schema-bloc${plein ? " schema-plein-ecran" : ""}`} data-genre={donnees.genre}>
+    <figure className={`schema-bloc${plein ? " schema-plein-ecran" : ""}`} data-genre={donnees.genre} data-lecture={lecture}>
       {donnees.titre && <figcaption className="schema-titre">{donnees.titre}</figcaption>}
       {matrice && <MatriceLecture d={donnees} />}
+      {lecture && <GrapheLecture d={donnees} surDessin={() => setPlein(true)} />}
       <div
         ref={cadreRef}
         className={`schema-cadre${interactif ? " schema-deplacable" : ""}${matrice ? " schema-image-seule" : ""}`}
@@ -102,7 +107,7 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
       </div>
       <div className="schema-outils sans-impression" role="toolbar" aria-label="Outils du schéma">
         {interactif && (
-          <>
+          <span className="schema-zoom">
             <button type="button" className="bouton-icone" aria-label="Zoomer" onClick={() => setVue((v) => ({ ...v, k: Math.min(5, v.k * 1.25) }))}>
               <Plus className="size-4" aria-hidden="true" />
             </button>
@@ -112,7 +117,7 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
             <button type="button" className="bouton-icone" aria-label="Recentrer" onClick={() => setVue({ x: 0, y: 0, k: 1 })}>
               <RotateCcw className="size-4" aria-hidden="true" />
             </button>
-          </>
+          </span>
         )}
         <button type="button" className="bouton-icone" aria-label={plein ? "Quitter le plein écran" : "Plein écran"} onClick={() => setPlein((p) => !p)}>
           {plein ? <Minimize2 className="size-4" aria-hidden="true" /> : <Maximize2 className="size-4" aria-hidden="true" />}

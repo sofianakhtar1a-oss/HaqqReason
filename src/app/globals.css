@@ -539,6 +539,8 @@ a.dossier:focus-visible {
 .lecture-corps {
   font-size: 1.125rem;
   line-height: 1.8;
+  /* Une adresse ou un mot très long passe à la ligne au lieu d'élargir la page sur téléphone. */
+  overflow-wrap: break-word;
 }
 .lecture-corps p + p {
   margin-top: 1.15em;
@@ -2715,6 +2717,144 @@ a.carte-lien:hover .carte-lien-lecture {
   color: var(--encre);
   user-select: none;
 }
+/* Carte ou diagramme lu comme un texte : quand le dessin serait trop petit pour être lu, ou quand ses éléments
+   ont un commentaire. Le dessin s'ouvre alors en plein écran. */
+.schema-bloc[data-genre="graphe"] {
+  container: schema / inline-size;
+}
+.schema-zoom {
+  display: contents;
+}
+.graphe-lecture {
+  display: none;
+  margin-top: 0.9rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.schema-bloc[data-lecture="toujours"]:not(.schema-plein-ecran) > .graphe-lecture {
+  display: block;
+}
+.schema-bloc[data-lecture="toujours"]:not(.schema-plein-ecran) > :is(.schema-cadre, .schema-aide),
+.schema-bloc[data-lecture="toujours"]:not(.schema-plein-ecran) .schema-zoom {
+  display: none;
+}
+@container schema (max-width: 40rem) {
+  .schema-bloc[data-lecture="etroit"]:not(.schema-plein-ecran) > .graphe-lecture {
+    display: block;
+  }
+  .schema-bloc[data-lecture="etroit"]:not(.schema-plein-ecran) > :is(.schema-cadre, .schema-aide),
+  .schema-bloc[data-lecture="etroit"]:not(.schema-plein-ecran) .schema-zoom {
+    display: none;
+  }
+}
+.schema-plein-ecran .schema-deplacable {
+  touch-action: none;
+}
+/* Cinq outils à côté du titre quand on voit le dessin, deux quand on le lit. Sur téléphone, ils passent sous le dessin. */
+.schema-bloc[data-genre="graphe"] > .schema-titre {
+  padding-right: 13.4rem;
+}
+.schema-bloc[data-lecture="toujours"]:not(.schema-plein-ecran) > .schema-titre {
+  padding-right: 6rem;
+}
+@container schema (max-width: 40rem) {
+  .schema-bloc[data-lecture="etroit"]:not(.schema-plein-ecran) > .schema-titre {
+    padding-right: 6rem;
+  }
+}
+@container schema (max-width: 32rem) {
+  .schema-bloc:is(.schema-plein-ecran, :not([data-lecture])) > .schema-titre {
+    padding-right: 0;
+  }
+  .schema-bloc:is(.schema-plein-ecran, :not([data-lecture])) > .schema-outils {
+    position: static;
+    justify-content: flex-end;
+    margin-top: 0.7rem;
+  }
+  .schema-bloc:is(.schema-plein-ecran, :not([data-lecture])) .schema-menu-export {
+    top: auto;
+    bottom: calc(100% + 0.4rem);
+  }
+}
+.document .graphe-lecture :is(ol, ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.document .graphe-lecture li {
+  margin: 0;
+}
+.graphe-lecture li::marker {
+  content: none;
+}
+.graphe-carte {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 0.85rem;
+  border: 1px solid color-mix(in srgb, var(--teinte) 34%, var(--trait));
+  background: color-mix(in srgb, var(--teinte) 11%, transparent);
+  text-wrap: pretty;
+}
+.graphe-carte[data-renvoi] {
+  border-style: dashed;
+  background: transparent;
+}
+.graphe-role {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--teinte) 62%, var(--encre));
+}
+.graphe-texte {
+  font-weight: 600;
+}
+.graphe-note {
+  color: color-mix(in srgb, var(--encre) 84%, transparent);
+}
+/* Le trait qui descend d'une étape à la suivante, avec le mot qui les relie */
+.graphe-lien {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.15rem 0 0.25rem 1.15rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--encre-douce);
+}
+.graphe-lien[data-fleche]::before {
+  content: "";
+  flex-shrink: 0;
+  width: 0.7rem;
+  height: 1.35rem;
+  background: color-mix(in srgb, var(--encre) 45%, transparent);
+  clip-path: polygon(42% 0, 58% 0, 58% 62%, 100% 62%, 50% 100%, 0 62%, 42% 62%);
+}
+.graphe-branches {
+  display: grid;
+  gap: 0.75rem;
+}
+.document .graphe-lecture .graphe-etape > .graphe-branches {
+  margin-top: 0.75rem;
+  margin-left: 0.55rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid color-mix(in srgb, var(--teinte) 42%, transparent);
+}
+.graphe-branches + .graphe-suite,
+.graphe-suite + .graphe-suite {
+  margin-top: 0.2rem;
+}
+.graphe-dessin {
+  margin-top: 1rem;
+}
+@container schema (min-width: 34rem) {
+  .graphe-branches[data-simples] {
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  }
+}
+/* Sans titre, le contenu laisse la place des outils au lieu de passer dessous. */
+.schema-bloc:not(.schema-plein-ecran) > :is(.matrice, .graphe-lecture):first-child {
+  margin-top: 2.6rem;
+}
 /* Matrice de comparaison : du vrai texte, en tableau large ou en cartes sur un écran étroit */
 .schema-bloc[data-genre="matrice"] .schema-titre {
   padding-right: 6rem;
@@ -2985,6 +3125,12 @@ a.carte-lien:hover .carte-lien-lecture {
   body.impression-schema .impression-cible .schema-svg {
     max-height: none;
     color: #111;
+  }
+  body.impression-schema .impression-cible .schema-cadre {
+    display: block !important;
+  }
+  body.impression-schema .impression-cible .graphe-lecture {
+    display: none !important;
   }
   body.impression-schema .impression-cible .sans-impression {
     display: none !important;
