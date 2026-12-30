@@ -39,6 +39,27 @@ async function alleger(fichier: File): Promise<Blob> {
   return sortie;
 }
 
+/** Un paquet .zip d'images se lit comme un dossier : utile quand le dossier d'origine n'est pas sur cet ordinateur. */
+async function ouvrirPaquets(fichiers: File[]): Promise<File[]> {
+  const estPaquet = (f: File) => /\.zip$/i.test(f.name);
+  if (!fichiers.some(estPaquet)) return fichiers;
+  const { unzipSync } = await import("fflate");
+  const types: Record<string, string> = { webp: "image/webp", jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png", pdf: "application/pdf" };
+  const sortie: File[] = [];
+  for (const f of fichiers) {
+    if (!estPaquet(f)) {
+      sortie.push(f);
+      continue;
+    }
+    for (const [chemin, octets] of Object.entries(unzipSync(new Uint8Array(await f.arrayBuffer())))) {
+      const nom = chemin.split("/").at(-1) ?? "";
+      const type = types[nom.split(".").at(-1)?.toLowerCase() ?? ""];
+      if (type && octets.length > 0) sortie.push(new File([octets as BlobPart], nom, { type }));
+    }
+  }
+  return sortie;
+}
+
 async function envoyer(lien: string, contenu: Blob, type: string): Promise<boolean> {
   for (let essai = 0; essai < 3; essai++) {
     try {
@@ -67,17 +88,24 @@ export function ImporteurImages() {
   async function lancer(liste: FileList | null) {
     if (!liste || liste.length === 0) return;
     // La liste se vide si l'on touche au champ : on la recopie d'abord.
-    const parCle = new Map<string, File>();
-    for (const f of Array.from(liste)) {
-      const cle = cleNomImage(f.name);
-      if (cle) parCle.set(cle, f);
-    }
+    const choisis = Array.from(liste);
     setPhase("lecture");
     setMessage("");
     setFait(0);
     setRate(0);
     setReste("");
     arret.current = false;
+    const parCle = new Map<string, File>();
+    try {
+      for (const f of await ouvrirPaquets(choisis)) {
+        const cle = cleNomImage(f.name);
+        if (cle) parCle.set(cle, f);
+      }
+    } catch {
+      setMessage("Ce paquet .zip est illisible. Télécharge-le de nouveau, puis recommence.");
+      setPhase("attente");
+      return;
+    }
     const r = await imagesAttendues().catch(() => null);
     if (!r || !r.ok) {
       setMessage(r ? r.message : "Le site ne répond pas. Vérifie ta connexion, puis recommence.");
@@ -179,10 +207,10 @@ export function ImporteurImages() {
         <input id="dossier-images" type="file" multiple className="champ" disabled={occupe} {...{ webkitdirectory: "" }} onChange={(e) => void lancer(e.target.files)} />
       </label>
       <details>
-        <summary className="cursor-pointer font-semibold">Ou choisir quelques images</summary>
+        <summary className="cursor-pointer font-semibold">Ou choisir quelques images, ou un paquet .zip</summary>
         <label className="mt-3 block">
           <span className="etiquette">Images</span>
-          <input id="fichiers-images" type="file" multiple accept="image/*,application/pdf" className="champ" disabled={occupe} onChange={(e) => void lancer(e.target.files)} />
+          <input id="fichiers-images" type="file" multiple accept="image/*,application/pdf,.zip" className="champ" disabled={occupe} onChange={(e) => void lancer(e.target.files)} />
         </label>
       </details>
       {phase === "lecture" && <p role="status">Recherche des images qui manquent…</p>}

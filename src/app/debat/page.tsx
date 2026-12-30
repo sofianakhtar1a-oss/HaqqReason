@@ -31,7 +31,7 @@ export default async function PageDebat() {
             blocId: f.blocId,
             objection: f.objection,
             recherche: f.recherche,
-            reponse: <RenduDocument document={f.reponse} />,
+            reponse: <RenduDocument document={f.reponse} ancre={`${f.cle}-`} />,
           }))}
         />
       </main>

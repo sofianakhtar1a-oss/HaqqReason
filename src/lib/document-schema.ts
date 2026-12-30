@@ -7,10 +7,11 @@
  * - le lecteur, qui n'affiche que ce qui figure ici.
  * Tout ce qui n'est pas listé ici est ignoré : c'est la principale protection contre l'injection de code.
  *
- * Il ne dépend que de modules sans dépendance (schémas, logique, sophismes) : il est partagé entre le serveur et le navigateur.
+ * Il ne dépend que de modules sans dépendance (schémas, logique, sophismes, renvois) : il est partagé entre le serveur et le navigateur.
  */
 import { analyserLogique, nettoyerLogique, texteLogique, type DonneesLogique } from "./logique/bloc";
-import { nettoyerSchema, texteSchema, type DonneesSchema } from "./schemas/modele";
+import { cleDeSource, renvoisDuTexte, type Rencontre } from "./renvois";
+import { nettoyerSchema, texteSchema, transformerTextes, type DonneesSchema } from "./schemas/modele";
 import { SOPHISMES, sophismeParCle } from "./sophismes";
 
 // ----------------------------------------------------------------------
@@ -194,7 +195,10 @@ export const NOEUDS: Record<string, Record<string, Validateur>> = {
   hadith: { recueil: texte(160), numero: texte(40), degre: enumere(DEGRES_HADITH.map((d) => d.cle), "") },
   hadithArabe: {},
   hadithTraduction: {},
-  source: { auteur: texte(300), ouvrage: texte(400), edition: texte(300), page: texte(60), lien: (v) => lienSur(v) },
+  /** « cle » : ce que portent les renvois du texte vers cette source (absente tant que rien ne l'appelle). */
+  source: { cle: cleDeSource, auteur: texte(300), ouvrage: texte(400), edition: texte(300), page: texte(60), lien: (v) => lienSur(v) },
+  /** Le petit numéro, dans le texte, qui mène à une source : il porte la clé de la source, jamais son numéro. */
+  renvoi: { source: (v) => cleDeSource(v) ?? "" },
   note: { texte: texte(2000) },
   image: { fichier: idFichier, legende: texte(300), alt: texte(300), largeur: enumere(LARGEURS_IMAGE.map((l) => l.cle), "normale") },
   /** Plusieurs images rangées ensemble (captures, scans) : des vignettes que l'on ouvre en grand. */
@@ -336,6 +340,43 @@ export function nettoyerDocument(entree: unknown): NoeudJSON {
 }
 
 // ----------------------------------------------------------------------
+// Sources et renvois
+// ----------------------------------------------------------------------
+
+/** Sources qui terminent le document (les paragraphes vides ne comptent pas) : elles ne sont montrées que dans la liste « Sources ». */
+export function sourcesDeFin(blocs: readonly NoeudJSON[]): Set<NoeudJSON> {
+  const finales = new Set<NoeudJSON>();
+  for (let i = blocs.length - 1; i >= 0; i--) {
+    if (blocs[i].type === "source") finales.add(blocs[i]);
+    else if (blocs[i].type !== "paragraph" || (blocs[i].content ?? []).length > 0) break;
+  }
+  return finales;
+}
+
+/** Une source sans auteur ni ouvrage n'est pas affichée : elle ne compte pas. */
+export const sourceVide = (attrs: Record<string, unknown> | undefined): boolean => !String(attrs?.auteur ?? "").trim() && !String(attrs?.ouvrage ?? "").trim();
+
+/** Ce que l'on rencontre en lisant l'article, dans l'ordre : ses sources, et les renvois qui les appellent (tableaux et schémas compris). */
+export function rencontresDuDocument(racine: NoeudJSON): Rencontre<NoeudJSON>[] {
+  const finales = sourcesDeFin(racine.content ?? []);
+  const sortie: Rencontre<NoeudJSON>[] = [];
+  const parcourir = (n: NoeudJSON, profondeur: number) => {
+    if (profondeur > LIMITES_DOCUMENT.profondeur) return;
+    if (n.type === "source") {
+      if (!sourceVide(n.attrs)) sortie.push({ genre: "source", noeud: n, cle: cleDeSource(n.attrs?.cle) ?? "", finale: finales.has(n) });
+    } else if (n.type === "renvoi") sortie.push({ genre: "renvoi", cle: String(n.attrs?.source ?? "") });
+    else if (n.type === "schema")
+      transformerTextes(NOEUDS.schema.donnees(n.attrs?.donnees) as DonneesSchema, (t) => {
+        for (const cle of renvoisDuTexte(t)) sortie.push({ genre: "renvoi", cle });
+        return t;
+      });
+    for (const e of n.content ?? []) parcourir(e, profondeur + 1);
+  };
+  parcourir(racine, 0);
+  return sortie;
+}
+
+// ----------------------------------------------------------------------
 // Texte brut (recherche, temps de lecture, comparaison des versions)
 // ----------------------------------------------------------------------
 
@@ -375,6 +416,7 @@ export function texteDuDocument(document: unknown, aere = false): string {
       courante += ` (${String(n.attrs?.texte ?? "")})`;
       return;
     }
+    if (n.type === "renvoi") return;
     if (n.type === "source") {
       vider();
       const a = n.attrs ?? {};
@@ -496,7 +538,15 @@ export function controlerDocument(document: unknown): Alerte[] {
     }
     for (const e of n.content ?? []) parcourir(e, profondeur + 1);
   };
-  parcourir(nettoyerDocument(document), 0);
+  const propre = nettoyerDocument(document);
+  parcourir(propre, 0);
+
+  // Une source de la liste finale que rien n'appelle : le lecteur ne sait pas ce qu'elle prouve.
+  const rencontres = rencontresDuDocument(propre);
+  const appelees = new Set(rencontres.flatMap((r) => (r.genre === "renvoi" ? [r.cle] : [])));
+  const connues = new Set(rencontres.flatMap((r) => (r.genre === "source" && r.cle ? [r.cle] : [])));
+  const sansRenvoi = rencontres.filter((r) => r.genre === "source" && r.finale && !(r.cle && appelees.has(r.cle))).length;
+  const renvoisPerdus = [...appelees].filter((cle) => !connues.has(cle)).length;
 
   const alertes: Alerte[] = [];
   const pluriel = (n: number, un: string, plusieurs: string) => (n === 1 ? un : plusieurs.replace("{n}", String(n)));
@@ -506,6 +556,8 @@ export function controlerDocument(document: unknown): Alerte[] {
   if (hadithsSansTraduction) alertes.push({ cle: "hadith-traduction", message: pluriel(hadithsSansTraduction, "Un hadith n'a pas de traduction.", "{n} hadiths n'ont pas de traduction.") });
   if (hadithsSansRecueil) alertes.push({ cle: "hadith-recueil", message: pluriel(hadithsSansRecueil, "Un hadith n'indique pas son recueil.", "{n} hadiths n'indiquent pas leur recueil.") });
   if (sourcesIncompletes) alertes.push({ cle: "source", message: pluriel(sourcesIncompletes, "Une source n'a pas d'auteur ou d'ouvrage.", "{n} sources n'ont pas d'auteur ou d'ouvrage.") });
+  if (sansRenvoi) alertes.push({ cle: "source-renvoi", message: pluriel(sansRenvoi, "Une source n'est appelée nulle part dans le texte (Insérer, Renvoi à une source).", "{n} sources ne sont appelées nulle part dans le texte (Insérer, Renvoi à une source).") });
+  if (renvoisPerdus) alertes.push({ cle: "renvoi-perdu", message: pluriel(renvoisPerdus, "Un renvoi mène à une source qui n'est plus dans l'article.", "{n} renvois mènent à une source qui n'est plus dans l'article.") });
   if (objectionsSansReponse) alertes.push({ cle: "objection", message: pluriel(objectionsSansReponse, "Une objection n'a pas encore de réponse.", "{n} objections n'ont pas encore de réponse.") });
   if (raisonnementsInvalides) alertes.push({ cle: "logique-invalide", message: pluriel(raisonnementsInvalides, "Un raisonnement analysé est invalide (vérifie que c'est voulu, par exemple pour montrer l'erreur adverse).", "{n} raisonnements analysés sont invalides.") });
   if (etapesNonVerifiees) alertes.push({ cle: "logique-etape", message: pluriel(etapesNonVerifiees, "Une démonstration contient une étape qui ne découle pas de ses appuis.", "{n} démonstrations contiennent une étape non justifiée.") });

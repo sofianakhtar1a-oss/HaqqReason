@@ -187,6 +187,9 @@ export function versNeutre(contenu: unknown, d: DonneesNeutre = {}): Noeud {
       case "reference":
         // Liés à la bibliothèque partagée du site : sans elle, un repère suffit.
         return n.type === "reference" ? [texte(`[réf.${a.page ? ` p. ${a.page}` : ""}]`)] : [para([texte("[Citation d'un ouvrage]", [{ type: "italic" }])])];
+      case "renvoi":
+        // Le numéro d'une source n'a de sens qu'à côté de la liste de l'article.
+        return [];
       case "deuxColonnes":
       case "galerie":
         return blocs(n.content);

@@ -232,6 +232,7 @@ const Source = Node.create({
   draggable: true,
   addAttributes() {
     return {
+      cle: attributData("cle"),
       auteur: attributData("auteur"),
       ouvrage: attributData("ouvrage"),
       edition: attributData("edition"),
@@ -246,6 +247,24 @@ const Source = Node.create({
     const a = node.attrs as Record<string, string>;
     const resume = [a.auteur, a.ouvrage, a.edition, a.page ? `p. ${a.page}` : ""].filter(Boolean).join(", ");
     return ["div", mergeAttributes(HTMLAttributes, { class: "source-bloc" }), ["span", { class: "source-libelle" }, "Source"], ["span", {}, resume || "Clique ici pour renseigner la source"]];
+  },
+});
+
+/** Petit numéro qui mène à une source : il porte la clé de la source, et l'éditeur écrit son numéro à la place (numeros-sources.ts). */
+const Renvoi = Node.create({
+  name: "renvoi",
+  group: "inline",
+  inline: true,
+  atom: true,
+  selectable: true,
+  addAttributes() {
+    return { source: attributData("source") };
+  },
+  parseHTML() {
+    return [{ tag: "sup.renvoi-marqueur" }];
+  },
+  renderHTML({ HTMLAttributes }) {
+    return ["sup", mergeAttributes(HTMLAttributes, { class: "renvoi-marqueur" })];
   },
 });
 
@@ -565,6 +584,7 @@ export function extensionsDocument(): AnyExtension[] {
     HadithArabe,
     HadithTraduction,
     Source,
+    Renvoi,
     Note,
     Image,
     Galerie,

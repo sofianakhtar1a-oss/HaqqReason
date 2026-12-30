@@ -9,12 +9,14 @@ import { LecteurVideo } from "@/components/LecteurVideo";
 import { RenduLogique } from "@/components/logique/RenduLogique";
 import { SvgSchema } from "@/components/schemas/SvgSchema";
 import { nettoyerLogique, type DonneesLogique } from "@/lib/logique/bloc";
-import { nettoyerSchema, type DonneesSchema } from "@/lib/schemas/modele";
+import { poserNumeros, renvoisEnExposant } from "@/lib/renvois";
+import { nettoyerSchema, transformerTextes, type DonneesSchema } from "@/lib/schemas/modele";
 import { sophismeParCle } from "@/lib/sophismes";
 import { localisation, partiesReference, statutSource, type DonneesSources } from "@/lib/sources";
 import { lireSourcesEditeur } from "../../sources/actions";
 import { AtelierLogique } from "../ateliers/AtelierLogique";
 import { AtelierSchema } from "../ateliers/AtelierSchema";
+import { sourcesDeLEditeur } from "./numeros-sources";
 
 /*
  * Affichage des blocs de la phase 7 dans l'éditeur : aperçu fidèle et bouton pour ouvrir l'atelier.
@@ -36,21 +38,24 @@ function useOuvertureAuto(): [boolean, (v: boolean) => void] {
 
 const enJson = <T,>(v: T): T => JSON.parse(JSON.stringify(v));
 
-export function VueSchema({ node, updateAttributes, selected }: NodeViewProps) {
+export function VueSchema({ node, editor, updateAttributes, selected }: NodeViewProps) {
   const uid = useId().replace(/:/g, "");
   const [ouvert, setOuvert] = useOuvertureAuto();
   const donnees = nettoyerSchema(enJson(node.attrs.donnees));
+  // Les renvois aux sources ([^cle]) se montrent en petits chiffres, avec le numéro qu'ils auront à la lecture.
+  const numeros = new Map(sourcesDeLEditeur(editor.state.doc).flatMap((s) => (s.cle ? [[s.cle, s.numero] as const] : [])));
+  const dessin = transformerTextes(donnees, (t) => renvoisEnExposant(poserNumeros(t, numeros, () => 1)));
   return (
     <NodeViewWrapper className="bloc-atelier" data-selectionne={selected || undefined} data-drag-handle="">
       <div className="bloc-atelier-entete" contentEditable={false}>
-        <span className="bloc-atelier-type">Schéma{donnees.titre ? ` : ${donnees.titre}` : ""}</span>
+        <span className="bloc-atelier-type">Schéma{dessin.titre ? ` : ${dessin.titre}` : ""}</span>
         <button type="button" className="bouton bouton-discret !min-h-9 text-sm" onClick={() => setOuvert(true)}>
           <PenLine className="size-4" aria-hidden="true" />
           Modifier dans l&apos;atelier
         </button>
       </div>
       <div className="bloc-atelier-apercu" contentEditable={false} onDoubleClick={() => setOuvert(true)}>
-        <SvgSchema donnees={donnees} uid={uid} />
+        <SvgSchema donnees={dessin} uid={uid} />
       </div>
       {ouvert && (
         <AtelierSchema

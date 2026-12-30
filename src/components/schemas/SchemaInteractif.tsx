@@ -2,16 +2,18 @@
 
 import { Download, Maximize2, Minimize2, Minus, Plus, RotateCcw } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { TexteRenvois } from "@/components/RenvoiSource";
 import { exporterPdf, exporterPng, exporterSvg } from "@/lib/client/export-schema";
+import { renvoisEnExposant, sansRenvois } from "@/lib/renvois";
 import { disposer } from "@/lib/schemas/disposition";
 import { modeDeLecture } from "@/lib/schemas/lecture";
-import type { DonneesSchema } from "@/lib/schemas/modele";
+import { transformerTextes, type DonneesSchema } from "@/lib/schemas/modele";
 import { GrapheLecture } from "./GrapheLecture";
 import { MatriceLecture } from "./MatriceLecture";
 import { cadreDe, SvgSchema } from "./SvgSchema";
 
 /** Schéma dans un article, côté lecteur : zoom, déplacement, branches repliables, plein écran, export. */
-export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
+export function SchemaInteractif({ donnees, ancre }: { donnees: DonneesSchema; ancre?: string }) {
   const uid = useId().replace(/:/g, "");
   const [replies, setReplies] = useState<Set<string>>(() => new Set(donnees.noeuds.filter((n) => n.replie).map((n) => n.id)));
   const [vue, setVue] = useState({ x: 0, y: 0, k: 1 });
@@ -19,12 +21,15 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
   const [menu, setMenu] = useState(false);
   const cadreRef = useRef<HTMLDivElement>(null);
   const pointeurs = useRef(new Map<number, { x: number; y: number }>());
-  const plan = useMemo(() => (donnees.genre === "graphe" ? disposer(donnees, replies) : undefined), [donnees, replies]);
-  const cadre = useMemo(() => cadreDe(donnees, plan), [donnees, plan]);
+  // Dans le dessin, rien ne se touche : les renvois aux sources y sont de petits chiffres. Ils s'ouvrent dans la version en texte.
+  const dessin = useMemo(() => transformerTextes(donnees, renvoisEnExposant), [donnees]);
+  const plan = useMemo(() => (dessin.genre === "graphe" ? disposer(dessin, replies) : undefined), [dessin, replies]);
+  const cadre = useMemo(() => cadreDe(dessin, plan), [dessin, plan]);
   const interactif = donnees.genre === "graphe";
   const matrice = donnees.genre === "matrice";
   /* Un grand dessin serait illisible à cette taille : il se lit alors en texte, et s'ouvre en plein écran. */
-  const lecture = useMemo(() => modeDeLecture(donnees, cadreDe(donnees).l), [donnees]);
+  const lecture = useMemo(() => modeDeLecture(dessin, cadreDe(dessin).l), [dessin]);
+  const titre = sansRenvois(donnees.titre);
 
   useEffect(() => {
     const el = cadreRef.current;
@@ -54,9 +59,13 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
 
   return (
     <figure className={`schema-bloc${plein ? " schema-plein-ecran" : ""}`} data-genre={donnees.genre} data-lecture={lecture}>
-      {donnees.titre && <figcaption className="schema-titre">{donnees.titre}</figcaption>}
-      {matrice && <MatriceLecture d={donnees} />}
-      {lecture && <GrapheLecture d={donnees} surDessin={() => setPlein(true)} />}
+      {donnees.titre && (
+        <figcaption className="schema-titre">
+          <TexteRenvois texte={donnees.titre} ancre={ancre} />
+        </figcaption>
+      )}
+      {matrice && <MatriceLecture d={donnees} ancre={ancre} />}
+      {lecture && <GrapheLecture d={donnees} ancre={ancre} surDessin={() => setPlein(true)} />}
       <div
         ref={cadreRef}
         className={`schema-cadre${interactif ? " schema-deplacable" : ""}${matrice ? " schema-image-seule" : ""}`}
@@ -85,7 +94,7 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
         onPointerCancel={(e) => pointeurs.current.delete(e.pointerId)}
       >
         <SvgSchema
-          donnees={donnees}
+          donnees={dessin}
           uid={uid}
           plan={plan}
           replies={replies}
@@ -128,10 +137,10 @@ export function SchemaInteractif({ donnees }: { donnees: DonneesSchema }) {
           </button>
           {menu && (
             <div className="schema-menu-export verre" role="menu">
-              <button type="button" role="menuitem" onClick={() => { const s = svg(); if (s) void exporterPng(s, donnees.titre); setMenu(false); }}>
+              <button type="button" role="menuitem" onClick={() => { const s = svg(); if (s) void exporterPng(s, titre); setMenu(false); }}>
                 Image PNG
               </button>
-              <button type="button" role="menuitem" onClick={() => { const s = svg(); if (s) exporterSvg(s, donnees.titre); setMenu(false); }}>
+              <button type="button" role="menuitem" onClick={() => { const s = svg(); if (s) exporterSvg(s, titre); setMenu(false); }}>
                 Vectoriel SVG
               </button>
               <button type="button" role="menuitem" onClick={() => { setMenu(false); const f = cadreRef.current?.closest("figure"); if (f) exporterPdf(f as HTMLElement); }}>

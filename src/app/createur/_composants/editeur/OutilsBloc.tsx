@@ -40,9 +40,10 @@ const BLOCS: { selecteur: string; type: string }[] = [
 ];
 const SELECTEUR = BLOCS.map((b) => b.selecteur).join(",");
 
-/** Le bloc choisi peut aussi être un petit élément dans le texte : appel de note, référence. */
+/** Le bloc choisi peut aussi être un petit élément dans le texte : appel de note, renvoi à une source, référence. */
 const PETITS: { selecteur: string; type: string }[] = [
   { selecteur: ".note-marqueur", type: "note" },
+  { selecteur: ".renvoi-marqueur", type: "renvoi" },
   { selecteur: ".reference-appel", type: "reference" },
 ];
 const SELECTEUR_CHOISI = [...BLOCS, ...PETITS].map((b) => b.selecteur).join(",");

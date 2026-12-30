@@ -8,6 +8,7 @@ import { useState } from "react";
 import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, LARGEURS_IMAGE, lienSur } from "@/lib/document-schema";
 import { FAMILLES_SOPHISMES, SOPHISMES, sophismeParCle } from "@/lib/sophismes";
 import { BLOCS } from "./commandes";
+import { sourcesDeLEditeur } from "./numeros-sources";
 
 /*
  * Panneau « Bloc sélectionné » : réglages du bloc où se trouve le curseur
@@ -25,6 +26,7 @@ const NOMS: Record<string, string> = {
   comparaison: "Comparaison",
   accordeon: "Section repliable",
   source: "Source",
+  renvoi: "Renvoi à une source",
   note: "Note de bas de page",
   image: "Image",
   galerie: "Galerie d'images",
@@ -57,7 +59,7 @@ type Bloc = { type: string; pos: number; attrs: Record<string, unknown> } | null
 
 function blocCourant(editor: Editor): Bloc {
   const { selection } = editor.state;
-  if (selection instanceof NodeSelection && ["source", "note", "image", "galerie", "documentPdf", "video", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
+  if (selection instanceof NodeSelection && ["source", "renvoi", "note", "image", "galerie", "documentPdf", "video", "lienCarte", "schema", "logique", "sophisme", "reference", "citationOuvrage", "sommaire"].includes(selection.node.type.name)) {
     return { type: selection.node.type.name, pos: selection.from, attrs: { ...selection.node.attrs } };
   }
   const { $from } = selection;
@@ -97,6 +99,7 @@ export function PanneauBloc({ editor }: { editor: Editor }) {
       .run();
   };
   const a = (cle: string) => String(bloc.attrs[cle] ?? "");
+  const sources = bloc.type === "renvoi" ? sourcesDeLEditeur(editor.state.doc) : [];
 
   return (
     <section
@@ -209,8 +212,27 @@ export function PanneauBloc({ editor }: { editor: Editor }) {
             />
             {erreurLien && <p className="mt-1 text-sm text-danger">{erreurLien}</p>}
           </div>
-          <p className="aide text-sm">La source est ajoutée automatiquement à la bibliographie en fin d&apos;article.</p>
+          <p className="aide text-sm">La source est ajoutée automatiquement à la liste en fin d&apos;article. Pour montrer au lecteur ce qu&apos;elle prouve : place le curseur après la phrase, puis « Insérer », « Renvoi à une source ».</p>
         </>
+      )}
+
+      {bloc.type === "renvoi" && (
+        <div>
+          <label htmlFor="renvoi-source" className="etiquette text-sm">
+            Source appelée
+          </label>
+          <select id="renvoi-source" className="champ" value={a("source")} onChange={(e) => modifier({ source: e.target.value })}>
+            {sources.every((s) => s.cle !== a("source")) && <option value={a("source")}>Source retirée de l&apos;article</option>}
+            {sources
+              .filter((s) => s.cle)
+              .map((s) => (
+                <option key={s.pos} value={s.cle}>
+                  {`${s.numero}. ${[s.attrs.auteur, s.attrs.ouvrage].filter(Boolean).join(", ")}`.slice(0, 90)}
+                </option>
+              ))}
+          </select>
+          <p className="aide mt-1 text-sm">Les numéros suivent l&apos;ordre du texte et se mettent à jour tout seuls.</p>
+        </div>
       )}
 
       {bloc.type === "sommaire" && (

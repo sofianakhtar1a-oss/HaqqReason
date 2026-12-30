@@ -20,7 +20,7 @@ function ArticleLivre({ a, niveau }: { a: ArticleExport; niveau: "h1" | "h2" }) 
       <p className="livre-meta">Mis à jour le {dateLongue(a.updated_at)}</p>
       {a.resume && <p className="livre-resume">{a.resume}</p>}
       <div className="lecture-corps livre-corps">
-        <RenduDocument document={a.contenu} liens={a.liens} sources={a.sources} />
+        <RenduDocument document={a.contenu} liens={a.liens} sources={a.sources} ancre={`a${a.id.slice(0, 8)}-`} />
       </div>
     </section>
   );

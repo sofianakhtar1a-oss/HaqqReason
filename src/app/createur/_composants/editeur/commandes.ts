@@ -117,7 +117,7 @@ export const COMMANDES: Commande[] = [
  * Insertions qui demandent d'abord de choisir un fichier (image, PDF).
  * L'éditeur y branche ses fonctions ; la commande ne fait que les déclencher.
  */
-export const actionsSpeciales: { image?: () => void; document?: () => void; video?: () => void; lien?: (youtube: boolean) => void; reference?: () => void; citation?: () => void } = {};
+export const actionsSpeciales: { image?: () => void; document?: () => void; video?: () => void; lien?: (youtube: boolean) => void; reference?: () => void; citation?: () => void; renvoi?: () => void } = {};
 
 /**
  * « Vidéo de mon téléphone » : propre à l'éditeur d'articles du mode créateur (pas à l'atelier d'écriture),
@@ -131,6 +131,22 @@ export const COMMANDE_VIDEO: Commande = {
   motsCles: "video galerie telephone portable tiktok reels mp4 mov film enregistrement smartphone iphone android",
   appliquer: (c) => {
     setTimeout(() => actionsSpeciales.video?.(), 0);
+    return c;
+  },
+};
+
+/**
+ * « Renvoi à une source » : le petit numéro qui mène, depuis la phrase, à la source qui la prouve.
+ * Propre à l'éditeur d'articles, comme la vidéo : l'atelier d'écriture a ses notes et sa bibliographie.
+ */
+export const COMMANDE_RENVOI: Commande = {
+  cle: "renvoi-source",
+  libelle: "Renvoi à une source",
+  description: "Le petit numéro qui mène à la source, en bas de l'article",
+  groupe: "Apologétique",
+  motsCles: "renvoi source numero petit chiffre appel exposant reference preuve",
+  appliquer: (c) => {
+    setTimeout(() => actionsSpeciales.renvoi?.(), 0);
     return c;
   },
 };

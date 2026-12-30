@@ -1,6 +1,7 @@
 // Vérifie le nettoyage des documents (protection contre l'injection) et le contrôle qualité.
 // Lancer : npm run test:document
-import { controlerDocument, nettoyerDocument, texteDuDocument } from "../src/lib/document-schema.ts";
+import { controlerDocument, nettoyerDocument, rencontresDuDocument, texteDuDocument } from "../src/lib/document-schema.ts";
+import { morceauxAvecRenvois, nouvelleCle, numeroterSources, poserNumeros, renvoisEnExposant } from "../src/lib/renvois.ts";
 
 let echecs = 0;
 const ok = (nom: string, cond: boolean, extra = "") => {
@@ -73,6 +74,39 @@ const alertes = controlerDocument({
 ok("contrôle qualité : verset sans traduction ni référence, hadith sans degré ni recueil, aucune source",
   ["verset-traduction", "verset-reference", "hadith-degre", "hadith-recueil", "sans-source"].every((c) => alertes.includes(c)) && !alertes.includes("hadith-traduction"),
   alertes.join(","));
+
+
+// ---------- Sources et renvois ----------
+const src = (cle: string, auteur: string) => ({ type: "source", attrs: { cle, auteur, ouvrage: "Livre", edition: "", page: "", lien: null } });
+const phrase = (...renvois: string[]) => ({ type: "paragraph", content: [{ type: "text", text: "Une phrase" }, ...renvois.map((source) => ({ type: "renvoi", attrs: { source } })), { type: "text", text: "." }] });
+const avecRenvois = {
+  type: "doc",
+  content: [
+    phrase("beta"),
+    { type: "schema", attrs: { donnees: { genre: "matrice", titre: "Tableau", positions: ["P"], criteres: ["C[^alpha]"], cellules: [[{ valeur: "oui", note: "vu[^gamma]" }]] } } },
+    phrase("alpha", "beta"),
+    src("alpha", "Alpha"),
+    src("beta", "Beta"),
+    src("gamma", "Gamma"),
+    src("", "Delta"),
+    { type: "paragraph" },
+  ],
+};
+const nets = nettoyerDocument(avecRenvois);
+const numeros = numeroterSources(rencontresDuDocument(nets));
+ok("les sources se numérotent dans l'ordre où le texte les appelle, tableaux compris", json([...numeros.parCle]) === json([["alpha", 2], ["beta", 1], ["gamma", 3]]), json([...numeros.parCle]));
+ok("une source que rien n'appelle vient en dernier", [...numeros.parNoeud].at(-1)?.[0].attrs?.auteur === "Delta" && numeros.parNoeud.size === 4);
+ok("un renvoi n'ajoute rien au texte de recherche", !texteDuDocument(nets).includes("[^") && texteDuDocument(nets).startsWith("Une phrase."), texteDuDocument(nets));
+ok("contrôle qualité : la source sans renvoi est signalée, et elle seule", controlerDocument(nets).filter((a) => a.cle === "source-renvoi").length === 1 && !controlerDocument(nets).some((a) => a.cle === "renvoi-perdu"));
+ok("contrôle qualité : un renvoi sans source est signalé", controlerDocument({ type: "doc", content: [phrase("perdue"), src("alpha", "Alpha")] }).some((a) => a.cle === "renvoi-perdu"));
+ok("une source d'avant les renvois garde sa forme exacte", !json(nettoyerDocument({ type: "doc", content: [{ type: "source", attrs: { auteur: "A", ouvrage: "B" } }] })).includes("cle"));
+ok("clé de source inventée refusée", !json(nettoyerDocument({ type: "doc", content: [src("<b>", "A")] })).includes("<b>"));
+const dejaVus = new Map<number, number>();
+const pose = poserNumeros("vu[^gamma], et lu[^absente].", numeros.parCle, (n) => (dejaVus.set(n, (dejaVus.get(n) ?? 0) + 1), dejaVus.get(n)!));
+ok("texte nu : la clé devient un numéro, la clé inconnue disparaît", pose === "vu[^3-1], et lu.", pose);
+ok("texte nu : découpé en texte et en numéros", json(morceauxAvecRenvois(pose)) === json(["vu", { numero: 3, rang: 1 }, ", et lu."]));
+ok("dessin : le numéro devient un petit chiffre", renvoisEnExposant("vu[^12-1][^3-2] ici[^cle]") === "vu¹²\u202f³ ici", renvoisEnExposant("vu[^12-1][^3-2] ici[^cle]"));
+ok("clé lisible et libre pour une nouvelle source", nouvelleCle("Ibn Kathīr", new Set(["ibn-kathir"])) === "ibn-kathir-2" && nouvelleCle("ʿUmar", new Set()) === "umar");
 
 console.log(echecs === 0 ? "\nTous les tests du format des documents passent." : `\n${echecs} test(s) en échec.`);
 process.exit(echecs === 0 ? 0 : 1);

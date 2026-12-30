@@ -5,7 +5,7 @@ import type { Node as ProseMirrorNode } from "@tiptap/pm/model";
 import { EditorContent, ReactNodeViewRenderer, useEditor, type NodeViewProps } from "@tiptap/react";
 import { Node as NoeudTiptap, type AnyExtension } from "@tiptap/core";
 import { Placeholder } from "@tiptap/extensions";
-import { AlertTriangle, CheckCircle2, CloudOff, Film, History, LoaderCircle, ScanEye } from "lucide-react";
+import { AlertTriangle, BookMarked, CheckCircle2, CloudOff, Film, History, LoaderCircle, ScanEye } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -16,16 +16,18 @@ import { LIMITES } from "@/lib/validation";
 import { changerStatutArticle, enregistrerCommeModele, sauvegarderArticle, type ResultatSauvegarde } from "../../contenu-actions";
 import { envoyerFichier, extraireTextePdf } from "@/lib/client/envoi";
 import { BarreOutils } from "./BarreOutils";
-import { actionsSpeciales, COMMANDE_VIDEO } from "./commandes";
+import { actionsSpeciales, COMMANDE_RENVOI, COMMANDE_VIDEO } from "./commandes";
 import { EnvoiVideo, type VideoEnvoyee } from "./EnvoiVideo";
 import { ACCEPT_VIDEO } from "@/lib/fichiers";
 import { ListeSlash, MenuSlash } from "./MenuSlash";
+import { NumerosSources } from "./numeros-sources";
 import { MenuBulle } from "./MenuBulle";
 import { OutilsBloc } from "./OutilsBloc";
 import { AtelierImage, type ResultatAtelier } from "../ateliers/AtelierImage";
 import { PanneauBloc } from "./PanneauBloc";
 import { VueCitationOuvrage, VueLienCarte, VueLogique, VueReference, VueSchema, VueSommaire, VueSophisme, VueVideo } from "./VuesBlocs";
 import { creerApercu } from "../../apercu-actions";
+import { ChoixRenvoi } from "../ateliers/ChoixRenvoi";
 import { ChoixSource } from "../ateliers/ChoixSource";
 import { Modale } from "../ateliers/Modale";
 
@@ -42,7 +44,7 @@ const VUES: Record<string, (p: NodeViewProps) => React.ReactNode> = {
 };
 
 /** Commandes propres à l'éditeur d'articles (menu « / » et bouton « Insérer »). */
-const COMMANDES_ARTICLE = [COMMANDE_VIDEO];
+const COMMANDES_ARTICLE = [COMMANDE_RENVOI, COMMANDE_VIDEO];
 function avecVues(extensions: AnyExtension[]): AnyExtension[] {
   return extensions.map((e) => {
     const Vue = VUES[e.name];
@@ -116,6 +118,8 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
   const [demandeLien, setDemandeLien] = useState<{ youtube: boolean; position: number } | null>(null);
   const [adresse, setAdresse] = useState("");
   const [choixSource, setChoixSource] = useState<{ mode: "reference" | "citation"; position: number } | null>(null);
+  // Renvoi à une source : l'endroit du texte où le petit numéro se posera.
+  const [choixRenvoi, setChoixRenvoi] = useState<number | null>(null);
   // Image collée en attente de retouche (capture d'écran, image copiée depuis une page).
   const [imageCollee, setImageCollee] = useState<{ source: Blob; position: number } | null>(null);
 
@@ -162,6 +166,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
         },
       }),
       MenuSlash.configure({ supplementaires: COMMANDES_ARTICLE }),
+      NumerosSources,
     ],
     content: article.contenu as object,
     editorProps: {
@@ -380,10 +385,12 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
     };
     actionsSpeciales.reference = () => setChoixSource({ mode: "reference", position: editor?.state.selection.from ?? 0 });
     actionsSpeciales.citation = () => setChoixSource({ mode: "citation", position: editor?.state.selection.from ?? 0 });
+    actionsSpeciales.renvoi = () => setChoixRenvoi(editor?.state.selection.to ?? 0);
     return () => {
       actionsSpeciales.lien = undefined;
       actionsSpeciales.reference = undefined;
       actionsSpeciales.citation = undefined;
+      actionsSpeciales.renvoi = undefined;
     };
   });
 
@@ -500,17 +507,30 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
               editor={editor}
               commandesSupplementaires={COMMANDES_ARTICLE}
               finDeBarre={
-                <button
-                  type="button"
-                  className="outil"
-                  aria-label="Vidéo de mon téléphone"
-                  title="Vidéo de mon téléphone"
-                  onMouseDown={(e) => e.preventDefault()}
-                  onClick={() => choixVideo.current?.click()}
-                >
-                  <Film className="size-4" aria-hidden="true" />
-                  <span>Vidéo</span>
-                </button>
+                <>
+                  <button
+                    type="button"
+                    className="outil"
+                    aria-label="Renvoi à une source"
+                    title="Renvoi à une source : le petit numéro qui mène à la preuve"
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => setChoixRenvoi(editor.state.selection.to)}
+                  >
+                    <BookMarked className="size-4" aria-hidden="true" />
+                    <span>Source</span>
+                  </button>
+                  <button
+                    type="button"
+                    className="outil"
+                    aria-label="Vidéo de mon téléphone"
+                    title="Vidéo de mon téléphone"
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={() => choixVideo.current?.click()}
+                  >
+                    <Film className="size-4" aria-hidden="true" />
+                    <span>Vidéo</span>
+                  </button>
+                </>
               }
             />
           )}
@@ -573,6 +593,7 @@ export function EditeurRiche({ article, visibilite, enLigne, actions, tailleMaxM
             onValider={(r) => void insererImageRetouchee(r, imageCollee.position)}
           />
         )}
+        {editor && choixRenvoi !== null && <ChoixRenvoi editor={editor} position={choixRenvoi} onFermer={() => setChoixRenvoi(null)} />}
         {choixSource && (
           <ChoixSource
             mode={choixSource.mode}

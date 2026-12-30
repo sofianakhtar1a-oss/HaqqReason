@@ -5,6 +5,8 @@
  * Ce module est partagé entre l'éditeur, le serveur (nettoyage) et l'affichage.
  */
 
+import { sansRenvois } from "../renvois";
+
 export const STYLES_GRAPHE = [
   { cle: "carte-mentale", libelle: "Carte mentale", aide: "Un sujet central et ses branches", disposition: "mentale" },
   { cle: "carte-conceptuelle", libelle: "Carte conceptuelle", aide: "Des concepts reliés par des liens nommés", disposition: "libre" },
@@ -312,12 +314,12 @@ export function nettoyerSchema(brut: unknown): DonneesSchema {
   let ymax = num(f.ymax, -1e6, 1e6, 5);
   if (xmax <= xmin) [xmin, xmax] = [-5, 5];
   if (ymax <= ymin) [ymin, ymax] = [-5, 5];
-  const criteres = tableau(d.criteres, LIMITES_SCHEMA.criteres).map((c) => txt(c, 160));
+  const criteres = tableau(d.criteres, LIMITES_SCHEMA.criteres).map((c) => txt(c, 200));
   const positions = tableau(d.positions, LIMITES_SCHEMA.positions).map((c) => txt(c, 120));
   const cellules = criteres.map((_, i) =>
     positions.map((__, j) => {
       const c = objet(tableau(tableau(d.cellules, LIMITES_SCHEMA.criteres)[i], LIMITES_SCHEMA.positions)[j]);
-      return { valeur: parmi(c.valeur, ["oui", "non", "partiel", "inconnu", ""] as const, ""), note: txt(c.note, 300) };
+      return { valeur: parmi(c.valeur, ["oui", "non", "partiel", "inconnu", ""] as const, ""), note: txt(c.note, 400) };
     }),
   );
   return {
@@ -345,12 +347,31 @@ export function nettoyerSchema(brut: unknown): DonneesSchema {
   };
 }
 
-/** Texte du schéma (pour la recherche et le temps de lecture). */
+/** Applique une fonction à tous les textes d'un schéma, dans l'ordre où on les lit (une matrice : ligne après ligne). */
+export function transformerTextes(d: DonneesSchema, f: (texte: string) => string): DonneesSchema {
+  const titre = f(d.titre);
+  const noeuds = d.noeuds.map((n) => ({ ...n, texte: f(n.texte), commentaire: f(n.commentaire) }));
+  const liens = d.liens.map((l) => ({ ...l, texte: f(l.texte) }));
+  const ensembles = d.ensembles.map((e) => ({ ...e, nom: f(e.nom) }));
+  const zones = Object.fromEntries(Object.entries(d.zones).map(([cle, texte]) => [cle, f(texte)]));
+  const etiquettes = d.etiquettes.map(f);
+  const series = d.series.map((s) => ({ ...s, nom: f(s.nom) }));
+  const positions = d.positions.map(f);
+  const cellules: DonneesSchema["cellules"] = [];
+  const criteres = d.criteres.map((c, i) => {
+    const critere = f(c);
+    cellules.push((d.cellules[i] ?? []).map((x) => ({ ...x, note: f(x.note) })));
+    return critere;
+  });
+  return { ...d, titre, noeuds, liens, ensembles, zones, etiquettes, series, titreX: f(d.titreX), titreY: f(d.titreY), positions, criteres, cellules };
+}
+
+/** Texte du schéma (pour la recherche et le temps de lecture), sans les renvois aux sources. */
 export function texteSchema(d: DonneesSchema): string {
   const morceaux: string[] = [d.titre];
   if (d.genre === "graphe") morceaux.push(...d.noeuds.map((n) => `${n.texte} ${n.commentaire}`), ...d.liens.map((l) => l.texte));
   if (d.genre === "venn") morceaux.push(...d.ensembles.map((e) => e.nom), ...Object.values(d.zones));
   if (d.genre === "statistique") morceaux.push(d.titreX, d.titreY, ...d.etiquettes, ...d.series.map((s) => s.nom));
   if (d.genre === "matrice") morceaux.push(...d.criteres, ...d.positions, ...d.cellules.flat().map((c) => c.note));
-  return morceaux.filter(Boolean).join(" ");
+  return sansRenvois(morceaux.filter(Boolean).join(" "));
 }

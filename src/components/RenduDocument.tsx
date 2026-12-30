@@ -1,15 +1,18 @@
 import { Fragment, type ReactNode } from "react";
 import { partiesLien, RE_LIEN_INTERNE, type LiensResolus } from "@/lib/liens";
-import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, libelleDe, lienSur, LIMITES_DOCUMENT, MARQUES, NOEUDS, type NoeudJSON } from "@/lib/document-schema";
+import { DEGRES_HADITH, ENCADRES, imagesDeGalerie, libelleDe, lienSur, LIMITES_DOCUMENT, MARQUES, NOEUDS, rencontresDuDocument, sourcesDeFin, type NoeudJSON } from "@/lib/document-schema";
 import type { DonneesLogique } from "@/lib/logique/bloc";
-import type { DonneesSchema } from "@/lib/schemas/modele";
+import { numeroterSources, poserNumeros, type Numeros } from "@/lib/renvois";
+import { transformerTextes, type DonneesSchema } from "@/lib/schemas/modele";
 import { sommaireDuDocument, type EntreeSommaire } from "@/lib/sommaire";
 import { sophismeParCle } from "@/lib/sophismes";
 import { localisation, partiesReference, SOURCES_VIDES, statutSource, type DonneesSources, type OuvrageAffiche } from "@/lib/sources";
+import { BulleSource } from "./BulleSource";
 import { CarteLien } from "./CarteLien";
 import { Galerie } from "./Galerie";
 import { LecteurVideo } from "./LecteurVideo";
 import { RenduLogique } from "./logique/RenduLogique";
+import { RenvoiSource } from "./RenvoiSource";
 import { SchemaInteractif } from "./schemas/SchemaInteractif";
 
 /*
@@ -25,9 +28,14 @@ type Contexte = {
   /** Ouvrages cités, dans l'ordre de première citation, avec les pages citées. */
   cites: { ouvrage: string; pages: Set<string> }[];
   notes: string[];
-  sources: Record<string, string>[];
+  /** Numéro de chaque source, dans l'ordre où le texte les appelle. */
+  numeros: Numeros<NoeudJSON>;
+  /** Combien de fois chaque source a déjà été appelée : chaque renvoi a sa propre adresse, où la liste ramène. */
+  appels: Map<number, number>;
   /** Sources placées à la toute fin du texte : elles ne sont affichées que dans la liste « Sources ». */
   sourcesFinales: Set<NoeudJSON>;
+  /** Placé devant les adresses internes quand plusieurs articles sont réunis sur une même page. */
+  ancre: string;
   titres: number;
   /** Titres de l'article, pour les blocs « table des matières ». */
   sommaire: EntreeSommaire[];
@@ -37,6 +45,13 @@ const ALIGNEMENTS: Record<string, string> = { left: "text-left", center: "text-c
 
 function chaine(v: unknown): string {
   return typeof v === "string" ? v : "";
+}
+
+/** Rang d'un renvoi parmi ceux qui appellent la même source : 1 pour le premier, 2 pour le suivant… */
+function appeler(ctx: Contexte, numero: number): number {
+  const rang = (ctx.appels.get(numero) ?? 0) + 1;
+  ctx.appels.set(numero, rang);
+  return rang;
 }
 
 function classeAlignement(attrs: NoeudJSON["attrs"]): string | undefined {
@@ -291,25 +306,20 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
     case "hadithTraduction":
       return <Fragment key={cle}>{c()}</Fragment>;
     case "source": {
-      const champs = {
-        auteur: chaine(NOEUDS.source.auteur(a.auteur)),
-        ouvrage: chaine(NOEUDS.source.ouvrage(a.ouvrage)),
-        edition: chaine(NOEUDS.source.edition(a.edition)),
-        page: chaine(NOEUDS.source.page(a.page)),
-        lien: chaine(NOEUDS.source.lien(a.lien)),
-      };
-      if (!champs.auteur && !champs.ouvrage) return null;
-      ctx.sources.push(champs);
-      if (ctx.sourcesFinales.has(n)) return null;
-      const numero = ctx.sources.length;
+      const numero = ctx.numeros.parNoeud.get(n);
+      if (!numero || ctx.sourcesFinales.has(n)) return null;
       return (
-        <p key={cle} className="source-bloc" id={`source-${numero}`}>
+        <p key={cle} className="source-bloc">
           <span className="source-libelle">Source {numero}</span>
           <span>
-            <Reference {...champs} />
+            <Reference {...champsSource(n)} />
           </span>
         </p>
       );
+    }
+    case "renvoi": {
+      const numero = ctx.numeros.parCle.get(chaine(NOEUDS.renvoi.source(a.source)));
+      return numero ? <RenvoiSource key={cle} numero={numero} rang={appeler(ctx, numero)} ancre={ctx.ancre} /> : null;
     }
     case "note": {
       const texte = chaine(NOEUDS.note.texte(a.texte)).trim();
@@ -317,8 +327,8 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
       ctx.notes.push(texte);
       const numero = ctx.notes.length;
       return (
-        <sup key={cle} id={`appel-${numero}`} className="note-appel">
-          <a href={`#note-${numero}`} aria-label={`Note ${numero}`}>
+        <sup key={cle} id={`${ctx.ancre}appel-${numero}`} className="note-appel">
+          <a href={`#${ctx.ancre}note-${numero}`} aria-label={`Note ${numero}`}>
             {numero}
           </a>
         </sup>
@@ -386,7 +396,13 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
       );
     }
     case "schema":
-      return <SchemaInteractif key={cle} donnees={NOEUDS.schema.donnees(a.donnees) as DonneesSchema} />;
+      return (
+        <SchemaInteractif
+          key={cle}
+          donnees={transformerTextes(NOEUDS.schema.donnees(a.donnees) as DonneesSchema, (t) => poserNumeros(t, ctx.numeros.parCle, (numero) => appeler(ctx, numero)))}
+          ancre={ctx.ancre}
+        />
+      );
     case "logique":
       return <RenduLogique key={cle} donnees={NOEUDS.logique.donnees(a.donnees) as DonneesLogique} />;
     case "sophisme": {
@@ -524,20 +540,37 @@ function Reference({ auteur, ouvrage, edition, page, lien }: Record<string, stri
   );
 }
 
-/** Sources qui terminent le document (les paragraphes vides ne comptent pas) : inutile de les montrer deux fois. */
-function sourcesDeFin(blocs: NoeudJSON[]): Set<NoeudJSON> {
-  const finales = new Set<NoeudJSON>();
-  for (let i = blocs.length - 1; i >= 0; i--) {
-    if (blocs[i].type === "source") finales.add(blocs[i]);
-    else if (blocs[i].type !== "paragraph" || (blocs[i].content ?? []).length > 0) break;
-  }
-  return finales;
+function champsSource(n: NoeudJSON) {
+  const a = n.attrs ?? {};
+  return {
+    auteur: chaine(NOEUDS.source.auteur(a.auteur)),
+    ouvrage: chaine(NOEUDS.source.ouvrage(a.ouvrage)),
+    edition: chaine(NOEUDS.source.edition(a.edition)),
+    page: chaine(NOEUDS.source.page(a.page)),
+    lien: chaine(NOEUDS.source.lien(a.lien)),
+  };
 }
 
-/** Affiche le document, puis les notes et la bibliographie générées automatiquement. */
-export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES }: { document: unknown; liens?: LiensResolus; sources?: DonneesSources }) {
+/** Depuis la liste des sources, remonter là où chacune est appelée : une flèche, ou une lettre par passage. */
+function Retours({ numero, combien, ancre }: { numero: number; combien: number; ancre: string }) {
+  if (combien === 0) return null;
+  const lettre = (i: number) => (i < 26 ? String.fromCharCode(97 + i) : String(i + 1));
+  return (
+    <span className="source-retours sans-impression">
+      {Array.from({ length: combien }, (_, i) => (
+        <a key={i} href={`#${ancre}renvoi-${numero}-${i + 1}`} data-retour="" aria-label={combien === 1 ? "Revenir au passage" : `Revenir au passage ${i + 1} sur ${combien}`}>
+          {combien === 1 ? "↩" : lettre(i)}
+        </a>
+      ))}
+    </span>
+  );
+}
+
+/** Affiche le document, puis les notes, la bibliographie et la liste des sources, générées automatiquement. */
+export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES, ancre = "" }: { document: unknown; liens?: LiensResolus; sources?: DonneesSources; ancre?: string }) {
   const racine = document && typeof document === "object" ? (document as NoeudJSON) : { type: "doc" };
-  const ctx: Contexte = { liens, bibliotheque: sources, cites: [], notes: [], sources: [], sourcesFinales: sourcesDeFin(racine.content ?? []), titres: 0, sommaire: sommaireDuDocument(racine) };
+  const numeros = numeroterSources(rencontresDuDocument(racine));
+  const ctx: Contexte = { liens, bibliotheque: sources, cites: [], notes: [], numeros, appels: new Map(), sourcesFinales: sourcesDeFin(racine.content ?? []), ancre, titres: 0, sommaire: sommaireDuDocument(racine) };
   const corps = (racine.content ?? []).map((n, i) => rendre(n, ctx, 1, `r-${i}`));
 
   return (
@@ -548,9 +581,9 @@ export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES }:
           <h2 id="titre-notes">Notes</h2>
           <ol>
             {ctx.notes.map((texte, i) => (
-              <li key={i} id={`note-${i + 1}`}>
+              <li key={i} id={`${ancre}note-${i + 1}`}>
                 {texte}{" "}
-                <a href={`#appel-${i + 1}`} className="lien-document" aria-label={`Revenir à l'appel de note ${i + 1}`}>
+                <a href={`#${ancre}appel-${i + 1}`} className="lien-document" aria-label={`Revenir à l'appel de note ${i + 1}`}>
                   ↩
                 </a>
               </li>
@@ -573,18 +606,22 @@ export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES }:
           </ol>
         </section>
       )}
-      {ctx.sources.length > 0 && (
-        <section className="document-annexe" aria-labelledby="titre-sources">
-          <h2 id="titre-sources">Sources</h2>
+      {numeros.parNoeud.size > 0 && (
+        <section className="document-annexe" aria-labelledby={`${ancre}titre-sources`}>
+          <h2 id={`${ancre}titre-sources`}>Sources</h2>
           <ol>
-            {ctx.sources.map((s, i) => (
-              <li key={i}>
-                <Reference {...s} />
+            {[...numeros.parNoeud].map(([n, numero]) => (
+              <li key={numero} id={`${ancre}source-${numero}`} className="source-entree">
+                <span data-reference="">
+                  <Reference {...champsSource(n)} />
+                </span>
+                <Retours numero={numero} combien={ctx.appels.get(numero) ?? 0} ancre={ancre} />
               </li>
             ))}
           </ol>
         </section>
       )}
+      {ctx.appels.size > 0 && <BulleSource />}
     </div>
   );
 }

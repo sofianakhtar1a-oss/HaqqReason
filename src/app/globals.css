@@ -1039,6 +1039,150 @@ a.dossier:focus-visible {
   border-radius: 0.4rem;
 }
 
+/* Petit numéro doré qui mène à une source. La zone que le doigt peut toucher déborde du chiffre. */
+.renvoi-source {
+  font-size: 0.7em;
+  line-height: 0;
+  margin-left: 0.1em;
+  user-select: none;
+  -webkit-user-select: none;
+  scroll-margin-block: 40vh;
+}
+.renvoi-source a {
+  position: relative;
+  padding: 0.12em 0.42em;
+  border-radius: 999px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.renvoi-source a::after {
+  content: "";
+  position: absolute;
+  inset: -0.75em -0.3em;
+}
+.renvoi-source a:hover,
+.renvoi-source a:focus-visible {
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+}
+/* On revient de la liste des sources : la phrase qui a appelé la source se voit d'un coup d'œil. */
+.document .renvoi-source:target {
+  outline: none;
+}
+.renvoi-source:target a {
+  background: var(--accent);
+  color: var(--fond);
+}
+.document :is(p, li, .matrice-cellule, .matrice-critere):has(> .renvoi-source:target, > .matrice-reponse .renvoi-source:target) {
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  box-shadow: 0 0 0 0.4rem color-mix(in srgb, var(--accent) 10%, transparent);
+}
+
+.source-entree {
+  scroll-margin-block: 30vh;
+}
+.source-entree + .source-entree {
+  margin-top: 0.55em;
+}
+.source-entree::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+.source-retours {
+  margin-left: 0.4em;
+  white-space: nowrap;
+}
+.source-retours a {
+  display: inline-block;
+  min-width: 1.75em;
+  padding: 0.1em 0.45em;
+  margin-right: 0.15em;
+  border-radius: 999px;
+  text-align: center;
+  font-size: 0.875em;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--accent);
+}
+.source-retours a:hover,
+.source-retours a:focus-visible {
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+/* La source, montrée sur place : près du numéro, ou au bas de l'écran sur un téléphone. */
+.bulle-source {
+  position: absolute;
+  inset: auto;
+  margin: 0;
+  width: min(24rem, calc(100vw - 1.5rem));
+  padding: 0.9rem 1.1rem 1rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--trait));
+  border-radius: 1.1rem;
+  background: var(--fond);
+  color: var(--encre);
+  box-shadow: 0 1.25rem 3rem -1rem rgb(0 0 0 / 0.55);
+  font-size: 1rem;
+  line-height: 1.55;
+  outline: none;
+}
+.bulle-source-tete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.bulle-source-fermer {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin: -0.35rem -0.5rem -0.35rem 0;
+  border-radius: 999px;
+  color: var(--encre-douce);
+}
+.bulle-source-fermer:hover {
+  background: var(--surface-forte);
+  color: var(--encre);
+}
+.document .bulle-source-texte {
+  margin: 0.35rem 0 0;
+  overflow-wrap: anywhere;
+}
+.bulle-source-liste {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+  padding: 0.35rem 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+@media (max-width: 40rem) {
+  .bulle-source {
+    position: fixed;
+    /* La position calculée près du numéro ne vaut que sur un grand écran. */
+    left: 0.75rem !important;
+    right: 0.75rem;
+    top: auto !important;
+    bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+    width: auto;
+  }
+}
+@media print {
+  .renvoi-source a {
+    padding: 0;
+    background: none;
+    color: inherit;
+  }
+}
+
 /* Note dans l'éditeur : numérotée automatiquement */
 .tiptap {
   counter-reset: note;
@@ -1054,6 +1198,41 @@ a.dossier:focus-visible {
 }
 .tiptap .note-marqueur::after {
   content: counter(note);
+}
+
+/* Renvoi à une source, dans l'éditeur : son numéro est posé par numeros-sources.ts */
+.tiptap .renvoi-marqueur {
+  margin-left: 0.1em;
+  padding: 0.1em 0.45em;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 16%, transparent);
+  font-weight: 700;
+}
+.tiptap .renvoi-marqueur::after {
+  content: attr(data-numero);
+}
+.tiptap .renvoi-marqueur[data-numero="?"] {
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 14%, transparent);
+}
+.tiptap .source-bloc[data-numero]::before {
+  content: attr(data-numero) ".";
+  font-weight: 700;
+  color: var(--accent);
+}
+.choix-renvoi-numero {
+  display: grid;
+  place-items: center;
+  flex: none;
+  min-width: 2rem;
+  height: 2rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
 }
 
 /* =====================================================================
