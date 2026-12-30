@@ -9,6 +9,7 @@ import { estUuid } from "@/lib/validation";
 import { lireLiens, lireRetroliens } from "@/lib/liens-donnees";
 import { sourcesDuDocument } from "@/lib/sources-donnees";
 import { lirePrerequis } from "@/lib/navigation-donnees";
+import { imagesTraduites } from "@/lib/traductions-donnees";
 import { EnTeteCreateur } from "../../../_composants/EnTeteCreateur";
 
 export const metadata: Metadata = { title: "Aperçu", robots: { index: false } };
@@ -20,12 +21,13 @@ export default async function Apercu({ params }: PageProps<"/createur/article/[i
   if (!estUuid(id)) notFound();
   const article = await lireArticleAdmin(id);
   if (!article) notFound();
-  const [bloc, liens, retroliens, sources, prerequis] = await Promise.all([
+  const [bloc, liens, retroliens, sources, prerequis, traduites] = await Promise.all([
     lireBlocAdmin({ id: article.bloc_id }),
     lireLiens(id, "createur"),
     lireRetroliens(id, "createur"),
     sourcesDuDocument(article.contenu, "createur"),
     lirePrerequis(id, "createur"),
+    imagesTraduites(id).catch(() => []),
   ]);
 
   return (
@@ -46,6 +48,7 @@ export default async function Apercu({ params }: PageProps<"/createur/article/[i
             liens={liens}
             retroliens={retroliens}
             sources={sources}
+            traduites={traduites}
             prerequis={prerequis}
             titre={article.titre}
             resume={article.resume}

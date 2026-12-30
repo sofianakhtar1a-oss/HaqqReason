@@ -22,6 +22,8 @@ type Props = {
   liens?: LiensResolus;
   retroliens?: { id: string; titre: string; resume: string }[];
   sources?: DonneesSources;
+  /** Images de l'article dont la traduction française est prête. */
+  traduites?: readonly string[];
   prerequis?: ArticleCourt[];
   suites?: ArticleCourt[];
   lies?: ArticleCourt[];
@@ -54,7 +56,7 @@ function ListeArticles({ titre, icone: Icone, articles, id }: { titre: string; i
   );
 }
 
-export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJour, liens, retroliens = [], sources, prerequis = [], suites = [], lies = [], aussiDans = [], apercu = false, apres }: Props) {
+export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJour, liens, retroliens = [], sources, traduites = [], prerequis = [], suites = [], lies = [], aussiDans = [], apercu = false, apres }: Props) {
   const minutes = minutesDeLecture(contenu);
   const date = new Date(misAJour).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" });
   const sommaire = sommaireDuDocument(contenu);
@@ -102,7 +104,7 @@ export function ArticleLecture({ id, titre, resume, contenu, etiquettes, misAJou
           <Sommaire entrees={sommaire} />
 
           <div className="lecture-corps lecture-article mt-10">
-            <RenduDocument document={contenu} liens={liens} sources={sources} />
+            <RenduDocument document={contenu} liens={liens} sources={sources} traduites={new Set(traduites)} />
           </div>
 
           {etiquettes.length > 0 && (

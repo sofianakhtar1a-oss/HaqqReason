@@ -16,6 +16,7 @@ import { after } from "next/server";
 import { lireLiens, lireRetroliens } from "@/lib/liens-donnees";
 import { dbAdmin } from "@/lib/supabase";
 import { sourcesDuDocument } from "@/lib/sources-donnees";
+import { imagesTraduites } from "@/lib/traductions-donnees";
 import { articlesLies, categoriesSecondaires, lirePrerequis, lireSuites } from "@/lib/navigation-donnees";
 import { etapesBloc } from "@/lib/espaces";
 
@@ -62,7 +63,7 @@ export default async function PageArticle({
   }
 
   // Tout part en même temps : le lecteur attend la plus lente de ces lectures, pas leur somme.
-  const [bloc, chemin, createur, fichiers, liens, retroliens, apports, sources, prerequis, suites, lies, aussi] =
+  const [bloc, chemin, createur, fichiers, liens, retroliens, apports, sources, prerequis, suites, lies, aussi, traduites] =
     await Promise.all([
       lireBloc({ id: article.bloc_id }),
       ancetres(article.categorie_id),
@@ -76,6 +77,8 @@ export default async function PageArticle({
       lireSuites(id, "public"),
       articlesLies(id, "public"),
       categoriesSecondaires(id, "public"),
+      // Sans réponse, l'article se lit quand même : ses images s'ouvrent simplement en plein écran.
+      imagesTraduites(id).catch(() => []),
     ]);
   if (!bloc.ok || !bloc.donnees) notFound();
   // Statistique anonyme : un compteur par article et par jour, sans rien sur le lecteur. Le créateur n'est pas compté.
@@ -122,6 +125,7 @@ export default async function PageArticle({
             liens={liens}
             retroliens={retroliens}
             sources={sources}
+            traduites={traduites}
             prerequis={prerequis}
             suites={suites}
             lies={lies.filter((l) => !retroliens.some((r) => r.id === l.id) && !suites.some((x) => x.id === l.id) && !prerequis.some((x) => x.id === l.id))}

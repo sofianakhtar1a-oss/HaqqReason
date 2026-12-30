@@ -11,6 +11,7 @@
     "test:sql": "node tests/test-sql.mjs",
     "test:compteurs": "tsx tests/test-compteurs.mts",
     "test:typographie": "tsx tests/test-typographie.mts",
+    "test:traduction": "tsx tests/test-traduction.mts",
     "test:document": "tsx tests/test-document.mts",
     "postinstall": "node scripts/copier-ressources.mjs",
     "test:logique": "tsx tests/test-logique.mts",

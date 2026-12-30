@@ -7,6 +7,7 @@ import { FilAriane } from "@/components/FilAriane";
 import { ImagesSources } from "@/components/recherche/ImagesSources";
 import { filtreMots, indexSources, type ImageCitee, type OuvrageCite } from "@/lib/index-sources";
 import { normaliserVite } from "@/lib/occurrences-texte";
+import { traduitesParmi } from "@/lib/traductions-donnees";
 import { insecables } from "@/lib/typographie";
 
 export const metadata: Metadata = { title: "Sources académiques de A à Z" };
@@ -239,9 +240,11 @@ function Ouvrage({ o, avecAuteur = false }: { o: OuvrageCite; avecAuteur?: boole
   );
 }
 
-function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
+async function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
   const pages = Math.max(1, Math.ceil(vues.length / IMAGES_PAR_PAGE));
   const page = Math.min(d.page, pages);
+  const montrees = vues.slice((page - 1) * IMAGES_PAR_PAGE, page * IMAGES_PAR_PAGE);
+  const traduites = await traduitesParmi(montrees.map((i) => i.fichier));
   const articles = new Map<string, { titre: string; nombre: number }>();
   for (const i of vues) articles.set(i.id, { titre: i.titre, nombre: (articles.get(i.id)?.nombre ?? 0) + 1 });
   return (
@@ -265,7 +268,7 @@ function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
           </ul>
         </details>
       )}
-      <ImagesSources images={vues.slice((page - 1) * IMAGES_PAR_PAGE, page * IMAGES_PAR_PAGE)} />
+      <ImagesSources images={montrees} traduites={traduites} />
       {pages > 1 && (
         <nav className="mt-8 flex flex-wrap justify-between gap-3" aria-label="Pages d'images">
           {page > 1 ? (

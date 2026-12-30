@@ -6,6 +6,7 @@ import { EnTeteCreateur } from "../../_composants/EnTeteCreateur";
 import { Importeur } from "./Importeur";
 import { ImporteurFonds } from "./ImporteurFonds";
 import { ImporteurImages } from "./ImporteurImages";
+import { ImporteurTraductions } from "./ImporteurTraductions";
 
 export const metadata: Metadata = { title: "Importer des contenus", robots: { index: false } };
 
@@ -41,6 +42,9 @@ export default async function Importer() {
         </div>
         <div className="mt-6">
           <ImporteurImages />
+        </div>
+        <div className="mt-6">
+          <ImporteurTraductions />
         </div>
       </main>
     </>

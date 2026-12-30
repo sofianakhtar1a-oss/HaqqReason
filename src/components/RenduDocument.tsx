@@ -11,6 +11,7 @@ import { insecables } from "@/lib/typographie";
 import { BulleSource } from "./BulleSource";
 import { CarteLien } from "./CarteLien";
 import { Galerie } from "./Galerie";
+import type { ImageMontree } from "./lecture/Visionneuse";
 import { LecteurVideo } from "./LecteurVideo";
 import { RenduLogique } from "./logique/RenduLogique";
 import { RenvoiSource } from "./RenvoiSource";
@@ -40,6 +41,10 @@ type Contexte = {
   titres: number;
   /** Titres de l'article, pour les blocs « table des matières ». */
   sommaire: EntreeSommaire[];
+  /** Images dont une traduction française est prête. */
+  traduites: ReadonlySet<string>;
+  /** La première d'entre elles : c'est sous elle que l'on explique le geste, une seule fois par article. */
+  invite: string | null;
 };
 
 const ALIGNEMENTS: Record<string, string> = { left: "text-left", center: "text-center", right: "text-right", justify: "text-justify" };
@@ -351,7 +356,8 @@ function rendre(n: NoeudJSON, ctx: Contexte, profondeur: number, cle: string): R
     case "galerie": {
       const images = imagesDeGalerie(a);
       if (images.length === 0) return null;
-      return <Galerie key={cle} titre={chaine(NOEUDS.galerie.titre(a.titre))} images={images} />;
+      const montrees: ImageMontree[] = images.map((i) => (ctx.traduites.has(i.fichier) ? { ...i, traduite: true, ...(i.fichier === ctx.invite ? { invite: true } : {}) } : i));
+      return <Galerie key={cle} titre={chaine(NOEUDS.galerie.titre(a.titre))} images={montrees} />;
     }
     case "video": {
       const fichier = chaine(NOEUDS.video.fichier(a.fichier));
@@ -568,10 +574,50 @@ function Retours({ numero, combien, ancre }: { numero: number; combien: number; 
 }
 
 /** Affiche le document, puis les notes, la bibliographie et la liste des sources, générées automatiquement. */
-export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES, ancre = "" }: { document: unknown; liens?: LiensResolus; sources?: DonneesSources; ancre?: string }) {
+/**
+ * L'image qui porte l'indication « touche l'image » : la première image traduite que le lecteur voit en descendant la
+ * page. Un accordéon est fermé à l'arrivée : ses images ne comptent que si l'article n'en montre aucune autre.
+ */
+function premiereTraduite(racine: NoeudJSON, traduites: ReadonlySet<string>): string | null {
+  if (traduites.size === 0) return null;
+  let cachee: string | null = null;
+  const chercher = (n: NoeudJSON, dansAccordeon: boolean): string | null => {
+    if (n.type === "galerie") {
+      const premiere = imagesDeGalerie(n.attrs).find((i) => traduites.has(i.fichier))?.fichier ?? null;
+      if (!dansAccordeon) return premiere;
+      cachee ??= premiere;
+      return null;
+    }
+    for (const enfant of n.content ?? []) {
+      const trouvee = chercher(enfant, dansAccordeon || n.type === "accordeon");
+      if (trouvee) return trouvee;
+    }
+    return null;
+  };
+  return chercher(racine, false) ?? cachee;
+}
+
+const AUCUNE: ReadonlySet<string> = new Set();
+
+type PropsDocument = { document: unknown; liens?: LiensResolus; sources?: DonneesSources; ancre?: string; traduites?: ReadonlySet<string> };
+
+export function RenduDocument({ document, liens = {}, sources = SOURCES_VIDES, ancre = "", traduites = AUCUNE }: PropsDocument) {
   const racine = document && typeof document === "object" ? (document as NoeudJSON) : { type: "doc" };
   const numeros = numeroterSources(rencontresDuDocument(racine));
-  const ctx: Contexte = { liens, bibliotheque: sources, cites: [], notes: [], numeros, appels: new Map(), sourcesFinales: sourcesDeFin(racine.content ?? []), ancre, titres: 0, sommaire: sommaireDuDocument(racine) };
+  const ctx: Contexte = {
+    liens,
+    bibliotheque: sources,
+    cites: [],
+    notes: [],
+    numeros,
+    appels: new Map(),
+    sourcesFinales: sourcesDeFin(racine.content ?? []),
+    ancre,
+    titres: 0,
+    sommaire: sommaireDuDocument(racine),
+    traduites,
+    invite: premiereTraduite(racine, traduites),
+  };
   const corps = (racine.content ?? []).map((n, i) => rendre(n, ctx, 1, `r-${i}`));
 
   return (
