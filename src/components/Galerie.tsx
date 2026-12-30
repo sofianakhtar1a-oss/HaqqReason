@@ -1,7 +1,7 @@
 "use client";
 
 import { Images } from "lucide-react";
-import { useCallback, useId, useState } from "react";
+import { useCallback, useEffect, useId, useState } from "react";
 import { Capture } from "./Capture";
 import { useDepliage } from "./lecture/useDepliage";
 import { Visionneuse, type ImageMontree } from "./lecture/Visionneuse";
@@ -27,6 +27,25 @@ export function Galerie({ titre, images }: { titre: string; images: ImageMontree
   const [ouverte, setOuverte] = useState<string | null>(null);
   const { liste, depliee, basculer } = useDepliage<HTMLDivElement>();
   const retirer = useCallback((fichier: string) => setAbsentes((s) => (s.has(fichier) ? s : new Set(s).add(fichier))), []);
+
+  // « …#image-<fichier> » : on arrive d'une recherche, tout droit sur cette image, sa traduction ouverte.
+  useEffect(() => {
+    const visee = /^#image-([0-9a-f-]{36})$/.exec(window.location.hash)?.[1];
+    const rang = visee ? images.findIndex((i) => i.fichier === visee) : -1;
+    if (rang < 0) return;
+    const montrer = setTimeout(() => {
+      if (rang >= DEBUT) setToutes(true);
+      requestAnimationFrame(() => {
+        const e = liste.current?.querySelector<HTMLElement>(`[data-image="${visee}"]`);
+        for (let d = e?.closest("details:not([open])"); d; d = d.parentElement?.closest("details:not([open])") ?? null) (d as HTMLDetailsElement).open = true;
+        e?.scrollIntoView({ block: "center" });
+        if (images[rang].traduite) basculer(images[rang].fichier);
+      });
+    }, 350);
+    return () => clearTimeout(montrer);
+    // Une seule fois, à l'arrivée sur la page.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const presentes = images.filter((i) => !absentes.has(i.fichier));
   if (presentes.length === 0) return null;

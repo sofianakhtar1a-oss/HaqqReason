@@ -7,7 +7,7 @@ import { FilAriane } from "@/components/FilAriane";
 import { ImagesSources } from "@/components/recherche/ImagesSources";
 import { filtreMots, indexSources, type ImageCitee, type OuvrageCite } from "@/lib/index-sources";
 import { normaliserVite } from "@/lib/occurrences-texte";
-import { traduitesParmi } from "@/lib/traductions-donnees";
+import { chercherDansTraductions, traduitesParmi } from "@/lib/traductions-donnees";
 import { insecables } from "@/lib/typographie";
 
 export const metadata: Metadata = { title: "Sources académiques de A à Z" };
@@ -133,6 +133,7 @@ async function Resultats({ demande: d }: { demande: Demande }) {
       </nav>
 
       {d.vue === "livres" ? <Livres tous={ouvrages} trouves={livres} parSujet={parSujet} demande={d} /> : <Pages vues={vues} demande={d} />}
+      {d.vue === "images" && d.q && !surSb9 && d.page === 1 && <DansLeTexte q={d.q} dejaVues={new Set(vues.map((i) => i.fichier))} />}
 
       {d.q && (
         <p className="mt-10">
@@ -240,6 +241,21 @@ function Ouvrage({ o, avecAuteur = false }: { o: OuvrageCite; avecAuteur?: boole
   );
 }
 
+/** Les images dont le texte français contient les mots cherchés : on retrouve une page de livre par ce qu'elle dit. */
+async function DansLeTexte({ q, dejaVues }: { q: string; dejaVues: ReadonlySet<string> }) {
+  const trouvees = (await chercherDansTraductions(q, IMAGES_PAR_PAGE * 2)).filter((t) => !dejaVues.has(t.fichier)).slice(0, IMAGES_PAR_PAGE);
+  if (trouvees.length === 0) return null;
+  return (
+    <section className="mt-12" aria-labelledby="titre-dans-le-texte">
+      <h2 id="titre-dans-le-texte" className="text-2xl font-bold">
+        Dans le texte des images
+      </h2>
+      <p className="mt-2 text-encre-douce">La traduction de ces pages parle de « {q} ». Touche une image pour la lire en français.</p>
+      <ImagesSources images={trouvees.map((t) => ({ fichier: t.fichier, legende: "", l: 0, h: 0, id: t.id, titre: t.titre, galerie: "", extrait: t.extrait }))} traduites={trouvees.map((t) => t.fichier)} />
+    </section>
+  );
+}
+
 async function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demande }) {
   const pages = Math.max(1, Math.ceil(vues.length / IMAGES_PAR_PAGE));
   const page = Math.min(d.page, pages);
@@ -250,7 +266,7 @@ async function Pages({ vues, demande: d }: { vues: ImageCitee[]; demande: Demand
   return (
     <>
       <p className="mt-6 text-encre-douce" role="status">
-        {vues.length === 0 ? "Aucune image ne correspond. Essaie un seul mot." : `${pluriel(vues.length, "image")}${pages > 1 ? `, page ${page} sur ${pages}` : ""}`}
+        {vues.length === 0 ? "Aucune légende ne porte ces mots." : `${pluriel(vues.length, "image")}${pages > 1 ? `, page ${page} sur ${pages}` : ""}`}
       </p>
       {d.q && articles.size > 1 && (
         <details className="source-ouvrage mt-3">

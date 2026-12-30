@@ -370,6 +370,15 @@
   font-size: 0.95rem;
   line-height: 1.4;
 }
+.images-sources-legende mark {
+  padding: 0 0.12em;
+  border-radius: 0.2em;
+  background: color-mix(in srgb, var(--or) 34%, transparent);
+  color: inherit;
+}
+.images-sources [data-depliee] > a:last-child {
+  margin-top: 0.8rem;
+}
 .images-sources li > a:last-child {
   display: inline-block;
   margin-top: 0.3rem;

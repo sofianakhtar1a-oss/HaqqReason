@@ -1,6 +1,8 @@
 import "server-only";
 import { garder } from "./garde";
+import { analyserRequete, normaliserVite, passages, termesDe, type Passage } from "./occurrences-texte";
 import { dbPublic } from "./supabase";
+import { traductionEnClair } from "./traduction";
 
 /*
  * Traductions des images. Le texte d'une image est rangé comme celui d'une page de PDF (table « pages_fichiers »,
@@ -39,4 +41,38 @@ export async function traduitesParmi(ids: string[]): Promise<string[]> {
   if (ids.length === 0) return [];
   const { data } = await dbPublic().from("fichiers").select("id").in("id", ids.slice(0, 100)).eq("statut_texte", "extrait");
   return (data ?? []).map((x) => x.id as string);
+}
+
+/** Une image dont le texte traduit contient les mots cherchés, avec le passage où ils se trouvent. */
+export type ImageTrouvee = { fichier: string; id: string; titre: string; extrait: Passage };
+
+type LigneTrouvee = { fichier_id: string; texte: string; fichiers: { articles: { id: string; titre: string } | null } | null };
+
+/**
+ * Cherche des mots dans le texte français des images : une page de livre se retrouve par ce qu'elle dit, et plus seulement
+ * par sa légende. La base trie grâce à son index, et ne montre que les images d'un contenu publié.
+ */
+export async function chercherDansTraductions(q: string, auPlus: number): Promise<ImageTrouvee[]> {
+  const mots = normaliserVite(q)
+    .split(/[^\p{L}\p{N}]+/u)
+    .filter((m) => m.length > 1)
+    .slice(0, 8);
+  if (mots.length === 0) return [];
+  const { data } = await dbPublic()
+    .from("pages_fichiers")
+    .select("fichier_id, texte, fichiers!inner(type_mime, dans_liste, articles!inner(id, titre))")
+    .eq("numero", PAGE_TRADUCTION)
+    .eq("fichiers.dans_liste", false)
+    .like("fichiers.type_mime", "image/%")
+    .textSearch("recherche", mots.join(" & "), { config: "french" })
+    .limit(auPlus);
+  const termes = termesDe(analyserRequete(q));
+  return ((data ?? []) as unknown as LigneTrouvee[]).flatMap((l) => {
+    const article = l.fichiers?.articles;
+    if (!article) return [];
+    const clair = traductionEnClair(l.texte);
+    const [extrait] = passages(clair, termes, 1, 90, 170);
+    // Trouvé sous une autre forme du mot (« prière », « prières ») : le début du texte suffit à reconnaître la page.
+    return [{ fichier: l.fichier_id, id: article.id, titre: article.titre, extrait: extrait ?? { segments: [{ texte: `${clair.slice(0, 180).trimEnd()}…`, marque: false }], signature: "" } }];
+  });
 }
