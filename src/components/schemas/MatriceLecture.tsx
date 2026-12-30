@@ -36,7 +36,7 @@ export function MatriceLecture({ d }: { d: DonneesSchema }) {
               const cellule = d.cellules[i]?.[j];
               const signe = cellule ? SIGNES[cellule.valeur] : undefined;
               return (
-                <span key={j} className="matrice-cellule" role="cell" data-valeur={cellule?.valeur || undefined}>
+                <span key={j} className="matrice-cellule" role="cell" data-valeur={cellule?.valeur || undefined} data-vide={signe || cellule?.note ? undefined : ""}>
                   {!seule && (
                     <span className="matrice-position" aria-hidden="true">
                       {p}

@@ -2953,6 +2953,9 @@ a.carte-lien:hover .carte-lien-lecture {
   .matrice-corps[data-colonnes="4"] .matrice-cellule {
     border-top: 1px solid var(--trait);
   }
+  .matrice-corps[data-colonnes="4"] .matrice-ligne > .matrice-cellule[data-vide] {
+    display: none;
+  }
   .matrice-corps[data-colonnes="4"] .matrice-position {
     display: block;
     margin-bottom: 0.15rem;
@@ -2979,6 +2982,9 @@ a.carte-lien:hover .carte-lien-lecture {
   .matrice-corps[data-colonnes="3"] .matrice-cellule {
     border-top: 1px solid var(--trait);
   }
+  .matrice-corps[data-colonnes="3"] .matrice-ligne > .matrice-cellule[data-vide] {
+    display: none;
+  }
   .matrice-corps[data-colonnes="3"] .matrice-position {
     display: block;
     margin-bottom: 0.15rem;
@@ -3004,6 +3010,9 @@ a.carte-lien:hover .carte-lien-lecture {
   }
   .matrice-corps[data-colonnes="2"] .matrice-cellule {
     border-top: 1px solid var(--trait);
+  }
+  .matrice-corps[data-colonnes="2"] .matrice-ligne > .matrice-cellule[data-vide] {
+    display: none;
   }
   .matrice-corps[data-colonnes="2"] .matrice-position {
     display: block;
