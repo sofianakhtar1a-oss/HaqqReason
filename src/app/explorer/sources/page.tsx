@@ -100,10 +100,16 @@ function Attente() {
 }
 
 async function Resultats({ demande: d }: { demande: Demande }) {
-  const { ouvrages, images } = await indexSources("preuves");
+  const { ouvrages, images, sujets } = await indexSources("preuves");
   const convient = filtreMots(d.q);
-  const livres = d.q ? ouvrages.filter((o) => convient(`${o.auteur} ${o.ouvrage} ${o.edition}`)) : ouvrages;
-  const vues = d.q ? images.filter((i) => convient(`${i.legende} ${i.titre} ${i.galerie}`)) : images;
+  // Les articles dont les étiquettes portent ces mots : on y trouve les sources d'un sujet (« niqab », « Trinité »).
+  const duSujet = new Set(d.q ? Object.keys(sujets).filter((id) => convient(sujets[id])) : []);
+  const nommes = d.q ? ouvrages.filter((o) => convient(`${o.auteur} ${o.ouvrage} ${o.edition}`)) : ouvrages;
+  const parSujet = d.q !== "" && nommes.length === 0;
+  const livres = parSujet ? ouvrages.filter((o) => o.citations.some((c) => duSujet.has(c.id) || convient(c.titre))) : nommes;
+  // Les images dont la légende porte ces mots d'abord, puis celles des articles sur ce sujet.
+  const estNommee = (i: ImageCitee) => convient(`${i.legende} ${i.titre} ${i.galerie}`);
+  const vues = d.q ? [...images.filter(estNommee), ...images.filter((i) => duSujet.has(i.id) && !estNommee(i))] : images;
   const carrousels = images.filter((i) => i.galerie.includes(SB9)).length;
   const surSb9 = d.vue === "images" && normaliserVite(d.q) === normaliserVite(SB9);
   return (
@@ -125,7 +131,7 @@ async function Resultats({ demande: d }: { demande: Demande }) {
         )}
       </nav>
 
-      {d.vue === "livres" ? <Livres tous={ouvrages} trouves={livres} demande={d} /> : <Pages vues={vues} demande={d} />}
+      {d.vue === "livres" ? <Livres tous={ouvrages} trouves={livres} parSujet={parSujet} demande={d} /> : <Pages vues={vues} demande={d} />}
 
       {d.q && (
         <p className="mt-10">
@@ -139,7 +145,7 @@ async function Resultats({ demande: d }: { demande: Demande }) {
   );
 }
 
-function Livres({ tous, trouves, demande: d }: { tous: OuvrageCite[]; trouves: OuvrageCite[]; demande: Demande }) {
+function Livres({ tous, trouves, parSujet, demande: d }: { tous: OuvrageCite[]; trouves: OuvrageCite[]; parSujet: boolean; demande: Demande }) {
   const presentes = new Set(tous.map((o) => o.lettre));
   const accueil = !d.q && !d.lettre;
   const choisis = accueil ? [...tous].sort((a, b) => b.citations.length - a.citations.length).slice(0, 30) : d.q ? trouves : tous.filter((o) => o.lettre === d.lettre);
@@ -176,7 +182,7 @@ function Livres({ tous, trouves, demande: d }: { tous: OuvrageCite[]; trouves: O
           ? "Les plus cités. Choisis une lettre, ou cherche un nom."
           : choisis.length === 0
             ? "Aucune source ne correspond. Essaie un seul mot, ou le nom de l'auteur sans le prénom."
-            : `${pluriel(choisis.length, "source")}${choisis.length > montres.length ? `, les ${LIVRES_AU_PLUS} premières ici : ajoute un mot pour préciser` : ""}`}
+            : `${pluriel(choisis.length, "source")}${parSujet ? ` dans les articles sur « ${d.q} »` : ""}${choisis.length > montres.length ? `, les ${LIVRES_AU_PLUS} premières ici : ajoute un mot pour préciser` : ""}`}
       </p>
       {accueil ? (
         <ul className="mt-3">

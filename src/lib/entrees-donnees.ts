@@ -85,12 +85,12 @@ export const questionsDuBloc = garder("questions-du-bloc", async (blocId: string
 type LigneEtiquette = { article_id: string; etiquettes: { nom: string; cle: string } | null };
 
 /**
- * Les étiquettes des articles visibles, avec leur nombre d'articles.
+ * Les étiquettes des articles visibles, une ligne par article et par étiquette.
  * Par la clé publique, la base revérifie la visibilité de chaque ligne, une par une : dix secondes pour cinq mille
  * étiquettes. On demande donc à la clé publique quels ARTICLES sont visibles, puis on lit les étiquettes d'un trait, et
  * seules celles de ces articles-là sont retenues : rien de ce qui n'est pas publié ne sort d'ici.
  */
-const sujetsDe = garder("sujets", async (espace: Espace): Promise<SujetIndex[]> => {
+async function etiquettesVisibles(espace: Espace): Promise<{ article: string; nom: string; cle: string }[]> {
   const visibles = new Set((await blocsEtArticles(espace)).articles.map((a) => a.id));
   const { count, error } = await dbAdmin().from("articles_etiquettes").select("article_id", { count: "exact", head: true });
   if (error) throw new Error("Lecture des étiquettes impossible.");
@@ -98,15 +98,30 @@ const sujetsDe = garder("sujets", async (espace: Espace): Promise<SujetIndex[]> 
   const lots = await Promise.all(
     pages.map((debut) => dbAdmin().from("articles_etiquettes").select("article_id, etiquettes(nom, cle)").order("article_id").order("etiquette_id").range(debut, debut + PAQUET - 1)),
   );
-  const sujets = new Map<string, SujetIndex>();
+  const lignes: { article: string; nom: string; cle: string }[] = [];
   for (const lot of lots) {
     if (lot.error) throw new Error("Lecture des étiquettes impossible.");
     for (const l of (lot.data ?? []) as unknown as LigneEtiquette[]) {
-      if (!l.etiquettes || !visibles.has(l.article_id)) continue;
-      const s = sujets.get(l.etiquettes.cle) ?? { cle: l.etiquettes.cle, nom: l.etiquettes.nom, articles: 0 };
-      s.articles++;
-      sujets.set(l.etiquettes.cle, s);
+      if (l.etiquettes && visibles.has(l.article_id)) lignes.push({ article: l.article_id, nom: l.etiquettes.nom, cle: l.etiquettes.cle });
     }
+  }
+  return lignes;
+}
+
+/** Les étiquettes de chaque article visible, réunies en une ligne : elles permettent de chercher une source par son sujet. */
+export async function etiquettesParArticle(espace: Espace): Promise<Record<string, string>> {
+  const parArticle: Record<string, string> = {};
+  for (const l of await etiquettesVisibles(espace)) parArticle[l.article] = parArticle[l.article] ? `${parArticle[l.article]}, ${l.nom}` : l.nom;
+  return parArticle;
+}
+
+/** Les sujets, avec leur nombre d'articles. */
+const sujetsDe = garder("sujets", async (espace: Espace): Promise<SujetIndex[]> => {
+  const sujets = new Map<string, SujetIndex>();
+  for (const l of await etiquettesVisibles(espace)) {
+    const s = sujets.get(l.cle) ?? { cle: l.cle, nom: l.nom, articles: 0 };
+    s.articles++;
+    sujets.set(l.cle, s);
   }
   return [...sujets.values()].sort((a, b) => b.articles - a.articles || a.nom.localeCompare(b.nom, "fr"));
 });

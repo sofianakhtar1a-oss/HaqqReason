@@ -2,7 +2,7 @@ import "server-only";
 import { gunzipSync, gzipSync } from "node:zlib";
 import { cache } from "react";
 import { imagesDeGalerie, sourceVide } from "./document-schema";
-import { blocsEtArticles } from "./entrees-donnees";
+import { blocsEtArticles, etiquettesParArticle } from "./entrees-donnees";
 import type { Espace } from "./espaces";
 import { garder } from "./garde";
 import { normaliserVite } from "./occurrences-texte";
@@ -18,7 +18,8 @@ export type Citation = { id: string; titre: string; page: string };
 export type OuvrageCite = { cle: string; auteur: string; ouvrage: string; edition: string; lettre: string; rang: string; citations: Citation[] };
 /** `galerie` : le titre donné au groupe d'images dans l'article (« Carrousel SB9 »), vide le plus souvent. */
 export type ImageCitee = { fichier: string; legende: string; l: number; h: number; id: string; titre: string; galerie: string };
-export type IndexSources = { ouvrages: OuvrageCite[]; images: ImageCitee[] };
+/** `sujets` : les étiquettes de chaque article, pour chercher une source par son sujet (« niqab », « Trinité »). */
+export type IndexSources = { ouvrages: OuvrageCite[]; images: ImageCitee[]; sujets: Record<string, string> };
 
 type Noeud = { type?: string; attrs?: Record<string, unknown>; content?: Noeud[] };
 
@@ -67,10 +68,11 @@ async function lireContenus(ids: string[]): Promise<{ id: string; contenu: Noeud
 
 /** Gardé compressé : la liste entière tient ainsi loin sous la taille permise par le cache. */
 const relever = garder(
-  "index-sources-2",
+  "index-sources-3",
   async (espace: Espace): Promise<string> => {
     const { articles } = await blocsEtArticles(espace);
     const titres = new Map(articles.map((a) => [a.id, a.titre]));
+    const sujets = await etiquettesParArticle(espace);
     const contenus = new Map((await lireContenus(articles.map((a) => a.id))).map((c) => [c.id, c.contenu]));
     const ouvrages = new Map<string, OuvrageCite>();
     const images: ImageCitee[] = [];
@@ -108,6 +110,7 @@ const relever = garder(
     const index: IndexSources = {
       ouvrages: [...ouvrages.values()].sort((a, b) => a.rang.localeCompare(b.rang, "fr") || a.ouvrage.localeCompare(b.ouvrage, "fr")),
       images,
+      sujets,
     };
     return gzipSync(JSON.stringify(index)).toString("base64");
   },

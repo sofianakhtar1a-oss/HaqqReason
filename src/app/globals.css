@@ -1598,12 +1598,14 @@ a.dossier:focus-visible {
   background: #fff;
   user-select: none;
 }
+/* Agrandie, l'image part du bord gauche : centrée, sa moitié gauche serait hors d'atteinte sur un téléphone. */
 .visionneuse-scene[data-zoom] {
   grid-template: none;
-  place-items: start center;
+  place-items: start;
 }
 .visionneuse-scene[data-zoom] img {
   width: clamp(62rem, 100%, 73rem);
+  margin-inline: auto;
   max-width: none;
   max-height: none;
 }
@@ -1668,6 +1670,11 @@ a.dossier:focus-visible {
     top: auto;
     bottom: 0.75rem;
     transform: none;
+  }
+  /* La légende s'arrête au-dessus des deux flèches : aucun mot n'est caché. */
+  .visionneuse-legende {
+    max-height: 32dvh;
+    padding-bottom: 4.25rem;
   }
 }
 @media print {
