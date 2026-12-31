@@ -1,0 +1,26 @@
+name: Envois de contenu
+# Remet au site les paquets scellés de cette branche, puis range ses réponses (scellées aussi) sur la branche « retours ».
+# Rien ne se lit ici, et aucun mot de passe n'est rangé nulle part : GitHub signe un jeton qui dit d'où vient l'envoi.
+# Voir docs/ENVOIS-DIRECTS.md, sur la branche principale.
+on:
+  push:
+    branches: [envois]
+permissions:
+  contents: write
+  id-token: write
+concurrency:
+  group: envois
+  cancel-in-progress: false
+jobs:
+  envoyer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remettre les paquets au site
+        run: bash envoyer.sh
+      - name: Ranger les réponses
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash ranger.sh

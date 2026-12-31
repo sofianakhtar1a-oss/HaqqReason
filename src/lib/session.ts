@@ -3,6 +3,7 @@ import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { assurerIdAppareil } from "./appareils";
 import { lireCompteCreateur, type CompteCreateur } from "./auth-store";
+import { compteDeLEnvoi } from "./envois/contexte";
 import { lireReglages } from "./reglages-donnees";
 import { NOM_COOKIE_VUE } from "./compte/jeton";
 import { empreinteAppareil, NOM_COOKIE, NOM_COOKIE_APPAREIL, optionsCookie, signerSession, verifierSession } from "./session-token";
@@ -40,6 +41,9 @@ export async function fermerSession(): Promise<void> {
  * jeton signé valide, appareil attendu, ET version de session identique à celle de la base.
  */
 export async function sessionCreateur(): Promise<CompteCreateur | null> {
+  // Un envoi direct n'a pas de cookie : la route api/envois a déjà vérifié d'où il vient (voir envois/contexte.ts).
+  const envoi = compteDeLEnvoi();
+  if (envoi) return envoi;
   const jeton = (await cookies()).get(NOM_COOKIE)?.value;
   const session = await verifierSession(jeton, await contexteAppareil());
   if (!session) return null;

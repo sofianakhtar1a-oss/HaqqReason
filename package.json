@@ -12,6 +12,7 @@
     "test:compteurs": "tsx tests/test-compteurs.mts",
     "test:typographie": "tsx tests/test-typographie.mts",
     "test:traduction": "tsx tests/test-traduction.mts",
+    "test:envois": "tsx tests/test-envois.mts",
     "test:document": "tsx tests/test-document.mts",
     "postinstall": "node scripts/copier-ressources.mjs",
     "test:logique": "tsx tests/test-logique.mts",
